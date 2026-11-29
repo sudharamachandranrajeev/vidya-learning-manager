@@ -178,21 +178,16 @@ void main() {
     await app.tapText('Ask me');
     expect(find.text('Recording video'), findsOneWidget, reason: 'the indicator shows while recording');
     expect(recorder.recording, isTrue);
-    for (var i = 0; i < 6 && find.text('Finish').evaluate().isEmpty; i++) {
+    // Stopping the take saves the clip with real file I/O, which fake-time
+    // pumps do not wait for: give each pass a little real time (up to ~5 s
+    // in all) so a slow machine still reaches Finish.
+    for (var i = 0; i < 50 && find.text('Finish').evaluate().isEmpty; i++) {
       if (find.text('Done').evaluate().isNotEmpty) await app.tapText('Done');
+      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 100)));
       await app.settle();
     }
     expect(find.text('Recording video'), findsNothing);
-    // The clip is saved with real file I/O, which fake-time pumps do not
-    // wait for: give it real time (up to 5 s) before reading the store.
-    final clips = (await tester.runAsync(() async {
-      for (var i = 0; i < 50; i++) {
-        final found = await store.list();
-        if (found.isNotEmpty) return found;
-        await Future<void>.delayed(const Duration(milliseconds: 100));
-      }
-      return store.list();
-    }))!;
+    final clips = (await tester.runAsync(() => store.list()))!;
     expect(clips, isNotEmpty);
     expect(clips.first.question, 0);
     expect(clips.first.part, 0);
