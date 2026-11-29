@@ -10,10 +10,12 @@ import 'charts.dart';
 import 'common.dart';
 import 'course_page.dart';
 import 'dialogs.dart';
+import 'framework_page.dart';
 import 'interview_pages.dart';
 import 'journey_page.dart';
 import 'plan_import.dart';
 import 'readiness_page.dart';
+import 'ready_by_card.dart';
 import 'resource_search.dart';
 import 'zen.dart';
 
@@ -324,8 +326,10 @@ class ProgramPage extends ConsumerWidget {
                           trailing: '${(s.programProgress(p) * 100).round()}%',
                         ),
                         const SizedBox(height: 12),
+                        ReadyByCard(programId: id),
                         _ReadinessTile(id),
                         JourneyTile(id),
+                        FrameworkTile(id),
                         SectionCard(
                           title: 'Courses',
                           child: courses.isEmpty

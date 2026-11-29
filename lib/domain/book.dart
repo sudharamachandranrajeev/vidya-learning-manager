@@ -1,10 +1,14 @@
+import 'dart:convert';
+
 import 'package:brahma_core/brahma_core.dart';
 import 'package:drift/drift.dart';
 
 import '../db/database.dart';
 import 'achievements.dart';
 import 'curriculum.dart';
+import 'exam.dart';
 import 'export.dart';
+import 'framework.dart';
 import 'import.dart';
 import 'journey_book.dart';
 import 'quiz.dart';
@@ -12,6 +16,7 @@ import 'review.dart';
 import 'stats.dart';
 import 'study_items.dart';
 import 'templates.dart';
+import 'time_fit.dart' show isOutcomeRecord;
 
 const courseKinds = {
   'course': 'Course',
@@ -497,9 +502,13 @@ class LearningBook {
                   i.topicId.equals(topicId) & i.deleted.not() & i.type.equals('quiz') & i.retired.equals(''),
             ))
             .get();
-    final content = quizContent(questions, dropped: dropped);
-    final minutes = (questions.length * 1.5).ceil();
     final quiz = items.firstOrNull;
+    // The plan's exam rules stay when the learner edits the questions.
+    final exam = quiz == null ? null : quizExamJson(quiz.content);
+    final content = quizContent(questions, dropped: dropped, exam: exam);
+    final minutes = exam == null
+        ? (questions.length * 1.5).ceil()
+        : ExamRules.fromJson(exam, questions: questions.length).minutes;
     if (quiz != null) {
       await save(db.learnItems, quiz.copyWith(content: content, minutes: minutes), quiz.id);
       return quiz.id;
@@ -518,28 +527,57 @@ class LearningBook {
   /// the learner deleted is not made again, and a later right answer leaves
   /// the card where it is. [right] holds, per question in order, whether it
   /// was answered right. Returns the score and how many cards were added.
+  ///
+  /// With [counted] false (practising a quiz that is an exam, outside an
+  /// exam attempt) only the review cards are made: no result is saved and
+  /// the item is not marked done.
   Future<({int score, int max, int cards})> recordQuiz(
     StudyItem quiz,
     List<bool> right, {
     required String today,
+    bool counted = true,
+  }) => _recordQuiz(quiz, quizQuestions(quiz), right, today: today, counted: counted);
+
+  /// Records a finished exam attempt as [recordQuiz] does a quiz, with
+  /// [result] as the result's detail. [shown] are the questions in the
+  /// order asked and [right] whether each was marked right; missed ones
+  /// become review cards.
+  Future<({int score, int max, int cards})> recordExam(
+    StudyItem quiz,
+    List<QuizQuestion> shown,
+    List<bool> right,
+    ExamResult result, {
+    required String today,
+  }) => _recordQuiz(quiz, shown, right, today: today, detail: result.encode(), title: examTitle(quiz));
+
+  Future<({int score, int max, int cards})> _recordQuiz(
+    StudyItem quiz,
+    List<QuizQuestion> questions,
+    List<bool> right, {
+    required String today,
+    bool counted = true,
+    String detail = '',
+    String? title,
   }) => db.transaction(() async {
-    final questions = quizQuestions(quiz);
     final n = right.length < questions.length ? right.length : questions.length;
     final score = right.take(n).where((x) => x).length;
     final topic = await (db.select(db.learnTopics)..where((t) => t.id.equals(quiz.topicId))).getSingle();
     final course = await (db.select(
       db.learnCourses,
     )..where((c) => c.id.equals(topic.courseId))).getSingleOrNull();
-    await addAssessment(
-      quiz.title,
-      score.toDouble(),
-      n.toDouble(),
-      today: today,
-      courseId: course?.id,
-      topicId: topic.id,
-    );
-    final fresh = await (db.select(db.learnItems)..where((i) => i.id.equals(quiz.id))).getSingle();
-    if (fresh.done != today) await save(db.learnItems, fresh.copyWith(done: Value(today)), quiz.id);
+    if (counted) {
+      await addAssessment(
+        title ?? quiz.title,
+        score.toDouble(),
+        n.toDouble(),
+        today: today,
+        courseId: course?.id,
+        topicId: topic.id,
+        detail: detail,
+      );
+      final fresh = await (db.select(db.learnItems)..where((i) => i.id.equals(quiz.id))).getSingle();
+      if (fresh.done != today) await save(db.learnItems, fresh.copyWith(done: Value(today)), quiz.id);
+    }
     final known = {
       for (final c in await (db.select(db.learnCards)..where((c) => c.ref.like('quiz.${quiz.id}.%'))).get())
         c.ref,
@@ -665,7 +703,10 @@ class LearningBook {
     courses: await (db.select(db.learnCourses)..where((r) => r.deleted.not())).get(),
     topics: await (db.select(db.learnTopics)..where((r) => r.deleted.not())).get(),
     items: await (db.select(db.learnItems)..where((r) => r.deleted.not())).get(),
-    tests: await (db.select(db.learnAssessments)..where((r) => r.deleted.not())).get(),
+    tests: [
+      for (final a in await (db.select(db.learnAssessments)..where((r) => r.deleted.not())).get())
+        if (!isFrameworkRating(a) && !isOutcomeRecord(a)) a,
+    ],
     sessions: await (db.select(db.learnSessions)..where((r) => r.deleted.not())).get(),
     notes: await (db.select(db.learnNotes)..where((r) => r.deleted.not())).get(),
   );
@@ -709,6 +750,7 @@ class LearningBook {
     required String today,
     String? courseId,
     String? topicId,
+    String detail = '',
   }) {
     final id = newId();
     return save(
@@ -721,6 +763,7 @@ class LearningBook {
         day: today,
         score: score,
         max: Value(max),
+        detail: Value(detail),
       ),
       id,
     );
@@ -992,6 +1035,10 @@ class LearningBook {
       }
       final criteria = await _savePlanCriteria(pid, plan.criteria);
       if (plan.journey case final j?) await saveJourney(pid, j, now: today);
+      if (plan.framework case final f?) await saveFramework(pid, f);
+      if (plan.stories.isNotEmpty || plan.cards.isNotEmpty) {
+        await saveTaggedStories(pid, plan.stories, whole: _wholePlan(plan.part));
+      }
 
       final noteTitles = {
         for (final n in await (db.select(db.learnNotes)..where((n) => n.deleted.not())).get())
@@ -1168,14 +1215,101 @@ class LearningBook {
     return added;
   }
 
-  /// Records a review and moves the card to its next due day.
+  // ---- review scheduler and leeches ----
+
+  /// The synced pref naming the review scheduler (`fsrs` or `sm2`).
+  static const schedulerKey = 'vidya.scheduler';
+
+  /// The synced pref holding leeches the learner chose to keep as they
+  /// are: a JSON map of card id to its lapse count at the time.
+  static const leechKeptKey = 'vidya.leechKept';
+
+  Future<String> _prefValue(String key) async {
+    final row = await (db.select(db.prefs)..where((p) => p.id.equals(key))).getSingleOrNull();
+    return row == null || row.deleted ? '' : row.value;
+  }
+
+  Future<void> _setPrefValue(String key, String value) =>
+      save(db.prefs, PrefsCompanion.insert(id: key, value: value, deleted: const Value(false)), key);
+
+  /// FSRS unless SM-2 was picked in Settings.
+  Future<ReviewScheduler> reviewScheduler() async => ReviewScheduler.named(await _prefValue(schedulerKey));
+
+  /// Switches scheduler. Nothing is rewritten: due days stay, SM-2's ease
+  /// and interval are always kept, and FSRS replays the review log.
+  Future<void> setReviewScheduler(ReviewScheduler s) => _setPrefValue(schedulerKey, s.name);
+
+  /// [cardId]'s reviews, oldest first.
+  Future<List<CardReview>> cardHistory(String cardId) =>
+      (db.select(db.learnReviews)
+            ..where((r) => r.cardId.equals(cardId) & r.deleted.not())
+            ..orderBy([(r) => OrderingTerm.asc(r.day), (r) => OrderingTerm.asc(r.hlc)]))
+          .get();
+
+  /// Leeches kept as they are: card id to lapses when kept.
+  Future<Map<String, int>> keptLeeches() async {
+    try {
+      final j = jsonDecode(await _prefValue(leechKeptKey));
+      if (j is! Map) return const {};
+      return {
+        for (final e in j.entries)
+          if (e.key is String && e.value is int) e.key as String: e.value as int,
+      };
+    } on FormatException {
+      return const {};
+    }
+  }
+
+  /// Keeps leech [c] as it is: it is flagged again only after
+  /// [leechLapses] more lapses. The card is never suspended.
+  Future<void> keepLeech(Flashcard c) async =>
+      _setPrefValue(leechKeptKey, jsonEncode({...await keptLeeches(), c.id: c.lapses}));
+
+  /// Splits [c]: a copy with the same text and media is added as a new
+  /// card (due today, fresh schedule, the learner's own), for the learner
+  /// to edit into the second half. [c] keeps its schedule and reviews.
+  /// Gives the copy's id.
+  Future<String> splitCard(Flashcard c, {required String today}) async {
+    final id = newId();
+    await save(
+      db.learnCards,
+      LearnCardsCompanion.insert(
+        id: id,
+        front: c.front,
+        back: c.back,
+        deck: Value(c.deck),
+        courseId: Value(c.courseId),
+        image: Value(c.image),
+        audio: Value(c.audio),
+        due: today,
+        created: today,
+      ),
+      id,
+    );
+    return id;
+  }
+
+  /// Records a review and moves the card to its next due day, before
+  /// [readyBy] when the card has one (see `cardReadyBy`). [scheduler]
+  /// defaults to the one picked in Settings (FSRS unless changed).
   Future<void> reviewCard(
     Flashcard c,
     Grade g, {
     required String today,
     ReviewPace pace = ReviewPace.standard,
+    String? readyBy,
+    ReviewScheduler? scheduler,
   }) => db.transaction(() async {
-    final n = nextSchedule(c, g, today, pace: pace);
+    final by = scheduler ?? await reviewScheduler();
+    final n = nextSchedule(
+      c,
+      g,
+      today,
+      pace: pace,
+      readyBy: readyBy,
+      scheduler: by,
+      history: by == ReviewScheduler.fsrs ? await cardHistory(c.id) : const [],
+    );
     await save(
       db.learnCards,
       c.copyWith(interval: n.interval, ease: n.ease, reps: n.reps, lapses: n.lapses, due: n.due),
@@ -1201,7 +1335,12 @@ class LearningBook {
       courses: await (db.select(db.learnCourses)..where((r) => r.deleted.not())).get(),
       topics: await (db.select(db.learnTopics)..where((r) => r.deleted.not())).get(),
       sessions: await (db.select(db.learnSessions)..where((r) => r.deleted.not())).get(),
-      assessments: await (db.select(db.learnAssessments)..where((r) => r.deleted.not())).get(),
+      // Self-ratings and real outcomes are not tests: they earn nothing and
+      // skew no average.
+      assessments: [
+        for (final a in await (db.select(db.learnAssessments)..where((r) => r.deleted.not())).get())
+          if (!isFrameworkRating(a) && !isOutcomeRecord(a)) a,
+      ],
       skills: await (db.select(db.learnSkills)..where((r) => r.deleted.not())).get(),
       portfolio: await (db.select(db.learnPortfolio)..where((r) => r.deleted.not())).get(),
       // Topic notes made from a plan earn nothing until the learner writes.

@@ -12,10 +12,14 @@ import '../app/providers.dart';
 import '../db/database.dart';
 import '../domain/interview.dart';
 import '../domain/readiness.dart';
+import '../domain/time_fit.dart' show ReadyByOutcome, TimeFitBook, calibrationText;
 import 'common.dart';
+import 'capstone_page.dart' show openCapstone;
 import 'dialogs.dart';
+import 'framework_page.dart';
 import 'interview_pages.dart';
 import 'quiz_page.dart';
+import 'scenario_page.dart' show openScenario;
 import 'topic_page.dart';
 import 'zen.dart';
 
@@ -53,6 +57,22 @@ final homeReadinessProvider = FutureProvider<ReadinessView?>((ref) async {
     program: p,
     readiness: await book.readiness(p.id, today: ref.watch(todayProvider)),
     topics: const <Topic>[],
+  );
+});
+
+/// Readiness checked against real results (C5): the program's exam
+/// questions seen before, and its logged outcomes, oldest first.
+typedef CalibrationView = ({SeenBefore seen, List<ReadyByOutcome> outcomes});
+
+final calibrationProvider = FutureProvider.family<CalibrationView, String>((ref, id) async {
+  ref.watch(revisionProvider);
+  final book = ref.watch(sessionProvider).book;
+  return (
+    seen: await book.readinessRepeats(id),
+    outcomes: [
+      for (final o in await book.readyByOutcomes())
+        if (o.goalId == id) o,
+    ],
   );
 });
 
@@ -162,6 +182,7 @@ class ReadinessPage extends ConsumerWidget {
                       Text(r.summary.text(day), key: const Key('readiness-summary'), style: text.titleMedium),
                       const SizedBox(height: 12),
                       if (r.rows.isNotEmpty) _Counts(r.summary),
+                      _Calibration(programId),
                       DatePick(
                         label: 'Interview date',
                         value: r.summary.interviewDate,
@@ -222,9 +243,10 @@ class ReadinessPage extends ConsumerWidget {
                           ),
                       Text(
                         'Covered needs a strong piece of your own work from the last $freshDays days: a done '
-                        'topic with a quiz of 70% or more, a practice task with evidence, a drill of 5/8 or '
-                        'more, or a story with a done topic. Older or lower results count as weak. AI never '
-                        'marks a row covered.',
+                        'topic with a quiz of 70% or more (or its exam passed), a practice task with evidence, '
+                        'a drill of 4/5 or more, or a story with a done topic. Older or lower results count as '
+                        'weak; a passed stress test or capstone is self-rated, so it counts but does not cover '
+                        'a row alone. AI never marks a row covered.',
                         style: text.bodySmall,
                       ),
                     ],
@@ -237,6 +259,72 @@ class ReadinessPage extends ConsumerWidget {
       },
     ),
   );
+}
+
+/// The "seen before" warning on today's readiness, then each logged
+/// outcome against what readiness said when it was logged. Nothing when
+/// there is neither.
+class _Calibration extends ConsumerWidget {
+  const _Calibration(this.programId);
+  final String programId;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final v = ref.watch(calibrationProvider(programId)).value;
+    if (v == null) return const SizedBox.shrink();
+    final t = Theme.of(context).textTheme;
+    final warn = inflationText(v.seen);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (warn != null)
+          Card(
+            key: const Key('readiness-inflated'),
+            color: Theme.of(context).colorScheme.tertiaryContainer,
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Icon(Icons.history, color: Theme.of(context).colorScheme.onTertiaryContainer),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Text(
+                      warn,
+                      style: t.bodyMedium?.copyWith(color: Theme.of(context).colorScheme.onTertiaryContainer),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        if (v.outcomes.isNotEmpty)
+          SectionCard(
+            title: 'Against real results',
+            hint:
+                'Each real outcome you logged, next to the share of criteria readiness showed as covered '
+                'when you logged it. A big gap says the criteria or the evidence need another look.',
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                for (final o in v.outcomes)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 10),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Text('${niceDate(o.target)} · ${o.result.label}', style: t.titleSmall),
+                        const SizedBox(height: 2),
+                        Text(calibrationText(o), style: t.bodyMedium),
+                      ],
+                    ),
+                  ),
+              ],
+            ),
+          ),
+      ],
+    );
+  }
 }
 
 /// The summary as number tiles that roll to new counts as evidence comes
@@ -283,12 +371,16 @@ class _Counts extends StatelessWidget {
 IconData _evidenceIcon(EvidenceKind k) => switch (k) {
   EvidenceKind.topic => Icons.menu_book_outlined,
   EvidenceKind.quiz => Icons.quiz_outlined,
+  EvidenceKind.exam => Icons.timer_outlined,
+  EvidenceKind.scenario => Icons.fact_check_outlined,
+  EvidenceKind.capstone => Icons.workspace_premium_outlined,
   EvidenceKind.task => Icons.build_outlined,
   EvidenceKind.drill => Icons.record_voice_over_outlined,
   EvidenceKind.story => Icons.auto_stories_outlined,
   EvidenceKind.portfolio => Icons.work_outline,
   EvidenceKind.skill => Icons.trending_up,
   EvidenceKind.cv => Icons.description_outlined,
+  EvidenceKind.framework => Icons.assessment_outlined,
 };
 
 class _Row extends ConsumerWidget {
@@ -299,8 +391,12 @@ class _Row extends ConsumerWidget {
   Future<void> _open(BuildContext context, WidgetRef ref, Evidence e) async {
     final db = ref.read(sessionProvider).db;
     switch (e.kind) {
-      case EvidenceKind.topic || EvidenceKind.quiz || EvidenceKind.task:
+      case EvidenceKind.topic || EvidenceKind.quiz || EvidenceKind.exam || EvidenceKind.task:
         await openTopic(context, e.id);
+      case EvidenceKind.scenario:
+        await openScenario(context, e.id);
+      case EvidenceKind.capstone:
+        await openCapstone(context, e.id);
       case EvidenceKind.drill:
         await openDrill(context, e.id);
       case EvidenceKind.story:
@@ -311,6 +407,8 @@ class _Row extends ConsumerWidget {
       case EvidenceKind.skill:
         final k = await (db.select(db.learnSkills)..where((x) => x.id.equals(e.id))).getSingleOrNull();
         if (k != null && context.mounted) await skillDialog(context, ref, skill: k);
+      case EvidenceKind.framework:
+        await openFramework(context, v.program.id);
       case EvidenceKind.cv:
         break;
     }
