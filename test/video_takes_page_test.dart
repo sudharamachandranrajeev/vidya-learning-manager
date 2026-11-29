@@ -183,7 +183,16 @@ void main() {
       await app.settle();
     }
     expect(find.text('Recording video'), findsNothing);
-    final clips = (await tester.runAsync(() => store.list()))!;
+    // The clip is saved with real file I/O, which fake-time pumps do not
+    // wait for: give it real time (up to 5 s) before reading the store.
+    final clips = (await tester.runAsync(() async {
+      for (var i = 0; i < 50; i++) {
+        final found = await store.list();
+        if (found.isNotEmpty) return found;
+        await Future<void>.delayed(const Duration(milliseconds: 100));
+      }
+      return store.list();
+    }))!;
     expect(clips, isNotEmpty);
     expect(clips.first.question, 0);
     expect(clips.first.part, 0);
