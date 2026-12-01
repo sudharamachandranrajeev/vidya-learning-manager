@@ -178,8 +178,12 @@ void main() {
     await app.tapText('Ask me');
     expect(find.text('Recording video'), findsOneWidget, reason: 'the indicator shows while recording');
     expect(recorder.recording, isTrue);
-    for (var i = 0; i < 6 && find.text('Finish').evaluate().isEmpty; i++) {
+    // Stopping the take saves the clip with real file I/O, which fake-time
+    // pumps do not wait for: give each pass a little real time (up to ~5 s
+    // in all) so a slow machine still reaches Finish.
+    for (var i = 0; i < 50 && find.text('Finish').evaluate().isEmpty; i++) {
       if (find.text('Done').evaluate().isNotEmpty) await app.tapText('Done');
+      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 100)));
       await app.settle();
     }
     expect(find.text('Recording video'), findsNothing);
