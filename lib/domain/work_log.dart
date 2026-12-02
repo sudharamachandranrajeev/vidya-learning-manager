@@ -509,11 +509,13 @@ List<WorkSuggestion> workSuggestions(
     final id = 'deepen:${normId(c.activity)}';
     if (!seen.add(id)) continue;
     final did = entry.did.isEmpty ? 'logged' : entry.did;
+    // "this year" while it is; an older log says which year.
+    final when = today.startsWith(year) ? 'this year' : 'in $year';
     final why = c.amount > 0 && c.unit != null
         ? (c.unit == '£'
-              ? 'You $did £${countText(c.amount)} this year.'
-              : 'You $did ${countText(c.amount)} ${c.unit} this year.')
-        : 'You logged ${entry.title.toLowerCase()} ${c.amount > 0 ? countText(c.amount) : c.times} times this year.';
+              ? 'You $did £${countText(c.amount)} $when.'
+              : 'You $did ${countText(c.amount)} ${c.unit} $when.')
+        : 'You logged ${entry.title.toLowerCase()} ${c.amount > 0 ? countText(c.amount) : c.times} times $when.';
     final s = make(
       id,
       SuggestionKind.deepen,

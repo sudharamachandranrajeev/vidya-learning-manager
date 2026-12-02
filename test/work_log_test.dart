@@ -159,6 +159,9 @@ void main() {
       expect(s[2].topics.first.title, 'Purchase order lifecycle and invoice matching');
       // Booking (one entry with a number) and one colleague trained are not frequent.
       expect(s.map((x) => x.id), isNot(contains('deepen:booking')));
+      // Read in a later year, the log says which year it counted.
+      final later = workSuggestions(WorkLog.parse(fixture), catalogue, emptyIndex(), today: '2027-01-05');
+      expect(later[1].why, 'You filled 42 cancellation slots in 2026.');
     });
 
     test('a tag last seen before the 90 days is a gap; work that did not happen is no evidence', () {
