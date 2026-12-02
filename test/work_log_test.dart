@@ -457,10 +457,30 @@ void main() {
       now = await book.currentWorkLog();
       expect((now.origin, now.log.entries.single.id), (WorkLogOrigin.sync, 's4'));
 
-      // A synced row from a newer Sachiva is not used; the file is.
+      // A synced row from a newer Sachiva is not used: the last row Vidya
+      // could read stays (s4, a tie with the file, so it still wins).
       await syncRow('{"v": 3}', '2026-12-02T09:00:00Z');
       now = await book.currentWorkLog();
-      expect((now.origin, now.unreadVersion), (WorkLogOrigin.file, 3));
+      expect((now.origin, now.log.entries.single.id, now.unreadVersion), (WorkLogOrigin.sync, 's4', 3));
+      // A newer file wins over that kept row.
+      await file(message(asOf: '2026-12-01', entries: [entry('f2', '2026-12-01')]));
+      await book.readWorkLogFile();
+      now = await book.currentWorkLog();
+      expect((now.origin, now.log.entries.single.id, now.unreadVersion), (WorkLogOrigin.file, 'f2', 3));
+    });
+
+    test('a newer synced version keeps the last row Vidya could read, and notes the version', () async {
+      await syncRow('{"v": 3}', '2026-11-29T09:00:00Z');
+      var now = await book.currentWorkLog();
+      expect((now.origin, now.unreadVersion), (WorkLogOrigin.none, 3));
+      await syncRow(fixture, '2026-11-30T09:00:00Z');
+      expect((await book.currentWorkLog()).log.entries, hasLength(12));
+      await syncRow('{"v": 2}', '2026-12-01T09:00:00Z');
+      now = await book.currentWorkLog();
+      expect(
+        (now.origin, now.log.entries.length, now.updated, now.unreadVersion),
+        (WorkLogOrigin.sync, 12, '2026-11-30T09:00:00Z', 2),
+      );
     });
 
     test('nothing changes a course by itself', () async {

@@ -66,6 +66,10 @@ abstract final class WorkLogKeys {
   /// version Vidya could read) and `seenVersion` (a newer `v` it could not
   /// read, else 0).
   static const file = 'vidya.worklog.file';
+
+  /// The last synced row Vidya could read, as JSON: `text` and `updated`.
+  /// Used while the row holds a version this Vidya cannot read.
+  static const synced = 'vidya.worklog.synced';
 }
 
 /// Where the work log in use came from.
@@ -626,13 +630,30 @@ extension WorkLogLink on LearningBook {
     final row = await (db.select(
       db.bridgeWorkLog,
     )..where((r) => r.id.equals(WorkLog.rowId) & r.deleted.not())).getSingleOrNull();
-    final synced = row == null ? const WorkLog() : WorkLog.parse(row.log);
+    final rowLog = row == null ? const WorkLog() : WorkLog.parse(row.log);
+    // Keep the last row Vidya could read, so a newer Sachiva's row does not
+    // take the log away; it is used until this Vidya can read the new one.
+    var synced = rowLog;
+    var syncedAt = row?.updated ?? '';
+    if (row != null && rowLog.readable) {
+      final kept = _object(await db.localSetting(WorkLogKeys.synced) ?? '');
+      if (_s(kept['text']) != row.log || _s(kept['updated']) != row.updated) {
+        await db.setLocalSetting(WorkLogKeys.synced, jsonEncode({'text': row.log, 'updated': row.updated}));
+      }
+    } else if (row != null) {
+      final kept = _object(await db.localSetting(WorkLogKeys.synced) ?? '');
+      final text = _s(kept['text']);
+      if (text.isNotEmpty) {
+        synced = WorkLog.parse(text);
+        syncedAt = _s(kept['updated']);
+      }
+    }
     final stored = _object(await db.localSetting(WorkLogKeys.file) ?? '');
     final fileText = _s(stored['text']);
     final fromFile = fileText.isEmpty ? const WorkLog() : WorkLog.parse(fileText);
     final seen = stored['seenVersion'];
     final unread = [
-      if (row != null && synced.version > WorkLog.current) synced.version,
+      if (row != null && rowLog.version > WorkLog.current) rowLog.version,
       seen is int ? seen : 0,
     ].fold(0, (a, b) => a > b ? a : b);
 
@@ -640,11 +661,11 @@ extension WorkLogLink on LearningBook {
         synced.readable &&
         (!fromFile.readable ||
             _newerOrSame(
-              (asOf: synced.asOf, at: row!.updated),
+              (asOf: synced.asOf, at: syncedAt),
               (asOf: fromFile.asOf, at: _s(stored['modified'])),
             ));
     if (useSync) {
-      return (log: synced, origin: WorkLogOrigin.sync, updated: row!.updated, unreadVersion: unread);
+      return (log: synced, origin: WorkLogOrigin.sync, updated: syncedAt, unreadVersion: unread);
     }
     if (fromFile.readable) {
       return (
