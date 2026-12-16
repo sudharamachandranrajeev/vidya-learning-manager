@@ -1,0 +1,1076 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "The UK driving test",
+  "goal": "Get your provisional licence, pass the theory test (multiple choice and hazard perception) and the practical test, with a lesson-by-lesson plan.",
+  "overview": {
+   "job": "Learner drivers in England, Scotland and Wales (Northern Ireland differs, and the course says where)",
+   "personSpec": [
+    "Has a provisional licence and meets the eyesight and supervision rules",
+    "Knows the Highway Code, including the hierarchy of road users, signs, speed limits and stopping distances",
+    "Passes hazard perception by spotting developing hazards early",
+    "Meets the practical test standard: show me, tell me, manoeuvres, independent driving, and few faults"
+   ],
+   "entryLevel": "Age 15 years 9 months to apply for a provisional licence; 17 to drive a car on the road.",
+   "hours": 19,
+   "schedule": "Study the theory at 8 to 10 hours a week, alongside driving lessons. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 3 hours\n- Module 4: about 4 hours\n- Module 5: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards. Driving lessons follow module 5's plan at your instructor's pace.",
+   "afterJob": "After you pass, read module 5's last lesson: the new-driver rules, and consider more training for motorways and night driving.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "5. A lesson-by-lesson plan",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module brings everything together, from first lesson to life after your test.\n\nYou will learn how to:\n\n- **track progress** with DVSA's 27 driving skills and 5 levels;\n- **follow a suggested 20-lesson plan** mapped to the skills, with mock tests and a progress checklist;\n- **book, change and cancel your test** under the 2026 rules, and read dated waiting times;\n- **drive safely after you pass**, including the new driver points rule, P plates and Pass Plus.\n\nThe lesson plan is a course suggestion, not a DVSA requirement. All facts come from GOV.UK and DVSA's Ready to Pass? site, as of 2026-12-16. All people in the examples are made up.\n\nContains public sector information licensed under the Open Government Licence v3.0. This course is not made or approved by DVSA.",
+   "topics": [
+    {
+     "id": "m5-l1",
+     "title": "The 27 skills and tracking progress",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can name the 8 groups of DVSA's 27 driving skills.",
+      "By the end you can describe the 5 levels of progress.",
+      "By the end you can explain when Ready to Pass? says you're ready for the test.",
+      "By the end you can find the official driver's record and the national standard."
+     ],
+     "details": "## DVSA's 27 driving skills\n\nDVSA's learner site, Ready to Pass?, sets out \"The 27 driving skills\" on [Learning the skills you need to drive safely](https://readytopass.campaign.gov.uk/driving-skills/). They come in 8 groups. All facts are as of 2026-12-16.\n\n| Group | Skills |\n|---|---|\n| [Basics (skills 1 to 4)](https://readytopass.campaign.gov.uk/driving-skills/basics/) | 1 Legal responsibilities, 2 Safety checks, 3 Cockpit checks, 4 Security |\n| [Control and positioning (skills 5 to 7)](https://readytopass.campaign.gov.uk/driving-skills/control-and-positioning/) | 5 Controls and instruments, 6 Moving away and stopping, 7 Safe positioning |\n| [Observation, signalling and planning (skills 8 to 13)](https://readytopass.campaign.gov.uk/driving-skills/observation-signalling-and-planning/) | 8 Mirrors – vision and use, 9 Signals, 10 Anticipation and planning, 11 Use of speed, 12 Other traffic, 13 Fuel-efficient driving |\n| [Junctions, roundabouts and crossings (skills 14 to 16)](https://readytopass.campaign.gov.uk/driving-skills/junctions-roundabouts-and-crossings/) | 14 Junctions, 15 Roundabouts, 16 Pedestrian crossings |\n| [Manoeuvres (skills 17 to 20)](https://readytopass.campaign.gov.uk/driving-skills/manoeuvres/) | 17 Reversing, 18 Turning the car around, 19 Parking, 20 Emergency stop |\n| [Road types (skills 21 to 23)](https://readytopass.campaign.gov.uk/driving-skills/road-types/) | 21 Country roads, 22 Dual carriageways, 23 Motorways |\n| [Driving conditions (skills 24 to 26)](https://readytopass.campaign.gov.uk/driving-skills/driving-conditions/) | 24 Driving in the dark, 25 Weather conditions, 26 Passengers and loads |\n| [Following routes (skill 27)](https://readytopass.campaign.gov.uk/driving-skills/following-routes/) | 27 Independent driving and using a sat nav |\n\nEach skill page lists what you should be able to do, questions to think about, and a question to ask your instructor.\n\n**Motorways (skill 23).** GOV.UK's page [Driving lessons and learning to drive: Overview](https://www.gov.uk/driving-lessons-learning-to-drive) says you can only drive on motorways as a learner if you're in England, Scotland or Wales, \"you’re with an approved driving instructor\", and \"the car is fitted with dual controls\". Module 1 covers this.\n\n## The 5 levels of progress\n\nReady to Pass? explains progress on [Keep track of your progress learning to drive](https://readytopass.campaign.gov.uk/driving-skills/track-progress-learning/): \"Each of the 27 driving skills has 5 levels of progress. You’ll be ready to take your driving test when you’re consistently achieving level 5 for all 27 skills.\"\n\n| Level | Name | What it means (Ready to Pass?) |\n|---|---|---|\n| 1 | Introduced | \"You’ve been introduced to the skill and can follow your instructor’s guidance.\" |\n| 2 | Helped | \"You’re making progress, but still benefit from some help from your instructor.\" |\n| 3 | Prompted | You can handle it most of the time, but sometimes need a prompt. |\n| 4 | Independent | You handle it consistently, confidently and on your own. |\n| 5 | Reflection | \"You can explain what you did, why it mattered, and what you’d do differently next time.\" |\n\n## How long it takes\n\nReady to Pass? says: \"There is no minimum number of lessons or practice hours required.\" It adds: \"What research does show is that learners who combine professional lessons with private practice tend to do better in their test and become safer drivers.\"\n\n## The driver's record\n\nReady to Pass? says: \"The best way to stay on top of your progress is to use the official driver’s record.\" GOV.UK publishes it as [Record your pupils’ progress learning to drive (driver’s record)](https://www.gov.uk/government/publications/keep-a-record-of-your-pupils-driving-lessons), with print and editable versions. \"Your instructor may use a different progress tracking form or app. That’s fine, as long as you are working towards the behaviours described at level 5.\"\n\nFor practice with family or friends, GOV.UK also publishes [Record your private practice when you're learning to drive](https://www.gov.uk/government/publications/record-your-private-practice-when-youre-learning-to-drive).\n\nAfter each session, Ready to Pass? suggests asking yourself:\n\n- \"Which skills felt more confident today than last time?\"\n- \"What would I do differently next time?\"\n\n## The official standards behind the skills\n\nDVSA also publishes two more detailed documents:\n\n- [National standard for driving cars and light vans](https://www.gov.uk/guidance/national-standard-for-driving-cars-and-light-vans-category-b). It describes \"The skills, knowledge and understanding you need to be a safe and responsible driver of a car or van (category B vehicle).\" It has 5 roles, from \"Role 1: Prepare yourself, the vehicle, and its passengers for a journey\" to \"Role 5: Review and adjust driving behaviour over lifetime\".\n- [Learning to drive a car syllabus](https://www.gov.uk/guidance/learning-to-drive-a-car-syllabus). It is \"A way of teaching people the skills, knowledge and understanding they need to be a safe and responsible car or light van driver.\" It has 4 units, such as \"Unit 2: Guide and control a vehicle\".\n\nThe national standard was published in 2010 and the syllabus in 2013. Both are on GOV.UK on 2026-12-16. This course maps its plan to the 27 skills on Ready to Pass?, DVSA's learner site.\n",
+     "keyTerms": [
+      {
+       "term": "Ready to Pass?",
+       "meaning": "DVSA's campaign website for learner drivers."
+      },
+      {
+       "term": "27 driving skills",
+       "meaning": "DVSA's list of skills, in 8 groups, that you need before your test."
+      },
+      {
+       "term": "Level 5: Reflection",
+       "meaning": "You can explain what you did, why it mattered, and what you'd do differently."
+      },
+      {
+       "term": "Driver's record",
+       "meaning": "DVSA's official form for tracking progress in each skill."
+      },
+      {
+       "term": "National standard",
+       "meaning": "DVSA's standard for driving cars and light vans, in 5 roles."
+      },
+      {
+       "term": "Syllabus",
+       "meaning": "DVSA's teaching syllabus for car drivers, in 4 units."
+      }
+     ],
+     "example": "**Situation (made up):** After 8 lessons, Nia and her instructor fill in the driver's record.\n\n**What Nia does, step by step:**\n\n1. **Rates each skill from 1 to 5** with her instructor. Why: it shows which skills need focus.\n2. **Sees she is at level 4 for moving away and stopping (skill 6)** but level 2 for roundabouts (skill 15).\n3. **Asks herself the Ready to Pass? questions** after the lesson, such as what she'd do differently.\n4. **Plans the next two lessons around roundabouts.**\n5. **Notes that she needs level 5 in all 27 skills** before booking.\n\n**Why this works:** Nia uses the official levels to focus each lesson on what she needs most.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Keep track of your progress learning to drive",
+       "url": "https://readytopass.campaign.gov.uk/driving-skills/track-progress-learning/",
+       "source": "Ready to Pass? (DVSA campaign site)",
+       "section": "The 5 levels of progress",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 6,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Learning the skills you need to drive safely",
+       "url": "https://readytopass.campaign.gov.uk/driving-skills/",
+       "source": "Ready to Pass? (DVSA campaign site)",
+       "section": "The 27 driving skills",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 6,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Record your pupils’ progress learning to drive (driver’s record)",
+       "url": "https://www.gov.uk/government/publications/keep-a-record-of-your-pupils-driving-lessons",
+       "source": "GOV.UK",
+       "section": "Documents",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Rate yourself on the 27 skills",
+       "instructions": "1. Open Ready to Pass? 'Learning the skills you need to drive safely'.\n2. List all 27 skills.\n3. Rate yourself 1 to 5 for each, using the 5 levels.\n4. Ask your instructor to rate you too.\n5. Circle the three skills with the lowest score.",
+       "doneWhen": "You have a list of 27 skills with your rating, your instructor's rating, and three to focus on.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many driving skills does Ready to Pass? list?",
+       "kind": "choice",
+       "options": [
+        "27",
+        "20",
+        "5",
+        "50"
+       ],
+       "answer": "27",
+       "explain": "Ready to Pass? lists 27 skills in 8 groups."
+      },
+      {
+       "question": "How many levels of progress are there for each skill?",
+       "kind": "choice",
+       "options": [
+        "5",
+        "3",
+        "10",
+        "27"
+       ],
+       "answer": "5",
+       "explain": "Each skill has 5 levels of progress."
+      },
+      {
+       "question": "What is level 5 called?",
+       "kind": "choice",
+       "options": [
+        "Reflection",
+        "Independent",
+        "Prompted",
+        "Expert"
+       ],
+       "answer": "Reflection",
+       "explain": "Level 5 is Reflection."
+      },
+      {
+       "question": "When does Ready to Pass? say you'll be ready for the test?",
+       "kind": "choice",
+       "options": [
+        "When you're consistently achieving level 5 for all 27 skills",
+        "After 20 lessons",
+        "After 40 hours",
+        "When you reach level 3 in most skills"
+       ],
+       "answer": "When you're consistently achieving level 5 for all 27 skills",
+       "explain": "This is the Ready to Pass? wording."
+      },
+      {
+       "question": "What is the minimum number of lessons required?",
+       "kind": "choice",
+       "options": [
+        "There is no minimum",
+        "20",
+        "40",
+        "10"
+       ],
+       "answer": "There is no minimum",
+       "explain": "Ready to Pass? says there is no minimum number of lessons or practice hours."
+      },
+      {
+       "question": "Which group contains skill 15, Roundabouts?",
+       "kind": "choice",
+       "options": [
+        "Junctions, roundabouts and crossings",
+        "Road types",
+        "Basics",
+        "Manoeuvres"
+       ],
+       "answer": "Junctions, roundabouts and crossings",
+       "explain": "Skills 14 to 16 are junctions, roundabouts and crossings."
+      },
+      {
+       "question": "How many roles are in DVSA's national standard for driving cars and light vans?",
+       "kind": "choice",
+       "options": [
+        "5",
+        "4",
+        "27",
+        "8"
+       ],
+       "answer": "5",
+       "explain": "It has Roles 1 to 5. The syllabus has 4 units."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d1",
+       "question": "Explain the 5 levels of progress and how you would use them to plan your lessons.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-l2",
+     "title": "A 20-lesson plan and progress checklist",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can follow a suggested 20-lesson plan and adapt it with your instructor.",
+      "By the end you can link each lesson to DVSA's skill numbers.",
+      "By the end you can list what a mock test should include.",
+      "By the end you can use the official 5-point ready checklist."
+     ],
+     "details": "## Read this first\n\nThis 20-lesson plan is the course's own suggestion. It is not a DVSA plan. Ready to Pass? says: \"There is no minimum number of lessons or practice hours required.\" Some learners need more lessons, some fewer. Agree your plan with your instructor and follow their advice.\n\nEach lesson below is mapped to DVSA's 27 skills (see lesson 1) and to the 5 roles in [National standard for driving cars and light vans](https://www.gov.uk/guidance/national-standard-for-driving-cars-and-light-vans-category-b). The skill numbers are from Ready to Pass?. The role mapping is the course's own judgement:\n\n- Role 1: prepare yourself, the vehicle and passengers;\n- Role 2: guide and control the vehicle;\n- Role 3: use the road in line with The Highway Code;\n- Role 4: drive safely and responsibly in traffic;\n- Role 5: review and adjust your driving.\n\n## The plan\n\n| Lesson | Focus (course suggestion) | Ready to Pass? skills | National standard role (course mapping) |\n|---|---|---|---|\n| 1 | Getting to know the car: legal checks, cockpit checks, controls. Move off and stop on a quiet road. | 1, 3, 5, 6 | 1, 2 |\n| 2 | Moving away and stopping, safe positioning, mirrors and signals on quiet roads. | 6, 7, 8, 9 | 2, 3 |\n| 3 | Safety checks (‘show me, tell me’ topics) and security. More moving off, including from behind parked cars. | 2, 4, 6 | 1, 2 |\n| 4 | Turning left and right at simple junctions. | 8, 9, 14 | 3 |\n| 5 | Busier junctions, emerging, and use of speed. | 11, 14 | 3 |\n| 6 | Anticipation and planning: spotting hazards early. Dealing with other traffic. | 10, 12 | 4 |\n| 7 | Pedestrian crossings and vulnerable road users. | 16, 12 | 3, 4 |\n| 8 | Roundabouts: small and mini roundabouts. | 15 | 3 |\n| 9 | Larger and multi-lane roundabouts. | 15, 7 | 3, 4 |\n| 10 | Hill starts, angle starts and the emergency stop. | 6, 20 | 2 |\n| 11 | Reversing and turning the car around. | 17, 18 | 2 |\n| 12 | Parking: bay parking both ways and parallel parking. | 19 | 2 |\n| 13 | Pull up on the right and reverse. Review all manoeuvres. | 17, 19 | 2 |\n| 14 | Country roads and higher speeds. | 21, 11 | 3, 4 |\n| 15 | Dual carriageways: joining, lane use and leaving. | 22 | 3, 4 |\n| 16 | Driving in the dark and in poor weather (when conditions allow). Passengers and loads. | 24, 25, 26 | 4 |\n| 17 | Independent driving: following traffic signs, then a sat nav. | 27 | 4 |\n| 18 | Fuel-efficient driving, plus motorway driving if your instructor offers it (learners need an ADI and a dual-control car). | 13, 23 | 4, 5 |\n| 19 | First mock test (about 35 minutes), then review the faults. | All | 5 |\n| 20 | Fix weak skills, second mock test, and check the Ready to Pass? checklist. | All | 5 |\n\nCourse suggestion: add private practice between lessons, if you can. Ready to Pass? says learners who combine lessons with private practice \"tend to do better in their test and become safer drivers\". Module 1 covers the rules for practising with family or friends.\n\n## Mock tests\n\nReady to Pass?'s page [What a mock driving test should include](https://readytopass.campaign.gov.uk/mock-driving-tests/what-a-mock-driving-test-should-include/) says: \"Mock driving tests work best when they include all the parts of the real driving test.\" It says they \"should last about 35 minutes\", and include:\n\n- \"checking your driving licence\"\n- \"checking your eyesight\"\n- \"‘show me, tell me’ vehicle safety questions\"\n- \"general driving ability on rural roads, urban roads, dual carriageways, multi-lane roundabouts and one-way systems\"\n- \"reversing the car\"\n- \"independent driving for 20 minutes, either following directions from a sat nav or following traffic signs\"\n- \"an emergency stop\"\n- \"giving you the result and feedback\"\n\n\"You will not use an actual driving test route.\"\n\n## Progress checklist\n\nUse this after each lesson. Course suggestion: write the level (1 to 5) next to each skill.\n\n- **Basics:** 1 Legal responsibilities, 2 Safety checks, 3 Cockpit checks, 4 Security.\n- **Control and positioning:** 5 Controls and instruments, 6 Moving away and stopping, 7 Safe positioning.\n- **Observation, signalling and planning:** 8 Mirrors, 9 Signals, 10 Anticipation and planning, 11 Use of speed, 12 Other traffic, 13 Fuel-efficient driving.\n- **Junctions, roundabouts and crossings:** 14, 15, 16.\n- **Manoeuvres:** 17 Reversing, 18 Turning the car around, 19 Parking, 20 Emergency stop.\n- **Road types:** 21 Country roads, 22 Dual carriageways, 23 Motorways.\n- **Driving conditions:** 24 Dark, 25 Weather, 26 Passengers and loads.\n- **Following routes:** 27 Independent driving and using a sat nav.\n\n## Ready to book? The official checklist\n\nReady to Pass?'s page [Check you're ready to pass with our checklist](https://readytopass.campaign.gov.uk/check-you-are-ready-to-pass) says you'll usually be ready when you can say ‘yes’ to these 5 points:\n\n1. \"You do not need prompts from your driving instructor\"\n2. \"You do not make serious or dangerous mistakes when you’re driving\"\n3. \"You can pass mock driving tests\"\n4. \"You have practised ways of managing your nerves\"\n5. \"Your driving instructor agrees you’re ready\"\n\nIt adds: \"If your driving instructor says you’re not ready to take your driving test, listen to them.\"\n",
+     "keyTerms": [
+      {
+       "term": "Course suggestion",
+       "meaning": "Advice written by this course, not by DVSA."
+      },
+      {
+       "term": "Mock test",
+       "meaning": "A practice test with your instructor. Ready to Pass? says about 35 minutes."
+      },
+      {
+       "term": "Private practice",
+       "meaning": "Course description: driving with a supervising family member or friend between lessons."
+      },
+      {
+       "term": "Ready checklist",
+       "meaning": "Ready to Pass?'s 5 points to say yes to before your test."
+      },
+      {
+       "term": "National standard role",
+       "meaning": "One of the 5 roles in DVSA's national standard for driving cars."
+      }
+     ],
+     "example": "**Situation (made up):** Leo has had 12 lessons. His driver's record shows level 5 in most skills, but level 3 in roundabouts and level 2 in dual carriageways.\n\n**What Leo does, step by step:**\n\n1. **Looks at the plan.** Lessons 9 and 15 cover these skills.\n2. **Asks his instructor** to add an extra lesson for multi-lane roundabouts. Why: the plan is only a suggestion.\n3. **Practises with his parent** on routes with roundabouts, within the rules for supervisors.\n4. **Takes a mock test at lesson 19.** It lasts about 35 minutes and covers every part of the real test.\n5. **Checks the 5-point list.** His instructor agrees he's ready.\n\n**Why this works:** Leo uses the plan as a guide, but follows his progress and his instructor's advice.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "What a mock driving test should include",
+       "url": "https://readytopass.campaign.gov.uk/mock-driving-tests/what-a-mock-driving-test-should-include/",
+       "source": "Ready to Pass? (DVSA campaign site)",
+       "section": "What a mock driving test should include",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 4,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Check you're ready to pass with our checklist",
+       "url": "https://readytopass.campaign.gov.uk/check-you-are-ready-to-pass",
+       "source": "Ready to Pass? (DVSA campaign site)",
+       "section": "5. Your driving instructor agrees you’re ready",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "National standard for driving cars and light vans",
+       "url": "https://www.gov.uk/guidance/national-standard-for-driving-cars-and-light-vans-category-b",
+       "source": "GOV.UK",
+       "section": "Contents",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Make your lesson plan",
+       "instructions": "1. Copy the 20-lesson plan.\n2. Mark the lessons you have already covered.\n3. Show it to your instructor and agree any changes.\n4. Add a column for your level (1 to 5) in each skill.\n5. Plan when to take two mock tests.",
+       "doneWhen": "You have a plan agreed with your instructor, with your levels and two mock test dates.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who wrote the 20-lesson plan in this lesson?",
+       "kind": "choice",
+       "options": [
+        "This course, as a suggestion",
+        "DVSA, as a legal minimum",
+        "DVLA",
+        "The Highway Code"
+       ],
+       "answer": "This course, as a suggestion",
+       "explain": "The plan is a course suggestion. DVSA sets no minimum number of lessons."
+      },
+      {
+       "question": "How long should a mock test last, according to Ready to Pass?",
+       "kind": "choice",
+       "options": [
+        "About 35 minutes",
+        "About 10 minutes",
+        "About 2 hours",
+        "Exactly 20 minutes"
+       ],
+       "answer": "About 35 minutes",
+       "explain": "Ready to Pass? says about 35 minutes."
+      },
+      {
+       "question": "Will your mock test use an actual driving test route?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only for the independent part",
+        "Only at weekends"
+       ],
+       "answer": "No",
+       "explain": "Ready to Pass? says you will not use an actual driving test route."
+      },
+      {
+       "question": "Which is one of Ready to Pass?'s 5 ready points?",
+       "kind": "choice",
+       "options": [
+        "You do not need prompts from your driving instructor",
+        "You have had 40 lessons",
+        "You own a car",
+        "You have passed Pass Plus"
+       ],
+       "answer": "You do not need prompts from your driving instructor",
+       "explain": "This is point 1 on the checklist."
+      },
+      {
+       "question": "What should you do if your instructor says you're not ready?",
+       "kind": "choice",
+       "options": [
+        "Listen to them",
+        "Book anyway",
+        "Change instructor at once",
+        "Ask DVSA to overrule them"
+       ],
+       "answer": "Listen to them",
+       "explain": "Ready to Pass? says: listen to them."
+      },
+      {
+       "question": "Which skill numbers cover manoeuvres?",
+       "kind": "choice",
+       "options": [
+        "17 to 20",
+        "1 to 4",
+        "21 to 23",
+        "24 to 26"
+       ],
+       "answer": "17 to 20",
+       "explain": "Manoeuvres are skills 17 to 20."
+      },
+      {
+       "question": "How long should the independent driving part of a mock test last?",
+       "kind": "choice",
+       "options": [
+        "20 minutes",
+        "5 minutes",
+        "60 minutes",
+        "There is none"
+       ],
+       "answer": "20 minutes",
+       "explain": "Ready to Pass? says independent driving for 20 minutes."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d2",
+       "question": "Describe how you would use the lesson plan, the progress checklist and mock tests to decide when you are ready to book.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-l3",
+     "title": "Booking, waiting times and cancelling",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can book a car driving test on GOV.UK and know what you need.",
+      "By the end you can explain when appointments are released, as of 2026-12-16.",
+      "By the end you can state the 2026 rules on changes and test centres.",
+      "By the end you can change or cancel a test without losing your fee."
+     ],
+     "details": "## Book it yourself\n\nGOV.UK's page [Book your driving test](https://www.gov.uk/book-driving-test) says: \"You must book your driving test yourself.\" \"Your driving instructor is not allowed to do this for you.\" And: \"It’s against the law to book a car driving test for someone else.\" All facts are as of 2026-12-16.\n\nYou'll need your:\n\n- \"UK driving licence number\"\n- \"credit or debit card\"\n- \"driving instructor’s personal reference number if you want to check they’re available\"\n\n\"You must usually have passed your theory test before you book\". You must also have lived in England, Wales or Scotland for at least 185 days in the last 12 months. Northern Ireland has a different booking service.\n\nThe page [Changes to driving test booking rules in 2026](https://www.gov.uk/guidance/changes-to-driving-test-booking-rules-in-2026) advises you to speak to your instructor first, to \"agree that you’re ready to take the test\". It also says to \"choose a date you realistically expect to be ready by\".\n\n## When appointments appear\n\n\"New driving test appointments are added 24 weeks in advance. These appointments are released at 6am every Monday.\"\n\nEarlier tests, \"sometimes called ‘cancellation appointments’\", appear \"whenever another learner changes or cancels their test. This can be at any time during the week. There is no waiting list or cancellation list.\"\n\nGOV.UK's page [Driving test appointments: release dates and finding earlier tests](https://www.gov.uk/guidance/driving-test-appointments-release-dates-and-finding-earlier-tests) (updated 15 December 2026) says: \"Appointments are currently available until 30 May 2027\". It adds: \"There is no best time to look for an earlier appointment.\" If you want a test sooner than 24 weeks away, \"there is no benefit in joining the queue at 6am on Monday\".\n\n\"DVSA cannot notify you when new or earlier appointments become available.\"\n\n## Waiting times (dated)\n\nThe release page says: \"Half of all learners who took a test in November 2026 waited no more than\" 10.0 weeks. \"This figure is updated monthly\". Check the page for the latest figure.\n\n## The 2026 booking rules\n\nGOV.UK's page [Changes to driving test booking rules in 2026](https://www.gov.uk/guidance/changes-to-driving-test-booking-rules-in-2026) lists the new rules for car tests:\n\n| Rule | New rule | Since |\n|---|---|---|\n| Number of changes allowed | Only 2 changes | 31 March 2026 |\n| Who can book your test | Only you | 12 May 2026 |\n| Who can manage your test | Only you | 12 May 2026 |\n| Unofficial services searching for tests | Not allowed | 12 May 2026 |\n| Where you can move your test | Only to the 3 nearest test centres | 9 June 2026 |\n\n\"If you change more than one thing at the same time (for example, the date and test centre together), this still counts as one change.\" Updating your contact details does not count. \"If DVSA changes your test (for example, due to bad weather), you will be reset to having 2 changes available again.\"\n\n## Avoid cancellation apps and scams\n\nGOV.UK says you are not allowed to use \"driving test cancellation finder websites or apps\". DVSA can cancel your booking or limit you to managing it by phone.\n\nReady to Pass?'s page [Unofficial driving test booking apps and scams](https://readytopass.campaign.gov.uk/unofficial-driving-test-booking-apps-and-scams/) warns that scammers target learners on social media. Once you move to WhatsApp or direct messages, \"they will ask for personal information\". Course suggestion: only book and change tests on GOV.UK, and never share your licence number with strangers.\n\n## Changing your test\n\nGOV.UK's page [Change your driving test appointment](https://www.gov.uk/change-driving-test) says you can change a car test 2 times. To change for free, give \"10 full working days’ notice for car driving tests\". \"Monday to Saturday count as working days but Sundays and public holidays do not.\" Ready to Pass? puts it this way: \"It’s free to change your appointment time, as long as you do it at least 10 full working days (Mondays to Saturdays) before your test.\"\n\nIf you move to an evening or weekend slot, you pay the difference.\n\n## Cancelling\n\nGOV.UK's page [Cancel your driving test](https://www.gov.uk/cancel-driving-test) says your test will be refunded automatically if you give \"10 full working days’ notice for car driving tests\". At short notice, you can apply for a refund for reasons such as \"an illness or injury that means you cannot take your test\", \"suffered a bereavement\", \"to take an exam at a school or college\" or \"had your driving licence stolen\". You must send proof.\n\n\"Even if you cannot get a refund, you can cancel up to the time your test starts. This can help other learners\".\n",
+     "keyTerms": [
+      {
+       "term": "Cancellation appointment",
+       "meaning": "An earlier test that appears when another learner changes or cancels."
+      },
+      {
+       "term": "Release day",
+       "meaning": "New appointments 24 weeks ahead are released at 6am every Monday."
+      },
+      {
+       "term": "Change",
+       "meaning": "Changing the date, time or test centre, or swapping. You get 2 for a car test."
+      },
+      {
+       "term": "Full working days",
+       "meaning": "Monday to Saturday. Sundays and public holidays do not count."
+      },
+      {
+       "term": "Cancellation finder",
+       "meaning": "An unofficial website or app that scans for tests. Not allowed."
+      },
+      {
+       "term": "Short notice refund",
+       "meaning": "A refund for unavoidable reasons such as illness or a school exam, with proof."
+      }
+     ],
+     "example": "**Situation (made up):** Priya's instructor agrees she will be ready in about 3 months.\n\n**What Priya does, step by step:**\n\n1. **Books the test herself on GOV.UK.** Why: only she can book it, by law.\n2. **Enters her instructor's reference number.** Why: to check they're available.\n3. **Picks a centre she intends to use** and a realistic date. Why: she has only 2 changes and 3 nearby centres to move to.\n4. **Ignores a social media offer** to find her an earlier test. Why: GOV.UK does not allow cancellation finders, and Ready to Pass? warns of scams.\n5. **Checks the change page herself** for earlier slots now and then.\n6. **Notes the free change deadline:** 10 full working days before, counting Monday to Saturday.\n\n**Why this works:** Priya follows the 2026 rules and protects her booking.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Book your driving test",
+       "url": "https://www.gov.uk/book-driving-test",
+       "source": "GOV.UK",
+       "section": "Book a test online",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 4,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Changes to driving test booking rules in 2026",
+       "url": "https://www.gov.uk/guidance/changes-to-driving-test-booking-rules-in-2026",
+       "source": "GOV.UK",
+       "section": "What the new rules are",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Driving test appointments: release dates and finding earlier tests",
+       "url": "https://www.gov.uk/guidance/driving-test-appointments-release-dates-and-finding-earlier-tests",
+       "source": "GOV.UK",
+       "section": "Waiting times",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Cancel your driving test",
+       "url": "https://www.gov.uk/cancel-driving-test",
+       "source": "GOV.UK",
+       "section": "How much notice you need to give",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 4
+      },
+      {
+       "type": "practice task",
+       "title": "Plan your booking",
+       "instructions": "1. Write what you need to book.\n2. Write the day and time new tests are released.\n3. Check today's waiting time on GOV.UK and write it with the date.\n4. Write your 2 change limit and the free change deadline rule.\n5. List three short notice refund reasons.",
+       "doneWhen": "Your plan has the booking needs, release time, dated waiting time, change rules and refund reasons.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who can book your car driving test?",
+       "kind": "choice",
+       "options": [
+        "Only you",
+        "You or your instructor",
+        "Anyone with your licence number",
+        "Your parent"
+       ],
+       "answer": "Only you",
+       "explain": "Since 12 May 2026, only you. Booking for someone else is against the law."
+      },
+      {
+       "question": "When are new appointments released?",
+       "kind": "choice",
+       "options": [
+        "6am every Monday, 24 weeks ahead",
+        "Midnight on Fridays",
+        "The first day of each month",
+        "Only when you call DVSA"
+       ],
+       "answer": "6am every Monday, 24 weeks ahead",
+       "explain": "GOV.UK says 6am every Monday, 24 weeks in advance."
+      },
+      {
+       "question": "How many times can you change a car driving test?",
+       "kind": "choice",
+       "options": [
+        "2",
+        "6",
+        "Unlimited",
+        "None"
+       ],
+       "answer": "2",
+       "explain": "Since 31 March 2026, only 2 changes for car tests."
+      },
+      {
+       "question": "Where can you move your test to?",
+       "kind": "choice",
+       "options": [
+        "Any of the 3 centres nearest to where it is booked, or the centre you first booked",
+        "Any centre in Great Britain",
+        "Only your home town",
+        "Any centre in Northern Ireland"
+       ],
+       "answer": "Any of the 3 centres nearest to where it is booked, or the centre you first booked",
+       "explain": "This is the rule since 9 June 2026."
+      },
+      {
+       "question": "How much notice gives a free change or automatic refund for a car test?",
+       "kind": "choice",
+       "options": [
+        "10 full working days",
+        "3 full working days",
+        "24 hours",
+        "6 months"
+       ],
+       "answer": "10 full working days",
+       "explain": "GOV.UK says 10 full working days for car driving tests."
+      },
+      {
+       "question": "Are cancellation finder apps allowed?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only paid ones",
+        "Only on weekends"
+       ],
+       "answer": "No",
+       "explain": "GOV.UK says you are not allowed to use them."
+      },
+      {
+       "question": "Is there a waiting list for car driving tests at most test centres?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, always",
+        "Yes, if you pay extra",
+        "Only in Wales"
+       ],
+       "answer": "No",
+       "explain": "GOV.UK says there is no waiting list or cancellation list at most centres."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d3",
+       "question": "Explain the 2026 booking rules and how to change a test without losing your fee.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-l4",
+     "title": "After you pass",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can describe what happens on the day you pass.",
+      "By the end you can explain how you get your full licence.",
+      "By the end you can state the new driver points rule.",
+      "By the end you can describe Pass Plus and P plates."
+     ],
+     "details": "## On the day you pass\n\nGOV.UK's page [Driving test: cars: Driving test faults and your result](https://www.gov.uk/driving-test/driving-test-faults-result) says the examiner will:\n\n- \"tell you what faults you made, if any\"\n- \"give you a pass certificate\"\n- \"ask you if you want your full licence to be sent to you automatically - give the examiner your provisional licence if you want to do this\"\n\nAll facts here are as of 2026-12-16.\n\n**Start driving straight away.** \"You can start driving straight away when you’ve passed your test. You do not need to wait for your full licence to arrive.\"\n\n**If you don't get it automatically.** \"Apply for your full driving licence within 2 years of passing your test if you do not want to get your licence automatically.\"\n\n**If it doesn't arrive.** \"Contact DVLA if your full licence has not arrived 3 weeks after you applied for it.\"\n\n**Insurance.** GOV.UK's page [Vehicle insurance: Overview](https://www.gov.uk/vehicle-insurance) says: \"You must have motor insurance to drive your vehicle on UK roads.\" Module 1 covers the legal minimum. Course suggestion: tell your insurer you've passed and check your cover before you drive alone.\n\n## P plates\n\nGOV.UK's page [Driving lessons and learning to drive: Using 'L' and 'P' plates](https://www.gov.uk/driving-lessons-learning-to-drive/using-l-and-p-plates) says: \"You can display green ‘probationary’ P plates to show that you’ve just passed your driving test. You do not have to display them. You can leave them on your vehicle for as long as you like.\"\n\nThe same page says: \"In Northern Ireland you must use ‘R’ plates (restricted driver plates) for one year after you pass your test.\" Use NI Direct if you live there.\n\n## The new driver rule\n\nGOV.UK's page [Penalty points (endorsements): New drivers](https://www.gov.uk/penalty-points-endorsements/new-drivers) says: \"Your licence will be cancelled (revoked) if you get 6 or more points within 2 years of passing your test.\"\n\nPoints on your provisional licence that have not expired carry over to your full licence. If your licence is cancelled, you'll have to apply and pay for a new provisional licence and \"pass both theory and practical parts of the driving or riding test again\".\n\nModule 1 covers points for learner offences, such as driving without the right supervision.\n\n## Keep learning\n\n**Pass Plus.** GOV.UK's page [Pass Plus: Overview](https://www.gov.uk/pass-plus) says: \"Pass Plus is a practical training course that takes at least 6 hours and is for drivers to improve their skills and drive more safely.\" It \"can be taken at any time although it should be most useful to new drivers in the year after passing their test.\" \"You’ll need a Pass Plus registered approved driving instructor (ADI) to teach you.\" \"It may help you get a car insurance discount if you successfully complete the course.\" Pass Plus is optional. Prices were not checked for this course.\n\n**Motorways.** Course suggestion: if you did not drive on a motorway with your instructor as a learner, think about a lesson after you pass. Ready to Pass? skill 23 covers motorways ([Road types (skills 21 to 23)](https://readytopass.campaign.gov.uk/driving-skills/road-types/)).\n\n**Your result.** DVSA's guide [Understanding your driving test result - Car driving test](https://www.gov.uk/guidance/understanding-your-driving-test-result/car-driving-test) says: \"Talk to your driving instructor about your result. This will help them focus any more lessons you need or Pass Plus training on the right skills.\"\n\n**Keep reflecting.** Ready to Pass? level 5 is \"Reflection\". Course suggestion: keep asking yourself the Ready to Pass? questions, such as \"What would I do differently next time?\"\n\n## If you did not pass\n\nModule 4 covers this. In short:\n\n- \"You have to book another test and pay again.\"\n- \"You have to choose a date at least 10 working days away.\"\n- DVSA's result guide says: \"You should only book it when they agree you’re ready.\"\n\n## Course wrap-up\n\nYou've covered the whole journey: your provisional licence and eyesight (module 1), both parts of the theory test (modules 2 and 3), the practical test (module 4), and a lesson plan, booking and life after passing (this module).\n\nCourse suggestion: keep your copy of The Highway Code, now online on GOV.UK as [The Highway Code](https://www.gov.uk/guidance/the-highway-code). Rules change, such as the 2022 hierarchy of road users. Check GOV.UK from time to time.\n",
+     "keyTerms": [
+      {
+       "term": "Pass certificate",
+       "meaning": "The certificate the examiner gives you when you pass."
+      },
+      {
+       "term": "Full licence",
+       "meaning": "Your licence after passing. It can be sent automatically."
+      },
+      {
+       "term": "P plates",
+       "meaning": "Optional green ‘probationary’ plates for new drivers."
+      },
+      {
+       "term": "Revoked",
+       "meaning": "Cancelled. A new driver's licence is revoked at 6 or more points within 2 years."
+      },
+      {
+       "term": "Pass Plus",
+       "meaning": "An optional course of at least 6 hours for new drivers."
+      },
+      {
+       "term": "Penalty points",
+       "meaning": "Points added to your driving record for some offences."
+      }
+     ],
+     "example": "**Situation (made up):** Dan passes his test on a Tuesday.\n\n**What Dan does, step by step:**\n\n1. **Gives the examiner his provisional licence.** Why: his full licence is then sent automatically.\n2. **Calls his insurer** before driving alone. Why: he must be insured for the car he drives.\n3. **Puts green P plates on his car.** Why: they are optional, but he wants others to know he's new.\n4. **Notes the date he passed.** Why: 6 or more points within 2 years means his licence is revoked.\n5. **Diaries a check after 3 weeks.** Why: GOV.UK says to contact DVLA if the licence has not arrived.\n6. **Looks into Pass Plus** with an instructor.\n\n**Why this works:** Dan drives legally from day one and knows the risks of the first 2 years.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Driving test: cars: Driving test faults and your result",
+       "url": "https://www.gov.uk/driving-test/driving-test-faults-result",
+       "source": "GOV.UK",
+       "section": "If you pass your test",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 4,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Penalty points (endorsements): New drivers",
+       "url": "https://www.gov.uk/penalty-points-endorsements/new-drivers",
+       "source": "GOV.UK",
+       "section": "Points on your provisional licence",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 4,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Pass Plus: Overview",
+       "url": "https://www.gov.uk/pass-plus",
+       "source": "GOV.UK",
+       "section": "Overview",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 4
+      },
+      {
+       "type": "practice task",
+       "title": "Make your first-2-years plan",
+       "instructions": "1. Write what you'll do on the day you pass.\n2. Write the date 2 years after your planned test date.\n3. Write the new driver points rule.\n4. Decide if you'll use P plates.\n5. List two skills to keep improving after you pass.",
+       "doneWhen": "Your plan covers pass day, the 2-year date, the points rule, P plates and two skills.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "When can you start driving on your own after you pass?",
+       "kind": "choice",
+       "options": [
+        "Straight away",
+        "When your licence arrives",
+        "After 3 weeks",
+        "After Pass Plus"
+       ],
+       "answer": "Straight away",
+       "explain": "GOV.UK says you can start straight away."
+      },
+      {
+       "question": "How do you get your full licence sent automatically?",
+       "kind": "choice",
+       "options": [
+        "Give the examiner your provisional licence",
+        "Email DVSA",
+        "Buy P plates",
+        "Wait 2 years"
+       ],
+       "answer": "Give the examiner your provisional licence",
+       "explain": "GOV.UK says to give the examiner your provisional licence."
+      },
+      {
+       "question": "When should you contact DVLA if your full licence has not arrived?",
+       "kind": "choice",
+       "options": [
+        "3 weeks after you applied",
+        "The next day",
+        "After 6 months",
+        "Never"
+       ],
+       "answer": "3 weeks after you applied",
+       "explain": "GOV.UK says 3 weeks."
+      },
+      {
+       "question": "Do you have to display P plates?",
+       "kind": "choice",
+       "options": [
+        "No, they are optional",
+        "Yes, for 1 year",
+        "Yes, for 2 years",
+        "Only on motorways"
+       ],
+       "answer": "No, they are optional",
+       "explain": "GOV.UK says you do not have to display them."
+      },
+      {
+       "question": "How many points within 2 years of passing will get a new driver's licence revoked?",
+       "kind": "choice",
+       "options": [
+        "6 or more",
+        "12 or more",
+        "3 or more",
+        "9 or more"
+       ],
+       "answer": "6 or more",
+       "explain": "GOV.UK says 6 or more within 2 years."
+      },
+      {
+       "question": "How long does Pass Plus take?",
+       "kind": "choice",
+       "options": [
+        "At least 6 hours",
+        "At least 40 hours",
+        "1 hour",
+        "2 years"
+       ],
+       "answer": "At least 6 hours",
+       "explain": "GOV.UK says at least 6 hours."
+      },
+      {
+       "question": "Is Pass Plus required?",
+       "kind": "choice",
+       "options": [
+        "No, it is optional",
+        "Yes, for everyone",
+        "Yes, in Wales",
+        "Yes, to get insurance"
+       ],
+       "answer": "No, it is optional",
+       "explain": "It is an optional training course. It may help with an insurance discount."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d4",
+       "question": "Explain what a new driver must know about their first 2 years after passing.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-test",
+     "title": "Module 5 test",
+     "minutes": 25,
+     "details": "This test covers the 27 skills and 5 levels, the suggested lesson plan, mock tests, booking and changing your test, and what happens after you pass. Facts are as of 2026-12-16. You need 70% to pass. You can retake it after 2 days.\n\nContains public sector information licensed under the Open Government Licence v3.0. GOV.UK pages and The Highway Code are Crown copyright. This course is not made or approved by DVSA or DVLA.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: your road to a full licence",
+       "instructions": "1. Rate yourself on all 27 skills using the 5 levels.\n2. Adapt the 20-lesson plan with your instructor and mark two mock tests.\n3. Write the booking rules: who books, release time, 2 changes, 3 nearest centres, 10 full working days.\n4. Check and write the current waiting time with today's date.\n5. Write your plan for the first 2 years after passing.",
+       "doneWhen": "Your plan has skill ratings, an agreed lesson plan, booking rules, a dated waiting time and a first-2-years plan.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which group contains skill 27?",
+       "kind": "choice",
+       "options": [
+        "Following routes",
+        "Basics",
+        "Road types",
+        "Manoeuvres"
+       ],
+       "answer": "Following routes",
+       "explain": "Skill 27 is independent driving and using a sat nav.",
+       "topic": "The 27 skills and tracking progress"
+      },
+      {
+       "question": "What is level 3 called?",
+       "kind": "choice",
+       "options": [
+        "Prompted",
+        "Helped",
+        "Introduced",
+        "Reflection"
+       ],
+       "answer": "Prompted",
+       "explain": "Level 3 is Prompted.",
+       "topic": "The 27 skills and tracking progress"
+      },
+      {
+       "question": "Which official form does Ready to Pass? suggest for tracking progress?",
+       "kind": "choice",
+       "options": [
+        "The driver's record",
+        "The D1 form",
+        "The MOT certificate",
+        "The pass certificate"
+       ],
+       "answer": "The driver's record",
+       "explain": "Ready to Pass? says use the official driver's record.",
+       "topic": "The 27 skills and tracking progress"
+      },
+      {
+       "question": "Can learners drive on a motorway with a family member supervising?",
+       "kind": "choice",
+       "options": [
+        "No, only with an ADI in a dual-control car",
+        "Yes, always",
+        "Yes, at night only",
+        "Yes, if they have L plates"
+       ],
+       "answer": "No, only with an ADI in a dual-control car",
+       "explain": "GOV.UK lists the conditions.",
+       "topic": "The 27 skills and tracking progress"
+      },
+      {
+       "question": "What does Ready to Pass? say about learners who combine lessons with private practice?",
+       "kind": "choice",
+       "options": [
+        "They tend to do better in their test",
+        "They always fail",
+        "They must take more lessons",
+        "Nothing"
+       ],
+       "answer": "They tend to do better in their test",
+       "explain": "Ready to Pass? says research shows they tend to do better.",
+       "topic": "The 27 skills and tracking progress"
+      },
+      {
+       "question": "How many units are in DVSA's car syllabus?",
+       "kind": "choice",
+       "options": [
+        "4",
+        "5",
+        "27",
+        "8"
+       ],
+       "answer": "4",
+       "explain": "The syllabus has 4 units.",
+       "topic": "The 27 skills and tracking progress"
+      },
+      {
+       "question": "In the course plan, which lesson includes the first mock test?",
+       "kind": "choice",
+       "options": [
+        "Lesson 19",
+        "Lesson 1",
+        "Lesson 10",
+        "Lesson 5"
+       ],
+       "answer": "Lesson 19",
+       "explain": "Lesson 19 is the first mock test.",
+       "topic": "A 20-lesson plan and progress checklist"
+      },
+      {
+       "question": "Which of these should a mock test include, per Ready to Pass?",
+       "kind": "choice",
+       "options": [
+        "An emergency stop",
+        "A motorway drive",
+        "A theory test",
+        "A written exam"
+       ],
+       "answer": "An emergency stop",
+       "explain": "Ready to Pass? lists an emergency stop.",
+       "topic": "A 20-lesson plan and progress checklist"
+      },
+      {
+       "question": "Which ready point is about nerves?",
+       "kind": "choice",
+       "options": [
+        "You have practised ways of managing your nerves",
+        "You never feel nervous",
+        "Your parent drives you to the test",
+        "You take medicine"
+       ],
+       "answer": "You have practised ways of managing your nerves",
+       "explain": "This is point 4.",
+       "topic": "A 20-lesson plan and progress checklist"
+      },
+      {
+       "question": "Which of these is a Ready to Pass? ready point?",
+       "kind": "choice",
+       "options": [
+        "You can pass mock driving tests",
+        "You have had 20 lessons",
+        "You have practised for 40 hours",
+        "You own the test car"
+       ],
+       "answer": "You can pass mock driving tests",
+       "explain": "Point 3 is passing mock tests.",
+       "topic": "A 20-lesson plan and progress checklist"
+      },
+      {
+       "question": "Is the 20-lesson plan a legal minimum?",
+       "kind": "choice",
+       "options": [
+        "No, it is a course suggestion",
+        "Yes",
+        "Only in Scotland",
+        "Only for automatic cars"
+       ],
+       "answer": "No, it is a course suggestion",
+       "explain": "DVSA sets no minimum number of lessons.",
+       "topic": "A 20-lesson plan and progress checklist"
+      },
+      {
+       "question": "What was the half-of-learners waiting time for tests taken in November 2026?",
+       "kind": "choice",
+       "options": [
+        "No more than 10.0 weeks",
+        "No more than 2 weeks",
+        "No more than 24 weeks",
+        "No more than 1 year"
+       ],
+       "answer": "No more than 10.0 weeks",
+       "explain": "The release page gives 10.0 weeks.",
+       "topic": "Booking, waiting times and cancelling"
+      },
+      {
+       "question": "When can earlier (cancellation) appointments appear?",
+       "kind": "choice",
+       "options": [
+        "At any time during the week",
+        "Only at 6am Monday",
+        "Only on the 1st of the month",
+        "Never"
+       ],
+       "answer": "At any time during the week",
+       "explain": "GOV.UK says at any time.",
+       "topic": "Booking, waiting times and cancelling"
+      },
+      {
+       "question": "Does changing the date and test centre together count as one change?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No, it counts as two",
+        "No, it is free",
+        "Only on weekdays"
+       ],
+       "answer": "Yes",
+       "explain": "GOV.UK says it still counts as one change.",
+       "topic": "Booking, waiting times and cancelling"
+      },
+      {
+       "question": "What happens to your changes if DVSA moves your test due to bad weather?",
+       "kind": "choice",
+       "options": [
+        "You are reset to 2 changes",
+        "You lose all changes",
+        "You lose one change",
+        "You pay a fee"
+       ],
+       "answer": "You are reset to 2 changes",
+       "explain": "GOV.UK says you are reset to 2 changes.",
+       "topic": "Booking, waiting times and cancelling"
+      },
+      {
+       "question": "Which is a short notice refund reason?",
+       "kind": "choice",
+       "options": [
+        "An exam at a school or college",
+        "You changed your mind",
+        "You want a weekend slot",
+        "Your instructor is on holiday"
+       ],
+       "answer": "An exam at a school or college",
+       "explain": "GOV.UK lists it with illness, bereavement and a stolen licence.",
+       "topic": "Booking, waiting times and cancelling"
+      },
+      {
+       "question": "Can you cancel even if you won't get a refund?",
+       "kind": "choice",
+       "options": [
+        "Yes, up to the time your test starts",
+        "No",
+        "Only 10 days before",
+        "Only by phone"
+       ],
+       "answer": "Yes, up to the time your test starts",
+       "explain": "GOV.UK says this can help other learners.",
+       "topic": "Booking, waiting times and cancelling"
+      },
+      {
+       "question": "What does Ready to Pass? warn that social media scammers ask for?",
+       "kind": "choice",
+       "options": [
+        "Personal information",
+        "Nothing",
+        "Only your name",
+        "Your car's MOT"
+       ],
+       "answer": "Personal information",
+       "explain": "The scam page says they ask for personal information.",
+       "topic": "Booking, waiting times and cancelling"
+      },
+      {
+       "question": "How long do you have to apply for your full licence if it is not sent automatically?",
+       "kind": "choice",
+       "options": [
+        "Within 2 years of passing",
+        "Within 3 weeks",
+        "Within 6 months",
+        "Within 10 years"
+       ],
+       "answer": "Within 2 years of passing",
+       "explain": "GOV.UK says within 2 years.",
+       "topic": "After you pass"
+      },
+      {
+       "question": "What colour are P plates?",
+       "kind": "choice",
+       "options": [
+        "Green",
+        "Red",
+        "Blue",
+        "Yellow"
+       ],
+       "answer": "Green",
+       "explain": "GOV.UK says green ‘probationary’ P plates.",
+       "topic": "After you pass"
+      },
+      {
+       "question": "Do unexpired provisional licence points carry over when you pass?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No",
+        "Only in Wales",
+        "Only for motorway offences"
+       ],
+       "answer": "Yes",
+       "explain": "GOV.UK says they carry over to your full licence.",
+       "topic": "After you pass"
+      },
+      {
+       "question": "If a new driver's licence is revoked, what must they do?",
+       "kind": "choice",
+       "options": [
+        "Get a new provisional licence and pass both tests again",
+        "Pay a fine only",
+        "Take Pass Plus",
+        "Wait 3 weeks"
+       ],
+       "answer": "Get a new provisional licence and pass both tests again",
+       "explain": "GOV.UK says to pass both theory and practical tests again.",
+       "topic": "After you pass"
+      },
+      {
+       "question": "Who must teach Pass Plus?",
+       "kind": "choice",
+       "options": [
+        "A Pass Plus registered ADI",
+        "Any friend over 21",
+        "A DVSA examiner",
+        "Anyone with P plates"
+       ],
+       "answer": "A Pass Plus registered ADI",
+       "explain": "GOV.UK says a Pass Plus registered ADI.",
+       "topic": "After you pass"
+      },
+      {
+       "question": "What may Pass Plus help with?",
+       "kind": "choice",
+       "options": [
+        "A car insurance discount",
+        "Skipping the theory test",
+        "Removing points",
+        "A free MOT"
+       ],
+       "answer": "A car insurance discount",
+       "explain": "GOV.UK says it may help you get a car insurance discount.",
+       "topic": "After you pass"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

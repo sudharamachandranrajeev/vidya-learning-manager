@@ -1,0 +1,1103 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "The UK driving test",
+  "goal": "Get your provisional licence, pass the theory test (multiple choice and hazard perception) and the practical test, with a lesson-by-lesson plan.",
+  "overview": {
+   "job": "Learner drivers in England, Scotland and Wales (Northern Ireland differs, and the course says where)",
+   "personSpec": [
+    "Has a provisional licence and meets the eyesight and supervision rules",
+    "Knows the Highway Code, including the hierarchy of road users, signs, speed limits and stopping distances",
+    "Passes hazard perception by spotting developing hazards early",
+    "Meets the practical test standard: show me, tell me, manoeuvres, independent driving, and few faults"
+   ],
+   "entryLevel": "Age 15 years 9 months to apply for a provisional licence; 17 to drive a car on the road.",
+   "hours": 19,
+   "schedule": "Study the theory at 8 to 10 hours a week, alongside driving lessons. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 3 hours\n- Module 4: about 4 hours\n- Module 5: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards. Driving lessons follow module 5's plan at your instructor's pace.",
+   "afterJob": "After you pass, read module 5's last lesson: the new-driver rules, and consider more training for motorways and night driving.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Theory test, part 1: multiple choice",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module prepares you for the multiple-choice part of the theory test.\n\nYou will learn how to:\n\n- **book and sit the theory test**: cost, pass marks, rules on the day and results;\n- **prepare for the multiple-choice questions** with the three official books and free practice tests;\n- **apply the hierarchy of road users** added to The Highway Code in 2022;\n- **know signs, road markings, speed limits and stopping distances**.\n\nAll facts come from GOV.UK, DVSA and The Highway Code, as of 2026-12-16. Paid DVSA materials are listed with dated prices but are never required. All people in the examples are made up.\n\nThe Highway Code is Crown copyright, quoted in short parts under the Open Government Licence v3.0. Contains public sector information licensed under the Open Government Licence v3.0. This course is not made or approved by DVSA or the Department for Transport.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "The theory test: format, cost and booking",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can name the two parts of the theory test and the pass mark for each.",
+      "By the end you can state the cost and how to book, as of 2026-12-16.",
+      "By the end you can list what to take and the rules on the day.",
+      "By the end you can explain how long a pass lasts and what happens if you fail."
+     ],
+     "details": "## Two parts, one test\n\nGOV.UK's page [Theory test: cars: Booking your test](https://www.gov.uk/theory-test) says: \"There are 2 parts to the test:\"\n\n- \"multiple-choice questions\"\n- \"hazard perception - a video test about spotting hazards on the road\"\n\n\"You book and take them as a single test. You must pass both parts to pass the test.\" This module covers the multiple-choice part. Module 3 covers hazard perception. All facts are as of 2026-12-16.\n\n## When you can take it\n\n\"You can take the theory test from your 17th birthday onwards.\" There is an exception: from your 16th birthday \"if you get, or have applied for, the higher weekly rate of the mobility part of Personal Independence Payment (PIP)\".\n\nYou need a provisional licence first. The page says: \"You must have a provisional driving licence to book your theory test.\"\n\n## The pass mark at a glance (as of 2026-12-16)\n\nGOV.UK's page [Theory test: cars: Pass mark and test result](https://www.gov.uk/theory-test/pass-mark-and-result) gives this table:\n\n| Part | Pass mark | Points available |\n|---|---|---|\n| Multiple-choice questions | 43 | 50 |\n| Hazard perception | 44 | 75 |\n\n## Cost and how to book\n\nGOV.UK's page [Book your theory test](https://www.gov.uk/book-theory-test) says: \"Car and motorcycle tests cost £23.\" The [Driving test costs](https://www.gov.uk/driving-test-cost) page confirms the car theory test is £23 on weekdays and also £23 on evenings, weekends and bank holidays.\n\nTo book online you need your:\n\n- \"UK driving licence number\"\n- \"email address\"\n- \"credit or debit card\"\n\nYou must also have \"lived in England, Wales or Scotland for at least 185 days in the last 12 months\" before the test. GOV.UK says Northern Ireland has \"a different service to book your theory test\".\n\nWhen you book, say if you have a reading difficulty, disability or health condition. The page [Theory test: cars: If you have a reading difficulty, disability or health condition](https://www.gov.uk/theory-test/reading-difficulty-disability-or-health-condition) lists support such as hearing the test through headphones, extra time for the multiple-choice part, and a British Sign Language (BSL) video. The revision page says you \"can only take the test in English, Welsh or British Sign Language\".\n\n## On the day\n\nThe page [Theory test: cars: What to take to your test](https://www.gov.uk/theory-test/what-to-take) says: \"You must take your UK photocard driving licence to your test.\" It warns: \"Your test will be cancelled and you will not get your money back if you do not take the right things with you.\"\n\nThe page [Theory test: cars: When you arrive at the test centre](https://www.gov.uk/theory-test/when-you-arrive-at-the-test-centre) says:\n\n- \"You must arrive 15 minutes before your theory test starts.\"\n- \"If you're late for your test, it will be cancelled and you'll lose your money.\"\n- You must turn off all electronic devices, including \"mobile phones\", \"smart watches\" and \"fitness tracking devices\".\n- Personal items go in a locker, or in a clear plastic box if there are no lockers.\n- You must pass identity and security checks. \"It's illegal to cheat at the theory test. You can be sent to prison and banned from driving.\"\n\n## Your result\n\n\"You'll get the result at the test centre after taking the theory test.\"\n\nIf you pass, you get a letter with a pass certificate number. \"Your pass certificate number lasts for 2 years. You must pass your driving test in that time, otherwise you'll have to pass the theory test again.\"\n\nIf you fail, the letter tells you which parts you did not score enough points on. \"You must book and take the full test again, even if you passed one part this time.\" You must wait at least 3 working days before you take it again.\n\n## Changing or cancelling\n\nGOV.UK's page [Change your theory test appointment](https://www.gov.uk/change-theory-test) says: \"You must give at least 3 full working days' notice to change your test or you'll have to pay again.\" It adds: \"Monday to Saturday count as working days but Sundays and public holidays do not.\"\n\nYou can get a refund for short-notice changes in some cases, such as illness, bereavement, a school or college exam, or a stolen licence. You must email DVSA with proof.\n\nCourse suggestion: book your theory test when you are scoring well on practice tests, and plan to take your driving test within the 2 years.\n",
+     "keyTerms": [
+      {
+       "term": "Theory test",
+       "meaning": "A test with two parts: multiple-choice questions and hazard perception."
+      },
+      {
+       "term": "Pass certificate number",
+       "meaning": "The number you get when you pass. It lasts 2 years."
+      },
+      {
+       "term": "Full working days",
+       "meaning": "Monday to Saturday. Sundays and public holidays do not count."
+      },
+      {
+       "term": "Photocard driving licence",
+       "meaning": "The card licence you must take to your test."
+      },
+      {
+       "term": "BSL",
+       "meaning": "British Sign Language. You can take the theory test in BSL."
+      },
+      {
+       "term": "PIP",
+       "meaning": "Personal Independence Payment. The higher weekly mobility rate lets you take the test from 16."
+      }
+     ],
+     "example": "**Situation (made up):** Ella, 17, has her provisional licence and is ready to book her theory test.\n\n**What Ella does, step by step:**\n\n1. **Checks she meets the rules.** She has a provisional licence and has lived in England for years.\n2. **Books on GOV.UK.** She uses her licence number, email and debit card. It costs £23 (as of 2026-12-16).\n3. **Writes the change deadline in her diary.** Why: she must give at least 3 full working days' notice to change it without paying again.\n4. **Plans to arrive 30 minutes early.** Why: she must arrive 15 minutes before the test, and late arrivals lose their money.\n5. **Packs her photocard licence the night before.** Why: without it, the test is cancelled with no refund.\n6. **Passes and notes the date.** Why: her pass certificate number lasts 2 years.\n\n**Why this works:** Ella follows each GOV.UK rule, so nothing stops her from taking the test.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Theory test: cars: Booking your test",
+       "url": "https://www.gov.uk/theory-test",
+       "source": "GOV.UK",
+       "section": "When you can take the theory test",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Theory test: cars: Pass mark and test result",
+       "url": "https://www.gov.uk/theory-test/pass-mark-and-result",
+       "source": "GOV.UK",
+       "section": "If you pass",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 4,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Theory test: cars: When you arrive at the test centre",
+       "url": "https://www.gov.uk/theory-test/when-you-arrive-at-the-test-centre",
+       "source": "GOV.UK",
+       "section": "Identity and security checks",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Make a theory test day checklist",
+       "instructions": "1. Write the cost and date you checked it.\n2. List what you must take.\n3. Write the time you must arrive by.\n4. List the devices you must turn off.\n5. Write the last day you can change the test without paying again (3 full working days before).",
+       "doneWhen": "Your checklist has the dated cost, what to take, arrival time, devices and the change deadline.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What are the two parts of the car theory test?",
+       "kind": "choice",
+       "options": [
+        "Multiple-choice questions and hazard perception",
+        "Eyesight check and reversing",
+        "Show me and tell me questions",
+        "An essay and an interview"
+       ],
+       "answer": "Multiple-choice questions and hazard perception",
+       "explain": "GOV.UK lists these two parts."
+      },
+      {
+       "question": "How much does the car theory test cost, as of 2026-12-16?",
+       "kind": "choice",
+       "options": [
+        "£23",
+        "£34",
+        "£62",
+        "£75"
+       ],
+       "answer": "£23",
+       "explain": "Car and motorcycle theory tests cost £23."
+      },
+      {
+       "question": "What is the pass mark for the multiple-choice part?",
+       "kind": "choice",
+       "options": [
+        "43 out of 50",
+        "44 out of 75",
+        "35 out of 50",
+        "50 out of 50"
+       ],
+       "answer": "43 out of 50",
+       "explain": "The GOV.UK table gives 43 out of 50."
+      },
+      {
+       "question": "How long does a theory test pass certificate number last?",
+       "kind": "choice",
+       "options": [
+        "2 years",
+        "6 months",
+        "5 years",
+        "For life"
+       ],
+       "answer": "2 years",
+       "explain": "You must pass your driving test in that time."
+      },
+      {
+       "question": "How early must you arrive?",
+       "kind": "choice",
+       "options": [
+        "15 minutes before the test starts",
+        "1 hour before",
+        "Exactly on time",
+        "5 minutes before"
+       ],
+       "answer": "15 minutes before the test starts",
+       "explain": "GOV.UK says 15 minutes before."
+      },
+      {
+       "question": "If you pass hazard perception but fail multiple choice, what must you do?",
+       "kind": "choice",
+       "options": [
+        "Book and take the full test again",
+        "Retake only the multiple-choice part",
+        "Appeal to DVLA",
+        "Nothing, you pass overall"
+       ],
+       "answer": "Book and take the full test again",
+       "explain": "You must pass both parts, and retake the full test."
+      },
+      {
+       "question": "How much notice must you give to change your theory test without paying again?",
+       "kind": "choice",
+       "options": [
+        "At least 3 full working days",
+        "24 hours",
+        "10 full working days",
+        "No notice is needed"
+       ],
+       "answer": "At least 3 full working days",
+       "explain": "The change page says 3 full working days."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Explain to a friend how the theory test works, what it costs and what to take on the day.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Multiple-choice questions and what to study",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can describe the multiple-choice part: questions, time and pass mark.",
+      "By the end you can name the three books the questions are based on.",
+      "By the end you can find the free official practice test.",
+      "By the end you can explain the difference between MUST and should in The Highway Code."
+     ],
+     "details": "## How the multiple-choice part works\n\nGOV.UK's page [Theory test: cars: Multiple-choice questions](https://www.gov.uk/theory-test/multiple-choice-questions) says: \"You have 57 minutes to answer 50 multiple-choice questions.\" All facts are as of 2026-12-16.\n\nBefore the test starts, you get instructions and \"the chance to do a practice question to get used to the screens\".\n\n- **Questions:** \"A question and several possible answers appear on a screen. You have to select the right answer.\"\n- **Video questions:** \"Three of the questions are about a short video.\" The video is silent, and you can watch it as many times as you like.\n- **Flagging:** you can 'flag' questions to come back to later.\n- **Changing answers:** \"You can go back to any question to review and change your answer at any point.\"\n- **Finishing:** you can finish when you've answered all the questions. You do not have to use the full 57 minutes.\n- **Break:** \"You can have a break of up to 3 minutes before the hazard perception test starts.\"\n\nThe pass mark is 43 out of 50.\n\n## What the questions are based on\n\nGOV.UK's page [Theory test: cars: Theory test revision and practice](https://www.gov.uk/theory-test/revision-and-practice) says: \"The multiple-choice questions in the theory test are based on 3 books:\"\n\n1. The Highway Code\n2. Know your traffic signs\n3. Driving - the essential skills\n\nThe Highway Code is on GOV.UK as [The Highway Code](https://www.gov.uk/guidance/the-highway-code). Know your traffic signs is published on GOV.UK as [Know your traffic signs](https://www.gov.uk/government/publications/know-your-traffic-signs). Driving - the essential skills is a DVSA book you buy.\n\n**Official topic list:** GOV.UK does not publish a list of topic names on these pages. The practice test page says the practice questions \"are based on the same topics as the test\". This course does not invent a topic list. Use the three books above as your guide.\n\n## Free practice\n\nGOV.UK's page [Take a practice theory test](https://www.gov.uk/take-practice-theory-test) says you can \"take free mock tests for cars\". It adds: \"The practice questions are not used in the real test, but they're based on the same topics as the test.\"\n\n## Paid official materials (optional)\n\nYou do not need to buy anything for this course. GOV.UK says you can buy the three books \"from most high street and online book shops\". It also lists other study aids, such as the Official DVSA Theory Test kit (online and as apps), \"the Official DVSA Theory Test for Car drivers book\" and traffic sign flashcards.\n\nOfficial DVSA titles are sold on Safe Driving for Life, which describes itself as a collaboration between DVSA and its official publisher, The Stationery Office (TSO) ([Shop Car](https://www.safedrivingforlife.info/shop/car/)).\n\nPrices on Safe Driving for Life on 2026-12-16 (paid, optional):\n\n| Item (as listed) | Price |\n|---|---|\n| The Official DVSA Theory Test for Car Drivers (book) | £19.99 |\n| The Official DVSA Guide to Driving - the essential skills (book) | £19.99 |\n| The Official Highway Code (book) | £4.99 |\n| Know Your Traffic Signs (book) | £5.99 |\n| The Official DVSA Theory Test and Hazard Perception Kit (online) | from £15.00 |\n\n## How The Highway Code is worded\n\nThe Highway Code's introduction ([The Highway Code - Introduction](https://www.gov.uk/guidance/the-highway-code/introduction)) explains its words. Rules with \"MUST/MUST NOT\" are legal requirements: \"if you disobey these rules you are committing a criminal offence\". Other rules use advisory wording such as 'should/should not' or 'do/do not'. Breaking these will not, in itself, lead to prosecution, but the Code \"may be used in evidence in any court proceedings\".\n\nThis matters in the exam. Read each question for words like 'must' and 'should'.\n\n## A study method (course suggestion)\n\nThis is the course's own suggestion, not a DVSA method.\n\n1. **Read one Highway Code section a day.** Note any MUST rules.\n2. **Do a free practice test** after each few sections.\n3. **List the questions you got wrong**, and find the rule in the Code.\n4. **Use flags in the real test** for questions you are unsure of, then come back.\n5. **Book the real test** only when you score above the pass mark on practice tests several times.\n\nThe Highway Code is Crown copyright. This course quotes short parts of it under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Contains public sector information licensed under the Open Government Licence v3.0.\n",
+     "keyTerms": [
+      {
+       "term": "Multiple-choice questions",
+       "meaning": "50 questions in 57 minutes. The pass mark is 43."
+      },
+      {
+       "term": "Flag",
+       "meaning": "Mark a question to come back to later in the test."
+      },
+      {
+       "term": "Video question",
+       "meaning": "One of three questions about a short, silent video."
+      },
+      {
+       "term": "The Highway Code",
+       "meaning": "The rules for all road users in England, Scotland and Wales."
+      },
+      {
+       "term": "Know your traffic signs",
+       "meaning": "A Department for Transport guide to road signs in Great Britain."
+      },
+      {
+       "term": "MUST / MUST NOT",
+       "meaning": "Highway Code wording for legal requirements."
+      },
+      {
+       "term": "Should / should not",
+       "meaning": "Highway Code wording for advice. It can still be used as evidence in court."
+      }
+     ],
+     "example": "**Situation (made up):** Tom has six weeks until his theory test.\n\n**What Tom does, step by step:**\n\n1. **Lists the three books** the questions are based on. Why: GOV.UK says the questions come from them.\n2. **Reads The Highway Code on GOV.UK**, a section a day. Why: it is on GOV.UK.\n3. **Takes the free GOV.UK mock test every weekend.** Why: the questions are based on the same topics.\n4. **Writes down every wrong answer** and finds the rule. He notes whether it says MUST or should.\n5. **Practises using flags** on the mock test. Why: in the real test he can flag and return.\n\n**Why this works:** Tom uses official material on GOV.UK, including the free mock tests, and checks his progress against the 43 out of 50 pass mark.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Theory test: cars: Multiple-choice questions",
+       "url": "https://www.gov.uk/theory-test/multiple-choice-questions",
+       "source": "GOV.UK",
+       "section": "How the test works",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Theory test: cars: Theory test revision and practice",
+       "url": "https://www.gov.uk/theory-test/revision-and-practice",
+       "source": "GOV.UK",
+       "section": "Multiple-choice questions",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Take a practice theory test",
+       "url": "https://www.gov.uk/take-practice-theory-test",
+       "source": "GOV.UK",
+       "section": "Multiple-choice questions",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Take a free mock test",
+       "instructions": "1. Open GOV.UK 'Take a practice theory test'.\n2. Take a free mock test for cars.\n3. Write your score out of 50 and today's date.\n4. List three questions you got wrong and find the rule in The Highway Code.\n5. Note if each rule uses MUST or should.",
+       "doneWhen": "You have a dated score and three rules found in The Highway Code, each marked MUST or should.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How long do you have for the multiple-choice part?",
+       "kind": "choice",
+       "options": [
+        "57 minutes",
+        "60 minutes",
+        "45 minutes",
+        "30 minutes"
+       ],
+       "answer": "57 minutes",
+       "explain": "GOV.UK says 57 minutes for 50 questions."
+      },
+      {
+       "question": "How many multiple-choice questions are there?",
+       "kind": "choice",
+       "options": [
+        "50",
+        "43",
+        "75",
+        "14"
+       ],
+       "answer": "50",
+       "explain": "There are 50 questions; you need 43 to pass."
+      },
+      {
+       "question": "How many questions are about a short video?",
+       "kind": "choice",
+       "options": [
+        "Three",
+        "One",
+        "Ten",
+        "None"
+       ],
+       "answer": "Three",
+       "explain": "GOV.UK says three questions are about a short video."
+      },
+      {
+       "question": "Can you change an answer later in the test?",
+       "kind": "choice",
+       "options": [
+        "Yes, at any point",
+        "No, never",
+        "Only once",
+        "Only for video questions"
+       ],
+       "answer": "Yes, at any point",
+       "explain": "You can go back to any question to review and change it."
+      },
+      {
+       "question": "Which is one of the three books the questions are based on?",
+       "kind": "choice",
+       "options": [
+        "Know your traffic signs",
+        "The Scrum Guide",
+        "The MOT manual",
+        "The Green Cross Code poster"
+       ],
+       "answer": "Know your traffic signs",
+       "explain": "The three are The Highway Code, Know your traffic signs and Driving - the essential skills."
+      },
+      {
+       "question": "In The Highway Code, what does MUST show?",
+       "kind": "choice",
+       "options": [
+        "A legal requirement",
+        "Advice only",
+        "A suggestion for experts",
+        "A rule for Northern Ireland only"
+       ],
+       "answer": "A legal requirement",
+       "explain": "Rules with MUST or MUST NOT are legal requirements."
+      },
+      {
+       "question": "Are GOV.UK's free mock test questions used in the real test?",
+       "kind": "choice",
+       "options": [
+        "No, but they are based on the same topics",
+        "Yes, exactly the same",
+        "Only the video questions",
+        "Only in Wales"
+       ],
+       "answer": "No, but they are based on the same topics",
+       "explain": "GOV.UK says they are not used in the real test."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Describe how the multiple-choice part of the theory test works and how you would prepare for it using official material on GOV.UK.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "The hierarchy of road users",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can explain the hierarchy of road users and when it was added.",
+      "By the end you can summarise Rules H1, H2 and H3.",
+      "By the end you can state the minimum passing distances in Rule 163.",
+      "By the end you can name the road users who need extra care."
+     ],
+     "details": "## What changed in 2022\n\nGOV.UK's news story [The Highway Code: 8 changes you need to know from 29 January 2022](https://www.gov.uk/government/news/the-highway-code-8-changes-you-need-to-know-from-29-january-2022) says: \"The changes were made to The Highway Code on Saturday 29 January 2022.\" The first change it lists is the \"hierarchy of road users\". The Code's introduction was updated \"to include 3 new rules\", numbered H1, H2 and H3. The rules below are from The Highway Code as shown on GOV.UK on 2026-12-16.\n\n## What the hierarchy means\n\nThe Highway Code's introduction ([The Highway Code - Introduction](https://www.gov.uk/guidance/the-highway-code/introduction)) says: \"The 'hierarchy of road users' is a concept that places those road users most at risk in the event of a collision at the top of the hierarchy.\" It adds: \"The hierarchy does not remove the need for everyone to behave responsibly.\"\n\nIt names who is most at risk: \"The road users most likely to be injured in the event of a collision are pedestrians, cyclists, horse riders and motorcyclists, with children, older adults and disabled people being more at risk.\"\n\n## Rule H1: responsibility\n\nRule H1 says that \"those in charge of vehicles that can cause the greatest harm in the event of a collision bear the greatest responsibility to take care and reduce the danger they pose to others\".\n\nRule H1 also says this applies \"most strongly\" to drivers of large vehicles, vans, cars, taxis and motorcycles. But it does not remove anyone's duty: it says \"None of this detracts from the responsibility of ALL road users\".\n\n## Rule H2: pedestrians at junctions and crossings\n\nRule H2 is for drivers, riders and cyclists. Key points:\n\n- \"At a junction you should give way to pedestrians crossing or waiting to cross a road into which or from which you are turning.\"\n- \"You MUST give way to pedestrians on a zebra crossing, and to pedestrians and cyclists on a parallel crossing (see Rule 195).\"\n- \"Pedestrians have priority when on a zebra crossing, on a parallel crossing or at light controlled crossings when they have a green signal.\"\n\nThe news story explains: \"A parallel crossing is similar to a zebra crossing, but includes a cycle route alongside the black and white stripes.\"\n\n## Rule H3: do not cut across cyclists\n\nRule H3 says: \"You should not cut across cyclists, horse riders or horse drawn vehicles going ahead when you are turning into or out of a junction or changing direction or lane\". It adds: \"Do not turn at a junction if to do so would cause the cyclist, horse rider or horse drawn vehicle going straight ahead to stop or swerve.\"\n\n## Giving people space\n\nRule 163, in [The Highway Code - Using the road (159 to 203)](https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203), gives distances when you overtake:\n\n- \"leave at least 1.5 metres when overtaking cyclists at speeds of up to 30mph, and give them more space when overtaking at higher speeds\"\n- \"pass horse riders and horse-drawn vehicles at speeds under 10 mph and allow at least 2 metres of space\"\n- \"allow at least 2 metres of space and keep to a low speed when passing a pedestrian who is walking in the road (for example, where there is no pavement)\"\n\n## Road users requiring extra care\n\nRule 204, in [The Highway Code - Road users requiring extra care (204 to 225)](https://www.gov.uk/guidance/the-highway-code/road-users-requiring-extra-care-204-to-225), says: \"The road users most at risk from road traffic are pedestrians, in particular children, older adults and disabled people, cyclists, horse riders and motorcyclists.\"\n\nRule 205 warns: \"There is a risk of pedestrians, especially children, stepping unexpectedly into the road.\"\n\nRule 206 lists places to drive carefully and slowly. Examples include crowded shopping streets, \"driving past bus and tram stops\", and \"passing parked vehicles, especially ice cream vans\".\n\n## How to use this in the theory test (course suggestion)\n\nWhen a question involves a pedestrian, cyclist or horse rider, ask: who is most at risk here? The hierarchy usually points to the answer that protects them. Then check for MUST or should wording.\n\nThe Highway Code is Crown copyright. This course quotes short parts of it under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Contains public sector information licensed under the Open Government Licence v3.0.\n",
+     "keyTerms": [
+      {
+       "term": "Hierarchy of road users",
+       "meaning": "A concept that places those most at risk in a collision at the top."
+      },
+      {
+       "term": "Vulnerable road users",
+       "meaning": "Course description: the users The Highway Code says are most at risk, such as pedestrians, cyclists, horse riders and motorcyclists."
+      },
+      {
+       "term": "Rule H2",
+       "meaning": "Give way to pedestrians crossing or waiting to cross at junctions."
+      },
+      {
+       "term": "Rule H3",
+       "meaning": "Do not cut across cyclists, horse riders or horse drawn vehicles going ahead."
+      },
+      {
+       "term": "Parallel crossing",
+       "meaning": "Like a zebra crossing, with a cycle route alongside the stripes."
+      },
+      {
+       "term": "Zebra crossing",
+       "meaning": "A crossing where you MUST give way to pedestrians on it."
+      }
+     ],
+     "example": "**Situation (made up):** Kai is driving with an instructor and wants to turn left into a side road. A pedestrian is waiting to cross that road, and a cyclist is going straight ahead on Kai's left.\n\n**What Kai does, step by step:**\n\n1. **Checks mirrors and signals.** Why: other road users need to know his plan.\n2. **Waits for the cyclist to pass the junction.** Why: Rule H3 says do not cut across a cyclist going ahead.\n3. **Gives way to the pedestrian.** Why: Rule H2 says give way to pedestrians waiting to cross the road you are turning into.\n4. **Turns when it is clear.**\n\n**Why this works:** Kai protects the road users most at risk, in line with the hierarchy.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "The Highway Code - Introduction",
+       "url": "https://www.gov.uk/guidance/the-highway-code/introduction",
+       "source": "GOV.UK",
+       "section": "Hierarchy of Road Users",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Highway Code: 8 changes you need to know from 29 January 2022",
+       "url": "https://www.gov.uk/government/news/the-highway-code-8-changes-you-need-to-know-from-29-january-2022",
+       "source": "GOV.UK",
+       "section": "1. Hierarchy of road users",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Highway Code - Road users requiring extra care (204 to 225)",
+       "url": "https://www.gov.uk/guidance/the-highway-code/road-users-requiring-extra-care-204-to-225",
+       "source": "GOV.UK",
+       "section": "Overview (rule 204)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 6
+      },
+      {
+       "type": "practice task",
+       "title": "Explain the hierarchy in your own words",
+       "instructions": "1. Read Rules H1, H2 and H3 on GOV.UK.\n2. Write one sentence for each rule in your own words.\n3. Write the three passing distances from Rule 163.\n4. Draw a simple junction and mark where you would wait for a pedestrian and a cyclist.",
+       "doneWhen": "You have three sentences, the three distances and a labelled junction sketch.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "When were the hierarchy of road users rules added to The Highway Code?",
+       "kind": "choice",
+       "options": [
+        "29 January 2022",
+        "1 October 2015",
+        "4 December 2017",
+        "31 March 2026"
+       ],
+       "answer": "29 January 2022",
+       "explain": "GOV.UK says the changes were made on Saturday 29 January 2022."
+      },
+      {
+       "question": "Who does the hierarchy place at the top?",
+       "kind": "choice",
+       "options": [
+        "Those most at risk in a collision",
+        "Those driving the fastest",
+        "Bus drivers",
+        "Those who have held a licence longest"
+       ],
+       "answer": "Those most at risk in a collision",
+       "explain": "It places those most at risk at the top."
+      },
+      {
+       "question": "Under Rule H1, who bears the greatest responsibility?",
+       "kind": "choice",
+       "options": [
+        "Those in charge of vehicles that can cause the greatest harm",
+        "Pedestrians",
+        "Cyclists only",
+        "Nobody"
+       ],
+       "answer": "Those in charge of vehicles that can cause the greatest harm",
+       "explain": "This is the wording in Rule H1."
+      },
+      {
+       "question": "At a junction, what should you do if a pedestrian is waiting to cross the road you are turning into?",
+       "kind": "choice",
+       "options": [
+        "Give way to them",
+        "Sound your horn",
+        "Speed up to turn first",
+        "Flash your lights to wave them on"
+       ],
+       "answer": "Give way to them",
+       "explain": "Rule H2 says you should give way."
+      },
+      {
+       "question": "How much space should you leave when overtaking a cyclist at up to 30mph?",
+       "kind": "choice",
+       "options": [
+        "At least 1.5 metres",
+        "At least 0.5 metres",
+        "At least 5 metres",
+        "Any gap is fine"
+       ],
+       "answer": "At least 1.5 metres",
+       "explain": "Rule 163 says at least 1.5 metres."
+      },
+      {
+       "question": "How much space should you allow when passing a horse rider?",
+       "kind": "choice",
+       "options": [
+        "At least 2 metres, at under 10 mph",
+        "1 metre at 30 mph",
+        "No minimum",
+        "10 metres at 40 mph"
+       ],
+       "answer": "At least 2 metres, at under 10 mph",
+       "explain": "Rule 163 says under 10 mph and at least 2 metres."
+      },
+      {
+       "question": "What does Rule H3 tell drivers?",
+       "kind": "choice",
+       "options": [
+        "Do not cut across cyclists, horse riders or horse drawn vehicles going ahead",
+        "Always overtake cyclists before junctions",
+        "Cyclists must give way to cars",
+        "Horse riders must use the pavement"
+       ],
+       "answer": "Do not cut across cyclists, horse riders or horse drawn vehicles going ahead",
+       "explain": "Rule H3 says you should not cut across them."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Explain the hierarchy of road users and give one example of how it changes what a driver does at a junction.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l4",
+     "title": "Signs, markings, speed limits and stopping distances",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can tell sign types apart by shape and colour.",
+      "By the end you can explain double yellow and double white lines.",
+      "By the end you can state the national speed limits for cars.",
+      "By the end you can give the typical stopping distances and the two-second rule."
+     ],
+     "details": "## Traffic signs: shapes and colours\n\nThe Highway Code's page [The Highway Code - Traffic signs](https://www.gov.uk/guidance/the-highway-code/traffic-signs) groups signs by type. Its headings and notes include:\n\n- **Signs giving orders.** \"Signs with red circles are mostly prohibitive.\" Also: \"Signs with blue circles but no red border mostly give positive instruction.\"\n- **Warning signs.** \"Mostly triangular\".\n- **Direction signs.** \"Mostly rectangular\". \"Signs on motorways - blue backgrounds\".\n- **Information signs.** \"All rectangular\".\n\nCourse description: prohibitive means telling you what you must not do, such as no entry.\n\nThe Code says Know your traffic signs gives \"a comprehensive explanation of our signing system\". It is on GOV.UK as [Know your traffic signs](https://www.gov.uk/government/publications/know-your-traffic-signs). Facts in this lesson are from GOV.UK as of 2026-12-16.\n\n## Road markings\n\nThe page [The Highway Code - Road markings](https://www.gov.uk/guidance/the-highway-code/road-markings) groups markings \"across the carriageway\", \"along the carriageway\" and \"along the edge of the carriageway\". Two to know:\n\n- **Yellow lines.** \"Double yellow lines mean no waiting at any time, unless there are signs that specifically indicate seasonal restrictions.\"\n- **Double white lines.** Rule 129 covers lines where the line nearer to you is solid. It says \"you MUST NOT cross or straddle it\" unless it is safe and you need to enter premises or a side road. There are some exceptions, such as passing a stationary vehicle.\n\n## Speed limits\n\nRule 124, in [The Highway Code - General rules, techniques and advice for all drivers and riders (103 to 158)](https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158), says: \"You MUST NOT exceed the maximum speed limits for the road and for your vehicle\". It adds: \"A speed limit of 30 mph (48 km/h), or 20mph (32km/h) in Wales, generally applies to all roads with street lights (excluding motorways) unless signs show otherwise.\"\n\nSpeed limits for cars and motorcycles in the Code's table:\n\n| Road | Limit |\n|---|---|\n| Built-up areas, England and Scotland | 30 mph (48 km/h) |\n| Built-up areas, Wales | 20 mph (32 km/h) |\n| Single carriageways | 60 mph (96 km/h) |\n| Dual carriageways | 70 mph (112 km/h) |\n| Motorways | 70 mph (112 km/h) |\n\nLocally set limits may apply, for example \"20 mph (32 km/h) in some built-up areas in England and Scotland\".\n\nRule 125 adds an important point: \"The speed limit is the absolute maximum and does not mean it is safe to drive at that speed irrespective of conditions.\"\n\n## Stopping distances\n\nRule 126 says: \"Drive at a speed that will allow you to stop well within the distance you can see to be clear.\" It also says:\n\n- \"allow at least a two-second gap between you and the vehicle in front on high-speed roads and in tunnels where visibility is reduced\"\n- \"The gap should be at least doubled on wet roads and up to ten times greater on icy roads\"\n\nThe Code's diagram, [Typical stopping distances](https://assets.publishing.service.gov.uk/media/65f97642aa9b760011fbda4e/the-highway-code-stopping-distances.pdf), gives these figures. It splits each distance into thinking distance and braking distance.\n\n| Speed | Thinking | Braking | Overall stopping distance |\n|---|---|---|---|\n| 20 mph | 6 m | 6 m | 12 metres |\n| 30 mph | 9 m | 14 m | 23 metres |\n| 40 mph | 12 m | 24 m | 36 metres |\n| 50 mph | 15 m | 38 m | 53 metres |\n| 60 mph | 18 m | 55 m | 73 metres |\n| 70 mph | 21 m | 75 m | 96 metres |\n\nThe diagram says: \"The distances shown are a general guide.\" The distance depends on your attention, the road surface, the weather and the condition of your vehicle.\n\n## A memory aid (course suggestion)\n\nThe course's own tip, not DVSA's: learn the overall figures as a list: 12, 23, 36, 53, 73, 96. Then check that thinking plus braking adds up for each speed.\n\nThe Highway Code is Crown copyright. This course quotes short parts of it under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Contains public sector information licensed under the Open Government Licence v3.0.\n",
+     "keyTerms": [
+      {
+       "term": "Red circle sign",
+       "meaning": "Mostly prohibitive: tells you what you must not do."
+      },
+      {
+       "term": "Blue circle sign",
+       "meaning": "With no red border, mostly gives a positive instruction."
+      },
+      {
+       "term": "Warning sign",
+       "meaning": "Mostly triangular."
+      },
+      {
+       "term": "Double yellow lines",
+       "meaning": "No waiting at any time, unless signs show seasonal restrictions."
+      },
+      {
+       "term": "Thinking distance",
+       "meaning": "The distance you travel before you start to brake."
+      },
+      {
+       "term": "Braking distance",
+       "meaning": "The distance you travel while braking."
+      },
+      {
+       "term": "Two-second gap",
+       "meaning": "The minimum gap to the vehicle in front on high-speed roads and in tunnels."
+      }
+     ],
+     "example": "**Situation (made up):** Zara drives at 30 mph on a dry road in town. The car in front brakes hard.\n\n**What Zara does, step by step:**\n\n1. **Before this, she kept a safe gap.** Why: Rule 126 says never get closer than the overall stopping distance.\n2. **Knows her figure:** at 30 mph the typical overall stopping distance is 23 metres.\n3. **Sees the brake lights and reacts.** Her thinking distance is about 9 m.\n4. **Brakes firmly.** Her braking distance is about 14 m.\n5. **Stops safely behind the car.**\n\n**Why this works:** Zara kept at least the stopping distance, so she had room to stop. In the rain she would double the gap.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "The Highway Code - Traffic signs",
+       "url": "https://www.gov.uk/guidance/the-highway-code/traffic-signs",
+       "source": "GOV.UK",
+       "section": "Warning signs",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Highway Code - General rules, techniques and advice for all drivers and riders (103 to 158)",
+       "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158",
+       "source": "GOV.UK",
+       "section": "Control of the vehicle (rules 117 to 126)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Highway Code - Road markings",
+       "url": "https://www.gov.uk/guidance/the-highway-code/road-markings",
+       "source": "GOV.UK",
+       "section": "Along the edge of the carriageway",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8
+      },
+      {
+       "type": "practice task",
+       "title": "Make a speed and stopping card",
+       "instructions": "1. Copy the speed limits for cars from Rule 124.\n2. Copy the six overall stopping distances from the diagram.\n3. Add the two-second rule and the wet and icy multipliers.\n4. Draw one sign of each type: red circle, blue circle, triangle and rectangle.",
+       "doneWhen": "Your card has the limits, six stopping distances, the gap rules and four sign shapes.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What shape are most warning signs?",
+       "kind": "choice",
+       "options": [
+        "Triangular",
+        "Circular",
+        "Rectangular",
+        "Octagonal"
+       ],
+       "answer": "Triangular",
+       "explain": "The Highway Code says mostly triangular."
+      },
+      {
+       "question": "What do signs with red circles mostly do?",
+       "kind": "choice",
+       "options": [
+        "Prohibit something",
+        "Give directions",
+        "Give information",
+        "Warn of hazards ahead"
+       ],
+       "answer": "Prohibit something",
+       "explain": "Signs with red circles are mostly prohibitive."
+      },
+      {
+       "question": "What do double yellow lines mean?",
+       "kind": "choice",
+       "options": [
+        "No waiting at any time, unless signs show seasonal restrictions",
+        "No stopping on Sundays only",
+        "Parking for disabled drivers",
+        "A bus lane"
+       ],
+       "answer": "No waiting at any time, unless signs show seasonal restrictions",
+       "explain": "This is The Highway Code wording."
+      },
+      {
+       "question": "What is the national speed limit for a car on a single carriageway?",
+       "kind": "choice",
+       "options": [
+        "60 mph",
+        "50 mph",
+        "70 mph",
+        "40 mph"
+       ],
+       "answer": "60 mph",
+       "explain": "The Rule 124 table gives 60 mph."
+      },
+      {
+       "question": "What speed limit generally applies on roads with street lights in Wales?",
+       "kind": "choice",
+       "options": [
+        "20 mph",
+        "30 mph",
+        "40 mph",
+        "60 mph"
+       ],
+       "answer": "20 mph",
+       "explain": "Rule 124 says 20mph in Wales, unless signs show otherwise."
+      },
+      {
+       "question": "What is the typical overall stopping distance at 70 mph?",
+       "kind": "choice",
+       "options": [
+        "96 metres",
+        "73 metres",
+        "53 metres",
+        "120 metres"
+       ],
+       "answer": "96 metres",
+       "explain": "The diagram gives 96 metres (21 m thinking plus 75 m braking)."
+      },
+      {
+       "question": "How should the two-second gap change on wet roads?",
+       "kind": "choice",
+       "options": [
+        "At least doubled",
+        "Halved",
+        "Stay the same",
+        "Ten times smaller"
+       ],
+       "answer": "At least doubled",
+       "explain": "Rule 126 says at least doubled on wet roads, and up to ten times on icy roads."
+      },
+      {
+       "question": "Is the speed limit always a safe speed?",
+       "kind": "choice",
+       "options": [
+        "No, it is the absolute maximum, not a safe speed in all conditions",
+        "Yes, always",
+        "Only at night",
+        "Only on motorways"
+       ],
+       "answer": "No, it is the absolute maximum, not a safe speed in all conditions",
+       "explain": "Rule 125 says this."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d4",
+       "question": "Explain the typical stopping distances at 30 mph and 70 mph and how weather changes the gap you leave.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers the theory test format, booking, the multiple-choice part, the hierarchy of road users, and signs, markings, speed limits and stopping distances. Facts are as of 2026-12-16. You need 70% to pass. You can retake it after 2 days.\n\nContains public sector information licensed under the Open Government Licence v3.0. GOV.UK pages and The Highway Code are Crown copyright. This course is not made or approved by DVSA or DVLA.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: your theory test study plan",
+       "instructions": "1. Write the theory test cost, pass marks and what to take (as of 2026-12-16).\n2. List the three books the questions are based on, and where you will read each.\n3. Write Rules H1, H2 and H3 in your own words.\n4. Copy the speed limits for cars and the six stopping distances.\n5. Plan four weeks of study with a free mock test each week.",
+       "doneWhen": "Your plan has dated facts, the three books, the H rules, limits and distances, and four weeks of study with mock tests.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "From what age can most people take the car theory test?",
+       "kind": "choice",
+       "options": [
+        "Their 17th birthday",
+        "15 years and 9 months",
+        "18",
+        "16 for everyone"
+       ],
+       "answer": "Their 17th birthday",
+       "explain": "The 16th birthday rule applies only with the higher weekly PIP mobility rate.",
+       "topic": "The theory test: format, cost and booking"
+      },
+      {
+       "question": "What must you take to the theory test?",
+       "kind": "choice",
+       "options": [
+        "Your UK photocard driving licence",
+        "Your passport only",
+        "A pass certificate",
+        "Your instructor"
+       ],
+       "answer": "Your UK photocard driving licence",
+       "explain": "GOV.UK says your UK photocard driving licence.",
+       "topic": "The theory test: format, cost and booking"
+      },
+      {
+       "question": "What happens if you arrive late for your theory test?",
+       "kind": "choice",
+       "options": [
+        "It is cancelled and you lose your money",
+        "You get extra time",
+        "You take it the next day for free",
+        "You skip the hazard part"
+       ],
+       "answer": "It is cancelled and you lose your money",
+       "explain": "GOV.UK says this.",
+       "topic": "The theory test: format, cost and booking"
+      },
+      {
+       "question": "Where do your coat, phone and bag go?",
+       "kind": "choice",
+       "options": [
+        "In a locker, or a clear plastic box if there are no lockers",
+        "On the desk",
+        "In your pocket",
+        "With the examiner"
+       ],
+       "answer": "In a locker, or a clear plastic box if there are no lockers",
+       "explain": "Personal items go in a locker.",
+       "topic": "The theory test: format, cost and booking"
+      },
+      {
+       "question": "How long must you wait before retaking a failed theory test?",
+       "kind": "choice",
+       "options": [
+        "At least 3 working days",
+        "10 working days",
+        "6 months",
+        "1 year"
+       ],
+       "answer": "At least 3 working days",
+       "explain": "GOV.UK says at least 3 working days.",
+       "topic": "The theory test: format, cost and booking"
+      },
+      {
+       "question": "Which days count as working days for changing a theory test?",
+       "kind": "choice",
+       "options": [
+        "Monday to Saturday",
+        "Monday to Friday",
+        "Every day",
+        "Weekends only"
+       ],
+       "answer": "Monday to Saturday",
+       "explain": "Sundays and public holidays do not count.",
+       "topic": "The theory test: format, cost and booking"
+      },
+      {
+       "question": "In which languages can you take the theory test?",
+       "kind": "choice",
+       "options": [
+        "English, Welsh or British Sign Language",
+        "Any language",
+        "English only",
+        "English and French"
+       ],
+       "answer": "English, Welsh or British Sign Language",
+       "explain": "The revision page says this.",
+       "topic": "The theory test: format, cost and booking"
+      },
+      {
+       "question": "Do you have to use all 57 minutes?",
+       "kind": "choice",
+       "options": [
+        "No, you can finish once you've answered all questions",
+        "Yes, the test is fixed",
+        "Only if you flag a question",
+        "Only for video questions"
+       ],
+       "answer": "No, you can finish once you've answered all questions",
+       "explain": "GOV.UK says you do not have to use the full 57 minutes.",
+       "topic": "Multiple-choice questions and what to study"
+      },
+      {
+       "question": "How long a break can you have before hazard perception?",
+       "kind": "choice",
+       "options": [
+        "Up to 3 minutes",
+        "Up to 15 minutes",
+        "No break",
+        "Up to 1 hour"
+       ],
+       "answer": "Up to 3 minutes",
+       "explain": "GOV.UK says up to 3 minutes.",
+       "topic": "Multiple-choice questions and what to study"
+      },
+      {
+       "question": "Is the video in the video questions silent?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No, it has commentary",
+        "Only in Wales",
+        "Only for the first question"
+       ],
+       "answer": "Yes",
+       "explain": "GOV.UK says the video is silent.",
+       "topic": "Multiple-choice questions and what to study"
+      },
+      {
+       "question": "Which book is NOT one of the three the questions are based on?",
+       "kind": "choice",
+       "options": [
+        "The MOT inspection manual",
+        "The Highway Code",
+        "Know your traffic signs",
+        "Driving - the essential skills"
+       ],
+       "answer": "The MOT inspection manual",
+       "explain": "The three are The Highway Code, Know your traffic signs and Driving - the essential skills.",
+       "topic": "Multiple-choice questions and what to study"
+      },
+      {
+       "question": "What was the price of The Official Highway Code book on Safe Driving for Life on 2026-12-16?",
+       "kind": "choice",
+       "options": [
+        "£4.99",
+        "£19.99",
+        "£23",
+        "£15.00"
+       ],
+       "answer": "£4.99",
+       "explain": "The shop listed it at £4.99. It is optional; the Code is also on GOV.UK.",
+       "topic": "Multiple-choice questions and what to study"
+      },
+      {
+       "question": "What can 'should' rules in The Highway Code be used for?",
+       "kind": "choice",
+       "options": [
+        "As evidence in court proceedings",
+        "Nothing at all",
+        "Only for cyclists",
+        "Only in Northern Ireland"
+       ],
+       "answer": "As evidence in court proceedings",
+       "explain": "The introduction says the Code may be used in evidence.",
+       "topic": "Multiple-choice questions and what to study"
+      },
+      {
+       "question": "Which road users does the Code say are most likely to be injured in a collision?",
+       "kind": "choice",
+       "options": [
+        "Pedestrians, cyclists, horse riders and motorcyclists",
+        "Lorry drivers",
+        "Bus passengers",
+        "Taxi drivers"
+       ],
+       "answer": "Pedestrians, cyclists, horse riders and motorcyclists",
+       "explain": "This is the introduction's wording.",
+       "topic": "The hierarchy of road users"
+      },
+      {
+       "question": "Who must you give way to on a parallel crossing?",
+       "kind": "choice",
+       "options": [
+        "Pedestrians and cyclists",
+        "Only buses",
+        "Only horse riders",
+        "Nobody"
+       ],
+       "answer": "Pedestrians and cyclists",
+       "explain": "Rule H2 says pedestrians and cyclists on a parallel crossing.",
+       "topic": "The hierarchy of road users"
+      },
+      {
+       "question": "When do pedestrians have priority at light controlled crossings?",
+       "kind": "choice",
+       "options": [
+        "When they have a green signal",
+        "Always",
+        "Never",
+        "Only at night"
+       ],
+       "answer": "When they have a green signal",
+       "explain": "Rule H2 says when they have a green signal.",
+       "topic": "The hierarchy of road users"
+      },
+      {
+       "question": "How much space should you allow when passing a pedestrian walking in the road?",
+       "kind": "choice",
+       "options": [
+        "At least 2 metres, at low speed",
+        "At least 0.5 metres",
+        "No space needed",
+        "At least 10 metres at 30 mph"
+       ],
+       "answer": "At least 2 metres, at low speed",
+       "explain": "Rule 163 says this.",
+       "topic": "The hierarchy of road users"
+      },
+      {
+       "question": "Does the hierarchy remove responsibility from pedestrians and cyclists?",
+       "kind": "choice",
+       "options": [
+        "No, everyone must behave responsibly",
+        "Yes, completely",
+        "Only for cyclists",
+        "Only at night"
+       ],
+       "answer": "No, everyone must behave responsibly",
+       "explain": "The Code says it does not remove the need for everyone to behave responsibly.",
+       "topic": "The hierarchy of road users"
+      },
+      {
+       "question": "Why should you drive slowly past parked ice cream vans?",
+       "kind": "choice",
+       "options": [
+        "Children may run into the road unexpectedly",
+        "They are often speed cameras",
+        "They block traffic lights",
+        "It is a motorway rule"
+       ],
+       "answer": "Children may run into the road unexpectedly",
+       "explain": "Rule 206 gives this example.",
+       "topic": "The hierarchy of road users"
+      },
+      {
+       "question": "What shape are information signs?",
+       "kind": "choice",
+       "options": [
+        "All rectangular",
+        "Mostly triangular",
+        "Circular",
+        "Diamond"
+       ],
+       "answer": "All rectangular",
+       "explain": "The Highway Code says all rectangular.",
+       "topic": "Signs, markings, speed limits and stopping distances"
+      },
+      {
+       "question": "What colour background do motorway direction signs have?",
+       "kind": "choice",
+       "options": [
+        "Blue",
+        "Green",
+        "White",
+        "Brown"
+       ],
+       "answer": "Blue",
+       "explain": "The Code says signs on motorways have blue backgrounds.",
+       "topic": "Signs, markings, speed limits and stopping distances"
+      },
+      {
+       "question": "What is the national speed limit for cars on a motorway?",
+       "kind": "choice",
+       "options": [
+        "70 mph",
+        "60 mph",
+        "80 mph",
+        "50 mph"
+       ],
+       "answer": "70 mph",
+       "explain": "Rule 124's table gives 70 mph.",
+       "topic": "Signs, markings, speed limits and stopping distances"
+      },
+      {
+       "question": "What is the typical overall stopping distance at 30 mph?",
+       "kind": "choice",
+       "options": [
+        "23 metres",
+        "12 metres",
+        "36 metres",
+        "53 metres"
+       ],
+       "answer": "23 metres",
+       "explain": "9 m thinking plus 14 m braking.",
+       "topic": "Signs, markings, speed limits and stopping distances"
+      },
+      {
+       "question": "How much bigger can the gap need to be on icy roads?",
+       "kind": "choice",
+       "options": [
+        "Up to ten times greater",
+        "Twice as big",
+        "The same",
+        "Half as big"
+       ],
+       "answer": "Up to ten times greater",
+       "explain": "Rule 126 says up to ten times greater.",
+       "topic": "Signs, markings, speed limits and stopping distances"
+      },
+      {
+       "question": "What does the stopping distance diagram say about its figures?",
+       "kind": "choice",
+       "options": [
+        "They are a general guide",
+        "They are exact for every car",
+        "They apply only to lorries",
+        "They are legal limits"
+       ],
+       "answer": "They are a general guide",
+       "explain": "The diagram says the distances are a general guide.",
+       "topic": "Signs, markings, speed limits and stopping distances"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

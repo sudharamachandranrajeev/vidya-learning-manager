@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Built-in course: The UK driving test.** Provisional licence and eyesight rules, the theory test and hazard perception, the Highway Code (including the 2022 hierarchy of road users), the practical test with the official show me, tell me questions, and a 20-lesson plan mapped to DVSA's 27 skills. Five modules, checked against GOV.UK and DVSA by a second reviewer.
 - **Built-in course: PRINCE2 and project qualifications.** PRINCE2 7, the Foundation and Practitioner exams (format, prerequisites and dated prices; paid exams are optional), the APM Project Fundamentals Qualification, the Agile Manifesto and Scrum Guide, and a four-week Foundation study plan. Three modules, checked by a second reviewer.
 - **Fix:** the **Start from a template** sheet now scrolls when the course list is taller than the window; before, the last entries were cut off.
 - **Built-in course: Project coordinator and administrator.** The project support role, scope and schedules, RAID, change and action logs, status reports with RAG ratings, meetings, minutes and stakeholders, from the government project delivery standard (GovS 002), APM and NHS QSIR material. Four modules, checked by a second reviewer.
