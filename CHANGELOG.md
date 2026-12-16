@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Built-in course: NHS referral to treatment (RTT) in depth.** The October 2022 national clock rules worked through made-up patients, RTT validation, and waiting-list management with the national targets. Three modules, sources checked by a second reviewer.
 - **Built-in course: NHS leadership.** The Healthcare Leadership Model (with its self-assessment), NHS leadership development you can start now, and using the model in applications, appraisals and 360 feedback. Three modules, sources checked by a second reviewer.
 - **Detailed course for a job.** A job program with criteria (for example one from your career file) has **Detailed course for this job**. It fills in the job's person specification and where your work stands on each point, weakest first, then your AI writes lessons aimed at the gaps. Nothing is sent until you choose to.
 - **Setup questions.** Making a plan with AI now asks how you learn best and what you already hold (for example a typing speed or a qualification), so the plan sets the pace and starting point.

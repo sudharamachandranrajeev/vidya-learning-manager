@@ -59,6 +59,15 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/nhs-leadership/module-3.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'NHS referral to treatment (RTT) in depth',
+    about: 'The national clock rules case by case, validation, and managing waiting lists.',
+    modules: [
+      'assets/plans/nhs-rtt/module-1.json',
+      'assets/plans/nhs-rtt/module-2.json',
+      'assets/plans/nhs-rtt/module-3.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,
