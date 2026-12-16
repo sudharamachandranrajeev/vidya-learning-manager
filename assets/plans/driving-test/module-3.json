@@ -1,0 +1,835 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "The UK driving test",
+  "goal": "Get your provisional licence, pass the theory test (multiple choice and hazard perception) and the practical test, with a lesson-by-lesson plan.",
+  "overview": {
+   "job": "Learner drivers in England, Scotland and Wales (Northern Ireland differs, and the course says where)",
+   "personSpec": [
+    "Has a provisional licence and meets the eyesight and supervision rules",
+    "Knows the Highway Code, including the hierarchy of road users, signs, speed limits and stopping distances",
+    "Passes hazard perception by spotting developing hazards early",
+    "Meets the practical test standard: show me, tell me, manoeuvres, independent driving, and few faults"
+   ],
+   "entryLevel": "Age 15 years 9 months to apply for a provisional licence; 17 to drive a car on the road.",
+   "hours": 19,
+   "schedule": "Study the theory at 8 to 10 hours a week, alongside driving lessons. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 3 hours\n- Module 4: about 4 hours\n- Module 5: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards. Driving lessons follow module 5's plan at your instructor's pace.",
+   "afterJob": "After you pass, read module 5's last lesson: the new-driver rules, and consider more training for motorways and night driving.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Theory test, part 2: hazard perception",
+   "kind": "course",
+   "hours": 3,
+   "summary": "This module prepares you for the hazard perception part of the theory test.\n\nYou will learn how to:\n\n- **understand the test**: 14 clips, developing hazards, and one attempt per clip;\n- **score well**: up to 5 points per hazard, the pass mark, and clicking habits that score nothing;\n- **practise without paid material**, using the free GOV.UK clips, The Highway Code and real-road awareness.\n\nAll facts come from GOV.UK, DVSA and The Highway Code, as of 2026-12-16. Paid DVSA materials are listed with dated prices but are never required. All people in the examples are made up.\n\nContains public sector information licensed under the Open Government Licence v3.0. This course is not made or approved by DVSA.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "How the hazard perception test works",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can describe the hazard perception test format.",
+      "By the end you can define a developing hazard using GOV.UK's words.",
+      "By the end you can explain the one attempt rule for each clip.",
+      "By the end you can name early clues that a hazard may develop."
+     ],
+     "details": "## The second part of the theory test\n\nThe theory test has two parts. GOV.UK's page [Theory test: cars: Booking your test](https://www.gov.uk/theory-test) describes the second as \"hazard perception - a video test about spotting hazards on the road\". You take both parts on the same day, and \"You must pass both parts to pass the test.\" All facts here are as of 2026-12-16.\n\nAfter the multiple-choice questions, GOV.UK's page [Theory test: cars: Multiple-choice questions](https://www.gov.uk/theory-test/multiple-choice-questions) says: \"You can have a break of up to 3 minutes before the hazard perception test starts.\"\n\n## What happens in the test\n\nGOV.UK's page [Theory test: cars: Hazard perception test](https://www.gov.uk/theory-test/hazard-perception-test) sets out the format:\n\n1. **A short video first.** \"Before you start the hazard perception test, you'll be shown a video about how it works.\"\n2. **14 clips.** \"You'll then watch 14 video clips.\"\n3. **Everyday scenes.** The clips \"feature everyday road scenes\".\n4. **At least one hazard per clip.** Each clip contains \"at least one 'developing hazard' - but one of the clips features 2 developing hazards\".\n\nYou respond by clicking the mouse. \"You get points for spotting the developing hazards as soon as they start to happen.\"\n\n## What a developing hazard is\n\nGOV.UK defines it: \"A developing hazard is something that would cause you to take action, like changing speed or direction.\"\n\nGOV.UK's example shows the difference:\n\n- \"A car is parked at the side of the road and is not doing anything. It would not cause you to take action, so it's not a developing hazard.\"\n- \"When you get closer, the car's right-hand indicator starts to flash and it starts to move away. You'd need to slow down, so it's now a developing hazard.\"\n\nSo a hazard is not just something you can see. It becomes a developing hazard when it would make you act.\n\n## One go at each clip\n\nThe page says: \"You only get one attempt at each clip. You cannot review or change your responses.\"\n\nThis is different from the multiple-choice part, where you can flag questions and change answers.\n\n## Clues to look for (from official sources)\n\nDVSA's Ready to Pass? site lists \"Anticipation and planning\" as skill 10 of its 27 driving skills ([Observation, signalling and planning (skills 8 to 13)](https://readytopass.campaign.gov.uk/driving-skills/observation-signalling-and-planning/)). It says: \"The earlier you spot a potential hazard, the more time you have to respond safely and smoothly.\" It says you should be able to \"identify hazards from early clues, not just when they are directly in front of you\".\n\nThe Highway Code also lists early clues. Rule 146, in [The Highway Code - General rules, techniques and advice for all drivers and riders (103 to 158)](https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158), says:\n\n- \"where there are junctions, be prepared for road users emerging\"\n- \"try to anticipate what pedestrians and cyclists might do\"\n- \"If pedestrians, particularly children, are looking the other way, they may step out into the road without seeing you.\"\n\nRule 206, in [The Highway Code - Road users requiring extra care (204 to 225)](https://www.gov.uk/guidance/the-highway-code/road-users-requiring-extra-care-204-to-225), lists places to drive carefully and slowly. These include \"driving past bus and tram stops; pedestrians may emerge suddenly into the road\".\n\n## Clue spotting (course suggestion)\n\nThe course's own approach, not DVSA's: in each clip, scan for things that could change. For example (made up):\n\n- a parked car with a driver inside;\n- a child near the kerb, looking the other way;\n- a bus at a stop;\n- a cyclist ahead, near a junction.\n\nWatch these clues. Click when one starts to change in a way that would make you slow down or change direction.\n\n## Support for disabilities\n\nGOV.UK's page [Theory test: cars: If you have a reading difficulty, disability or health condition](https://www.gov.uk/theory-test/reading-difficulty-disability-or-health-condition) says to tell DVSA about a reading difficulty, disability or health condition when you book. Extra time is listed for the multiple-choice part. Contact DVSA to discuss other needs before you book.\n\nThe Highway Code is Crown copyright. This course quotes short parts of it under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Contains public sector information licensed under the Open Government Licence v3.0.\n",
+     "keyTerms": [
+      {
+       "term": "Hazard perception test",
+       "meaning": "The video part of the theory test, about spotting hazards on the road."
+      },
+      {
+       "term": "Developing hazard",
+       "meaning": "Something that would cause you to take action, like changing speed or direction."
+      },
+      {
+       "term": "Clip",
+       "meaning": "One of the 14 videos in the test."
+      },
+      {
+       "term": "Anticipation",
+       "meaning": "Ready to Pass? skill 10: spotting hazards early from clues."
+      },
+      {
+       "term": "Early clue",
+       "meaning": "Course description: a sign that a hazard may develop, such as a parked car with its indicator on."
+      }
+     ],
+     "example": "**Situation (made up):** In a practice clip, Lena sees a suburban road. A van is parked on the left. Further on, a child stands by the kerb.\n\n**What Lena does, step by step:**\n\n1. **Notes the parked van.** It is not doing anything, so it is not yet a developing hazard.\n2. **Notes the child at the kerb**, looking the other way. Why: Rule 146 says children looking away may step out.\n3. **Watches both clues.** She does not click yet.\n4. **Clicks when the child steps towards the road.** Why: a driver would need to slow down. It is now a developing hazard.\n5. **Moves on.** Why: she gets only one attempt at each clip.\n\n**Why this works:** Lena spots clues early and responds when the hazard starts to develop.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Theory test: cars: Hazard perception test",
+       "url": "https://www.gov.uk/theory-test/hazard-perception-test",
+       "source": "GOV.UK",
+       "section": "What a ‘developing hazard’ is",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Highway Code - General rules, techniques and advice for all drivers and riders (103 to 158)",
+       "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158",
+       "source": "GOV.UK",
+       "section": "General advice (rules 144 to 158)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8
+      },
+      {
+       "type": "practice task",
+       "title": "List early clues",
+       "instructions": "1. On your next car journey as a passenger, watch the road ahead.\n2. List five things you saw that could have become a developing hazard.\n3. For each, write what change would have made the driver act.\n4. Mark which ones did develop.",
+       "doneWhen": "You have five clues, each with the change that would make it a developing hazard.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many video clips are in the hazard perception test?",
+       "kind": "choice",
+       "options": [
+        "14",
+        "10",
+        "20",
+        "50"
+       ],
+       "answer": "14",
+       "explain": "GOV.UK says you watch 14 clips."
+      },
+      {
+       "question": "How many clips have 2 developing hazards?",
+       "kind": "choice",
+       "options": [
+        "One",
+        "None",
+        "All of them",
+        "Seven"
+       ],
+       "answer": "One",
+       "explain": "GOV.UK says one of the clips features 2 developing hazards."
+      },
+      {
+       "question": "What is a developing hazard?",
+       "kind": "choice",
+       "options": [
+        "Something that would cause you to take action, like changing speed or direction",
+        "Any parked car",
+        "Any road sign",
+        "Anything on the pavement"
+       ],
+       "answer": "Something that would cause you to take action, like changing speed or direction",
+       "explain": "This is GOV.UK's definition."
+      },
+      {
+       "question": "In GOV.UK's example, when does the parked car become a developing hazard?",
+       "kind": "choice",
+       "options": [
+        "When its right-hand indicator flashes and it starts to move away",
+        "As soon as you see it",
+        "When you pass it",
+        "Never"
+       ],
+       "answer": "When its right-hand indicator flashes and it starts to move away",
+       "explain": "You would need to slow down, so it is now a developing hazard."
+      },
+      {
+       "question": "Can you watch a clip again or change your response?",
+       "kind": "choice",
+       "options": [
+        "No, you get one attempt at each clip",
+        "Yes, as often as you like",
+        "Only once",
+        "Only for the last clip"
+       ],
+       "answer": "No, you get one attempt at each clip",
+       "explain": "GOV.UK says you cannot review or change your responses."
+      },
+      {
+       "question": "What happens before the first clip?",
+       "kind": "choice",
+       "options": [
+        "You are shown a video about how the test works",
+        "You take a written quiz",
+        "You meet the examiner",
+        "Nothing"
+       ],
+       "answer": "You are shown a video about how the test works",
+       "explain": "GOV.UK says you'll be shown a video about how it works."
+      },
+      {
+       "question": "Which Ready to Pass? skill is about spotting hazards early?",
+       "kind": "choice",
+       "options": [
+        "Skill 10: Anticipation and planning",
+        "Skill 1: Legal responsibilities",
+        "Skill 20: Emergency stop",
+        "Skill 27: Following routes"
+       ],
+       "answer": "Skill 10: Anticipation and planning",
+       "explain": "Skill 10 is anticipation and planning."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Explain what a developing hazard is, using an example from a road you know.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "Scoring and the pass mark",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can explain how points are scored for each developing hazard.",
+      "By the end you can state the hazard perception pass mark, as of 2026-12-16.",
+      "By the end you can explain why continuous or patterned clicking scores nothing.",
+      "By the end you can describe what happens if you pass or fail."
+     ],
+     "details": "## How you score\n\nGOV.UK's page [Theory test: cars: Hazard perception test](https://www.gov.uk/theory-test/hazard-perception-test) explains the scoring. All facts are as of 2026-12-16.\n\n- \"You can score up to 5 points for each developing hazard.\"\n- \"To get a high score, click the mouse as soon as you see the hazard starting to develop.\"\n- \"You do not lose points if you click and get it wrong.\"\n- \"However, you will not score anything if you click continuously or in a pattern.\"\n\nSo early is good, but random clicking is not. The test is checking that you see a hazard develop, not that you click a lot.\n\n## The pass mark\n\nGOV.UK's page [Theory test: cars: Pass mark and test result](https://www.gov.uk/theory-test/pass-mark-and-result) gives the pass marks:\n\n| Part | Pass mark | Points available |\n|---|---|---|\n| Multiple-choice questions | 43 | 50 |\n| Hazard perception | 44 | 75 |\n\nCourse calculation: there are 14 clips. One clip has 2 developing hazards and the rest have at least one. If each of the other 13 clips has one, that is 15 hazards. At up to 5 points each, 15 × 5 = 75, which matches the points available. GOV.UK does not state this sum, so treat it as the course's working.\n\nCourse calculation: 44 out of 75 is about 59%.\n\n## Why timing matters\n\nGOV.UK says you score points for spotting hazards \"as soon as they start to happen\". Its advice for a high score is to click \"as soon as you see the hazard starting to develop\". GOV.UK does not publish the exact timing windows, so this course does not guess them.\n\n## Clicking well (course suggestion)\n\nThese are the course's own tips, based on the GOV.UK rules above:\n\n1. **Click once when you first see the hazard start to develop.** For example, a car's indicator starts flashing.\n2. **Do not click in a rhythm or non-stop.** GOV.UK says continuous or patterned clicking scores nothing.\n3. **Stay focused through the whole clip.** One clip has 2 developing hazards.\n4. **Do not try to go back.** You cannot review clips, so move on calmly.\n\n## Your result\n\n\"You'll get the result at the test centre after taking the theory test. You must pass both parts to pass the test.\"\n\nIf you fail, \"You'll get a letter at the test centre. It'll tell you which parts you did not score enough points on so you know what to practise.\"\n\nThe page also says: \"You must book and take the full test again, even if you passed one part this time.\" And: \"You have to wait at least 3 working days before taking your test again.\"\n\nEach new attempt costs the theory test fee again. The [Driving test costs](https://www.gov.uk/driving-test-cost) page says: \"You have to pay the full amount again if you do not pass your test and want to book another one.\" The car theory test costs £23 (as of 2026-12-16).\n\n## If you pass\n\nYou get a letter with a pass certificate number. \"You need this when you book and take your driving test.\" It lasts for 2 years.\n\n## Hazard perception and real driving\n\nHazard perception is not only for the test. The Highway Code's Rule 126, in [The Highway Code - General rules, techniques and advice for all drivers and riders (103 to 158)](https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158), says: \"Drive at a speed that will allow you to stop well within the distance you can see to be clear.\" Spotting hazards early gives you more of that distance. Ready to Pass? says: \"The earlier you spot a potential hazard, the more time you have to respond safely and smoothly.\"\n\nThe Highway Code is Crown copyright. This course quotes short parts of it under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Contains public sector information licensed under the Open Government Licence v3.0.\n",
+     "keyTerms": [
+      {
+       "term": "Points per hazard",
+       "meaning": "Up to 5 points for each developing hazard."
+      },
+      {
+       "term": "Hazard perception pass mark",
+       "meaning": "44 out of 75, as of 2026-12-16."
+      },
+      {
+       "term": "Continuous clicking",
+       "meaning": "Clicking non-stop. GOV.UK says it scores nothing."
+      },
+      {
+       "term": "Pattern clicking",
+       "meaning": "Clicking in a rhythm. GOV.UK says it scores nothing."
+      },
+      {
+       "term": "Full test",
+       "meaning": "Both parts. You retake both even if you passed one."
+      }
+     ],
+     "example": "**Situation (made up):** Ravi failed his first theory test. His letter says he did not score enough on hazard perception, but passed the multiple-choice part.\n\n**What Ravi does, step by step:**\n\n1. **Reads the letter.** Why: it tells him which part to practise.\n2. **Notes that he must retake the full test.** Why: GOV.UK says both parts, even if he passed one.\n3. **Waits at least 3 working days** before the new test date.\n4. **Practises with the free GOV.UK hazard clips.** He clicks once when a hazard starts, and avoids clicking in a rhythm.\n5. **Rebooks and pays the fee again.** It is £23 (as of 2026-12-16).\n\n**Why this works:** Ravi focuses on the part he failed and follows the scoring rules.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Theory test: cars: Hazard perception test",
+       "url": "https://www.gov.uk/theory-test/hazard-perception-test",
+       "source": "GOV.UK",
+       "section": "How the scoring works",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Theory test: cars: Pass mark and test result",
+       "url": "https://www.gov.uk/theory-test/pass-mark-and-result",
+       "source": "GOV.UK",
+       "section": "If you fail",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 4,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Explain the scoring",
+       "instructions": "1. Write the maximum points per developing hazard.\n2. Write the pass mark and the points available.\n3. Write two clicking habits that score nothing.\n4. Write what you must retake if you fail only one part.",
+       "doneWhen": "Your notes have the points per hazard, pass mark, two banned habits and the retake rule.",
+       "minutes": 10,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many points can you score for each developing hazard?",
+       "kind": "choice",
+       "options": [
+        "Up to 5",
+        "Up to 10",
+        "Exactly 1",
+        "Up to 3"
+       ],
+       "answer": "Up to 5",
+       "explain": "GOV.UK says up to 5 points."
+      },
+      {
+       "question": "What is the hazard perception pass mark, as of 2026-12-16?",
+       "kind": "choice",
+       "options": [
+        "44 out of 75",
+        "43 out of 50",
+        "50 out of 75",
+        "60 out of 75"
+       ],
+       "answer": "44 out of 75",
+       "explain": "The GOV.UK table gives 44 out of 75."
+      },
+      {
+       "question": "Do you lose points if you click and get it wrong?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, 1 point",
+        "Yes, 5 points",
+        "Yes, you fail the clip"
+       ],
+       "answer": "No",
+       "explain": "GOV.UK says you do not lose points."
+      },
+      {
+       "question": "What scores nothing?",
+       "kind": "choice",
+       "options": [
+        "Clicking continuously or in a pattern",
+        "Clicking once early",
+        "Clicking as the hazard develops",
+        "Watching carefully"
+       ],
+       "answer": "Clicking continuously or in a pattern",
+       "explain": "GOV.UK says you will not score anything if you do this."
+      },
+      {
+       "question": "When should you click to get a high score?",
+       "kind": "choice",
+       "options": [
+        "As soon as you see the hazard starting to develop",
+        "At the very end of the clip",
+        "Before the clip starts",
+        "Only when the hazard is in front of you"
+       ],
+       "answer": "As soon as you see the hazard starting to develop",
+       "explain": "This is GOV.UK's advice."
+      },
+      {
+       "question": "If you pass hazard perception but fail multiple choice, what do you retake?",
+       "kind": "choice",
+       "options": [
+        "The full test",
+        "Only multiple choice",
+        "Only hazard perception",
+        "Nothing"
+       ],
+       "answer": "The full test",
+       "explain": "You must book and take the full test again."
+      },
+      {
+       "question": "Course calculation: 15 developing hazards at up to 5 points each gives what total?",
+       "kind": "choice",
+       "options": [
+        "75",
+        "50",
+        "70",
+        "44"
+       ],
+       "answer": "75",
+       "explain": "15 × 5 = 75, which matches the points available."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Explain how the hazard perception test is scored and how you would avoid scoring zero on a clip.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Practising hazard perception",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can find the free official hazard perception practice clips.",
+      "By the end you can list paid official options with dated prices, and say they are optional.",
+      "By the end you can use Highway Code rules to spot hazards.",
+      "By the end you can follow a two-week practice plan that needs no paid material."
+     ],
+     "details": "## Free official practice\n\nGOV.UK's page [Take a practice theory test](https://www.gov.uk/take-practice-theory-test) says: \"Take a practice hazard perception test. You can practise with 3 test clips for free.\" It adds: \"These clips are not used in the real test, but they show you how the test works.\" All facts are as of 2026-12-16.\n\nGOV.UK's revision page [Theory test: cars: Theory test revision and practice](https://www.gov.uk/theory-test/revision-and-practice) says: \"To prepare for this test you can use the official guide to hazard perception.\"\n\n## Paid official options (optional)\n\nNothing paid is required for this course. GOV.UK says you can buy:\n\n- \"the Official DVSA Theory Test kit online for your PC or Mac (this also includes help for the multiple-choice questions part of the test)\"\n- \"the Official DVSA Hazard Perception app for Apple phones and tablets\"\n- \"the Official DVSA Hazard Perception app for Android phones and tablets\"\n\nSafe Driving for Life, which describes itself as a collaboration between DVSA and its official publisher, The Stationery Office (TSO) ([Shop Car](https://www.safedrivingforlife.info/shop/car/)), listed these prices on 2026-12-16:\n\n| Item (as listed) | Price |\n|---|---|\n| The Official DVSA Guide to Hazard Perception (online) | from £10.00 |\n| The Official DVSA Theory Test and Hazard Perception Kit for Car Drivers (online) | from £15.00 |\n\nThe kit's page ([Official DVSA Theory Test Kit for Car Drivers](https://www.safedrivingforlife.info/shop/official-dvsa-theory-test-kit-car-drivers-elearning/)) listed subscription options of \"30 days – £15.00\", \"90 days – £20.00\" and \"365 days – £30.00\". App prices were not checked, so they are not given here.\n\n## Free practice on real roads\n\nYou can also practise spotting hazards when you are a passenger, or during lessons. This is the course's suggestion. Ready to Pass? skill 10 says you should be able to \"use scanning techniques to look well ahead and prioritise how to respond\".\n\nIt also says you should \"anticipate the actions of people walking, cycling, riding motorcycles, driving large vehicles or emergency vehicles, and animals near the road\".\n\nReady to Pass? suggests questions to ask yourself, such as: \"Do I always look ahead and think about what might happen next?\" It suggests asking your instructor: \"Which types of hazard do I need to spot earlier, and how can I practise this?\"\n\n## Using The Highway Code\n\nThe Highway Code describes many hazards. Useful rules:\n\n- **Rule 146** ([The Highway Code - General rules, techniques and advice for all drivers and riders (103 to 158)](https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158)): \"Be prepared for unexpected or difficult situations, for example, the road being blocked beyond a blind bend.\"\n- **Rule 146** also: \"in side roads and country lanes look out for unmarked junctions where nobody has priority\".\n- **Rule 205** ([The Highway Code - Road users requiring extra care (204 to 225)](https://www.gov.uk/guidance/the-highway-code/road-users-requiring-extra-care-204-to-225)): \"There is a risk of pedestrians, especially children, stepping unexpectedly into the road.\"\n- **Rule 206**: drive carefully and slowly when \"passing parked vehicles, especially ice cream vans\".\n\n## A two-week practice plan (course suggestion)\n\nThis plan is the course's own suggestion. It uses no paid material.\n\n| Day | Activity |\n|---|---|\n| 1 | Read GOV.UK's hazard perception page. Write the definition of a developing hazard. |\n| 2 | Watch the 3 free practice clips. Note your score. |\n| 3 | Read Rules 146, 205 and 206. List 10 clues. |\n| 4–5 | As a passenger, name clues aloud for 10 minutes each trip. |\n| 6 | Redo the 3 free clips. Compare scores. |\n| 7 | Rest. |\n| 8–12 | During lessons, ask your instructor which hazards you spot late. |\n| 13 | Redo the free clips. Check you are not clicking in a pattern. |\n| 14 | Decide with your instructor if you are ready to book the theory test. |\n\n## Keep it safe\n\nIf you name hazards aloud while someone else drives, do not distract the driver. Course suggestion: agree with the driver first, and stop if they ask.\n\nThe Highway Code is Crown copyright. This course quotes short parts of it under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Contains public sector information licensed under the Open Government Licence v3.0.\n",
+     "keyTerms": [
+      {
+       "term": "Practice clips",
+       "meaning": "GOV.UK's 3 free clips that show how the test works."
+      },
+      {
+       "term": "Official guide to hazard perception",
+       "meaning": "DVSA's paid guide. From £10.00 on Safe Driving for Life, as of 2026-12-16."
+      },
+      {
+       "term": "Theory test kit",
+       "meaning": "DVSA's paid online kit for both parts of the theory test."
+      },
+      {
+       "term": "Scanning",
+       "meaning": "Ready to Pass?: looking well ahead and prioritising how to respond."
+      },
+      {
+       "term": "Unmarked junction",
+       "meaning": "A junction where nobody has priority (Rule 146)."
+      }
+     ],
+     "example": "**Situation (made up):** Bea has no money for paid apps and her theory test is in three weeks.\n\n**What Bea does, step by step:**\n\n1. **Uses the 3 free GOV.UK practice clips.** Why: they show how the test works.\n2. **Reads Rules 146, 205 and 206.** Why: they describe common hazards.\n3. **Names clues aloud as a passenger**, after agreeing with the driver. Why: she builds the habit without distracting them.\n4. **Asks her instructor which hazards she spots late.** Why: Ready to Pass? suggests asking this.\n5. **Redoes the free clips** and checks she is not clicking in a pattern.\n\n**Why this works:** Bea uses the free GOV.UK clips, other official material on GOV.UK and real-road practice.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Take a practice theory test",
+       "url": "https://www.gov.uk/take-practice-theory-test",
+       "source": "GOV.UK",
+       "section": "Hazard perception test",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Theory test: cars: Theory test revision and practice",
+       "url": "https://www.gov.uk/theory-test/revision-and-practice",
+       "source": "GOV.UK",
+       "section": "Hazard perception test",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 4,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Highway Code - Road users requiring extra care (204 to 225)",
+       "url": "https://www.gov.uk/guidance/the-highway-code/road-users-requiring-extra-care-204-to-225",
+       "source": "GOV.UK",
+       "section": "Pedestrians (rules 205 to 210)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8
+      },
+      {
+       "type": "practice task",
+       "title": "Do the free practice clips",
+       "instructions": "1. Open GOV.UK 'Take a practice theory test'.\n2. Do the free hazard perception practice.\n3. Write your score and today's date.\n4. For one clip, write the clue you saw first and when it became a developing hazard.\n5. Repeat in one week and compare.",
+       "doneWhen": "You have two dated scores and one clip described with its first clue and developing point.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many free hazard perception practice clips does GOV.UK offer?",
+       "kind": "choice",
+       "options": [
+        "3",
+        "14",
+        "130",
+        "None"
+       ],
+       "answer": "3",
+       "explain": "GOV.UK says you can practise with 3 test clips for free."
+      },
+      {
+       "question": "Are the free practice clips used in the real test?",
+       "kind": "choice",
+       "options": [
+        "No, but they show how the test works",
+        "Yes",
+        "Only one of them",
+        "Only in Wales"
+       ],
+       "answer": "No, but they show how the test works",
+       "explain": "GOV.UK says they are not used in the real test."
+      },
+      {
+       "question": "What was the 30-day price of DVSA's theory test kit on 2026-12-16?",
+       "kind": "choice",
+       "options": [
+        "£15.00",
+        "£30.00",
+        "£23.00",
+        "£4.99"
+       ],
+       "answer": "£15.00",
+       "explain": "The kit page listed 30 days at £15.00. It is optional."
+      },
+      {
+       "question": "Do you need to buy anything for this course?",
+       "kind": "choice",
+       "options": [
+        "No, paid items are optional",
+        "Yes, the hazard perception app",
+        "Yes, the theory test kit",
+        "Yes, both books"
+       ],
+       "answer": "No, paid items are optional",
+       "explain": "Nothing paid is required."
+      },
+      {
+       "question": "Which Highway Code rule warns about unmarked junctions where nobody has priority?",
+       "kind": "choice",
+       "options": [
+        "Rule 146",
+        "Rule 124",
+        "Rule H2",
+        "Rule 163"
+       ],
+       "answer": "Rule 146",
+       "explain": "Rule 146 says look out for unmarked junctions in side roads and country lanes."
+      },
+      {
+       "question": "What does Rule 205 warn about?",
+       "kind": "choice",
+       "options": [
+        "Pedestrians, especially children, stepping unexpectedly into the road",
+        "Motorway speed limits",
+        "Yellow lines",
+        "Tyre pressures"
+       ],
+       "answer": "Pedestrians, especially children, stepping unexpectedly into the road",
+       "explain": "This is Rule 205's wording."
+      },
+      {
+       "question": "What does Ready to Pass? suggest you ask your instructor?",
+       "kind": "choice",
+       "options": [
+        "Which types of hazard do I need to spot earlier, and how can I practise this?",
+        "Can you take my test for me?",
+        "Can I skip the theory test?",
+        "Which test routes are used?"
+       ],
+       "answer": "Which types of hazard do I need to spot earlier, and how can I practise this?",
+       "explain": "This is the question Ready to Pass? suggests for skill 10."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Describe a plan with no paid material to prepare for the hazard perception test, and which official material you would use.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers the hazard perception test: format, scoring, pass mark, results and practice. Facts are as of 2026-12-16. You need 70% to pass. You can retake it after 2 days.\n\nContains public sector information licensed under the Open Government Licence v3.0. GOV.UK pages and The Highway Code are Crown copyright. This course is not made or approved by DVSA or DVLA.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: your hazard perception plan",
+       "instructions": "1. Write the format: number of clips and how hazards are scored.\n2. Write the pass mark and points available (as of 2026-12-16).\n3. Write GOV.UK's definition of a developing hazard and one example of your own.\n4. List five early clues from The Highway Code.\n5. Plan two weeks of practice with no paid material, including the free GOV.UK clips.",
+       "doneWhen": "Your plan has the format, dated pass mark, definition with example, five clues and a two-week practice plan with no paid material.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does GOV.UK describe the hazard perception test?",
+       "kind": "choice",
+       "options": [
+        "A video test about spotting hazards on the road",
+        "A written essay",
+        "A driving lesson",
+        "A test of car maintenance"
+       ],
+       "answer": "A video test about spotting hazards on the road",
+       "explain": "This is GOV.UK's description.",
+       "topic": "How the hazard perception test works"
+      },
+      {
+       "question": "What do the clips feature?",
+       "kind": "choice",
+       "options": [
+        "Everyday road scenes",
+        "Only motorways",
+        "Only night driving",
+        "Racing circuits"
+       ],
+       "answer": "Everyday road scenes",
+       "explain": "GOV.UK says everyday road scenes.",
+       "topic": "How the hazard perception test works"
+      },
+      {
+       "question": "Is a parked car that is doing nothing a developing hazard?",
+       "kind": "choice",
+       "options": [
+        "No, it would not cause you to take action",
+        "Yes, always",
+        "Only if it is red",
+        "Only on a motorway"
+       ],
+       "answer": "No, it would not cause you to take action",
+       "explain": "GOV.UK's example says it is not a developing hazard.",
+       "topic": "How the hazard perception test works"
+      },
+      {
+       "question": "How long a break can you have before hazard perception starts?",
+       "kind": "choice",
+       "options": [
+        "Up to 3 minutes",
+        "Up to 30 minutes",
+        "No break",
+        "Up to 10 minutes"
+       ],
+       "answer": "Up to 3 minutes",
+       "explain": "GOV.UK says up to 3 minutes.",
+       "topic": "How the hazard perception test works"
+      },
+      {
+       "question": "What does Rule 146 say about pedestrians looking the other way?",
+       "kind": "choice",
+       "options": [
+        "They may step out into the road without seeing you",
+        "They always wait",
+        "They have no priority",
+        "They must use a crossing"
+       ],
+       "answer": "They may step out into the road without seeing you",
+       "explain": "Rule 146 says this about children especially.",
+       "topic": "How the hazard perception test works"
+      },
+      {
+       "question": "Where may pedestrians emerge suddenly, according to Rule 206?",
+       "kind": "choice",
+       "options": [
+        "Near bus and tram stops",
+        "On motorways",
+        "In car washes",
+        "On airport runways"
+       ],
+       "answer": "Near bus and tram stops",
+       "explain": "Rule 206 mentions bus and tram stops.",
+       "topic": "How the hazard perception test works"
+      },
+      {
+       "question": "Unlike the multiple-choice part, what can you NOT do in hazard perception?",
+       "kind": "choice",
+       "options": [
+        "Review or change your responses",
+        "Watch the clips",
+        "Click the mouse",
+        "Take a break before it"
+       ],
+       "answer": "Review or change your responses",
+       "explain": "You only get one attempt at each clip.",
+       "topic": "How the hazard perception test works"
+      },
+      {
+       "question": "Must you pass both parts of the theory test?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No, one is enough",
+        "Only hazard perception",
+        "Only multiple choice"
+       ],
+       "answer": "Yes",
+       "explain": "GOV.UK says you must pass both parts.",
+       "topic": "Scoring and the pass mark"
+      },
+      {
+       "question": "How many points are available in hazard perception?",
+       "kind": "choice",
+       "options": [
+        "75",
+        "50",
+        "44",
+        "14"
+       ],
+       "answer": "75",
+       "explain": "The pass mark table shows 75 points available.",
+       "topic": "Scoring and the pass mark"
+      },
+      {
+       "question": "Course calculation: 44 out of 75 is about what percentage?",
+       "kind": "choice",
+       "options": [
+        "59%",
+        "86%",
+        "44%",
+        "75%"
+       ],
+       "answer": "59%",
+       "explain": "44 ÷ 75 is about 0.59.",
+       "topic": "Scoring and the pass mark"
+      },
+      {
+       "question": "What does the failure letter tell you?",
+       "kind": "choice",
+       "options": [
+        "Which parts you did not score enough points on",
+        "Your examiner's name",
+        "Your driving test date",
+        "Nothing"
+       ],
+       "answer": "Which parts you did not score enough points on",
+       "explain": "GOV.UK says it tells you what to practise.",
+       "topic": "Scoring and the pass mark"
+      },
+      {
+       "question": "How long must you wait before retaking the theory test?",
+       "kind": "choice",
+       "options": [
+        "At least 3 working days",
+        "At least 10 working days",
+        "2 years",
+        "No wait"
+       ],
+       "answer": "At least 3 working days",
+       "explain": "GOV.UK says at least 3 working days.",
+       "topic": "Scoring and the pass mark"
+      },
+      {
+       "question": "Do you pay again to retake the theory test?",
+       "kind": "choice",
+       "options": [
+        "Yes, the full amount",
+        "No, retakes are free",
+        "Half price",
+        "Only for hazard perception"
+       ],
+       "answer": "Yes, the full amount",
+       "explain": "The costs page says you pay the full amount again.",
+       "topic": "Scoring and the pass mark"
+      },
+      {
+       "question": "What do you need the pass certificate number for?",
+       "kind": "choice",
+       "options": [
+        "To book and take your driving test",
+        "To apply for a provisional licence",
+        "To buy insurance",
+        "To get L plates"
+       ],
+       "answer": "To book and take your driving test",
+       "explain": "GOV.UK says you need it when you book and take your driving test.",
+       "topic": "Scoring and the pass mark"
+      },
+      {
+       "question": "According to Rule 126, what speed should you drive at?",
+       "kind": "choice",
+       "options": [
+        "One that lets you stop well within the distance you can see to be clear",
+        "Always the speed limit",
+        "As fast as other traffic",
+        "Under 20 mph everywhere"
+       ],
+       "answer": "One that lets you stop well within the distance you can see to be clear",
+       "explain": "This is Rule 126's wording.",
+       "topic": "Scoring and the pass mark"
+      },
+      {
+       "question": "Where does GOV.UK link for free hazard perception practice?",
+       "kind": "choice",
+       "options": [
+        "Its 'Take a practice theory test' page",
+        "NI Direct",
+        "The examiner guidance",
+        "The Highway Code introduction"
+       ],
+       "answer": "Its 'Take a practice theory test' page",
+       "explain": "The practice page offers 3 free clips.",
+       "topic": "Practising hazard perception"
+      },
+      {
+       "question": "What did Safe Driving for Life list as the starting price for The Official DVSA Guide to Hazard Perception on 2026-12-16?",
+       "kind": "choice",
+       "options": [
+        "From £10.00",
+        "From £24.00",
+        "£4.99",
+        "£62"
+       ],
+       "answer": "From £10.00",
+       "explain": "The shop listed it from £10.00. It is optional.",
+       "topic": "Practising hazard perception"
+      },
+      {
+       "question": "What was the 365-day price of DVSA's theory test kit on 2026-12-16?",
+       "kind": "choice",
+       "options": [
+        "£30.00",
+        "£15.00",
+        "£20.00",
+        "£39.99"
+       ],
+       "answer": "£30.00",
+       "explain": "The kit page listed 365 days at £30.00.",
+       "topic": "Practising hazard perception"
+      },
+      {
+       "question": "Which official app does GOV.UK list for hazard perception?",
+       "kind": "choice",
+       "options": [
+        "The Official DVSA Hazard Perception app",
+        "A racing game",
+        "A sat nav app",
+        "A parking app"
+       ],
+       "answer": "The Official DVSA Hazard Perception app",
+       "explain": "GOV.UK lists it for Apple and Android.",
+       "topic": "Practising hazard perception"
+      },
+      {
+       "question": "What does Ready to Pass? skill 10 say about scanning?",
+       "kind": "choice",
+       "options": [
+        "Use scanning techniques to look well ahead and prioritise how to respond",
+        "Only look at the car in front",
+        "Look at your phone at red lights",
+        "Scan only in car parks"
+       ],
+       "answer": "Use scanning techniques to look well ahead and prioritise how to respond",
+       "explain": "This is the skill 10 wording.",
+       "topic": "Practising hazard perception"
+      },
+      {
+       "question": "Which road users does Ready to Pass? say to anticipate?",
+       "kind": "choice",
+       "options": [
+        "People walking, cycling, riding motorcycles, driving large vehicles or emergency vehicles, and animals",
+        "Only lorries",
+        "Only other cars",
+        "Only cyclists"
+       ],
+       "answer": "People walking, cycling, riding motorcycles, driving large vehicles or emergency vehicles, and animals",
+       "explain": "Skill 10 lists them all.",
+       "topic": "Practising hazard perception"
+      },
+      {
+       "question": "When naming hazards aloud as a passenger, what should you do first?",
+       "kind": "choice",
+       "options": [
+        "Agree with the driver so you do not distract them",
+        "Turn up the radio",
+        "Do it without asking",
+        "Film the drive"
+       ],
+       "answer": "Agree with the driver so you do not distract them",
+       "explain": "This is the course's safety suggestion.",
+       "topic": "Practising hazard perception"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

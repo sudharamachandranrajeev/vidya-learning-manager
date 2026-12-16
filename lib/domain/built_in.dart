@@ -107,6 +107,17 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/prince2/module-3.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'The UK driving test',
+    about: 'Provisional licence, theory and hazard perception, the practical test, and a lesson plan.',
+    modules: [
+      'assets/plans/driving-test/module-1.json',
+      'assets/plans/driving-test/module-2.json',
+      'assets/plans/driving-test/module-3.json',
+      'assets/plans/driving-test/module-4.json',
+      'assets/plans/driving-test/module-5.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

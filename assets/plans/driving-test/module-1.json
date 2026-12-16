@@ -1,0 +1,1072 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "The UK driving test",
+  "goal": "Get your provisional licence, pass the theory test (multiple choice and hazard perception) and the practical test, with a lesson-by-lesson plan.",
+  "overview": {
+   "job": "Learner drivers in England, Scotland and Wales (Northern Ireland differs, and the course says where)",
+   "personSpec": [
+    "Has a provisional licence and meets the eyesight and supervision rules",
+    "Knows the Highway Code, including the hierarchy of road users, signs, speed limits and stopping distances",
+    "Passes hazard perception by spotting developing hazards early",
+    "Meets the practical test standard: show me, tell me, manoeuvres, independent driving, and few faults"
+   ],
+   "entryLevel": "Age 15 years 9 months to apply for a provisional licence; 17 to drive a car on the road.",
+   "hours": 19,
+   "schedule": "Study the theory at 8 to 10 hours a week, alongside driving lessons. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 3 hours\n- Module 4: about 4 hours\n- Module 5: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards. Driving lessons follow module 5's plan at your instructor's pace.",
+   "afterJob": "After you pass, read module 5's last lesson: the new-driver rules, and consider more training for motorways and night driving.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. Getting started",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module gets you ready to start learning to drive in England, Scotland or Wales.\n\nYou will learn how to:\n\n- **get your provisional licence**: who can apply, how, and what it costs;\n- **meet the eyesight rules**, and what happens on test day if you do not;\n- **practise legally** with family or friends, with L plates and insurance;\n- **choose an approved driving instructor** with the official GOV.UK service.\n\nAll facts come from GOV.UK and DVSA pages, as of 2026-12-16. Fees and rules can change, so check GOV.UK before you act. Northern Ireland has different rules: use NI Direct there. Nothing in this module needs you to buy anything. All people in the examples are made up.\n\nContains public sector information licensed under the Open Government Licence v3.0. This course is not made or approved by DVSA or DVLA.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "Your provisional driving licence",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can list the six steps in GOV.UK's learn to drive guide.",
+      "By the end you can state who can apply for a provisional licence.",
+      "By the end you can give the cost of applying online and by post, as of 2026-12-16.",
+      "By the end you can describe how to apply online and how long it takes.",
+      "By the end you can list a learner's legal duties."
+     ],
+     "details": "## Where to start\n\nGOV.UK has a step-by-step guide called [Learn to drive a car: step by step](https://www.gov.uk/learn-to-drive-a-car). It sets out six steps, in this order:\n\n1. Check you're allowed to drive.\n2. Get a provisional licence.\n3. Driving lessons and practice (and prepare for your theory test).\n4. Book and manage your theory test.\n5. Book and manage your driving test.\n6. When you pass.\n\nThis course follows the same order. This lesson covers step 2. All facts are as of 2026-12-16. Fees and rules can change, so always check the GOV.UK page before you apply.\n\nThis course is for learners in England, Scotland and Wales (Great Britain). Northern Ireland has its own licence and test services. Where GOV.UK says the rules are different there, the course says so and points you to NI Direct. It does not teach the Northern Ireland rules.\n\n## What a provisional licence is for\n\nThe GOV.UK page [Apply for your first provisional driving licence](https://www.gov.uk/apply-first-provisional-driving-licence) says you get your first provisional licence \"from DVLA online\". DVLA is the Driver and Vehicle Licensing Agency.\n\n\nGOV.UK's guide [Driving lessons and learning to drive: Overview](https://www.gov.uk/driving-lessons-learning-to-drive) says: \"You must have a provisional driving licence for Great Britain or Northern Ireland when you're learning to drive or ride.\"\n\nYou also need it to book your theory test. The [Theory test: cars: Booking your test](https://www.gov.uk/theory-test) page says: \"You must have a provisional driving licence to book your theory test.\"\n\n## Who can apply\n\nThe GOV.UK page [Apply for your first provisional driving licence](https://www.gov.uk/apply-first-provisional-driving-licence) says that to apply you must:\n\n- \"be at least 15 years and 9 months old\"\n- \"be able to read a number plate from 20 metres away\"\n- \"have been given permission to live in Great Britain (England, Scotland and Wales) for at least 185 days\"\n\nYou can apply before you are old enough to drive. The overview page says: \"You can apply for a provisional driving licence when you're 15 years and 9 months old.\" It also says: \"You can usually start driving a car when you're 17.\"\n\nThere are some exceptions to the age rule. For example, the theory test page says you can take the theory test from your 16th birthday if you get, or have applied for, the higher weekly rate of the mobility part of Personal Independence Payment (PIP). The overview page says: \"The rules are different if you have a disability or long-term health condition.\" Check the GOV.UK service \"Check what vehicles you can drive and when\" if this applies to you.\n\n## How much it costs (as of 2026-12-16)\n\n| How you apply | Cost |\n|---|---|\n| Online with DVLA | £34 |\n| By post, using form D1 | £43 |\n\nThe page says: \"It costs £34 to apply online.\" For a postal application, it says you send form D1 \"along with a cheque or postal order for £43\". Form D1 is \"available from most Post Offices\".\n\n## How to apply online\n\n1. Go to the GOV.UK page and select **Start now**.\n2. Sign in, or create sign-in details. The page says: \"You'll be told when you sign in if you need to prove your identity.\" This \"usually involves using photo ID like a passport\".\n3. Fill in the form and pay by card.\n4. Wait for the email. The page says: \"DVLA will send you a confirmation email once you've applied.\"\n\nThe page says: \"Your licence should arrive within one week if you apply online.\" It adds that it \"may take longer if DVLA need to make additional checks\".\n\nOnly apply through GOV.UK. Course suggestion: if a website charges more than the GOV.UK fee, close it and go back to GOV.UK.\n\n## Your legal duties as a learner\n\nGOV.UK's page [Legal obligations of drivers and riders](https://www.gov.uk/legal-obligations-drivers-riders) lists what you must do before you drive. Under \"Learner drivers\" it says you must:\n\n- \"be supervised by a qualified driver (except if riding a motorcycle)\"\n- \"display L plates (L plates or D plates in Wales)\"\n\nThe car must also be taxed, have an MOT if it needs one, and be roadworthy. The page adds: \"You must also have a minimum of third party insurance that covers your use of the vehicle.\" Lesson 3 covers supervision, plates and insurance.\n\n## Keep your licence details up to date\n\nThe same page says you must tell DVLA if you change your name or address, or \"have or develop a medical condition\". Lesson 2 covers eyesight conditions.\n\n## Northern Ireland\n\nThe step-by-step guide is for Great Britain. GOV.UK says there are different services in Northern Ireland, for example for booking tests. If you live in Northern Ireland, use NI Direct instead of this course's details.\n",
+     "keyTerms": [
+      {
+       "term": "Provisional driving licence",
+       "meaning": "The licence you must hold while you learn to drive."
+      },
+      {
+       "term": "DVLA",
+       "meaning": "Driver and Vehicle Licensing Agency. It issues driving licences."
+      },
+      {
+       "term": "DVSA",
+       "meaning": "Driver and Vehicle Standards Agency. You book theory and driving tests through its services."
+      },
+      {
+       "term": "Form D1",
+       "meaning": "The paper form to apply for a driving licence by post."
+      },
+      {
+       "term": "Great Britain",
+       "meaning": "England, Scotland and Wales."
+      },
+      {
+       "term": "Third party insurance",
+       "meaning": "GOV.UK: the legal minimum. It covers damage or injury to any other person, vehicle, animal or property."
+      }
+     ],
+     "example": "**Situation (made up):** Sam lives in Leeds and turns 15 years and 9 months old next week.\n\n**What Sam does, step by step:**\n\n1. **Opens the GOV.UK step-by-step guide.** Why: it shows the order of everything, from licence to test.\n2. **Checks the three conditions.** Sam's age will be at least 15 years and 9 months, Sam can read a number plate from 20 metres, and Sam has lived in Great Britain for years.\n3. **Applies online through GOV.UK.** Why: it costs £34 online, compared with £43 by post (as of 2026-12-16).\n4. **Signs in and proves identity with a passport.** Why: the service may ask for photo ID.\n5. **Waits for the confirmation email, then the licence.** Why: online licences should arrive within one week.\n6. **Plans to start driving lessons after turning 17.** Why: you can usually start driving a car at 17.\n\n**Why this works:** Sam uses the official service, pays the lowest fee and knows what comes next.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Apply for your first provisional driving licence",
+       "url": "https://www.gov.uk/apply-first-provisional-driving-licence",
+       "source": "GOV.UK",
+       "section": "How much it costs",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Learn to drive a car: step by step",
+       "url": "https://www.gov.uk/learn-to-drive-a-car",
+       "source": "GOV.UK",
+       "section": "Get a provisional licence",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Legal obligations of drivers and riders",
+       "url": "https://www.gov.uk/legal-obligations-drivers-riders",
+       "source": "GOV.UK",
+       "section": "Learner drivers",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Make your learner start sheet",
+       "instructions": "1. Open the GOV.UK page 'Apply for your first provisional driving licence'.\n2. Write down the three conditions to apply.\n3. Write the online and postal costs, with today's date.\n4. Write the date you will be 15 years and 9 months old, and 17.\n5. List the two things a learner must do from 'Legal obligations of drivers and riders'.",
+       "doneWhen": "Your sheet has the three conditions, both costs with a date, your two key dates and the two learner duties.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the youngest age you can apply for a provisional licence?",
+       "kind": "choice",
+       "options": [
+        "15 years and 9 months",
+        "17 years",
+        "16 years",
+        "15 years"
+       ],
+       "answer": "15 years and 9 months",
+       "explain": "GOV.UK says you must be at least 15 years and 9 months old."
+      },
+      {
+       "question": "As of 2026-12-16, how much does it cost to apply for a first provisional licence online?",
+       "kind": "choice",
+       "options": [
+        "£34",
+        "£43",
+        "£23",
+        "£62"
+       ],
+       "answer": "£34",
+       "explain": "GOV.UK says it costs £34 to apply online."
+      },
+      {
+       "question": "How much does a postal application cost, as of 2026-12-16?",
+       "kind": "choice",
+       "options": [
+        "£43",
+        "£34",
+        "£75",
+        "Free"
+       ],
+       "answer": "£43",
+       "explain": "You send form D1 with a cheque or postal order for £43."
+      },
+      {
+       "question": "How far away must you be able to read a number plate?",
+       "kind": "choice",
+       "options": [
+        "20 metres",
+        "10 metres",
+        "50 metres",
+        "5 metres"
+       ],
+       "answer": "20 metres",
+       "explain": "This is one of the conditions to apply."
+      },
+      {
+       "question": "How long should an online licence take to arrive?",
+       "kind": "choice",
+       "options": [
+        "Within one week, unless DVLA needs more checks",
+        "Six months",
+        "Same day",
+        "Three months"
+       ],
+       "answer": "Within one week, unless DVLA needs more checks",
+       "explain": "GOV.UK says within one week if you apply online."
+      },
+      {
+       "question": "What is step 2 in GOV.UK's learn to drive a car guide?",
+       "kind": "choice",
+       "options": [
+        "Get a provisional licence",
+        "Book your driving test",
+        "When you pass",
+        "Book your theory test"
+       ],
+       "answer": "Get a provisional licence",
+       "explain": "Step 1 is checking you're allowed to drive; step 2 is getting a provisional licence."
+      },
+      {
+       "question": "Which of these must a learner do, according to 'Legal obligations of drivers and riders'?",
+       "kind": "choice",
+       "options": [
+        "Display L plates (or D plates in Wales)",
+        "Drive only at night",
+        "Carry a passport",
+        "Use the motorway weekly"
+       ],
+       "answer": "Display L plates (or D plates in Wales)",
+       "explain": "The page lists displaying L plates and being supervised."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "A friend aged 16 asks how to get a provisional licence. Explain who can apply, how, and what it costs.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Eyesight rules for driving",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can state the three standards of vision for car drivers.",
+      "By the end you can explain when you must wear glasses or contact lenses.",
+      "By the end you can say when you must tell DVLA about an eyesight problem.",
+      "By the end you can describe the eyesight check on the driving test and what happens if you fail it."
+     ],
+     "details": "## Why eyesight matters\n\nYou cannot apply for a licence, or pass the driving test, unless you meet the eyesight rules. This lesson uses GOV.UK's page [Driving eyesight rules](https://www.gov.uk/driving-eyesight-rules). All facts are as of 2026-12-16.\n\n## The standards of vision for driving\n\nThe page lists three things for car drivers.\n\n**1. The number plate check.** \"You must be able to read a number plate from 20 metres away (about the length of 5 parked cars).\" You can wear glasses or contact lenses if you use them for driving.\n\n**2. Visual acuity.** You must have \"a visual acuity of at least decimal 0.5 (6/12) measured on the Snellen scale\". Glasses or contact lenses are allowed. This is measured using both eyes together, or in one eye if you only have sight in one eye.\n\n**3. Field of vision.** \"You must also have an adequate field of vision - your optician can tell you about this and do a test.\"\n\nCourse description: visual acuity is how sharply you can see. The Snellen scale is the letter chart an optician uses. Your field of vision is how wide an area you can see without moving your eyes.\n\nLorry and bus drivers have higher standards. The page lists them separately, and they are not covered here.\n\n## Glasses and contact lenses\n\nThe page opens with this rule: \"You must wear glasses or contact lenses every time you drive if you need them to meet the 'standards of vision for driving'.\"\n\nCourse suggestion: keep a spare pair of glasses in the car if you need them to drive.\n\n## When to tell DVLA\n\nThe page says: \"You must tell DVLA if you've got any problem with your eyesight that affects both of your eyes, or the remaining eye if you only have one eye.\"\n\nIt also says what you do not need to report: \"This does not include being short or long sighted or colour blind.\" You also do not need to say if you've had surgery to correct short sight and can meet the standards.\n\nGOV.UK has an \"A to Z of medical conditions that could affect your driving\" to check if you need to tell DVLA.\n\nIf you report a condition that affects your vision, DVLA may send you for an eyesight test with its contracted optician. The page says: \"You do not have to pay for the test.\" If you choose another optician, the test must include an \"Esterman visual test\", and you pay for it yourself.\n\nThe page warns: \"You could be prosecuted if you drive without meeting the standards of vision for driving.\"\n\n## The eyesight check on your driving test\n\nYour practical driving test starts with an eyesight check. GOV.UK's page [Driving test: cars: What happens during the test](https://www.gov.uk/driving-test/what-happens-during-test) says you'll have to read a number plate from a distance of:\n\n- \"20 metres for vehicles with a new-style number plate\"\n- \"20.5 metres for vehicles with an old-style number plate\"\n\nNew-style plates start with 2 letters followed by 2 numbers, such as AB51 ABC.\n\nThe examiner guidance, [Carrying out driving tests: examiner guidance - 1. Car driving test](https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test), adds detail. The plate must be fixed to a motor vehicle, and its letters and figures must be \"79mm high and 50mm wide\". The check can happen \"in good daylight, or in poor light with or without artificial lighting (such as street lights or car headlights)\".\n\n## If you fail the eyesight check\n\nThis is serious. The eyesight rules page says: \"If you cannot, you'll fail your driving test and the test will not continue. DVLA will be told and your licence will be revoked.\"\n\nWhen you reapply, \"DVLA will ask you to have an eyesight test with DVSA\". This takes place at a driving test centre. You then still have to pass the standard eyesight check at your next practical test.\n\n## Check yourself before you learn\n\nCourse suggestion (made up method): ask a friend to stand by a parked car. Pace out about 20 metres. That is \"about the length of 5 parked cars\", as the page says. Try to read the plate. Do this in daylight and at dusk. If you struggle, see an optician before you book lessons.\n\nThis home check does not replace an eye test. Only an optician can test your visual acuity and field of vision.\n",
+     "keyTerms": [
+      {
+       "term": "Standards of vision for driving",
+       "meaning": "The eyesight rules every driver must meet."
+      },
+      {
+       "term": "Visual acuity",
+       "meaning": "Course description: how sharply you can see. Drivers need at least decimal 0.5 (6/12)."
+      },
+      {
+       "term": "Snellen scale",
+       "meaning": "Course description: the letter chart opticians use to measure visual acuity."
+      },
+      {
+       "term": "Field of vision",
+       "meaning": "Course description: how wide an area you can see. Drivers need an adequate field."
+      },
+      {
+       "term": "Esterman visual test",
+       "meaning": "A field of vision test. DVLA needs it if you use your own optician."
+      },
+      {
+       "term": "Revoked",
+       "meaning": "Cancelled. Your licence is revoked if you fail the test's eyesight check."
+      }
+     ],
+     "example": "**Situation (made up):** Priya wears glasses for distance. She has her first driving lesson next week.\n\n**What Priya does, step by step:**\n\n1. **Reads the GOV.UK eyesight rules.** Why: she needs to know if her glasses count.\n2. **Checks the number plate distance with her glasses on.** She reads a plate at about 20 metres. Why: glasses are allowed if she uses them for driving.\n3. **Books a routine eye test.** Why: only an optician can check her visual acuity and field of vision.\n4. **Checks whether she must tell DVLA.** She is short sighted, which GOV.UK says she does not need to report.\n5. **Keeps her glasses with her licence.** Why: she must wear them every time she drives.\n\n**Why this works:** Priya meets the standards before she drives, and she will not fail the eyesight check on test day.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Driving eyesight rules",
+       "url": "https://www.gov.uk/driving-eyesight-rules",
+       "source": "GOV.UK",
+       "section": "Standards of vision for driving",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Driving test: cars: What happens during the test",
+       "url": "https://www.gov.uk/driving-test/what-happens-during-test",
+       "source": "GOV.UK",
+       "section": "Eyesight check",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 4
+      },
+      {
+       "type": "practice task",
+       "title": "Do a number plate check",
+       "instructions": "1. With a friend, find a parked car in daylight.\n2. Pace out about 20 metres (about the length of 5 parked cars).\n3. Wear your glasses or lenses if you use them to drive.\n4. Read the plate aloud and ask your friend to check it.\n5. Write down the result and the date. If you could not read it, book an eye test before you drive.",
+       "doneWhen": "You have a dated record of the check, and an eye test booked if you could not read the plate.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "From how far must a car driver be able to read a number plate?",
+       "kind": "choice",
+       "options": [
+        "20 metres",
+        "15 metres",
+        "30 metres",
+        "50 metres"
+       ],
+       "answer": "20 metres",
+       "explain": "GOV.UK says 20 metres, about the length of 5 parked cars."
+      },
+      {
+       "question": "What minimum visual acuity do car drivers need?",
+       "kind": "choice",
+       "options": [
+        "Decimal 0.5 (6/12) on the Snellen scale",
+        "Decimal 0.1 (6/60)",
+        "Decimal 0.8 (6/7.5) in each eye",
+        "Perfect 6/6 vision"
+       ],
+       "answer": "Decimal 0.5 (6/12) on the Snellen scale",
+       "explain": "This is the standard on GOV.UK. 0.8 is for lorry and bus drivers' best eye."
+      },
+      {
+       "question": "When must you wear glasses or contact lenses?",
+       "kind": "choice",
+       "options": [
+        "Every time you drive, if you need them to meet the standards",
+        "Only on motorways",
+        "Only at night",
+        "Only on the driving test"
+       ],
+       "answer": "Every time you drive, if you need them to meet the standards",
+       "explain": "GOV.UK says every time you drive."
+      },
+      {
+       "question": "Which of these do you NOT need to tell DVLA about?",
+       "kind": "choice",
+       "options": [
+        "Being short sighted",
+        "A problem that affects both eyes",
+        "A problem in your only eye",
+        "A condition DVLA lists as affecting vision"
+       ],
+       "answer": "Being short sighted",
+       "explain": "GOV.UK says short or long sight and colour blindness are not included."
+      },
+      {
+       "question": "How far away is the number plate on the test for an old-style plate?",
+       "kind": "choice",
+       "options": [
+        "20.5 metres",
+        "20 metres",
+        "25 metres",
+        "10 metres"
+       ],
+       "answer": "20.5 metres",
+       "explain": "It is 20 metres for new-style plates and 20.5 metres for old-style plates."
+      },
+      {
+       "question": "What happens if you fail the eyesight check at the start of your driving test?",
+       "kind": "choice",
+       "options": [
+        "You fail, the test ends, and your licence is revoked",
+        "You get one driving fault",
+        "The examiner reads the plate for you",
+        "You do the check again at the end"
+       ],
+       "answer": "You fail, the test ends, and your licence is revoked",
+       "explain": "GOV.UK says the test will not continue and DVLA will revoke your licence."
+      },
+      {
+       "question": "Do you pay if DVLA sends you for an eyesight test with its contracted optician?",
+       "kind": "choice",
+       "options": [
+        "No, you do not have to pay",
+        "Yes, £34",
+        "Yes, £62",
+        "Only if you fail"
+       ],
+       "answer": "No, you do not have to pay",
+       "explain": "GOV.UK says you do not have to pay for that test."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Explain the eyesight rules for car drivers, and what happens on the driving test if you cannot read the number plate.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Practising with family or friends",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can state the three rules for a supervising driver.",
+      "By the end you can list what is illegal when practising with family or friends.",
+      "By the end you can explain the rules for L and D plates.",
+      "By the end you can describe the basic insurance a learner needs."
+     ],
+     "details": "## Practice between lessons\n\nYou can practise with family or friends as well as having lessons. GOV.UK's guide [Driving lessons and learning to drive: Practising with family or friends](https://www.gov.uk/driving-lessons-learning-to-drive/practising-with-family-or-friends) sets the rules. All facts are as of 2026-12-16.\n\n## Who can supervise you\n\nAnyone you practise with (without paying them) must:\n\n- \"be over 21\"\n- \"be qualified to drive the type of vehicle you want to learn in\"\n- \"have had their full driving licence for 3 years (from the UK, the EU, Switzerland, Norway, Iceland or Liechtenstein)\"\n\nThe page gives an example: they \"must have a manual car licence if they're supervising you in a manual car\".\n\nThe penalty is high. GOV.UK says: \"You can be fined up to £1,000 and get up to 6 penalty points on your provisional licence if you drive without the right supervision.\"\n\n## Things that are illegal\n\nThe page says it's illegal for:\n\n- \"your friend or family member to use a mobile phone while supervising you\"\n- \"you to drive on the motorway when practising with family or friends\"\n\nThe overview page explains when motorways are allowed. You can only drive on them if you're in England, Scotland or Wales, you're \"with an approved driving instructor\", and \"the car is fitted with dual controls\".\n\n## When and how fast you can drive\n\nThe overview page says: \"You can drive at any time, day and night.\" It also says that in England, Scotland and Wales the speed limits with L plates \"are the same as when you've passed your test\". Northern Ireland has different learner rules.\n\n## L plates\n\nThe guide [Driving lessons and learning to drive: Using 'L' and 'P' plates](https://www.gov.uk/driving-lessons-learning-to-drive/using-l-and-p-plates) says: \"You must put an L plate on the front and back of your vehicle so they can be seen easily.\" In Wales, you can use a D plate instead.\n\nAn L or D plate must have \"a red L or D on a white background\" and be the right size. You can get up to 6 penalty points if you do not display an L plate, or if it's not the right size. The page adds: \"You should take L plates off your vehicle when it's not being used by a learner.\"\n\n## Insurance basics\n\nThe law says you must be insured to drive. GOV.UK's page [Vehicle insurance: Overview](https://www.gov.uk/vehicle-insurance) says: \"You must have motor insurance to drive your vehicle on UK roads.\" It also says: \"Third party insurance is the legal minimum.\" That covers damage or injury to other people and their property. It \"does not cover any other costs like repair to your own vehicle\".\n\nFor learners, the practice page says:\n\n- If you practise in a car you own, \"You need your own insurance as a learner driver\". Your family member or friend \"will usually be covered on this\".\n- If you practise in someone else's car, you either need to be covered by the owner's policy as a learner driver, or take out your own policy that covers you in that car.\n- \"Some insurance companies require the person supervising you to be over 25 years old.\"\n\nThe penalty for no insurance is severe: \"You can get an unlimited fine, be banned from driving and get up to 8 penalty points for driving without insurance.\"\n\nCourse suggestion: before your first practice, ask the insurer in writing whether you are covered as a learner and whether the supervisor's age matters. This course does not recommend any insurer.\n\n## Record your practice\n\nDVSA has a form called [Record your private practice when you're learning to drive](https://www.gov.uk/government/publications/record-your-private-practice-when-youre-learning-to-drive). It says to use it \"to record any private driving practice you do with family or friends\". It includes practising \"in the dark\", \"on different types of road, like country roads or dual carriageways\" and \"in different weather conditions\". The page reminds you: \"You must not drive on a motorway when you're being supervised by someone who is not a fully-qualified approved driving instructor.\"\n\nShow the form to your instructor. That way your practice supports your lessons.\n\n## A pre-drive checklist (course suggestion)\n\nBefore each practice session, check:\n\n1. Your supervisor is over 21, has the right licence, and has held it for 3 years.\n2. You are insured as a learner for this car.\n3. L plates (or D plates in Wales) are on the front and back.\n4. Your supervisor's phone is put away.\n5. Your planned route has no motorways.\n",
+     "keyTerms": [
+      {
+       "term": "Supervising driver",
+       "meaning": "The unpaid person who sits with you while you practise."
+      },
+      {
+       "term": "L plate",
+       "meaning": "A red L on a white background, on the front and back of the car."
+      },
+      {
+       "term": "D plate",
+       "meaning": "The Welsh alternative to an L plate."
+      },
+      {
+       "term": "Dual controls",
+       "meaning": "A second set of pedals for the instructor. Needed for learner motorway driving."
+      },
+      {
+       "term": "Penalty points",
+       "meaning": "Points added to your licence for driving offences."
+      },
+      {
+       "term": "Learner driver insurance",
+       "meaning": "Course description: a policy, or cover on someone's policy, that insures you while you learn."
+      }
+     ],
+     "example": "**Situation (made up):** Jordan, 17, wants to practise in an aunt's car. The aunt, Mel, is 45 and has held a manual car licence for 20 years.\n\n**What Jordan does, step by step:**\n\n1. **Checks Mel meets the rules.** She is over 21, has a manual licence and has held it for more than 3 years.\n2. **Sorts insurance.** Jordan asks Mel's insurer whether Jordan can be added as a learner. Why: Jordan must be insured for Mel's car.\n3. **Fits L plates front and back.** Why: they are a legal duty for learners.\n4. **Plans a route on quiet local roads.** Why: learners cannot use motorways with family or friends.\n5. **Agrees that Mel's phone stays in her bag.** Why: a supervisor must not use a mobile phone.\n6. **Fills in the private practice record afterwards.** Why: Jordan's instructor can see what was practised.\n\n**Why this works:** each step meets a GOV.UK rule, so the practice is legal and useful.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Driving lessons and learning to drive: Practising with family or friends",
+       "url": "https://www.gov.uk/driving-lessons-learning-to-drive/practising-with-family-or-friends",
+       "source": "GOV.UK",
+       "section": "Insurance",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 6,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Driving lessons and learning to drive: Using 'L' and 'P' plates",
+       "url": "https://www.gov.uk/driving-lessons-learning-to-drive/using-l-and-p-plates",
+       "source": "GOV.UK",
+       "section": "P plates",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 4,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Record your private practice when you're learning to drive",
+       "url": "https://www.gov.uk/government/publications/record-your-private-practice-when-youre-learning-to-drive",
+       "source": "GOV.UK",
+       "section": "Details",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 4
+      },
+      {
+       "type": "practice task",
+       "title": "Check your practice set-up",
+       "instructions": "1. Write your supervisor's age and how long they have held their licence.\n2. Check the licence is for the right type of car (manual or automatic).\n3. Write how you are insured as a learner for this car.\n4. Check you have L plates (or D plates in Wales) for the front and back.\n5. Plan a first route with no motorways.",
+       "doneWhen": "Your notes show the supervisor meets all three rules, how you are insured, that you have plates and a route without motorways.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the minimum age for someone supervising a learner (without being paid)?",
+       "kind": "choice",
+       "options": [
+        "Over 21",
+        "Over 18",
+        "Over 25",
+        "Over 30"
+       ],
+       "answer": "Over 21",
+       "explain": "GOV.UK says they must be over 21. Some insurers ask for over 25."
+      },
+      {
+       "question": "How long must the supervisor have held a full licence?",
+       "kind": "choice",
+       "options": [
+        "3 years",
+        "1 year",
+        "5 years",
+        "10 years"
+       ],
+       "answer": "3 years",
+       "explain": "GOV.UK says 3 years."
+      },
+      {
+       "question": "Which is illegal when practising with family or friends?",
+       "kind": "choice",
+       "options": [
+        "Driving on the motorway",
+        "Driving at night",
+        "Driving in the rain",
+        "Driving on a dual carriageway"
+       ],
+       "answer": "Driving on the motorway",
+       "explain": "Motorway driving for learners needs an approved instructor and dual controls."
+      },
+      {
+       "question": "What can happen if you drive without the right supervision?",
+       "kind": "choice",
+       "options": [
+        "A fine of up to £1,000 and up to 6 penalty points",
+        "A warning letter only",
+        "Nothing",
+        "A £34 fee"
+       ],
+       "answer": "A fine of up to £1,000 and up to 6 penalty points",
+       "explain": "This is the penalty on GOV.UK."
+      },
+      {
+       "question": "Where must L plates go?",
+       "kind": "choice",
+       "options": [
+        "On the front and back of the car",
+        "Only on the back",
+        "Only inside the windscreen",
+        "On the roof"
+       ],
+       "answer": "On the front and back of the car",
+       "explain": "GOV.UK says front and back, so they can be seen easily."
+      },
+      {
+       "question": "What is the legal minimum motor insurance?",
+       "kind": "choice",
+       "options": [
+        "Third party insurance",
+        "Fully comprehensive",
+        "Breakdown cover",
+        "No insurance is needed for learners"
+       ],
+       "answer": "Third party insurance",
+       "explain": "GOV.UK says third party insurance is the legal minimum."
+      },
+      {
+       "question": "What can you get for driving without insurance?",
+       "kind": "choice",
+       "options": [
+        "An unlimited fine, a ban and up to 8 penalty points",
+        "Up to 3 penalty points",
+        "A £100 fine only",
+        "A free retest"
+       ],
+       "answer": "An unlimited fine, a ban and up to 8 penalty points",
+       "explain": "This is the penalty on GOV.UK."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Your uncle offers to take you out driving. Explain what he and you must check first.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l4",
+     "title": "Choosing a driving instructor",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can explain who is allowed to charge for driving lessons.",
+      "By the end you can tell a qualified instructor's badge from a trainee's.",
+      "By the end you can use the official service to find an approved driving instructor.",
+      "By the end you can explain the rules on lesson numbers and prices."
+     ],
+     "details": "## Who can charge for lessons\n\nGOV.UK's guide [Driving lessons and learning to drive: Taking driving lessons](https://www.gov.uk/driving-lessons-learning-to-drive/taking-driving-lessons) says: \"Anyone you pay to teach you to drive must be either:\"\n\n- \"a qualified and approved driving instructor (ADI)\"\n- \"a trainee driving instructor\"\n\nADI stands for approved driving instructor. ADIs are registered with the Driver and Vehicle Standards Agency (DVSA). All facts in this lesson are as of 2026-12-16.\n\n## Check the badge\n\nThe page says instructors \"have to display a badge in their windscreen to prove they're registered\" with DVSA. They display:\n\n- \"a green badge if they're a qualified driving instructor\"\n- \"a pink badge if they're a trainee\"\n\nIf someone charges you for lessons and is not a qualified instructor or a trainee, you can report them to DVSA.\n\n## Find an instructor with the official service\n\nGOV.UK has an official service: [Find driving schools, lessons and instructors](https://www.gov.uk/find-driving-schools-and-lessons). It lets you find instructors who are approved by DVSA \"and check their grade (if they declare it)\".\n\nThe page warns: \"Approved driving instructors (ADIs) choose whether or not to be on this service, so not all ADIs will be listed.\" If your instructor is not listed, contact DVSA to check. \"You need their name and ADI number (if you have it).\"\n\n## Prices and number of lessons\n\nGOV.UK says: \"Instructors set their own prices for driving lessons - there's no minimum or maximum cost.\"\n\nIt also says: \"There's no minimum number of lessons you must have or hours you must practise driving.\" How many lessons you need \"will depend on how quickly you learn\".\n\nDVSA's Ready to Pass? campaign site says the same on its page [Keep track of your progress learning to drive](https://readytopass.campaign.gov.uk/driving-skills/track-progress-learning/): \"There is no minimum number of lessons or practice hours required.\" It adds: \"learners who combine professional lessons with private practice tend to do better in their test and become safer drivers.\"\n\n## Track your progress with the driver's record\n\nGOV.UK says you can download a form to record your progress with your instructor. DVSA calls it the driver's record ([Record your pupils’ progress learning to drive (driver’s record)](https://www.gov.uk/government/publications/keep-a-record-of-your-pupils-driving-lessons)). Ready to Pass? says it \"lets you and your instructor see at a glance which skills you need to focus on\". Module 5 uses it to build a lesson plan.\n\n## Questions to ask before you book (course suggestion)\n\nThese are the course's own suggestions. They are not DVSA rules.\n\n1. **What is your ADI number?** Check it with DVSA if they are not on the official service.\n2. **Is your badge green or pink?** Pink means a trainee.\n3. **Do you have a grade on the official service?** Some instructors declare it.\n4. **Manual or automatic car?** Course suggestion: decide early. GOV.UK mentions an 'upgrade' test, such as automatic to manual car, so the car type matters.\n5. **How will you track my progress?** Ask if they use the driver's record or a similar form.\n6. **What is your price, and your cancellation rule?** Prices vary, so compare a few.\n7. **Can I use your car for the test?** GOV.UK says most people use their instructor's car.\n\n## If something goes wrong\n\nGOV.UK says you can complain about a driving instructor \"if you're not happy with their service or behaviour\". There is a GOV.UK page for this.\n\n## Northern Ireland\n\nGOV.UK says: \"There are different rules in Northern Ireland for choosing an instructor.\" It links to NI Direct's page [Choosing a driving instructor](https://www.nidirect.gov.uk/articles/choosing-driving-instructor). If you learn in Northern Ireland, follow NI Direct, not this lesson.\n\n## How lessons and practice fit together\n\nA simple pattern (course suggestion):\n\n- **Lesson:** your instructor teaches a new skill.\n- **Practice:** you repeat it with your supervising driver, and record it on the private practice form.\n- **Next lesson:** you show your instructor, and agree the next skill.\n\nModule 5 turns this into a lesson-by-lesson plan.\n",
+     "keyTerms": [
+      {
+       "term": "ADI",
+       "meaning": "Approved driving instructor, registered with DVSA."
+      },
+      {
+       "term": "Trainee driving instructor",
+       "meaning": "Someone training to be an ADI. They display a pink badge."
+      },
+      {
+       "term": "Green badge",
+       "meaning": "Shows a qualified driving instructor."
+      },
+      {
+       "term": "Pink badge",
+       "meaning": "Shows a trainee driving instructor."
+      },
+      {
+       "term": "ADI number",
+       "meaning": "An instructor's reference. DVSA can use it to check they are qualified."
+      },
+      {
+       "term": "Driver's record",
+       "meaning": "DVSA's form for you and your instructor to track your progress."
+      }
+     ],
+     "example": "**Situation (made up):** Aled lives in Cardiff and wants lessons in a manual car.\n\n**What Aled does, step by step:**\n\n1. **Searches the official GOV.UK find an instructor service.** Why: it lists DVSA-approved instructors.\n2. **Makes a shortlist of three.** He notes any grade they declare.\n3. **Calls each one with the course's questions.** He asks for their ADI number, badge colour, price and how they track progress.\n4. **Checks an instructor who is not listed.** He contacts DVSA with the name and ADI number.\n5. **Books the instructor with a green badge who uses the driver's record.** Why: he wants a qualified instructor and clear progress tracking.\n\n**Why this works:** Aled checks that his instructor is approved before he pays.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Driving lessons and learning to drive: Taking driving lessons",
+       "url": "https://www.gov.uk/driving-lessons-learning-to-drive/taking-driving-lessons",
+       "source": "GOV.UK",
+       "section": "Check your instructor’s badge",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Find driving schools, lessons and instructors",
+       "url": "https://www.gov.uk/find-driving-schools-and-lessons",
+       "source": "GOV.UK",
+       "section": "Check a driving instructor who is not listed",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 4,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Keep track of your progress learning to drive",
+       "url": "https://readytopass.campaign.gov.uk/driving-skills/track-progress-learning/",
+       "source": "Ready to Pass? (DVSA campaign site)",
+       "section": "How long does it take to reach level 5?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Shortlist three instructors",
+       "instructions": "1. Use the GOV.UK find driving instructors service.\n2. Write down three instructors and any grade they declare.\n3. For each, note their ADI number, badge colour, price per lesson and car type.\n4. Note how each tracks progress.\n5. Choose one and write one sentence on why.",
+       "doneWhen": "You have three instructors with ADI number, badge, price, car type and tracking method, and a reasoned choice.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who can you pay to teach you to drive?",
+       "kind": "choice",
+       "options": [
+        "An approved driving instructor or a trainee driving instructor",
+        "Anyone over 21",
+        "Any family member",
+        "Anyone with a licence for 3 years"
+       ],
+       "answer": "An approved driving instructor or a trainee driving instructor",
+       "explain": "GOV.UK says anyone you pay must be an ADI or a trainee."
+      },
+      {
+       "question": "What colour badge does a trainee driving instructor display?",
+       "kind": "choice",
+       "options": [
+        "Pink",
+        "Green",
+        "Blue",
+        "Red"
+       ],
+       "answer": "Pink",
+       "explain": "Pink for trainees, green for qualified instructors."
+      },
+      {
+       "question": "Are all approved driving instructors listed on the official find an instructor service?",
+       "kind": "choice",
+       "options": [
+        "No, ADIs choose whether to be listed",
+        "Yes, every ADI",
+        "Only trainees are listed",
+        "Only instructors in Wales"
+       ],
+       "answer": "No, ADIs choose whether to be listed",
+       "explain": "GOV.UK says ADIs choose whether or not to be on the service."
+      },
+      {
+       "question": "What is the minimum number of driving lessons you must have?",
+       "kind": "choice",
+       "options": [
+        "There is no minimum",
+        "20",
+        "40",
+        "10"
+       ],
+       "answer": "There is no minimum",
+       "explain": "GOV.UK says there is no minimum number of lessons."
+      },
+      {
+       "question": "Who sets the price of driving lessons?",
+       "kind": "choice",
+       "options": [
+        "Instructors set their own prices",
+        "DVSA",
+        "DVLA",
+        "The Highway Code"
+       ],
+       "answer": "Instructors set their own prices",
+       "explain": "GOV.UK says there is no minimum or maximum cost."
+      },
+      {
+       "question": "What does DVSA need to check an instructor who is not listed?",
+       "kind": "choice",
+       "options": [
+        "Their name and ADI number (if you have it)",
+        "Their home address",
+        "Their bank details",
+        "Your theory test result"
+       ],
+       "answer": "Their name and ADI number (if you have it)",
+       "explain": "This is what the GOV.UK page asks for."
+      },
+      {
+       "question": "Where should you look if you learn to drive in Northern Ireland?",
+       "kind": "choice",
+       "options": [
+        "NI Direct",
+        "This course's rules",
+        "The Welsh Government",
+        "Ready to Pass? only"
+       ],
+       "answer": "NI Direct",
+       "explain": "GOV.UK says Northern Ireland has different rules and links to NI Direct."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d4",
+       "question": "Explain to a friend how to check that a driving instructor is approved before paying for lessons.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers the provisional licence, eyesight rules, practising with family or friends, and choosing an instructor. Facts are as of 2026-12-16 and apply to England, Scotland and Wales. You need 70% to pass. You can retake it after 2 days.\n\nContains public sector information licensed under the Open Government Licence v3.0. GOV.UK pages and The Highway Code are Crown copyright. This course is not made or approved by DVSA or DVLA.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: your learner start plan",
+       "instructions": "1. Write the date you can apply for your provisional licence, and the cost online (as of 2026-12-16).\n2. Write the three standards of vision and how you will check you meet them.\n3. Name your supervising driver and show they meet all three rules.\n4. Write how you will be insured as a learner.\n5. Shortlist an approved driving instructor and note their ADI number and badge colour.\n6. List three things you will do to stay legal when you practise.",
+       "doneWhen": "Your plan covers the licence, eyesight, supervisor, insurance, instructor and three legal checks, with dates.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which agency issues driving licences?",
+       "kind": "choice",
+       "options": [
+        "DVLA",
+        "DVSA",
+        "NI Direct",
+        "The police"
+       ],
+       "answer": "DVLA",
+       "explain": "DVLA issues licences; DVSA runs tests.",
+       "topic": "Your provisional driving licence"
+      },
+      {
+       "question": "To apply for a provisional licence, for how long must you have been given permission to live in Great Britain?",
+       "kind": "choice",
+       "options": [
+        "At least 185 days",
+        "At least 30 days",
+        "At least 365 days",
+        "No minimum"
+       ],
+       "answer": "At least 185 days",
+       "explain": "The page says you must \"have been given permission to live in Great Britain (England, Scotland and Wales) for at least 185 days\".",
+       "topic": "Your provisional driving licence"
+      },
+      {
+       "question": "At what age can you usually start driving a car?",
+       "kind": "choice",
+       "options": [
+        "17",
+        "15",
+        "16",
+        "18"
+       ],
+       "answer": "17",
+       "explain": "GOV.UK says you can usually start at 17.",
+       "topic": "Your provisional driving licence"
+      },
+      {
+       "question": "What do you need to book your theory test?",
+       "kind": "choice",
+       "options": [
+        "A provisional driving licence",
+        "A full licence",
+        "A pass certificate",
+        "An instructor's badge"
+       ],
+       "answer": "A provisional driving licence",
+       "explain": "You must have a provisional licence to book.",
+       "topic": "Your provisional driving licence"
+      },
+      {
+       "question": "What form do you use to apply by post?",
+       "kind": "choice",
+       "options": [
+        "D1",
+        "V5C",
+        "DVSA10",
+        "P60"
+       ],
+       "answer": "D1",
+       "explain": "Form D1 is available from most Post Offices.",
+       "topic": "Your provisional driving licence"
+      },
+      {
+       "question": "Which step comes last in GOV.UK's learn to drive guide?",
+       "kind": "choice",
+       "options": [
+        "When you pass",
+        "Get a provisional licence",
+        "Book your theory test",
+        "Driving lessons and practice"
+       ],
+       "answer": "When you pass",
+       "explain": "Step 6 is 'When you pass'.",
+       "topic": "Your provisional driving licence"
+      },
+      {
+       "question": "Which countries does this course's driving rules cover?",
+       "kind": "choice",
+       "options": [
+        "England, Scotland and Wales",
+        "Northern Ireland only",
+        "The whole of the EU",
+        "England only"
+       ],
+       "answer": "England, Scotland and Wales",
+       "explain": "Northern Ireland has its own services.",
+       "topic": "Your provisional driving licence"
+      },
+      {
+       "question": "About how far is 20 metres, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "About the length of 5 parked cars",
+        "About 2 parked cars",
+        "About 10 parked cars",
+        "About one bus"
+       ],
+       "answer": "About the length of 5 parked cars",
+       "explain": "This is GOV.UK's comparison.",
+       "topic": "Eyesight rules for driving"
+      },
+      {
+       "question": "What else must drivers have, besides acuity and the plate check?",
+       "kind": "choice",
+       "options": [
+        "An adequate field of vision",
+        "Perfect colour vision",
+        "Night vision goggles",
+        "A pilot's licence"
+       ],
+       "answer": "An adequate field of vision",
+       "explain": "GOV.UK lists an adequate field of vision.",
+       "topic": "Eyesight rules for driving"
+      },
+      {
+       "question": "When must you tell DVLA about an eyesight problem?",
+       "kind": "choice",
+       "options": [
+        "If it affects both eyes, or your remaining eye",
+        "Only if you are colour blind",
+        "Never",
+        "Only after a crash"
+       ],
+       "answer": "If it affects both eyes, or your remaining eye",
+       "explain": "This is the GOV.UK rule.",
+       "topic": "Eyesight rules for driving"
+      },
+      {
+       "question": "What test must another optician include if you use them instead of DVLA's?",
+       "kind": "choice",
+       "options": [
+        "An Esterman visual test",
+        "A hearing test",
+        "A theory test",
+        "A blood test"
+       ],
+       "answer": "An Esterman visual test",
+       "explain": "GOV.UK names the Esterman visual test.",
+       "topic": "Eyesight rules for driving"
+      },
+      {
+       "question": "How high must the plate's letters be in the examiner's eyesight check?",
+       "kind": "choice",
+       "options": [
+        "79mm",
+        "50mm",
+        "20mm",
+        "100mm"
+       ],
+       "answer": "79mm",
+       "explain": "The examiner guidance says 79mm high and 50mm wide.",
+       "topic": "Eyesight rules for driving"
+      },
+      {
+       "question": "What can happen if you drive without meeting the vision standards?",
+       "kind": "choice",
+       "options": [
+        "You could be prosecuted",
+        "Nothing",
+        "You get a free eye test",
+        "You must retake the theory test"
+       ],
+       "answer": "You could be prosecuted",
+       "explain": "GOV.UK warns you could be prosecuted.",
+       "topic": "Eyesight rules for driving"
+      },
+      {
+       "question": "Must a supervisor have a manual licence to supervise you in a manual car?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No",
+        "Only on motorways",
+        "Only at night"
+       ],
+       "answer": "Yes",
+       "explain": "They must be qualified to drive the type of vehicle.",
+       "topic": "Practising with family or friends"
+      },
+      {
+       "question": "When can learners drive, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "At any time, day and night",
+        "Only in daylight",
+        "Only at weekends",
+        "Only before 9pm"
+       ],
+       "answer": "At any time, day and night",
+       "explain": "GOV.UK says any time, day and night.",
+       "topic": "Practising with family or friends"
+      },
+      {
+       "question": "What do learners need to drive on a motorway?",
+       "kind": "choice",
+       "options": [
+        "An approved driving instructor and a car with dual controls",
+        "A supervisor over 25",
+        "A P plate",
+        "Nothing extra"
+       ],
+       "answer": "An approved driving instructor and a car with dual controls",
+       "explain": "The overview page lists these, in England, Scotland or Wales.",
+       "topic": "Practising with family or friends"
+      },
+      {
+       "question": "What can you use instead of an L plate in Wales?",
+       "kind": "choice",
+       "options": [
+        "A D plate",
+        "A P plate",
+        "An R plate",
+        "No plate"
+       ],
+       "answer": "A D plate",
+       "explain": "In Wales, you can use a D plate.",
+       "topic": "Practising with family or friends"
+      },
+      {
+       "question": "What colour is the letter on an L plate?",
+       "kind": "choice",
+       "options": [
+        "Red on a white background",
+        "Green on white",
+        "Black on yellow",
+        "White on blue"
+       ],
+       "answer": "Red on a white background",
+       "explain": "GOV.UK says a red L or D on a white background.",
+       "topic": "Practising with family or friends"
+      },
+      {
+       "question": "What do some insurers require of the person supervising you?",
+       "kind": "choice",
+       "options": [
+        "To be over 25",
+        "To be over 50",
+        "To be an ADI",
+        "To live with you"
+       ],
+       "answer": "To be over 25",
+       "explain": "GOV.UK says some insurers require this.",
+       "topic": "Practising with family or friends"
+      },
+      {
+       "question": "What does third party insurance not cover?",
+       "kind": "choice",
+       "options": [
+        "Repairs to your own vehicle",
+        "Injury to other people",
+        "Damage to another vehicle",
+        "Damage to property"
+       ],
+       "answer": "Repairs to your own vehicle",
+       "explain": "GOV.UK says it does not cover repair to your own vehicle.",
+       "topic": "Practising with family or friends"
+      },
+      {
+       "question": "Where must an instructor display their badge?",
+       "kind": "choice",
+       "options": [
+        "In their windscreen",
+        "On their jacket",
+        "On the roof",
+        "On the back bumper"
+       ],
+       "answer": "In their windscreen",
+       "explain": "GOV.UK says in their windscreen.",
+       "topic": "Choosing a driving instructor"
+      },
+      {
+       "question": "What colour badge shows a qualified driving instructor?",
+       "kind": "choice",
+       "options": [
+        "Green",
+        "Pink",
+        "Yellow",
+        "White"
+       ],
+       "answer": "Green",
+       "explain": "Green for qualified instructors.",
+       "topic": "Choosing a driving instructor"
+      },
+      {
+       "question": "What can you check on the official find an instructor service, if declared?",
+       "kind": "choice",
+       "options": [
+        "The instructor's grade",
+        "Their home address",
+        "Their pass rate guarantee",
+        "Their insurance policy"
+       ],
+       "answer": "The instructor's grade",
+       "explain": "The service lets you check their grade if they declare it.",
+       "topic": "Choosing a driving instructor"
+      },
+      {
+       "question": "Who can you report to if someone charges for lessons and is not qualified?",
+       "kind": "choice",
+       "options": [
+        "DVSA",
+        "DVLA",
+        "Your insurer",
+        "NI Direct"
+       ],
+       "answer": "DVSA",
+       "explain": "GOV.UK says you can report them to DVSA.",
+       "topic": "Choosing a driving instructor"
+      },
+      {
+       "question": "According to Ready to Pass?, which learners tend to do better in their test?",
+       "kind": "choice",
+       "options": [
+        "Those who combine professional lessons with private practice",
+        "Those who only practise with family",
+        "Those who take no lessons",
+        "Those who book early"
+       ],
+       "answer": "Those who combine professional lessons with private practice",
+       "explain": "This is what the Ready to Pass? page says.",
+       "topic": "Choosing a driving instructor"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

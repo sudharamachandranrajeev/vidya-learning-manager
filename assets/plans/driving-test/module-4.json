@@ -1,0 +1,1112 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "The UK driving test",
+  "goal": "Get your provisional licence, pass the theory test (multiple choice and hazard perception) and the practical test, with a lesson-by-lesson plan.",
+  "overview": {
+   "job": "Learner drivers in England, Scotland and Wales (Northern Ireland differs, and the course says where)",
+   "personSpec": [
+    "Has a provisional licence and meets the eyesight and supervision rules",
+    "Knows the Highway Code, including the hierarchy of road users, signs, speed limits and stopping distances",
+    "Passes hazard perception by spotting developing hazards early",
+    "Meets the practical test standard: show me, tell me, manoeuvres, independent driving, and few faults"
+   ],
+   "entryLevel": "Age 15 years 9 months to apply for a provisional licence; 17 to drive a car on the road.",
+   "hours": 19,
+   "schedule": "Study the theory at 8 to 10 hours a week, alongside driving lessons. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 3 hours\n- Module 4: about 4 hours\n- Module 5: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards. Driving lessons follow module 5's plan at your instructor's pace.",
+   "afterJob": "After you pass, read module 5's last lesson: the new-driver rules, and consider more training for motorways and night driving.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. The practical test",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module explains the practical car driving test in England, Scotland and Wales.\n\nYou will learn:\n\n- **the format**: four parts, how long you drive for, the eyesight check, and the rules for your car;\n- **the show me, tell me questions**: the official list of 14 and 7, and how they are marked;\n- **manoeuvres and independent driving**: stops, reversing exercises and following a sat nav or signs;\n- **faults and results**: the three fault types, the pass rule of no more than 15 driving faults, and the cost.\n\nAll facts come from GOV.UK, DVSA's examiner guidance and DVSA's Ready to Pass? site, as of 2026-12-16. All people in the examples are made up.\n\nContains public sector information licensed under the Open Government Licence v3.0. This course is not made or approved by DVSA.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "Format, length, eyesight check and your car",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can name the four parts of the car driving test.",
+      "By the end you can state how long you drive for, as of 2026-12-16.",
+      "By the end you can describe the eyesight check and what happens if you fail it.",
+      "By the end you can list what to take and the main rules for using your own car."
+     ],
+     "details": "## The four parts\n\nGOV.UK's page [Driving test: cars: What happens during the test](https://www.gov.uk/driving-test/what-happens-during-test) says: \"There are 4 parts to the driving test:\"\n\n1. \"an eyesight check\"\n2. \"‘show me, tell me’ vehicle safety questions\"\n3. \"general driving ability (including independent driving)\"\n4. \"reversing your vehicle\"\n\n\"The test is the same for both manual and automatic cars.\" All facts here are as of 2026-12-16.\n\n## How long it lasts\n\nGOV.UK says: \"You’ll drive for around 35 minutes.\"\n\nDVSA publishes the guidance its examiners follow: [Carrying out driving tests: examiner guidance - 1. Car driving test](https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test). It says: \"Regulations state that the time during which a person is required to drive on the road for a category B car test is not less than 30 minutes.\" It also says \"the total test time will last between 38 and 40 minutes.\"\n\nCategory B is the licence category for cars.\n\n## The eyesight check\n\nGOV.UK says you'll have to read a number plate from a distance of:\n\n- \"20 metres for vehicles with a new-style number plate\"\n- \"20.5 metres for vehicles with an old-style number plate\"\n\n\"New-style number plates start with 2 letters followed by 2 numbers, such as AB51 ABC.\"\n\nThe examiner guidance adds: \"The learner driver can wear glasses or contact lenses if they normally do.\"\n\nGOV.UK is clear about failing it: \"You’ll fail your driving test if you fail the eyesight check. The test will end.\" Module 1 explains the eyesight rules in full. Course suggestion: check you can read a plate at 20 metres before test day.\n\n## What to take\n\nGOV.UK's page [Driving test: cars: What to take to your test](https://www.gov.uk/driving-test/what-to-take) says you must take:\n\n- \"a car - most people use their driving instructor’s, but you can use your own car if it meets the rules\"\n- \"your UK driving licence\"\n- \"your theory test certificate if you took your theory test in Northern Ireland\"\n\n\"Your test will be cancelled and you will not get your money back if you do not take the right things with you.\"\n\nIf you lost your theory test certificate, you do not need a new one: \"Your driving examiner will check that you’ve passed your theory test before your driving test starts.\"\n\n## Using your own car\n\nGOV.UK's page [Driving test: cars: Using your own car for your test](https://www.gov.uk/driving-test/using-your-own-car) lists the rules. \"Your test will be cancelled and you’ll have to pay again if your car does not meet the rules.\" Your car must, among other things:\n\n- \"be roadworthy\"\n- \"be fitted with an extra interior rear-view mirror for the examiner\"\n- \"be able to reach at least 62mph\"\n- \"be fitted with L-plates (‘L’ or ‘D’ plates in Wales) on the front and rear\"\n- \"be taxed\"\n- \"be insured for a driving test (check with your insurance company)\"\n\nIt must also have no warning lights showing safety issues, no tyre damage, and no space-saver spare tyre fitted. If it is over 3 years old, it needs a current MOT.\n\n\"Your car must be smoke-free - this means you cannot smoke in it just before or during the test.\"\n\nSome features are fine, such as parking sensors and cruise control. But you cannot use \"self-parking\" or \"your own sat nav\" during the test. Some car models cannot be used at all, because they \"do not give the examiner all-round vision\".\n\n\"If you’re using your own car, it does not need to have dual controls.\" A hire car needs dual controls.\n\n## Who else is in the car\n\nGOV.UK says the examiner's supervisor \"might sit in on your test to watch your examiner’s performance\". If you refuse, your test can be cancelled.\n\nThe examiner will ask if you want someone to sit in the back during the test, and to be with you for the result. \"This will usually be your driving instructor, but you can take a relative or friend. They cannot take any part in the test.\" They must be over 16.\n\n## If you make a mistake\n\n\"You can carry on if you make a mistake. It might not affect your test result if it’s not serious.\" The examiner \"will only stop your test if they think your driving is a danger to other road users\".\n\nGOV.UK says Northern Ireland has a different booking service and different test costs. Use NI Direct if you live there.\n",
+     "keyTerms": [
+      {
+       "term": "Practical driving test",
+       "meaning": "Course description: the on-road test of your driving, with four parts."
+      },
+      {
+       "term": "Category B",
+       "meaning": "The licence category for cars, used in DVSA's examiner guidance."
+      },
+      {
+       "term": "New-style number plate",
+       "meaning": "Starts with 2 letters then 2 numbers, such as AB51 ABC. Read it from 20 metres."
+      },
+      {
+       "term": "Examiner guidance",
+       "meaning": "DVSA's published guidance on how examiners carry out tests."
+      },
+      {
+       "term": "Dual controls",
+       "meaning": "Extra pedals for the passenger. Your own car does not need them; a hire car does."
+      },
+      {
+       "term": "MOT",
+       "meaning": "A vehicle test. Your car needs a current MOT if it is over 3 years old."
+      }
+     ],
+     "example": "**Situation (made up):** Sam plans to take the test in a parent's car rather than the instructor's.\n\n**What Sam does, step by step:**\n\n1. **Checks the GOV.UK own-car rules** one by one. Why: the test is cancelled and Sam pays again if the car fails them.\n2. **Fits an extra interior mirror for the examiner** and L plates front and rear.\n3. **Calls the insurer** to confirm the car is insured for a driving test.\n4. **Checks the tyres** and removes the space-saver spare. Why: a space-saver spare must not be fitted.\n5. **Packs the UK driving licence.** Why: without it, the test is cancelled with no refund.\n6. **Reads a number plate at 20 metres** the week before.\n\n**Why this works:** Sam meets every listed rule, so nothing stops the test starting.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Driving test: cars: What happens during the test",
+       "url": "https://www.gov.uk/driving-test/what-happens-during-test",
+       "source": "GOV.UK",
+       "section": "How long the test lasts",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 6,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Driving test: cars: Using your own car for your test",
+       "url": "https://www.gov.uk/driving-test/using-your-own-car",
+       "source": "GOV.UK",
+       "section": "Rules about the car",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Driving test: cars: What to take to your test",
+       "url": "https://www.gov.uk/driving-test/what-to-take",
+       "source": "GOV.UK",
+       "section": "Your driving licence",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 4
+      },
+      {
+       "type": "practice task",
+       "title": "Check a test car",
+       "instructions": "1. Open GOV.UK 'Using your own car for your test'.\n2. Pick a car you could use (your instructor's or your own).\n3. Tick each rule the car meets.\n4. List anything to fix, such as an extra mirror.\n5. Write what you must take on the day.",
+       "doneWhen": "You have a ticked list of car rules, any fixes needed, and what to take.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many parts are there to the car driving test?",
+       "kind": "choice",
+       "options": [
+        "4",
+        "2",
+        "3",
+        "6"
+       ],
+       "answer": "4",
+       "explain": "GOV.UK lists 4 parts."
+      },
+      {
+       "question": "Around how long will you drive for in a standard car test?",
+       "kind": "choice",
+       "options": [
+        "35 minutes",
+        "15 minutes",
+        "65 minutes",
+        "2 hours"
+       ],
+       "answer": "35 minutes",
+       "explain": "GOV.UK says around 35 minutes."
+      },
+      {
+       "question": "From what distance must you read a new-style number plate?",
+       "kind": "choice",
+       "options": [
+        "20 metres",
+        "10 metres",
+        "20.5 metres",
+        "30 metres"
+       ],
+       "answer": "20 metres",
+       "explain": "20 metres for new-style plates; 20.5 metres for old-style."
+      },
+      {
+       "question": "What happens if you fail the eyesight check?",
+       "kind": "choice",
+       "options": [
+        "You fail the test and it ends",
+        "You get one driving fault",
+        "You carry on with glasses from the examiner",
+        "You get a second try next week for free"
+       ],
+       "answer": "You fail the test and it ends",
+       "explain": "GOV.UK says you'll fail and the test will end."
+      },
+      {
+       "question": "Does your own car need dual controls for the test?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, always",
+        "Only automatic cars",
+        "Only in Wales"
+       ],
+       "answer": "No",
+       "explain": "GOV.UK says your own car does not need dual controls."
+      },
+      {
+       "question": "Which of these must your own car have?",
+       "kind": "choice",
+       "options": [
+        "An extra interior rear-view mirror for the examiner",
+        "A dashcam filming inside",
+        "A space-saver spare tyre fitted",
+        "Your own sat nav"
+       ],
+       "answer": "An extra interior rear-view mirror for the examiner",
+       "explain": "The extra mirror is required. The others are not allowed or not required."
+      },
+      {
+       "question": "Can a friend sit in the back during your test?",
+       "kind": "choice",
+       "options": [
+        "Yes, if they are over 16, but they cannot take part",
+        "No, never",
+        "Yes, and they can give directions",
+        "Only your parent"
+       ],
+       "answer": "Yes, if they are over 16, but they cannot take part",
+       "explain": "GOV.UK says a relative or friend can, but they cannot take part."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "Describe the four parts of the driving test and what you must bring on the day.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Show me, tell me questions",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can explain when the ‘tell me’ and ‘show me’ questions are asked.",
+      "By the end you can state how a wrong answer is marked.",
+      "By the end you can answer the 14 ‘tell me’ questions in your own words.",
+      "By the end you can show the 7 ‘show me’ tasks safely in your test car."
+     ],
+     "details": "## How the questions work\n\nDVSA publishes the full list in [Car 'show me, tell me' vehicle safety questions](https://www.gov.uk/government/publications/car-show-me-tell-me-vehicle-safety-questions/car-show-me-tell-me-vehicle-safety-questions). The page says it was updated on 4 December 2017, and it is the list on GOV.UK on 2026-12-16.\n\nIt says: \"You’ll be asked 2 vehicle safety questions during your car driving test.\" The examiner asks one:\n\n- ‘tell me’ question, \"where you explain how you’d carry out a safety task\", at the start, before you drive;\n- ‘show me’ question, \"where you show how you’d carry out a safety task\", while you're driving.\n\nHow it is marked:\n\n- \"You’ll get one driving fault (sometimes called a ‘minor’) if you get one or both questions wrong.\"\n- \"You’ll fail your driving test if your driving is dangerous or potentially dangerous while you answer the ‘show me’ question.\"\n\n## The 14 ‘tell me’ questions\n\nThese are summaries of DVSA's 14 questions, with the main points of each answer. Read the GOV.UK list for the exact wording.\n\n1. **Brakes.** How you'd check they work before a journey. They should not feel spongy or slack, and the car should not pull to one side.\n2. **Tyre pressures.** Where to find them (the manufacturer's guide) and how to check them, with a reliable gauge, when tyres are cold.\n3. **Head restraint.** The rigid part should be \"at least as high as the eye or top of the ears\", and as close to the back of the head as is comfortable.\n4. **Tyre tread and condition.** \"No cuts and bulges\", and \"1.6mm of tread depth across the central three-quarters of the breadth of the tyre, and around the entire outer circumference of the tyre.\"\n5. **Headlights and tail lights.** Explain you'd operate the switch, then walk round the car.\n6. **Anti-lock brakes (ABS).** A warning light should come on if there is a fault.\n7. **Direction indicators.** Explain you'd operate the switch, then walk round the car.\n8. **Brake lights.** Operate the brake pedal and use reflections in windows or doors, or ask someone to help.\n9. **Power-assisted steering.** \"If the steering becomes heavy, the system may not be working properly.\" The list gives 2 simple checks before a journey.\n10. **Rear fog light.** How to switch it on, check the warning light, and explain when you'd use it.\n11. **Main beam.** How to switch from dipped to main beam, and check the main beam warning light.\n12. **Engine oil.** Open the bonnet, find the dipstick or oil level indicator, and check against the minimum and maximum marks.\n13. **Engine coolant.** Open the bonnet, find the high and low markings on the header tank or radiator filler cap, and describe how to top up.\n14. **Brake fluid.** Open the bonnet, find the reservoir, and check against the high and low marks.\n\nFor questions 12, 13 or 14, the list says: \"You need to open the bonnet and tell the examiner how you’d do the check\".\n\nFor 5 and 7, the list notes that, \"as this is a ‘tell me’ question, you don’t need to physically check the lights\".\n\n## The 7 ‘show me’ questions\n\nEach starts \"When it’s safe to do so, can you show me how\". You may be asked to show how you'd:\n\n1. wash and clean the rear windscreen;\n2. wash and clean the front windscreen;\n3. switch on your dipped headlights;\n4. set the rear demister;\n5. operate the horn;\n6. demist the front windscreen;\n7. open and close the side window.\n\nThese happen while you drive. Keep control of the car first.\n\n## How the examiner records it\n\nThe examiner guidance, [Carrying out driving tests: examiner guidance - 1. Car driving test](https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test), lists \"vehicle checks\" with the fault: \"incorrect answer and/or demonstration of safety check questions\".\n\n## How to practise (course suggestion)\n\nThis is the course's own method, not DVSA's.\n\n1. **Learn one area at a time:** lights, then tyres and brakes, then under the bonnet, then controls.\n2. **Practise in the car you'll use for the test.** Switches differ between cars.\n3. **Say each ‘tell me’ answer aloud** in one or two sentences.\n4. **Practise ‘show me’ tasks while parked first**, then on a quiet road with your instructor.\n5. **Ask your instructor to quiz you** at random at the start of lessons.\n\nDVSA's guide also points to Ready to Pass?, its learner site. Ready to Pass? skill 2 is \"Safety checks\" ([Basics (skills 1 to 4)](https://readytopass.campaign.gov.uk/driving-skills/basics/)).\n",
+     "keyTerms": [
+      {
+       "term": "‘Tell me’ question",
+       "meaning": "You explain how you'd carry out a safety task. Asked before you start driving."
+      },
+      {
+       "term": "‘Show me’ question",
+       "meaning": "You show how you'd carry out a safety task. Asked while you're driving."
+      },
+      {
+       "term": "Driving fault",
+       "meaning": "Sometimes called a ‘minor’. One is given if you get one or both questions wrong."
+      },
+      {
+       "term": "Tread depth",
+       "meaning": "The list says 1.6mm across the central three-quarters of the tyre, all the way round."
+      },
+      {
+       "term": "Rear demister",
+       "meaning": "Course description: the control that clears mist from the rear windscreen."
+      },
+      {
+       "term": "Head restraint",
+       "meaning": "The part above the seat back. The rigid part should be at least as high as the eye or top of the ears."
+      }
+     ],
+     "example": "**Situation (made up):** At the start of Mo's test, the examiner asks: tell me how you'd check that the brakes are working before starting a journey.\n\n**What Mo does, step by step:**\n\n1. **Listens to the whole question.** Why: it is about brakes, not brake lights.\n2. **Answers in a short sentence or two.** Mo says the brakes should not feel spongy or slack, they'd be tested on setting off, and the car should not pull to one side.\n3. **Later, while driving, gets a ‘show me’ question** about the rear demister.\n4. **Waits until it is safe**, then presses the switch without looking down for long. Why: dangerous driving during ‘show me’ means a fail.\n\n**Why this works:** Mo practised in the test car, so the answers come easily and driving stays safe.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Car 'show me, tell me' vehicle safety questions",
+       "url": "https://www.gov.uk/government/publications/car-show-me-tell-me-vehicle-safety-questions/car-show-me-tell-me-vehicle-safety-questions",
+       "source": "GOV.UK",
+       "section": "‘Tell me’ questions",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "'Show me, tell me' questions: car driving test",
+       "url": "https://www.gov.uk/government/publications/car-show-me-tell-me-vehicle-safety-questions",
+       "source": "GOV.UK",
+       "section": "Details",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 2
+      },
+      {
+       "type": "practice task",
+       "title": "Answer all 21 questions",
+       "instructions": "1. Sit in the car you'll use for your test, parked safely.\n2. Answer each of the 14 ‘tell me’ questions aloud.\n3. Find each control for the 7 ‘show me’ tasks.\n4. Mark any you were unsure of.\n5. Ask your instructor to check those next lesson.",
+       "doneWhen": "You have answered all 14 ‘tell me’ questions and found all 7 ‘show me’ controls, with a list to check.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many vehicle safety questions are you asked in the car test?",
+       "kind": "choice",
+       "options": [
+        "2",
+        "1",
+        "5",
+        "14"
+       ],
+       "answer": "2",
+       "explain": "You're asked one ‘tell me’ and one ‘show me’ question."
+      },
+      {
+       "question": "When is the ‘tell me’ question asked?",
+       "kind": "choice",
+       "options": [
+        "At the start, before you start driving",
+        "While you're driving",
+        "After the test",
+        "During the eyesight check only"
+       ],
+       "answer": "At the start, before you start driving",
+       "explain": "DVSA says at the start of your test."
+      },
+      {
+       "question": "What happens if you get one or both questions wrong?",
+       "kind": "choice",
+       "options": [
+        "You get one driving fault",
+        "You fail the test",
+        "The test ends",
+        "You get two serious faults"
+       ],
+       "answer": "You get one driving fault",
+       "explain": "DVSA says one driving fault."
+      },
+      {
+       "question": "When can a ‘show me’ question lead to a fail?",
+       "kind": "choice",
+       "options": [
+        "If your driving is dangerous or potentially dangerous while you answer it",
+        "If you answer slowly",
+        "If you ask the examiner to repeat it",
+        "Never"
+       ],
+       "answer": "If your driving is dangerous or potentially dangerous while you answer it",
+       "explain": "This is DVSA's wording."
+      },
+      {
+       "question": "What minimum tread depth does the ‘tell me’ answer give?",
+       "kind": "choice",
+       "options": [
+        "1.6mm across the central three-quarters of the tyre",
+        "3mm on the outer edge only",
+        "0.5mm anywhere",
+        "There is no minimum"
+       ],
+       "answer": "1.6mm across the central three-quarters of the tyre",
+       "explain": "The DVSA list gives 1.6mm."
+      },
+      {
+       "question": "Which is a ‘show me’ task?",
+       "kind": "choice",
+       "options": [
+        "Operate the horn",
+        "Change a tyre",
+        "Check the oil",
+        "Check the brake fluid"
+       ],
+       "answer": "Operate the horn",
+       "explain": "Oil and brake fluid are ‘tell me’ questions. Changing a tyre is not on the list."
+      },
+      {
+       "question": "For which ‘tell me’ questions must you open the bonnet?",
+       "kind": "choice",
+       "options": [
+        "Oil, coolant and brake fluid (12, 13 and 14)",
+        "Brakes and tyres",
+        "All of them",
+        "None"
+       ],
+       "answer": "Oil, coolant and brake fluid (12, 13 and 14)",
+       "explain": "The list says to open the bonnet for 12, 13 or 14."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "Answer three ‘tell me’ questions of your choice in your own words, as you would to an examiner.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Manoeuvres, independent driving and stops",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can describe independent driving and how directions are given.",
+      "By the end you can list the stops you may be asked to do.",
+      "By the end you can name the three reversing exercise options.",
+      "By the end you can explain what the examiner looks for during manoeuvres."
+     ],
+     "details": "## General driving\n\nGOV.UK's page [Driving test: cars: What happens during the test](https://www.gov.uk/driving-test/what-happens-during-test) says: \"You’ll drive in various road and traffic conditions, but not on motorways.\" All facts are as of 2026-12-16.\n\n## Independent driving\n\n\"You’ll drive independently for 20 to 35 minutes.\" You'll follow either:\n\n- \"directions from a sat nav\"\n- \"traffic signs\"\n- \"a combination of both\"\n\n\"The examiner will tell you which you have to follow.\" \"They’ll set the sat nav up for you. You cannot use your own sat nav.\"\n\nIf you cannot see a traffic sign, for example because trees cover it, the examiner gives directions until you can see the next one.\n\n**Going off the route:** \"The examiner will not give you a fault for taking a wrong turning.\" They'll help you get back on the route. DVSA's examiner guidance ([Carrying out driving tests: examiner guidance - 1. Car driving test](https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test)) agrees: \"Going off route, or needing reminders of where to go, are not in themselves faults.\"\n\n**Routes:** \"Driving test routes are not published, so you cannot check them before your test.\"\n\n## Pulling over and stops\n\nGOV.UK says you'll be asked to pull over and pull away during your test, including:\n\n- \"a normal stop at the side of the road\"\n- \"pulling out from behind a parked vehicle\"\n- \"a hill start\"\n\n\"You might also be asked to carry out an emergency stop.\" The examiner guidance says: \"An emergency stop exercise should be conducted in 1 out of every 7 driving tests.\" It also says examiners should avoid patterns, so that the choice stays random.\n\n## The reversing exercise\n\nGOV.UK says the examiner will ask you to do one of these:\n\n- \"parallel park at the side of the road\"\n- \"park in a parking bay - either by driving in and reversing out, or reversing in and driving out (the examiner will tell you which you have to do)\"\n- \"pull up on the right-hand side of the road, reverse for around 2 car lengths, and rejoin the traffic\"\n\n## What the examiner guidance adds\n\nThe examiner guidance explains how each exercise is run. Some key points:\n\n**Reverse park on the road.** You'll be asked to reverse into a parked position \"behind one parked car, when the exercise should be completed within two car lengths\" or \"between two parked cars, where the gap should be equal to about two car lengths.\"\n\n**Parking bays.** At the test centre, examiners \"should allow the learner driver to reverse into any bay of their choice\". The guidance says: \"Parking outside the bay is unacceptable.\" But learner drivers \"should not normally be penalised for crossing the lines when entering the bay\".\n\n**Forward park.** This is done \"into a parking bay in a car park along the test route\". You then reverse out to the right or left.\n\n**Pull up on the right.** You pull up on the right on a suitable road, then reverse \"for two car lengths\". If you ask for help, the examiner says you should carry out the exercise \"as if they were unaccompanied\".\n\n**Observation.** For every exercise: \"The question is not whether there is anybody there, but whether the learner driver has taken adequate observations to ensure that safety is maintained throughout the exercise.\"\n\n## How to practise (course suggestion)\n\nThe course's own suggestion, not DVSA's:\n\n1. **Practise all three reversing exercises** and both ways of bay parking. The examiner chooses, so you need all of them.\n2. **Look all round before and during every manoeuvre.** The guidance marks \"lack of effective all-round observation\".\n3. **Practise following road signs to a place** without turn-by-turn directions.\n4. **Practise with a sat nav** set up by someone else.\n5. **Practise hill starts and moving off from behind parked cars** on different roads.\n6. **Practise the emergency stop** only with your instructor, in a safe place they choose.\n\nReady to Pass? groups these as skills 17 to 20 (reversing, turning the car around, parking, emergency stop) and skill 27 (independent driving and using a sat nav). See [Manoeuvres (skills 17 to 20)](https://readytopass.campaign.gov.uk/driving-skills/manoeuvres/) and [Following routes (skill 27)](https://readytopass.campaign.gov.uk/driving-skills/following-routes/).\n",
+     "keyTerms": [
+      {
+       "term": "Independent driving",
+       "meaning": "20 to 35 minutes following a sat nav, traffic signs or both."
+      },
+      {
+       "term": "Hill start",
+       "meaning": "Course description: moving off on a slope without rolling back."
+      },
+      {
+       "term": "Emergency stop",
+       "meaning": "A stop you may be asked to do. Examiner guidance says 1 in every 7 tests."
+      },
+      {
+       "term": "Parallel park",
+       "meaning": "Reversing into a space at the side of the road behind or between parked cars."
+      },
+      {
+       "term": "Bay park",
+       "meaning": "Parking in a bay by driving in and reversing out, or reversing in and driving out."
+      },
+      {
+       "term": "Pull up on the right",
+       "meaning": "Stop on the right side of the road, reverse about 2 car lengths, then rejoin traffic."
+      },
+      {
+       "term": "All-round observation",
+       "meaning": "Looking in all directions during a manoeuvre. Lack of it is marked as a fault."
+      }
+     ],
+     "example": "**Situation (made up):** During Aisha's test, the examiner says to follow signs to the town centre. At a roundabout she takes the wrong exit.\n\n**What Aisha does, step by step:**\n\n1. **Stays calm.** Why: GOV.UK says a wrong turning is not a fault.\n2. **Keeps driving safely** and listens. The examiner helps her get back on the route.\n3. **Later, is asked to pull up on the right.** She checks mirrors and blind spots, signals, and crosses when it is safe.\n4. **Reverses about 2 car lengths**, looking all round throughout. Why: the examiner checks observation, not just accuracy.\n5. **Rejoins the traffic** safely.\n\n**Why this works:** Aisha focuses on safe driving, not on the route, and keeps good observation.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Driving test: cars: What happens during the test",
+       "url": "https://www.gov.uk/driving-test/what-happens-during-test",
+       "source": "GOV.UK",
+       "section": "Reversing your vehicle",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 6,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Carrying out driving tests: examiner guidance - 1. Car driving test",
+       "url": "https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test",
+       "source": "GOV.UK",
+       "section": "1.27 Manoeuvring exercises",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15
+      },
+      {
+       "type": "practice task",
+       "title": "Practise every manoeuvre",
+       "instructions": "1. With your instructor, list the three reversing options and both bay methods.\n2. Practise each one at least twice.\n3. After each, say where you looked and when.\n4. Practise 20 minutes of following road signs to a place.\n5. Write which manoeuvre needs most work.",
+       "doneWhen": "You have practised all options, noted your observations, and named one to improve.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How long is the independent driving part?",
+       "kind": "choice",
+       "options": [
+        "20 to 35 minutes",
+        "5 minutes",
+        "About 1 hour",
+        "There is no independent driving"
+       ],
+       "answer": "20 to 35 minutes",
+       "explain": "GOV.UK says 20 to 35 minutes."
+      },
+      {
+       "question": "Can you use your own sat nav in the test?",
+       "kind": "choice",
+       "options": [
+        "No, the examiner sets up the sat nav",
+        "Yes, any sat nav",
+        "Only a phone app",
+        "Only in Scotland"
+       ],
+       "answer": "No, the examiner sets up the sat nav",
+       "explain": "GOV.UK says you cannot use your own sat nav."
+      },
+      {
+       "question": "Is taking a wrong turning a fault?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, a serious fault",
+        "Yes, a driving fault",
+        "Yes, a dangerous fault"
+       ],
+       "answer": "No",
+       "explain": "GOV.UK says the examiner will not give you a fault for it."
+      },
+      {
+       "question": "Are driving test routes published?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, on GOV.UK",
+        "Yes, at the test centre",
+        "Only for evening tests"
+       ],
+       "answer": "No",
+       "explain": "GOV.UK says routes are not published."
+      },
+      {
+       "question": "Which roads will you not drive on in the test?",
+       "kind": "choice",
+       "options": [
+        "Motorways",
+        "Dual carriageways",
+        "Country roads",
+        "Roads in towns"
+       ],
+       "answer": "Motorways",
+       "explain": "GOV.UK says not on motorways."
+      },
+      {
+       "question": "In how many tests does the examiner guidance say an emergency stop should be done?",
+       "kind": "choice",
+       "options": [
+        "1 out of every 7",
+        "Every test",
+        "1 out of every 2",
+        "Never"
+       ],
+       "answer": "1 out of every 7",
+       "explain": "This is in DVSA's examiner guidance."
+      },
+      {
+       "question": "Which is one of the reversing exercise options?",
+       "kind": "choice",
+       "options": [
+        "Pull up on the right, reverse about 2 car lengths and rejoin traffic",
+        "Reverse around a corner for 100 metres",
+        "A three-point turn on a motorway",
+        "Reverse up a hill for 1 mile"
+       ],
+       "answer": "Pull up on the right, reverse about 2 car lengths and rejoin traffic",
+       "explain": "This is one of GOV.UK's three options."
+      },
+      {
+       "question": "For a bay park at the test centre, who chooses the bay?",
+       "kind": "choice",
+       "options": [
+        "You do",
+        "The examiner",
+        "Your instructor",
+        "The test centre manager"
+       ],
+       "answer": "You do",
+       "explain": "The guidance says examiners should allow any bay of your choice."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "Describe how independent driving works and what you would do if you went the wrong way.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l4",
+     "title": "Faults, the pass rule, results and cost",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can define the three types of driving test fault.",
+      "By the end you can state the pass rule, including the number of driving faults allowed.",
+      "By the end you can describe what happens after a pass or a fail.",
+      "By the end you can state the test cost for weekdays and evenings or weekends, as of 2026-12-16."
+     ],
+     "details": "## Three types of fault\n\nGOV.UK's page [Driving test: cars: Driving test faults and your result](https://www.gov.uk/driving-test/driving-test-faults-result) says: \"There are 3 types of faults you can make:\" All facts are as of 2026-12-16.\n\n- \"a dangerous fault - this involves actual danger to you, the examiner, the public or property\"\n- \"a serious fault - something potentially dangerous\"\n- \"a driving fault - this is not potentially dangerous, but if you keep making the same fault, it could become a serious fault\"\n\n## The pass rule\n\n\"You’ll pass your driving test if you make:\"\n\n- \"no more than 15 driving faults (sometimes called ‘minors’)\"\n- \"no serious or dangerous faults (sometimes called ‘majors’)\"\n\nSo 15 driving faults and nothing else is a pass. 16 driving faults is a fail. One serious or dangerous fault is a fail.\n\n## What else is recorded\n\nDVSA's guide [Understanding your driving test result - Car driving test](https://www.gov.uk/guidance/understanding-your-driving-test-result/car-driving-test) says: \"If the examiner had to tell you to do something or take control of the car to avoid an incident, your result will show the ‘examiner took action (ETA)’.\"\n\nDVSA's examiner guidance ([Carrying out driving tests: examiner guidance - 1. Car driving test](https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test)) lists \"eco-safe (fuel efficient) driving: not part of pass/fail criteria\".\n\n## Why people fail\n\nDVSA's Ready to Pass? page [Driving test marking, faults and results](https://readytopass.campaign.gov.uk/driving-test/driving-test-marking-faults-results/) says: \"49 out of every 100 driving tests were failed in Great Britain during November 2026\". It lists the top 10 reasons people fail. The first three are:\n\n1. \"not making effective observations at junctions\"\n2. \"not using mirrors correctly when changing direction\"\n3. \"not moving off safely\"\n\nOthers include steering control, responding to traffic lights, signs and road markings, positioning, and control during reverse parking. It adds: \"if you regularly make any of these mistakes during your driving lessons or private practice, it means you’ve still got more work to do\".\n\n## Your result\n\nReady to Pass? says the examiner will \"tell you whether you have passed or not\" and \"explain any serious or dangerous faults you made\". \"You’ll also get an email that gives you your result.\"\n\n## If you pass\n\nGOV.UK says the examiner will:\n\n- \"tell you what faults you made, if any\"\n- \"give you a pass certificate\"\n- \"ask you if you want your full licence to be sent to you automatically - give the examiner your provisional licence if you want to do this\"\n\n\"You can start driving straight away when you’ve passed your test. You do not need to wait for your full licence to arrive.\" If you do not want it sent automatically, apply for your full licence \"within 2 years of passing your test\". Module 5 covers life after passing.\n\n## If you do not pass\n\n\"The examiner will tell you what faults you made.\" Then: \"You have to book another test and pay again. You have to choose a date at least 10 working days away.\"\n\nDVSA's result guide says: \"Talk to your driving instructor about when you should rebook your test if you failed. You should only book it when they agree you’re ready.\"\n\n## Appeals\n\nYou can appeal \"if you can prove that your driving examiner did not follow the law\". Even then, \"your test result cannot be changed but you might get a refund or a free retest\". You may be able to appeal to a court within \"6 months of your driving test in England and Wales\" or \"21 days of your driving test in Scotland\". \"You might have to pay significant legal costs if your appeal is unsuccessful.\"\n\n## Cost (as of 2026-12-16)\n\nGOV.UK's page [Driving test costs](https://www.gov.uk/driving-test-cost) gives:\n\n| Car test | Weekdays | Evenings, weekends and bank holidays |\n|---|---|---|\n| Theory test | £23 | £23 |\n| Driving test | £62 | £75 |\n\n\"Tests taken from 4:30pm onwards count as evening tests.\" \"Driving test centres do not offer evening and weekend driving tests all of the time.\"\n\n\"These are the prices to book your theory test and book your driving test through GOV.UK. Unofficial websites usually charge more.\" Course suggestion: book only through GOV.UK.\n\n\"You have to pay the full amount again if you do not pass your test and want to book another one.\"\n\nDriving lessons are not part of the test fee. Module 1 explains that instructors set their own prices.\n",
+     "keyTerms": [
+      {
+       "term": "Dangerous fault",
+       "meaning": "Involves actual danger to you, the examiner, the public or property."
+      },
+      {
+       "term": "Serious fault",
+       "meaning": "Something potentially dangerous."
+      },
+      {
+       "term": "Driving fault",
+       "meaning": "Not potentially dangerous, but repeating it could make it serious. Sometimes called a ‘minor’."
+      },
+      {
+       "term": "Majors",
+       "meaning": "A common name for serious or dangerous faults."
+      },
+      {
+       "term": "ETA",
+       "meaning": "Examiner took action: the examiner had to tell you to do something or take control."
+      },
+      {
+       "term": "Evening test",
+       "meaning": "A test taken from 4:30pm onwards. It costs the higher rate."
+      }
+     ],
+     "example": "**Situation (made up):** Jo's test result shows 9 driving faults, including 4 for mirrors, and no serious or dangerous faults.\n\n**What Jo does, step by step:**\n\n1. **Checks the pass rule.** 9 is not more than 15, and there are no majors. Why: this is the GOV.UK rule.\n2. **Accepts the pass certificate** and gives the examiner the provisional licence, so the full licence is sent automatically.\n3. **Notes the 4 mirror faults.** Why: GOV.UK says repeating the same fault could become serious, and mirrors are a top fail reason.\n4. **Plans more practice on mirrors** with a supervising driver.\n5. **Drives home on the same day.** Why: you can start driving straight away after passing.\n\n**Why this works:** Jo understands the result and uses it to keep improving.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Driving test: cars: Driving test faults and your result",
+       "url": "https://www.gov.uk/driving-test/driving-test-faults-result",
+       "source": "GOV.UK",
+       "section": "Pass mark",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Driving test costs",
+       "url": "https://www.gov.uk/driving-test-cost",
+       "source": "GOV.UK",
+       "section": "Car",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 3,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Driving test marking, faults and results",
+       "url": "https://readytopass.campaign.gov.uk/driving-test/driving-test-marking-faults-results/",
+       "source": "Ready to Pass? (DVSA campaign site)",
+       "section": "Top 10 reasons for failing the driving test",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Understanding your driving test result - Car driving test",
+       "url": "https://www.gov.uk/guidance/understanding-your-driving-test-result/car-driving-test",
+       "source": "GOV.UK",
+       "section": "About your driving test result",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15
+      },
+      {
+       "type": "practice task",
+       "title": "Score a mock result",
+       "instructions": "1. Write the pass rule in your own words.\n2. Make up three test results (made up), each with a number of driving faults and any serious or dangerous faults.\n3. Decide pass or fail for each and explain why.\n4. Write the weekday and evening test costs and the date you checked them.",
+       "doneWhen": "You have three made-up results marked correctly, with reasons and dated costs.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is a serious fault?",
+       "kind": "choice",
+       "options": [
+        "Something potentially dangerous",
+        "Actual danger to someone",
+        "A fault that is never dangerous",
+        "A wrong turning"
+       ],
+       "answer": "Something potentially dangerous",
+       "explain": "GOV.UK defines a serious fault as something potentially dangerous."
+      },
+      {
+       "question": "What is the most driving faults you can have and still pass?",
+       "kind": "choice",
+       "options": [
+        "15",
+        "10",
+        "16",
+        "20"
+       ],
+       "answer": "15",
+       "explain": "No more than 15 driving faults, and no serious or dangerous faults."
+      },
+      {
+       "question": "You have 3 driving faults and 1 serious fault. What is the result?",
+       "kind": "choice",
+       "options": [
+        "Fail",
+        "Pass",
+        "Pass with a warning",
+        "Retest the same day"
+       ],
+       "answer": "Fail",
+       "explain": "Any serious or dangerous fault means a fail."
+      },
+      {
+       "question": "How much does a weekday car driving test cost, as of 2026-12-16?",
+       "kind": "choice",
+       "options": [
+        "£62",
+        "£75",
+        "£23",
+        "£124"
+       ],
+       "answer": "£62",
+       "explain": "GOV.UK gives £62 on weekdays."
+      },
+      {
+       "question": "From what time is a test counted as an evening test?",
+       "kind": "choice",
+       "options": [
+        "4:30pm",
+        "6pm",
+        "5pm",
+        "7:30pm"
+       ],
+       "answer": "4:30pm",
+       "explain": "GOV.UK says tests from 4:30pm onwards."
+      },
+      {
+       "question": "If you fail, how far away must your new test date be?",
+       "kind": "choice",
+       "options": [
+        "At least 10 working days",
+        "At least 3 working days",
+        "At least 6 months",
+        "Any date"
+       ],
+       "answer": "At least 10 working days",
+       "explain": "GOV.UK says at least 10 working days away."
+      },
+      {
+       "question": "When can you start driving on your own after passing?",
+       "kind": "choice",
+       "options": [
+        "Straight away",
+        "When your full licence arrives",
+        "After 3 weeks",
+        "After 2 years"
+       ],
+       "answer": "Straight away",
+       "explain": "GOV.UK says you do not need to wait for your full licence."
+      },
+      {
+       "question": "Which is in DVSA's top 3 reasons for failing?",
+       "kind": "choice",
+       "options": [
+        "Not making effective observations at junctions",
+        "Driving too slowly on motorways",
+        "Failing the theory test",
+        "Using a sat nav"
+       ],
+       "answer": "Not making effective observations at junctions",
+       "explain": "It is the first reason on the Ready to Pass? list."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d4",
+       "question": "Explain the three types of fault and the pass rule to a friend who is about to take the test.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 25,
+     "details": "This test covers the practical driving test: format, eyesight check, your car, show me and tell me questions, manoeuvres, independent driving, faults, results and cost. Facts are as of 2026-12-16. You need 70% to pass. You can retake it after 2 days.\n\nContains public sector information licensed under the Open Government Licence v3.0. GOV.UK pages and The Highway Code are Crown copyright. This course is not made or approved by DVSA or DVLA.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: your test day plan",
+       "instructions": "1. Write the four parts of the test and how long you drive for.\n2. Write what you must take and check your test car against the rules.\n3. Answer five ‘tell me’ questions and list the 7 ‘show me’ tasks.\n4. List the three reversing options and the stops you may be asked to do.\n5. Write the pass rule and the dated cost of a weekday and an evening test.",
+       "doneWhen": "Your plan covers all four parts, the car check, five answers, the manoeuvres, the pass rule and dated costs.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Is the driving test different for automatic cars?",
+       "kind": "choice",
+       "options": [
+        "No, it is the same",
+        "Yes, it is shorter",
+        "Yes, no reversing",
+        "Yes, no eyesight check"
+       ],
+       "answer": "No, it is the same",
+       "explain": "GOV.UK says it is the same for manual and automatic cars.",
+       "topic": "Format, length, eyesight check and your car"
+      },
+      {
+       "question": "From what distance must you read an old-style number plate?",
+       "kind": "choice",
+       "options": [
+        "20.5 metres",
+        "20 metres",
+        "15 metres",
+        "25 metres"
+       ],
+       "answer": "20.5 metres",
+       "explain": "GOV.UK gives 20.5 metres for old-style plates.",
+       "topic": "Format, length, eyesight check and your car"
+      },
+      {
+       "question": "Can you wear glasses for the eyesight check?",
+       "kind": "choice",
+       "options": [
+        "Yes, if you normally do",
+        "No",
+        "Only contact lenses",
+        "Only at night"
+       ],
+       "answer": "Yes, if you normally do",
+       "explain": "The examiner guidance says this.",
+       "topic": "Format, length, eyesight check and your car"
+      },
+      {
+       "question": "What is the minimum on-road driving time for a car test under the regulations, per the examiner guidance?",
+       "kind": "choice",
+       "options": [
+        "Not less than 30 minutes",
+        "Not less than 10 minutes",
+        "Exactly 60 minutes",
+        "Not less than 2 hours"
+       ],
+       "answer": "Not less than 30 minutes",
+       "explain": "The examiner guidance says not less than 30 minutes.",
+       "topic": "Format, length, eyesight check and your car"
+      },
+      {
+       "question": "What happens if your car does not meet the rules?",
+       "kind": "choice",
+       "options": [
+        "Your test is cancelled and you pay again",
+        "You get one driving fault",
+        "You use the examiner's car",
+        "Nothing"
+       ],
+       "answer": "Your test is cancelled and you pay again",
+       "explain": "GOV.UK says this.",
+       "topic": "Format, length, eyesight check and your car"
+      },
+      {
+       "question": "What top speed must your own car be able to reach?",
+       "kind": "choice",
+       "options": [
+        "At least 62mph",
+        "At least 40mph",
+        "At least 100mph",
+        "Any speed"
+       ],
+       "answer": "At least 62mph",
+       "explain": "GOV.UK lists at least 62mph.",
+       "topic": "Format, length, eyesight check and your car"
+      },
+      {
+       "question": "Who might sit in on your test to watch the examiner?",
+       "kind": "choice",
+       "options": [
+        "The examiner's supervisor",
+        "A police officer",
+        "Another learner",
+        "A DVLA officer"
+       ],
+       "answer": "The examiner's supervisor",
+       "explain": "GOV.UK says the examiner's supervisor might.",
+       "topic": "Format, length, eyesight check and your car"
+      },
+      {
+       "question": "What does a ‘tell me’ question ask you to do?",
+       "kind": "choice",
+       "options": [
+        "Explain how you'd carry out a safety task",
+        "Drive to a set place",
+        "Read a number plate",
+        "Reverse into a bay"
+       ],
+       "answer": "Explain how you'd carry out a safety task",
+       "explain": "This is DVSA's description.",
+       "topic": "Show me, tell me questions"
+      },
+      {
+       "question": "How many ‘tell me’ questions are on DVSA's list?",
+       "kind": "choice",
+       "options": [
+        "14",
+        "7",
+        "21",
+        "2"
+       ],
+       "answer": "14",
+       "explain": "There are 14 ‘tell me’ and 7 ‘show me’ questions.",
+       "topic": "Show me, tell me questions"
+      },
+      {
+       "question": "How many ‘show me’ questions are on DVSA's list?",
+       "kind": "choice",
+       "options": [
+        "7",
+        "14",
+        "3",
+        "10"
+       ],
+       "answer": "7",
+       "explain": "There are 7 ‘show me’ questions.",
+       "topic": "Show me, tell me questions"
+      },
+      {
+       "question": "How should you check tyre pressures, per the ‘tell me’ answer?",
+       "kind": "choice",
+       "options": [
+        "With a reliable gauge, when tyres are cold",
+        "By kicking the tyres",
+        "After a long drive when tyres are hot",
+        "By looking at them"
+       ],
+       "answer": "With a reliable gauge, when tyres are cold",
+       "explain": "The list says check when tyres are cold.",
+       "topic": "Show me, tell me questions"
+      },
+      {
+       "question": "What might heavy steering show, per the ‘tell me’ answer?",
+       "kind": "choice",
+       "options": [
+        "The power-assisted steering may not be working properly",
+        "The tyres are new",
+        "The brakes are fine",
+        "The car is in neutral"
+       ],
+       "answer": "The power-assisted steering may not be working properly",
+       "explain": "This is DVSA's answer note.",
+       "topic": "Show me, tell me questions"
+      },
+      {
+       "question": "How can you check brake lights on your own, per the ‘tell me’ answer?",
+       "kind": "choice",
+       "options": [
+        "Use reflections in windows or doors",
+        "Ask the examiner to get out",
+        "Drive at night",
+        "You cannot"
+       ],
+       "answer": "Use reflections in windows or doors",
+       "explain": "The list mentions reflections or asking someone to help.",
+       "topic": "Show me, tell me questions"
+      },
+      {
+       "question": "What do you follow in independent driving?",
+       "kind": "choice",
+       "options": [
+        "A sat nav, traffic signs, or both",
+        "Your instructor's hand signals",
+        "A paper map",
+        "Another car"
+       ],
+       "answer": "A sat nav, traffic signs, or both",
+       "explain": "GOV.UK lists these.",
+       "topic": "Manoeuvres, independent driving and stops"
+      },
+      {
+       "question": "What happens if you cannot see a traffic sign because trees cover it?",
+       "kind": "choice",
+       "options": [
+        "The examiner gives directions until you can see the next one",
+        "You fail",
+        "The test ends",
+        "You must stop the car"
+       ],
+       "answer": "The examiner gives directions until you can see the next one",
+       "explain": "GOV.UK says this.",
+       "topic": "Manoeuvres, independent driving and stops"
+      },
+      {
+       "question": "Which of these pulling-over tasks does GOV.UK list?",
+       "kind": "choice",
+       "options": [
+        "Pulling out from behind a parked vehicle",
+        "Parking on a pavement",
+        "Stopping on a zebra crossing",
+        "Reversing into a side road on the left"
+       ],
+       "answer": "Pulling out from behind a parked vehicle",
+       "explain": "GOV.UK lists it with a normal stop and a hill start.",
+       "topic": "Manoeuvres, independent driving and stops"
+      },
+      {
+       "question": "When parallel parking behind one parked car, within what distance should you finish?",
+       "kind": "choice",
+       "options": [
+        "Two car lengths",
+        "One car length",
+        "Ten metres",
+        "Five car lengths"
+       ],
+       "answer": "Two car lengths",
+       "explain": "The examiner guidance says within two car lengths.",
+       "topic": "Manoeuvres, independent driving and stops"
+      },
+      {
+       "question": "Is parking outside the bay acceptable?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only in busy car parks",
+        "Only at night"
+       ],
+       "answer": "No",
+       "explain": "The guidance says parking outside the bay is unacceptable.",
+       "topic": "Manoeuvres, independent driving and stops"
+      },
+      {
+       "question": "What matters most for observation in manoeuvres, per the guidance?",
+       "kind": "choice",
+       "options": [
+        "Whether you took adequate observations",
+        "Whether anyone was there",
+        "How fast you finished",
+        "Whether you used the horn"
+       ],
+       "answer": "Whether you took adequate observations",
+       "explain": "The guidance says the question is not whether anybody is there.",
+       "topic": "Manoeuvres, independent driving and stops"
+      },
+      {
+       "question": "What is a dangerous fault?",
+       "kind": "choice",
+       "options": [
+        "One involving actual danger to you, the examiner, the public or property",
+        "Any wrong turning",
+        "A wrong ‘tell me’ answer",
+        "Stalling once safely"
+       ],
+       "answer": "One involving actual danger to you, the examiner, the public or property",
+       "explain": "This is GOV.UK's definition.",
+       "topic": "Faults, the pass rule, results and cost"
+      },
+      {
+       "question": "What are serious and dangerous faults sometimes called?",
+       "kind": "choice",
+       "options": [
+        "Majors",
+        "Minors",
+        "Eco faults",
+        "ETAs"
+       ],
+       "answer": "Majors",
+       "explain": "GOV.UK says ‘majors’.",
+       "topic": "Faults, the pass rule, results and cost"
+      },
+      {
+       "question": "Is fuel-efficient driving part of the pass or fail decision?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only on evening tests",
+        "Only in Wales"
+       ],
+       "answer": "No",
+       "explain": "The examiner guidance says it is not part of pass/fail criteria.",
+       "topic": "Faults, the pass rule, results and cost"
+      },
+      {
+       "question": "How much does a Saturday car driving test cost, as of 2026-12-16?",
+       "kind": "choice",
+       "options": [
+        "£75",
+        "£62",
+        "£23",
+        "£150"
+       ],
+       "answer": "£75",
+       "explain": "Weekends cost £75.",
+       "topic": "Faults, the pass rule, results and cost"
+      },
+      {
+       "question": "What did Ready to Pass? say about test fails in November 2026?",
+       "kind": "choice",
+       "options": [
+        "49 out of every 100 driving tests were failed in Great Britain",
+        "Nobody failed",
+        "90 out of every 100 failed",
+        "Fail rates are not published"
+       ],
+       "answer": "49 out of every 100 driving tests were failed in Great Britain",
+       "explain": "This is on the Ready to Pass? marks page.",
+       "topic": "Faults, the pass rule, results and cost"
+      },
+      {
+       "question": "Within what time must you appeal to a court in Scotland?",
+       "kind": "choice",
+       "options": [
+        "21 days of your test",
+        "6 months",
+        "2 years",
+        "10 working days"
+       ],
+       "answer": "21 days of your test",
+       "explain": "GOV.UK says 21 days in Scotland, 6 months in England and Wales.",
+       "topic": "Faults, the pass rule, results and cost"
+      },
+      {
+       "question": "What do unofficial booking websites usually do, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "Charge more",
+        "Charge less",
+        "Guarantee a pass",
+        "Offer free tests"
+       ],
+       "answer": "Charge more",
+       "explain": "GOV.UK says unofficial websites usually charge more.",
+       "topic": "Faults, the pass rule, results and cost"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
