@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.7.0 (2026-12-16)
 
 - **Second built-in course: NHS and HSC digital roles.** For admin staff moving into digital and data jobs. Nine modules (the NHS and HSC digital landscape, data and information governance, Excel to Power BI, service desk and ITIL basics, cyber security, clinical coding, digital clinical safety, project and change basics, and moving from admin to digital): 36 lessons with tests, sources checked by a second reviewer.
 - **First built-in course: NHS administrator (Band 2 to 4).** In **Start from a template**, under Detailed courses. Ten modules (how the NHS is organised, NHS values, information governance, medical terminology, appointments and RTT waiting times, typing, minutes and letters, Microsoft 365, customer service and difficult calls, equality and inclusion, and the application itself): 40 lessons with tests, every fact linked to an official source and checked by a second reviewer. Lessons are marked as written by AI; check against the linked page.
