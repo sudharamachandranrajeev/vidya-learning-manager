@@ -21,7 +21,7 @@ class BuiltInCourse {
 const builtInCourses = <BuiltInCourse>[
   BuiltInCourse(
     title: 'NHS administrator (Band 2 to 4)',
-    about: 'How the NHS works, its values, information safety, medical words, bookings and waiting times, and letters. Free sources first.',
+    about: 'How the NHS works, its values, information safety, medical words, bookings and waiting times, letters, Microsoft 365, difficult calls, equality and the application. Free sources first.',
     modules: [
       'assets/plans/nhs-admin/module-1.json',
       'assets/plans/nhs-admin/module-2.json',
@@ -29,6 +29,10 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/nhs-admin/module-4.json',
       'assets/plans/nhs-admin/module-5.json',
       'assets/plans/nhs-admin/module-6.json',
+      'assets/plans/nhs-admin/module-7.json',
+      'assets/plans/nhs-admin/module-8.json',
+      'assets/plans/nhs-admin/module-9.json',
+      'assets/plans/nhs-admin/module-10.json',
     ],
   ),
 ];
