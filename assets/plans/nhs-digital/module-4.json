@@ -1,0 +1,1073 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS and HSC digital roles",
+  "goal": "Move from NHS admin into a digital or data job in the NHS in England or HSC in Northern Ireland.",
+  "overview": {
+   "job": "NHS or HSC digital and data roles, such as data officer, information analyst or digital support (Band 3 to 5)",
+   "personSpec": [
+    "Knows the national digital services and systems used in the NHS and HSC",
+    "Applies data security, data quality and the national data opt-out in daily work",
+    "Builds tables, PivotTables and Power BI reports from health data",
+    "Logs and handles incidents and requests on a service desk",
+    "Spots phishing and follows cyber security good practice",
+    "Understands SNOMED CT, ICD-10 and OPCS-4 and the clinical coder role"
+   ],
+   "entryLevel": "For people who already work in NHS or HSC admin, or have done the NHS administrator course. Basic Excel helps.",
+   "hours": 39,
+   "schedule": "At 8 to 10 hours a week, about 5 weeks. Take the modules in order:\n\n- Module 1: about 6 hours\n- Module 2: about 6 hours\n- Module 3: about 9 hours\n- Module 4: about 6 hours\n- Module 5: about 6 hours\n- Module 6: about 6 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Digital and data roles keep learning on the job. Ask your manager which training your team expects, such as Microsoft certification or the NHS Digital Academy's programmes.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. Service desk and ITIL basics",
+   "kind": "course",
+   "hours": 6,
+   "summary": "This module introduces **service desk work** and the basics of **IT service management**, using NHS England's own guidance.\n\nYou will learn:\n\n- what an NHS **service desk** does and how cases are triaged;\n- the difference between an **incident**, a **service request** and a **problem**;\n- how **priority**, **severity** and **service levels** work, using NHS England's service level table;\n- how to write clear, safe **tickets**, and what **ITIL** is, including the cost of the optional exam.\n\n**Why it matters for the job:** service desk analyst roles start at band 4, according to Health Careers. They are a common first step into NHS digital work.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "The service desk in NHS digital work",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain what an NHS service desk does.",
+      "By the end you can name roles in NHS IT operations and the starting band for a service desk analyst.",
+      "By the end you can describe how a national service triages cases.",
+      "By the end you can explain why patient data must be kept out of tickets."
+     ],
+     "details": "## What a service desk does\n\nWhen something goes wrong with a computer, a system or an account, staff need one place to ask for help. That place is the **service desk**. Many people call it the IT helpdesk.\n\nHealth Careers describes the NHS service desk analyst role like this: \"You'll be the first point of contact for IT support, providing frontline assistance to NHS staff.\" Tasks include \"diagnosing and resolving computer or software issues\" ([Health Careers: NHS IT operations](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it)).\n\nIf you have worked on a reception desk or in a booking team, some of this will feel familiar. You take a request, work out what it is, record it clearly and pass it to the right person. The difference is that the requests are about technology, and the record is a **ticket**.\n\n## Roles in NHS IT operations\n\nHealth Careers lists several roles in NHS IT operations ([Health Careers: NHS IT operations](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it)):\n\n- end user computing engineer;\n- IT service manager;\n- problem analyst;\n- service desk analyst;\n- service transition manager.\n\nOn pay, the page says: \"Service desk analysts start at band 4 with opportunities to progress, potentially up to band 9\" (as of 2026-12-16).\n\nOn entry, it says: \"No specific degree is required but some entry-level role will require GCSEs ideally in ICT, Maths and English.\" It adds that \"Level 3 qualifications such as BTECs, T Levels or A Levels in IT related subjects can also strengthen applications.\"\n\nIts general skills list includes \"Excellent problem-solving skills\" and \"A focus on customers and prioritising user needs.\" On certifications, it advises: \"Work towards relevant certifications such as ITIL\". You will learn what ITIL is in lesson 4.\n\n## Local and national service desks\n\nYour organisation will tell you how to get local IT help for everyday problems, such as a broken printer or a locked account. National services also have their own support routes. Here are two examples from NHS England pages.\n\n**The National Service Desk (NSD).** The Secondary Uses Service (SUS) guidance tells users to raise incidents with the National Service Desk by phone or through a web tool. It says the NSD is open 08:30 to 17:30, Monday to Friday, excluding bank holidays (as of 2026-12-16) ([NHS England Digital: Service availability and incident management](https://digital.nhs.uk/services/secondary-uses-service-sus/sus-essentials/service-availability-and-incident-management)).\n\n**The NHS England Customer Service Function.** The NHS England Portal user guide explains that you submit a case. Then: \"The NHS England Customer Service Function will then triage the case and either create an incident or a service request\" ([NHS England Digital: NHS England Portal user guide](https://digital.nhs.uk/services/patient-care-aggregator/portal-user-guide)).\n\n**Triage** here means looking at a case and deciding what kind of ticket it is and where it should go. It is the same idea you know from health care: sort first, then act.\n\nAlways use the support route your own organisation tells you to use. National contact details differ by service, and they can change.\n\n## Patient data and the service desk\n\nService desk calls often involve patient systems. So you must be careful about what you write in a ticket.\n\nThe SUS page says never to include patient confidential data in a phone call or weblog call with the NSD. It says including such data is a reportable information governance breach. If you need to point to a record, it says to use the SUS-generated record ID instead ([NHS England Digital: SUS](https://digital.nhs.uk/services/secondary-uses-service-sus/sus-essentials/service-availability-and-incident-management)).\n\nThe NHS login partner guidance says the same in its own words: \"Do not send patient identifiable data (such as last name or NHS number)\" ([NHS England Digital: Partner service management](https://digital.nhs.uk/services/nhs-login/nhs-login-for-partners-and-developers/nhs-login-integration-toolkit/partner-service-management)).\n\nThis links to what you learned in module 2. A ticket is a record that many people can read. Keep personal data out unless your local process says otherwise and it is truly needed.\n\n## A day on a service desk (made up)\n\nA typical morning might include:\n\n- a nurse who cannot log in after a password change;\n- a request for a new starter's account;\n- a printer on a ward that will not print labels;\n- several calls about the same slow system.\n\nEach one is a different kind of ticket. The next lesson shows how to tell them apart.\n\n## Why admin experience helps\n\nYou already know how clinics, letters and patient systems really work. That helps you to:\n\n- understand what the caller is trying to do;\n- ask the right questions quickly;\n- judge how much a problem affects patients.\n\nThose skills matter as much as technical knowledge on a service desk.",
+     "keyTerms": [
+      {
+       "term": "Service desk",
+       "meaning": "The single place staff go for IT help. Health Careers calls the service desk analyst the first point of contact for IT support."
+      },
+      {
+       "term": "Ticket",
+       "meaning": "The record of a request or problem logged with the service desk."
+      },
+      {
+       "term": "Triage",
+       "meaning": "Looking at a case and deciding what kind of ticket it is and where it should go."
+      },
+      {
+       "term": "National Service Desk (NSD)",
+       "meaning": "A national NHS England support route used by services such as the Secondary Uses Service."
+      },
+      {
+       "term": "NHS England Customer Service Function",
+       "meaning": "The team that triages cases submitted on the NHS England Portal and creates an incident or a service request."
+      },
+      {
+       "term": "Patient identifiable data",
+       "meaning": "Details such as a last name or NHS number. NHS England guidance says not to send these when raising support issues."
+      }
+     ],
+     "example": "**Situation (made up):** Priya has just started as a Band 4 service desk analyst at the fictional Riverbank Trust. A ward clerk phones: \"I can't see Mr Patel's appointment, NHS number 123 456 7890.\"\n\n**What Priya does, step by step:**\n\n1. **Thanks the caller** and asks what they were trying to do and what happened.\n2. **Does not write the patient's name or NHS number** in the ticket. She records what the system did instead.\n3. **Asks whether other staff are affected,** to judge the impact.\n4. **Checks the knowledge base** for a known fix.\n5. **Logs the ticket** with a clear summary and passes it to the right team using the local process.\n6. **Tells the caller** what happens next and gives the ticket number.\n\n**Why this is right:** Priya is the first point of contact, keeps patient data out of the record, and routes the ticket properly.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "NHS IT operations",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it",
+       "source": "Health Careers",
+       "section": "Roles in IT operations; How much can I earn; How to start a career in IT operations",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Service availability and incident management",
+       "url": "https://digital.nhs.uk/services/secondary-uses-service-sus/sus-essentials/service-availability-and-incident-management",
+       "source": "NHS England Digital",
+       "section": "Raising an incident; Patient confidential data",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NHS England Portal user guide",
+       "url": "https://digital.nhs.uk/services/patient-care-aggregator/portal-user-guide",
+       "source": "NHS England Digital",
+       "section": "Submit a case",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Map your local support routes",
+       "instructions": "1. Find out (from your intranet or manager) how staff in your organisation log an IT problem: phone, web portal or email.\n2. Write down the hours of the local service desk.\n3. Note one national system you use and the support route its guidance gives.\n4. Write two sentences on what you must never put in a ticket.",
+       "doneWhen": "You have the local route and hours, one national support route, and a correct note about patient data.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does Health Careers describe the service desk analyst?",
+       "kind": "choice",
+       "options": [
+        "The first point of contact for IT support",
+        "The person who writes hospital policy",
+        "A clinical coder",
+        "A finance manager"
+       ],
+       "answer": "The first point of contact for IT support",
+       "explain": "Health Careers: \"You'll be the first point of contact for IT support\"."
+      },
+      {
+       "question": "What band do service desk analysts start at, according to Health Careers?",
+       "kind": "choice",
+       "options": [
+        "Band 4",
+        "Band 1",
+        "Band 8",
+        "Band 9"
+       ],
+       "answer": "Band 4",
+       "explain": "Health Careers: \"Service desk analysts start at band 4\"."
+      },
+      {
+       "question": "What does the NHS England Customer Service Function do with a submitted case?",
+       "kind": "choice",
+       "options": [
+        "Triages it and creates an incident or a service request",
+        "Deletes it",
+        "Sends it to the patient",
+        "Prints it"
+       ],
+       "answer": "Triages it and creates an incident or a service request",
+       "explain": "NHS England Portal user guide."
+      },
+      {
+       "question": "What does the SUS guidance say about patient confidential data in calls to the NSD?",
+       "kind": "choice",
+       "options": [
+        "Never include it",
+        "Always include it",
+        "Include it only by email",
+        "Include it only on Fridays"
+       ],
+       "answer": "Never include it",
+       "explain": "SUS page: never include patient confidential data in a call or weblog to NSD."
+      },
+      {
+       "question": "What does the NHS login guidance give as examples of patient identifiable data not to send?",
+       "kind": "choice",
+       "options": [
+        "Last name or NHS number",
+        "Error codes",
+        "Device type",
+        "Screenshots of an error message with no patient details"
+       ],
+       "answer": "Last name or NHS number",
+       "explain": "NHS login: \"Do not send patient identifiable data (such as last name or NHS number).\""
+      },
+      {
+       "question": "Which certification does Health Careers suggest working towards for IT operations?",
+       "kind": "choice",
+       "options": [
+        "ITIL",
+        "A nursing degree",
+        "A driving licence",
+        "A first aid certificate"
+       ],
+       "answer": "ITIL",
+       "explain": "Health Careers: \"Work towards relevant certifications such as ITIL\"."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "Explain to an interviewer what a service desk analyst does and why your admin experience would help.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Incidents, service requests and problems",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can define an incident, a service request and a problem.",
+      "By the end you can sort made-up calls into the right ticket type.",
+      "By the end you can explain root cause and workaround.",
+      "By the end you can explain what a major incident is."
+     ],
+     "details": "## Three kinds of ticket\n\nNot every call to the service desk is the same. Service management uses three main words to sort them: **incident**, **service request** and **problem**. Getting this right sends the ticket to the right team and sets the right expectations.\n\n## Incident\n\nNHS England's Portal user guide says: \"An incident is an unplanned interruption or reduction in quality of an IT service (a service interruption)\" ([NHS England Digital: NHS England Portal user guide](https://digital.nhs.uk/services/patient-care-aggregator/portal-user-guide)).\n\nThe NHS login guidance uses almost the same words: \"An unplanned interruption to a service, or a reduction in the quality of a service\" ([NHS England Digital: Partner service management](https://digital.nhs.uk/services/nhs-login/nhs-login-for-partners-and-developers/nhs-login-integration-toolkit/partner-service-management)).\n\nSo an incident means **something that should work is broken or worse than normal.** Made-up examples:\n\n- a clinic system will not open;\n- a printer on a ward has stopped working;\n- a system is working, but very slowly.\n\nThe aim with an incident is to get the service back. PeopleCert describes incident management as including \"its role in restoring normal service operations swiftly following disruptions\" ([PeopleCert: ITIL 4 Practitioner: Incident Management](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-incident-management-3684)).\n\n## Service request\n\nThe Portal user guide says: \"A service request is a formal request from a user for something to be provided such as:\" Its examples include information or advice, password resets, and installing a workstation for a new user ([Portal user guide](https://digital.nhs.uk/services/patient-care-aggregator/portal-user-guide)).\n\nSo a service request means **nothing is broken; someone wants something.** Made-up examples:\n\n- a new starter needs an account;\n- a manager asks for a shared mailbox;\n- someone asks how to do something in a system.\n\n## Problem\n\nA **problem** is the cause behind one or more incidents. The NHS login guidance explains: \"When we identify a recurring issue or bug, we create a problem record to investigate the root cause and find a fix.\" It adds: \"The number of incidents raised against a problem helps us prioritise which fixes to develop and release\" ([Partner service management](https://digital.nhs.uk/services/nhs-login/nhs-login-for-partners-and-developers/nhs-login-integration-toolkit/partner-service-management)).\n\nPeopleCert describes problem management as \"identifying and managing the root causes of incidents to prevent recurrence\". Its course also covers \"managing workarounds and known errors\" ([PeopleCert: ITIL 4 Practitioner: Problem Management](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-problem-management-3688)).\n\nTwo useful words:\n\n- **Root cause:** the underlying reason something keeps going wrong.\n- **Workaround:** a way to keep working while the real fix is found. For example, printing to a different printer.\n\n## Major incident\n\nSome incidents are serious enough to need a special response. NHS login guidance says a major incident is \"A critical incident, usually priority 1 or priority 2, that requires an immediate coordinated response\" ([Partner service management](https://digital.nhs.uk/services/nhs-login/nhs-login-for-partners-and-developers/nhs-login-integration-toolkit/partner-service-management)). You will learn about priorities in the next lesson.\n\nIf you think you are seeing a major incident, follow your local escalation process straight away. Do not wait to see if it gets better.\n\n## How the three fit together\n\nHere is a made-up story that shows all three:\n\n1. On Monday, five staff on different wards call: the bed system freezes when they save. Each call is an **incident**.\n2. The service desk links the calls together. They look like the same cause.\n3. A **problem** record is opened to find the root cause.\n4. While the team investigates, staff are told a **workaround**: save, then refresh the screen.\n5. On the same day, a ward manager asks for two new user accounts. That is a **service request**, not part of the problem.\n6. The supplier releases a fix. The problem is closed, and so are the linked incidents.\n\n## Why the difference matters\n\n- **Right handling.** NHS England's Customer Service Function triages each case into either an incident or a service request.\n- **Better data.** If every call is logged as the right type, managers can see real patterns. Recurring incidents point to problems worth fixing.\n\nThis links to data quality in module 2. A ticket type is a data field. If it is wrong, the reports built on it are wrong.\n\n## Questions that help you decide\n\nWhen a call comes in, ask yourself:\n\n1. Did something that used to work stop working, or get worse? It is probably an **incident**.\n2. Is the person asking for something new, or for information? It is probably a **service request**.\n3. Have we seen the same incident many times? Consider whether a **problem** record is needed, following your local process.\n\nIf you are not sure, ask a senior colleague. Many organisations have their own rules, and you should follow them.",
+     "keyTerms": [
+      {
+       "term": "Incident",
+       "meaning": "An unplanned interruption or reduction in quality of an IT service."
+      },
+      {
+       "term": "Service request",
+       "meaning": "A formal request from a user for something to be provided, such as information, advice or a password reset."
+      },
+      {
+       "term": "Problem",
+       "meaning": "The cause behind one or more incidents. A problem record is created to investigate the root cause and find a fix."
+      },
+      {
+       "term": "Root cause",
+       "meaning": "The underlying reason something keeps going wrong."
+      },
+      {
+       "term": "Workaround",
+       "meaning": "A way to keep working while the real fix is found."
+      },
+      {
+       "term": "Major incident",
+       "meaning": "A critical incident, usually priority 1 or priority 2, that requires an immediate coordinated response."
+      },
+      {
+       "term": "Incident management",
+       "meaning": "The practice of restoring normal service operations swiftly following disruptions."
+      }
+     ],
+     "example": "**Situation (made up):** At the fictional Hillside ICB, Tom on the service desk takes four calls in one hour.\n\n**What Tom does, step by step:**\n\n1. **Call 1:** \"My email will not open.\" Something that worked has stopped. He logs an **incident**.\n2. **Call 2:** \"Please set up an account for our new receptionist.\" Nothing is broken. He logs a **service request**.\n3. **Call 3:** \"How do I add a signature in Outlook?\" A request for information. He logs a **service request** and sends the guide.\n4. **Call 4:** another person whose email will not open. He links it to call 1.\n5. **Notices a pattern** and tells his team leader, who opens a **problem** record.\n6. **Gives a workaround** from the team: use webmail until the fix is in place.\n\n**Why this is right:** Tom uses the right ticket type for each call, links related incidents, and escalates a pattern so the root cause can be found.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "NHS England Portal user guide",
+       "url": "https://digital.nhs.uk/services/patient-care-aggregator/portal-user-guide",
+       "source": "NHS England Digital",
+       "section": "Submit a case",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Partner service management",
+       "url": "https://digital.nhs.uk/services/nhs-login/nhs-login-for-partners-and-developers/nhs-login-integration-toolkit/partner-service-management",
+       "source": "NHS England Digital",
+       "section": "Incident types; Major incident management; Problem management",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "ITIL 4 Practitioner: Problem Management",
+       "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-problem-management-3688",
+       "source": "PeopleCert",
+       "section": "What will you learn?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Sort the calls",
+       "instructions": "1. Write ten made-up service desk calls from an NHS setting (no real names or patient details).\n2. Label each one incident, service request or neither.\n3. Find two that might share a root cause and say what problem record you would suggest.\n4. Write one workaround for that problem.",
+       "doneWhen": "All ten calls are labelled with a reason, and you have a sensible problem and workaround.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is an incident, according to NHS England's Portal user guide?",
+       "kind": "choice",
+       "options": [
+        "An unplanned interruption or reduction in quality of an IT service",
+        "A request for a new account",
+        "A planned upgrade",
+        "A staff training session"
+       ],
+       "answer": "An unplanned interruption or reduction in quality of an IT service",
+       "explain": "Portal user guide definition."
+      },
+      {
+       "question": "Which of these does the Portal user guide give as an example of a service request?",
+       "kind": "choice",
+       "options": [
+        "A password reset",
+        "A system crash",
+        "A virus infection",
+        "A power cut"
+       ],
+       "answer": "A password reset",
+       "explain": "Portal user guide: examples include password resets."
+      },
+      {
+       "question": "Why does NHS login create a problem record?",
+       "kind": "choice",
+       "options": [
+        "To investigate the root cause of a recurring issue and find a fix",
+        "To delete old incidents",
+        "To charge users",
+        "To close tickets faster"
+       ],
+       "answer": "To investigate the root cause of a recurring issue and find a fix",
+       "explain": "NHS login: \"we create a problem record to investigate the root cause and find a fix.\""
+      },
+      {
+       "question": "A ward manager asks for two new user accounts. What type of ticket is this?",
+       "kind": "choice",
+       "options": [
+        "Service request",
+        "Incident",
+        "Problem",
+        "Major incident"
+       ],
+       "answer": "Service request",
+       "explain": "Nothing is broken; someone wants something provided."
+      },
+      {
+       "question": "What does NHS login say a major incident usually is?",
+       "kind": "choice",
+       "options": [
+        "Priority 1 or priority 2",
+        "Priority 5",
+        "Any service request",
+        "A printer jam"
+       ],
+       "answer": "Priority 1 or priority 2",
+       "explain": "NHS login: \"usually priority 1 or priority 2\"."
+      },
+      {
+       "question": "What is a workaround?",
+       "kind": "choice",
+       "options": [
+        "A way to keep working while the real fix is found",
+        "The root cause",
+        "A new account",
+        "A complaint"
+       ],
+       "answer": "A way to keep working while the real fix is found",
+       "explain": "Lesson definition."
+      },
+      {
+       "question": "What does PeopleCert say incident management includes?",
+       "kind": "choice",
+       "options": [
+        "Restoring normal service operations swiftly following disruptions",
+        "Writing job adverts",
+        "Setting staff pay",
+        "Buying new computers"
+       ],
+       "answer": "Restoring normal service operations swiftly following disruptions",
+       "explain": "PeopleCert: Incident Management key concepts."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "Explain the difference between an incident, a service request and a problem, with a made-up NHS example of each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Priorities, severity and service levels",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain how priority relates to impact.",
+      "By the end you can explain availability, business support hours and incident resolution time.",
+      "By the end you can read NHS England's service level table.",
+      "By the end you can describe response, update and fix times."
+     ],
+     "details": "## Why priority matters\n\nA service desk cannot fix everything at once. It must decide what to do first. That is what **priority** is for.\n\nNHS login guidance describes \"How we categorise incidents (1 to 5) based on their impact on the service and users\". It says priority 1 is the most critical ([NHS England Digital: Partner service management](https://digital.nhs.uk/services/nhs-login/nhs-login-for-partners-and-developers/nhs-login-integration-toolkit/partner-service-management)).\n\nSo priority depends on **impact**: how much harm the issue causes, and to how many people. In health care, impact on patients matters a great deal.\n\n## Different services, different scales\n\nBe careful: NHS services do not all use the same words or numbers.\n\n- NHS login uses **priority** 1 to 5 ([Partner service management](https://digital.nhs.uk/services/nhs-login/nhs-login-for-partners-and-developers/nhs-login-integration-toolkit/partner-service-management)).\n- The SUS guidance uses **severity** levels 1 to 5 ([NHS England Digital: SUS](https://digital.nhs.uk/services/secondary-uses-service-sus/sus-essentials/service-availability-and-incident-management)).\n- The Health and Social Care Network (HSCN) handbook uses **severity** too, and defines levels 1 and 2 ([NHS England Digital: HSCN](https://digital.nhs.uk/services/health-and-social-care-network/hscn-consumer-handbook/service-levels-and-incident-severity-classification)).\n\nThe HSCN handbook describes severity 1 as one that \"constitutes a loss of the service which prevents any traffic from routing correctly\". Severity 2 \"has an (non-critical) adverse impact on the activities of the customer\" where \"no workaround acceptable to the customer is available\".\n\nThe lesson: **always use the definitions for the service you are working on.** Your own organisation will have its own priority guide.\n\n## Service levels and SLAs\n\nA **service level agreement (SLA)** sets out what users can expect, such as how quickly issues are fixed.\n\nNHS England's guide \"How our digital services work\" says: \"Each of our digital services has a service level which defines how available it is and how quickly we fix issues\" ([NHS England Digital: How our digital services work](https://digital.nhs.uk/services/reference-guide)).\n\nIt explains three key terms:\n\n- **Business support hours:** the time when new incidents logged with the service desk are picked up by support teams for investigation, in line with the fix time SLA.\n- **Availability:** \"This refers to the extent to which the Service is operational and accessible when required for use.\" It is worked out as a percentage of up-time.\n- **Incident resolution time:** \"This refers to the maximum amount of time it should take to resolve an incident\" from when it is identified or reported until it is fully resolved.\n\n## NHS England's service level table\n\nThe guide gives five service levels. Here are three of them (as of 2026-12-16):\n\n| Service level | Availability | Priority 1 | Priority 2 | Priority 3 |\n|---|---|---|---|---|\n| Bronze | Minimum of 98% | 8 hours | 16 hours | 40 hours |\n| Silver | Minimum of 99.50% | 4 hours | 8 hours | 20 hours |\n| Platinum | Minimum of 99.90% | 2 hours | 4 hours | 8 hours |\n\nBronze and Silver have business support hours of 8am to 6pm, Monday to Friday, excluding bank holidays. Platinum has 24 hours a day, 365 days a year. The guide also lists Silver Plus and Gold.\n\nResolution times are counted Monday to Friday, 8am to 6pm (excluding bank holidays), unless marked as 24 hours a day, 365 days a year.\n\nThe guide is honest that these are targets: \"Whilst we expect to meet these service levels, they are not guaranteed\".\n\n## Response, update and fix\n\nThe HSCN handbook shows that an SLA can have more than one clock. For a severity 1 incident on its standard service level, it lists (as of 2026-12-16) ([HSCN](https://digital.nhs.uk/services/health-and-social-care-network/hscn-consumer-handbook/service-levels-and-incident-severity-classification)):\n\n- **Incident Response Time:** 20 minutes;\n- **Incident Update Time:** 60 minutes;\n- **Incident Fix Time:** 5 hours maximum.\n\n**Response** means someone has picked it up. **Update** means how often the user hears how it is going. **Fix** means the service is back.\n\n## Setting priority on a call\n\nYour organisation's own guide decides the priority. But good questions help you gather the facts:\n\n1. **What is affected?** One person, one ward, or a whole site?\n2. **Is patient care affected?** For example, can clinicians see results?\n3. **Is there a workaround?** If so, the impact may be lower.\n4. **Is it getting worse?**\n\nRecord the answers in the ticket. Then a colleague can see why you chose that priority.\n\n## Made-up examples\n\n- One person's mouse has stopped working. They have a spare. **Low impact.**\n- A whole outpatient clinic cannot print letters, and there is no other printer. **Higher impact.**\n- No one in A&E can log in to the main system. **Very high impact.** This may be a major incident. Escalate at once.\n\n## Keeping users informed\n\nUsers cope better with delays when they know what is happening. Good practice is to:\n\n- give the ticket number;\n- say what happens next;\n- give updates when you said you would;\n- close the ticket only when the user agrees the issue is fixed, if your process allows.",
+     "keyTerms": [
+      {
+       "term": "Priority",
+       "meaning": "How urgently an incident is handled. NHS login categorises incidents 1 to 5 based on their impact on the service and users."
+      },
+      {
+       "term": "Severity",
+       "meaning": "A level used by some services, such as SUS and HSCN, to describe how serious an incident is."
+      },
+      {
+       "term": "Impact",
+       "meaning": "How much harm an issue causes, and to how many people."
+      },
+      {
+       "term": "Service level agreement (SLA)",
+       "meaning": "A statement of what users can expect, such as how available a service is and how quickly issues are fixed."
+      },
+      {
+       "term": "Availability",
+       "meaning": "The extent to which a service is operational and accessible when required, worked out as a percentage of up-time."
+      },
+      {
+       "term": "Business support hours",
+       "meaning": "The time when new incidents are picked up by support teams for investigation."
+      },
+      {
+       "term": "Incident resolution time",
+       "meaning": "The maximum time it should take to resolve an incident, from when it is identified or reported until it is fully resolved."
+      },
+      {
+       "term": "Response time",
+       "meaning": "How quickly someone picks up an incident."
+      }
+     ],
+     "example": "**Situation (made up):** At 9am, Grace on the service desk at the fictional Oakwood Hospital gets a call: the whole outpatient department cannot print clinic letters.\n\n**What Grace does, step by step:**\n\n1. **Asks what is affected:** all printers in outpatients, about 20 staff.\n2. **Asks about patients:** letters for today's clinics cannot be printed.\n3. **Asks about a workaround:** printers in another building still work, but it is a 10-minute walk.\n4. **Sets the priority** using the trust's priority guide, and records her reasons in the ticket.\n5. **Gives the ticket number** and tells the caller when they will hear next.\n6. **Updates the caller** at the promised time, even though the fix is not finished.\n\n**Why this is right:** Grace gathers impact facts, follows the local priority guide, records why, and keeps the user informed.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "How our digital services work",
+       "url": "https://digital.nhs.uk/services/reference-guide",
+       "source": "NHS England Digital",
+       "section": "Service levels; Availability; Incident resolution times",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Service levels and incident severity classification",
+       "url": "https://digital.nhs.uk/services/health-and-social-care-network/hscn-consumer-handbook/service-levels-and-incident-severity-classification",
+       "source": "NHS England Digital",
+       "section": "Incident severity classification",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Build a simple priority guide",
+       "instructions": "1. Invent a fictional GP practice with five systems (for example, clinical system, phones, printers, email, website).\n2. For each system, describe one low-impact and one high-impact incident.\n3. Write four questions a service desk analyst should ask to judge impact.\n4. Using NHS England's service level table, say what Priority 1 resolution time a Silver service would have.",
+       "doneWhen": "Your guide has ten incidents with clear impact reasons, four good questions, and the correct Silver Priority 1 time (4 hours).",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does NHS login base its incident priority on?",
+       "kind": "choice",
+       "options": [
+        "Impact on the service and users",
+        "The caller's job title",
+        "The time of day only",
+        "Alphabetical order"
+       ],
+       "answer": "Impact on the service and users",
+       "explain": "NHS login: categorised 1 to 5 based on impact on the service and users."
+      },
+      {
+       "question": "In NHS login's scale, which priority is the most critical?",
+       "kind": "choice",
+       "options": [
+        "Priority 1",
+        "Priority 5",
+        "Priority 3",
+        "They are all equal"
+       ],
+       "answer": "Priority 1",
+       "explain": "NHS login: priority 1 is the most critical."
+      },
+      {
+       "question": "What is the Priority 1 resolution time for a Platinum service in NHS England's table?",
+       "kind": "choice",
+       "options": [
+        "2 hours",
+        "8 hours",
+        "40 hours",
+        "240 hours"
+       ],
+       "answer": "2 hours",
+       "explain": "How our digital services work: Platinum Priority 1 is 2 hours."
+      },
+      {
+       "question": "What is availability?",
+       "kind": "choice",
+       "options": [
+        "The extent to which a service is operational and accessible when required",
+        "The number of staff on the desk",
+        "The cost of a service",
+        "The number of tickets closed"
+       ],
+       "answer": "The extent to which a service is operational and accessible when required",
+       "explain": "How our digital services work."
+      },
+      {
+       "question": "Does NHS England guarantee its service levels?",
+       "kind": "choice",
+       "options": [
+        "No, it expects to meet them but they are not guaranteed",
+        "Yes, always",
+        "Only for Bronze",
+        "Only at weekends"
+       ],
+       "answer": "No, it expects to meet them but they are not guaranteed",
+       "explain": "How our digital services work: \"they are not guaranteed\"."
+      },
+      {
+       "question": "What is the HSCN standard Incident Response Time for severity 1?",
+       "kind": "choice",
+       "options": [
+        "20 minutes",
+        "5 hours",
+        "60 minutes",
+        "48 hours"
+       ],
+       "answer": "20 minutes",
+       "explain": "HSCN handbook table."
+      },
+      {
+       "question": "Why should you check which scale a service uses?",
+       "kind": "choice",
+       "options": [
+        "Different services use different priority or severity definitions",
+        "All services use the same scale",
+        "Scales do not matter",
+        "Only patients use scales"
+       ],
+       "answer": "Different services use different priority or severity definitions",
+       "explain": "Lesson: different services, different scales."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "A whole clinic cannot print letters. Talk through the questions you would ask to judge the priority.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l4",
+     "title": "Writing good tickets and learning ITIL",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can list what a good ticket should include.",
+      "By the end you can rewrite a poor ticket into a clear, safe one.",
+      "By the end you can explain what ITIL is and what the Foundation course covers.",
+      "By the end you can explain that the ITIL exam is paid and not required by this course, and give its price as of the check date."
+     ],
+     "details": "## Why ticket writing matters\n\nA ticket is read by people who were not on the call. A good ticket lets them start work straight away. A poor one means someone has to ring the user back and ask the same questions again.\n\nGood tickets are clear, complete and safe.\n\n## What to include\n\nNHS England's NHS login guidance lists the data it needs when an issue is raised ([NHS England Digital: Partner service management](https://digital.nhs.uk/services/nhs-login/nhs-login-for-partners-and-developers/nhs-login-integration-toolkit/partner-service-management)). It includes:\n\n- \"date and time\";\n- \"error type\";\n- \"issue description\";\n- \"device type (mobile, tablet, PC, or laptop)\";\n- \"operating system type and version\";\n- \"error codes (if recorded)\";\n- \"screenshots (if available)\";\n- \"any actions taken so far\";\n- \"impact statement, for example number of users affected or business impact (if known)\".\n\nIt also says: \"Do not send patient identifiable data (such as last name or NHS number).\"\n\nFor cyber incidents, NHS England's reporting page asks for details such as contact details, organisation name with ODS code if available, incident classification, and impact, including \"affected assets, clinical or organisational impact\" ([NHS England Digital: Report a cyber security incident](https://digital.nhs.uk/cyber-and-data-security/incidents-and-alerts/report-an-incident)). You will learn more about cyber incidents in module 5.\n\n## A simple ticket pattern\n\nYou can use this pattern for most tickets:\n\n1. **Summary:** one line that says what is wrong. \"Outpatients: printers not printing clinic letters.\"\n2. **Who and where:** caller's role, team and site. Not patients.\n3. **What happened:** the steps the user took and what they saw, including any error message word for word.\n4. **When:** the time it started.\n5. **Impact:** how many users, and whether patient care is affected.\n6. **What has been tried:** for example, \"restarted printer, no change\".\n7. **Workaround:** if there is one.\n\n## Made-up good and poor tickets\n\n**Poor:** \"Printer broken pls fix.\"\n\n**Good:** \"Outpatients B, ground floor: two label printers show error 'Offline' since 08:40. About 15 staff affected. Clinic letters cannot be printed for today's clinics. Printer restarted at 08:50, no change. Workaround: printing in Outpatients A (10-minute walk).\"\n\nThe good ticket has no patient details, but it says clearly how patients are affected.\n\n## Plain language\n\nWrite so that anyone on the support team can understand:\n\n- short sentences;\n- the real error message, copied exactly;\n- no blame (\"user did it wrong\") — describe what happened instead;\n- no abbreviations the next reader may not know.\n\n## What ITIL is\n\nITIL is guidance for IT service management. PeopleCert, which offers ITIL certifications, says ITIL 4 Foundation lets you \"Showcase your ability to excel in essential IT service management\". Incident management and problem management each have their own PeopleCert practitioner course.\n\nThe ITIL 4 Foundation page lists what you will learn, including \"Service management concepts\", \"Guiding principles\", \"ITIL practices\", \"Continuous improvement\" and \"Service Level Agreements\" ([PeopleCert: ITIL 4 Foundation](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565)).\n\n## The ITIL Foundation exam: optional and paid\n\nHealth Careers lists ITIL as something to \"work towards\" ([Health Careers: NHS IT operations](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it)). Check each job advert for what the employer asks for. This course does not require the exam.\n\nAs of 2026-12-16, PeopleCert's ITIL 4 Foundation page shows ([PeopleCert: ITIL 4 Foundation](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565)):\n\n- an exam of 40 multiple choice questions in 60 minutes, closed book;\n- \"Minimum required score to pass: 65%\";\n- an \"Exam bundle\" (exam voucher, official eBook and learning resource kit) at £541.00 including VAT;\n- \"Certification renewal every 3 years\", with 60 CPD points needed for renewal.\n\nPeopleCert's ITIL certifications page also lists **ITIL Foundation (Version 5)** at £541.00, alongside ITIL 4 Foundation ([PeopleCert: ITIL Certifications](https://www.peoplecert.org/en/browse-certifications/it-governance-and-service-management/itil-1)). If you decide to take an exam, check which version employers ask for, and ask whether your employer will pay.\n\n## Learning without paying\n\nYou can build service desk skills for free:\n\n- practise writing tickets with made-up calls (see the task below);\n- read NHS England's support guidance for systems you use, such as \"How our digital services work\";\n- learn the systems your team supports, using the official user guides;\n- shadow a colleague on the service desk, if your manager agrees.\n\n## Putting it together\n\nA strong service desk analyst:\n\n1. listens and asks good questions;\n2. sorts the call correctly (incident, request or problem);\n3. gathers impact facts for the priority;\n4. writes a clear, safe ticket;\n5. keeps the user informed until it is resolved.",
+     "keyTerms": [
+      {
+       "term": "Ticket summary",
+       "meaning": "One line that says what is wrong."
+      },
+      {
+       "term": "Impact statement",
+       "meaning": "A note of how many users are affected or the business impact, if known."
+      },
+      {
+       "term": "Error code",
+       "meaning": "The code or message a system shows when something goes wrong. Copy it exactly."
+      },
+      {
+       "term": "ITIL",
+       "meaning": "Guidance for IT service management. PeopleCert offers ITIL certifications."
+      },
+      {
+       "term": "ITIL 4 Foundation",
+       "meaning": "An entry-level ITIL certification: 40 questions, 60 minutes, 65% to pass (as of 2026-12-16)."
+      },
+      {
+       "term": "CPD points",
+       "meaning": "Continuing professional development points. PeopleCert says 60 are needed to renew ITIL 4 Foundation every 3 years."
+      }
+     ],
+     "example": "**Situation (made up):** Sam, a new service desk analyst at the fictional Brookfield Trust, reviews a ticket a colleague wrote: \"System not working. Mrs Jones, NHS no. 999 000 1111. Urgent.\"\n\n**What Sam does, step by step:**\n\n1. **Removes the patient details** and checks the local process for reporting this, because patient data was put in a ticket.\n2. **Calls the user back** to ask what system, what they were doing and what they saw.\n3. **Copies the exact error message** into the ticket.\n4. **Adds impact:** the whole ward of 12 staff, and discharge letters are delayed.\n5. **Adds what was tried** and a workaround.\n6. **Rewrites the summary:** \"Ward 7: discharge letter screen shows 'Timeout 504' since 14:10.\"\n\n**Why this is right:** the new ticket is clear, complete and safe, so the next team can start work at once.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Partner service management",
+       "url": "https://digital.nhs.uk/services/nhs-login/nhs-login-for-partners-and-developers/nhs-login-integration-toolkit/partner-service-management",
+       "source": "NHS England Digital",
+       "section": "Required data",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "ITIL 4 Foundation",
+       "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565",
+       "source": "PeopleCert",
+       "section": "What will you learn?; Exam essentials; Purchase options",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "article",
+       "title": "Report a cyber security incident",
+       "url": "https://digital.nhs.uk/cyber-and-data-security/incidents-and-alerts/report-an-incident",
+       "source": "NHS England Digital",
+       "section": "What to include in your report",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Rewrite five tickets",
+       "instructions": "1. Write five short, poor tickets from made-up NHS calls (no real names or patient data).\n2. Rewrite each one using the seven-part pattern: summary, who and where, what happened, when, impact, what has been tried, workaround.\n3. Check that none contains patient identifiable data.",
+       "doneWhen": "All five rewrites follow the pattern, include impact, and contain no patient identifiable data.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which of these does NHS login ask for when an issue is raised?",
+       "kind": "choice",
+       "options": [
+        "Any actions taken so far",
+        "The patient's NHS number",
+        "The caller's home address",
+        "The caller's password"
+       ],
+       "answer": "Any actions taken so far",
+       "explain": "NHS login Required data list."
+      },
+      {
+       "question": "What should you do with an error message in a ticket?",
+       "kind": "choice",
+       "options": [
+        "Copy it exactly",
+        "Leave it out",
+        "Guess what it meant",
+        "Shorten it to one word"
+       ],
+       "answer": "Copy it exactly",
+       "explain": "Lesson: plain language and error codes."
+      },
+      {
+       "question": "Which ticket summary is best?",
+       "kind": "choice",
+       "options": [
+        "Outpatients B: two label printers show 'Offline' since 08:40",
+        "Printer broken pls fix",
+        "Urgent!!!",
+        "Problem with stuff"
+       ],
+       "answer": "Outpatients B: two label printers show 'Offline' since 08:40",
+       "explain": "A good summary says what is wrong, where and since when."
+      },
+      {
+       "question": "What is the pass mark for the ITIL 4 Foundation exam, according to PeopleCert?",
+       "kind": "choice",
+       "options": [
+        "65%",
+        "50%",
+        "80%",
+        "100%"
+       ],
+       "answer": "65%",
+       "explain": "PeopleCert: \"Minimum required score to pass: 65%\"."
+      },
+      {
+       "question": "What does Health Careers say about ITIL for IT operations roles?",
+       "kind": "choice",
+       "options": [
+        "Work towards relevant certifications such as ITIL",
+        "ITIL is required for every band 2 role",
+        "ITIL is banned in the NHS",
+        "ITIL replaces GCSEs"
+       ],
+       "answer": "Work towards relevant certifications such as ITIL",
+       "explain": "Health Careers: NHS IT operations."
+      },
+      {
+       "question": "How often must ITIL 4 Foundation be renewed, according to PeopleCert?",
+       "kind": "choice",
+       "options": [
+        "Every 3 years",
+        "Every month",
+        "Never",
+        "Every 10 years"
+       ],
+       "answer": "Every 3 years",
+       "explain": "PeopleCert: \"Certification renewal every 3 years\"."
+      },
+      {
+       "question": "What was the price of PeopleCert's ITIL 4 Foundation exam bundle on 2026-12-16?",
+       "kind": "choice",
+       "options": [
+        "£541.00 including VAT",
+        "Free",
+        "£10",
+        "£5,000"
+       ],
+       "answer": "£541.00 including VAT",
+       "explain": "PeopleCert ITIL 4 Foundation page, Purchase options."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d4",
+       "question": "Talk me through how you would write up a call from a ward that cannot log in to its main system.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 25,
+     "details": "This test covers the service desk in NHS digital work; incidents, service requests and problems; priorities, severity and service levels; and writing good tickets and learning ITIL. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: run a made-up service desk shift",
+       "instructions": "Use only made-up calls and no real patient data.\n\n1. Write 12 calls a service desk at a fictional trust might get in one morning.\n2. Label each as incident, service request or part of a problem.\n3. For each incident, record the impact facts and suggest a priority using a simple guide you write (priority 1 to 5).\n4. Link any incidents that seem to share a root cause and draft a problem record with a workaround.\n5. Write full tickets for three calls using the seven-part pattern.\n6. Pick one service level from NHS England's table and say what its Priority 1 and Priority 2 resolution times are.",
+       "doneWhen": "All 12 calls are typed and prioritised with reasons, a problem record and workaround are drafted, three tickets are complete and safe, and the service level times are correct.",
+       "minutes": 90,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who does the service desk analyst support, according to Health Careers?",
+       "kind": "choice",
+       "options": [
+        "NHS staff, as the first point of contact for IT support",
+        "Only patients at home",
+        "Only suppliers",
+        "Only board members"
+       ],
+       "answer": "NHS staff, as the first point of contact for IT support",
+       "explain": "Health Careers.",
+       "topic": "The service desk in NHS digital work"
+      },
+      {
+       "question": "Which of these is a role Health Careers lists in NHS IT operations?",
+       "kind": "choice",
+       "options": [
+        "Problem analyst",
+        "Midwife",
+        "Paramedic",
+        "Pharmacist"
+       ],
+       "answer": "Problem analyst",
+       "explain": "Health Careers.",
+       "topic": "The service desk in NHS digital work"
+      },
+      {
+       "question": "When is the National Service Desk open, according to the SUS guidance (as of 2026-12-16)?",
+       "kind": "choice",
+       "options": [
+        "08:30 to 17:30, Monday to Friday, excluding bank holidays",
+        "24 hours a day, every day",
+        "Weekends only",
+        "Never"
+       ],
+       "answer": "08:30 to 17:30, Monday to Friday, excluding bank holidays",
+       "explain": "SUS page.",
+       "topic": "The service desk in NHS digital work"
+      },
+      {
+       "question": "What should you use instead of patient details when pointing to a SUS record?",
+       "kind": "choice",
+       "options": [
+        "The SUS-generated record ID",
+        "The patient's name",
+        "The patient's address",
+        "The NHS number"
+       ],
+       "answer": "The SUS-generated record ID",
+       "explain": "SUS page.",
+       "topic": "The service desk in NHS digital work"
+      },
+      {
+       "question": "What does triage mean on a service desk?",
+       "kind": "choice",
+       "options": [
+        "Deciding what kind of ticket a case is and where it should go",
+        "Fixing every issue at once",
+        "Deleting duplicate tickets",
+        "Ordering new computers"
+       ],
+       "answer": "Deciding what kind of ticket a case is and where it should go",
+       "explain": "Lesson.",
+       "topic": "The service desk in NHS digital work"
+      },
+      {
+       "question": "A system that used to work is now very slow. What type of ticket is this?",
+       "kind": "choice",
+       "options": [
+        "Incident",
+        "Service request",
+        "Problem",
+        "Change of address"
+       ],
+       "answer": "Incident",
+       "explain": "A reduction in quality of a service is an incident.",
+       "topic": "Incidents, service requests and problems"
+      },
+      {
+       "question": "Someone asks how to add a signature in Outlook. What type of ticket is this?",
+       "kind": "choice",
+       "options": [
+        "Service request",
+        "Incident",
+        "Major incident",
+        "Problem"
+       ],
+       "answer": "Service request",
+       "explain": "A request for information or advice.",
+       "topic": "Incidents, service requests and problems"
+      },
+      {
+       "question": "What helps NHS login prioritise which fixes to develop?",
+       "kind": "choice",
+       "options": [
+        "The number of incidents raised against a problem",
+        "The caller's surname",
+        "The weather",
+        "The ticket colour"
+       ],
+       "answer": "The number of incidents raised against a problem",
+       "explain": "NHS login problem management.",
+       "topic": "Incidents, service requests and problems"
+      },
+      {
+       "question": "What is a root cause?",
+       "kind": "choice",
+       "options": [
+        "The underlying reason something keeps going wrong",
+        "A quick fix",
+        "A new account",
+        "A ticket number"
+       ],
+       "answer": "The underlying reason something keeps going wrong",
+       "explain": "Lesson.",
+       "topic": "Incidents, service requests and problems"
+      },
+      {
+       "question": "What does a major incident require, according to NHS login?",
+       "kind": "choice",
+       "options": [
+        "An immediate coordinated response",
+        "No response",
+        "A letter to the patient",
+        "A weekly review only"
+       ],
+       "answer": "An immediate coordinated response",
+       "explain": "NHS login.",
+       "topic": "Incidents, service requests and problems"
+      },
+      {
+       "question": "Why does the ticket type matter for reports?",
+       "kind": "choice",
+       "options": [
+        "It is a data field, so wrong types make reports wrong",
+        "It does not matter",
+        "Reports ignore ticket types",
+        "Only colours matter"
+       ],
+       "answer": "It is a data field, so wrong types make reports wrong",
+       "explain": "Lesson: links to data quality.",
+       "topic": "Incidents, service requests and problems"
+      },
+      {
+       "question": "What does the SUS guidance use instead of priority?",
+       "kind": "choice",
+       "options": [
+        "Severity levels 1 to 5",
+        "Colours",
+        "Letters A to Z",
+        "Nothing"
+       ],
+       "answer": "Severity levels 1 to 5",
+       "explain": "SUS page.",
+       "topic": "Priorities, severity and service levels"
+      },
+      {
+       "question": "How does the HSCN handbook describe severity 1?",
+       "kind": "choice",
+       "options": [
+        "A loss of the service which prevents any traffic from routing correctly",
+        "A request for a new account",
+        "A cosmetic issue",
+        "A training request"
+       ],
+       "answer": "A loss of the service which prevents any traffic from routing correctly",
+       "explain": "HSCN handbook.",
+       "topic": "Priorities, severity and service levels"
+      },
+      {
+       "question": "What is the Priority 1 resolution time for a Bronze service in NHS England's table?",
+       "kind": "choice",
+       "options": [
+        "8 hours",
+        "2 hours",
+        "4 hours",
+        "240 hours"
+       ],
+       "answer": "8 hours",
+       "explain": "How our digital services work.",
+       "topic": "Priorities, severity and service levels"
+      },
+      {
+       "question": "What are Platinum business support hours?",
+       "kind": "choice",
+       "options": [
+        "24 hours a day, 365 days a year",
+        "8am to 6pm, Monday to Friday",
+        "Weekends only",
+        "9am to 5pm, Monday to Wednesday"
+       ],
+       "answer": "24 hours a day, 365 days a year",
+       "explain": "How our digital services work.",
+       "topic": "Priorities, severity and service levels"
+      },
+      {
+       "question": "What does incident resolution time measure?",
+       "kind": "choice",
+       "options": [
+        "The maximum time to resolve an incident from when it is identified or reported",
+        "How long a call lasts",
+        "The time to write a ticket",
+        "The time until the next upgrade"
+       ],
+       "answer": "The maximum time to resolve an incident from when it is identified or reported",
+       "explain": "How our digital services work.",
+       "topic": "Priorities, severity and service levels"
+      },
+      {
+       "question": "What does 'update time' mean in an SLA?",
+       "kind": "choice",
+       "options": [
+        "How often the user hears how the incident is going",
+        "How long the fix takes",
+        "When the service was built",
+        "The time of the next release"
+       ],
+       "answer": "How often the user hears how the incident is going",
+       "explain": "Lesson: response, update and fix.",
+       "topic": "Priorities, severity and service levels"
+      },
+      {
+       "question": "Whose priority guide should you follow when setting priority?",
+       "kind": "choice",
+       "options": [
+        "Your own organisation's guide for that service",
+        "Any guide you like",
+        "The caller's choice",
+        "No guide"
+       ],
+       "answer": "Your own organisation's guide for that service",
+       "explain": "Lesson.",
+       "topic": "Priorities, severity and service levels"
+      },
+      {
+       "question": "What does NHS login say about patient identifiable data when raising an issue?",
+       "kind": "choice",
+       "options": [
+        "Do not send it",
+        "Always send it",
+        "Send only the NHS number",
+        "Send it by fax"
+       ],
+       "answer": "Do not send it",
+       "explain": "NHS login Required data.",
+       "topic": "Writing good tickets and learning ITIL"
+      },
+      {
+       "question": "Which detail does NHS England's cyber reporting page ask for?",
+       "kind": "choice",
+       "options": [
+        "Impact, including clinical or organisational impact",
+        "The reporter's home address",
+        "Staff pay grades",
+        "The weather"
+       ],
+       "answer": "Impact, including clinical or organisational impact",
+       "explain": "Report a cyber security incident.",
+       "topic": "Writing good tickets and learning ITIL"
+      },
+      {
+       "question": "How many questions are in the ITIL 4 Foundation exam, according to PeopleCert?",
+       "kind": "choice",
+       "options": [
+        "40",
+        "10",
+        "100",
+        "200"
+       ],
+       "answer": "40",
+       "explain": "PeopleCert.",
+       "topic": "Writing good tickets and learning ITIL"
+      },
+      {
+       "question": "How long is the ITIL 4 Foundation exam?",
+       "kind": "choice",
+       "options": [
+        "60 minutes",
+        "10 minutes",
+        "3 hours",
+        "8 hours"
+       ],
+       "answer": "60 minutes",
+       "explain": "PeopleCert.",
+       "topic": "Writing good tickets and learning ITIL"
+      },
+      {
+       "question": "Which ITIL Foundation versions did PeopleCert's ITIL page list on 2026-12-16?",
+       "kind": "choice",
+       "options": [
+        "ITIL 4 Foundation and ITIL Foundation (Version 5)",
+        "Only ITIL 2",
+        "Only ITIL 3",
+        "None"
+       ],
+       "answer": "ITIL 4 Foundation and ITIL Foundation (Version 5)",
+       "explain": "PeopleCert ITIL Certifications.",
+       "topic": "Writing good tickets and learning ITIL"
+      },
+      {
+       "question": "What does PeopleCert list as the contents of the ITIL 4 Foundation exam bundle?",
+       "kind": "choice",
+       "options": [
+        "Exam voucher, official eBook and learning resource kit",
+        "A laptop",
+        "A job offer",
+        "Nothing"
+       ],
+       "answer": "Exam voucher, official eBook and learning resource kit",
+       "explain": "PeopleCert Purchase options.",
+       "topic": "Writing good tickets and learning ITIL"
+      },
+      {
+       "question": "Which part of the ticket pattern says how patients are affected, without naming them?",
+       "kind": "choice",
+       "options": [
+        "Impact",
+        "Summary only",
+        "Caller's name",
+        "Ticket number"
+       ],
+       "answer": "Impact",
+       "explain": "Lesson: ticket pattern.",
+       "topic": "Writing good tickets and learning ITIL"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

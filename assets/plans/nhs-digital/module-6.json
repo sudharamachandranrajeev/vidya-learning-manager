@@ -1,0 +1,1061 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS and HSC digital roles",
+  "goal": "Move from NHS admin into a digital or data job in the NHS in England or HSC in Northern Ireland.",
+  "overview": {
+   "job": "NHS or HSC digital and data roles, such as data officer, information analyst or digital support (Band 3 to 5)",
+   "personSpec": [
+    "Knows the national digital services and systems used in the NHS and HSC",
+    "Applies data security, data quality and the national data opt-out in daily work",
+    "Builds tables, PivotTables and Power BI reports from health data",
+    "Logs and handles incidents and requests on a service desk",
+    "Spots phishing and follows cyber security good practice",
+    "Understands SNOMED CT, ICD-10 and OPCS-4 and the clinical coder role"
+   ],
+   "entryLevel": "For people who already work in NHS or HSC admin, or have done the NHS administrator course. Basic Excel helps.",
+   "hours": 39,
+   "schedule": "At 8 to 10 hours a week, about 5 weeks. Take the modules in order:\n\n- Module 1: about 6 hours\n- Module 2: about 6 hours\n- Module 3: about 9 hours\n- Module 4: about 6 hours\n- Module 5: about 6 hours\n- Module 6: about 6 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Digital and data roles keep learning on the job. Ask your manager which training your team expects, such as Microsoft certification or the NHS Digital Academy's programmes.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "6. Clinical coding and terminology",
+   "kind": "course",
+   "hours": 6,
+   "summary": "This module explains **clinical coding**: how the NHS turns care into precise codes that computers can share and count.\n\nYou will learn:\n\n- the difference between **terminologies** and **classifications**;\n- what **SNOMED CT** and **dm+d** are, and why they are national standards;\n- what **ICD-10** and **OPCS-4** classify, and how coded data is used for statistics and payment;\n- what the **NHS England Terminology Server** does, and what **clinical coders** do.\n\n**Why it matters for the job:** coded data sits behind almost every NHS report. Health Careers lists clinical coder roles at band 4, and describes routes in, including an apprenticeship.",
+   "topics": [
+    {
+     "id": "m6-l1",
+     "title": "Clinical coding: terminologies and classifications",
+     "minutes": 45,
+     "outcomes": [
+      "By the end you can explain what clinical coding means.",
+      "By the end you can explain the difference between a terminology and a classification.",
+      "By the end you can name the four main coding systems used in England and say what each is for.",
+      "By the end you can find the official browsers for looking up codes."
+     ],
+     "details": "## What clinical coding means\n\nHealth records hold a lot of information: what is wrong with a patient, what was done, and what medicines they take. Written words can be vague. Codes are exact, and computers can read them.\n\nNHS England's guide for software developers says: \"Clinical coding means applying unique and precise 'codes' to various aspects of patient care\" ([NHS England Digital: Building healthcare software - clinical coding, classifications and terminology](https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology)).\n\n## Two types of coding system\n\nNHS England says: \"We publish, develop and/or maintain clinical coding systems of which there are two types: terminologies and classifications.\" It adds: \"These systems operate in different ways and serve different but complementary purposes\" ([NHS England Digital: Terminology and Classifications](https://digital.nhs.uk/services/terminology-and-classifications)).\n\nThe developer guide explains the difference simply ([Building healthcare software](https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology)):\n\n- \"Terminology is about giving specific codes for each 'individual' illness, symptom, procedure or medicine.\"\n- \"Classifications are about giving specific codes to 'groups' of illnesses, symptoms, or procedures.\"\n\n## What each is for\n\n**Terminologies support care.** NHS England says SNOMED CT \"supports direct care and management of the patient\" ([Terminology and Classifications](https://digital.nhs.uk/services/terminology-and-classifications)). The developer guide says: \"Clinicians assign specific terminology codes at the point of care\" ([Building healthcare software](https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology)).\n\n**Classifications support statistics and payment.** The hub page says classifications are used for \"statistical analysis, research and the reimbursement of health and care providers\" ([Terminology and Classifications](https://digital.nhs.uk/services/terminology-and-classifications)).\n\nSo, in plain words:\n\n- a **terminology** is detailed, and used by clinicians while they care for a patient;\n- a **classification** groups things together, so they can be counted and paid for.\n\n## The main coding systems in England\n\nNHS England's pages name these:\n\n| System | Type | Used for |\n|---|---|---|\n| SNOMED CT | Terminology | Clinical terms in electronic records |\n| dm+d | Terminology (medicines) | Medicines and medical devices |\n| ICD-10 | Classification | Diseases and other health conditions |\n| OPCS-4 | Classification | Interventions and surgical procedures |\n\nSources: [SNOMED CT](https://digital.nhs.uk/services/terminology-and-classifications/snomed-ct), [dm+d](https://digital.nhs.uk/services/terminology-and-classifications/dm-d), [Clinical classifications](https://digital.nhs.uk/services/terminology-and-classifications/clinical-classifications). You will look at each one in lessons 2 and 3.\n\nThe developer guide also lists **Read Codes**. It says: \"Read Codes Clinical Terms (V2 and CTV3) are a coded thesaurus of clinical terms, now retired\" ([Building healthcare software](https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology)). You may still hear older staff mention them.\n\n## How they work together\n\nThe developer guide has a section called \"Classifications and terminology working together\". It says NHS England provides \"approved one-way mappings from SNOMED CT to ICD-10\" ([Building healthcare software](https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology)).\n\nA **map** links a code in one system to a code in another. One-way means it goes from SNOMED CT to ICD-10, not back again.\n\n## Who uses coding systems\n\nThe hub page says the service is for \"healthcare professionals, coding specialists, information/data analysts and software suppliers\" ([Terminology and Classifications](https://digital.nhs.uk/services/terminology-and-classifications)).\n\nThat includes many of the roles in this course:\n\n- **clinicians** record SNOMED CT codes as they work;\n- **clinical coders** assign ICD-10 and OPCS-4 codes in hospitals (lesson 4);\n- **data analysts** use coded data for reports, with skills like those in module 3;\n- **software suppliers** build systems that store and exchange codes.\n\n## Why codes matter for data quality\n\nYou learned about data quality in module 2. Codes are a big part of it. If a code is wrong, every report and payment that uses it can be wrong too.\n\n## Where the official material lives\n\nThe hub page says: \"Use our Delen site to reach product documents, databases and tools.\" It also says users can access \"latest news, developments and publications, plus education and training information\" ([Terminology and Classifications](https://digital.nhs.uk/services/terminology-and-classifications)).\n\nThe same page lists free browsers you can use to look up codes:\n\n- the **SNOMED CT UK Edition Browser**;\n- the **NHS Classifications Browser**, which \"allows you to browse and search the ICD-10 and OPCS-4 statistical classifications\";\n- the NHS Business Services Authority's **dm+d browser**.\n\nThe SNOMED CT browser shows a licence agreement before you use it. It says it is provided \"to anyone for reference purposes\" and is \"for use in the UK only\" ([NHS Digital SNOMED CT Browser](https://termbrowser.nhs.uk/)). Read the terms before you use it.",
+     "keyTerms": [
+      {
+       "term": "Clinical coding",
+       "meaning": "Applying unique and precise codes to various aspects of patient care."
+      },
+      {
+       "term": "Terminology",
+       "meaning": "A coding system that gives specific codes for each individual illness, symptom, procedure or medicine."
+      },
+      {
+       "term": "Classification",
+       "meaning": "A coding system that gives codes to groups of illnesses, symptoms or procedures, for statistics, research and reimbursement."
+      },
+      {
+       "term": "Point of care",
+       "meaning": "While the patient is being cared for. Clinicians assign terminology codes here."
+      },
+      {
+       "term": "Map",
+       "meaning": "A link from a code in one system to a code in another, such as NHS England's one-way maps from SNOMED CT to ICD-10."
+      },
+      {
+       "term": "Read Codes",
+       "meaning": "An older coded thesaurus of clinical terms (V2 and CTV3), now retired."
+      },
+      {
+       "term": "Delen",
+       "meaning": "NHS England's site for terminology and classification product documents, databases and tools."
+      }
+     ],
+     "example": "**Situation (made up):** Amira, a new data assistant at the fictional Meadow ICB, is asked why a report counts \"heart failure\" admissions using ICD-10, not SNOMED CT.\n\n**What Amira does, step by step:**\n\n1. **Reads NHS England's Terminology and Classifications page** to check the two types.\n2. **Notes that SNOMED CT is a terminology,** used by clinicians at the point of care.\n3. **Notes that ICD-10 is a classification,** used for statistics and payment.\n4. **Explains to her manager:** hospital admission statistics group conditions, so a classification fits.\n5. **Writes a short note** in the report's method section with a link to the official page.\n\n**Why this is right:** Amira checks the official source, uses the right words and records her reasons.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Terminology and Classifications",
+       "url": "https://digital.nhs.uk/services/terminology-and-classifications",
+       "source": "NHS England Digital",
+       "section": "About this service; Who this service is for; What information is available",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Building healthcare software - clinical coding, classifications and terminology",
+       "url": "https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology",
+       "source": "NHS England Digital",
+       "section": "Clinical coding; Classifications and terminology; Classifications and terminology working together",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Terminology or classification?",
+       "instructions": "1. Write down the four coding systems from this lesson.\n2. For each, write whether it is a terminology or a classification, and what it is used for.\n3. Write two sentences explaining the difference to a new colleague, without jargon.",
+       "doneWhen": "All four systems are correctly typed and described, and the explanation is clear.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does NHS England say clinical coding means?",
+       "kind": "choice",
+       "options": [
+        "Applying unique and precise codes to various aspects of patient care",
+        "Writing software code for hospitals",
+        "Encrypting patient data",
+        "Typing letters faster"
+       ],
+       "answer": "Applying unique and precise codes to various aspects of patient care",
+       "explain": "Building healthcare software."
+      },
+      {
+       "question": "What are the two types of clinical coding system?",
+       "kind": "choice",
+       "options": [
+        "Terminologies and classifications",
+        "Passwords and passkeys",
+        "Incidents and problems",
+        "Letters and numbers"
+       ],
+       "answer": "Terminologies and classifications",
+       "explain": "Terminology and Classifications hub."
+      },
+      {
+       "question": "Which gives codes to groups of illnesses, symptoms or procedures?",
+       "kind": "choice",
+       "options": [
+        "Classifications",
+        "Terminologies",
+        "Passwords",
+        "Service levels"
+       ],
+       "answer": "Classifications",
+       "explain": "Building healthcare software."
+      },
+      {
+       "question": "Which coding system is a terminology for clinical terms in electronic records?",
+       "kind": "choice",
+       "options": [
+        "SNOMED CT",
+        "ICD-10",
+        "OPCS-4",
+        "ITIL"
+       ],
+       "answer": "SNOMED CT",
+       "explain": "SNOMED CT page."
+      },
+      {
+       "question": "What are Read Codes now?",
+       "kind": "choice",
+       "options": [
+        "Retired",
+        "The newest system",
+        "Used for payment only",
+        "A type of password"
+       ],
+       "answer": "Retired",
+       "explain": "Building healthcare software: \"now retired\"."
+      },
+      {
+       "question": "What kind of map does NHS England provide from SNOMED CT to ICD-10?",
+       "kind": "choice",
+       "options": [
+        "Approved one-way mappings",
+        "Two-way mappings",
+        "Paper maps",
+        "No mappings"
+       ],
+       "answer": "Approved one-way mappings",
+       "explain": "Building healthcare software."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m6-d1",
+       "question": "Explain the difference between a terminology and a classification, with an example of each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m6-l2",
+     "title": "SNOMED CT and dm+d",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can describe SNOMED CT and why it gives systems a shared language.",
+      "By the end you can explain the national requirements for SNOMED CT and dm+d.",
+      "By the end you can describe what dm+d is and how it links to SNOMED CT.",
+      "By the end you can explain the terms of use for the SNOMED CT browser."
+     ],
+     "details": "## SNOMED CT: a shared clinical language\n\nNHS England says: \"SNOMED CT is a structured clinical vocabulary for use in an electronic health record\" ([NHS England Digital: SNOMED CT](https://digital.nhs.uk/services/terminology-and-classifications/snomed-ct)).\n\nIt also says:\n\n- \"SNOMED CT is the most comprehensive and precise terminology product in the world\";\n- \"It contains all the clinical terms needed for the whole NHS\" (the page's own words, from a longer sentence).\n\n## Why SNOMED CT matters\n\nThe SNOMED CT page explains: \"SNOMED CT gives clinical IT systems a single shared language, which makes exchanging information between systems easier, safer and more accurate\" ([SNOMED CT](https://digital.nhs.uk/services/terminology-and-classifications/snomed-ct)).\n\nThink of a patient whose GP record, hospital record and pharmacy record all need to agree. If each system used its own words, information could be lost or misread when it moves. A shared code means each system knows exactly what is meant.\n\n## National requirements\n\nSNOMED CT is not optional for NHS providers in England. The page says:\n\n- \"The use of SNOMED CT is a National Information Standard, and therefore a contractual requirement\" (from a longer sentence);\n- \"All NHS healthcare providers in England must now use SNOMED CT for capturing clinical terms\" (from a longer sentence);\n- \"In England, all GP systems capture clinical terms using SNOMED CT.\"\n\n([SNOMED CT](https://digital.nhs.uk/services/terminology-and-classifications/snomed-ct))\n\n## The UK edition\n\nSNOMED CT is used across the world. The NHS England page says: \"The UK edition of SNOMED CT also contains the UK extensions\" ([SNOMED CT](https://digital.nhs.uk/services/terminology-and-classifications/snomed-ct)).\n\n## Looking up SNOMED CT codes\n\nThe SNOMED CT page calls its browser \"now our preferred SNOMED CT Browser for the NHS to use\" ([SNOMED CT](https://digital.nhs.uk/services/terminology-and-classifications/snomed-ct)).\n\nWhen you open the browser, it asks you to accept a licence agreement. It says the browser is provided \"to anyone for reference purposes\", that it is \"for use in the UK only\", and that \"The interface and REST APIs are not to be used as part of production systems\" ([NHS Digital SNOMED CT Browser](https://termbrowser.nhs.uk/)).\n\nSo use it to learn and look things up, and follow its licence terms.\n\n## dm+d: the dictionary of medicines and devices\n\nMedicines need exact codes too. A mistake about a medicine's name, strength or form can harm a patient.\n\nNHS England calls dm+d \"the NHS standard for identifying medicines and medical devices used by the NHS\" ([NHS England Digital: dictionary of medicines and devices (dm+d)](https://digital.nhs.uk/services/terminology-and-classifications/dm-d)). The hub page says: \"dm+d is a dictionary of descriptions and codes which represent medicines and devices in use across the NHS\" ([Terminology and Classifications](https://digital.nhs.uk/services/terminology-and-classifications)).\n\nThe dm+d page says it \"must be used when electronic systems exchange or share information about medicines\" (from a longer sentence). It also says: \"The use of dm+d is a national information standard, and therefore a contractual requirement\" ([dm+d](https://digital.nhs.uk/services/terminology-and-classifications/dm-d)).\n\n## How dm+d and SNOMED CT link\n\nThe dm+d page says: \"All unique identifiers used in dm+d are SNOMED CT codes\" ([dm+d](https://digital.nhs.uk/services/terminology-and-classifications/dm-d)). The page also has a section on the **SNOMED CT UK Drug Extension**.\n\nThe developer guide puts it simply: \"dm+d gives clinical IT systems a single shared language of medicines\" ([Building healthcare software](https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology)). It also says systems \"must now use dm+d for medicines and SNOMED CT for capturing new clinical content\" (from a longer sentence).\n\n## The dm+d model\n\nThe dm+d page describes a data model with several levels. Some of the names are ([dm+d](https://digital.nhs.uk/services/terminology-and-classifications/dm-d)):\n\n- **VTM:** Virtual Therapeutic Moiety;\n- **VMP:** Virtual Medicinal Product;\n- **AMP:** Actual Medicinal Product;\n- **VMPP** and **AMPP:** the pack versions of VMP and AMP.\n\nThe page also lists Trade Family levels. You do not need to learn every level now. Notice that the names include both \"virtual\" and \"actual\" products, and packs of each.\n\n## Looking up dm+d\n\nThe dm+d page links to the \"Official dm+d browser provided by the NHS Business Services Authority\" ([dm+d](https://digital.nhs.uk/services/terminology-and-classifications/dm-d)).\n\n## Where you might meet these in a job\n\n- A **data analyst** counting patients with a condition from GP data will work with SNOMED CT codes.\n- A **pharmacy systems** officer may check that a new product appears correctly in dm+d.\n- A **service desk analyst** may be told that a clinician \"cannot find a term\". Knowing what SNOMED CT is helps you route the call.",
+     "keyTerms": [
+      {
+       "term": "SNOMED CT",
+       "meaning": "A structured clinical vocabulary for use in an electronic health record."
+      },
+      {
+       "term": "National Information Standard",
+       "meaning": "A standard that is a contractual requirement for NHS providers. SNOMED CT and dm+d are both described this way."
+      },
+      {
+       "term": "UK edition",
+       "meaning": "The version of SNOMED CT that also contains the UK extensions."
+      },
+      {
+       "term": "dm+d",
+       "meaning": "The dictionary of medicines and devices: the NHS standard for identifying medicines and medical devices used by the NHS."
+      },
+      {
+       "term": "VMP",
+       "meaning": "Virtual Medicinal Product: a level in the dm+d data model."
+      },
+      {
+       "term": "AMP",
+       "meaning": "Actual Medicinal Product: a level in the dm+d data model."
+      },
+      {
+       "term": "SNOMED CT UK Drug Extension",
+       "meaning": "A section of the dm+d page. All unique identifiers used in dm+d are SNOMED CT codes."
+      },
+      {
+       "term": "Production system",
+       "meaning": "A live system in real use. The SNOMED CT browser's interface and APIs are not to be used as part of one."
+      }
+     ],
+     "example": "**Situation (made up):** Ben, an analyst at the fictional Ashdown GP Federation, is asked to count patients with asthma across five practices.\n\n**What Ben does, step by step:**\n\n1. **Checks that all five practices use GP systems** that record clinical terms in SNOMED CT, as NHS England says all GP systems in England do.\n2. **Uses the SNOMED CT UK Edition Browser** to look up asthma concepts for reference.\n3. **Agrees the code list** with a clinical lead, rather than choosing codes alone.\n4. **Records the code list and its date** in his report method.\n5. **Asks the practices' system supplier** how to run the search properly, rather than copying codes from the browser into a live system.\n\n**Why this is right:** Ben uses the shared clinical language, checks with a clinician, respects the browser's terms and records his method.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "SNOMED CT",
+       "url": "https://digital.nhs.uk/services/terminology-and-classifications/snomed-ct",
+       "source": "NHS England Digital",
+       "section": "SNOMED CT is a clinical vocabulary readable by computers; National requirements for SNOMED CT",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "dictionary of medicines and devices (dm+d)",
+       "url": "https://digital.nhs.uk/services/terminology-and-classifications/dm-d",
+       "source": "NHS England Digital",
+       "section": "dm+d is a clinical vocabulary readable by computers; National requirements for dm+d; dm+d Data Model",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Explore SNOMED CT and dm+d",
+       "instructions": "1. Open the SNOMED CT UK Edition Browser and read the licence agreement before accepting.\n2. Search for three common conditions (for example, asthma, diabetes, hypertension) and note the preferred term for each.\n3. Open the NHSBSA dm+d browser and look up one common medicine, such as paracetamol. Note what levels (VTM, VMP, AMP) you can see.\n4. Write three sentences on how SNOMED CT and dm+d link.",
+       "doneWhen": "You have three terms, one dm+d example with levels named, and a correct note that dm+d identifiers are SNOMED CT codes.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does NHS England describe SNOMED CT?",
+       "kind": "choice",
+       "options": [
+        "A structured clinical vocabulary for use in an electronic health record",
+        "A classification for payment only",
+        "A medicines price list",
+        "A cyber security standard"
+       ],
+       "answer": "A structured clinical vocabulary for use in an electronic health record",
+       "explain": "SNOMED CT page."
+      },
+      {
+       "question": "Why does SNOMED CT make exchanging information easier and safer?",
+       "kind": "choice",
+       "options": [
+        "It gives clinical IT systems a single shared language",
+        "It deletes old records",
+        "It encrypts emails",
+        "It replaces doctors"
+       ],
+       "answer": "It gives clinical IT systems a single shared language",
+       "explain": "SNOMED CT page."
+      },
+      {
+       "question": "Do all GP systems in England capture clinical terms using SNOMED CT?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No, none do",
+        "Only in Wales",
+        "Only for medicines"
+       ],
+       "answer": "Yes",
+       "explain": "SNOMED CT: \"In England, all GP systems capture clinical terms using SNOMED CT.\""
+      },
+      {
+       "question": "What is dm+d?",
+       "kind": "choice",
+       "options": [
+        "The NHS standard for identifying medicines and medical devices used by the NHS",
+        "A disease classification",
+        "A password manager",
+        "A ticket system"
+       ],
+       "answer": "The NHS standard for identifying medicines and medical devices used by the NHS",
+       "explain": "dm+d page."
+      },
+      {
+       "question": "What are all unique identifiers used in dm+d?",
+       "kind": "choice",
+       "options": [
+        "SNOMED CT codes",
+        "ICD-10 codes",
+        "OPCS-4 codes",
+        "NHS numbers"
+       ],
+       "answer": "SNOMED CT codes",
+       "explain": "dm+d: \"All unique identifiers used in dm+d are SNOMED CT codes.\""
+      },
+      {
+       "question": "What does the SNOMED CT browser say about its interface and REST APIs?",
+       "kind": "choice",
+       "options": [
+        "They are not to be used as part of production systems",
+        "They must be used in every live system",
+        "They are paid only",
+        "They are for use outside the UK only"
+       ],
+       "answer": "They are not to be used as part of production systems",
+       "explain": "SNOMED CT Browser licence page."
+      },
+      {
+       "question": "What does the UK edition of SNOMED CT also contain?",
+       "kind": "choice",
+       "options": [
+        "The UK extensions",
+        "Only medicines",
+        "Only ICD-10",
+        "Nothing extra"
+       ],
+       "answer": "The UK extensions",
+       "explain": "SNOMED CT page."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m6-d2",
+       "question": "Explain to a non-clinical colleague why the NHS uses SNOMED CT and dm+d.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m6-l3",
+     "title": "ICD-10 and OPCS-4",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain what ICD-10 and OPCS-4 classify.",
+      "By the end you can say who owns and licenses each classification in England.",
+      "By the end you can describe how classified data is used for statistics and payment.",
+      "By the end you can explain when classification codes are usually assigned."
+     ],
+     "details": "## The two clinical classifications\n\nNHS England says: \"OPCS-4 and ICD-10 are clinical classifications standards\" ([NHS England Digital: Clinical Classifications](https://digital.nhs.uk/services/terminology-and-classifications/clinical-classifications)).\n\n- \"ICD-10 is used to classify diseases and other health conditions.\"\n- \"OPCS-4 is used to classify interventions and surgical procedures\" (from a longer sentence).\n\nIt also says: \"Both are mandated nationally for use across the NHS\" (from a longer sentence).\n\nIn plain words: ICD-10 answers \"what was wrong?\", and OPCS-4 answers \"what was done?\".\n\n## ICD-10\n\nThe hub page describes ICD-10 as \"A World Health Organization statistical classification and the global standard for diagnostic health information\" ([NHS England Digital: Terminology and Classifications](https://digital.nhs.uk/services/terminology-and-classifications)).\n\nOn ownership, the Clinical Classifications page says ICD-10 is owned by the World Health Organization (WHO). It says: \"We have been granted a licence by WHO, to make ICD-10 available for use across the NHS\" ([Clinical Classifications](https://digital.nhs.uk/services/terminology-and-classifications/clinical-classifications)).\n\nThe developer guide gives an example: \"For example, 'I50.0' is the ICD-10 code for 'congestive heart failure'\" ([NHS England Digital: Building healthcare software](https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology)).\n\nIt also says: \"All inpatient episodes and day cases that contain diagnoses must be recorded to this mandated version, ICD-10\" ([Building healthcare software](https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology)).\n\n## OPCS-4\n\nThe hub page describes OPCS-4 as \"A UK statistical classification of interventions and procedures\" ([Terminology and Classifications](https://digital.nhs.uk/services/terminology-and-classifications)).\n\nThe Clinical Classifications page says: \"NHS England develops, maintains and licenses OPCS-4 on behalf of the Department of Health\" ([Clinical Classifications](https://digital.nhs.uk/services/terminology-and-classifications/clinical-classifications)).\n\nOPCS-4 has versions. The Terminology Server page lists \"OPCS-4 including historical versions (4.8, 4.9, 4.10 and 4.11)\" ([NHS England Digital: The NHS England Terminology Server](https://digital.nhs.uk/services/terminology-server)). Always check which version your organisation and reports use.\n\n## What the classifications are used for\n\nThe Clinical Classifications page lists several uses ([Clinical Classifications](https://digital.nhs.uk/services/terminology-and-classifications/clinical-classifications)):\n\n- **Statistics:** \"The clinical classifications enable statistical and epidemiological analysis\" (from a longer sentence).\n- **Payment:** coded data is used to \"reimburse hospitals for the care they have provided\".\n- **National data:** the page mentions \"Hospital Episode Statistics (HES) in England\".\n\nOn scale, the page says: \"There are currently over 19 million Finished Consultant Episodes per year for admitted patient care at NHS hospitals in England\" (from a longer sentence; as of 2026-12-16).\n\nThe developer guide agrees: \"ICD-10 coded data is essential to statistical analysis and financial reimbursement initiatives\" ([Building healthcare software](https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology)).\n\n## When classification codes are added\n\nClassification codes are usually added after care, by trained staff. The developer guide says clinical coders assign classification codes \"usually after the patient has finished being treated\" ([Building healthcare software](https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology)).\n\nThis is different from SNOMED CT, which clinicians record at the point of care (lesson 1).\n\n## From SNOMED CT to ICD-10\n\nBecause clinicians record SNOMED CT and statistics need ICD-10, the two must connect. NHS England provides \"approved one-way mappings from SNOMED CT to ICD-10\" ([Building healthcare software](https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology)). You met this in lesson 1.\n\n## Looking up ICD-10 and OPCS-4\n\nThe hub page links to the **NHS Classifications Browser**, which \"allows you to browse and search the ICD-10 and OPCS-4 statistical classifications\" ([Terminology and Classifications](https://digital.nhs.uk/services/terminology-and-classifications)). The Clinical Classifications page says the browser covers OPCS-4.9 and OPCS-4.8 among its content.\n\nThe browser site links to its own terms and licence pages. Read them before you use it ([Classifications Browser](https://classbrowser.nhs.uk/)).\n\n## Putting it together (made up)\n\nA fictional patient is admitted to hospital with congestive heart failure.\n\n1. During the stay, the clinicians record what they find in the electronic record, using SNOMED CT terms.\n2. After the patient has finished being treated, a clinical coder reviews the record.\n3. The coder assigns the ICD-10 code I50.0 for the diagnosis.\n4. If the patient had a procedure, the coder also assigns an OPCS-4 code for it.\n5. The coded episode then becomes part of the hospital's activity data.\n\n## Why accuracy matters\n\nCoded data feeds national statistics, research and payment. If a diagnosis or procedure is coded wrongly:\n\n- the hospital's activity data is wrong;\n- payment for that care may be wrong;\n- research and planning that use the data may be misled.\n\nThis links back to module 2's data quality lesson and module 3's reporting lessons.",
+     "keyTerms": [
+      {
+       "term": "ICD-10",
+       "meaning": "A World Health Organization statistical classification used to classify diseases and other health conditions."
+      },
+      {
+       "term": "OPCS-4",
+       "meaning": "A UK statistical classification of interventions and procedures."
+      },
+      {
+       "term": "World Health Organization (WHO)",
+       "meaning": "The owner of ICD-10. NHS England has a licence from WHO to make ICD-10 available across the NHS."
+      },
+      {
+       "term": "Finished Consultant Episode",
+       "meaning": "A measure of admitted patient care. NHS England says there are over 19 million a year at NHS hospitals in England."
+      },
+      {
+       "term": "Hospital Episode Statistics (HES)",
+       "meaning": "National hospital data in England, which uses the clinical classifications."
+      },
+      {
+       "term": "Reimbursement",
+       "meaning": "Paying hospitals for the care they have provided. Coded data is used for this."
+      }
+     ],
+     "example": "**Situation (made up):** Chloe, a trainee in the information team at the fictional Kingsmead Hospital, is asked why the monthly report shows fewer hip operations than the surgical team expected.\n\n**What Chloe does, step by step:**\n\n1. **Checks which classification** the report uses for procedures: OPCS-4.\n2. **Checks the OPCS-4 version** the report uses against the version the coding team uses.\n3. **Asks the clinical coding team** whether any episodes for that month are not yet coded, because coding usually happens after treatment.\n4. **Finds 40 episodes** waiting to be coded.\n5. **Adds a note to the report** explaining that recent months may rise when coding is complete.\n\n**Why this is right:** Chloe understands what OPCS-4 is for, when coding happens, and explains a data gap honestly.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Clinical Classifications",
+       "url": "https://digital.nhs.uk/services/terminology-and-classifications/clinical-classifications",
+       "source": "NHS England Digital",
+       "section": "What the classifications are for; How classifications are used; Implementation details",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Building healthcare software - clinical coding, classifications and terminology",
+       "url": "https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology",
+       "source": "NHS England Digital",
+       "section": "ICD-10; OPCS-4",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Find codes in the Classifications Browser",
+       "instructions": "1. Open the NHS Classifications Browser and read its terms.\n2. In ICD-10, find the code I50.0 and note its description.\n3. Find one other ICD-10 code for a common condition, and one OPCS-4 code for a common operation.\n4. For each code, write one sentence on whether it says what was wrong or what was done.",
+       "doneWhen": "You have found I50.0 and two other codes, each correctly described as a diagnosis or a procedure.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is ICD-10 used to classify?",
+       "kind": "choice",
+       "options": [
+        "Diseases and other health conditions",
+        "Surgical procedures only",
+        "Medicines",
+        "IT incidents"
+       ],
+       "answer": "Diseases and other health conditions",
+       "explain": "Clinical Classifications."
+      },
+      {
+       "question": "What is OPCS-4 used to classify?",
+       "kind": "choice",
+       "options": [
+        "Interventions and surgical procedures",
+        "Diseases",
+        "Medicines",
+        "Passwords"
+       ],
+       "answer": "Interventions and surgical procedures",
+       "explain": "Clinical Classifications."
+      },
+      {
+       "question": "Who owns ICD-10?",
+       "kind": "choice",
+       "options": [
+        "The World Health Organization",
+        "NHS England",
+        "The NCSC",
+        "PeopleCert"
+       ],
+       "answer": "The World Health Organization",
+       "explain": "Clinical Classifications."
+      },
+      {
+       "question": "Who develops, maintains and licenses OPCS-4?",
+       "kind": "choice",
+       "options": [
+        "NHS England, on behalf of the Department of Health",
+        "The World Health Organization",
+        "The NHS App team",
+        "IASME"
+       ],
+       "answer": "NHS England, on behalf of the Department of Health",
+       "explain": "Clinical Classifications."
+      },
+      {
+       "question": "What is 'I50.0' in ICD-10, according to NHS England's developer guide?",
+       "kind": "choice",
+       "options": [
+        "Congestive heart failure",
+        "Asthma",
+        "A hip replacement",
+        "Diabetes"
+       ],
+       "answer": "Congestive heart failure",
+       "explain": "Building healthcare software."
+      },
+      {
+       "question": "When do clinical coders usually assign classification codes?",
+       "kind": "choice",
+       "options": [
+        "After the patient has finished being treated",
+        "Before the patient arrives",
+        "Only at weekends",
+        "Never"
+       ],
+       "answer": "After the patient has finished being treated",
+       "explain": "Building healthcare software."
+      },
+      {
+       "question": "Which of these is a use of classified data named by NHS England?",
+       "kind": "choice",
+       "options": [
+        "Reimbursing hospitals for the care they have provided",
+        "Setting staff passwords",
+        "Writing job adverts",
+        "Booking car parking"
+       ],
+       "answer": "Reimbursing hospitals for the care they have provided",
+       "explain": "Clinical Classifications."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m6-d3",
+       "question": "Explain what ICD-10 and OPCS-4 are and why accurate coding matters for a hospital.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m6-l4",
+     "title": "The Terminology Server and the clinical coder role",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can describe what the NHS England Terminology Server is and which code systems it holds.",
+      "By the end you can explain who can use the Terminology Server and its cost.",
+      "By the end you can describe the clinical coder role and where coders work.",
+      "By the end you can name the qualifications and bands Health Careers gives for clinical coding."
+     ],
+     "details": "## The NHS England Terminology Server\n\nMany systems need to store, check and translate codes. NHS England runs a national service for this.\n\nThe Terminology Server page says it is \"a cloud-based, FHIR-compliant system that stores and manages nationally approved and international clinical codes\" ([NHS England Digital: The NHS England Terminology Server](https://digital.nhs.uk/services/terminology-server)).\n\nThe page has sections on \"Using tools\" and \"Using FHIR RESTful APIs\". These are the two ways to work with the server.\n\n## What it holds\n\nThe page lists the code systems it holds, including ([Terminology Server](https://digital.nhs.uk/services/terminology-server)):\n\n- \"SNOMED CT for clinical terms\";\n- \"dm+d for medicines and medical devices\";\n- \"ICD-10 for diagnoses\";\n- \"OPCS-4 including historical versions (4.8, 4.9, 4.10 and 4.11)\".\n\nThese are the systems you learned about in lessons 2 and 3.\n\n## What it does\n\nOne useful feature: the page says the server \"automatically maps local codes to their equivalents in national code systems\" ([Terminology Server](https://digital.nhs.uk/services/terminology-server)). Some organisations use their own local codes. Mapping them to national codes helps data be shared and compared.\n\n## Who can use it\n\nThe page says: \"The Terminology Server is for systems being used in England.\" It explains that you can log in \"using NHS.net Connect (formerly NHS Mail)\", among other options. It also says: \"The NHS England Terminology Server is provided free of charge\" ([Terminology Server](https://digital.nhs.uk/services/terminology-server)).\n\nKnowing the server exists helps you understand where systems can get their national codes from.\n\n## The clinical coder role\n\nClinical coders turn hospital records into classification codes. Health Careers describes the work: \"You'll develop full and accurate digital records of a hospital activity including inpatient diagnoses and treatment\" ([Health Careers: Patient record and coding services](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/patient-record-and-coding)). It talks about \"translating clinical information into standardised codes in clinical coding.\"\n\nNHS England's developer guide says: \"'clinical coders' in care settings are responsible for assigning classification codes to episodes of patient care\". It adds: \"In some care settings, such as secondary care, clinical coders still have a prominent role\" ([NHS England Digital: Building healthcare software](https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology)).\n\n## Bands and qualifications\n\nHealth Careers gives this guide (as of 2026-12-16) ([Health Careers: Patient record and coding services](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/patient-record-and-coding)):\n\n- It lists a **clinical coder** at band 4, and a **senior clinical coder** at band 5 or 6.\n- \"For clinical coding roles at bands 3 to 4 you may also need the Certificate of Technical Competence\".\n- For roles at band 4 and above, it mentions the **National Clinical Coding Qualification**.\n- There is \"the level 3 Clinical coder apprenticeship programme.\"\n- \"You might be able to secure an entry level role with in-house training without previous clinical coding experience.\"\n\nIt also asks for five GCSEs, including English and maths, for this area.\n\nCheck each job advert for the exact qualifications.\n\n## Skills a coder needs\n\nHealth Careers lists skills including \"attention to detail and accuracy\" ([Health Careers](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/patient-record-and-coding)).\n\nFrom this module you can add:\n\n- understanding the difference between terminologies and classifications;\n- knowing what ICD-10 and OPCS-4 cover;\n- reading clinical notes carefully;\n- asking clinicians when something is unclear, rather than guessing.\n\n## Why your admin background helps\n\nIf you have worked with health records, you already know:\n\n- how records are organised;\n- the medical words that appear in letters and notes;\n- why accuracy and confidentiality matter.\n\nThose are a strong base for a move into clinical coding or a wider data role.\n\n## How this module fits the course\n\n- Module 2 taught you about data quality and information governance.\n- Module 3 taught you about data and reporting.\n- This module showed you where coded data comes from.\n\nTogether, they explain how a diagnosis written in a hospital becomes a number in a national statistic.",
+     "keyTerms": [
+      {
+       "term": "Terminology Server",
+       "meaning": "A cloud-based, FHIR-compliant NHS England system that stores and manages nationally approved and international clinical codes."
+      },
+      {
+       "term": "FHIR RESTful APIs",
+       "meaning": "One of the two ways to work with the Terminology Server named on its page. The other is using tools."
+      },
+      {
+       "term": "Local codes",
+       "meaning": "Codes used only by one organisation. The Terminology Server maps them to national code systems."
+      },
+      {
+       "term": "Clinical coder",
+       "meaning": "A person in a care setting who assigns classification codes to episodes of patient care."
+      },
+      {
+       "term": "Certificate of Technical Competence",
+       "meaning": "A qualification Health Careers says may be needed for clinical coding roles at bands 3 to 4."
+      },
+      {
+       "term": "National Clinical Coding Qualification",
+       "meaning": "A qualification Health Careers mentions for clinical coding roles at band 4 and above."
+      },
+      {
+       "term": "Clinical coder apprenticeship",
+       "meaning": "A level 3 apprenticeship programme for clinical coding."
+      }
+     ],
+     "example": "**Situation (made up):** Daniel is a Band 3 health records clerk at the fictional Elmfield Hospital. He wants to become a clinical coder.\n\n**What Daniel does, step by step:**\n\n1. **Reads the Health Careers page** on patient record and coding services.\n2. **Notes the routes:** in-house training, the level 3 Clinical coder apprenticeship, and later the National Clinical Coding Qualification.\n3. **Talks to the hospital's coding manager** about shadowing the team.\n4. **Completes this module** and practises with the Classifications Browser.\n5. **Asks his manager** whether an apprenticeship place is possible.\n6. **Applies** for an entry-level coding role when one is advertised.\n\n**Why this is right:** Daniel uses the official career guidance, builds free knowledge first, and uses routes his employer supports.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "The NHS England Terminology Server",
+       "url": "https://digital.nhs.uk/services/terminology-server",
+       "source": "NHS England Digital",
+       "section": "About this service; Who this service is for; How to access this service",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Patient record and coding services",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/patient-record-and-coding",
+       "source": "Health Careers",
+       "section": "Clinical coding; How much can I earn; Entry requirements; How to begin your career in clinical coding",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Plan a route into clinical coding",
+       "instructions": "1. Read the Health Careers page on patient record and coding services.\n2. Write down the bands, qualifications and training routes it gives.\n3. Find one live NHS job advert for a clinical coder and compare its requirements with the Health Careers page.\n4. Write a three-step plan you could follow in the next year.",
+       "doneWhen": "Your notes match the Health Careers page, you have compared one real advert, and your plan has three clear steps.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does NHS England describe the Terminology Server?",
+       "kind": "choice",
+       "options": [
+        "A cloud-based, FHIR-compliant system that stores and manages clinical codes",
+        "A paper filing system",
+        "A password manager",
+        "A ticket system"
+       ],
+       "answer": "A cloud-based, FHIR-compliant system that stores and manages clinical codes",
+       "explain": "Terminology Server page."
+      },
+      {
+       "question": "Which code systems does the Terminology Server hold?",
+       "kind": "choice",
+       "options": [
+        "SNOMED CT, dm+d, ICD-10 and OPCS-4",
+        "Only ITIL",
+        "Only Read Codes",
+        "None"
+       ],
+       "answer": "SNOMED CT, dm+d, ICD-10 and OPCS-4",
+       "explain": "Terminology Server page."
+      },
+      {
+       "question": "What does the Terminology Server do with local codes?",
+       "kind": "choice",
+       "options": [
+        "Automatically maps them to their equivalents in national code systems",
+        "Deletes them",
+        "Sells them",
+        "Ignores them"
+       ],
+       "answer": "Automatically maps them to their equivalents in national code systems",
+       "explain": "Terminology Server page."
+      },
+      {
+       "question": "What does the Terminology Server cost?",
+       "kind": "choice",
+       "options": [
+        "It is provided free of charge",
+        "£541",
+        "£320 +VAT",
+        "£100 a month"
+       ],
+       "answer": "It is provided free of charge",
+       "explain": "Terminology Server: \"provided free of charge\"."
+      },
+      {
+       "question": "What does Health Careers say clinical coders develop?",
+       "kind": "choice",
+       "options": [
+        "Full and accurate digital records of hospital activity",
+        "New medicines",
+        "Firewalls",
+        "Job adverts"
+       ],
+       "answer": "Full and accurate digital records of hospital activity",
+       "explain": "Health Careers."
+      },
+      {
+       "question": "Which apprenticeship does Health Careers mention?",
+       "kind": "choice",
+       "options": [
+        "The level 3 Clinical coder apprenticeship programme",
+        "A level 7 surgeon apprenticeship",
+        "A pilot apprenticeship",
+        "None"
+       ],
+       "answer": "The level 3 Clinical coder apprenticeship programme",
+       "explain": "Health Careers."
+      },
+      {
+       "question": "Which skill does Health Careers list for clinical coding?",
+       "kind": "choice",
+       "options": [
+        "Attention to detail and accuracy",
+        "Driving a bus",
+        "Selling",
+        "Public speaking only"
+       ],
+       "answer": "Attention to detail and accuracy",
+       "explain": "Health Careers."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m6-d4",
+       "question": "Tell an interviewer what a clinical coder does and why your health records experience would help.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m6-test",
+     "title": "Module 6 test",
+     "minutes": 25,
+     "details": "This test covers terminologies and classifications, SNOMED CT and dm+d, ICD-10 and OPCS-4, and the Terminology Server and the clinical coder role. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a coding fact sheet for a fictional team",
+       "instructions": "Write a one-page fact sheet for a fictional hospital admin team that is new to coded data. Use only NHS England and Health Careers pages.\n\n1. Explain the difference between a terminology and a classification.\n2. Describe SNOMED CT, dm+d, ICD-10 and OPCS-4 in one or two sentences each, saying who records each and when.\n3. Give one real example code from an official page (for example, I50.0) and what it means.\n4. Name the official browsers for looking up codes, and note the SNOMED CT browser's licence terms.\n5. Describe the clinical coder role and one training route.\n6. Link to every page you used.",
+       "doneWhen": "The fact sheet is accurate, in plain English, covers all six points and links to official pages.",
+       "minutes": 75,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which systems give codes for each individual illness, symptom, procedure or medicine?",
+       "kind": "choice",
+       "options": [
+        "Terminologies",
+        "Classifications",
+        "Service levels",
+        "Firewalls"
+       ],
+       "answer": "Terminologies",
+       "explain": "Building healthcare software.",
+       "topic": "Clinical coding: terminologies and classifications"
+      },
+      {
+       "question": "What does NHS England say classifications are used for?",
+       "kind": "choice",
+       "options": [
+        "Statistical analysis, research and reimbursement of providers",
+        "Booking appointments",
+        "Sending texts",
+        "Staff rotas"
+       ],
+       "answer": "Statistical analysis, research and reimbursement of providers",
+       "explain": "Terminology and Classifications.",
+       "topic": "Clinical coding: terminologies and classifications"
+      },
+      {
+       "question": "Who assigns terminology codes at the point of care?",
+       "kind": "choice",
+       "options": [
+        "Clinicians",
+        "Clinical coders after discharge",
+        "Patients",
+        "Suppliers"
+       ],
+       "answer": "Clinicians",
+       "explain": "Building healthcare software.",
+       "topic": "Clinical coding: terminologies and classifications"
+      },
+      {
+       "question": "Which site does NHS England say to use for product documents, databases and tools?",
+       "kind": "choice",
+       "options": [
+        "Delen",
+        "The NHS App",
+        "Health Careers",
+        "The NCSC"
+       ],
+       "answer": "Delen",
+       "explain": "Terminology and Classifications.",
+       "topic": "Clinical coding: terminologies and classifications"
+      },
+      {
+       "question": "What is the SNOMED CT browser provided for, according to its licence page?",
+       "kind": "choice",
+       "options": [
+        "Reference purposes",
+        "Production systems",
+        "Payment",
+        "Patient logins"
+       ],
+       "answer": "Reference purposes",
+       "explain": "SNOMED CT Browser.",
+       "topic": "Clinical coding: terminologies and classifications"
+      },
+      {
+       "question": "Who does NHS England say the Terminology and Classifications service is for?",
+       "kind": "choice",
+       "options": [
+        "Healthcare professionals, coding specialists, data analysts and software suppliers",
+        "Only patients",
+        "Only police",
+        "Only pharmacists"
+       ],
+       "answer": "Healthcare professionals, coding specialists, data analysts and software suppliers",
+       "explain": "Terminology and Classifications.",
+       "topic": "Clinical coding: terminologies and classifications"
+      },
+      {
+       "question": "What does NHS England say SNOMED CT is, compared with other terminology products?",
+       "kind": "choice",
+       "options": [
+        "The most comprehensive and precise terminology product in the world",
+        "The oldest product",
+        "The cheapest product",
+        "A retired product"
+       ],
+       "answer": "The most comprehensive and precise terminology product in the world",
+       "explain": "SNOMED CT page.",
+       "topic": "SNOMED CT and dm+d"
+      },
+      {
+       "question": "Why is SNOMED CT a contractual requirement?",
+       "kind": "choice",
+       "options": [
+        "It is a National Information Standard",
+        "It is optional",
+        "It is a law of physics",
+        "Suppliers chose it"
+       ],
+       "answer": "It is a National Information Standard",
+       "explain": "SNOMED CT page.",
+       "topic": "SNOMED CT and dm+d"
+      },
+      {
+       "question": "When must dm+d be used?",
+       "kind": "choice",
+       "options": [
+        "When electronic systems exchange or share information about medicines",
+        "Only for paper prescriptions",
+        "Never",
+        "Only for ICD-10"
+       ],
+       "answer": "When electronic systems exchange or share information about medicines",
+       "explain": "dm+d page.",
+       "topic": "SNOMED CT and dm+d"
+      },
+      {
+       "question": "Who provides the official dm+d browser?",
+       "kind": "choice",
+       "options": [
+        "The NHS Business Services Authority",
+        "The World Health Organization",
+        "PeopleCert",
+        "The NCSC"
+       ],
+       "answer": "The NHS Business Services Authority",
+       "explain": "dm+d page.",
+       "topic": "SNOMED CT and dm+d"
+      },
+      {
+       "question": "What does VMP stand for in dm+d?",
+       "kind": "choice",
+       "options": [
+        "Virtual Medicinal Product",
+        "Very Major Problem",
+        "Verified Medical Person",
+        "Virtual Meeting Plan"
+       ],
+       "answer": "Virtual Medicinal Product",
+       "explain": "dm+d data model.",
+       "topic": "SNOMED CT and dm+d"
+      },
+      {
+       "question": "What does the developer guide say systems must now use for medicines?",
+       "kind": "choice",
+       "options": [
+        "dm+d",
+        "ICD-10",
+        "OPCS-4",
+        "Read Codes"
+       ],
+       "answer": "dm+d",
+       "explain": "Building healthcare software.",
+       "topic": "SNOMED CT and dm+d"
+      },
+      {
+       "question": "Is the SNOMED CT browser for use outside the UK?",
+       "kind": "choice",
+       "options": [
+        "No, it says it is for use in the UK only",
+        "Yes, worldwide",
+        "Only in the USA",
+        "Only in Europe"
+       ],
+       "answer": "No, it says it is for use in the UK only",
+       "explain": "SNOMED CT Browser.",
+       "topic": "SNOMED CT and dm+d"
+      },
+      {
+       "question": "How does the hub page describe ICD-10?",
+       "kind": "choice",
+       "options": [
+        "A WHO statistical classification and the global standard for diagnostic health information",
+        "A UK medicines list",
+        "A cyber standard",
+        "A password method"
+       ],
+       "answer": "A WHO statistical classification and the global standard for diagnostic health information",
+       "explain": "Terminology and Classifications.",
+       "topic": "ICD-10 and OPCS-4"
+      },
+      {
+       "question": "How does the hub page describe OPCS-4?",
+       "kind": "choice",
+       "options": [
+        "A UK statistical classification of interventions and procedures",
+        "A WHO disease list",
+        "A clinical vocabulary",
+        "A medicines dictionary"
+       ],
+       "answer": "A UK statistical classification of interventions and procedures",
+       "explain": "Terminology and Classifications.",
+       "topic": "ICD-10 and OPCS-4"
+      },
+      {
+       "question": "How many Finished Consultant Episodes a year does NHS England mention for admitted patient care in England?",
+       "kind": "choice",
+       "options": [
+        "Over 19 million",
+        "About 1,000",
+        "Exactly 5 million",
+        "Over 500 million"
+       ],
+       "answer": "Over 19 million",
+       "explain": "Clinical Classifications.",
+       "topic": "ICD-10 and OPCS-4"
+      },
+      {
+       "question": "What must all inpatient episodes and day cases with diagnoses be recorded to?",
+       "kind": "choice",
+       "options": [
+        "ICD-10",
+        "OPCS-4 only",
+        "Read Codes",
+        "dm+d"
+       ],
+       "answer": "ICD-10",
+       "explain": "Building healthcare software.",
+       "topic": "ICD-10 and OPCS-4"
+      },
+      {
+       "question": "Which national data set does the Clinical Classifications page mention?",
+       "kind": "choice",
+       "options": [
+        "Hospital Episode Statistics (HES)",
+        "The NHS App store",
+        "The NCSC alerts list",
+        "ITIL"
+       ],
+       "answer": "Hospital Episode Statistics (HES)",
+       "explain": "Clinical Classifications.",
+       "topic": "ICD-10 and OPCS-4"
+      },
+      {
+       "question": "Which browser lets you search ICD-10 and OPCS-4?",
+       "kind": "choice",
+       "options": [
+        "The NHS Classifications Browser",
+        "The dm+d browser",
+        "Outlook",
+        "The NHS App"
+       ],
+       "answer": "The NHS Classifications Browser",
+       "explain": "Terminology and Classifications.",
+       "topic": "ICD-10 and OPCS-4"
+      },
+      {
+       "question": "What does the developer guide say ICD-10 coded data is essential to?",
+       "kind": "choice",
+       "options": [
+        "Statistical analysis and financial reimbursement initiatives",
+        "Password resets",
+        "Printing labels",
+        "Firewall rules"
+       ],
+       "answer": "Statistical analysis and financial reimbursement initiatives",
+       "explain": "Building healthcare software.",
+       "topic": "ICD-10 and OPCS-4"
+      },
+      {
+       "question": "Who is the Terminology Server for?",
+       "kind": "choice",
+       "options": [
+        "Systems being used in England",
+        "Systems anywhere in the world",
+        "Only patients",
+        "Only Wales"
+       ],
+       "answer": "Systems being used in England",
+       "explain": "Terminology Server.",
+       "topic": "The Terminology Server and the clinical coder role"
+      },
+      {
+       "question": "Which of these can you use to log in to the Terminology Server?",
+       "kind": "choice",
+       "options": [
+        "Using NHS.net Connect (formerly NHS Mail)",
+        "With a fax number",
+        "With an NHS App code",
+        "No login exists"
+       ],
+       "answer": "Using NHS.net Connect (formerly NHS Mail)",
+       "explain": "Terminology Server.",
+       "topic": "The Terminology Server and the clinical coder role"
+      },
+      {
+       "question": "Which OPCS-4 versions does the Terminology Server list, including historical versions?",
+       "kind": "choice",
+       "options": [
+        "4.8, 4.9, 4.10 and 4.11",
+        "1.0 only",
+        "5.0 and 6.0",
+        "None"
+       ],
+       "answer": "4.8, 4.9, 4.10 and 4.11",
+       "explain": "Terminology Server.",
+       "topic": "The Terminology Server and the clinical coder role"
+      },
+      {
+       "question": "In which care setting does the developer guide say clinical coders still have a prominent role?",
+       "kind": "choice",
+       "options": [
+        "Secondary care",
+        "Only dentistry",
+        "Only pharmacy",
+        "Only ambulance services"
+       ],
+       "answer": "Secondary care",
+       "explain": "Building healthcare software.",
+       "topic": "The Terminology Server and the clinical coder role"
+      },
+      {
+       "question": "What may be needed for clinical coding roles at bands 3 to 4, according to Health Careers?",
+       "kind": "choice",
+       "options": [
+        "The Certificate of Technical Competence",
+        "A medical degree",
+        "ITIL Foundation",
+        "Cyber Essentials Plus"
+       ],
+       "answer": "The Certificate of Technical Competence",
+       "explain": "Health Careers.",
+       "topic": "The Terminology Server and the clinical coder role"
+      },
+      {
+       "question": "Can you get an entry-level clinical coding role without coding experience, according to Health Careers?",
+       "kind": "choice",
+       "options": [
+        "You might, with in-house training",
+        "No, never",
+        "Only with a PhD",
+        "Only after 10 years"
+       ],
+       "answer": "You might, with in-house training",
+       "explain": "Health Careers.",
+       "topic": "The Terminology Server and the clinical coder role"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

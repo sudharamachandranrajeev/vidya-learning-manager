@@ -1,0 +1,1077 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS and HSC digital roles",
+  "goal": "Move from NHS admin into a digital or data job in the NHS in England or HSC in Northern Ireland.",
+  "overview": {
+   "job": "NHS or HSC digital and data roles, such as data officer, information analyst or digital support (Band 3 to 5)",
+   "personSpec": [
+    "Knows the national digital services and systems used in the NHS and HSC",
+    "Applies data security, data quality and the national data opt-out in daily work",
+    "Builds tables, PivotTables and Power BI reports from health data",
+    "Logs and handles incidents and requests on a service desk",
+    "Spots phishing and follows cyber security good practice",
+    "Understands SNOMED CT, ICD-10 and OPCS-4 and the clinical coder role"
+   ],
+   "entryLevel": "For people who already work in NHS or HSC admin, or have done the NHS administrator course. Basic Excel helps.",
+   "hours": 39,
+   "schedule": "At 8 to 10 hours a week, about 5 weeks. Take the modules in order:\n\n- Module 1: about 6 hours\n- Module 2: about 6 hours\n- Module 3: about 9 hours\n- Module 4: about 6 hours\n- Module 5: about 6 hours\n- Module 6: about 6 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Digital and data roles keep learning on the job. Ask your manager which training your team expects, such as Microsoft certification or the NHS Digital Academy's programmes.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "5. Cyber security basics",
+   "kind": "course",
+   "hours": 6,
+   "summary": "This module covers **cyber security basics** for NHS digital roles, using guidance from the **National Cyber Security Centre (NCSC)** and **NHS England**.\n\nYou will learn:\n\n- how NHS England's **Cyber Security Operations Centre** and **cyber alerts** work, and what cyber security roles involve;\n- how to spot and report **phishing** using the NCSC's five signs;\n- how **passkeys**, strong passwords and **multi-factor authentication** protect accounts;\n- the five **Cyber Essentials** controls, and how cyber incidents are **reported** in England.\n\n**Why it matters for the job:** every digital role handles accounts and systems that attackers want. Knowing what to look for, and how to report it, protects patients and services.",
+   "topics": [
+    {
+     "id": "m5-l1",
+     "title": "Cyber security in the NHS: who does what",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can describe what NHS England's Cyber Security Operations Centre does.",
+      "By the end you can explain what NHS cyber alerts are and their severity levels.",
+      "By the end you can describe cyber security roles, entry requirements and starting band from Health Careers.",
+      "By the end you can list everyday security habits from NHS England's staff guidance."
+     ],
+     "details": "## Why cyber security matters in health care\n\nHospitals, GP practices and care services depend on computers. If systems are attacked, staff may not be able to see records, book appointments or send results. That can delay care.\n\nIn the admin course you learned to spot suspicious emails and protect passwords. In a digital role you will also need to understand how cyber security is organised, and what to do when something goes wrong.\n\n## NHS England's national role\n\nNHS England's cyber and data security pages say: \"We protect our NHS and care organisations from cyber attacks\". They describe a service that \"monitors for new threats and attacker activity 24 hours a day, 7 days a week\" ([NHS England Digital: Cyber and data security](https://digital.nhs.uk/cyber-and-data-security)).\n\nThat monitoring is done by the **Cyber Security Operations Centre (CSOC)**. Its page says: \"CSOC is a world class cyber security service provider in healthcare\" ([NHS England Digital: CSOC](https://digital.nhs.uk/cyber-and-data-security/cyber-security-operations-centre-csoc)).\n\nWhat the CSOC does, in its own words:\n\n- **Monitoring:** \"We monitor for new threats 24 hours a day, 7 days a week\".\n- **Warning:** \"We proactively inform the system of cyber security threats\". It issues High Severity Alerts and threat intelligence bulletins.\n- **Responding:** \"We respond rapidly to cyber incidents to protect healthcare systems and reduce the harm they cause.\"\n\nThe CSOC page also says organisations that sign up to its services get free, centrally funded support.\n\n## Cyber alerts\n\nNHS England publishes **cyber alerts** on its website. The alerts page lets you filter by severity, year and threat type. Its severity filters are **High**, **Medium**, **Low** and **Information only** ([NHS England Digital: Cyber alerts](https://digital.nhs.uk/cyber-alerts)).\n\nIn a digital role, you may be asked to check whether an alert affects systems your team looks after. For example, an alert might describe a weakness in a type of software. Your team would then check whether it uses that software, and apply the fix the alert describes, following local process.\n\n**A note on names.** You may still hear the older name **CareCERT**. One NHS England page is titled \"Respond to an NHS cyber alert (formerly CareCERT collect)\" ([NHS England Digital](https://digital.nhs.uk/data-and-information/keeping-data-safe-and-benefitting-the-public/gdpr/gdpr-register/respond-to-an-nhs-cyber-alert)).\n\n## Local responsibility\n\nNational teams help, and your own organisation has its part too. You met the Data Security and Protection Toolkit (DSPT) in module 2.\n\nYour local IT and cyber security team will have its own rules. Follow them first.\n\n## Cyber security as a career\n\nHealth Careers says: \"Cyber security staff safeguard NHS data and protect systems and networks from cyber-attack\" ([Health Careers: Cyber security](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/cyber)).\n\nRoles it lists include:\n\n- cyber security analyst;\n- senior cyber security analyst;\n- cyber security specialist (governance, risk and compliance);\n- cyber security specialist (operations).\n\nOn entry, it says: \"You will need to have at least five GCSEs, including English and Maths.\" On pay, it says: \"Entry roles start at band 5 through to Chief Information Security Officer who can earn over £100k\" (as of 2026-12-16).\n\nSkills it lists include \"Strong analytical and problem-solving skills\" and \"Communicating with non-technical colleagues about technical matters\".\n\nThat second skill is one you already use in admin work: explaining things clearly to people who are busy and not experts.\n\n## Everyone's job\n\nCyber security is not only for specialists. NHS England's staff guidance page, \"Help us to stay safe and secure\", lists threats that everyone should know about, including ransomware, weak passwords, phishing, tailgating, unlocked screens and social engineering ([NHS England Digital: Help us to stay safe and secure](https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/help-us-to-stay-safe-and-secure)).\n\nSome of its advice:\n\n- \"Don't let unauthorised people follow you into restricted areas.\"\n- \"Locking screens and logging out of systems helps to prevent unauthorised people\" from getting access.\n- \"Don't share or wear your NHS pass out in public\".\n- \"Challenge everyone who is unauthorised before giving out information or giving them access to secure areas.\"\n\n**Social engineering** means tricking people, rather than computers, into giving access or information. A phone call from someone pretending to be IT support is a common example. The next lesson looks at phishing, the most common form of this trick.",
+     "keyTerms": [
+      {
+       "term": "Cyber Security Operations Centre (CSOC)",
+       "meaning": "NHS England's cyber security service for health and care. It monitors threats 24/7, issues alerts and responds to incidents."
+      },
+      {
+       "term": "Cyber alert",
+       "meaning": "A notice published by NHS England about a cyber threat, filtered by severity: High, Medium, Low or Information only."
+      },
+      {
+       "term": "CareCERT",
+       "meaning": "An older name. One NHS England page is titled 'Respond to an NHS cyber alert (formerly CareCERT collect)'."
+      },
+      {
+       "term": "Ransomware",
+       "meaning": "A cyber threat named on NHS England's staff guidance page. NHS England's incident page gives it as a type of incident."
+      },
+      {
+       "term": "Tailgating",
+       "meaning": "Following an authorised person into a restricted area without permission."
+      },
+      {
+       "term": "Social engineering",
+       "meaning": "Tricking people, rather than computers, into giving access or information."
+      }
+     ],
+     "example": "**Situation (made up):** Jordan is a Band 5 IT analyst at the fictional Seaview Trust. His manager forwards a new High severity NHS cyber alert about a weakness in a type of remote access software.\n\n**What Jordan does, step by step:**\n\n1. **Reads the alert** and notes which software and versions it covers.\n2. **Checks the trust's list of systems** to see whether that software is used.\n3. **Finds two servers** that use it.\n4. **Tells his manager** and follows the trust's process for urgent changes.\n5. **Records what was done** and when, so it can be shown as evidence later (module 2).\n6. **Reports any signs of attack** through the trust's incident process, as lesson 4 explains.\n\n**Why this is right:** Jordan acts on a national alert, follows local process, and keeps a record.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Cyber Security Operations Centre (CSOC)",
+       "url": "https://digital.nhs.uk/cyber-and-data-security/cyber-security-operations-centre-csoc",
+       "source": "NHS England Digital",
+       "section": "How CSOC helps defend you; CSOC services and support",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Help us to stay safe and secure",
+       "url": "https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/help-us-to-stay-safe-and-secure",
+       "source": "NHS England Digital",
+       "section": "Weak passwords; Phishing; Tailgating; Unlocked screens; Social engineering",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Cyber security",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/cyber",
+       "source": "Health Careers",
+       "section": "Roles in cyber security; How much can I earn; Must have skills",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Read three cyber alerts",
+       "instructions": "1. Open NHS England's Cyber alerts page.\n2. Pick three recent alerts: one High, one Medium and one Low if available.\n3. For each, write in plain English: what is affected, and what action the alert asks for.\n4. Note which teams in a trust would need to know.",
+       "doneWhen": "You have three plain-English summaries, each with the affected item, the action and the team.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the CSOC do, according to its page?",
+       "kind": "choice",
+       "options": [
+        "Monitors for new threats 24 hours a day, 7 days a week",
+        "Books outpatient appointments",
+        "Pays NHS staff",
+        "Runs the NHS App store"
+       ],
+       "answer": "Monitors for new threats 24 hours a day, 7 days a week",
+       "explain": "CSOC: \"We monitor for new threats 24 hours a day, 7 days a week\"."
+      },
+      {
+       "question": "Which is a severity level on NHS England's Cyber alerts page?",
+       "kind": "choice",
+       "options": [
+        "Information only",
+        "Purple",
+        "Optional",
+        "Weekend"
+       ],
+       "answer": "Information only",
+       "explain": "Cyber alerts: High, Medium, Low and Information only."
+      },
+      {
+       "question": "What older name might you hear for NHS cyber alert work?",
+       "kind": "choice",
+       "options": [
+        "CareCERT",
+        "PALS",
+        "DQMI",
+        "PDS"
+       ],
+       "answer": "CareCERT",
+       "explain": "NHS England page title: 'Respond to an NHS cyber alert (formerly CareCERT collect)'."
+      },
+      {
+       "question": "At what band does Health Careers say cyber security entry roles start?",
+       "kind": "choice",
+       "options": [
+        "Band 5",
+        "Band 1",
+        "Band 9",
+        "Band 2"
+       ],
+       "answer": "Band 5",
+       "explain": "Health Careers: \"Entry roles start at band 5\"."
+      },
+      {
+       "question": "What does NHS England's staff guidance say about tailgating?",
+       "kind": "choice",
+       "options": [
+        "Don't let unauthorised people follow you into restricted areas",
+        "Always hold the door for everyone",
+        "Tailgating is safe in hospitals",
+        "Only security staff need to care"
+       ],
+       "answer": "Don't let unauthorised people follow you into restricted areas",
+       "explain": "Help us to stay safe and secure."
+      },
+      {
+       "question": "What is social engineering?",
+       "kind": "choice",
+       "options": [
+        "Tricking people into giving access or information",
+        "Building social media apps",
+        "Engineering new buildings",
+        "A type of printer"
+       ],
+       "answer": "Tricking people into giving access or information",
+       "explain": "Lesson definition."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d1",
+       "question": "Explain to a new colleague what the CSOC does and why everyone, not just IT, has a part in cyber security.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-l2",
+     "title": "Phishing and scams",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can define phishing and spear phishing.",
+      "By the end you can use the NCSC's five signs to spot a scam.",
+      "By the end you can explain how to report phishing at work and outside work.",
+      "By the end you can describe the NCSC's four layers of phishing defence."
+     ],
+     "details": "## What phishing is\n\nThe National Cyber Security Centre (NCSC) says: \"'Phishing' is when criminals use scam emails, text messages or phone calls to trick their victims\" ([NCSC: Phishing scams: how to spot and report them](https://www.ncsc.gov.uk/collection/phishing-scams)). The aim is often to get you to visit a website that may \"download a virus onto your computer, or steal bank details or other personal information\".\n\nIts guidance for organisations adds a warning about **spear phishing**, where \"the attacker uses information about your employees or company to make their messages even more persuasive and realistic\" ([NCSC: Phishing attacks: defending your organisation](https://www.ncsc.gov.uk/guidance/phishing)).\n\n## How to spot a scam\n\nThe NCSC lists five signs to look for ([NCSC: How to spot scam messages or calls](https://www.ncsc.gov.uk/collection/phishing-scams/spot-scams)):\n\n1. **Authority:** \"Is the message claiming to be from someone official?\"\n2. **Urgency:** \"Are you told you have a limited time to respond (such as 'within 24 hours' or 'immediately')?\"\n3. **Emotion:** \"Does the message make you panic, fearful, hopeful or curious?\"\n4. **Scarcity:** \"Is the message offering something in short supply, like concert tickets, money or a cure for medical conditions?\"\n5. **Current events:** \"Are you expecting to see a message like this?\"\n\nAnd the key check: \"If you have any doubts about a message, contact the organisation directly.\" The NCSC adds: \"Don't use the numbers or address in the message – use the details from their official website.\"\n\n## Made-up NHS examples\n\n- An email \"from the IT service desk\" says your account will close in one hour unless you log in through a link. **Authority and urgency.**\n- A text says you are owed a pay rise backdated two years; click to claim. **Emotion and scarcity.**\n- A caller says they are from a supplier and need your password to fix a fault. **Authority.** Check with your IT team using official contact details before doing anything.\n\n## Reporting phishing at work\n\nAt work, follow your organisation's process. NHS England's staff guidance says: \"Don't click links or attachments from senders you don't recognise.\" It also says: \"You can also use the 'report phishing' button in Outlook\" ([NHS England Digital: Help us to stay safe and secure](https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/help-us-to-stay-safe-and-secure)).\n\nCheck with your IT team which button or address your organisation uses.\n\n## Reporting scams outside work\n\nFor scam emails you receive personally, the NCSC has a \"Report a scam email\" page that explains where to forward them. It says: \"The NCSC will analyse the suspect email and any websites it links to\" ([NCSC: Report a scam email](https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email)).\n\nThe NCSC's main phishing page also says: \"Reporting a scam is free and only takes a minute\" ([NCSC](https://www.ncsc.gov.uk/collection/phishing-scams)). It links to separate pages for reporting scam texts, calls, websites and adverts, and a page on what to do if you have shared personal information.\n\n## If you clicked\n\nEveryone can be fooled, including experts. If you clicked a link or entered a password:\n\n1. **Tell your IT or cyber team at once,** using your local process. NHS England's staff guidance says: \"Report incidents, queries or challenges\" ([Help us to stay safe and secure](https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/help-us-to-stay-safe-and-secure)).\n2. **Change your password** if you entered it, using the official route.\n\nFor personal accounts, the NCSC has a page called \"What to do if you've shared personal information\", linked from its phishing page ([NCSC](https://www.ncsc.gov.uk/collection/phishing-scams)).\n\nThe NCSC's organisational guidance supports this kind of open culture. It advises: \"Avoid creating a punishment or blame-oriented culture around phishing\" ([NCSC: Phishing attacks](https://www.ncsc.gov.uk/guidance/phishing)). People who fear blame may not report, and early reports help stop attacks.\n\n## Layers of defence\n\nThe NCSC says organisations should not rely on staff alone. \"A layered approach means you'll have multiple opportunities to detect a phishing attack\" ([NCSC: Phishing attacks](https://www.ncsc.gov.uk/guidance/phishing)). Its four layers are:\n\n1. Make it difficult for attackers to reach your users.\n2. Help users identify and report suspected phishing emails.\n3. Protect your organisation from the effects of 'successful' phishing emails.\n4. Respond quickly to incidents.\n\nIn a digital role, you may help with any of these layers. For example, you might help set up email filtering, run awareness sessions, or handle phishing reports on the service desk.\n\n## Make yourself a harder target\n\nThe NCSC notes that criminals use information available online, including on social media, to make phishing more convincing. Reviewing your social media privacy settings can reduce the risk ([NCSC](https://www.ncsc.gov.uk/collection/phishing-scams)). NHS England's staff guidance also warns: \"Don't share or wear your NHS pass out in public\" ([Help us to stay safe and secure](https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/help-us-to-stay-safe-and-secure)).",
+     "keyTerms": [
+      {
+       "term": "Phishing",
+       "meaning": "When criminals use scam emails, text messages or phone calls to trick their victims."
+      },
+      {
+       "term": "Spear phishing",
+       "meaning": "Phishing where the attacker uses information about your employees or company to make messages more persuasive."
+      },
+      {
+       "term": "NCSC",
+       "meaning": "The National Cyber Security Centre. Its website, ncsc.gov.uk, gives guidance on phishing, passwords and Cyber Essentials."
+      },
+      {
+       "term": "Authority, urgency, emotion, scarcity, current events",
+       "meaning": "The NCSC's five signs that a message may be a scam."
+      },
+      {
+       "term": "Report phishing button",
+       "meaning": "A button in Outlook that NHS England's staff guidance says you can use to report phishing."
+      },
+      {
+       "term": "Layered approach",
+       "meaning": "Using several defences so there are multiple opportunities to detect a phishing attack."
+      }
+     ],
+     "example": "**Situation (made up):** Mia, a Band 4 data officer at the fictional Northgate ICB, gets an email: \"NHS Payroll: your salary will be stopped today unless you confirm your bank details here.\"\n\n**What Mia does, step by step:**\n\n1. **Checks the signs:** authority (payroll), urgency (today), emotion (fear of losing pay).\n2. **Does not click** the link or reply.\n3. **Reports it** with the Outlook report phishing button, as her IT team has told staff to do.\n4. **Checks with payroll directly,** using the phone number on the staff intranet, not the email.\n5. **Warns her team** in a short message, without forwarding the email itself.\n\n**Why this is right:** Mia uses the NCSC signs, reports through the local route, and checks using official contact details.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Phishing scams: how to spot and report them",
+       "url": "https://www.ncsc.gov.uk/collection/phishing-scams/spot-scams",
+       "source": "NCSC",
+       "section": "How to spot scam messages or calls; How to check if a message is genuine",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Phishing attacks: defending your organisation",
+       "url": "https://www.ncsc.gov.uk/guidance/phishing",
+       "source": "NCSC",
+       "section": "What is phishing?; Why you need a multi-layered approach; Four layers of mitigation",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 20
+      },
+      {
+       "type": "article",
+       "title": "Report a scam email",
+       "url": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email",
+       "source": "NCSC",
+       "section": "Report an email you think is a scam",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Phishing spotter",
+       "instructions": "1. Write five made-up suspicious messages an NHS worker might get (email, text or call). Do not use real organisations' logos or real people.\n2. For each, name which of the NCSC's five signs it uses.\n3. Write what the worker should do, including how to report it at work.",
+       "doneWhen": "Each message names at least one correct sign and a safe action, including local reporting.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the NCSC define phishing?",
+       "kind": "choice",
+       "options": [
+        "When criminals use scam emails, text messages or phone calls to trick their victims",
+        "A type of password",
+        "A backup method",
+        "A hospital system"
+       ],
+       "answer": "When criminals use scam emails, text messages or phone calls to trick their victims",
+       "explain": "NCSC: Phishing scams page."
+      },
+      {
+       "question": "An email says your account closes in one hour unless you click. Which NCSC sign is this?",
+       "kind": "choice",
+       "options": [
+        "Urgency",
+        "Scarcity",
+        "Current events",
+        "None"
+       ],
+       "answer": "Urgency",
+       "explain": "NCSC: urgency means being told you have a limited time to respond."
+      },
+      {
+       "question": "If you doubt a message, what does the NCSC say to do?",
+       "kind": "choice",
+       "options": [
+        "Contact the organisation directly, using details from its official website",
+        "Reply to the message to ask",
+        "Call the number in the message",
+        "Forward it to all colleagues"
+       ],
+       "answer": "Contact the organisation directly, using details from its official website",
+       "explain": "NCSC: How to check if a message is genuine."
+      },
+      {
+       "question": "What does NHS England's staff guidance say you can use to report phishing?",
+       "kind": "choice",
+       "options": [
+        "The 'report phishing' button in Outlook",
+        "A personal social media post",
+        "The NHS App",
+        "A fax"
+       ],
+       "answer": "The 'report phishing' button in Outlook",
+       "explain": "Help us to stay safe and secure."
+      },
+      {
+       "question": "What does the NCSC advise about blame and phishing?",
+       "kind": "choice",
+       "options": [
+        "Avoid creating a punishment or blame-oriented culture",
+        "Punish anyone who clicks",
+        "Hide all reports",
+        "Blame IT"
+       ],
+       "answer": "Avoid creating a punishment or blame-oriented culture",
+       "explain": "NCSC: Phishing attacks: defending your organisation."
+      },
+      {
+       "question": "What is spear phishing?",
+       "kind": "choice",
+       "options": [
+        "Phishing that uses information about your staff or company to be more convincing",
+        "Phishing by post only",
+        "A safe type of email",
+        "A password rule"
+       ],
+       "answer": "Phishing that uses information about your staff or company to be more convincing",
+       "explain": "NCSC."
+      },
+      {
+       "question": "What is layer 4 of the NCSC's phishing defence?",
+       "kind": "choice",
+       "options": [
+        "Respond quickly to incidents",
+        "Buy new computers",
+        "Ignore reports",
+        "Turn off email"
+       ],
+       "answer": "Respond quickly to incidents",
+       "explain": "NCSC: Four layers of mitigation."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d2",
+       "question": "A colleague says they clicked a link in a strange email. Tell them what to do next.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-l3",
+     "title": "Passwords, passkeys and multi-factor authentication",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain why email accounts should be protected first.",
+      "By the end you can describe passkeys, strong and unique passwords, and three random words.",
+      "By the end you can explain 2SV and MFA and why passwords alone are not enough.",
+      "By the end you can describe safe password and MFA support on a service desk."
+     ],
+     "details": "## Why accounts are a target\n\nMost systems are protected by a sign-in. If someone gets into your account, they can see what you see and do what you can do. In the NHS, that may include patient information.\n\nThe NCSC's \"Top tips for staying secure online\" start with accounts. Its first essential action is: \"Secure your email account using the strongest sign-in method available\" ([NCSC: Top tips for staying secure online](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online)).\n\n## Start with email\n\nThe NCSC says: \"Start by protecting your email account\" ([NCSC: Protect your accounts](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-accounts)). Your email is often how you reset other passwords. If someone controls it, they can take over other accounts too.\n\n## Passkeys\n\nThe NCSC says passkeys \"are an easier and more secure way to sign in than passwords\" ([NCSC: Protect your accounts](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-accounts)). The page has a section headed \"Use passkeys where available\".\n\n## Passwords that remain\n\nMany work systems still use passwords. The NCSC's advice for any password that remains: \"make sure it's strong and unique and turn on 2SV\" ([Protect your accounts](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-accounts)).\n\n- **Strong:** hard to guess. \"If you create your own passwords, three random words is a good method to consider.\"\n- **Unique:** not used anywhere else. If one site is breached, a reused password can open your other accounts.\n- **Password managers:** \"The NCSC recommends using a password manager to generate and store strong, unique passwords\". At work, use only the tools your organisation approves.\n\nNHS England's staff guidance agrees: \"One of the easiest ways to protect yourself from cyber threats is by having a strong and varied password\" ([NHS England Digital: Help us to stay safe and secure](https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/help-us-to-stay-safe-and-secure)).\n\n**Made-up example of three random words:** \"lantern pebble trumpet\". Do not use this one: examples printed in a course are not secret.\n\n## 2-step verification and multi-factor authentication\n\n**2-step verification (2SV)** adds a second check when you sign in. The NCSC says: \"2SV adds an extra check when you sign in\" ([Protect your accounts](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-accounts)). The page explains that this makes accounts much harder to get into, even if someone knows the password.\n\nFor organisations, the NCSC uses the term **multi-factor authentication (MFA)**. Its guidance on corporate online services says that \"authenticating a user to an online service using only a password is not strong enough to protect any sensitive data\". It also says \"any implementation of MFA is still superior to reliance on passwords alone\" ([NCSC: Why MFA matters](https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/why-mfa-matters)).\n\nThe same guidance lists types of MFA, including:\n\n- one-time password (OTP) codes;\n- FIDO2 keys, or an authenticator app;\n- challenge-based authentication.\n\n## Using MFA safely\n\nMFA works only if you use it carefully:\n\n- **Don't ignore security alerts.** That is the title of a section on the NCSC's page ([Protect your accounts](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-accounts)). If you get a sign-in prompt or alert you did not expect, report it to your IT team.\n- **Keep recovery options up to date.** The NCSC says: \"Account recovery helps you regain access if you lose a device or can't use your usual sign-in method\" ([Protect your accounts](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-accounts)).\n\n## On a service desk\n\nIn a digital role you may help users with passwords and MFA. That brings extra duties:\n\n- **Check identity** before resetting a password or MFA, using your local process. NHS England's staff guidance says: \"Challenge everyone who is unauthorised before giving out information or giving them access to secure areas\" ([Help us to stay safe and secure](https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/help-us-to-stay-safe-and-secure)). A caller claiming to be a consultant in a hurry is a classic social engineering trick (lesson 1).\n- **Record** what you did in the ticket (module 4), with no passwords or codes in it.\n\n## Keep devices and data safe too\n\nThe NCSC's top tips also include: \"Install updates for your devices and apps as soon as they're available\" and \"Back up your important data regularly to help you recover if your device is lost, stolen or hacked\" ([NCSC: Top tips for staying secure online](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online)).\n\nAt work, follow your IT team's instructions on updates and backups.\n\n## Lock your screen\n\nNHS England's staff guidance says: \"Locking screens and logging out of systems helps to prevent unauthorised people\" getting access ([Help us to stay safe and secure](https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/help-us-to-stay-safe-and-secure)). Make it a habit every time you step away.",
+     "keyTerms": [
+      {
+       "term": "Passkey",
+       "meaning": "The NCSC says passkeys are an easier and more secure way to sign in than passwords."
+      },
+      {
+       "term": "Three random words",
+       "meaning": "A method the NCSC suggests for creating your own strong passwords."
+      },
+      {
+       "term": "Password manager",
+       "meaning": "A tool the NCSC recommends to generate and store strong, unique passwords."
+      },
+      {
+       "term": "2-step verification (2SV)",
+       "meaning": "An extra check when you sign in, as well as your password."
+      },
+      {
+       "term": "Multi-factor authentication (MFA)",
+       "meaning": "The term the NCSC uses in its guidance for corporate online services. Methods include OTP codes and FIDO2 keys."
+      },
+      {
+       "term": "One-time password (OTP) code",
+       "meaning": "One of the MFA methods the NCSC lists."
+      },
+      {
+       "term": "Account recovery",
+       "meaning": "Options that help you regain access if you lose a device or cannot use your usual sign-in method."
+      }
+     ],
+     "example": "**Situation (made up):** Leo works on the service desk at the fictional Valley Trust. A caller says: \"I'm Dr Shah, I'm about to start theatre, reset my MFA now and tell me the code.\"\n\n**What Leo does, step by step:**\n\n1. **Stays calm** and explains he must check identity first.\n2. **Follows the trust's identity check process** instead of trusting the caller's name and urgency.\n3. **Does not read out any code** or ask for the caller's password.\n4. **Completes the reset** only after the check passes, using the approved method.\n5. **Records the ticket** without codes or passwords.\n6. **Reports the call** to the cyber team if the check fails.\n\n**Why this is right:** Leo spots authority and urgency (lesson 2), follows identity checks, and keeps secrets out of records.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Protect your accounts",
+       "url": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-accounts",
+       "source": "NCSC",
+       "section": "Start with your email account; Use passkeys where available; Protect any passwords that remain; Set up backup and recovery options",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Why MFA matters",
+       "url": "https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/why-mfa-matters",
+       "source": "NCSC",
+       "section": "Why MFA matters; Implement the strongest available MFA options",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "article",
+       "title": "Top tips for staying secure online",
+       "url": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online",
+       "source": "NCSC",
+       "section": "Start here: 5 essential actions to take today",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Secure your own accounts",
+       "instructions": "1. List your five most important personal accounts, starting with email (do not write down any passwords).\n2. For each, check whether it offers passkeys or 2SV, and turn on the strongest option available.\n3. Check that your recovery options (phone number, backup email) are up to date.\n4. Write a three-step guide for a colleague on safe MFA use at work.",
+       "doneWhen": "Your list shows the sign-in method for each account, with no passwords recorded, and your guide covers sharing codes, unexpected prompts and recovery.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which account does the NCSC say to protect first?",
+       "kind": "choice",
+       "options": [
+        "Your email account",
+        "Your music app",
+        "Your games account",
+        "Your library card"
+       ],
+       "answer": "Your email account",
+       "explain": "NCSC: \"Start by protecting your email account.\""
+      },
+      {
+       "question": "How does the NCSC describe passkeys?",
+       "kind": "choice",
+       "options": [
+        "An easier and more secure way to sign in than passwords",
+        "A type of phishing",
+        "A shared office password",
+        "A paper key"
+       ],
+       "answer": "An easier and more secure way to sign in than passwords",
+       "explain": "NCSC: Protect your accounts."
+      },
+      {
+       "question": "What method does the NCSC suggest for creating your own passwords?",
+       "kind": "choice",
+       "options": [
+        "Three random words",
+        "Your pet's name",
+        "Password123",
+        "Your date of birth"
+       ],
+       "answer": "Three random words",
+       "explain": "NCSC: \"three random words is a good method to consider.\""
+      },
+      {
+       "question": "What does the NCSC say about using only a password for online services?",
+       "kind": "choice",
+       "options": [
+        "It is not strong enough to protect any sensitive data",
+        "It is the strongest method",
+        "It is required by law",
+        "It is better than MFA"
+       ],
+       "answer": "It is not strong enough to protect any sensitive data",
+       "explain": "NCSC: Why MFA matters."
+      },
+      {
+       "question": "What does the NCSC say about any MFA compared with passwords alone?",
+       "kind": "choice",
+       "options": [
+        "Any implementation of MFA is still superior to reliance on passwords alone",
+        "MFA is weaker",
+        "They are the same",
+        "MFA should be avoided"
+       ],
+       "answer": "Any implementation of MFA is still superior to reliance on passwords alone",
+       "explain": "NCSC: Why MFA matters."
+      },
+      {
+       "question": "You get a sign-in alert you did not expect. What should you do?",
+       "kind": "choice",
+       "options": [
+        "Report it to your IT team",
+        "Ignore it",
+        "Share it on social media",
+        "Turn off all alerts"
+       ],
+       "answer": "Report it to your IT team",
+       "explain": "Lesson: the NCSC says don't ignore security alerts."
+      },
+      {
+       "question": "What does NHS England's staff guidance say about giving out information?",
+       "kind": "choice",
+       "options": [
+        "Challenge everyone who is unauthorised before giving out information",
+        "Give information to anyone who sounds urgent",
+        "Only email it",
+        "Post it on the intranet"
+       ],
+       "answer": "Challenge everyone who is unauthorised before giving out information",
+       "explain": "Help us to stay safe and secure: Social engineering."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d3",
+       "question": "Explain to a non-technical colleague why the trust is turning on multi-factor authentication.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-l4",
+     "title": "Cyber Essentials and reporting incidents",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can name the five Cyber Essentials technical controls.",
+      "By the end you can explain the difference between Cyber Essentials and Cyber Essentials Plus.",
+      "By the end you can describe how staff and organisations report cyber incidents in England.",
+      "By the end you can list what to include in a cyber incident report."
+     ],
+     "details": "## Cyber Essentials\n\nThe NCSC says: \"Cyber Essentials is the minimum standard of cyber security recommended by the Government for organisations of all sizes\" ([NCSC: Cyber Essentials](https://www.ncsc.gov.uk/cyberessentials/overview)).\n\nIt is built on **five technical controls**:\n\n1. **Firewalls**\n2. **Secure configuration**\n3. **Security update management**\n4. **User access control**\n5. **Malware protection**\n\nIn plain words: control what can reach your network, set devices up safely, keep software updated, give people only the access they need, and protect against harmful software.\n\n## Two levels\n\nThe NCSC page describes two certification levels:\n\n- **Cyber Essentials:** a self-assessment with an independent audit.\n- **Cyber Essentials Plus:** \"The same protections, but with more rigorous, independent technical testing.\"\n\nCertification is delivered through **IASME**, the NCSC's Cyber Essentials Delivery Partner. On cost, the page says: \"The cost of certification is priced according to the size of your organisation, starting at £320 +VAT\" (as of 2026-12-16). Certification is for organisations. You can learn the five controls for free from the NCSC page.\n\n## Why this matters for you\n\nKnowing the five controls helps you talk about security in plain terms with colleagues and suppliers.\n\n## What counts as a cyber incident\n\nNHS England's reporting page says you should report a cyber incident if it affects \"health or care organisations, systems, services, or data within England\" ([NHS England Digital: Report a cyber security incident](https://digital.nhs.uk/cyber-and-data-security/incidents-and-alerts/report-an-incident)).\n\nMade-up examples of things that might be cyber incidents:\n\n- a ransom note appears on screens;\n- many staff report the same phishing email, and some clicked;\n- a server starts sending large amounts of data to an unknown place;\n- an account signs in from an unexpected country.\n\n## How to report: start local\n\nAs a member of staff, report suspected incidents through your organisation's own process first, such as the IT service desk or cyber team. NHS England's staff guidance says: \"Report incidents, queries or challenges\" ([NHS England Digital: Help us to stay safe and secure](https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/help-us-to-stay-safe-and-secure)).\n\nYour organisation's cyber team then decides whether and how to report to NHS England.\n\n## How organisations report to NHS England\n\nThe NHS England page explains the national routes for organisations (as of 2026-12-16) ([Report a cyber security incident](https://digital.nhs.uk/cyber-and-data-security/incidents-and-alerts/report-an-incident)):\n\n- **Urgent incidents:** use ServiceNow or call 0300 303 5222. These are \"monitored 24/7, every day of the year.\"\n- **Non-urgent incidents:** for organisations without ServiceNow access, by email, with \"[INCIDENT]\" in the subject line.\n- **DSPT:** \"To report to DHSC, log into the DSPT and use the Report an Incident menu.\" The page notes: \"The DSPT reporting channel is not monitored 24/7.\"\n\nIt also warns: \"Reporting to NHS CSOC does not fulfil legal or regulatory requirements.\" And: \"Operators of essential services must report incidents under the Network and Information Systems Regulations.\"\n\n## What to include\n\nTo help CSOC respond, the page asks for as much as possible of the following:\n\n- \"contact details - roles, responsibilities, and a single point of contact\";\n- \"organisation name - include your ODS code, if available\";\n- local incident references;\n- details of any third-party supplier involvement;\n- the stage of your internal investigation;\n- \"incident classification - type of incident (such as phishing or ransomware)\";\n- \"impact - affected assets, clinical or organisational impact\";\n- \"attack identifiers - indicators of compromise, such as ransom notes\".\n\nNotice how similar this is to good ticket writing in module 4: who, what, when, impact and what has been done.\n\n## Free training you can do now\n\nThe NCSC offers free \"Top Tips for Staff\" training. It says: \"It is completely free, easy to use, and takes less than 30 minutes to complete.\" It covers using strong passwords, securing your devices, defending yourself against phishing, and reporting incidents. And: \"No login is required - just click on the link and start learning\" ([NCSC: Top Tips for Staff](https://www.ncsc.gov.uk/information/top-tips-for-staff)).\n\nThe page says the training is \"primarily aimed at SMEs, charities and the voluntary sector\". It is a good refresher alongside your organisation's own mandatory training.\n\n## Your part, summed up\n\n1. Know the warning signs (lessons 2 and 3).\n2. Report quickly through your local process.\n3. Give clear facts: what, when, who is affected, what you did.\n4. Do not try to investigate on your own unless that is your role.\n5. Keep records, because they may be needed later.",
+     "keyTerms": [
+      {
+       "term": "Cyber Essentials",
+       "meaning": "The minimum standard of cyber security recommended by the Government for organisations of all sizes."
+      },
+      {
+       "term": "Cyber Essentials Plus",
+       "meaning": "The same protections as Cyber Essentials, with more rigorous, independent technical testing."
+      },
+      {
+       "term": "Five technical controls",
+       "meaning": "Firewalls, secure configuration, security update management, user access control and malware protection."
+      },
+      {
+       "term": "IASME",
+       "meaning": "The NCSC's Cyber Essentials Delivery Partner."
+      },
+      {
+       "term": "ODS code",
+       "meaning": "An organisation code that NHS England's reporting page asks you to include if available."
+      },
+      {
+       "term": "Indicators of compromise",
+       "meaning": "Signs of an attack, such as ransom notes, that NHS England asks for in an incident report."
+      },
+      {
+       "term": "NIS Regulations",
+       "meaning": "The Network and Information Systems Regulations, under which operators of essential services must report incidents."
+      }
+     ],
+     "example": "**Situation (made up):** At 7pm, several staff at the fictional Lakeview Trust see a message on their screens demanding payment to unlock files. Ali, the on-call IT analyst, is called.\n\n**What Ali does, step by step:**\n\n1. **Follows the trust's cyber incident plan** and tells the on-call cyber lead at once.\n2. **Gathers facts:** which devices, when it started, and what the message says.\n3. **Does not pay or reply** to the attackers, and follows the plan's steps for the affected devices.\n4. **Helps the cyber lead** prepare a report with contact details, ODS code, incident type (ransomware), impact and indicators such as the ransom note.\n5. **The cyber lead reports it** urgently by phone, because the DSPT channel is not monitored 24/7.\n6. **Keeps a timeline** of every action.\n\n**Why this is right:** Ali uses the local plan, gathers the facts CSOC needs, and the urgent national route is used.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Cyber Essentials",
+       "url": "https://www.ncsc.gov.uk/cyberessentials/overview",
+       "source": "NCSC",
+       "section": "What is Cyber Essentials?; The 5 Cyber Essentials Technical Controls; Choose your certification level",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Report a cyber security incident",
+       "url": "https://digital.nhs.uk/cyber-and-data-security/incidents-and-alerts/report-an-incident",
+       "source": "NHS England Digital",
+       "section": "When to report an incident; How to report an incident; What to include in your report",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Free online cyber security training for small orgs",
+       "url": "https://www.ncsc.gov.uk/information/top-tips-for-staff",
+       "source": "NCSC",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 30
+      },
+      {
+       "type": "practice task",
+       "title": "Map the five controls",
+       "instructions": "1. For a fictional GP practice, write one example for each of the five Cyber Essentials controls (for example, user access control: leavers' accounts are removed on their last day).\n2. Write a short incident report for a made-up phishing incident using NHS England's 'What to include' list.\n3. Complete the NCSC Top Tips for Staff training and note one thing you learned.",
+       "doneWhen": "All five controls have a realistic example, the report covers the listed items, and you have completed the training.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the NCSC describe Cyber Essentials?",
+       "kind": "choice",
+       "options": [
+        "The minimum standard of cyber security recommended by the Government for organisations of all sizes",
+        "A paid app for patients",
+        "A type of firewall",
+        "A hospital ward"
+       ],
+       "answer": "The minimum standard of cyber security recommended by the Government for organisations of all sizes",
+       "explain": "NCSC: Cyber Essentials."
+      },
+      {
+       "question": "Which is one of the five Cyber Essentials technical controls?",
+       "kind": "choice",
+       "options": [
+        "User access control",
+        "Car parking",
+        "Staff rotas",
+        "Email signatures"
+       ],
+       "answer": "User access control",
+       "explain": "NCSC: The 5 Cyber Essentials Technical Controls."
+      },
+      {
+       "question": "What does Cyber Essentials Plus add?",
+       "kind": "choice",
+       "options": [
+        "More rigorous, independent technical testing",
+        "Free laptops",
+        "A different set of controls",
+        "Nothing"
+       ],
+       "answer": "More rigorous, independent technical testing",
+       "explain": "NCSC: \"The same protections, but with more rigorous, independent technical testing.\""
+      },
+      {
+       "question": "What number does NHS England give for urgent cyber incidents (as of 2026-12-16)?",
+       "kind": "choice",
+       "options": [
+        "0300 303 5222",
+        "111",
+        "999",
+        "0300 303 5678"
+       ],
+       "answer": "0300 303 5222",
+       "explain": "Report a cyber security incident."
+      },
+      {
+       "question": "Is the DSPT reporting channel monitored 24/7?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only at weekends",
+        "Only in Wales"
+       ],
+       "answer": "No",
+       "explain": "NHS England: \"The DSPT reporting channel is not monitored 24/7.\""
+      },
+      {
+       "question": "Does reporting to NHS CSOC fulfil legal or regulatory requirements?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, always",
+        "Only for GP practices",
+        "Only by email"
+       ],
+       "answer": "No",
+       "explain": "NHS England: \"Reporting to NHS CSOC does not fulfil legal or regulatory requirements.\""
+      },
+      {
+       "question": "How long does the NCSC Top Tips for Staff training take?",
+       "kind": "choice",
+       "options": [
+        "Less than 30 minutes",
+        "Three days",
+        "Eight hours",
+        "Two weeks"
+       ],
+       "answer": "Less than 30 minutes",
+       "explain": "NCSC: \"takes less than 30 minutes to complete.\""
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d4",
+       "question": "Explain the five Cyber Essentials controls in plain words, with an NHS example for each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-test",
+     "title": "Module 5 test",
+     "minutes": 25,
+     "details": "This test covers cyber security in the NHS, phishing and scams, passwords, passkeys and multi-factor authentication, and Cyber Essentials and reporting incidents. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a cyber awareness pack for a fictional team",
+       "instructions": "Write a short awareness pack (one or two pages) for a fictional outpatient admin team. Use only official NCSC and NHS England guidance.\n\n1. Explain phishing and the NCSC's five signs, with two made-up NHS examples.\n2. Give the team's sign-in advice: email first, passkeys or 2SV, strong and unique passwords, safe MFA use.\n3. List five everyday habits from NHS England's staff guidance (for example, locking screens).\n4. Explain how to report a suspected incident locally, and what facts to give.\n5. Add links to the official pages you used.",
+       "doneWhen": "The pack is accurate, in plain English, cites official pages, and tells staff to report locally first.",
+       "minutes": 75,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does NHS England describe what it does for cyber security?",
+       "kind": "choice",
+       "options": [
+        "We protect our NHS and care organisations from cyber attacks",
+        "We sell antivirus software",
+        "We run the police",
+        "We build hospitals"
+       ],
+       "answer": "We protect our NHS and care organisations from cyber attacks",
+       "explain": "NHS England Digital: Cyber and data security.",
+       "topic": "Cyber security in the NHS: who does what"
+      },
+      {
+       "question": "What does the CSOC issue to warn the system?",
+       "kind": "choice",
+       "options": [
+        "High Severity Alerts and threat intelligence bulletins",
+        "Parking permits",
+        "Payslips",
+        "Appointment letters"
+       ],
+       "answer": "High Severity Alerts and threat intelligence bulletins",
+       "explain": "CSOC page.",
+       "topic": "Cyber security in the NHS: who does what"
+      },
+      {
+       "question": "What filters does the Cyber alerts page offer?",
+       "kind": "choice",
+       "options": [
+        "Severity, year and threat type",
+        "Colour and size",
+        "Patient name",
+        "Staff band"
+       ],
+       "answer": "Severity, year and threat type",
+       "explain": "Cyber alerts page.",
+       "topic": "Cyber security in the NHS: who does what"
+      },
+      {
+       "question": "What entry requirement does Health Careers give for cyber security?",
+       "kind": "choice",
+       "options": [
+        "At least five GCSEs, including English and Maths",
+        "A medical degree",
+        "No requirements are listed at all",
+        "Ten A levels"
+       ],
+       "answer": "At least five GCSEs, including English and Maths",
+       "explain": "Health Careers.",
+       "topic": "Cyber security in the NHS: who does what"
+      },
+      {
+       "question": "What does NHS England's staff guidance say about NHS passes?",
+       "kind": "choice",
+       "options": [
+        "Don't share or wear your NHS pass out in public",
+        "Post it online",
+        "Lend it to visitors",
+        "Leave it on your desk"
+       ],
+       "answer": "Don't share or wear your NHS pass out in public",
+       "explain": "Help us to stay safe and secure.",
+       "topic": "Cyber security in the NHS: who does what"
+      },
+      {
+       "question": "Who should you check with first when a cyber alert might affect your systems?",
+       "kind": "choice",
+       "options": [
+        "Your manager and local process",
+        "A social media group",
+        "The supplier's sales team only",
+        "Nobody"
+       ],
+       "answer": "Your manager and local process",
+       "explain": "Lesson example.",
+       "topic": "Cyber security in the NHS: who does what"
+      },
+      {
+       "question": "A message offers a 'cure for medical conditions' in short supply. Which NCSC sign is this?",
+       "kind": "choice",
+       "options": [
+        "Scarcity",
+        "Authority",
+        "Current events",
+        "Urgency"
+       ],
+       "answer": "Scarcity",
+       "explain": "NCSC spot scams.",
+       "topic": "Phishing and scams"
+      },
+      {
+       "question": "What does the NCSC say happens when you report a scam email?",
+       "kind": "choice",
+       "options": [
+        "The NCSC will analyse the suspect email and any websites it links to",
+        "Nothing",
+        "Your email is deleted",
+        "You are fined"
+       ],
+       "answer": "The NCSC will analyse the suspect email and any websites it links to",
+       "explain": "NCSC: Report a scam email.",
+       "topic": "Phishing and scams"
+      },
+      {
+       "question": "What does the NCSC say about reporting a scam?",
+       "kind": "choice",
+       "options": [
+        "It is free and only takes a minute",
+        "It costs £10",
+        "It takes a week",
+        "It needs a solicitor"
+       ],
+       "answer": "It is free and only takes a minute",
+       "explain": "NCSC phishing scams page.",
+       "topic": "Phishing and scams"
+      },
+      {
+       "question": "What is layer 2 of the NCSC's phishing defence?",
+       "kind": "choice",
+       "options": [
+        "Help users identify and report suspected phishing emails",
+        "Respond quickly to incidents",
+        "Buy more printers",
+        "Turn off the internet"
+       ],
+       "answer": "Help users identify and report suspected phishing emails",
+       "explain": "NCSC.",
+       "topic": "Phishing and scams"
+      },
+      {
+       "question": "Why should you avoid using the phone number in a suspicious message?",
+       "kind": "choice",
+       "options": [
+        "It may belong to the criminals; use the official website's details instead",
+        "Phone numbers never work",
+        "It is too expensive",
+        "It is always correct"
+       ],
+       "answer": "It may belong to the criminals; use the official website's details instead",
+       "explain": "NCSC: use details from their official website.",
+       "topic": "Phishing and scams"
+      },
+      {
+       "question": "What should you do first if you clicked a phishing link at work?",
+       "kind": "choice",
+       "options": [
+        "Tell your IT or cyber team at once, using your local process",
+        "Delete the email and say nothing",
+        "Wait a week",
+        "Forward it to friends"
+       ],
+       "answer": "Tell your IT or cyber team at once, using your local process",
+       "explain": "Lesson: if you clicked.",
+       "topic": "Phishing and scams"
+      },
+      {
+       "question": "What does the NCSC say you should do with any password that remains?",
+       "kind": "choice",
+       "options": [
+        "Make sure it's strong and unique and turn on 2SV",
+        "Share it with your team",
+        "Use it everywhere",
+        "Write it on your screen"
+       ],
+       "answer": "Make sure it's strong and unique and turn on 2SV",
+       "explain": "NCSC: Protect your accounts.",
+       "topic": "Passwords, passkeys and multi-factor authentication"
+      },
+      {
+       "question": "What does the NCSC recommend for generating and storing passwords?",
+       "kind": "choice",
+       "options": [
+        "A password manager",
+        "A sticky note",
+        "A shared spreadsheet",
+        "Your email drafts"
+       ],
+       "answer": "A password manager",
+       "explain": "NCSC: Protect your accounts.",
+       "topic": "Passwords, passkeys and multi-factor authentication"
+      },
+      {
+       "question": "Which is a type of MFA listed by the NCSC?",
+       "kind": "choice",
+       "options": [
+        "One-time password (OTP) codes",
+        "A longer username",
+        "A bigger screen",
+        "A printed rota"
+       ],
+       "answer": "One-time password (OTP) codes",
+       "explain": "NCSC: Why MFA matters.",
+       "topic": "Passwords, passkeys and multi-factor authentication"
+      },
+      {
+       "question": "What does the NCSC say about installing updates?",
+       "kind": "choice",
+       "options": [
+        "Install updates for your devices and apps as soon as they're available",
+        "Never update",
+        "Update once every five years",
+        "Only update games"
+       ],
+       "answer": "Install updates for your devices and apps as soon as they're available",
+       "explain": "NCSC: Top tips.",
+       "topic": "Passwords, passkeys and multi-factor authentication"
+      },
+      {
+       "question": "What should a service desk do before resetting someone's MFA?",
+       "kind": "choice",
+       "options": [
+        "Check their identity using the local process",
+        "Reset it for anyone who sounds urgent",
+        "Read the code aloud",
+        "Ask for their password"
+       ],
+       "answer": "Check their identity using the local process",
+       "explain": "Lesson.",
+       "topic": "Passwords, passkeys and multi-factor authentication"
+      },
+      {
+       "question": "What does NHS England's staff guidance say locking screens helps to prevent?",
+       "kind": "choice",
+       "options": [
+        "Unauthorised people getting access",
+        "Software updates",
+        "Phone calls",
+        "Power cuts"
+       ],
+       "answer": "Unauthorised people getting access",
+       "explain": "Help us to stay safe and secure.",
+       "topic": "Passwords, passkeys and multi-factor authentication"
+      },
+      {
+       "question": "Who delivers Cyber Essentials certification for the NCSC?",
+       "kind": "choice",
+       "options": [
+        "IASME",
+        "The DVLA",
+        "HMRC",
+        "NHS Employers"
+       ],
+       "answer": "IASME",
+       "explain": "NCSC: Cyber Essentials.",
+       "topic": "Cyber Essentials and reporting incidents"
+      },
+      {
+       "question": "What was the starting cost of Cyber Essentials certification on 2026-12-16?",
+       "kind": "choice",
+       "options": [
+        "£320 +VAT, depending on organisation size",
+        "Free for everyone",
+        "£10,000",
+        "£1"
+       ],
+       "answer": "£320 +VAT, depending on organisation size",
+       "explain": "NCSC: Cyber Essentials.",
+       "topic": "Cyber Essentials and reporting incidents"
+      },
+      {
+       "question": "How should staff report a suspected cyber incident first?",
+       "kind": "choice",
+       "options": [
+        "Through their organisation's own process, such as the IT service desk or cyber team",
+        "On social media",
+        "To the attacker",
+        "They should not report it"
+       ],
+       "answer": "Through their organisation's own process, such as the IT service desk or cyber team",
+       "explain": "Lesson.",
+       "topic": "Cyber Essentials and reporting incidents"
+      },
+      {
+       "question": "How does a DSPT organisation report to DHSC?",
+       "kind": "choice",
+       "options": [
+        "Log into the DSPT and use the Report an Incident menu",
+        "Send a letter",
+        "Post on social media",
+        "Call 999"
+       ],
+       "answer": "Log into the DSPT and use the Report an Incident menu",
+       "explain": "Report a cyber security incident.",
+       "topic": "Cyber Essentials and reporting incidents"
+      },
+      {
+       "question": "Who must report incidents under the Network and Information Systems Regulations?",
+       "kind": "choice",
+       "options": [
+        "Operators of essential services",
+        "Patients",
+        "All visitors",
+        "Nobody"
+       ],
+       "answer": "Operators of essential services",
+       "explain": "Report a cyber security incident.",
+       "topic": "Cyber Essentials and reporting incidents"
+      },
+      {
+       "question": "Which item does NHS England ask for in a cyber incident report?",
+       "kind": "choice",
+       "options": [
+        "Incident classification, such as phishing or ransomware",
+        "The attacker's favourite colour",
+        "Staff home addresses",
+        "Patient names"
+       ],
+       "answer": "Incident classification, such as phishing or ransomware",
+       "explain": "Report a cyber security incident.",
+       "topic": "Cyber Essentials and reporting incidents"
+      },
+      {
+       "question": "Is a login needed for the NCSC Top Tips for Staff training?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, an NHS smartcard",
+        "Yes, a paid account",
+        "Only on weekdays"
+       ],
+       "answer": "No",
+       "explain": "NCSC: \"No login is required\".",
+       "topic": "Cyber Essentials and reporting incidents"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
