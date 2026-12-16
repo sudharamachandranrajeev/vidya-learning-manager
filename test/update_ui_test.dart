@@ -66,4 +66,10 @@ void main() {
     expect(find.text('Check for updates'), findsOneWidget);
     await app.close();
   });
+
+  test('Vidya is built with update keys, so its updater checks signatures', () {
+    // brahma_core's AppUpdater trusts unsigned checksums only for apps with
+    // no keys; lib/app/update_keys.dart must never be emptied.
+    expect(vidyaIdentity.updateKeys, isNotEmpty);
+  });
 }

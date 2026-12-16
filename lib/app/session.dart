@@ -2,13 +2,16 @@ import 'package:brahma_core/brahma_core.dart';
 
 import '../db/database.dart';
 import '../domain/book.dart';
+import 'update_keys.dart';
 
-/// Vidya in Brahma's terms: the app's id, name and Android package.
+/// Vidya in Brahma's terms: the app's id, name and Android package, and the
+/// keys its updates must be signed with.
 const vidyaIdentity = AppIdentity(
   id: 'vidya',
   name: 'Vidya',
   androidPackage: 'dev.brahma.vidya',
   releases: 'sudharamachandranrajeev/vidya-learning-manager',
+  updateKeys: updateKeys,
 );
 
 /// Everything a running app needs: keys, the encrypted database and the
