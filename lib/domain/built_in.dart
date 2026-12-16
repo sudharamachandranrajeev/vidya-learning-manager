@@ -128,6 +128,17 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/info-gov-cyber/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Data skills at work: Excel, Power BI and SQL',
+    about: 'Excel trackers and forecasts, cleaning data and Power Query, Power BI reports, SQL basics and honest charts.',
+    modules: [
+      'assets/plans/data-skills/module-1.json',
+      'assets/plans/data-skills/module-2.json',
+      'assets/plans/data-skills/module-3.json',
+      'assets/plans/data-skills/module-4.json',
+      'assets/plans/data-skills/module-5.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

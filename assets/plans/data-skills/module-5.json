@@ -1,0 +1,947 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Data skills at work: Excel, Power BI and SQL",
+  "goal": "Build trackers, clean data, make Power BI reports, write basic SQL and present numbers honestly, for analyst-leaning admin and office roles.",
+  "overview": {
+   "job": "Admin, data, reporting or project support roles that keep trackers and produce reports, in the NHS or elsewhere",
+   "personSpec": [
+    "Builds Excel trackers with tables, validation, lookups, PivotTables and simple forecasts",
+    "Checks and cleans data, including with Power Query",
+    "Builds and shares a basic Power BI report with a simple data model and DAX measures",
+    "Writes basic SQL queries with filters, grouping and joins",
+    "Presents data honestly, including run and SPC charts"
+   ],
+   "entryLevel": "Everyday Excel use is enough. No coding needed.",
+   "hours": 18.5,
+   "schedule": "At 8 to 10 hours a week, about two to three weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 3.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n- Module 5: about 3 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Offer to tidy or rebuild one team tracker, ask what reporting tools your employer licenses, and keep practising on made-up data, never live personal data.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "5. Presenting data honestly and next steps",
+   "kind": "course",
+   "hours": 3,
+   "summary": "This module is about presenting data honestly and planning your next step. You will apply ONS and Government Analysis Function chart guidance, read variation with NHS England's Making Data Count approach to SPC charts, and compare routes such as apprenticeships, the PL-300 exam and Microsoft Applied Skills. All practice uses made-up data. Sources are ONS, the Analysis Function, NHS England, GOV.UK, nidirect, Skills England, NHS Health Careers and Microsoft Learn, checked on 2026-12-16.",
+   "topics": [
+    {
+     "id": "m5-l1",
+     "title": "Charts that tell the truth",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can write a chart's message in one or two sentences before you build it.",
+      "By the end you can apply the ONS axis rules for bar and line charts.",
+      "By the end you can decide when a pie chart is and is not suitable.",
+      "By the end you can add two titles, alternative text and a source to a chart."
+     ],
+     "details": "## Start with the message\n\nThe Government Analysis Function guidance [Data visualisation: charts](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/) (published 19 May 2022) gives a simple test: \"A good way of thinking about this is to imagine you are describing what the chart is showing over the phone – what would you say?\" It adds: \"If you cannot write down the message your chart is giving in a few sentences, you should think again about the chart you have chosen.\"\n\nThe ONS [Overall considerations: Principles](https://service-manual.ons.gov.uk/data-visualisation/guidance/principles) page agrees: \"Aim to make your chart as simple as possible while still giving users the necessary context to understand the data.\" It also says: \"Only include the data that are needed to show the important trends clearly and accurately.\" And a useful check: \"Show your chart to someone less familiar with the data to see if they can understand the trend you are trying to show.\"\n\n## Axes: the most common way charts mislead\n\nThe ONS [Chart details: Axes and gridlines](https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines) page sets clear rules:\n\n- **Bar and area charts start at zero.** \"For charts that use a filled area or line starting from the axis to represent data values, the axis should always start at zero. This includes bar charts and area charts.\"\n- **Line charts may be cropped.** \"For charts where the data points are not connected to the axis, crop the axis if needed. This includes line charts and scatter plots.\" When you do, leave a gap: it \"should be around one-quarter to one-third of the space of the chart.\"\n- **Same scale for comparable charts.** \"If you are making several charts that show comparable data, try to use the same axis scale for each chart. Different scales can be misleading.\"\n- **Avoid two y-axes.** \"Avoid using dual axis charts as they are often misleading and difficult to interpret.\"\n\nThe Analysis Function explains why bars must start at zero: \"In bar charts you perceive the bars being proportional to each other – breaking the numerical axis distorts these relative proportions.\"\n\n### Made-up example\n\nSlot use by specialty: Dermatology 92%, Cardiology 88%, ENT 85%. All data in this lesson is made up for practice. Never use real patient, staff or supplier data for practice.\n\n- A bar chart with the axis starting at 80% makes Dermatology's bar look about two and a half times as long as ENT's. That is misleading.\n- A bar chart starting at 0% shows the real picture: all three are fairly close.\n- If the story is the change over months, use a line chart. Its axis may start above zero, with a clear gap.\n\nAlways check where the axis starts in Excel or Power BI before you share a chart (course suggestion).\n\n## Pie charts: use rarely\n\nThe ONS [Parts of a whole: Pie and doughnut charts](https://service-manual.ons.gov.uk/data-visualisation/chart-types/pie-and-doughnut-charts) page says: \"Pie charts work best with a small number of categories, ideally three or four.\" \"Avoid using more than six categories as this can make the chart difficult to interpret.\" And: \"Use a pie chart when there are substantial differences between the sizes of the segments. If the differences are small, a bar chart is more effective.\" Do not use a pie for \"data that can exceed 100%\".\n\n## Colour\n\nThe ONS [Using colours in charts](https://service-manual.ons.gov.uk/data-visualisation/colours/using-colours-in-charts) page says: \"Always use five colours or fewer in your data visualisations to help users perceive the differences between colours\". It also says a bar chart can use \"a single colour\". To draw attention to one category, \"use a different colour to highlight a category or interesting data point.\"\n\nThe Analysis Function [Accessible charts: a checklist of the basics](https://analysisfunction.civilservice.gov.uk/policy-store/charts-a-checklist/) warns that when legends are used, \"users have to match labels to data using colour alone. This fails accessibility success criterion 1.4.1 Use of Colour.\" Label lines and bars directly where you can.\n\n## Titles, text and source\n\nThe Analysis Function charts guidance says: \"All charts need at least one title, but it is considered best practice to give them two.\" These are \"a headline title and a formal statistical subtitle.\" For example (made up): headline 'Dermatology used the most clinic slots in March'; subtitle 'Figure 1: Percentage of clinic slots used by specialty, made-up trust, March 2027'.\n\nIt also covers:\n\n- **Alternative text.** The guidance says that, to meet accessibility success criterion 1.1.1, all non-text content should have alternative text that \"serves the equivalent purpose\". This can be a data table or a short text description.\n- **Source.** \"You should give the specific data source for each chart and link directly to it if you can.\"\n- **Accessibility law.** The page says: \"all content published on public sector websites must meet the level A and AA success criteria in the Web Content Accessibility Guidelines 2.2.\"\n\n## Show uncertainty only when it matters\n\nThe ONS [Overall considerations: Showing uncertainty in charts](https://service-manual.ons.gov.uk/data-visualisation/guidance/showing-uncertainty-in-charts) page says: \"You should not show uncertainty on charts if it is not necessary for interpreting the data.\" But: \"You should show uncertainty when it is important for understanding key trends in the data and when it would fundamentally change the interpretation.\" Module 1's forecast range is an example: if the range is wide, show it.\n\n## Why it matters for jobs\n\nNHS Health Careers' [Data and analytics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics) page says data analysts aim \"to simplify complex data so it’s easier for users of services, frontline staff and health and care leaders to understand.\" Its must-have skills include being \"Able to explain data clearly to both technical and non-technical people.\" The Skills England page for the Level 4 [Data analyst](https://skillsengland.education.gov.uk/apprenticeships/st0118-v1-1) standard lists the skill to \"collate and interpret qualitative and quantitative data and convert into infographics, reports, tables, dashboards and graphs\". Course suggestion: check every chart against the rules in this lesson before you share it.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Write the one-sentence message before you make the chart.\n2. Start bar chart axes at zero, and check Excel's and Power BI's defaults.\n3. Give every chart a headline title, a subtitle with what, where and when, and a source line.\n4. Add a short text description under any chart you send, for colleagues using screen readers.\n5. Follow your trust's own style or publication rules where they exist.\n\n**In a corporate office:**\n\n1. Replace pie charts with sorted bar charts when there are more than four categories.\n2. Use one colour for all bars and a highlight colour for the one that matters.\n3. Avoid two y-axes; use two charts side by side instead.\n4. Keep axis scales the same across monthly packs so readers can compare.\n",
+     "keyTerms": [
+      {
+       "term": "Axis start point",
+       "definition": "Where the value axis begins; bar and area charts should start at zero (ONS)."
+      },
+      {
+       "term": "Dual axis chart",
+       "definition": "A chart with two different variables on separate axes; ONS advises avoiding them."
+      },
+      {
+       "term": "Headline title",
+       "definition": "A title that states the chart's main message."
+      },
+      {
+       "term": "Statistical subtitle",
+       "definition": "A subtitle saying what the data is, where it relates to and the time period."
+      },
+      {
+       "term": "Alternative text",
+       "definition": "Text that serves the equivalent purpose of a chart for people who cannot see it."
+      },
+      {
+       "term": "WCAG 2.2",
+       "definition": "The Web Content Accessibility Guidelines whose level A and AA criteria public sector websites must meet."
+      },
+      {
+       "term": "Uncertainty range",
+       "definition": "Two values showing the likely range of an estimate, such as a confidence interval."
+      }
+     ],
+     "example": "A made-up analyst fixes a misleading chart of slot use by specialty.\n\n1. **Writes the message: 'All three specialties used most of their slots; Dermatology used the most.'** Why: the Analysis Function asks what you would say over the phone.\n2. **Resets the bar chart axis to start at zero.** Why: ONS says bar chart axes should start at zero.\n3. **Uses one colour and highlights Dermatology.** Why: ONS suggests a single colour for bar charts and a different colour to highlight.\n4. **Adds a headline title and a 'Figure 1' subtitle with what, where and when.** Why: the guidance calls two titles best practice.\n5. **Adds a source line and a two-sentence text description under the chart.** Why: users need the source, and screen reader users need the message.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Chart details: Axes and gridlines",
+       "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines",
+       "source": "Office for National Statistics (ONS) Service manual",
+       "section": "Axis start point",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Overall considerations: Principles",
+       "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/principles",
+       "source": "Office for National Statistics (ONS) Service manual",
+       "section": "Keep charts simple",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Data visualisation: charts",
+       "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+       "source": "Government Analysis Function",
+       "section": "What to supply with charts",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Parts of a whole: Pie and doughnut charts",
+       "url": "https://service-manual.ons.gov.uk/data-visualisation/chart-types/pie-and-doughnut-charts",
+       "source": "Office for National Statistics (ONS) Service manual",
+       "section": "When to use a pie chart",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Accessible charts: a checklist of the basics",
+       "url": "https://analysisfunction.civilservice.gov.uk/policy-store/charts-a-checklist/",
+       "source": "Government Analysis Function",
+       "section": "Accessible charts: a checklist of the basics",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "course",
+       "title": "Data visualisation e-learning",
+       "url": "https://analysisfunction.civilservice.gov.uk/support/communicating-analysis/introduction-to-data-visualisation-e-learning/",
+       "source": "Government Analysis Function",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 180
+      },
+      {
+       "type": "practice task",
+       "title": "Fix a misleading made-up chart",
+       "instructions": "In Excel or Power BI, chart the made-up slot use figures (Dermatology 92%, Cardiology 88%, ENT 85%) with the axis starting at 80%. Then fix it: axis from zero, one colour with one highlight, headline title, Figure 1 subtitle, source line and a two-sentence text description. Put the two versions side by side and write one line on what changed.",
+       "doneWhen": "The fixed chart starts at zero, has both titles, a source and a text description, and your note explains the difference.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Where should a bar chart's value axis start?",
+       "kind": "choice",
+       "options": [
+        "At zero",
+        "At the lowest value",
+        "At the average",
+        "Anywhere that looks good"
+       ],
+       "answer": "At zero",
+       "explain": "ONS says bar and area chart axes should always start at zero."
+      },
+      {
+       "question": "Which chart types may have a cropped axis?",
+       "kind": "choice",
+       "options": [
+        "Line charts and scatter plots",
+        "Bar charts",
+        "Area charts",
+        "Pie charts"
+       ],
+       "answer": "Line charts and scatter plots",
+       "explain": "ONS says crop the axis if needed for these, as points are not connected to the axis."
+      },
+      {
+       "question": "What does ONS say about dual axis charts?",
+       "kind": "choice",
+       "options": [
+        "Avoid them as they are often misleading",
+        "Use them for every comparison",
+        "Use them only for bars",
+        "They are required"
+       ],
+       "answer": "Avoid them as they are often misleading",
+       "explain": "The axes page says to avoid them."
+      },
+      {
+       "question": "How many categories do pie charts work best with?",
+       "kind": "choice",
+       "options": [
+        "Three or four",
+        "Eight to ten",
+        "Twelve",
+        "Any number"
+       ],
+       "answer": "Three or four",
+       "explain": "The pie chart page says ideally three or four."
+      },
+      {
+       "question": "How many colours does ONS say to use at most?",
+       "kind": "choice",
+       "options": [
+        "Five or fewer",
+        "Ten",
+        "Seven",
+        "No limit"
+       ],
+       "answer": "Five or fewer",
+       "explain": "The colours page says five colours or fewer."
+      },
+      {
+       "question": "What does the Analysis Function call best practice for chart titles?",
+       "kind": "choice",
+       "options": [
+        "Two titles: a headline and a statistical subtitle",
+        "No title",
+        "A title inside the image only",
+        "Only a footnote"
+       ],
+       "answer": "Two titles: a headline and a statistical subtitle",
+       "explain": "The guidance says two titles are best practice."
+      },
+      {
+       "question": "When should you show uncertainty on a chart?",
+       "kind": "choice",
+       "options": [
+        "When it would fundamentally change the interpretation",
+        "Always",
+        "Never",
+        "Only on pie charts"
+       ],
+       "answer": "When it would fundamentally change the interpretation",
+       "explain": "ONS says show it when important for key trends and interpretation."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d1",
+       "question": "Describe a made-up chart of your choice 'over the phone' in two sentences, then say which chart type and axis start you would use and why.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-l2",
+     "title": "Variation and SPC charts",
+     "minutes": 55,
+     "outcomes": [
+      "By the end you can explain common cause and special cause variation.",
+      "By the end you can describe the parts of an SPC chart.",
+      "By the end you can apply the four special cause rules to a made-up series.",
+      "By the end you can explain why RAG ratings can mislead."
+     ],
+     "details": "## Why one number is not enough\n\nMany reports compare this month with last month, or colour a number red, amber or green. NHS England's [Making data count](https://www.england.nhs.uk/publication/making-data-count/) guides (first published 23 December 2019, updated 18 January 2021) offer a better way. The page says: \"These practical guides are suitable for those working at all levels in the NHS, from ward to board, and will show you how to make better use of your data\".\n\nThe getting-started guide, [Making data count - getting started](https://www.england.nhs.uk/wp-content/uploads/2019/12/making-data-count-getting-started-2019.pdf), explains the idea behind statistical process control (SPC): \"This theory categorises variation into expected (common cause) and unusual (special cause).\" It warns: \"All too often, we overreact to variation which is normal\".\n\nIt also says: \"SPC is widely used in the NHS to understand whether change results in improvement and in industry for quality control.\" So it is useful in corporate roles too.\n\n## Anatomy of an SPC chart\n\nThe guide describes an SPC chart as \"a time series line chart with three reference lines that help you appreciate variation in the data.\" The lines are:\n\n- a centre line, \"the average line (often represented by the mean, sometimes the median)\";\n- upper and lower lines, \"the process limits, also known as control limits.\"\n\nYou do not choose the limits. The guide says: \"You don't set the limits - these are defined by the variability of data for the measure you are plotting. You can expect approximately 99% of data points to fall within the process limits.\"\n\n## Four rules for special cause\n\nThe guide gives four rules that signal something unusual:\n\n1. **A point outside the limits.** \"Whenever a data point falls outside a process limit (upper or lower) something unexpected has happened\".\n2. **A run above or below the mean.** \"A run of values above or below the average (mean) line represents a trend that should not result from natural variation in the system.\" On how many points: \"Most people use between seven and nine points.\"\n3. **A run going up or down.** \"A run of six or more values showing continuous increase or decrease is a sign that something unusual is happening in the system.\"\n4. **Close to the limits.** \"A pattern of two points in any three consecutive points close (in the outer third) to the process limits.\"\n\n## Short data series\n\nYou need enough points. The guide says: \"For fewer than 20 points, and certainly fewer than 10, you can draw a run chart, which is a time series line chart with a median line drawn through it.\" For a first SPC chart it suggests: \"If you are new to SPC, we suggest that you start with the XmR chart\".\n\nThe guide also links to \"a SPC template for an XmR chart we designed at NHS Improvement in Microsoft Excel to get you started.\" Use it only with data you are allowed to use (course suggestion).\n\n## The problem with red, amber, green\n\nThe guide lists a paper titled \"The problem with red, amber, green: the need to avoid distraction by random variation in organisational performance measures\". It says such papers \"give a really good description of why the red, amber, green (RAG) reports can be misleading if used inappropriately.\"\n\nIn plain words (course summary): a number can turn red this month just by normal variation. An SPC chart shows whether the change is unusual.\n\n## Made-up example: weekly hospital cancellations\n\nAll data in this lesson is made up for practice. Never use real patient, staff or supplier data for practice.\n\nTwenty weeks of hospital-initiated cancellations for one made-up clinic: 6, 8, 5, 7, 6, 9, 7, 5, 8, 6, 7, 6, 8, 7, 5, 6, 12, 11, 13, 12.\n\n- Weeks 1 to 16 bounce between 5 and 9. That looks like common cause variation.\n- Weeks 17 to 20 are all above the earlier range. Four points is not yet a run by the seven-to-nine-point rule, so keep watching, and work out the limits with the template to check rule 1.\n- The right action is to ask what changed around week 17, not to react to every small rise before it.\n\nCompare this with Module 1's forecast. A forecast looks ahead. An SPC chart asks whether the latest points are unusual.\n\n## When to redraw the limits\n\nThe guide warns: \"Before redrawing the mean and process limits you need to be certain the system has fundamentally changed.\" It adds: \"What you don't want to do is automatically redraw the chart every time you see a rule indicating improvement or decline.\"\n\n## Why it matters for jobs\n\nThe Skills England page for the Level 4 [Data analyst](https://skillsengland.education.gov.uk/apprenticeships/st0118-v1-1) standard lists the skill to \"use a range of analytical techniques such as data mining, time series forecasting and modelling techniques to identify and predict trends and patterns in data\". NHS Health Careers' [Data and analytics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics) page lists data analyst tasks including \"Use statistics to spot patterns and trends.\" The Making Data Count page is written for \"all levels in the NHS, from ward to board\".\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask whether your trust already has an SPC tool or template, and use that first.\n2. Use counts at clinic or service level, plotted weekly or monthly.\n3. Use a run chart until you have about 20 points, as the guide suggests.\n4. When a rule fires, talk to the team that owns the process before you draw conclusions.\n\n**In a corporate office:**\n\n1. Plot weekly invoice processing times or order volumes as an XmR chart.\n2. Replace a RAG table with SPC charts for the two or three measures that matter most.\n3. Agree in advance how many points you will use for the run rule.\n4. Record any process change on the chart as an annotation.\n",
+     "keyTerms": [
+      {
+       "term": "SPC",
+       "definition": "Statistical process control, used to understand whether variation is expected or unusual."
+      },
+      {
+       "term": "Common cause variation",
+       "definition": "Expected variation in a system."
+      },
+      {
+       "term": "Special cause variation",
+       "definition": "Unusual variation that signals something has changed."
+      },
+      {
+       "term": "Process limits",
+       "definition": "Upper and lower lines on an SPC chart, also known as control limits, set by the data's variability."
+      },
+      {
+       "term": "Run chart",
+       "definition": "A time series line chart with a median line, suggested for fewer than 20 points."
+      },
+      {
+       "term": "XmR chart",
+       "definition": "The SPC chart type the guide suggests starting with."
+      },
+      {
+       "term": "RAG rating",
+       "definition": "Red, amber, green status, which can mislead if used inappropriately."
+      }
+     ],
+     "example": "A made-up outpatient manager sees cancellations 'go red' and wants to act.\n\n1. **Plots 20 weeks of counts as a line chart.** Why: one number cannot show variation.\n2. **Adds the mean and process limits using an XmR template.** Why: the limits come from the data, not from a target.\n3. **Checks the four rules.** Why: they separate unusual change from normal noise.\n4. **Sees four high weeks from week 17 and keeps watching.** Why: the run rule needs seven to nine points, so one high week is not enough.\n5. **Asks the clinic team what changed in week 17.** Why: the guide says to understand the cause before redrawing or acting.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Making data count - getting started",
+       "url": "https://www.england.nhs.uk/wp-content/uploads/2019/12/making-data-count-getting-started-2019.pdf",
+       "source": "NHS England",
+       "section": "Statistical process control (SPC) chart - basic anatomy",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 30,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Making data count",
+       "url": "https://www.england.nhs.uk/publication/making-data-count/",
+       "source": "NHS England",
+       "section": "Document",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Build a made-up SPC or run chart",
+       "instructions": "Type the 20 made-up weekly counts from the lesson into Excel. Draw a line chart with a median line (run chart). If you can, use an XmR template to add the mean and process limits. Mark any points that meet one of the four rules and write three sentences on what you would ask the team.",
+       "doneWhen": "The chart shows the series with a centre line, any rule-breaking points are marked, and the sentences ask about causes rather than blame.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does SPC theory call expected variation?",
+       "kind": "choice",
+       "options": [
+        "Common cause",
+        "Special cause",
+        "Target variation",
+        "RAG variation"
+       ],
+       "answer": "Common cause",
+       "explain": "The guide categorises variation into expected (common cause) and unusual (special cause)."
+      },
+      {
+       "question": "Who sets the process limits on an SPC chart?",
+       "kind": "choice",
+       "options": [
+        "Nobody; they come from the data's variability",
+        "The manager",
+        "The target",
+        "The software vendor"
+       ],
+       "answer": "Nobody; they come from the data's variability",
+       "explain": "The guide says you don't set the limits."
+      },
+      {
+       "question": "About what share of points fall within the process limits?",
+       "kind": "choice",
+       "options": [
+        "Approximately 99%",
+        "About 50%",
+        "About 75%",
+        "Exactly 100%"
+       ],
+       "answer": "Approximately 99%",
+       "explain": "The guide says approximately 99%."
+      },
+      {
+       "question": "How many points in a continuous rise or fall signal special cause?",
+       "kind": "choice",
+       "options": [
+        "Six or more",
+        "Two",
+        "Three",
+        "Twenty"
+       ],
+       "answer": "Six or more",
+       "explain": "The guide says a run of six or more."
+      },
+      {
+       "question": "What does the guide suggest for fewer than 20 points?",
+       "kind": "choice",
+       "options": [
+        "A run chart",
+        "A pie chart",
+        "A RAG table",
+        "No chart"
+       ],
+       "answer": "A run chart",
+       "explain": "It suggests a run chart with a median line."
+      },
+      {
+       "question": "Which SPC chart does the guide suggest starting with?",
+       "kind": "choice",
+       "options": [
+        "XmR chart",
+        "Pie chart",
+        "Radar chart",
+        "Gantt chart"
+       ],
+       "answer": "XmR chart",
+       "explain": "It suggests starting with the XmR chart."
+      },
+      {
+       "question": "When should you redraw the mean and limits?",
+       "kind": "choice",
+       "options": [
+        "Only when certain the system has fundamentally changed",
+        "Every month",
+        "Whenever a point turns red",
+        "Never"
+       ],
+       "answer": "Only when certain the system has fundamentally changed",
+       "explain": "The guide says be certain the system has fundamentally changed."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d2",
+       "question": "Explain to a manager, without jargon, why one red month on a RAG report may not need action, using the idea of common cause variation.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-l3",
+     "title": "Routes: exams, credentials and apprenticeships",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can describe routes into NHS data and analytics roles and their entry bands.",
+      "By the end you can compare the Level 3 Data technician and Level 4 Data analyst apprenticeships.",
+      "By the end you can state the PL-300 price, its VAT status as shown, and the retake rule.",
+      "By the end you can explain how Applied Skills differ from certifications."
+     ],
+     "details": "## Where this course can lead\n\nNHS Health Careers' [Data and analytics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics) page says: \"There are a variety of routes to become a data and analytics professional, and it will depend on your current qualifications and experience.\" For data analysts it lists a \"data analyst apprenticeship\", or an \"entry level job that involves working with data, such as a data clerk\", or a relevant degree.\n\nOn pay, it says: \"Entry level data positions for data analysts and data engineer apprentices start on Band 3 with most progressing to Band 5 roles on completion of the apprenticeship.\" And: \"Most data analyst, data engineer and analytics engineer roles progress from Band 4 to Band 7\". On prospects: \"The data profession is growing in health and care.\"\n\n## Apprenticeships (England)\n\nGOV.UK's [Become an apprentice: How apprenticeships work](https://www.gov.uk/become-apprentice) page says: \"Apprenticeships combine practical training in a job with study.\" As an apprentice you \"get time for training and study related to your role (at least 20% of your normal working hours)\". It adds: \"Apprenticeships can take from 8 months to 6 years to complete, depending on the type and level of the apprenticeship.\" Level 3 is called Advanced, equivalent to A level. Level 4 sits in the Higher band, \"Foundation degree and above\".\n\nTo start one in England, the page says you need to be \"16 or over\", \"living in England\" and \"not in full-time education\". It also says: \"You could spend less time training or qualify earlier if you have relevant experience.\" Its examples include \"industry or sector experience\" and \"completed training, such as an IT course\".\n\nTwo standards fit this course (details from Skills England, as of 2026-12-16):\n\n| Standard | Level | Typical duration | Status |\n|---|---|---|---|\n| [Data technician](https://skillsengland.education.gov.uk/apprenticeships/st0795-v1-0) (ST0795) | 3 | 24 months | Version 1.0 retired; version 1.1 page says \"This apprenticeship is in revision\" |\n| [Data analyst](https://skillsengland.education.gov.uk/apprenticeships/st0118-v1-1) (ST0118) | 4 | 24 months | Version 1.1 \"Approved for delivery (available for starts)\" |\n\nThe Data analyst page also says: \"This apprenticeship is in the process of being revised or adjusted. In the meantime, the version below remains approved for delivery.\" The current Data technician page is [Data technician](https://skillsengland.education.gov.uk/apprenticeships/st0795-v1-1). Check both pages before you apply, as details may change.\n\n**Northern Ireland and other nations.** The GOV.UK page says \"Different organisations deal with\" apprenticeships in Scotland, Wales and Northern Ireland. If you work in Health and Social Care in Northern Ireland, see nidirect's [Apprenticeships](https://www.nidirect.gov.uk/campaigns/apprenticeships) page. It says: \"Higher Level Apprenticeships can let you train at higher levels including Foundation Degrees.\"\n\n## Microsoft exams and credentials\n\n**PL-300.** The certification page [Microsoft Certified: Power BI Data Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/) says the price is \"based on the country or region in which the exam is proctored.\" The Microsoft pages this course checked do not say whether VAT is included. Check the price and total shown when you book, before you pay. The exam is optional and never required for this course.\n\nThe [Exam and Applied Skills assessment lab retake policies](https://learn.microsoft.com/en-us/credentials/support/retake-policy) page says: \"If you don’t pass an exam the first time, you must wait 24 hours before retaking it.\" It also says: \"You must pay to retake the exam (if applicable.)\"\n\n**Applied Skills.** The [Microsoft Applied Skills](https://learn.microsoft.com/en-us/credentials/applied-skills/) page says: \"Earn an Applied Skills credential by completing interactive tasks that align to real work in a lab-based assessment.\" The [Applied Skills frequently asked questions](https://learn.microsoft.com/en-us/credentials/support/applied-skills-faq) page explains the difference: \"Certifications typically validate 4-6 skill sets while Applied Skills validate one specific skill set.\" The page lists credentials by role, including \"Data Analyst and Data Engineer\". The pages checked do not state a price, so check the credential's own page before you book. The [Prepare for Microsoft Applied Skills assessment lab](https://learn.microsoft.com/en-us/credentials/support/prepare-assessment-lab) page says: \"A list of free online learning paths is available on each credential details page to help you prepare.\"\n\n## Professional communities\n\n- **AphA.** The Association of Professional Healthcare Analysts [Membership](https://aphanalysts.org/membership/) page says: \"Register yourself personally here from only £37 a year.\" The page does not say whether VAT applies. Membership is optional.\n- **NHS-OA.** The [NHS-OA Community](https://nhsoa.uk/) site describes itself as \"Building a community of practice for data analysis and data science using open source software in the NHS and wider UK health and care system.\" It is a community site, not an official NHS service.\n- **NHS-R.** The old [NHS-R Community](https://nhsrcommunity.com/) site now says: \"Warning: This site is no longer maintained. The community is now located at nhsoa.uk\".\n\n## Next step: automation\n\nOnce your trackers and reports are steady, you may want to automate the routine steps. Microsoft Power Automate is one tool for this. This course does not cover automation.\n\n## Why it matters for jobs\n\nThe Health Careers page says: \"There’s an increasing focus on data in healthcare with a growing adoption of data driven approaches in the NHS.\" It also lists \"the level 3 data technician apprenticeship\" among training options that \"allow you to work while you learn.\" The Data analyst standard says the role \"is found in any employer in any sector that uses data to make business decisions.\" Choosing a route that fits your experience is a course suggestion; your manager and HR can tell you what your employer supports.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Talk to your line manager about a personal development plan that includes data skills.\n2. Ask HR or your learning and development team which apprenticeships your employer offers, and which organisation runs them in your nation.\n3. Collect evidence from this course (trackers, a Power BI report with made-up data, SQL queries) for a portfolio.\n4. Look at NHS Jobs adverts for data roles to see which skills come up, and compare them with what you have built.\n\n**In a corporate office:**\n\n1. Ask whether your employer funds exams such as PL-300 before booking one yourself.\n2. Use the Applied Skills list to find a single-skill credential that matches your next project.\n3. Build a short portfolio of made-up examples to show in interviews.\n4. Keep a log of the reports and automations you build, with the time each one saves.\n",
+     "keyTerms": [
+      {
+       "term": "Apprenticeship",
+       "definition": "Practical training in a job combined with study, with at least 20% of working hours for training."
+      },
+      {
+       "term": "Level 3 (Advanced)",
+       "definition": "An apprenticeship level equivalent to A level."
+      },
+      {
+       "term": "Level 4 (Higher)",
+       "definition": "An apprenticeship level in the Higher band, Foundation degree and above."
+      },
+      {
+       "term": "PL-300",
+       "definition": "Microsoft's Power BI Data Analyst exam; optional for this course."
+      },
+      {
+       "term": "Applied Skills",
+       "definition": "Microsoft credentials earned through a lab-based assessment that validate one specific skill set."
+      },
+      {
+       "term": "Agenda for Change band",
+       "definition": "The NHS pay band for a role, for example Band 3 to Band 7 for many data roles."
+      },
+      {
+       "term": "Community of practice",
+       "definition": "A group that shares learning on a topic, such as NHS-OA for open source analysis."
+      }
+     ],
+     "example": "A made-up Higher Clerical Officer plans the next 12 months.\n\n1. **Reads the Health Careers routes and bands.** Why: it shows where data roles start and how they progress.\n2. **Asks HR which apprenticeships the employer offers and who runs them locally.** Why: rules differ between England and Northern Ireland.\n3. **Checks the Level 3 and Level 4 standards on Skills England.** Why: the course content maps to their skills, and their status may change.\n4. **Compares PL-300 (price set by country; see the exam page) with an Applied Skills credential.** Why: one covers 4-6 skill sets, the other one skill set.\n5. **Builds a portfolio of made-up trackers, reports and queries.** Why: it shows skills without using real data.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Data and analytics",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics",
+       "source": "NHS Health Careers",
+       "section": "How to become a data and analytics professional",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Become an apprentice: How apprenticeships work",
+       "url": "https://www.gov.uk/become-apprentice",
+       "source": "GOV.UK",
+       "section": "How apprenticeships work",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Data analyst",
+       "url": "https://skillsengland.education.gov.uk/apprenticeships/st0118-v1-1",
+       "source": "Skills England",
+       "section": "Data analyst",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "article",
+       "title": "Data technician",
+       "url": "https://skillsengland.education.gov.uk/apprenticeships/st0795-v1-1",
+       "source": "Skills England",
+       "section": "Data technician",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Apprenticeships",
+       "url": "https://www.nidirect.gov.uk/campaigns/apprenticeships",
+       "source": "nidirect (Northern Ireland government)",
+       "section": "Types of apprenticeship",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "course",
+       "title": "Microsoft Certified: Power BI Data Analyst Associate",
+       "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+       "source": "Microsoft Learn",
+       "cost": "see Microsoft exam page",
+       "checked": "2026-12-16",
+       "minutes": 100,
+       "section": "Take the exam"
+      },
+      {
+       "type": "article",
+       "title": "Exam and Applied Skills assessment lab retake policies",
+       "url": "https://learn.microsoft.com/en-us/credentials/support/retake-policy",
+       "source": "Microsoft Learn",
+       "section": "Microsoft Certification exam retake policy for role-based, specialty, and fundamentals exams",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Microsoft Applied Skills",
+       "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/",
+       "source": "Microsoft Learn",
+       "section": "Explore Applied Skills by role",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "course",
+       "title": "Membership",
+       "url": "https://aphanalysts.org/membership/",
+       "source": "Association of Professional Healthcare Analysts (AphA)",
+       "cost": "£37",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "section": "AphA Membership for Individuals"
+      },
+      {
+       "type": "practice task",
+       "title": "Write a one-page data skills plan",
+       "instructions": "Write a one-page plan for the next 12 months. Include: one route from the Health Careers page; which apprenticeship level, exam or credential you might take and why; the cost of any paid option with its VAT status as shown; three portfolio pieces from this course using made-up data; and who you will talk to (manager, HR).",
+       "doneWhen": "The plan names a route, a credential or apprenticeship with its source, any cost with VAT status, three portfolio pieces and two people to talk to.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which NHS band do entry level data analyst and data engineer apprentices start on?",
+       "kind": "choice",
+       "options": [
+        "Band 3",
+        "Band 1",
+        "Band 6",
+        "Band 8a"
+       ],
+       "answer": "Band 3",
+       "explain": "Health Careers says they start on Band 3."
+      },
+      {
+       "question": "In England, what share of working hours must apprentices get for training and study?",
+       "kind": "choice",
+       "options": [
+        "At least 20%",
+        "At least 5%",
+        "At least 50%",
+        "None"
+       ],
+       "answer": "At least 20%",
+       "explain": "GOV.UK says at least 20% of normal working hours."
+      },
+      {
+       "question": "What level is the Data analyst apprenticeship in England?",
+       "kind": "choice",
+       "options": [
+        "Level 4",
+        "Level 2",
+        "Level 3",
+        "Level 7"
+       ],
+       "answer": "Level 4",
+       "explain": "Skills England lists it as Level 4."
+      },
+      {
+       "question": "What does the GOV.UK page say about apprenticeships in Northern Ireland?",
+       "kind": "choice",
+       "options": [
+        "Different organisations deal with them",
+        "They do not exist",
+        "They are run by GOV.UK",
+        "They are only Level 2"
+       ],
+       "answer": "Different organisations deal with them",
+       "explain": "The page says different organisations deal with apprenticeships in Scotland, Wales and Northern Ireland."
+      },
+      {
+       "question": "How does the PL-300 certification page say the exam price is set?",
+       "kind": "choice",
+       "options": [
+        "Based on the country or region where the exam is proctored",
+        "The same price in every country",
+        "Set by your employer",
+        "Free for everyone"
+       ],
+       "answer": "Based on the country or region where the exam is proctored",
+       "explain": "The page says the price is based on the country or region in which the exam is proctored. Check the total when you book."
+      },
+      {
+       "question": "How long must you wait before retaking a failed exam the first time?",
+       "kind": "choice",
+       "options": [
+        "24 hours",
+        "One week",
+        "30 days",
+        "12 months"
+       ],
+       "answer": "24 hours",
+       "explain": "The retake policy says 24 hours."
+      },
+      {
+       "question": "How many skill sets do Applied Skills validate?",
+       "kind": "choice",
+       "options": [
+        "One specific skill set",
+        "4-6 skill sets",
+        "Ten",
+        "None"
+       ],
+       "answer": "One specific skill set",
+       "explain": "The FAQ says Applied Skills validate one specific skill set."
+      },
+      {
+       "question": "Where is the NHS-R community now located, according to its old site?",
+       "kind": "choice",
+       "options": [
+        "nhsoa.uk",
+        "NHS Jobs",
+        "Microsoft Learn",
+        "GOV.UK"
+       ],
+       "answer": "nhsoa.uk",
+       "explain": "The old site says the community is now located at nhsoa.uk."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d3",
+       "question": "In one minute, explain to your manager which route you would choose next (apprenticeship, exam, credential or none yet) and why, citing one source.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-test",
+     "title": "Module 5 test",
+     "minutes": 25,
+     "details": "This test covers honest charts, variation and SPC charts, and routes into data work. You need 70% to pass. The capstone task brings the whole course together in one made-up report and plan.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a made-up honest one-page report and plan",
+       "instructions": "Using made-up data only: 1) Make one bar chart and one run or SPC chart from the made-up clinic data used in this course, each with a headline title, subtitle, source line and text description (Lessons 1 and 2). 2) Write a short paragraph explaining what the charts show and what they do not show. 3) Add your one-page data skills plan from Lesson 3.",
+       "doneWhen": "Both charts follow the ONS and Analysis Function rules covered, the run or SPC chart is read using the guide's rules, and the plan names a route with sources and any costs with VAT status.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What test does the Analysis Function suggest for a chart's message?",
+       "kind": "choice",
+       "options": [
+        "Describe it as if over the phone",
+        "Count its colours",
+        "Measure its width",
+        "Print it"
+       ],
+       "answer": "Describe it as if over the phone",
+       "explain": "The guidance suggests imagining describing it over the phone.",
+       "topic": "Charts that tell the truth"
+      },
+      {
+       "question": "Which charts should always start at zero?",
+       "kind": "choice",
+       "options": [
+        "Bar and area charts",
+        "Line charts",
+        "Scatter plots",
+        "All charts with dates"
+       ],
+       "answer": "Bar and area charts",
+       "explain": "ONS says filled area or bar charts start at zero.",
+       "topic": "Charts that tell the truth"
+      },
+      {
+       "question": "If a line chart axis does not start at zero, how big should the gap be?",
+       "kind": "choice",
+       "options": [
+        "Around one-quarter to one-third of the chart",
+        "No gap",
+        "Half the chart",
+        "One pixel"
+       ],
+       "answer": "Around one-quarter to one-third of the chart",
+       "explain": "ONS gives one-quarter to one-third.",
+       "topic": "Charts that tell the truth"
+      },
+      {
+       "question": "When is a bar chart better than a pie chart?",
+       "kind": "choice",
+       "options": [
+        "When the differences are small",
+        "When there are three categories with big differences",
+        "Never",
+        "When data adds to 100%"
+       ],
+       "answer": "When the differences are small",
+       "explain": "ONS says if differences are small, a bar chart is more effective.",
+       "topic": "Charts that tell the truth"
+      },
+      {
+       "question": "Which WCAG success criterion covers alternative text?",
+       "kind": "choice",
+       "options": [
+        "1.1.1",
+        "1.4.1",
+        "2.4.7",
+        "3.3.2"
+       ],
+       "answer": "1.1.1",
+       "explain": "The Analysis Function cites criterion 1.1.1.",
+       "topic": "Charts that tell the truth"
+      },
+      {
+       "question": "Relying on legends means matching labels using colour alone. Which criterion does this fail?",
+       "kind": "choice",
+       "options": [
+        "1.4.1 Use of Colour",
+        "1.1.1 Non-text Content",
+        "2.1.1 Keyboard",
+        "4.1.2 Name, Role, Value"
+       ],
+       "answer": "1.4.1 Use of Colour",
+       "explain": "The checklist says this fails 1.4.1 Use of Colour.",
+       "topic": "Charts that tell the truth"
+      },
+      {
+       "question": "Where should chart sources link, according to the Analysis Function?",
+       "kind": "choice",
+       "options": [
+        "Directly to the specific data source if you can",
+        "To a homepage",
+        "Nowhere",
+        "To a search engine"
+       ],
+       "answer": "Directly to the specific data source if you can",
+       "explain": "The guidance says give the specific source and link directly.",
+       "topic": "Charts that tell the truth"
+      },
+      {
+       "question": "What does SPC theory call unusual variation?",
+       "kind": "choice",
+       "options": [
+        "Special cause",
+        "Common cause",
+        "Random cause",
+        "Target cause"
+       ],
+       "answer": "Special cause",
+       "explain": "The guide says unusual variation is special cause.",
+       "topic": "Variation and SPC charts"
+      },
+      {
+       "question": "What do the upper and lower lines on an SPC chart show?",
+       "kind": "choice",
+       "options": [
+        "The process limits, also known as control limits",
+        "Targets",
+        "Budgets",
+        "Forecasts"
+       ],
+       "answer": "The process limits, also known as control limits",
+       "explain": "The guide describes them as process limits.",
+       "topic": "Variation and SPC charts"
+      },
+      {
+       "question": "How many points do most people use for the run above or below the mean?",
+       "kind": "choice",
+       "options": [
+        "Between seven and nine",
+        "Two",
+        "Twenty",
+        "One"
+       ],
+       "answer": "Between seven and nine",
+       "explain": "The guide says between seven and nine.",
+       "topic": "Variation and SPC charts"
+      },
+      {
+       "question": "What does a point outside a process limit mean?",
+       "kind": "choice",
+       "options": [
+        "Something unexpected has happened",
+        "The data is wrong",
+        "The target was met",
+        "Nothing"
+       ],
+       "answer": "Something unexpected has happened",
+       "explain": "The guide says something unexpected has happened.",
+       "topic": "Variation and SPC charts"
+      },
+      {
+       "question": "What does the guide say we too often do with normal variation?",
+       "kind": "choice",
+       "options": [
+        "Overreact to it",
+        "Ignore it",
+        "Delete it",
+        "Forecast it"
+       ],
+       "answer": "Overreact to it",
+       "explain": "The guide says all too often we overreact to variation which is normal.",
+       "topic": "Variation and SPC charts"
+      },
+      {
+       "question": "What line does a run chart have?",
+       "kind": "choice",
+       "options": [
+        "A median line",
+        "Two process limits",
+        "A target only",
+        "No line"
+       ],
+       "answer": "A median line",
+       "explain": "The guide describes a run chart with a median line.",
+       "topic": "Variation and SPC charts"
+      },
+      {
+       "question": "Where is SPC used besides the NHS, according to the guide?",
+       "kind": "choice",
+       "options": [
+        "In industry for quality control",
+        "Only in hospitals",
+        "Only in schools",
+        "Nowhere else"
+       ],
+       "answer": "In industry for quality control",
+       "explain": "The guide mentions industry quality control.",
+       "topic": "Variation and SPC charts"
+      },
+      {
+       "question": "How long can apprenticeships in England take, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "From 8 months to 6 years",
+        "Exactly 1 year",
+        "Up to 3 months",
+        "10 years"
+       ],
+       "answer": "From 8 months to 6 years",
+       "explain": "GOV.UK gives 8 months to 6 years.",
+       "topic": "Routes: exams, credentials and apprenticeships"
+      },
+      {
+       "question": "In England, what is a Level 3 apprenticeship equivalent to?",
+       "kind": "choice",
+       "options": [
+        "A level",
+        "GCSE",
+        "Degree",
+        "Master's"
+       ],
+       "answer": "A level",
+       "explain": "GOV.UK lists Advanced, Level 3, as A level.",
+       "topic": "Routes: exams, credentials and apprenticeships"
+      },
+      {
+       "question": "What is the status of the Data analyst apprenticeship in England (ST0118 v1.1)?",
+       "kind": "choice",
+       "options": [
+        "Approved for delivery (available for starts)",
+        "Retired",
+        "Withdrawn",
+        "Draft"
+       ],
+       "answer": "Approved for delivery (available for starts)",
+       "explain": "Skills England lists it as approved for delivery.",
+       "topic": "Routes: exams, credentials and apprenticeships"
+      },
+      {
+       "question": "What do Applied Skills assessments use?",
+       "kind": "choice",
+       "options": [
+        "A lab-based assessment with interactive tasks",
+        "An essay",
+        "An interview only",
+        "A paper exam"
+       ],
+       "answer": "A lab-based assessment with interactive tasks",
+       "explain": "The Applied Skills page describes a lab-based assessment.",
+       "topic": "Routes: exams, credentials and apprenticeships"
+      },
+      {
+       "question": "What does AphA's page give as the individual membership price?",
+       "kind": "choice",
+       "options": [
+        "From £37 a year",
+        "From £10 a year",
+        "Free for everyone",
+        "£165"
+       ],
+       "answer": "From £37 a year",
+       "explain": "The page says from only £37 a year.",
+       "topic": "Routes: exams, credentials and apprenticeships"
+      },
+      {
+       "question": "What does Health Careers say about the data profession in health and care?",
+       "kind": "choice",
+       "options": [
+        "It is growing",
+        "It is closing",
+        "It is only for doctors",
+        "It needs no digital skills"
+       ],
+       "answer": "It is growing",
+       "explain": "The page says the data profession is growing in health and care.",
+       "topic": "Routes: exams, credentials and apprenticeships"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

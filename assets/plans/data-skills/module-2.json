@@ -1,0 +1,843 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Data skills at work: Excel, Power BI and SQL",
+  "goal": "Build trackers, clean data, make Power BI reports, write basic SQL and present numbers honestly, for analyst-leaning admin and office roles.",
+  "overview": {
+   "job": "Admin, data, reporting or project support roles that keep trackers and produce reports, in the NHS or elsewhere",
+   "personSpec": [
+    "Builds Excel trackers with tables, validation, lookups, PivotTables and simple forecasts",
+    "Checks and cleans data, including with Power Query",
+    "Builds and shares a basic Power BI report with a simple data model and DAX measures",
+    "Writes basic SQL queries with filters, grouping and joins",
+    "Presents data honestly, including run and SPC charts"
+   ],
+   "entryLevel": "Everyday Excel use is enough. No coding needed.",
+   "hours": 18.5,
+   "schedule": "At 8 to 10 hours a week, about two to three weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 3.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n- Module 5: about 3 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Offer to tidy or rebuild one team tracker, ask what reporting tools your employer licenses, and keep practising on made-up data, never live personal data.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Data quality and cleaning",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module is about making data fit for purpose. You will learn the six data quality dimensions from the UK Government Data Quality Framework, clean messy exports in Excel with TRIM, CLEAN, PROPER, VALUE and Remove Duplicates, and make the cleaning repeatable with Power Query. All practice uses made-up data. Sources are GOV.UK, Microsoft Support, Microsoft Learn, Skills England and NHS Health Careers, checked on 2026-12-16.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Data quality dimensions",
+     "minutes": 45,
+     "outcomes": [
+      "By the end you can explain data quality as fitness for purpose.",
+      "By the end you can name and define the six core data quality dimensions.",
+      "By the end you can calculate simple completeness and uniqueness percentages.",
+      "By the end you can explain the difference between valid, complete and accurate data."
+     ],
+     "details": "## What 'good data' means\n\nBefore you clean anything, it helps to know what you are aiming for. The UK government's [The Government Data Quality Framework](https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework) (published 3 December 2020) says: \"At a high-level, data quality can be thought of as 'fitness for purpose' – is this data set good enough for what I want to use it for?\" It adds: \"Data quality is more than just data cleaning.\"\n\nThe framework was written for central government, but it says: \"Many of the concepts and approaches are broadly applicable, however, and the framework serves as a useful guide for anyone wanting to improve data quality.\"\n\n## Five principles\n\nThe framework sets out five data quality principles:\n\n1. Commit to data quality\n2. Know your users and their needs\n3. Assess quality throughout the data lifecycle\n4. Communicate data quality clearly and effectively\n5. Anticipate changes affecting data quality\n\nOn users it says: \"Understanding user needs is essential to ensuring that data is fit for purpose.\" It also says: \"It is unlikely that data will be equally fit for all purposes.\" A tracker good enough for a weekly huddle may not be good enough for a board report.\n\n## Six dimensions you can measure\n\nThe framework says: \"There are six core data quality dimensions, as defined by DAMA UK.\" Here they are with the framework's definitions:\n\n| Dimension | Framework definition |\n|---|---|\n| Completeness | \"Completeness describes the degree to which records are present.\" |\n| Uniqueness | \"Uniqueness describes the degree to which there is no duplication in records.\" |\n| Consistency | \"Consistency describes the degree to which values in a data set do not contradict other values representing the same entity.\" |\n| Timeliness | \"Timeliness describes the degree to which the data is an accurate reflection of the period that they represent, and that the data and its values are up to date.\" |\n| Validity | \"Validity describes the degree to which the data is in the range and format expected.\" |\n| Accuracy | \"Accuracy describes the degree to which data matches reality.\" |\n\nSome points from the framework's examples:\n\n- **Complete is not the same as correct.** \"It is important not to confuse the completeness of data with its accuracy. A complete data set may have incorrect values in fields, making it less accurate.\"\n- **Uniqueness can be measured.** In its school example, 500 real students appear as 501 records, which \"shows that the data set has a uniqueness across all records of 500/501 x 100 = 99.8%.\"\n- **Valid is not the same as accurate.** In its accuracy example, a date of birth typed in US format was \"valid in its US context\" but the value \"was consequently not accurate.\"\n- **Timeliness has a rule.** In its example, an update that took 3 days against a 2-day agreement \"breaches the agreed data quality rule.\"\n\nThe framework adds that the list \"is not a prescriptive list and may vary depending upon your data and your users' needs.\"\n\n## Measuring your own tracker (made-up example)\n\nA made-up waiting-list validation tracker has 200 rows, one per referral reference (no names). All data in this lesson is made up for practice. Never use real patient, staff or supplier data for practice.\n\n- **Completeness:** 188 rows have a Priority value. 188/200 x 100 = 94% complete for Priority.\n- **Uniqueness:** 2 references appear twice. 198 real referrals over 200 rows = 99% unique.\n- **Validity:** 5 rows have a ReferralDate in the future. These fail a range check.\n- **Timeliness:** your team agreed to update outcomes within 2 working days, and 12 rows were late.\n\nThese four numbers are a simple, honest 'quality box' to show under any chart built from the tracker. This is a course suggestion that applies principle 4, communicate data quality clearly.\n\nThe framework also lists tools beyond the dimensions, including \"Root cause analysis to ensure data quality work addresses issues at source\". If the same error keeps appearing, fix the form or the process, not just the cell.\n\n## Why it matters for jobs\n\nThe Skills England page for the Level 4 [Data analyst](https://skillsengland.education.gov.uk/apprenticeships/st0118-v1-1) apprenticeship lists knowledge of \"quality risks inherent in data and how to mitigate or resolve these\". The version 1.0 page of the Level 3 [Data technician](https://skillsengland.education.gov.uk/apprenticeships/st0795-v1-0) standard lists \"The range of common data quality issues that can arise e.g. misclassification, duplicate entries, spelling errors, obsolete data, compliance issues and interpretation/ translation of meaning.\" NHS Health Careers' [Data and analytics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics) page says data professionals \"make sure that the NHS has access to reliable data and work as a team to improve its quality and accuracy.\" Course suggestion: practise naming and measuring data quality issues in your own trackers.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office (for example, waiting-list validation):**\n\n1. Agree with your manager which dimensions matter most for each tracker, for example completeness of priority and timeliness of outcomes.\n2. Count each one monthly using the same method, and keep the results in a small log.\n3. Report errors you find in the main system (for example Epic) through your trust's normal route, rather than only fixing your own copy.\n4. Show a short quality note under any chart you share.\n\n**In a corporate office (for example, supplier master data):**\n\n1. Check uniqueness of supplier records before each payment run.\n2. Check validity of key fields, such as VAT numbers in the expected format and dates not in the future.\n3. Track how long changes take to reach the master list against any agreed time.\n4. When one error keeps coming back, look for the cause at source, such as a form or a missing drop-down.\n",
+     "keyTerms": [
+      {
+       "term": "Fitness for purpose",
+       "definition": "Whether a data set is good enough for what you want to use it for (Government Data Quality Framework)."
+      },
+      {
+       "term": "Completeness",
+       "definition": "The degree to which records are present."
+      },
+      {
+       "term": "Uniqueness",
+       "definition": "The degree to which there is no duplication in records."
+      },
+      {
+       "term": "Consistency",
+       "definition": "The degree to which values do not contradict other values for the same entity."
+      },
+      {
+       "term": "Timeliness",
+       "definition": "The degree to which data reflects its period and is up to date."
+      },
+      {
+       "term": "Validity",
+       "definition": "The degree to which data is in the range and format expected."
+      },
+      {
+       "term": "Accuracy",
+       "definition": "The degree to which data matches reality."
+      },
+      {
+       "term": "Root cause analysis",
+       "definition": "A framework tool to make sure data quality work addresses issues at source."
+      }
+     ],
+     "example": "A made-up admin team wants to know if its referral tracker is fit for a monthly report.\n\n1. **Agrees the purpose with the manager:** a monthly count by priority. Why: the framework says quality depends on the purpose.\n2. **Counts blanks in Priority:** 12 of 200. Completeness is 94%. Why: blank priorities would be missing from the report.\n3. **Finds 2 repeated references.** Uniqueness is 99%. Why: duplicates would inflate the counts.\n4. **Filters ReferralDate for dates after today:** 5 rows fail. Why: these are invalid and need checking.\n5. **Fixes what it can, logs the rest, and adds a one-line quality note to the report.** Why: users should know the limits of the numbers.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "The Government Data Quality Framework",
+       "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+       "source": "GOV.UK",
+       "section": "Data quality dimensions – how to measure your data quality",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 25,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Score a made-up tracker on four dimensions",
+       "instructions": "Make a made-up tracker of 30 rows (Reference, Specialty, Priority, ReferralDate, OutcomeDate), with a few blanks, two repeated references and one future date. Use COUNTBLANK, a duplicate values rule and a filter to score completeness, uniqueness and validity. Write one line for timeliness against a made-up 2-day rule.",
+       "doneWhen": "You have a small table with four scores, each with the count used to work it out.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the framework describe data quality at a high level?",
+       "kind": "choice",
+       "options": [
+        "Fitness for purpose",
+        "Zero errors",
+        "Large data sets",
+        "Fast systems"
+       ],
+       "answer": "Fitness for purpose",
+       "explain": "The framework says data quality can be thought of as fitness for purpose."
+      },
+      {
+       "question": "How many core data quality dimensions does the framework list?",
+       "kind": "choice",
+       "options": [
+        "Six",
+        "Four",
+        "Five",
+        "Ten"
+       ],
+       "answer": "Six",
+       "explain": "It lists six core dimensions as defined by DAMA UK."
+      },
+      {
+       "question": "Which dimension is about duplication in records?",
+       "kind": "choice",
+       "options": [
+        "Uniqueness",
+        "Completeness",
+        "Timeliness",
+        "Accuracy"
+       ],
+       "answer": "Uniqueness",
+       "explain": "Uniqueness is the degree to which there is no duplication."
+      },
+      {
+       "question": "Which dimension describes whether data matches reality?",
+       "kind": "choice",
+       "options": [
+        "Accuracy",
+        "Validity",
+        "Consistency",
+        "Completeness"
+       ],
+       "answer": "Accuracy",
+       "explain": "Accuracy is the degree to which data matches reality."
+      },
+      {
+       "question": "Can a complete data set still be inaccurate?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No",
+        "Only if it is small",
+        "Only in government"
+       ],
+       "answer": "Yes",
+       "explain": "The framework says a complete data set may have incorrect values."
+      },
+      {
+       "question": "A date in the expected format but wrong in reality fails which dimension?",
+       "kind": "choice",
+       "options": [
+        "Accuracy",
+        "Validity",
+        "Uniqueness",
+        "Completeness"
+       ],
+       "answer": "Accuracy",
+       "explain": "The framework's example shows a valid value that was not accurate."
+      },
+      {
+       "question": "In the made-up example, 188 of 200 rows have a Priority. What is the completeness?",
+       "kind": "choice",
+       "options": [
+        "94%",
+        "88%",
+        "99%",
+        "100%"
+       ],
+       "answer": "94%",
+       "explain": "188/200 x 100 = 94%."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Explain, with one made-up example each, the difference between valid data and accurate data.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Cleaning data in Excel",
+     "minutes": 55,
+     "outcomes": [
+      "By the end you can follow Microsoft's basic steps for cleaning data, starting with a backup copy.",
+      "By the end you can use TRIM, CLEAN, SUBSTITUTE and PROPER to tidy text.",
+      "By the end you can convert numbers stored as text with Convert to Number or VALUE.",
+      "By the end you can remove duplicates safely and explain which occurrence Excel keeps."
+     ],
+     "details": "## Clean a copy, not the original\n\nMicrosoft's page [Top ten ways to clean your data](https://support.microsoft.com/en-us/excel/top-ten-ways-to-clean-your-data) starts with the problem: \"Misspelled words, stubborn trailing spaces, unwanted prefixes, improper cases, and nonprinting characters make a bad first impression.\"\n\nIt gives basic steps for cleaning data:\n\n1. \"Import the data from an external data source.\"\n2. \"Create a backup copy of the original data in a separate workbook.\"\n3. Make sure the data is in rows and columns with \"similar data in each column, all columns and rows visible, and no blank rows within the range. For best results, use an Excel table.\"\n4. \"Do tasks that don't require column manipulation first, such as spell-checking or using the Find and Replace dialog box.\"\n5. Then do the column tasks.\n\nFor column tasks, the page describes a pattern: insert a new column next to the original, add a formula at the top, fill it down, copy and paste as values, then remove the original column.\n\n## The made-up messy export\n\nAll data in this lesson is made up for practice. Never use real patient, staff or supplier data for practice.\n\n| InvoiceRef | Supplier | InvoiceDate | Amount |\n|---|---|---|---|\n| INV-2201 | northfield office supplies  | 03/02/2027 | 145.20 |\n| INV-2202 | KESTREL IT SERVICES | 04/02/2027 | '1200 |\n| INV-2201 | Northfield Office Supplies | 03/02/2027 | 145.20 |\n| INV-2203 | Brightline  Cleaning Ltd | 05/02/2027 | 310.00 |\n\nProblems you can see: trailing and double spaces, mixed case, a number stored as text, and a repeated invoice.\n\n## Fix spaces and odd characters\n\nThe page explains: \"Sometimes text values contain leading, trailing, or multiple embedded space characters (Unicode character set values 32 and 160), or nonprinting characters\". It names the functions:\n\n- TRIM \"Removes the 7-bit ASCII space character (value 32) from text.\"\n- CLEAN \"Removes the first 32 nonprinting characters in the 7-bit ASCII code (values 0 through 31) from text.\"\n- SUBSTITUTE can replace the higher value characters, such as 160, \"with the 7-bit ASCII characters for which the TRIM and CLEAN functions were designed.\"\n\nA course suggestion for a supplier column copied from a web page: `=TRIM(CLEAN(SUBSTITUTE(B2,CHAR(160),CHAR(32))))`.\n\n## Fix case\n\nThe page lists three functions. PROPER \"Capitalizes the first letter in a text string and any other letters in text that follow any character other than a letter.\" UPPER \"Converts text to uppercase letters.\" LOWER converts uppercase to lowercase. PROPER suits supplier names. Watch for names like 'Ltd' or 'NHS' that may need a manual fix after PROPER, which is a course suggestion.\n\n## Fix numbers stored as text\n\nThe page [Convert numbers stored as text to numbers in Excel](https://support.microsoft.com/en-us/excel/convert-numbers-stored-as-text-to-numbers-in-excel) says: \"Numbers that are stored as text can cause unexpected results, like an uncalculated formula showing instead of a result.\" Often Excel shows an alert. The steps are: \"Select the cells you want to convert, and then select the error indicator in the top left corner (or use the keyboard shortcut Alt+Shift+F10).\" Then \"Select Convert to Number from the menu.\" You can also \"use the VALUE function to return just the numeric value of the text.\"\n\nThis matters for PivotTables. Module 1 showed that text in a value field is counted, not summed.\n\n## Remove duplicates safely\n\nThe page [Filter for unique values or remove duplicate values](https://support.microsoft.com/en-us/excel/get-started/filter-for-unique-values-or-remove-duplicate-values) gives the menu path: \"To remove duplicate values, select Data > Data Tools > Remove Duplicates.\" It explains the key difference: \"When you filter for unique values, the duplicate values are only hidden temporarily.\" Removing them deletes them permanently. It also says: \"When duplicates are removed, the first occurrence of the value in the list is kept, but other identical values are deleted.\"\n\nIts advice: \"Because you are permanently deleting data, it's a good idea to copy the original range of cells or table to another worksheet or workbook before removing duplicate values.\" And: \"Before removing duplicate values, it's a good idea to first try to filter on—or conditionally format on—unique values to confirm that you achieve the results you expect.\"\n\nAlso note how Excel compares: \"A comparison of duplicate values depends on what appears in the cell—not the underlying value stored in the cell.\" So clean spaces and case first, or 'Northfield Office Supplies' and 'northfield office supplies ' will not match. Doing TRIM and PROPER before Remove Duplicates is a course suggestion based on that sentence.\n\n## Dates\n\nThe cleaning page notes that \"dates and times often need to be converted and reformatted\" because formats can be confused with other strings. The Module 2 Lesson 1 accuracy example shows why: a US-style date can look valid but be wrong.\n\n## Why it matters for jobs\n\nThe version 1.0 page of the Level 3 [Data technician](https://skillsengland.education.gov.uk/apprenticeships/st0795-v1-0) standard lists the skill to \"Clean data i.e. remove duplicates, typos, duplicate entries, out of date data, parse data (e.g. format telephone numbers according to a national standard) and test and assess confidence in the data and its integrity\". NHS Health Careers' [Data and analytics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics) page says data analysts \"Get the data ready so it can be analysed.\" Course suggestion: clean a copy of the data before you report on it.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Save the raw extract untouched, and clean a copy in a separate workbook.\n2. Clean in the same order each time: spaces, case, numbers, dates, then duplicates.\n3. Check counts before and after each step and note them, so you can explain any change.\n4. If an error comes from the source system, report it so it can be fixed there.\n\n**In a corporate office:**\n\n1. Clean supplier names before matching spend to a supplier master list.\n2. Convert Amount to numbers before any totals or PivotTables.\n3. Remove duplicate invoice rows only after you have checked them with a highlight rule.\n4. Keep a short cleaning log with the date and what changed.\n",
+     "keyTerms": [
+      {
+       "term": "TRIM",
+       "definition": "Removes the 7-bit ASCII space character (value 32) from text."
+      },
+      {
+       "term": "CLEAN",
+       "definition": "Removes the first 32 nonprinting characters (values 0 to 31) from text."
+      },
+      {
+       "term": "SUBSTITUTE",
+       "definition": "Replaces characters, such as value 160 spaces, so TRIM and CLEAN can work."
+      },
+      {
+       "term": "PROPER",
+       "definition": "Capitalises the first letter of each word and lowercases the rest."
+      },
+      {
+       "term": "VALUE",
+       "definition": "Returns the numeric value of text that looks like a number."
+      },
+      {
+       "term": "Remove Duplicates",
+       "definition": "Permanently deletes duplicate values, keeping the first occurrence."
+      },
+      {
+       "term": "Filter for unique values",
+       "definition": "Hides duplicate values temporarily without deleting them."
+      }
+     ],
+     "example": "A made-up finance assistant cleans a supplier spend export.\n\n1. **Saves the export as Raw and works in a copy.** Why: Microsoft's first steps include a backup of the original.\n2. **Adds a column with TRIM, CLEAN and SUBSTITUTE on Supplier, then PROPER.** Why: duplicates are compared on what appears in the cell, so spacing and case must match first.\n3. **Pastes the new column as values and removes the old one.** Why: this is the column pattern the cleaning page describes.\n4. **Converts Amount with Convert to Number.** Why: text numbers would be counted, not summed.\n5. **Highlights duplicates on InvoiceRef, checks them, then uses Remove Duplicates.** Why: removal is permanent and keeps only the first occurrence.\n6. **Writes before and after row counts in a log.** Why: anyone can see what was removed and why.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Top ten ways to clean your data",
+       "url": "https://support.microsoft.com/en-us/excel/top-ten-ways-to-clean-your-data",
+       "source": "Microsoft Support",
+       "section": "The basics of cleaning your data",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Filter for unique values or remove duplicate values",
+       "url": "https://support.microsoft.com/en-us/excel/get-started/filter-for-unique-values-or-remove-duplicate-values",
+       "source": "Microsoft Support",
+       "section": "Remove duplicate values",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Convert numbers stored as text to numbers in Excel",
+       "url": "https://support.microsoft.com/en-us/excel/convert-numbers-stored-as-text-to-numbers-in-excel",
+       "source": "Microsoft Support",
+       "section": "Use the VALUE function to convert text to numbers in Excel",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Clean a made-up supplier export",
+       "instructions": "Type the four made-up rows from the lesson plus six more with similar problems. Save a Raw copy. In a working copy, fix spaces and case, convert Amount to numbers, then highlight and remove duplicate invoices. Record row counts before and after.",
+       "doneWhen": "Supplier names are consistent, Amount sums correctly, duplicates are gone, and a log shows the counts.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the second of Microsoft's basic cleaning steps?",
+       "kind": "choice",
+       "options": [
+        "Create a backup copy of the original data in a separate workbook",
+        "Remove duplicates",
+        "Spell-check the data",
+        "Build a PivotTable"
+       ],
+       "answer": "Create a backup copy of the original data in a separate workbook",
+       "explain": "The page lists import first, then a backup copy."
+      },
+      {
+       "question": "Which function removes the 7-bit ASCII space character (value 32)?",
+       "kind": "choice",
+       "options": [
+        "TRIM",
+        "CLEAN",
+        "PROPER",
+        "VALUE"
+       ],
+       "answer": "TRIM",
+       "explain": "TRIM removes value 32 spaces."
+      },
+      {
+       "question": "Which function removes nonprinting characters 0 to 31?",
+       "kind": "choice",
+       "options": [
+        "CLEAN",
+        "TRIM",
+        "UPPER",
+        "SUBSTITUTE"
+       ],
+       "answer": "CLEAN",
+       "explain": "CLEAN removes the first 32 nonprinting characters."
+      },
+      {
+       "question": "When Excel removes duplicates, which occurrence is kept?",
+       "kind": "choice",
+       "options": [
+        "The first occurrence",
+        "The last occurrence",
+        "None",
+        "A random one"
+       ],
+       "answer": "The first occurrence",
+       "explain": "The page says the first occurrence is kept."
+      },
+      {
+       "question": "What is the difference between filtering for unique values and removing duplicates?",
+       "kind": "choice",
+       "options": [
+        "Filtering hides duplicates temporarily; removing deletes them permanently",
+        "There is no difference",
+        "Filtering deletes, removing hides",
+        "Removing only works on text"
+       ],
+       "answer": "Filtering hides duplicates temporarily; removing deletes them permanently",
+       "explain": "The page explains this critical difference."
+      },
+      {
+       "question": "What can numbers stored as text cause?",
+       "kind": "choice",
+       "options": [
+        "Unexpected results, like an uncalculated formula",
+        "Faster calculations",
+        "Better charts",
+        "Smaller files"
+       ],
+       "answer": "Unexpected results, like an uncalculated formula",
+       "explain": "The page says they can cause unexpected results."
+      },
+      {
+       "question": "Why clean spaces and case before removing duplicates?",
+       "kind": "choice",
+       "options": [
+        "Excel compares what appears in the cell",
+        "Excel ignores spaces anyway",
+        "Remove Duplicates only works on numbers",
+        "It is required by law"
+       ],
+       "answer": "Excel compares what appears in the cell",
+       "explain": "The page says comparison depends on what appears in the cell."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Talk through, in order, how you would clean a supplier column copied from a web page, and why each step comes where it does.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Power Query basics",
+     "minutes": 55,
+     "outcomes": [
+      "By the end you can explain what Power Query is and where it appears in Excel and Power BI Desktop.",
+      "By the end you can name the four phases: connect, transform, combine and load.",
+      "By the end you can explain Applied Steps and why refresh reruns them.",
+      "By the end you can choose between append and merge for a made-up task."
+     ],
+     "details": "## Why Power Query\n\nCleaning by hand works once. If the same export arrives every week, you repeat the same steps every week. Power Query records those steps so you can rerun them.\n\nMicrosoft's page [What Is Power Query?](https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query) says: \"Power Query is a data transformation and data preparation engine.\" It adds that Power Query \"helps you connect to data, reshape it, and save the transformation steps as a repeatable query that you can refresh.\" The page also says: \"You can use Power Query without writing code.\" When you create a step in the editor, \"Power Query automatically creates the M code required for the transformation.\"\n\nPower Query is not only in Excel. The page lists \"Power Query Desktop: Available in desktop products such as Excel and Power BI Desktop.\" What you learn here carries straight into Module 3.\n\n## Where it is in Excel\n\nThe page [About Power Query in Excel](https://support.microsoft.com/en-us/excel/about-power-query-in-excel) says: \"With Power Query (known as Get & Transform in Excel), you can import or connect to external data, and then shape that data, for example remove a column, change a data type, or merge tables\". It notes that Power Query in Excel for Windows needs the .NET framework \"version 4.7.2 or later\" and the Microsoft Edge WebView2 run-time. On a managed work PC, IT looks after these.\n\nIt also says: \"There is no support for Power Query on Excel 2016 and Excel 2019 for Mac.\"\n\n## The four phases\n\nThe page sets out four phases:\n\n1. **Connect.** \"Make connections to data in the cloud, on a service, or locally\".\n2. **Transform.** \"Shape data to meet your needs, while the original source remains unchanged\".\n3. **Combine.** \"Integrate data from multiple sources to get a unique view into the data\".\n4. **Load.** \"Complete your query and load it into a worksheet or Data Model and periodically refresh it.\"\n\n### Transform and Applied Steps\n\nThe page says: \"The Power Query Editor keeps track of everything you do with the data by recording and labelling each transformation, or step, that you apply to the data.\" You can see and change each one \"in the APPLIED STEPS section of the Query Settings pane\". It adds: \"When you refresh a query, each step runs automatically. Queries replace the need to manually connect and shape data in Excel.\"\n\nTypical steps, in Microsoft's words, include to \"remove a column, change a data type, or filter rows.\"\n\n### Combine: append and merge\n\n- **Append:** \"An append operation creates a new query that contains all rows from a first query followed by all rows from a second query.\" Use it to stack weekly files with the same columns.\n- **Merge:** \"A merge operation creates a new query from two existing queries.\" Use it like a lookup, for example to bring supplier category into spend.\n\n### Load\n\nThe page says: \"From the Power Query Editor, you can use the Close and Load commands in the Close group on the Home tab.\"\n\n## Made-up example: weekly slot-use files\n\nEach week a made-up booking system exports a file with the same columns. All data in this lesson is made up for practice. Never use real patient, staff or supplier data for practice.\n\n| WeekStart | Clinic | SlotsAvailable | SlotsUsed |\n|---|---|---|---|\n| 01/03/2027 | Derm-A | 40 | 36 |\n| 01/03/2027 | Card-B | 30 |  27 |\n\nPlan (course suggestion): connect to the first file; set data types (date, text, whole number); trim the Clinic column; remove blank rows; append the next week's file; add a column UtilisationPct = SlotsUsed / SlotsAvailable; close and load to a table. Next week, add the new file and refresh. The steps run again by themselves.\n\n## Why it matters for jobs\n\nThe Microsoft PL-300 page [Microsoft Certified: Power BI Data Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/) says a Power BI data analyst \"should be proficient at using Power Query and Data Analysis Expressions (DAX).\" The Skills England page for the Level 4 [Data analyst](https://skillsengland.education.gov.uk/apprenticeships/st0118-v1-1) standard lists knowledge of \"approaches to combining data from different sources\". Course suggestion: if you run the same report each week, try making the cleaning steps repeatable with a query.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Use Power Query on extracts you are allowed to hold, and store the source files in your team's approved location.\n2. Rename each Applied Step with a clear name (for example 'Trim clinic names'), so a colleague can follow it.\n3. Check row counts after each weekly refresh against the source file.\n4. Keep the query workbook and its source folder together, so the links do not break when you are on leave.\n\n**In a corporate office:**\n\n1. Append monthly supplier spend exports into one table with a query.\n2. Merge the spend query with the supplier master list to add category and budget owner.\n3. Set data types early, so totals and dates behave.\n4. Document the source path and refresh steps in a Read Me sheet.\n",
+     "keyTerms": [
+      {
+       "term": "Power Query",
+       "definition": "A data transformation and data preparation engine, called Get & Transform in Excel."
+      },
+      {
+       "term": "Power Query Editor",
+       "definition": "The window where you apply and view transformations."
+      },
+      {
+       "term": "Applied Steps",
+       "definition": "The recorded list of transformations in a query, shown in Query Settings."
+      },
+      {
+       "term": "M code",
+       "definition": "The code Power Query creates automatically for each transformation."
+      },
+      {
+       "term": "Append",
+       "definition": "Creates a query with all rows from one query followed by all rows from another."
+      },
+      {
+       "term": "Merge",
+       "definition": "Creates a query from two queries, linking rows on a common column."
+      },
+      {
+       "term": "Refresh",
+       "definition": "Reruns every step of a query to bring in new data."
+      }
+     ],
+     "example": "A made-up booking team stacks weekly slot-use files.\n\n1. **Puts the weekly files in one approved folder.** Why: the query needs a stable source.\n2. **Connects to the first file with Get Data.** Why: this is the connect phase.\n3. **Sets data types and trims Clinic.** Why: correct types make sums and dates work, and trimming avoids two versions of one clinic.\n4. **Appends the second week's file.** Why: both have the same columns, so rows stack.\n5. **Adds a UtilisationPct column.** Why: the team wants slot use as a percentage.\n6. **Close and Load to a table, then builds a PivotTable on it.** Why: the summary updates on each refresh.\n7. **Next week, adds the new file and refreshes.** Why: the steps rerun with no manual cleaning.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "About Power Query in Excel",
+       "url": "https://support.microsoft.com/en-us/excel/about-power-query-in-excel",
+       "source": "Microsoft Support",
+       "section": "The four phases of Power Query",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What Is Power Query?",
+       "url": "https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query",
+       "source": "Microsoft Learn",
+       "section": "How Power Query helps with data acquisition",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Build a repeatable query on made-up weekly files",
+       "instructions": "Create two made-up CSV files with WeekStart, Clinic, SlotsAvailable and SlotsUsed (five rows each, with one untidy clinic name). In Excel, connect to the first, set types, trim Clinic, append the second, add UtilisationPct and load to a table. Add a third made-up file and refresh.",
+       "doneWhen": "The loaded table has all rows from the files, clean clinic names and a percentage column, and it updates on refresh.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does Microsoft describe Power Query?",
+       "kind": "choice",
+       "options": [
+        "A data transformation and data preparation engine",
+        "A charting tool",
+        "A database server",
+        "A spreadsheet add-in for macros"
+       ],
+       "answer": "A data transformation and data preparation engine",
+       "explain": "The Power Query page uses these words."
+      },
+      {
+       "question": "What is Power Query called in Excel?",
+       "kind": "choice",
+       "options": [
+        "Get & Transform",
+        "Power Pivot",
+        "Data Analysis",
+        "Flash Fill"
+       ],
+       "answer": "Get & Transform",
+       "explain": "The Excel page says Power Query is known as Get & Transform in Excel."
+      },
+      {
+       "question": "What happens to the original source during the transform phase?",
+       "kind": "choice",
+       "options": [
+        "It remains unchanged",
+        "It is overwritten",
+        "It is deleted",
+        "It is emailed"
+       ],
+       "answer": "It remains unchanged",
+       "explain": "The page says the original source remains unchanged."
+      },
+      {
+       "question": "Where can you view and modify each transformation?",
+       "kind": "choice",
+       "options": [
+        "APPLIED STEPS in the Query Settings pane",
+        "The Name Manager",
+        "The Review tab",
+        "The status bar"
+       ],
+       "answer": "APPLIED STEPS in the Query Settings pane",
+       "explain": "The page names the APPLIED STEPS section."
+      },
+      {
+       "question": "Which operation stacks rows from two queries?",
+       "kind": "choice",
+       "options": [
+        "Append",
+        "Merge",
+        "Pivot",
+        "Filter"
+       ],
+       "answer": "Append",
+       "explain": "Append adds all rows from a second query after the first."
+      },
+      {
+       "question": "Do you need to write code to use Power Query?",
+       "kind": "choice",
+       "options": [
+        "No, the editor creates the M code for you",
+        "Yes, always",
+        "Only in Excel",
+        "Only for refresh"
+       ],
+       "answer": "No, the editor creates the M code for you",
+       "explain": "The page says you can use Power Query without writing code."
+      },
+      {
+       "question": "Is Power Query supported on Excel 2016 for Mac?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only with an add-in",
+        "Only on the web"
+       ],
+       "answer": "No",
+       "explain": "The page says there is no support on Excel 2016 and 2019 for Mac."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Explain to a manager, in plain words, why a Power Query query saves time on a weekly report compared with cleaning by hand.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers data quality dimensions, cleaning data in Excel and Power Query basics. You need 70% to pass. The capstone task asks you to score, clean and automate a made-up data set.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: score, clean and automate a made-up supplier export",
+       "instructions": "Using made-up data only: 1) Score a 30-row supplier spend export on completeness, uniqueness and validity (Lesson 1). 2) Clean it by hand in a copy: spaces, case, numbers, duplicates (Lesson 2). 3) Rebuild the same cleaning as a Power Query query with named Applied Steps, then add a second made-up month and refresh (Lesson 3). Write a five-line quality note for the result.",
+       "doneWhen": "Both cleaned versions give the same totals, the query refreshes with the new month, and the quality note gives before and after scores.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the framework say data quality is more than?",
+       "kind": "choice",
+       "options": [
+        "Just data cleaning",
+        "Just storage",
+        "Just security",
+        "Just speed"
+       ],
+       "answer": "Just data cleaning",
+       "explain": "It says data quality is more than just data cleaning.",
+       "topic": "Data quality dimensions"
+      },
+      {
+       "question": "Which dimension describes whether records are present?",
+       "kind": "choice",
+       "options": [
+        "Completeness",
+        "Accuracy",
+        "Uniqueness",
+        "Validity"
+       ],
+       "answer": "Completeness",
+       "explain": "Completeness is the degree to which records are present.",
+       "topic": "Data quality dimensions"
+      },
+      {
+       "question": "Which dimension asks whether data is in the range and format expected?",
+       "kind": "choice",
+       "options": [
+        "Validity",
+        "Timeliness",
+        "Consistency",
+        "Accuracy"
+       ],
+       "answer": "Validity",
+       "explain": "That is the framework's definition of validity.",
+       "topic": "Data quality dimensions"
+      },
+      {
+       "question": "A record updated in 3 days against a 2-day rule fails which dimension?",
+       "kind": "choice",
+       "options": [
+        "Timeliness",
+        "Uniqueness",
+        "Validity",
+        "Completeness"
+       ],
+       "answer": "Timeliness",
+       "explain": "The framework's timeliness example shows this.",
+       "topic": "Data quality dimensions"
+      },
+      {
+       "question": "A mother's date of birth after her child's breaks which dimension?",
+       "kind": "choice",
+       "options": [
+        "Consistency",
+        "Uniqueness",
+        "Completeness",
+        "Timeliness"
+       ],
+       "answer": "Consistency",
+       "explain": "The framework gives this as a consistency example.",
+       "topic": "Data quality dimensions"
+      },
+      {
+       "question": "Who defined the six core dimensions the framework uses?",
+       "kind": "choice",
+       "options": [
+        "DAMA UK",
+        "The ICO",
+        "NHS England",
+        "Microsoft"
+       ],
+       "answer": "DAMA UK",
+       "explain": "The framework says as defined by DAMA UK.",
+       "topic": "Data quality dimensions"
+      },
+      {
+       "question": "What is the first data quality principle?",
+       "kind": "choice",
+       "options": [
+        "Commit to data quality",
+        "Know your users",
+        "Anticipate changes",
+        "Communicate quality"
+       ],
+       "answer": "Commit to data quality",
+       "explain": "Principle 1 is commit to data quality.",
+       "topic": "Data quality dimensions"
+      },
+      {
+       "question": "Which function makes the first letter of each word a capital?",
+       "kind": "choice",
+       "options": [
+        "PROPER",
+        "UPPER",
+        "LOWER",
+        "TRIM"
+       ],
+       "answer": "PROPER",
+       "explain": "PROPER capitalises first letters.",
+       "topic": "Cleaning data in Excel"
+      },
+      {
+       "question": "What is the Remove Duplicates menu path?",
+       "kind": "choice",
+       "options": [
+        "Data > Data Tools > Remove Duplicates",
+        "Home > Styles > Remove Duplicates",
+        "Insert > Table",
+        "Review > Protect"
+       ],
+       "answer": "Data > Data Tools > Remove Duplicates",
+       "explain": "The page gives Data > Data Tools > Remove Duplicates.",
+       "topic": "Cleaning data in Excel"
+      },
+      {
+       "question": "What should you do before removing duplicates?",
+       "kind": "choice",
+       "options": [
+        "Copy the original to another sheet or workbook",
+        "Delete the header row",
+        "Protect the sheet",
+        "Turn off calculation"
+       ],
+       "answer": "Copy the original to another sheet or workbook",
+       "explain": "Microsoft advises copying the original first.",
+       "topic": "Cleaning data in Excel"
+      },
+      {
+       "question": "Which keyboard shortcut opens the error indicator for numbers stored as text?",
+       "kind": "choice",
+       "options": [
+        "Alt+Shift+F10",
+        "Ctrl+H",
+        "Ctrl+T",
+        "F9"
+       ],
+       "answer": "Alt+Shift+F10",
+       "explain": "The page gives Alt+Shift+F10.",
+       "topic": "Cleaning data in Excel"
+      },
+      {
+       "question": "Which function returns the numeric value of text?",
+       "kind": "choice",
+       "options": [
+        "VALUE",
+        "TEXT",
+        "FIXED",
+        "CLEAN"
+       ],
+       "answer": "VALUE",
+       "explain": "The page says VALUE returns the numeric value of the text.",
+       "topic": "Cleaning data in Excel"
+      },
+      {
+       "question": "Why might TRIM not remove a space copied from a web page?",
+       "kind": "choice",
+       "options": [
+        "It may be character 160, which needs SUBSTITUTE",
+        "TRIM only works on numbers",
+        "TRIM removes all text",
+        "Web text cannot be edited"
+       ],
+       "answer": "It may be character 160, which needs SUBSTITUTE",
+       "explain": "The page says SUBSTITUTE replaces value 160 for TRIM to work.",
+       "topic": "Cleaning data in Excel"
+      },
+      {
+       "question": "Which tasks does Microsoft suggest doing first when cleaning?",
+       "kind": "choice",
+       "options": [
+        "Tasks that don't need column manipulation, such as spell-checking",
+        "Removing columns",
+        "Building charts",
+        "Deleting duplicates"
+       ],
+       "answer": "Tasks that don't need column manipulation, such as spell-checking",
+       "explain": "The basic steps put these first.",
+       "topic": "Cleaning data in Excel"
+      },
+      {
+       "question": "What does refreshing a Power Query query do?",
+       "kind": "choice",
+       "options": [
+        "Runs each step automatically",
+        "Deletes the query",
+        "Turns off Applied Steps",
+        "Exports to PDF"
+       ],
+       "answer": "Runs each step automatically",
+       "explain": "The page says each step runs automatically on refresh.",
+       "topic": "Power Query basics"
+      },
+      {
+       "question": "Which operation is most like a lookup between two queries?",
+       "kind": "choice",
+       "options": [
+        "Merge",
+        "Append",
+        "Load",
+        "Filter"
+       ],
+       "answer": "Merge",
+       "explain": "Merge links rows on a common column.",
+       "topic": "Power Query basics"
+      },
+      {
+       "question": "Which desktop products include Power Query Desktop?",
+       "kind": "choice",
+       "options": [
+        "Excel and Power BI Desktop",
+        "Word and PowerPoint",
+        "Outlook and Teams",
+        "Paint and Notepad"
+       ],
+       "answer": "Excel and Power BI Desktop",
+       "explain": "The Power Query page lists Excel and Power BI Desktop.",
+       "topic": "Power Query basics"
+      },
+      {
+       "question": "Which .NET version does Power Query in Excel for Windows need?",
+       "kind": "choice",
+       "options": [
+        "4.7.2 or later",
+        "2.0",
+        "3.5",
+        "1.1"
+       ],
+       "answer": "4.7.2 or later",
+       "explain": "The Excel page says 4.7.2 or later.",
+       "topic": "Power Query basics"
+      },
+      {
+       "question": "Where can you load a query?",
+       "kind": "choice",
+       "options": [
+        "A worksheet or Data Model",
+        "Only an email",
+        "Only a PDF",
+        "Only a chart"
+       ],
+       "answer": "A worksheet or Data Model",
+       "explain": "The load phase loads into a worksheet or Data Model.",
+       "topic": "Power Query basics"
+      },
+      {
+       "question": "What does Power Query create automatically for each step?",
+       "kind": "choice",
+       "options": [
+        "M code",
+        "A macro",
+        "A PivotTable",
+        "A chart"
+       ],
+       "answer": "M code",
+       "explain": "The page says it creates the M code required.",
+       "topic": "Power Query basics"
+      },
+      {
+       "question": "Which phase brings data from multiple sources together?",
+       "kind": "choice",
+       "options": [
+        "Combine",
+        "Connect",
+        "Load",
+        "Transform"
+       ],
+       "answer": "Combine",
+       "explain": "Combine integrates data from multiple sources.",
+       "topic": "Power Query basics"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

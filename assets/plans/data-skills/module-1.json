@@ -1,0 +1,1046 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Data skills at work: Excel, Power BI and SQL",
+  "goal": "Build trackers, clean data, make Power BI reports, write basic SQL and present numbers honestly, for analyst-leaning admin and office roles.",
+  "overview": {
+   "job": "Admin, data, reporting or project support roles that keep trackers and produce reports, in the NHS or elsewhere",
+   "personSpec": [
+    "Builds Excel trackers with tables, validation, lookups, PivotTables and simple forecasts",
+    "Checks and cleans data, including with Power Query",
+    "Builds and shares a basic Power BI report with a simple data model and DAX measures",
+    "Writes basic SQL queries with filters, grouping and joins",
+    "Presents data honestly, including run and SPC charts"
+   ],
+   "entryLevel": "Everyday Excel use is enough. No coding needed.",
+   "hours": 18.5,
+   "schedule": "At 8 to 10 hours a week, about two to three weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 3.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n- Module 5: about 3 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Offer to tidy or rebuild one team tracker, ask what reporting tools your employer licenses, and keep practising on made-up data, never live personal data.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. Excel for trackers",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module turns everyday spreadsheet trackers into reliable tools. You will build Excel tables with validation, link lists with XLOOKUP, highlight problems with conditional formatting, summarise with PivotTables and make simple forecasts with FORECAST.LINEAR, moving averages and the Forecast Sheet. All practice uses made-up clinic-level and supplier data. Sources are Microsoft Support pages, NHS Health Careers and Skills England, checked on 2026-12-16.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "Tables and data validation",
+     "minutes": 55,
+     "outcomes": [
+      "By the end you can turn a range into a named Excel table and add a calculated column.",
+      "By the end you can explain what the header row, total row and structured references do.",
+      "By the end you can add List, Date and Whole Number validation rules with an input message.",
+      "By the end you can explain why validation cannot be changed on a protected sheet."
+     ],
+     "details": "## Why start with a table\n\nMost trackers start life as a loose block of cells. Microsoft's page [Overview of Excel tables](https://support.microsoft.com/en-us/excel/overview-of-excel-tables) says: \"To make managing and analyzing a group of related data easier, you can turn a range of cells into an Excel table (previously known as an Excel list).\"\n\nAn Excel table gives you several things for free. The same page lists them:\n\n- **Header row.** \"Every table column has filtering enabled in the header row so that you can filter or sort your table data quickly.\"\n- **Banded rows.** Alternate shading makes rows easier to tell apart.\n- **Calculated columns.** \"By entering a formula in one cell in a table column, you can create a calculated column in which that formula is instantly applied to all other cells in that table column.\"\n- **Total row.** Excel offers SUM, AVERAGE and other functions. The page says the table will \"automatically convert them to a SUBTOTAL function, which will ignore rows that have been hidden with a filter by default.\"\n\nThe page also warns: \"Excel tables should not be confused with the data tables that are part of a suite of what-if analysis commands.\"\n\n### How to make one\n\nThe steps in [Create and format tables](https://support.microsoft.com/en-us/excel/get-started/create-and-format-tables) are short:\n\n1. Select a cell within your data.\n2. Select Home > Format as Table.\n3. Choose a style for your table.\n4. In the Create Table dialog box, set your cell range.\n5. Mark if your table has headers.\n6. Select OK.\n\nTables also let you write formulas with names instead of cell addresses. Microsoft calls these structured references: \"Instead of using cell references, such as A1 and R1C1, you can use structured references that reference table names in a formula.\"\n\n## A made-up cancellation tracker\n\nHere is a practice table. It holds clinic-level counts only, with no patient details. All data in this lesson is made up for practice. Never use real patient, staff or supplier data for practice.\n\n| ClinicRef | Specialty | ClinicDate | SlotsBooked | HospCancelled | PatientCancelled | Reason |\n|---|---|---|---|---|---|---|\n| C-101 | Dermatology | 03/03/2027 | 12 | 2 | 1 | Clinician leave |\n| C-102 | Cardiology | 03/03/2027 | 10 | 0 | 2 | None |\n| C-103 | Dermatology | 10/03/2027 | 12 | 4 | 0 | Room unavailable |\n\nTurn it into a table and name it tblCancel (Table Design > Table Name). A calculated column such as `=[@HospCancelled]+[@PatientCancelled]` then fills every row at once.\n\n## Data validation: stop bad data at the door\n\nA tracker is only as good as what people type in. Microsoft's page [Apply data validation to cells](https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells) says: \"Use data validation to restrict the type of data or the values that users enter into a cell, like a dropdown list.\"\n\nThe Windows steps start with: \"Select the cell(s) you want to create a rule for.\" Then \"Select Data >Data Validation.\" On the Settings tab, under Allow, you pick a type. The list includes:\n\n- Whole Number - to restrict the cell to accept only whole numbers.\n- List - to pick data from the drop-down list.\n- Date - to restrict the cell to accept only date.\n- Text Length - to restrict the length of the text.\n- Custom – for custom formula.\n\nTwo more tabs help users. The Input Message tab lets you \"customize a message users will see when entering data.\" Then \"Select the Error Alert tab to customize the error message and to choose a Style.\"\n\nThe page also explains a common snag: \"You cannot change data validation settings if your workbook is shared or your sheet is protected.\"\n\nThe tables page links the two ideas. Under \"Ensuring data integrity\" it says: \"For example, you may choose to allow only numbers or dates in a column of a table.\"\n\nFor the tracker, sensible rules (course suggestion) are:\n\n- **Specialty:** a List rule that points to a short list on a hidden Lists sheet.\n- **ClinicDate:** a Date rule between two sensible dates.\n- **SlotsBooked, HospCancelled, PatientCancelled:** Whole Number, minimum 0.\n- **Reason:** a List rule with fixed reasons, so counts by reason work later.\n\n## Sharing a table on SharePoint\n\nThe tables page adds a SharePoint option: \"If you have authoring access to a SharePoint site, you can use it to export an Excel table to a SharePoint list.\" You may already use SharePoint lightly. The course suggestion is to start with a shared workbook stored in your team's site, and only move to a list if your team agrees.\n\n## Why it matters for jobs\n\nNHS Health Careers lists skills for data roles on its [Data and analytics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics) page. One is being \"Careful and accurate, with a good eye for detail.\" Validation rules are one way to show that in a tracker. The Skills England page for version 1.0 of the Level 3 [Data technician](https://skillsengland.education.gov.uk/apprenticeships/st0795-v1-0) apprenticeship lists knowledge of \"Different methods of validating data and the importance of taking corrective action.\" That standard says the occupation \"is found in all sectors where data is generated or processed\". Course suggestion: practise the same table and validation habits whether you work in an NHS or a corporate office.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office (for example, clinic and waiting-list admin):**\n\n1. Ask your manager or information governance (IG) lead where team trackers may be stored before you build one.\n2. Keep trackers at clinic or session level (counts), as in the example. If a tracker must hold patient details, follow your trust's IG rules for it.\n3. Convert the range to a table and name it, so formulas and PivotTables keep working as rows are added.\n4. Add List rules for fields like Specialty and Reason, using the same words as your Epic or PAS reports. This makes later matching easier.\n5. Write a one-line input message on each validated column, so cover staff know what to enter.\n\n**In a corporate office (for example, procurement or finance support):**\n\n1. Build a purchase order log as a table: PORef, Supplier, Category, OrderDate, Value, Status.\n2. Add a List rule for Status (Raised, Approved, Received, Closed) and a Decimal rule for Value, minimum 0.\n3. Use a Date rule on OrderDate so typing errors in the year are caught.\n4. Store the workbook in the team's shared site so there is one copy.\n5. Note the validation rules in a short Read Me sheet for the next person.\n",
+     "keyTerms": [
+      {
+       "term": "Excel table",
+       "definition": "A range turned into a table so it is easier to manage and analyse (Microsoft Support)."
+      },
+      {
+       "term": "Calculated column",
+       "definition": "A table column where one formula is applied to every row automatically."
+      },
+      {
+       "term": "Structured reference",
+       "definition": "A formula reference that uses table and column names instead of cell addresses."
+      },
+      {
+       "term": "Total row",
+       "definition": "A table row that adds totals using SUBTOTAL, which ignores rows hidden by a filter by default."
+      },
+      {
+       "term": "Data validation",
+       "definition": "Rules that restrict the type of data or the values users can enter in a cell."
+      },
+      {
+       "term": "Input message",
+       "definition": "A message shown when a user selects a validated cell."
+      },
+      {
+       "term": "Error alert",
+       "definition": "The message and style Excel shows when invalid data is entered."
+      }
+     ],
+     "example": "A made-up outpatient team wants to track hospital cancellations by clinic, not by patient.\n\n1. **Sets up a Lists sheet** with Specialty and Reason values. Why: List rules need a fixed source, and fixed words make later counts reliable.\n2. **Types three test rows and formats them as a table named tblCancel.** Why: a table grows with new rows and gives filter buttons in the header row.\n3. **Adds a calculated column TotalCancelled.** Why: the formula fills every row at once and new rows get it automatically.\n4. **Adds validation:** List for Specialty and Reason, Date for ClinicDate, Whole Number (0 or more) for the count columns. Why: this stops typing errors before they reach the summary.\n5. **Adds input messages** such as 'Hospital-initiated cancellations only'. Why: cover staff then enter data the same way.\n6. **Turns on the total row.** Why: totals then respect filters, so filtering to one specialty shows its own totals.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Overview of Excel tables",
+       "url": "https://support.microsoft.com/en-us/excel/overview-of-excel-tables",
+       "source": "Microsoft Support",
+       "section": "Learn about the elements of an Excel table",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Create and format tables",
+       "url": "https://support.microsoft.com/en-us/excel/get-started/create-and-format-tables",
+       "source": "Microsoft Support",
+       "section": "Create and format tables",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Apply data validation to cells",
+       "url": "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells",
+       "source": "Microsoft Support",
+       "section": "Apply data validation to cells",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Build a made-up cancellation tracker table",
+       "instructions": "In a new workbook, type the three made-up rows from the lesson (clinic-level counts only, no patient details). Format them as a table named tblCancel. Add a calculated column TotalCancelled. Add List validation for Specialty and Reason from a Lists sheet, Date validation for ClinicDate and Whole Number (0 or more) for the count columns. Add one input message.",
+       "doneWhen": "The table is named, the calculated column fills new rows, and typing -1 in a count column or an unlisted Specialty is rejected.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does Microsoft say turning a range into an Excel table makes easier?",
+       "kind": "choice",
+       "options": [
+        "Managing and analyzing a group of related data",
+        "Printing a workbook",
+        "Sending email",
+        "Protecting a sheet"
+       ],
+       "answer": "Managing and analyzing a group of related data",
+       "explain": "The tables page says it makes managing and analysing related data easier."
+      },
+      {
+       "question": "What happens when you enter a formula in one cell of a table column?",
+       "kind": "choice",
+       "options": [
+        "It creates a calculated column applied to all cells in that column",
+        "Only that cell changes",
+        "The table is deleted",
+        "The header row turns off"
+       ],
+       "answer": "It creates a calculated column applied to all cells in that column",
+       "explain": "The page describes calculated columns this way."
+      },
+      {
+       "question": "Which function does a table total row use, ignoring rows hidden by a filter by default?",
+       "kind": "choice",
+       "options": [
+        "SUBTOTAL",
+        "VLOOKUP",
+        "COUNTIF",
+        "CONCAT"
+       ],
+       "answer": "SUBTOTAL",
+       "explain": "The page says the total row converts to SUBTOTAL."
+      },
+      {
+       "question": "Which validation type gives users a drop-down list?",
+       "kind": "choice",
+       "options": [
+        "List",
+        "Text Length",
+        "Time",
+        "Decimal"
+       ],
+       "answer": "List",
+       "explain": "List is used to pick data from the drop-down list."
+      },
+      {
+       "question": "Where do you customise the message shown when invalid data is entered?",
+       "kind": "choice",
+       "options": [
+        "The Error Alert tab",
+        "The Input Message tab",
+        "The Home tab",
+        "The Review tab"
+       ],
+       "answer": "The Error Alert tab",
+       "explain": "The Error Alert tab customises the error message and style."
+      },
+      {
+       "question": "Why might the Data Validation command be unavailable?",
+       "kind": "choice",
+       "options": [
+        "The sheet is protected or the workbook is shared",
+        "The workbook has too many rows",
+        "The table has a total row",
+        "Conditional formatting is on"
+       ],
+       "answer": "The sheet is protected or the workbook is shared",
+       "explain": "Microsoft says settings cannot be changed if the workbook is shared or the sheet is protected."
+      },
+      {
+       "question": "What does the lesson's example tracker hold?",
+       "kind": "choice",
+       "options": [
+        "Clinic-level counts with no patient details",
+        "Patient names and NHS numbers",
+        "Staff home addresses",
+        "Supplier bank details"
+       ],
+       "answer": "Clinic-level counts with no patient details",
+       "explain": "The practice table holds clinic-level counts only."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "Explain to a colleague, in under a minute, why a named Excel table is better than a plain range for a tracker that grows every week.",
+       "criterion": ""
+      },
+      {
+       "id": "m1-d2",
+       "question": "List four validation rules you would add to a made-up purchase order log and say what each one prevents.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "XLOOKUP and conditional formatting",
+     "minutes": 55,
+     "outcomes": [
+      "By the end you can write an XLOOKUP formula with an if_not_found value.",
+      "By the end you can explain XLOOKUP's default match and search modes.",
+      "By the end you can say which Excel versions do not have XLOOKUP.",
+      "By the end you can apply highlight, duplicate and colour scale rules and find them in the Rules Manager."
+     ],
+     "details": "## XLOOKUP: find a value and bring back its partner\n\nTrackers often need a value from another list, for example the supplier category for a supplier name. Microsoft's page [XLOOKUP function](https://support.microsoft.com/en-us/excel/functions/xlookup-function) says: \"Use the XLOOKUP function to find things in a table or range by row.\"\n\nThe syntax is:\n\n`=XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found], [match_mode], [search_mode])`\n\nIn plain words (course summary): what to look for, where to look, what to bring back, and what to show if nothing is found. The page explains the defaults: for match_mode, \"0 - Exact match. If none found, return #N/A. This is the default.\" For search_mode, \"1 - Perform a search starting at the first item. This is the default.\"\n\nThe optional if_not_found argument helps a lot: \"Where a valid match is not found, return the [if_not_found] text you supply.\" Without it, \"If a valid match is not found, and [if_not_found] is missing, #N/A is returned.\"\n\nXLOOKUP is more flexible than VLOOKUP. The page says you can \"look in one column for a search term and return a result from the same row in another column, regardless of which side the return column is on.\" It also says \"Unlike VLOOKUP, XLOOKUP can return an array with multiple items, so a single formula can return both employee name and department from cells C5:D14.\"\n\n**Version check.** \"XLOOKUP is not available in Excel 2016 and Excel 2019.\" If colleagues use those versions, they may see errors in your workbook. Check which version your organisation uses before you rely on it.\n\n### A made-up example\n\nA supplier spend sheet (tblSpend) has columns InvoiceRef, Supplier, InvoiceDate, Amount. A second table, tblSuppliers, has Supplier and Category. All data in this lesson is made up for practice. Never use real patient, staff or supplier data for practice.\n\n| Supplier | Category |\n|---|---|\n| Northfield Office Supplies | Stationery |\n| Brightline Cleaning Ltd | Facilities |\n| Kestrel IT Services | IT |\n\nTo add Category to each invoice row:\n\n`=XLOOKUP([@Supplier], tblSuppliers[Supplier], tblSuppliers[Category], \"Not in list\")`\n\nAny supplier missing from the list shows 'Not in list' instead of #N/A, so you can spot and fix gaps.\n\n## Conditional formatting: make problems stand out\n\nMicrosoft's page [Use conditional formatting to highlight information in Excel](https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel) says: \"Conditional formatting can help make patterns and trends in your data more apparent. To use it, you create rules that determine the format of cells based on their values\". It adds that you can apply it \"to a range of cells (either a selection or a named range), an Excel table, and in Excel for Windows, even a PivotTable report.\"\n\nUseful rule types on that page include:\n\n- **Highlight Cells Rules**, for example values greater than a number, text that contains a word, or dates.\n- **Top or bottom ranked values**, and **above or below average**.\n- **Unique or duplicate values**, handy for spotting a reference typed twice.\n- **Colour scales, data bars and icon sets**. The page says \"Color scales are visual guides that help you understand data distribution and variation.\"\n- **Use a formula to determine which cells to format**, for custom rules.\n\nThe Quick Analysis button offers a fast route: \"Select the data that you want to conditionally format. The Quick Analysis button appears on the lower-right corner of the selection.\"\n\nRules are managed in one place: \"You create, edit, delete, and view all conditional formatting rules in the workbook by using the Conditional Formatting Rules Manager dialog box.\"\n\n### Rules for the made-up trackers (course suggestions)\n\n- In tblCancel, highlight HospCancelled when it is greater than 3, so heavy-cancellation clinics stand out.\n- In tblSpend, use a duplicate values rule on InvoiceRef to catch an invoice entered twice.\n- Highlight the Category column when it shows 'Not in list'.\n\nDo not rely on colour alone to carry meaning. Module 5 covers colour and accessibility in charts.\n\n## Why it matters for jobs\n\nThe Skills England page for version 1.0 of the Level 3 [Data technician](https://skillsengland.education.gov.uk/apprenticeships/st0795-v1-0) apprenticeship lists the skill to \"Manipulate and link different data sets as required.\" Course description: a lookup is one simple way to link two lists. NHS Health Careers' [Data and analytics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics) page says data analysts \"Gather information from different sources.\" Course suggestion: practise joining a supplier list to a spend list, or a clinic list to a cancellation log.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Keep one reference table (for example, clinic codes and specialties) and look up from it, rather than retyping names in every tracker.\n2. Use the if_not_found argument so missing codes show clearly instead of #N/A.\n3. Add a rule that highlights clinics above an agreed cancellation level, and agree that level with your manager first.\n4. Check the Excel version used by colleagues who open the file before using XLOOKUP.\n\n**In a corporate office:**\n\n1. Look up supplier category, cost centre or budget owner from a master list into a spend log.\n2. Highlight duplicate invoice references before a payment run.\n3. Use data bars on spend by supplier to show size at a glance.\n4. Keep the master list in one shared place and name its owner.\n",
+     "keyTerms": [
+      {
+       "term": "XLOOKUP",
+       "definition": "An Excel function that finds things in a table or range by row and returns a matching value."
+      },
+      {
+       "term": "lookup_array",
+       "definition": "The array or range XLOOKUP searches."
+      },
+      {
+       "term": "return_array",
+       "definition": "The array or range XLOOKUP returns a value from."
+      },
+      {
+       "term": "if_not_found",
+       "definition": "Optional text XLOOKUP returns when no valid match is found."
+      },
+      {
+       "term": "#N/A",
+       "definition": "The error XLOOKUP returns when no match is found and if_not_found is missing."
+      },
+      {
+       "term": "Conditional formatting",
+       "definition": "Rules that set a cell's format based on its value."
+      },
+      {
+       "term": "Conditional Formatting Rules Manager",
+       "definition": "The dialog box where you create, edit, delete and view rules."
+      }
+     ],
+     "example": "A made-up procurement assistant needs a category on every invoice line.\n\n1. **Creates tblSuppliers** with Supplier and Category. Why: one master list is easier to keep correct than many copies.\n2. **Adds a Category column to tblSpend with XLOOKUP and 'Not in list' as if_not_found.** Why: missing suppliers become visible instead of showing #N/A.\n3. **Filters Category to 'Not in list' and adds the missing suppliers to the master list.** Why: the lookup is only as complete as the master list.\n4. **Adds a duplicate values rule on InvoiceRef.** Why: a repeated reference may mean an invoice was keyed twice.\n5. **Opens the Rules Manager to check both rules apply to the whole table.** Why: rules applied to a fixed range can miss new rows.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "XLOOKUP function",
+       "url": "https://support.microsoft.com/en-us/excel/functions/xlookup-function",
+       "source": "Microsoft Support",
+       "section": "Syntax",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Use conditional formatting to highlight information in Excel",
+       "url": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel",
+       "source": "Microsoft Support",
+       "section": "Use conditional formatting to highlight information in Excel",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Add lookups and highlights to a made-up spend log",
+       "instructions": "Create tblSpend (InvoiceRef, Supplier, InvoiceDate, Amount) with eight made-up rows, including one supplier not in tblSuppliers and one repeated InvoiceRef. Create tblSuppliers from the lesson. Add a Category column using XLOOKUP with 'Not in list'. Add a duplicate values rule on InvoiceRef and a rule that highlights 'Not in list'.",
+       "doneWhen": "Category fills for every row, the missing supplier shows 'Not in list', and the repeated InvoiceRef is highlighted.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is XLOOKUP's default match_mode?",
+       "kind": "choice",
+       "options": [
+        "Exact match",
+        "Wildcard match",
+        "Next smaller item",
+        "Next larger item"
+       ],
+       "answer": "Exact match",
+       "explain": "Microsoft says 0, exact match, is the default."
+      },
+      {
+       "question": "What does XLOOKUP return if no match is found and if_not_found is missing?",
+       "kind": "choice",
+       "options": [
+        "#N/A",
+        "0",
+        "A blank cell",
+        "#VALUE!"
+       ],
+       "answer": "#N/A",
+       "explain": "The page says #N/A is returned."
+      },
+      {
+       "question": "In which versions is XLOOKUP not available?",
+       "kind": "choice",
+       "options": [
+        "Excel 2016 and Excel 2019",
+        "Excel for the web",
+        "Excel for Microsoft 365",
+        "Excel 2024"
+       ],
+       "answer": "Excel 2016 and Excel 2019",
+       "explain": "The page says XLOOKUP is not available in Excel 2016 and Excel 2019."
+      },
+      {
+       "question": "What can XLOOKUP do that the page says VLOOKUP cannot?",
+       "kind": "choice",
+       "options": [
+        "Return an array with multiple items",
+        "Add numbers",
+        "Sort a table",
+        "Print a sheet"
+       ],
+       "answer": "Return an array with multiple items",
+       "explain": "The page says XLOOKUP can return an array with multiple items."
+      },
+      {
+       "question": "Where do you see and edit all conditional formatting rules in a workbook?",
+       "kind": "choice",
+       "options": [
+        "Conditional Formatting Rules Manager",
+        "Name Manager",
+        "Data Validation dialog",
+        "Page Setup"
+       ],
+       "answer": "Conditional Formatting Rules Manager",
+       "explain": "The page names the Rules Manager dialog box."
+      },
+      {
+       "question": "Which rule type helps catch an invoice reference typed twice?",
+       "kind": "choice",
+       "options": [
+        "Unique or duplicate values",
+        "Data bars",
+        "Three-color scale",
+        "Icon set"
+       ],
+       "answer": "Unique or duplicate values",
+       "explain": "The duplicate values rule highlights repeated values."
+      },
+      {
+       "question": "Where does the Quick Analysis button appear?",
+       "kind": "choice",
+       "options": [
+        "On the lower-right corner of the selection",
+        "On the File tab",
+        "In the status bar",
+        "On the Review tab"
+       ],
+       "answer": "On the lower-right corner of the selection",
+       "explain": "The page says lower-right corner of the selection."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Read this aloud and explain each part: =XLOOKUP([@Supplier], tblSuppliers[Supplier], tblSuppliers[Category], \"Not in list\").",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "PivotTables for quick summaries",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can prepare a source with a single header row and consistent data types.",
+      "By the end you can create a PivotTable and place fields in Rows, Columns and Values.",
+      "By the end you can show a value as both a sum and a % of Grand Total.",
+      "By the end you can refresh a PivotTable and explain why it is needed."
+     ],
+     "details": "## What a PivotTable does\n\nMicrosoft's page [Create a PivotTable to analyze worksheet data](https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data) says: \"A PivotTable is a powerful tool to calculate, summarize, and analyze data that lets you see comparisons, patterns, and trends in your data.\"\n\n## Get the data ready first\n\nThe page sets one rule for the source: \"Your data should be organized in columns with a single header row.\" It also warns about mixed types: \"By default, PivotTable fields placed in the Values area are displayed as a SUM. If Excel interprets your data as text, the data is displayed as a COUNT. This is why it's so important to make sure you don't mix data types for value fields.\" Lesson 1's validation rules help here.\n\n## Create one (Excel for Windows)\n\nThe steps from the page:\n\n1. \"Select the cells you want to create a PivotTable from.\"\n2. \"Select Insert > PivotTable.\"\n3. \"Choose where you want the PivotTable report to be placed.\" New Worksheet or Existing Worksheet.\n4. \"Select OK.\"\n\nThen build it: \"To add a field to your PivotTable, select the field name checkbox in the PivotTables Fields pane.\" The page explains where fields go by default: \"Selected fields are added to their default areas: non-numeric fields are added to Rows, date and time hierarchies are added to Columns, and numeric fields are added to Values.\" To move a field, \"drag the field to the target area.\"\n\nThere is an option to add the source to the Data Model. The page says \"Selecting Add this data to the Data Model adds the table or range being used for this PivotTable into the workbook's Data Model.\" A Data Model lets one PivotTable use several related tables. Module 3 meets the same idea in Power BI.\n\n## Change how values are shown\n\nTwo settings matter most:\n\n- **Summarize Values By** changes the calculation. The default is SUM, and the page explains how to change it in Value Field Settings.\n- **Show Values As** shows a value \"as a percentage of a field\" instead of a raw number. The page's example changed amounts to \"% of Grand Total\".\n\nA tip from the page: you can show both a number and a percentage. \"Simply drag the item into the Values section twice, and then set the Summarize Values By and Show Values As options for each one.\"\n\n## Keep it up to date\n\nA PivotTable does not change by itself when the source grows. The page says: \"If you add new data to your PivotTable data source, any PivotTables that were built on that data source need to be refreshed. To refresh just one PivotTable, you can right-click anywhere in the PivotTable range, and then select Refresh.\"\n\nIf the source is an Excel table (Lesson 1), new rows are included in the table, so a refresh picks them up. This is a course suggestion based on how tables grow.\n\n## Other sources\n\nThe page lists other sources, including \"Get from Power BI\": \"Use this option if your organization uses Power BI and you want to discover and connect to endorsed cloud datasets you have access to.\" Your organisation's settings decide whether you see this.\n\n## Made-up example: cancellations by specialty and reason\n\nUsing tblCancel from Lesson 1 (made-up, clinic-level counts):\n\n- Rows: Specialty\n- Columns: Reason\n- Values: Sum of HospCancelled\n- Second copy of HospCancelled shown as % of Grand Total\n\nThis gives a small table that answers 'which specialty and which reason drive most hospital cancellations?' in one view. All data in this lesson is made up for practice. Never use real patient, staff or supplier data for practice.\n\n## Why it matters for jobs\n\nThe Skills England page for the Level 4 [Data analyst](https://skillsengland.education.gov.uk/apprenticeships/st0118-v1-1) apprenticeship lists the skill to \"collate and interpret qualitative and quantitative data and convert into infographics, reports, tables, dashboards and graphs\". NHS Health Careers' [Data and analytics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics) page says data analysts \"Share your findings through clear reports, dashboards, and visuals.\" Course suggestion: use a PivotTable as a quick first summary before you build a fuller report.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Build PivotTables from your own clinic-level tracker, not from extracts you are not authorised to hold.\n2. Put the PivotTable on its own sheet and label the date of the last refresh.\n3. Refresh before each weekly meeting, and check the grand total against the tracker's total row.\n4. If you also use SlicerDicer, compare one known number between the two to make sure definitions match.\n\n**In a corporate office:**\n\n1. Summarise the spend log by Category (rows) and month (columns), with Sum of Amount as values.\n2. Add a second Amount field shown as % of Grand Total, so budget holders see share as well as size.\n3. Refresh after each new batch of invoices is added.\n4. Keep the source table and PivotTable in the same workbook, so links do not break.\n",
+     "keyTerms": [
+      {
+       "term": "PivotTable",
+       "definition": "An Excel tool to calculate, summarise and analyse data and see comparisons, patterns and trends."
+      },
+      {
+       "term": "Rows, Columns, Values",
+       "definition": "The PivotTable areas that set how data is grouped and what is calculated."
+      },
+      {
+       "term": "Summarize Values By",
+       "definition": "The setting that changes a value field's calculation, such as Sum or Count."
+      },
+      {
+       "term": "Show Values As",
+       "definition": "The setting that shows a value as a percentage of a field, such as % of Grand Total."
+      },
+      {
+       "term": "Refresh",
+       "definition": "Updating a PivotTable after its source data changes."
+      },
+      {
+       "term": "Data Model",
+       "definition": "A workbook feature that lets a PivotTable use multiple tables."
+      }
+     ],
+     "example": "A made-up clinic admin wants a weekly cancellations summary.\n\n1. **Checks tblCancel has one header row and numbers in the count columns.** Why: text in a value field makes Excel show a COUNT instead of a SUM.\n2. **Inserts a PivotTable on a new sheet.** Why: it keeps the summary away from the data entry area.\n3. **Puts Specialty in Rows, Reason in Columns and HospCancelled in Values.** Why: this answers which specialty and reason drive cancellations.\n4. **Adds HospCancelled again and sets Show Values As to % of Grand Total.** Why: managers see share as well as size.\n5. **Adds new rows next week and selects Refresh.** Why: the PivotTable does not update by itself.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Create a PivotTable to analyze worksheet data",
+       "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+       "source": "Microsoft Support",
+       "section": "Create a PivotTable in Excel for Windows",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Summarise a made-up tracker with a PivotTable",
+       "instructions": "Add at least 12 made-up rows to tblCancel across three specialties and four reasons. Build a PivotTable with Specialty in Rows, Reason in Columns and Sum of HospCancelled in Values. Add a second HospCancelled field shown as % of Grand Total. Add two new rows and refresh.",
+       "doneWhen": "The PivotTable shows sums and percentages, and the grand total matches the table's total row after refresh.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How should source data for a PivotTable be organised?",
+       "kind": "choice",
+       "options": [
+        "In columns with a single header row",
+        "In merged cells",
+        "With a blank row after each record",
+        "With two header rows"
+       ],
+       "answer": "In columns with a single header row",
+       "explain": "Microsoft says columns with a single header row."
+      },
+      {
+       "question": "If Excel reads a value field as text, how is it shown by default?",
+       "kind": "choice",
+       "options": [
+        "As a COUNT",
+        "As a SUM",
+        "As an AVERAGE",
+        "As a MAX"
+       ],
+       "answer": "As a COUNT",
+       "explain": "The page says text is shown as a COUNT."
+      },
+      {
+       "question": "By default, where are numeric fields added?",
+       "kind": "choice",
+       "options": [
+        "Values",
+        "Rows",
+        "Columns",
+        "Filters"
+       ],
+       "answer": "Values",
+       "explain": "Numeric fields go to Values by default."
+      },
+      {
+       "question": "By default, where are non-numeric fields added?",
+       "kind": "choice",
+       "options": [
+        "Rows",
+        "Values",
+        "Filters",
+        "Columns"
+       ],
+       "answer": "Rows",
+       "explain": "Non-numeric fields go to Rows by default."
+      },
+      {
+       "question": "What must you do after adding new data to the source?",
+       "kind": "choice",
+       "options": [
+        "Refresh the PivotTable",
+        "Delete and rebuild it",
+        "Save as CSV",
+        "Nothing, it updates itself"
+       ],
+       "answer": "Refresh the PivotTable",
+       "explain": "The page says PivotTables need to be refreshed."
+      },
+      {
+       "question": "How can you show a value as both a sum and a percentage?",
+       "kind": "choice",
+       "options": [
+        "Drag the item into Values twice and set each one",
+        "Use two workbooks",
+        "Add a chart",
+        "Use the Data Model only"
+       ],
+       "answer": "Drag the item into Values twice and set each one",
+       "explain": "The page gives this tip."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d4",
+       "question": "Describe how you would explain a PivotTable to a colleague who knows Epic SlicerDicer, using one made-up example.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l4",
+     "title": "Simple forecasting in Excel",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can use FORECAST.LINEAR and name two errors it can return.",
+      "By the end you can build a moving average with the ToolPak or a formula.",
+      "By the end you can create a Forecast Sheet and explain its confidence interval.",
+      "By the end you can explain why a forecast should be shown as a range and checked later."
+     ],
+     "details": "## Three simple ways to look ahead\n\nYou may already build simple forecasts, such as how many clinic slots will be used next month. Excel gives you three beginner-friendly tools, all described on Microsoft Support:\n\n1. The FORECAST.LINEAR function (a straight-line trend).\n2. A moving average (the Analysis ToolPak's Moving Average tool, or an average of the last few periods).\n3. The Forecast Sheet (a chart and table with a range).\n\nA forecast is a best guess, not a promise. The Forecast Sheet page explains this with its confidence interval, covered below.\n\n## FORECAST.LINEAR\n\nMicrosoft's page [FORECAST and FORECAST.LINEAR functions](https://support.microsoft.com/en-us/excel/functions/forecast-and-forecast-linear-functions) says the function will \"Calculate, or predict, a future value by using existing values.\" It adds: \"the future value is predicted by using linear regression. You can use these functions to predict future sales, inventory requirements, or consumer trends.\"\n\nThe syntax is `FORECAST.LINEAR(x, known_y's, known_x's)`. In plain words (course summary): x is the period you want to predict, known_y's are past values, and known_x's are the matching past periods.\n\nThe older FORECAST function still works. The page says: \"In Excel 2016, the FORECAST function was replaced with FORECAST.LINEAR as part of the new Forecasting functions.\" It also says \"the older FORECAST function will eventually be deprecated.\"\n\nErrors to know, from the same page:\n\n- \"If x is nonnumeric, FORECAST and FORECAST.LINEAR return the #VALUE! error value.\"\n- \"If known_y's or known_x's is empty or one has more data points than the other, FORECAST and FORECAST.LINEAR return the #N/A error value.\"\n\n## Moving average\n\nThe Analysis ToolPak page [Use the Analysis ToolPak to perform complex data analysis](https://support.microsoft.com/en-us/excel/use-the-analysis-toolpak-to-perform-complex-data-analysis) describes the tool: \"The Moving Average analysis tool projects values in the forecast period, based on the average value of the variable over a specific number of preceding periods. A moving average provides trend information that a simple average of all historical data would mask.\"\n\nTo use the ToolPak you may need to switch it on. The page says: \"If the Data Analysis command is not available, you need to load and activate the Analysis ToolPak add-in program.\" In Excel for Windows that starts with \"Select File, Options, and then select Add-Ins.\" On a managed work PC, add-ins may be controlled by IT.\n\nYou can also make a moving average with a plain formula, for example a 3-month average `=AVERAGE(C2:C4)` filled down. This is a course suggestion and needs no add-in.\n\n## Forecast Sheet\n\nThe page [Create a forecast in Excel for Windows](https://support.microsoft.com/en-us/excel/create-a-forecast-in-excel-for-windows) says: \"If you have historical time-based data, you can use it to create a forecast. When you create a forecast, Excel creates a new worksheet that contains both a table of the historical and predicted values and a chart that expresses this data.\"\n\nSteps from the page:\n\n1. Enter two series: dates or times, and values.\n2. Select both data series.\n3. \"On the Data tab, in the Forecast group, select Forecast Sheet.\"\n4. Pick a line chart or a column chart.\n5. \"In the Forecast End box, pick an end date, and then select Create.\"\n\nThings to know:\n\n- \"The timeline requires consistent intervals between its data points.\" The page adds: \"It's okay if your timeline series is missing up to 30% of the data points\".\n- **Confidence interval.** \"The confidence interval is the range surrounding each predicted value, in which 95% of future points are expected to fall, based on the forecast (with normal distribution).\" Also: \"A smaller interval implies more confidence in the prediction for the specific point.\"\n- **Seasonality.** \"For example, in a yearly sales cycle, with each point representing a month, the seasonality is 12.\" When setting it manually, \"avoid a value for less than 2 cycles of historical data.\"\n- **Check accuracy.** Starting the forecast before the last real point \"gives you a sense of the prediction accuracy as you can compare the forecasted series to the actual data.\"\n\nThe page lists the versions it applies to: Excel for Microsoft 365, Excel 2024 and Excel 2021.\n\n## Made-up example: slot use\n\n| Month | SlotsAvailable | SlotsUsed |\n|---|---|---|\n| 2026-07 | 400 | 352 |\n| 2026-08 | 380 | 330 |\n| 2026-09 | 400 | 361 |\n| 2026-10 | 420 | 372 |\n| 2026-11 | 400 | 366 |\n| 2026-12 | 360 | 318 |\n\nAll data in this lesson is made up for practice. Never use real patient, staff or supplier data for practice. Six months is a short history. Showing the range, not just one number, is a course suggestion that matches the Forecast Sheet's confidence interval idea.\n\n## Why it matters for jobs\n\nThe Skills England page for the Level 4 [Data analyst](https://skillsengland.education.gov.uk/apprenticeships/st0118-v1-1) apprenticeship lists the skill to \"use a range of analytical techniques such as data mining, time series forecasting and modelling techniques to identify and predict trends and patterns in data\". NHS Health Careers' [Data and analytics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics) page says data analysts \"work on projects that use data to help predict health trends and understand what patients need.\" Course suggestion: start with simple, explained forecasts, for clinic slots or for corporate spend.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Forecast slot use or referrals at clinic level, never from patient-level data you are not authorised to use.\n2. Show the last real months next to the forecast, and state the method in one line under the chart.\n3. Use the confidence interval when you present, so managers see a range.\n4. Each month, compare last month's forecast with what happened, and note the gap.\n\n**In a corporate office:**\n\n1. Forecast monthly spend by category from the spend log's PivotTable totals.\n2. Use a 3-month moving average to smooth one-off large orders.\n3. Flag any month that falls outside the forecast range for a closer look.\n4. Keep the forecast workbook separate from the live log, so the log stays clean.\n",
+     "keyTerms": [
+      {
+       "term": "FORECAST.LINEAR",
+       "definition": "An Excel function that predicts a future value from existing values using linear regression."
+      },
+      {
+       "term": "Linear regression",
+       "definition": "The method FORECAST.LINEAR uses to predict a value from existing x and y values."
+      },
+      {
+       "term": "Moving average",
+       "definition": "An average over a set number of preceding periods, used to show trend."
+      },
+      {
+       "term": "Analysis ToolPak",
+       "definition": "An Excel add-in that provides data analysis tools such as Moving Average."
+      },
+      {
+       "term": "Forecast Sheet",
+       "definition": "An Excel feature that creates a new sheet with a table and chart of historical and predicted values."
+      },
+      {
+       "term": "Confidence interval",
+       "definition": "The range around each predicted value in which 95% of future points are expected to fall by default."
+      },
+      {
+       "term": "Seasonality",
+       "definition": "The length of a repeating pattern, such as 12 for monthly data in a yearly cycle."
+      }
+     ],
+     "example": "A made-up booking team wants a slot-use forecast for the next quarter.\n\n1. **Lays out Month and SlotsUsed in two columns with monthly dates.** Why: the Forecast Sheet needs consistent intervals.\n2. **Adds a 3-month moving average column with AVERAGE.** Why: it smooths one-off dips, and needs no add-in.\n3. **Uses FORECAST.LINEAR to predict the next month from the month numbers.** Why: it gives a simple straight-line estimate to compare with.\n4. **Creates a Forecast Sheet to the end of the quarter.** Why: it adds a chart and a confidence interval.\n5. **Writes one line under the chart: method, months used, and that the range matters more than the single line.** Why: readers need to know how sure the forecast is.\n6. **Next month, records actual against forecast.** Why: this shows whether the method is working.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "FORECAST and FORECAST.LINEAR functions",
+       "url": "https://support.microsoft.com/en-us/excel/functions/forecast-and-forecast-linear-functions",
+       "source": "Microsoft Support",
+       "section": "Description",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Create a forecast in Excel for Windows",
+       "url": "https://support.microsoft.com/en-us/excel/create-a-forecast-in-excel-for-windows",
+       "source": "Microsoft Support",
+       "section": "Create a forecast",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Use the Analysis ToolPak to perform complex data analysis",
+       "url": "https://support.microsoft.com/en-us/excel/use-the-analysis-toolpak-to-perform-complex-data-analysis",
+       "source": "Microsoft Support",
+       "section": "Moving Average",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Forecast made-up slot use three ways",
+       "instructions": "Type the six made-up months from the lesson. Add a 3-month moving average with AVERAGE. Use FORECAST.LINEAR to predict January 2027. Create a Forecast Sheet to March 2027. Write two sentences comparing the three results.",
+       "doneWhen": "The workbook has a moving average column, a FORECAST.LINEAR result, a Forecast Sheet with a confidence interval, and two sentences of comparison.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What method does FORECAST.LINEAR use?",
+       "kind": "choice",
+       "options": [
+        "Linear regression",
+        "Moving average",
+        "Seasonal smoothing",
+        "Random sampling"
+       ],
+       "answer": "Linear regression",
+       "explain": "Microsoft says the value is predicted by using linear regression."
+      },
+      {
+       "question": "Which function replaced FORECAST in Excel 2016?",
+       "kind": "choice",
+       "options": [
+        "FORECAST.LINEAR",
+        "TREND",
+        "GROWTH",
+        "XLOOKUP"
+       ],
+       "answer": "FORECAST.LINEAR",
+       "explain": "The page says FORECAST was replaced with FORECAST.LINEAR."
+      },
+      {
+       "question": "What does FORECAST.LINEAR return if known_y's and known_x's have different numbers of points?",
+       "kind": "choice",
+       "options": [
+        "#N/A",
+        "#VALUE!",
+        "#DIV/0!",
+        "0"
+       ],
+       "answer": "#N/A",
+       "explain": "The page says #N/A."
+      },
+      {
+       "question": "What does a moving average show, according to the ToolPak page?",
+       "kind": "choice",
+       "options": [
+        "Trend information a simple average of all history would mask",
+        "The exact future value",
+        "Only the highest value",
+        "Seasonality length"
+       ],
+       "answer": "Trend information a simple average of all history would mask",
+       "explain": "The ToolPak page says this."
+      },
+      {
+       "question": "By default, what share of future points is the Forecast Sheet's confidence interval expected to hold?",
+       "kind": "choice",
+       "options": [
+        "95%",
+        "50%",
+        "75%",
+        "100%"
+       ],
+       "answer": "95%",
+       "explain": "The page says 95% by default."
+      },
+      {
+       "question": "What does the Forecast Sheet need between timeline points?",
+       "kind": "choice",
+       "options": [
+        "Consistent intervals",
+        "Text labels",
+        "Merged cells",
+        "A blank row"
+       ],
+       "answer": "Consistent intervals",
+       "explain": "The page says the timeline requires consistent intervals."
+      },
+      {
+       "question": "What can you do if the Data Analysis command is not available?",
+       "kind": "choice",
+       "options": [
+        "Load and activate the Analysis ToolPak add-in",
+        "Reinstall Windows",
+        "Use a PivotTable",
+        "Protect the sheet"
+       ],
+       "answer": "Load and activate the Analysis ToolPak add-in",
+       "explain": "The ToolPak page says load and activate the add-in."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d5",
+       "question": "Explain to a manager, without jargon, what a 95% confidence interval on a slot-use forecast means.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers Excel tables and validation, XLOOKUP and conditional formatting, PivotTables and simple forecasting. You need 70% to pass. Questions come from the lesson notes. The capstone task joins all four lessons into one made-up tracker.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a made-up clinic cancellation and slot-use workbook",
+       "instructions": "Build one workbook with made-up, clinic-level data only. 1) A table tblCancel with validation (Lesson 1). 2) A reference table of clinics and an XLOOKUP that adds Specialty, with highlighting for 'Not in list' and for high cancellation counts (Lesson 2). 3) A PivotTable of cancellations by specialty and reason with % of Grand Total (Lesson 3). 4) A monthly slot-use sheet with a moving average, FORECAST.LINEAR and a Forecast Sheet (Lesson 4). Add a Read Me sheet that lists the rules and the forecast method.",
+       "doneWhen": "All four parts work, the PivotTable refreshes after new rows are added, and the Read Me sheet explains the rules and method in plain words.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What do you get in an Excel table's header row?",
+       "kind": "choice",
+       "options": [
+        "Filtering for every column",
+        "A total for every column",
+        "Locked cells",
+        "Formulas"
+       ],
+       "answer": "Filtering for every column",
+       "explain": "Every table column has filtering enabled in the header row.",
+       "topic": "Tables and data validation"
+      },
+      {
+       "question": "What does a calculated column do?",
+       "kind": "choice",
+       "options": [
+        "Applies one formula to all cells in the column",
+        "Deletes blank rows",
+        "Sorts the table",
+        "Adds a chart"
+       ],
+       "answer": "Applies one formula to all cells in the column",
+       "explain": "Entering a formula in one cell creates a calculated column.",
+       "topic": "Tables and data validation"
+      },
+      {
+       "question": "Which validation type limits a cell to whole numbers?",
+       "kind": "choice",
+       "options": [
+        "Whole Number",
+        "List",
+        "Text Length",
+        "Custom"
+       ],
+       "answer": "Whole Number",
+       "explain": "Whole Number restricts the cell to whole numbers.",
+       "topic": "Tables and data validation"
+      },
+      {
+       "question": "Which tab sets the message users see when they select a validated cell?",
+       "kind": "choice",
+       "options": [
+        "Input Message",
+        "Error Alert",
+        "Settings",
+        "Review"
+       ],
+       "answer": "Input Message",
+       "explain": "The Input Message tab customises that message.",
+       "topic": "Tables and data validation"
+      },
+      {
+       "question": "What can you do if you have authoring access to a SharePoint site?",
+       "kind": "choice",
+       "options": [
+        "Export an Excel table to a SharePoint list",
+        "Remove validation",
+        "Run XLOOKUP in 2016",
+        "Skip refresh"
+       ],
+       "answer": "Export an Excel table to a SharePoint list",
+       "explain": "The tables page describes this export.",
+       "topic": "Tables and data validation"
+      },
+      {
+       "question": "What does XLOOKUP do?",
+       "kind": "choice",
+       "options": [
+        "Finds things in a table or range by row",
+        "Creates a chart",
+        "Removes duplicates",
+        "Protects a sheet"
+       ],
+       "answer": "Finds things in a table or range by row",
+       "explain": "Microsoft describes XLOOKUP this way.",
+       "topic": "XLOOKUP and conditional formatting"
+      },
+      {
+       "question": "What is XLOOKUP's default search_mode?",
+       "kind": "choice",
+       "options": [
+        "Search starting at the first item",
+        "Reverse search",
+        "Binary search ascending",
+        "Binary search descending"
+       ],
+       "answer": "Search starting at the first item",
+       "explain": "1, starting at the first item, is the default.",
+       "topic": "XLOOKUP and conditional formatting"
+      },
+      {
+       "question": "Why add if_not_found to an XLOOKUP?",
+       "kind": "choice",
+       "options": [
+        "To show your own text instead of #N/A",
+        "To speed up Excel",
+        "To sort results",
+        "To lock the sheet"
+       ],
+       "answer": "To show your own text instead of #N/A",
+       "explain": "It returns the text you supply when no valid match is found.",
+       "topic": "XLOOKUP and conditional formatting"
+      },
+      {
+       "question": "Which versions do not have XLOOKUP?",
+       "kind": "choice",
+       "options": [
+        "Excel 2016 and Excel 2019",
+        "Excel 2021 and 2024",
+        "Excel for the web",
+        "Excel for Microsoft 365"
+       ],
+       "answer": "Excel 2016 and Excel 2019",
+       "explain": "The page says XLOOKUP is not available in those versions.",
+       "topic": "XLOOKUP and conditional formatting"
+      },
+      {
+       "question": "What do colour scales help you understand?",
+       "kind": "choice",
+       "options": [
+        "Data distribution and variation",
+        "Formula errors",
+        "File size",
+        "Sharing settings"
+       ],
+       "answer": "Data distribution and variation",
+       "explain": "The page calls them visual guides for distribution and variation.",
+       "topic": "XLOOKUP and conditional formatting"
+      },
+      {
+       "question": "Can conditional formatting be applied to an Excel table?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No",
+        "Only in Excel 2016",
+        "Only to text"
+       ],
+       "answer": "Yes",
+       "explain": "The page lists a range, a table and a PivotTable report.",
+       "topic": "XLOOKUP and conditional formatting"
+      },
+      {
+       "question": "What does Microsoft say a PivotTable lets you see?",
+       "kind": "choice",
+       "options": [
+        "Comparisons, patterns and trends",
+        "Only totals",
+        "Only charts",
+        "Only errors"
+       ],
+       "answer": "Comparisons, patterns and trends",
+       "explain": "The page says comparisons, patterns and trends.",
+       "topic": "PivotTables for quick summaries"
+      },
+      {
+       "question": "By default, how are value fields shown?",
+       "kind": "choice",
+       "options": [
+        "As a SUM",
+        "As a COUNT",
+        "As a percentage",
+        "As an AVERAGE"
+       ],
+       "answer": "As a SUM",
+       "explain": "Value fields are displayed as a SUM by default.",
+       "topic": "PivotTables for quick summaries"
+      },
+      {
+       "question": "Where do date and time hierarchies go by default?",
+       "kind": "choice",
+       "options": [
+        "Columns",
+        "Rows",
+        "Values",
+        "Filters"
+       ],
+       "answer": "Columns",
+       "explain": "Date and time hierarchies are added to Columns.",
+       "topic": "PivotTables for quick summaries"
+      },
+      {
+       "question": "How do you refresh just one PivotTable?",
+       "kind": "choice",
+       "options": [
+        "Right-click in it and select Refresh",
+        "Close and reopen Excel",
+        "Press Ctrl+H",
+        "Delete the source"
+       ],
+       "answer": "Right-click in it and select Refresh",
+       "explain": "The page gives this step.",
+       "topic": "PivotTables for quick summaries"
+      },
+      {
+       "question": "What does Show Values As let you do?",
+       "kind": "choice",
+       "options": [
+        "Show a value as a percentage of a field",
+        "Change the source range",
+        "Add a slicer",
+        "Remove duplicates"
+       ],
+       "answer": "Show a value as a percentage of a field",
+       "explain": "It displays values as a percentage of a field.",
+       "topic": "PivotTables for quick summaries"
+      },
+      {
+       "question": "What does adding a PivotTable's data to the Data Model do?",
+       "kind": "choice",
+       "options": [
+        "Adds the table or range into the workbook's Data Model",
+        "Deletes the source",
+        "Turns off refresh",
+        "Creates a chart"
+       ],
+       "answer": "Adds the table or range into the workbook's Data Model",
+       "explain": "The page describes this option.",
+       "topic": "PivotTables for quick summaries"
+      },
+      {
+       "question": "What does FORECAST.LINEAR predict?",
+       "kind": "choice",
+       "options": [
+        "A future value from existing values",
+        "Duplicate rows",
+        "Text length",
+        "A lookup value"
+       ],
+       "answer": "A future value from existing values",
+       "explain": "The page says it predicts a future value by using existing values.",
+       "topic": "Simple forecasting in Excel"
+      },
+      {
+       "question": "What does FORECAST.LINEAR return if x is nonnumeric?",
+       "kind": "choice",
+       "options": [
+        "#VALUE!",
+        "#N/A",
+        "#DIV/0!",
+        "#REF!"
+       ],
+       "answer": "#VALUE!",
+       "explain": "The page says #VALUE!.",
+       "topic": "Simple forecasting in Excel"
+      },
+      {
+       "question": "What does the Forecast Sheet create?",
+       "kind": "choice",
+       "options": [
+        "A new worksheet with a table and a chart",
+        "A PivotTable only",
+        "A SharePoint list",
+        "A macro"
+       ],
+       "answer": "A new worksheet with a table and a chart",
+       "explain": "The page says a new worksheet with a table and chart.",
+       "topic": "Simple forecasting in Excel"
+      },
+      {
+       "question": "What seasonality does the page give for monthly points in a yearly cycle?",
+       "kind": "choice",
+       "options": [
+        "12",
+        "4",
+        "7",
+        "52"
+       ],
+       "answer": "12",
+       "explain": "The page gives 12 as the example.",
+       "topic": "Simple forecasting in Excel"
+      },
+      {
+       "question": "What does a smaller confidence interval imply?",
+       "kind": "choice",
+       "options": [
+        "More confidence in the prediction for that point",
+        "Less confidence",
+        "More missing data",
+        "A wrong formula"
+       ],
+       "answer": "More confidence in the prediction for that point",
+       "explain": "The page says a smaller interval implies more confidence.",
+       "topic": "Simple forecasting in Excel"
+      },
+      {
+       "question": "Why start a forecast before the last historical point?",
+       "kind": "choice",
+       "options": [
+        "To compare forecast with actual data and judge accuracy",
+        "To hide old data",
+        "To add seasonality",
+        "To make it look better"
+       ],
+       "answer": "To compare forecast with actual data and judge accuracy",
+       "explain": "The page says this gives a sense of prediction accuracy.",
+       "topic": "Simple forecasting in Excel"
+      },
+      {
+       "question": "Which data does this module use for practice?",
+       "kind": "choice",
+       "options": [
+        "Made-up clinic-level and supplier data",
+        "Real patient lists",
+        "Real staff records",
+        "Live supplier bank data"
+       ],
+       "answer": "Made-up clinic-level and supplier data",
+       "explain": "All practice data in the lessons is made up.",
+       "topic": "Tables and data validation"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

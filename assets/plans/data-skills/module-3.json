@@ -1,0 +1,1200 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Data skills at work: Excel, Power BI and SQL",
+  "goal": "Build trackers, clean data, make Power BI reports, write basic SQL and present numbers honestly, for analyst-leaning admin and office roles.",
+  "overview": {
+   "job": "Admin, data, reporting or project support roles that keep trackers and produce reports, in the NHS or elsewhere",
+   "personSpec": [
+    "Builds Excel trackers with tables, validation, lookups, PivotTables and simple forecasts",
+    "Checks and cleans data, including with Power Query",
+    "Builds and shares a basic Power BI report with a simple data model and DAX measures",
+    "Writes basic SQL queries with filters, grouping and joins",
+    "Presents data honestly, including run and SPC charts"
+   ],
+   "entryLevel": "Everyday Excel use is enough. No coding needed.",
+   "hours": 18.5,
+   "schedule": "At 8 to 10 hours a week, about two to three weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 3.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n- Module 5: about 3 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Offer to tidy or rebuild one team tracker, ask what reporting tools your employer licenses, and keep practising on made-up data, never live personal data.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Power BI",
+   "kind": "course",
+   "hours": 4.5,
+   "summary": "This module takes you from Power BI Desktop to a shared, secure report. It follows the Microsoft Learn PL-300 path: get and prepare data with Power Query, model it as a star schema, write simple DAX measures, design a report and share it safely with row-level security. All practice uses made-up clinic and supplier data. Sources are Microsoft Learn pages and videos, NHS Health Careers and Skills England, checked on 2026-12-16.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "Power BI and the PL-300 path",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain the difference between Power BI Desktop and the Power BI service.",
+      "By the end you can name the three per-user licence types and what a free licence cannot do.",
+      "By the end you can list the four PL-300 skill areas and their weightings.",
+      "By the end you can find the Microsoft Learn paths and prep videos for PL-300."
+     ],
+     "details": "## Two parts: Desktop and the service\n\nPower BI has a desktop app where you build reports and an online service where you publish and share them. Microsoft's page [Download Power BI Desktop](https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-get-the-desktop) says: \"Download Power BI Desktop for free to build advanced queries, models, and reports that visualize data. You can create data models, design reports, and share your work by publishing to the Power BI service.\"\n\nSome practical points from that page:\n\n- There are two ways to install: from the Microsoft Store, or as a direct download.\n- With the Store version, \"Admin privilege isn't required\". With a direct download, \"you must be an administrator for the installation to complete successfully.\"\n- \"Microsoft updates and releases Power BI Desktop monthly, incorporating customer feedback and new features. Only the latest version of Power BI Desktop is supported.\"\n\nOn a work PC, ask IT before you install anything, even from the Store. That is a course suggestion; your organisation's software rules come first. If you cannot install it at work, you can practise at home with made-up data.\n\n## Licences in one minute\n\nThe page [Power BI service features by license type](https://learn.microsoft.com/en-us/power-bi/fundamentals/service-features-license-type) says: \"There are three per user license types: Fabric (Free), Power BI Pro, and Power BI Premium Per User (PPU).\"\n\n- **Free licence:** \"Users with free licenses can use the Power BI service to connect to data and create reports and dashboards for their own use. They can't use the Power BI sharing or collaborating features with others, or publish content to other people's workspaces.\"\n- **Pro licence:** \"Users with this license type can share content and collaborate with other Power BI Pro users.\"\n\nYour organisation decides which licence you have. Lesson 4 covers sharing.\n\n## The PL-300 certification\n\nMicrosoft's certification for this work is [Microsoft Certified: Power BI Data Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/). The exam is PL-300. The page says a candidate \"should deliver actionable insights by working with available data and applying domain expertise.\" It lists four things you use Power BI to do:\n\n1. Prepare the data\n2. Model the data\n3. Visualize and analyze data\n4. Manage and secure Power BI\n\nIt adds: \"You should be proficient at using Power Query and Data Analysis Expressions (DAX).\" Module 2 introduced Power Query. Lesson 3 introduces DAX.\n\nThe [Study guide for Exam PL-300: Microsoft Power BI Data Analyst](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300) gives the weightings for \"Skills measured as of April 20, 2026\":\n\n| Skill area | Weight |\n|---|---|\n| Prepare the data | 25–30% |\n| Model the data | 25–30% |\n| Visualize and analyze the data | 25–30% |\n| Manage and secure Power BI | 15–20% |\n\nIt also says: \"A score of 700 or greater is required to pass.\"\n\nFacts from the certification page (as of 2026-12-16):\n\n- \"You will have 100 minutes to complete this assessment.\"\n- \"You can retake it 24 hours after the first attempt. For subsequent retakes, the amount of time varies.\"\n- \"We strongly recommend that you register for an exam with a personal MSA account.\" The page explains that with a work account, \"your exam records will be lost if you leave your organization\".\n- You can \"renew your certification at no cost by passing an online assessment on Microsoft Learn\".\n\nThe exam has a price. Module 5 covers the price and other routes. The exam is optional for this course.\n\n## Learning paths on Microsoft Learn\n\nMicrosoft Learn has learning paths that follow the same areas. Four of them say: \"This learning path can help you prepare for the Microsoft Certified: Data Analyst Associate certification.\" Note that this wording differs slightly from the certification's own title, \"Microsoft Certified: Power BI Data Analyst Associate\".\n\n- [Get started with Microsoft data analytics](https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/): four modules, including \"Get started building with Power BI\".\n- [Prepare data for analysis with Power BI](https://learn.microsoft.com/en-us/training/paths/prepare-data-power-bi/): three modules, starting with \"Get data in Power BI\".\n- [Model Data with Power BI](https://learn.microsoft.com/en-us/training/paths/model-data-power-bi/): modules include \"Configure a semantic model\" and \"Write DAX formulas for semantic models\".\n- [Design effective reports in Power BI](https://learn.microsoft.com/en-us/training/paths/power-bi-effective/): modules include \"Scope report design requirements\" and \"Design Power BI reports\".\n- [Manage and secure Power BI](https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/): modules include \"Manage workspaces in Power BI service\" and \"Choose a content distribution method\".\n\n## Exam prep videos\n\nMicrosoft Learn hosts a four-part Exam Readiness Zone series for PL-300, one episode per skill area. The first episode says its skills group \"will account for 25-30% of the questions you might encounter on the exam.\" The items below link all four.\n\n## Why it matters for jobs\n\nNHS Health Careers' [Data and analytics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics) page says: \"Data and analytics professionals in the NHS use data to support planning and operational decision-making.\" It lists data analyst tasks including: \"Share your findings through clear reports, dashboards, and visuals.\" The Skills England page for the Level 4 [Data analyst](https://skillsengland.education.gov.uk/apprenticeships/st0118-v1-1) standard says: \"This occupation is found in any employer in any sector that uses data to make business decisions.\" A structured path such as PL-300's skills list is a course suggestion for planning your learning, whether or not you take the exam.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask your line manager or the trust's information or BI team which Power BI tools you may use, and with what licence.\n2. Ask IT before installing Power BI Desktop on a work PC.\n3. Practise with made-up data until your trust agrees what real data you may use.\n4. Find out who publishes the reports you already view, and ask how they are built.\n\n**In a corporate office:**\n\n1. Check with IT which licence you have, so you know whether you can share.\n2. Install Power BI Desktop only through your company's approved route.\n3. Use the Microsoft Learn paths in order, starting with \"Get started with Microsoft data analytics\".\n4. Agree a small first report, such as spend by category, with your manager.\n",
+     "keyTerms": [
+      {
+       "term": "Power BI Desktop",
+       "definition": "The desktop app for building queries, models and reports, which you can publish to the Power BI service."
+      },
+      {
+       "term": "Power BI service",
+       "definition": "The online service where Power BI content is published and shared."
+      },
+      {
+       "term": "Free licence",
+       "definition": "Lets users create reports and dashboards for their own use, but not share or collaborate with others."
+      },
+      {
+       "term": "Pro licence",
+       "definition": "Lets users share content and collaborate with other Power BI Pro users."
+      },
+      {
+       "term": "PL-300",
+       "definition": "The exam for the Microsoft Certified: Power BI Data Analyst Associate certification."
+      },
+      {
+       "term": "DAX",
+       "definition": "Data Analysis Expressions, the formula language used in Power BI."
+      },
+      {
+       "term": "Learning path",
+       "definition": "A set of Microsoft Learn modules on one topic."
+      }
+     ],
+     "example": "A made-up admin officer plans eight weeks of Power BI learning.\n\n1. **Asks the BI team which licence and tools are allowed.** Why: a free licence cannot share, so it shapes what the officer can do at work.\n2. **Asks IT about installing Power BI Desktop, or practises at home.** Why: the direct download needs admin rights, and work PCs follow IT rules.\n3. **Prints the PL-300 skills list and ticks off topics.** Why: it gives a clear map of what to learn.\n4. **Works through the Microsoft Learn paths in order, one module a week.** Why: the paths follow the same skill areas as the exam.\n5. **Watches one Exam Readiness Zone episode after each skill area.** Why: the episodes summarise each area.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Download Power BI Desktop",
+       "url": "https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-get-the-desktop",
+       "source": "Microsoft Learn",
+       "section": "Install as an app from the Microsoft Store",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Power BI service features by license type",
+       "url": "https://learn.microsoft.com/en-us/power-bi/fundamentals/service-features-license-type",
+       "source": "Microsoft Learn",
+       "section": "Free per-user license",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Microsoft Certified: Power BI Data Analyst Associate",
+       "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+       "source": "Microsoft Learn",
+       "section": "Overview",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Get started with Microsoft data analytics",
+       "url": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 120,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Study guide for Exam PL-300: Microsoft Power BI Data Analyst",
+       "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300",
+       "source": "Microsoft Learn",
+       "section": "Skills at a glance",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "video",
+       "title": "Preparing for PL-300 - Prepare the Data (Part 1 of 4)",
+       "url": "https://learn.microsoft.com/en-us/shows/exam-readiness-zone/preparing-for-pl-300-prepare-the-data",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 11,
+       "section": "Chapters"
+      },
+      {
+       "type": "video",
+       "title": "Preparing for PL-300 - Model the Data (Part 2 of 4)",
+       "url": "https://learn.microsoft.com/en-us/shows/exam-readiness-zone/preparing-for-pl-300-model-the-data",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8,
+       "section": "Chapters"
+      },
+      {
+       "type": "video",
+       "title": "Preparing for PL-300 - Visualize and Analyze the Data (Part 3 of 4)",
+       "url": "https://learn.microsoft.com/en-us/shows/exam-readiness-zone/preparing-for-pl-300-visualize-and-analyze-the-data",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 14,
+       "section": "Chapters"
+      },
+      {
+       "type": "video",
+       "title": "Preparing for PL-300: Manage and secure Power BI (Part 4 of 4)",
+       "url": "https://learn.microsoft.com/en-us/shows/exam-readiness-zone/preparing-for-pl-300-manage-and-secure-power-bi",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "section": "Chapters"
+      },
+      {
+       "type": "video",
+       "title": "Power BI Update - December 2026",
+       "url": "https://www.youtube.com/watch?v=pczBKrWTrok",
+       "source": "Microsoft Power BI (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 18,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "practice task",
+       "title": "Make a PL-300 learning map",
+       "instructions": "Copy the four PL-300 skill areas and their weightings into a one-page table. Under each, list the matching Microsoft Learn learning path and one Exam Readiness Zone episode. Add a column for your planned week and one for 'done'.",
+       "doneWhen": "Your map covers all four skill areas, each with a path, a video and a planned week.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which tool do you use to build models and reports before publishing?",
+       "kind": "choice",
+       "options": [
+        "Power BI Desktop",
+        "Power BI mobile app",
+        "Microsoft Teams",
+        "SharePoint"
+       ],
+       "answer": "Power BI Desktop",
+       "explain": "The Desktop page says you build models and reports and publish to the service."
+      },
+      {
+       "question": "Which install route does not need admin privilege?",
+       "kind": "choice",
+       "options": [
+        "Microsoft Store",
+        "Direct download",
+        "Both need admin",
+        "Neither is possible"
+       ],
+       "answer": "Microsoft Store",
+       "explain": "The page says admin privilege isn't required for the Store version."
+      },
+      {
+       "question": "What can a free licence user not do?",
+       "kind": "choice",
+       "options": [
+        "Share or collaborate with others",
+        "Create reports for their own use",
+        "Connect to data",
+        "Create dashboards for their own use"
+       ],
+       "answer": "Share or collaborate with others",
+       "explain": "Free users can't use sharing or collaborating features."
+      },
+      {
+       "question": "Which PL-300 skill area has the lowest weighting?",
+       "kind": "choice",
+       "options": [
+        "Manage and secure Power BI",
+        "Prepare the data",
+        "Model the data",
+        "Visualize and analyze the data"
+       ],
+       "answer": "Manage and secure Power BI",
+       "explain": "It is 15–20%; the others are 25–30%."
+      },
+      {
+       "question": "What score is required to pass PL-300?",
+       "kind": "choice",
+       "options": [
+        "700 or greater",
+        "500 or greater",
+        "600 or greater",
+        "900 or greater"
+       ],
+       "answer": "700 or greater",
+       "explain": "The study guide says 700 or greater."
+      },
+      {
+       "question": "How long do you have for the PL-300 exam?",
+       "kind": "choice",
+       "options": [
+        "100 minutes",
+        "60 minutes",
+        "45 minutes",
+        "180 minutes"
+       ],
+       "answer": "100 minutes",
+       "explain": "The page says 100 minutes."
+      },
+      {
+       "question": "Which account does Microsoft strongly recommend for exam registration?",
+       "kind": "choice",
+       "options": [
+        "A personal MSA account",
+        "A work account",
+        "A shared team account",
+        "A guest account"
+       ],
+       "answer": "A personal MSA account",
+       "explain": "Records may be lost with a work account if you leave."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Explain to your manager, in under a minute, what PL-300 covers and why the course does not require you to sit it.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "Get and prepare data in Power BI",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain how Power Query is used inside Power BI Desktop.",
+      "By the end you can list the three parts of 'Prepare the data' in the PL-300 study guide.",
+      "By the end you can profile and set data types on a made-up export.",
+      "By the end you can split a flat export into a dimension table and a fact table."
+     ],
+     "details": "## Getting data in\n\nIn Power BI Desktop, getting and preparing data uses the same Power Query you met in Module 2. Microsoft's page [What Is Power Query?](https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query) lists \"Power Query Desktop: Available in desktop products such as Excel and Power BI Desktop.\" It says Power Query \"includes a graphical interface for getting data from sources and a Power Query editor for applying transformations.\"\n\nThe learning path [Prepare data for analysis with Power BI](https://learn.microsoft.com/en-us/training/paths/prepare-data-power-bi/) says: \"You'll learn how to use Power Query to extract data from different data sources, choose a storage mode, and connectivity type. You'll also learn to profile, clean, and load data into Power BI before you model your data.\" Its first module, \"Get data in Power BI\", covers how to \"Connect to data sources including Excel, relational databases, and NoSQL stores in Power BI.\"\n\n## What PL-300 expects here\n\nThe [Study guide for Exam PL-300: Microsoft Power BI Data Analyst](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300) splits \"Prepare the data\" into three parts:\n\n- **Get or connect to data.** For example, \"Identify and connect to data sources or a shared semantic model\" and \"Change data source settings, including credentials and privacy levels\".\n- **Profile and clean the data.** For example, \"Evaluate data, including data statistics and column properties\" and \"Resolve inconsistencies, unexpected or null values, and data quality issues\".\n- **Transform and load the data.** For example, \"Select appropriate column data types\", \"Merge and append queries\" and \"Create fact tables and dimension tables\".\n\nModule 2's quality dimensions and cleaning steps map straight onto 'Profile and clean the data'. That link is a course suggestion.\n\n## Profile before you trust\n\nThe second module in the path, \"Clean, transform, and load data in Power BI\", says: \"Use Power Query to clean and prepare data for analysis. Learn to simplify models, change data types, rename objects, pivot data, and profile columns to identify valuable data for deeper analytics.\"\n\nA sensible order (course suggestion, matching the study guide's three parts):\n\n1. Connect to the source.\n2. Look at the data: blanks, errors and odd values in each column.\n3. Fix data types, names and obvious errors.\n4. Shape the data into the tables you need.\n5. Load.\n\n## One flat export, or separate tables?\n\nExports often arrive as one wide table. Microsoft's [Understand star schema and the importance for Power BI](https://learn.microsoft.com/en-us/power-bi/guidance/star-schema) page says: \"When you source data from an export file or data extract, it's likely that it represents a denormalized set of data. In this case, use Power Query to transform and shape the source data into multiple normalized tables.\"\n\nIn plain words (course summary): split repeated descriptions, such as clinic name and specialty, into their own small table, and keep the events in the main table. Lesson 3 explains why.\n\n## Relationships can appear on load\n\nThe page [Create and Manage Relationships in Power BI Desktop](https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-create-and-manage-relationships) says: \"If you query two or more tables at the same time, when the data is loaded, Power BI Desktop attempts to find and create relationships for you.\" Always check what it created. Lesson 3 covers relationships in detail.\n\n## Made-up example: clinic sessions\n\nAll data in this lesson is made up for practice. Never use real patient, staff or supplier data for practice.\n\nA made-up export, SessionsExport.csv, has one row per clinic session:\n\n| SessionDate | ClinicCode | ClinicName | Specialty | SlotsAvailable | SlotsUsed | HospCancelled |\n|---|---|---|---|---|---|---|\n| 02/03/2027 | DERM-A | Dermatology A | Dermatology | 12 | 11 | 1 |\n| 02/03/2027 | CARD-B | Cardiology B | Cardiology | 10 | 9 | 0 |\n| 09/03/2027 | DERM-A | Dermatology A | Dermatology | 12 | 10 | 2 |\n\nPlan (course suggestion):\n\n1. Get data from the CSV and open Transform data (the Power Query editor).\n2. Set types: SessionDate as date, counts as whole numbers, text as text.\n3. Check each column for blanks and errors.\n4. Make a reference copy of the query called Clinics. Keep only ClinicCode, ClinicName and Specialty, then remove duplicates.\n5. In the original query, now called Sessions, remove ClinicName and Specialty. Keep ClinicCode as the link.\n6. Close and apply.\n\nYou now have a small Clinics table and a Sessions table. That is the start of a star schema.\n\n## Why it matters for jobs\n\nNHS Health Careers' [Data and analytics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics) page lists data analyst tasks including \"Get the data ready so it can be analysed.\" The Skills England page for the Level 4 [Data analyst](https://skillsengland.education.gov.uk/apprenticeships/st0118-v1-1) standard lists knowledge of \"approaches to combining data from different sources\". The PL-300 study guide gives \"Prepare the data\" a weighting of 25–30%.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Use only extracts your role allows, and check with your information governance lead before connecting Power BI to any patient-level source.\n2. Prefer counts by clinic or session for practice and early reports.\n3. Name each applied step clearly, so the BI team can review your work.\n4. Record where each source comes from and when it was last refreshed.\n\n**In a corporate office:**\n\n1. Connect to the approved copy of the spend or order data, not a personal download.\n2. Split supplier details into a Suppliers table and keep orders in an Orders table.\n3. Check data types before loading, especially dates and amounts.\n4. Keep the Power BI file in the team's shared location with a short Read Me.\n",
+     "keyTerms": [
+      {
+       "term": "Get data",
+       "definition": "Connecting Power BI Desktop to a data source."
+      },
+      {
+       "term": "Power Query editor",
+       "definition": "The editor in Power BI Desktop for applying transformations."
+      },
+      {
+       "term": "Data profiling",
+       "definition": "Looking at column statistics and properties to find quality issues before loading."
+      },
+      {
+       "term": "Denormalized data",
+       "definition": "Data where descriptions are repeated on every row, typical of exports."
+      },
+      {
+       "term": "Normalized tables",
+       "definition": "Tables that reduce repeated data, for example by storing a key instead of full details."
+      },
+      {
+       "term": "Close and apply",
+       "definition": "Finishing in the Power Query editor and loading the data into the model."
+      }
+     ],
+     "example": "A made-up clinic admin brings a session export into Power BI.\n\n1. **Gets data from the CSV and opens Transform data.** Why: cleaning happens before loading.\n2. **Sets SessionDate to date and counts to whole numbers.** Why: wrong types break sums and date filters.\n3. **Checks columns for blanks and errors.** Why: the study guide expects you to resolve null values and quality issues.\n4. **Creates a Clinics query with one row per clinic.** Why: clinic name and specialty repeat on every session row.\n5. **Removes those columns from Sessions, keeping ClinicCode.** Why: the code links the two tables.\n6. **Closes and applies, then checks the relationship Power BI created.** Why: autodetect is a guess and must be checked.",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "Prepare data for analysis with Power BI",
+       "url": "https://learn.microsoft.com/en-us/training/paths/prepare-data-power-bi/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 180,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Study guide for Exam PL-300: Microsoft Power BI Data Analyst",
+       "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300",
+       "source": "Microsoft Learn",
+       "section": "Prepare the data (25–30%)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Understand star schema and the importance for Power BI",
+       "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+       "source": "Microsoft Learn",
+       "section": "Normalization vs. denormalization",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "video",
+       "title": "Preparing for PL-300 - Prepare the Data (Part 1 of 4)",
+       "url": "https://learn.microsoft.com/en-us/shows/exam-readiness-zone/preparing-for-pl-300-prepare-the-data",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 11,
+       "section": "Chapters"
+      },
+      {
+       "type": "practice task",
+       "title": "Prepare a made-up session export in Power BI Desktop",
+       "instructions": "Create a made-up CSV of 20 clinic sessions using the lesson's columns (no patient data). In Power BI Desktop, get the data, set types, check for blanks and errors, create a Clinics table with one row per clinic, and keep a Sessions table with ClinicCode. Close and apply.",
+       "doneWhen": "The model has a Clinics table with unique ClinicCode values and a Sessions table with correct data types.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which engine does Power BI Desktop use to get and transform data?",
+       "kind": "choice",
+       "options": [
+        "Power Query",
+        "Power Automate",
+        "Power Apps",
+        "Power Pivot only"
+       ],
+       "answer": "Power Query",
+       "explain": "Power Query Desktop is available in Excel and Power BI Desktop."
+      },
+      {
+       "question": "Which of these is part of 'Profile and clean the data' in the study guide?",
+       "kind": "choice",
+       "options": [
+        "Resolve inconsistencies, unexpected or null values, and data quality issues",
+        "Configure bookmarks",
+        "Assign workspace roles",
+        "Create calculation groups"
+       ],
+       "answer": "Resolve inconsistencies, unexpected or null values, and data quality issues",
+       "explain": "This is listed under Profile and clean the data."
+      },
+      {
+       "question": "What is the weighting for 'Prepare the data'?",
+       "kind": "choice",
+       "options": [
+        "25–30%",
+        "15–20%",
+        "40–45%",
+        "5–10%"
+       ],
+       "answer": "25–30%",
+       "explain": "The study guide gives 25–30%."
+      },
+      {
+       "question": "What does Microsoft say an export file is likely to be?",
+       "kind": "choice",
+       "options": [
+        "A denormalized set of data",
+        "A star schema",
+        "A semantic model",
+        "A calculated table"
+       ],
+       "answer": "A denormalized set of data",
+       "explain": "The star schema page says exports are likely denormalized."
+      },
+      {
+       "question": "What does Power BI Desktop try to do when you load two or more tables together?",
+       "kind": "choice",
+       "options": [
+        "Find and create relationships",
+        "Delete duplicates",
+        "Publish the report",
+        "Create DAX measures"
+       ],
+       "answer": "Find and create relationships",
+       "explain": "The relationships page describes autodetect during load."
+      },
+      {
+       "question": "In the lesson's plan, what is the first step after getting data?",
+       "kind": "choice",
+       "options": [
+        "Set data types",
+        "Publish to the service",
+        "Create a measure",
+        "Share the report"
+       ],
+       "answer": "Set data types",
+       "explain": "The plan sets types right after opening the editor."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Explain why you would split clinic names into their own table rather than keep them on every session row.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Model data and DAX basics",
+     "minutes": 70,
+     "outcomes": [
+      "By the end you can sort model tables into facts and dimensions.",
+      "By the end you can create and check a many-to-one relationship.",
+      "By the end you can explain the difference between a measure and a calculated column.",
+      "By the end you can write simple SUM and ratio measures in DAX."
+     ],
+     "details": "## Facts and dimensions\n\nMicrosoft's [Understand star schema and the importance for Power BI](https://learn.microsoft.com/en-us/power-bi/guidance/star-schema) page explains the model shape Power BI works best with. Star schema \"requires modelers to classify their model tables as either dimension or fact.\"\n\n- \"Dimension tables describe business entities—the things you model.\" The page says they \"can include products, people, places, and concepts including time itself.\"\n- \"Fact tables store observations or events\". A fact table \"contains dimension key columns that relate to dimension tables, and numeric measure columns.\"\n\nThe page links this to how reports work: \"Dimension tables enable filtering and grouping.\" \"Fact tables enable summarization.\"\n\nIt also warns: \"Avoid mixing the two types together for a single table.\"\n\nIn the made-up model from Lesson 2 (course mapping):\n\n- **Clinics** is a dimension: one row per clinic, with name and specialty.\n- **Sessions** is a fact table: one row per session, with counts.\n- A **Date** table would be a second dimension. The star schema page says: \"The most consistent table you'll find in a star schema is a date dimension table.\"\n\n## Relationships\n\nThe page [Create and Manage Relationships in Power BI Desktop](https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-create-and-manage-relationships) says: \"Relationships between those tables are necessary to accurately calculate results and display the correct information in your reports.\"\n\nTo make one by hand: \"On the Modeling tab, select Manage relationships > New.\" Or, in Model view, \"you can drag and drop a column from one table to a column in another table to create a relationship.\"\n\nCardinality matters. The page says: \"Many to one (*:1): A many-to-one relationship is the most common, default type of relationship.\" In our model, many Sessions rows relate to one Clinics row.\n\nIf both columns have repeats you will see an error. The page explains: \"At least one table in a relationship must have a distinct, unique list of key values\". This is why Lesson 2 removed duplicates from Clinics.\n\n## DAX: the formula language\n\nThe [DAX overview](https://learn.microsoft.com/en-us/dax/dax-overview) page says: \"Data Analysis Expressions (DAX) is a formula expression language used in Analysis Services, Power BI, and Power Pivot in Excel.\" It adds: \"DAX formulas are used in measures, calculated columns, calculated tables, and row-level security.\"\n\nThe [Measures in Power BI Desktop](https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-measures) page reassures Excel users: \"DAX formulas are a lot like Excel formulas. DAX even has many of the same functions as Excel, such as DATE, SUM, and LEFT. But the DAX functions are meant to work with relational data like you find in Power BI Desktop.\"\n\n## Measures and calculated columns\n\nThese are the two things beginners build most. The DAX overview explains both:\n\n- **Measures:** \"Measures are dynamic calculation formulas where the results change depending on context.\" Its example is `Total Sales = SUM([Sales Amount])`.\n- **Calculated columns:** \"When a calculated column contains a valid DAX formula, values are calculated for each row as soon as the formula is entered.\"\n\nSo (course summary): use a measure for totals and rates that should change with filters and slicers; use a calculated column when you need a fixed value on every row, for example a label to group by.\n\nThe measures page adds a learning shortcut. Quick measures \"are ready-made measures you can select from dialogs. They're a good way to quickly create measures, and also a good way to learn DAX syntax, because their automatically created DAX formulas are available to review.\"\n\n### Made-up measures for the clinic model\n\nAll data in this lesson is made up for practice. Never use real patient, staff or supplier data for practice.\n\n```\nTotal Slots = SUM(Sessions[SlotsAvailable])\nSlots Used = SUM(Sessions[SlotsUsed])\nHospital Cancellations = SUM(Sessions[HospCancelled])\nUtilisation % = DIVIDE([Slots Used], [Total Slots])\n```\n\nPut Utilisation % in a table visual with Clinics[Specialty]. Because it is a measure, each row recalculates for that specialty. Add a slicer on month, and it recalculates again. This is what 'results change depending on context' means in practice.\n\n## Context, briefly\n\nThe DAX overview says: \"There are different types of context: row context, query context, and filter context.\" It says row context can be thought of as \"the current row\". Filters and slicers create filter context. The learning path [Model Data with Power BI](https://learn.microsoft.com/en-us/training/paths/model-data-power-bi/) goes further, with a module called \"Modify DAX filter context in semantic models\".\n\n## Why it matters for jobs\n\nThe PL-300 [Study guide for Exam PL-300: Microsoft Power BI Data Analyst](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300) gives \"Model the data\" a weighting of 25–30%. It includes \"Define a relationship's cardinality and cross-filter direction\" and \"Create a measure by using quick measures\". The Skills England page for the Level 4 [Data analyst](https://skillsengland.education.gov.uk/apprenticeships/st0118-v1-1) standard lists knowledge of \"data architecture\". Course suggestion: keep your first models small, and check them against a known total.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Agree the definitions behind each measure (for example, what counts as a used slot) with the service manager, and write them in the measure's description.\n2. Check one measure against a known figure, such as your Excel tracker or a SlicerDicer count.\n3. Keep dimension tables small and tidy: one row per clinic, one row per specialty.\n4. Ask the BI team to review your model before anyone relies on it.\n\n**In a corporate office:**\n\n1. Build Suppliers and Date dimensions and an Orders fact table.\n2. Create measures for Total Spend and Order Count, and a rate such as average order value.\n3. Check totals against the finance system's report for the same period.\n4. Name measures clearly and group them in one place.\n",
+     "keyTerms": [
+      {
+       "term": "Star schema",
+       "definition": "A modelling approach that classifies tables as dimension or fact."
+      },
+      {
+       "term": "Dimension table",
+       "definition": "A table that describes business entities, used for filtering and grouping."
+      },
+      {
+       "term": "Fact table",
+       "definition": "A table that stores observations or events, used for summarising."
+      },
+      {
+       "term": "Relationship",
+       "definition": "A link between two tables needed to calculate results correctly."
+      },
+      {
+       "term": "Many to one (*:1)",
+       "definition": "The most common, default relationship type."
+      },
+      {
+       "term": "Measure",
+       "definition": "A dynamic DAX calculation whose result changes depending on context."
+      },
+      {
+       "term": "Calculated column",
+       "definition": "A DAX column whose values are calculated for each row."
+      },
+      {
+       "term": "Quick measures",
+       "definition": "Ready-made measures chosen from dialogs, with DAX you can review."
+      }
+     ],
+     "example": "A made-up admin officer builds a slot-use model.\n\n1. **Marks Clinics as a dimension and Sessions as a fact table.** Why: dimensions filter and group; facts are summarised.\n2. **Checks the relationship is many-to-one from Sessions to Clinics on ClinicCode.** Why: many sessions belong to one clinic.\n3. **Creates Total Slots and Slots Used as measures.** Why: measures recalculate for each filter and slicer.\n4. **Creates Utilisation % from the two measures.** Why: a rate should be worked out from totals, not averaged row by row.\n5. **Tries a quick measure and reads its DAX.** Why: Microsoft says quick measures are a good way to learn syntax.\n6. **Checks the total against the Excel tracker.** Why: a wrong relationship or filter shows up as a mismatch.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Understand star schema and the importance for Power BI",
+       "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+       "source": "Microsoft Learn",
+       "section": "Star schema overview",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Create and Manage Relationships in Power BI Desktop",
+       "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-create-and-manage-relationships",
+       "source": "Microsoft Learn",
+       "section": "Create a relationship manually",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "DAX overview",
+       "url": "https://learn.microsoft.com/en-us/dax/dax-overview",
+       "source": "Microsoft Learn",
+       "section": "Measures",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Measures in Power BI Desktop",
+       "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-measures",
+       "source": "Microsoft Learn",
+       "section": "DAX",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Write DAX Formulas for Power BI Semantic Models",
+       "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 60
+      },
+      {
+       "type": "video",
+       "title": "Preparing for PL-300 - Model the Data (Part 2 of 4)",
+       "url": "https://learn.microsoft.com/en-us/shows/exam-readiness-zone/preparing-for-pl-300-model-the-data",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8,
+       "section": "Chapters"
+      },
+      {
+       "type": "practice task",
+       "title": "Add measures to a made-up clinic model",
+       "instructions": "In the model from Lesson 2, check the Sessions to Clinics relationship. Create the four measures from the lesson. Build a table visual with Specialty and the measures, and add a slicer on SessionDate. Try one quick measure and copy its DAX into a note.",
+       "doneWhen": "The relationship is many-to-one, the measures change when you use the slicer, and the totals match the source data.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which table type describes business entities?",
+       "kind": "choice",
+       "options": [
+        "Dimension table",
+        "Fact table",
+        "Calculated table",
+        "Bridge table"
+       ],
+       "answer": "Dimension table",
+       "explain": "The star schema page says dimension tables describe business entities."
+      },
+      {
+       "question": "Which table type enables summarization?",
+       "kind": "choice",
+       "options": [
+        "Fact table",
+        "Dimension table",
+        "Date table only",
+        "Lookup table only"
+       ],
+       "answer": "Fact table",
+       "explain": "The page says fact tables enable summarization."
+      },
+      {
+       "question": "What is the most common, default relationship type?",
+       "kind": "choice",
+       "options": [
+        "Many to one (*:1)",
+        "One to one (1:1)",
+        "Many to many (*:*)",
+        "No relationship"
+       ],
+       "answer": "Many to one (*:1)",
+       "explain": "The relationships page says many-to-one is most common."
+      },
+      {
+       "question": "What must at least one table in a relationship have?",
+       "kind": "choice",
+       "options": [
+        "A distinct, unique list of key values",
+        "A date column",
+        "A measure",
+        "A calculated column"
+       ],
+       "answer": "A distinct, unique list of key values",
+       "explain": "The page says at least one table needs unique key values."
+      },
+      {
+       "question": "What is a measure?",
+       "kind": "choice",
+       "options": [
+        "A dynamic formula whose results change depending on context",
+        "A fixed value stored on each row",
+        "A type of chart",
+        "A data source"
+       ],
+       "answer": "A dynamic formula whose results change depending on context",
+       "explain": "The DAX overview defines measures this way."
+      },
+      {
+       "question": "When are calculated column values calculated?",
+       "kind": "choice",
+       "options": [
+        "For each row, as soon as the formula is entered",
+        "Only when a slicer changes",
+        "Only when published",
+        "Never"
+       ],
+       "answer": "For each row, as soon as the formula is entered",
+       "explain": "The DAX overview says values are calculated for each row."
+      },
+      {
+       "question": "Why does Microsoft suggest quick measures for learners?",
+       "kind": "choice",
+       "options": [
+        "Their automatically created DAX formulas are available to review",
+        "They avoid relationships",
+        "They need no data",
+        "They are faster than Excel"
+       ],
+       "answer": "Their automatically created DAX formulas are available to review",
+       "explain": "The measures page says this."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Explain to a colleague why Utilisation % should be a measure, not a calculated column, using the made-up clinic model.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l4",
+     "title": "Reports, sharing and security",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can plan a simple first report page for a named audience.",
+      "By the end you can choose a sharing method and state its licence needs.",
+      "By the end you can explain why Publish to web must not be used for internal data.",
+      "By the end you can describe the four steps to set up row-level security and who it applies to."
+     ],
+     "details": "## Design for the reader\n\nThe learning path [Design effective reports in Power BI](https://learn.microsoft.com/en-us/training/paths/power-bi-effective/) begins with \"Scope report design requirements\", which it describes as: \"Identify your audience, choose suitable report types, and define interface and experience requirements to effectively plan your report design.\" The next module, \"Design Power BI reports\", aims for reports that are \"visually appealing and easy to understand with consistent report structure, interactive objects, and filtering.\"\n\nModule 5 covers how to choose and label charts honestly. For now, a simple first page (course suggestion):\n\n- Three or four headline numbers (cards), such as Total Slots, Slots Used and Utilisation %.\n- One bar chart by specialty.\n- One line chart by month.\n- A slicer for month or specialty.\n\n## Sharing: know the options\n\nMicrosoft's page [Share and Collaborate on Power BI Reports and Dashboards](https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-share-dashboards) gives a table of methods. Key rows:\n\n| Scenario | Best method | Requirements |\n|---|---|---|\n| Share a specific report or dashboard with named people | Direct link or access | Pro/PPU license or Premium capacity |\n| Distribute polished content to a large team or your whole org | Publish an app | Pro/PPU license to publish; free license to consume in Premium/Fabric capacity |\n| Co-author or collaborate on content with a team | Workspace | Assign workspace roles (Admin, Member, Contributor) |\n\nIt also has an important warning: \"When you share a report, you also share access to its underlying semantic model.\" It goes on: \"By default, a report consumer's read access isn't restricted to the elements and data visible in the report.\"\n\nIn plain words (course summary): hiding a column in a visual does not hide it from people you share with. Use the security features below, and only share with people who should see the data.\n\n## Never use Publish to web for internal data\n\nThe page [Publish to web from Power BI](https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-publish-to-web) says: \"When you use Publish to web, anyone on the Internet can view your published report or visual. Viewing requires no authentication.\" It also says that \"anyone can access the underlying data in your model even if your report does not display it.\"\n\nFor internal reports, it points to secure options: \"Use the Embed or Embed in SharePoint Online options. These options ensure that all permissions and data security are enforced when your users view your internal data.\" You may already use SharePoint lightly, so this is a familiar route. The page also says: \"Your Power BI administrator must enable the Publish to web tenant setting.\"\n\n## Row-level security (RLS)\n\nThe page [Row-level security (RLS) with Power BI](https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security) says: \"Row-level security (RLS) restricts data access for specific users of a Power BI semantic model.\" Its high-level workflow is:\n\n1. \"Define roles and rules in Power BI Desktop using DAX filter expressions.\"\n2. \"Publish the semantic model and report to the Power BI service.\"\n3. \"Add members to roles in the Power BI service.\"\n4. \"Validate by using the Test as role feature to confirm data filtering works as expected.\"\n\nOne rule surprises many people. The page says: \"RLS only restricts data access for users with Viewer permissions. It doesn't apply to workspace Admin, Member, or Contributor roles.\"\n\nMade-up example: a role called Dermatology with the rule `[Specialty] = \"Dermatology\"` on the Clinics table. A dermatology service manager added to that role, with the Viewer role in the workspace, sees only dermatology sessions. All data in this lesson is made up for practice. Never use real patient, staff or supplier data for practice.\n\n## What PL-300 expects here\n\nThe [Study guide for Exam PL-300: Microsoft Power BI Data Analyst](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300) area \"Manage and secure Power BI (15–20%)\" includes \"Assign workspace roles\", \"Implement row-level security roles\" and \"Choose a distribution method\". The path [Manage and secure Power BI](https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/) covers these, starting with \"Manage workspaces in Power BI service\".\n\n## Why it matters for jobs\n\nNHS Health Careers' [Data and analytics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics) page lists data analyst tasks including \"Share your findings through clear reports, dashboards, and visuals.\" Its must-have skills include being \"Able to explain data clearly to both technical and non-technical people.\" The Skills England page for the Level 4 [Data analyst](https://skillsengland.education.gov.uk/apprenticeships/st0118-v1-1) standard lists the duty to \"Produce performance dashboards and reports\". Course suggestion: plan who should see what before you share any report.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Before sharing any report, check with your information governance lead what data it may show and to whom.\n2. Share through a workspace or app your trust has set up, never through Publish to web.\n3. Use RLS where different teams should see different services, and test each role.\n4. Give people the Viewer role unless they need to edit, since RLS only applies to Viewers.\n\n**In a corporate office:**\n\n1. Share spend reports only with budget holders and finance staff who need them.\n2. Use RLS so each budget holder sees only their own cost centres.\n3. Embed reports in the team's SharePoint site rather than sending files by email.\n4. Review who has access each quarter and remove leavers.\n",
+     "keyTerms": [
+      {
+       "term": "Workspace",
+       "definition": "A place in the Power BI service where a team co-authors content, with roles such as Admin, Member and Contributor."
+      },
+      {
+       "term": "App",
+       "definition": "A way to distribute polished content to a large team or a whole organisation."
+      },
+      {
+       "term": "Semantic model",
+       "definition": "The model behind a report; sharing a report also shares access to it."
+      },
+      {
+       "term": "Publish to web",
+       "definition": "An option that lets anyone on the internet view a report with no authentication."
+      },
+      {
+       "term": "Embed in SharePoint Online",
+       "definition": "A secure embed option that enforces permissions and data security."
+      },
+      {
+       "term": "Row-level security (RLS)",
+       "definition": "Restricts data access for specific users of a semantic model, using roles and DAX filters."
+      },
+      {
+       "term": "Test as role",
+       "definition": "A feature to check that RLS filtering works as expected."
+      }
+     ],
+     "example": "A made-up outpatient team shares a slot-use report.\n\n1. **Agrees the audience: service managers, one per specialty.** Why: the design path starts by identifying your audience.\n2. **Builds a one-page report: cards, a bar chart by specialty, a line chart by month and a month slicer.** Why: a simple page answers the main questions.\n3. **Creates an RLS role per specialty with a DAX filter.** Why: sharing a report shares the model, so rows must be restricted.\n4. **Publishes to the team workspace and gives managers the Viewer role.** Why: RLS only applies to Viewers.\n5. **Tests each role with Test as role.** Why: Microsoft's workflow ends with validation.\n6. **Embeds the report in the team's SharePoint site.** Why: embed options enforce permissions, unlike Publish to web.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Share and Collaborate on Power BI Reports and Dashboards",
+       "url": "https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-share-dashboards",
+       "source": "Microsoft Learn",
+       "section": "Choose a sharing method",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Publish to web from Power BI",
+       "url": "https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-publish-to-web",
+       "source": "Microsoft Learn",
+       "section": "Publish to web from Power BI",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Row-level security (RLS) with Power BI",
+       "url": "https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security",
+       "source": "Microsoft Learn",
+       "section": "Define roles and rules in Power BI Desktop",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Design effective reports in Power BI",
+       "url": "https://learn.microsoft.com/en-us/training/paths/power-bi-effective/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 150
+      },
+      {
+       "type": "course",
+       "title": "Manage and secure Power BI",
+       "url": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 180
+      },
+      {
+       "type": "video",
+       "title": "Preparing for PL-300 - Visualize and Analyze the Data (Part 3 of 4)",
+       "url": "https://learn.microsoft.com/en-us/shows/exam-readiness-zone/preparing-for-pl-300-visualize-and-analyze-the-data",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 14,
+       "section": "Chapters"
+      },
+      {
+       "type": "video",
+       "title": "Preparing for PL-300: Manage and secure Power BI (Part 4 of 4)",
+       "url": "https://learn.microsoft.com/en-us/shows/exam-readiness-zone/preparing-for-pl-300-manage-and-secure-power-bi",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "section": "Chapters"
+      },
+      {
+       "type": "practice task",
+       "title": "Build and secure a made-up report",
+       "instructions": "Using the made-up clinic model, build one report page with three cards, a bar chart by specialty, a line chart by month and a slicer. In Power BI Desktop, create two RLS roles that filter Clinics[Specialty], and use the View as role feature to check each one. Write a three-line sharing plan saying who gets which role and why Publish to web is not used.",
+       "doneWhen": "The page shows the agreed visuals, each role shows only its own specialty, and the sharing plan names the method and roles.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What else do you share when you share a report?",
+       "kind": "choice",
+       "options": [
+        "Access to its underlying semantic model",
+        "Your Windows password",
+        "Only a picture of the report",
+        "Nothing else"
+       ],
+       "answer": "Access to its underlying semantic model",
+       "explain": "The sharing page says you also share access to the semantic model."
+      },
+      {
+       "question": "Which method suits distributing polished content to a whole organisation?",
+       "kind": "choice",
+       "options": [
+        "Publish an app",
+        "Publish to web",
+        "Email a PBIX file",
+        "Direct link"
+       ],
+       "answer": "Publish an app",
+       "explain": "The sharing table lists Publish an app."
+      },
+      {
+       "question": "Who can view a report shared with Publish to web?",
+       "kind": "choice",
+       "options": [
+        "Anyone on the Internet, with no authentication",
+        "Only workspace members",
+        "Only Pro users",
+        "Only Viewers"
+       ],
+       "answer": "Anyone on the Internet, with no authentication",
+       "explain": "The page says anyone on the Internet can view it."
+      },
+      {
+       "question": "Which options does Microsoft suggest for secure internal embedding?",
+       "kind": "choice",
+       "options": [
+        "Embed or Embed in SharePoint Online",
+        "Publish to web",
+        "Export to PDF",
+        "Copy to clipboard"
+       ],
+       "answer": "Embed or Embed in SharePoint Online",
+       "explain": "The Publish to web page points to these."
+      },
+      {
+       "question": "What is the first step in the RLS workflow?",
+       "kind": "choice",
+       "options": [
+        "Define roles and rules in Power BI Desktop using DAX filter expressions",
+        "Add members in the service",
+        "Publish the report",
+        "Use Test as role"
+       ],
+       "answer": "Define roles and rules in Power BI Desktop using DAX filter expressions",
+       "explain": "The RLS page lists defining roles first."
+      },
+      {
+       "question": "To which users does RLS restrict data?",
+       "kind": "choice",
+       "options": [
+        "Users with Viewer permissions",
+        "Workspace Admins",
+        "Workspace Members",
+        "Workspace Contributors"
+       ],
+       "answer": "Users with Viewer permissions",
+       "explain": "RLS doesn't apply to Admin, Member or Contributor."
+      },
+      {
+       "question": "Which licence is needed to share a report by direct link?",
+       "kind": "choice",
+       "options": [
+        "Pro/PPU license or Premium capacity",
+        "Free licence only",
+        "No licence",
+        "An Office licence"
+       ],
+       "answer": "Pro/PPU license or Premium capacity",
+       "explain": "The sharing table lists this requirement."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d4",
+       "question": "A colleague wants to put a clinic report on the public website using Publish to web. Explain in plain words why not, and what to do instead.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers Power BI Desktop and the PL-300 path, getting and preparing data, modelling and DAX basics, and reports, sharing and security. You need 70% to pass. The capstone task builds a full made-up report from export to secure sharing plan.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a made-up slot-use report in Power BI",
+       "instructions": "Using made-up data only: 1) Write a one-page learning map for PL-300 (Lesson 1). 2) Load a made-up session export and split it into Clinics and Sessions (Lesson 2). 3) Add a relationship and four measures, and check totals against the source (Lesson 3). 4) Build one report page, add two RLS roles, test them, and write a short sharing plan that does not use Publish to web (Lesson 4).",
+       "doneWhen": "The report loads, totals match the source, each RLS role shows only its own data, and the sharing plan names the method and roles.",
+       "minutes": 90,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How often does Microsoft release Power BI Desktop?",
+       "kind": "choice",
+       "options": [
+        "Monthly",
+        "Yearly",
+        "Every five years",
+        "Only once"
+       ],
+       "answer": "Monthly",
+       "explain": "The download page says monthly.",
+       "topic": "Power BI and the PL-300 path"
+      },
+      {
+       "question": "Which version of Power BI Desktop is supported?",
+       "kind": "choice",
+       "options": [
+        "Only the latest version",
+        "Any version",
+        "Only the 32-bit version",
+        "Only the msi version"
+       ],
+       "answer": "Only the latest version",
+       "explain": "The page says only the latest version is supported.",
+       "topic": "Power BI and the PL-300 path"
+      },
+      {
+       "question": "How many per-user licence types are there?",
+       "kind": "choice",
+       "options": [
+        "Three",
+        "Two",
+        "Four",
+        "Five"
+       ],
+       "answer": "Three",
+       "explain": "Fabric (Free), Pro and PPU.",
+       "topic": "Power BI and the PL-300 path"
+      },
+      {
+       "question": "Which two tools should a PL-300 candidate be proficient in?",
+       "kind": "choice",
+       "options": [
+        "Power Query and DAX",
+        "Word and PowerPoint",
+        "Python and R",
+        "Access and Visio"
+       ],
+       "answer": "Power Query and DAX",
+       "explain": "The certification page says Power Query and DAX.",
+       "topic": "Power BI and the PL-300 path"
+      },
+      {
+       "question": "When can you first retake PL-300 after failing?",
+       "kind": "choice",
+       "options": [
+        "24 hours after the first attempt",
+        "One week later",
+        "One month later",
+        "One year later"
+       ],
+       "answer": "24 hours after the first attempt",
+       "explain": "The page says 24 hours.",
+       "topic": "Power BI and the PL-300 path"
+      },
+      {
+       "question": "How can you renew the certification?",
+       "kind": "choice",
+       "options": [
+        "By passing an online assessment on Microsoft Learn, at no cost",
+        "By resitting the full exam",
+        "By paying a fee",
+        "It never expires"
+       ],
+       "answer": "By passing an online assessment on Microsoft Learn, at no cost",
+       "explain": "The page says renew at no cost by passing an online assessment.",
+       "topic": "Power BI and the PL-300 path"
+      },
+      {
+       "question": "Which part of 'Prepare the data' includes 'Merge and append queries'?",
+       "kind": "choice",
+       "options": [
+        "Transform and load the data",
+        "Get or connect to data",
+        "Profile and clean the data",
+        "Secure and govern"
+       ],
+       "answer": "Transform and load the data",
+       "explain": "The study guide lists it under Transform and load.",
+       "topic": "Get and prepare data in Power BI"
+      },
+      {
+       "question": "Which learning path module covers connecting to Excel and relational databases?",
+       "kind": "choice",
+       "options": [
+        "Get data in Power BI",
+        "Design Power BI reports",
+        "Create dashboards in Power BI",
+        "Configure a semantic model"
+       ],
+       "answer": "Get data in Power BI",
+       "explain": "That module covers connecting to data sources.",
+       "topic": "Get and prepare data in Power BI"
+      },
+      {
+       "question": "What does Microsoft suggest doing with a denormalized export?",
+       "kind": "choice",
+       "options": [
+        "Use Power Query to shape it into multiple normalized tables",
+        "Load it as one table always",
+        "Delete it",
+        "Publish it to web"
+       ],
+       "answer": "Use Power Query to shape it into multiple normalized tables",
+       "explain": "The star schema page says this.",
+       "topic": "Get and prepare data in Power BI"
+      },
+      {
+       "question": "In the lesson's example, which column links Sessions to Clinics?",
+       "kind": "choice",
+       "options": [
+        "ClinicCode",
+        "SlotsUsed",
+        "SessionDate",
+        "HospCancelled"
+       ],
+       "answer": "ClinicCode",
+       "explain": "ClinicCode is kept as the link.",
+       "topic": "Get and prepare data in Power BI"
+      },
+      {
+       "question": "What does 'Profile and clean the data' include?",
+       "kind": "choice",
+       "options": [
+        "Evaluate data, including data statistics and column properties",
+        "Configure sync slicers",
+        "Apply sensitivity labels",
+        "Create calculation groups"
+       ],
+       "answer": "Evaluate data, including data statistics and column properties",
+       "explain": "The study guide lists this.",
+       "topic": "Get and prepare data in Power BI"
+      },
+      {
+       "question": "What does the star schema page say about mixing table types?",
+       "kind": "choice",
+       "options": [
+        "Avoid mixing the two types together for a single table",
+        "Always mix them",
+        "Mix them for speed",
+        "It does not matter"
+       ],
+       "answer": "Avoid mixing the two types together for a single table",
+       "explain": "The page says to avoid mixing.",
+       "topic": "Model data and DAX basics"
+      },
+      {
+       "question": "Which table does the star schema page call the most consistent in a star schema?",
+       "kind": "choice",
+       "options": [
+        "A date dimension table",
+        "A sales fact table",
+        "A calculated table",
+        "A security table"
+       ],
+       "answer": "A date dimension table",
+       "explain": "The page names the date dimension table.",
+       "topic": "Model data and DAX basics"
+      },
+      {
+       "question": "Where is DAX used?",
+       "kind": "choice",
+       "options": [
+        "Measures, calculated columns, calculated tables and row-level security",
+        "Only in Excel charts",
+        "Only in SharePoint",
+        "Only in Word"
+       ],
+       "answer": "Measures, calculated columns, calculated tables and row-level security",
+       "explain": "The DAX overview lists these.",
+       "topic": "Model data and DAX basics"
+      },
+      {
+       "question": "How many functions, operators and constructs does DAX include?",
+       "kind": "choice",
+       "options": [
+        "Over 200",
+        "About 20",
+        "Exactly 50",
+        "Over 5,000"
+       ],
+       "answer": "Over 200",
+       "explain": "The measures page says over 200.",
+       "topic": "Model data and DAX basics"
+      },
+      {
+       "question": "How do you create a relationship by hand?",
+       "kind": "choice",
+       "options": [
+        "Modeling tab, Manage relationships, New",
+        "Home tab, Paste",
+        "File, Export",
+        "View, Zoom"
+       ],
+       "answer": "Modeling tab, Manage relationships, New",
+       "explain": "The relationships page gives this path.",
+       "topic": "Model data and DAX basics"
+      },
+      {
+       "question": "Which type of context does the DAX overview describe as 'the current row'?",
+       "kind": "choice",
+       "options": [
+        "Row context",
+        "Filter context",
+        "Query context",
+        "Page context"
+       ],
+       "answer": "Row context",
+       "explain": "Row context can be thought of as the current row.",
+       "topic": "Model data and DAX basics"
+      },
+      {
+       "question": "Which roles does the sharing page list for workspaces?",
+       "kind": "choice",
+       "options": [
+        "Admin, Member, Contributor",
+        "Owner, Guest, Reader",
+        "Editor, Viewer only",
+        "Manager, Clerk, Analyst"
+       ],
+       "answer": "Admin, Member, Contributor",
+       "explain": "The table lists Admin, Member, Contributor.",
+       "topic": "Reports, sharing and security"
+      },
+      {
+       "question": "Who must enable the Publish to web tenant setting?",
+       "kind": "choice",
+       "options": [
+        "Your Power BI administrator",
+        "Any user",
+        "Microsoft support",
+        "The report viewer"
+       ],
+       "answer": "Your Power BI administrator",
+       "explain": "The page says the administrator must enable it.",
+       "topic": "Reports, sharing and security"
+      },
+      {
+       "question": "What is the last step in Microsoft's RLS workflow?",
+       "kind": "choice",
+       "options": [
+        "Validate by using Test as role",
+        "Define roles",
+        "Publish",
+        "Add members"
+       ],
+       "answer": "Validate by using Test as role",
+       "explain": "Validation is the fourth step.",
+       "topic": "Reports, sharing and security"
+      },
+      {
+       "question": "If a report consumer has read access, is it limited to what the report shows?",
+       "kind": "choice",
+       "options": [
+        "No, not by default",
+        "Yes, always",
+        "Only on mobile",
+        "Only for apps"
+       ],
+       "answer": "No, not by default",
+       "explain": "The sharing page says read access isn't restricted by default.",
+       "topic": "Reports, sharing and security"
+      },
+      {
+       "question": "What does the first module of 'Design effective reports in Power BI' ask you to identify?",
+       "kind": "choice",
+       "options": [
+        "Your audience",
+        "Your password",
+        "Your licence key",
+        "Your DAX functions"
+       ],
+       "answer": "Your audience",
+       "explain": "Scope report design requirements starts with identifying your audience.",
+       "topic": "Reports, sharing and security"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

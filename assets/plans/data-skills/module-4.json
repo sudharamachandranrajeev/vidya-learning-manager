@@ -1,0 +1,845 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Data skills at work: Excel, Power BI and SQL",
+  "goal": "Build trackers, clean data, make Power BI reports, write basic SQL and present numbers honestly, for analyst-leaning admin and office roles.",
+  "overview": {
+   "job": "Admin, data, reporting or project support roles that keep trackers and produce reports, in the NHS or elsewhere",
+   "personSpec": [
+    "Builds Excel trackers with tables, validation, lookups, PivotTables and simple forecasts",
+    "Checks and cleans data, including with Power Query",
+    "Builds and shares a basic Power BI report with a simple data model and DAX measures",
+    "Writes basic SQL queries with filters, grouping and joins",
+    "Presents data honestly, including run and SPC charts"
+   ],
+   "entryLevel": "Everyday Excel use is enough. No coding needed.",
+   "hours": 18.5,
+   "schedule": "At 8 to 10 hours a week, about two to three weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 3.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n- Module 5: about 3 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Offer to tidy or rebuild one team tracker, ask what reporting tools your employer licenses, and keep practising on made-up data, never live personal data.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. SQL basics",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module teaches basic SQL in a browser, with nothing to install. You will use SQLite3 Fiddle and a made-up clinic database to select, filter and sort rows, summarise with GROUP BY and HAVING, and join tables to find matches and gaps. Sources are the SQLite documentation, Microsoft Learn's Transact-SQL path, Skills England and NHS Health Careers, checked on 2026-12-16.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "SELECT, WHERE and ORDER BY",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can set up a made-up database in SQLite3 Fiddle.",
+      "By the end you can choose columns with SELECT and unique values with DISTINCT.",
+      "By the end you can filter rows with WHERE and explain why NULL rows are excluded.",
+      "By the end you can sort with ORDER BY and cap results with LIMIT."
+     ],
+     "details": "## Why learn SQL\n\nSQL is the language most databases use to answer questions. You do not need a server to start. This module uses a tool that runs in your web browser.\n\n## The practice tool: SQLite3 Fiddle\n\nThe [SQLite3 Fiddle](https://sqlite.org/fiddle/) page says: \"Fiddle is a JavaScript application wrapping a WebAssembly build of the SQLite CLI shell\". It also says: \"This app runs on your device. After loading, it does not interact with the remote server at all. Similarly, this app does not use any HTTP cookies.\"\n\nTwo things to know:\n\n- \"Fiddle databases are transient in-memory databases unless they specifically use a persistent storage option\". In plain words (course summary): when you close the tab, your practice tables may be gone. Keep your setup script in a text file.\n- The page says Fiddle \"is not an officially-supported deliverable of the SQLite project.\" It is fine for practice.\n\nSQLite itself needs no licence. The [SQLite Copyright](https://www.sqlite.org/copyright.html) page says: \"SQLite is in the public domain and does not require a license.\"\n\nAn optional desktop tool is [DB Browser for SQLite](https://sqlitebrowser.org/) (DB4S). Its site says it is \"a high quality, visual, open source tool designed for people who want to create, search, and edit SQLite or SQLCipher database files.\" It can \"Import and export tables from/to CSV files\". Installing it on a work PC needs IT approval (course suggestion). Fiddle needs no install.\n\n## The made-up practice database\n\nAll data in this lesson is made up for practice. Never use real patient, staff or supplier data for practice. Paste this setup script into Fiddle and select Run. The Fiddle page says input \"can be executed with either the Run button or tapping one of Ctrl-enter or Shift-enter from within the text input field.\"\n\n```sql\nCREATE TABLE clinics (\n  clinic_code TEXT PRIMARY KEY,\n  clinic_name TEXT,\n  specialty TEXT\n);\nCREATE TABLE sessions (\n  session_id INTEGER PRIMARY KEY,\n  session_date TEXT,\n  clinic_code TEXT,\n  slots_available INTEGER,\n  slots_used INTEGER,\n  hosp_cancelled INTEGER\n);\nINSERT INTO clinics VALUES\n ('DERM-A','Dermatology A','Dermatology'),\n ('CARD-B','Cardiology B','Cardiology'),\n ('ENT-C','ENT C','ENT');\nINSERT INTO sessions VALUES\n (1,'2027-03-02','DERM-A',12,11,1),\n (2,'2027-03-02','CARD-B',10,9,0),\n (3,'2027-03-09','DERM-A',12,10,2),\n (4,'2027-03-09','CARD-B',10,6,3),\n (5,'2027-03-16','DERM-A',12,12,0),\n (6,'2027-03-16','CARD-B',10,NULL,0),\n (7,'2027-03-23','OPH-D',8,7,1);\n```\n\nThere is one clinic with no sessions (ENT-C), one session with a missing value (NULL) and one session for a clinic code not in the clinics table (OPH-D). These are deliberate. Lesson 3 uses them.\n\n## SELECT: choose columns\n\nThe simplest query reads every column:\n\n```sql\nSELECT * FROM sessions;\n```\n\nThe SQLite [SELECT](https://www.sqlite.org/lang_select.html) page says that when the result expression is the special expression *, \"all columns in the input data are substituted for that one expression.\" To choose columns, list them:\n\n```sql\nSELECT session_date, clinic_code, slots_used FROM sessions;\n```\n\nTo list each value once, use DISTINCT. The page says: \"If the simple SELECT is a SELECT DISTINCT, then duplicate rows are removed from the set of result rows before it is returned.\"\n\n```sql\nSELECT DISTINCT clinic_code FROM sessions;\n```\n\n## WHERE: choose rows\n\nThe page explains: \"Only rows for which the WHERE clause expression evaluates to true are included from the dataset before continuing. Rows are excluded from the result if the WHERE clause evaluates to either false or NULL.\"\n\n```sql\nSELECT * FROM sessions WHERE hosp_cancelled > 0;\nSELECT * FROM sessions WHERE clinic_code = 'DERM-A' AND session_date >= '2027-03-09';\n```\n\nThe NULL rule matters. Session 6 has a NULL in slots_used. `WHERE slots_used < 8` will not return it, because the test is NULL, not true. To find missing values, use `WHERE slots_used IS NULL`. Module 2's completeness check is the same idea.\n\n## ORDER BY and LIMIT: sort and cut\n\nThe page warns: \"If a SELECT statement that returns more than one row does not have an ORDER BY clause, the order in which the rows are returned is undefined.\" Always sort when order matters.\n\nIt adds that each ORDER BY expression \"may be optionally followed by one of the keywords ASC (smaller values are returned first) or DESC (larger values are returned first).\" And: \"If neither ASC or DESC are specified, rows are sorted in ascending (smaller values first) order by default.\"\n\nLIMIT caps the rows. The page says: \"The LIMIT clause is used to place an upper bound on the number of rows returned by the entire SELECT statement.\"\n\n```sql\nSELECT session_date, clinic_code, hosp_cancelled\nFROM sessions\nORDER BY hosp_cancelled DESC\nLIMIT 3;\n```\n\n## Other dialects\n\nMicrosoft's databases use a version of SQL called Transact-SQL. The Microsoft Learn path [Query and modify data with Transact-SQL](https://learn.microsoft.com/en-us/training/paths/get-started-querying-with-transact-sql/) says: \"Learn how to use Transact-SQL to query data in a database.\" Its only prerequisite is \"Familiarity with working with tables of data, for example in a spreadsheet.\" Its modules include \"Sort and filter results in T-SQL\". The basics in this module carry across, though small details differ (course note).\n\n## Why it matters for jobs\n\nThe Skills England page for the Level 4 [Data analyst](https://skillsengland.education.gov.uk/apprenticeships/st0118-v1-1) standard lists knowledge of \"the fundamentals of data structures, database system design, implementation and maintenance\". NHS Health Careers' [Data and analytics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics) page lists, among must-have skills for data roles, being \"Quick to learn new tools and techniques, including coding and statistics.\" Course suggestion: if your past work included database support, such as an Oracle EBS role, build on it here.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Practise only with made-up tables like these, in Fiddle.\n2. Ask your information or BI team before querying any live system. Most will give access through a reporting copy, if at all.\n3. Always add ORDER BY when you share results, so others see the same order.\n4. Check for NULLs in key columns before you trust a count.\n\n**In a corporate office:**\n\n1. Build a made-up suppliers and orders table and practise filters such as orders over a value or in a date range.\n2. Use DISTINCT to list the suppliers used in a period.\n3. Use ORDER BY and LIMIT to find the ten largest orders.\n4. Save useful queries in a text file with a one-line comment above each.\n",
+     "keyTerms": [
+      {
+       "term": "SQL",
+       "definition": "The query language used to read and change data in a database (course description)."
+      },
+      {
+       "term": "SQLite3 Fiddle",
+       "definition": "A browser app wrapping the SQLite shell that runs on your device."
+      },
+      {
+       "term": "SELECT",
+       "definition": "The statement that returns columns from a table."
+      },
+      {
+       "term": "DISTINCT",
+       "definition": "Removes duplicate rows from the result."
+      },
+      {
+       "term": "WHERE",
+       "definition": "Keeps only rows where the expression is true; false or NULL rows are excluded."
+      },
+      {
+       "term": "NULL",
+       "definition": "A missing value; a WHERE test on it is neither true nor false."
+      },
+      {
+       "term": "ORDER BY",
+       "definition": "Sorts the result; without it the row order is undefined."
+      },
+      {
+       "term": "LIMIT",
+       "definition": "Places an upper bound on the number of rows returned."
+      }
+     ],
+     "example": "A made-up booking officer wants the three sessions with the most hospital cancellations in March.\n\n1. **Pastes the setup script into Fiddle and runs it.** Why: the practice tables must exist first.\n2. **Runs SELECT * FROM sessions to see the data.** Why: looking first shows the NULL in session 6.\n3. **Adds WHERE session_date BETWEEN '2027-03-01' AND '2027-03-31'.** Why: only March rows are wanted.\n4. **Adds ORDER BY hosp_cancelled DESC.** Why: without ORDER BY the order is undefined.\n5. **Adds LIMIT 3.** Why: only the top three are needed.\n6. **Saves the query in a text file.** Why: Fiddle databases are in-memory and may not persist.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "SQLite3 Fiddle",
+       "url": "https://sqlite.org/fiddle/",
+       "source": "SQLite (sqlite.org)",
+       "section": "Usage Summary",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "SELECT",
+       "url": "https://www.sqlite.org/lang_select.html",
+       "source": "SQLite (sqlite.org)",
+       "section": "2.3. WHERE clause filtering.",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "SELECT",
+       "url": "https://www.sqlite.org/lang_select.html",
+       "source": "SQLite (sqlite.org)",
+       "section": "4. The ORDER BY clause",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "course",
+       "title": "Query and modify data with Transact-SQL",
+       "url": "https://learn.microsoft.com/en-us/training/paths/get-started-querying-with-transact-sql/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 240
+      },
+      {
+       "type": "practice task",
+       "title": "Query a made-up session table",
+       "instructions": "Run the lesson's setup script in SQLite3 Fiddle. Write queries to: 1) list all DERM-A sessions; 2) list sessions with any hospital cancellations, newest first; 3) find rows where slots_used IS NULL; 4) list each clinic_code once; 5) show the two sessions with the lowest slots_used.",
+       "doneWhen": "Each query returns the expected rows from the made-up data, and query 5 uses ORDER BY and LIMIT.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Where does SQLite3 Fiddle run after loading?",
+       "kind": "choice",
+       "options": [
+        "On your device, with no further server contact",
+        "On a hospital server",
+        "In Power BI",
+        "In SharePoint"
+       ],
+       "answer": "On your device, with no further server contact",
+       "explain": "The Fiddle page says it runs on your device and does not interact with the server after loading."
+      },
+      {
+       "question": "What happens to Fiddle databases by default?",
+       "kind": "choice",
+       "options": [
+        "They are transient in-memory databases",
+        "They are saved to the cloud",
+        "They are emailed to you",
+        "They are printed"
+       ],
+       "answer": "They are transient in-memory databases",
+       "explain": "The page says they are transient unless persistent storage is used."
+      },
+      {
+       "question": "Which rows does WHERE exclude?",
+       "kind": "choice",
+       "options": [
+        "Rows where the expression is false or NULL",
+        "Only rows where it is false",
+        "Only rows where it is true",
+        "No rows"
+       ],
+       "answer": "Rows where the expression is false or NULL",
+       "explain": "The SELECT page says false or NULL rows are excluded."
+      },
+      {
+       "question": "How do you find rows where slots_used is missing?",
+       "kind": "choice",
+       "options": [
+        "WHERE slots_used IS NULL",
+        "WHERE slots_used = 0",
+        "WHERE slots_used < 8",
+        "ORDER BY slots_used"
+       ],
+       "answer": "WHERE slots_used IS NULL",
+       "explain": "A comparison with NULL is not true, so use IS NULL."
+      },
+      {
+       "question": "What is the row order without ORDER BY?",
+       "kind": "choice",
+       "options": [
+        "Undefined",
+        "Always ascending",
+        "Always by date",
+        "Always by first column"
+       ],
+       "answer": "Undefined",
+       "explain": "The page says the order is undefined."
+      },
+      {
+       "question": "What is the default ORDER BY direction?",
+       "kind": "choice",
+       "options": [
+        "Ascending (smaller values first)",
+        "Descending",
+        "Random",
+        "By NULLs first only"
+       ],
+       "answer": "Ascending (smaller values first)",
+       "explain": "The page says ascending by default."
+      },
+      {
+       "question": "What does SELECT DISTINCT do?",
+       "kind": "choice",
+       "options": [
+        "Removes duplicate rows from the result",
+        "Deletes rows from the table",
+        "Sorts the rows",
+        "Adds a total"
+       ],
+       "answer": "Removes duplicate rows from the result",
+       "explain": "The page says duplicate rows are removed from the result set."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "Say aloud what this query returns and why: SELECT clinic_code, slots_used FROM sessions WHERE slots_used < 10 ORDER BY slots_used;",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "GROUP BY and aggregates",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can use count, sum, avg, min and max.",
+      "By the end you can explain the difference between count(*) and count(column).",
+      "By the end you can write a GROUP BY query with one row per group.",
+      "By the end you can filter groups with HAVING and explain how it differs from WHERE."
+     ],
+     "details": "## From rows to summaries\n\nLesson 1 returned rows. Most reports need totals, such as slots used per clinic. SQL does this with aggregate functions and GROUP BY. It is the same idea as an Excel PivotTable or a Power BI measure (course comparison).\n\n## Aggregate functions\n\nThe SQLite page [Built-in Aggregate Functions](https://www.sqlite.org/lang_aggfunc.html) describes the common ones:\n\n- **count:** \"The count(X) function returns a count of the number of times that X is not NULL in a group. The count(*) function (with no arguments) returns the total number of rows in the group.\"\n- **sum:** adds the values in a group.\n- **avg:** \"The avg() function returns the average value of all non-NULL X within a group.\"\n- **max and min:** \"The max() aggregate function returns the maximum value of all values in the group.\" \"The min() aggregate function returns the minimum non-NULL value of all values in the group.\"\n\nThe difference between `count(*)` and `count(slots_used)` is useful for data quality. In the practice data, `count(*)` on sessions gives 7, while `count(slots_used)` gives 6, because session 6 is NULL.\n\n```sql\nSELECT count(*) AS all_rows, count(slots_used) AS rows_with_value\nFROM sessions;\n```\n\n## Aggregate without GROUP BY\n\nThe [SELECT](https://www.sqlite.org/lang_select.html) page says: \"A simple SELECT statement is an aggregate query if it contains either a GROUP BY clause or one or more aggregate functions in the result-set.\" It also says: \"An aggregate query without a GROUP BY clause always returns exactly one row of data, even if there are zero rows of input data.\"\n\n```sql\nSELECT sum(slots_available) AS total_slots, sum(slots_used) AS used\nFROM sessions;\n```\n\n## GROUP BY: one row per group\n\nThe page explains how groups are made: \"rows for which the results of evaluating the GROUP BY expressions are the same get assigned to the same group.\" It adds: \"For the purposes of grouping rows, NULL values are considered equal.\"\n\n```sql\nSELECT clinic_code,\n       count(*) AS sessions,\n       sum(slots_used) AS used,\n       sum(hosp_cancelled) AS hosp_cancelled\nFROM sessions\nGROUP BY clinic_code\nORDER BY hosp_cancelled DESC;\n```\n\nThe page also says: \"Each group of input dataset rows contributes a single row to the set of result rows.\"\n\n**Watch out.** The page explains that a non-aggregate expression in the result \"is evaluated against a single arbitrarily chosen row from within the group.\" So only put columns in SELECT that are either in GROUP BY or inside an aggregate. That rule is a course suggestion; SQLite allows it, but the answer may be meaningless.\n\n## HAVING: filter the groups\n\nWHERE filters rows before grouping. HAVING filters groups after. The page says: \"If a HAVING clause is specified, it is evaluated once for each group of rows as a boolean expression. If the result of evaluating the HAVING clause is false, the group is discarded.\"\n\n```sql\nSELECT clinic_code, sum(hosp_cancelled) AS hosp_cancelled\nFROM sessions\nGROUP BY clinic_code\nHAVING sum(hosp_cancelled) >= 3;\n```\n\n## A rate per clinic\n\nTo get utilisation per clinic (course example):\n\n```sql\nSELECT clinic_code,\n       round(100.0 * sum(slots_used) / sum(slots_available), 1) AS utilisation_pct\nFROM sessions\nGROUP BY clinic_code;\n```\n\nUsing 100.0 rather than 100 keeps decimals. Note that CARD-B's figure includes session 6 in slots_available but not in slots_used, because that value is missing. That is a data quality point to report, not hide. All data in this lesson is made up for practice. Never use real patient, staff or supplier data for practice.\n\n## Why it matters for jobs\n\nThe Skills England page for the Level 4 [Data analyst](https://skillsengland.education.gov.uk/apprenticeships/st0118-v1-1) standard lists the skill to \"analyse data sets taking account of different data structures and database designs\". NHS Health Careers' [Data and analytics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics) page lists data analyst tasks including \"Use statistics to spot patterns and trends.\" Course suggestion: start with grouped totals before you look for patterns.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Count rows with count(*) and key fields with count(column) side by side, to spot missing data.\n2. Group by clinic, specialty or week, never by anything that identifies a patient, in any output you share.\n3. Check one grouped total against a known figure, such as your Excel tracker.\n4. Note any NULLs that affect a rate in a footnote.\n\n**In a corporate office:**\n\n1. Group orders by supplier and month to see spend patterns.\n2. Use HAVING to list suppliers above a spend threshold that needs extra approval.\n3. Use count(*) per supplier to find very frequent small orders.\n4. Keep each query with a comment that says what it answers.\n",
+     "keyTerms": [
+      {
+       "term": "Aggregate function",
+       "definition": "A function such as count, sum, avg, min or max that works across a group of rows."
+      },
+      {
+       "term": "count(*)",
+       "definition": "Returns the total number of rows in the group."
+      },
+      {
+       "term": "count(X)",
+       "definition": "Returns how many times X is not NULL in a group."
+      },
+      {
+       "term": "Aggregate query",
+       "definition": "A SELECT with a GROUP BY clause or aggregate functions in the result."
+      },
+      {
+       "term": "GROUP BY",
+       "definition": "Puts rows with the same values of the GROUP BY expressions into the same group."
+      },
+      {
+       "term": "HAVING",
+       "definition": "Evaluated once per group; groups where it is false are discarded."
+      }
+     ],
+     "example": "A made-up outpatient manager asks for hospital cancellations by clinic, highest first.\n\n1. **Runs count(*) and count(slots_used).** Why: the gap (7 against 6) shows one missing value.\n2. **Writes SELECT clinic_code, sum(hosp_cancelled) FROM sessions GROUP BY clinic_code.** Why: GROUP BY gives one row per clinic.\n3. **Adds ORDER BY 2 DESC, or an alias.** Why: the manager wants the highest first.\n4. **Adds HAVING sum(hosp_cancelled) >= 3.** Why: the manager only wants clinics at or above three.\n5. **Adds a footnote about the missing value in CARD-B.** Why: readers should know one row has no value, even though it does not change this sum.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Built-in Aggregate Functions",
+       "url": "https://www.sqlite.org/lang_aggfunc.html",
+       "source": "SQLite (sqlite.org)",
+       "section": "3. Descriptions of built-in aggregate functions",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "SELECT",
+       "url": "https://www.sqlite.org/lang_select.html",
+       "source": "SQLite (sqlite.org)",
+       "section": "2.4. Generation of the set of result rows",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Summarise the made-up sessions by clinic",
+       "instructions": "Using the lesson's practice database in SQLite3 Fiddle, write queries for: 1) total rows and rows with slots_used; 2) sessions, slots used and hospital cancellations per clinic; 3) utilisation % per clinic; 4) clinics with 3 or more hospital cancellations using HAVING.",
+       "doneWhen": "The results match a hand count of the made-up rows, and you can explain why CARD-B's utilisation is affected by the NULL.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does count(*) return?",
+       "kind": "choice",
+       "options": [
+        "The total number of rows in the group",
+        "The number of non-NULL values",
+        "The largest value",
+        "The average"
+       ],
+       "answer": "The total number of rows in the group",
+       "explain": "The aggregate page says count(*) returns the total number of rows."
+      },
+      {
+       "question": "What does count(X) count?",
+       "kind": "choice",
+       "options": [
+        "The times X is not NULL",
+        "All rows including NULLs",
+        "Distinct tables",
+        "Columns"
+       ],
+       "answer": "The times X is not NULL",
+       "explain": "count(X) counts non-NULL values."
+      },
+      {
+       "question": "How many rows does an aggregate query without GROUP BY return?",
+       "kind": "choice",
+       "options": [
+        "Exactly one",
+        "One per input row",
+        "None if the table is empty",
+        "One per column"
+       ],
+       "answer": "Exactly one",
+       "explain": "The SELECT page says exactly one row, even with zero input rows."
+      },
+      {
+       "question": "How does GROUP BY treat NULL values?",
+       "kind": "choice",
+       "options": [
+        "As equal, for grouping",
+        "As errors",
+        "It drops them",
+        "As zero"
+       ],
+       "answer": "As equal, for grouping",
+       "explain": "The page says NULL values are considered equal for grouping."
+      },
+      {
+       "question": "When is HAVING evaluated?",
+       "kind": "choice",
+       "options": [
+        "Once for each group",
+        "Once for each row before grouping",
+        "Only on the first row",
+        "After ORDER BY only"
+       ],
+       "answer": "Once for each group",
+       "explain": "The page says once for each group of rows."
+      },
+      {
+       "question": "What happens to a group where HAVING is false?",
+       "kind": "choice",
+       "options": [
+        "The group is discarded",
+        "It is shown with NULLs",
+        "It is sorted last",
+        "It causes an error"
+       ],
+       "answer": "The group is discarded",
+       "explain": "The page says the group is discarded."
+      },
+      {
+       "question": "What does avg() ignore?",
+       "kind": "choice",
+       "options": [
+        "NULL values",
+        "Values over 100",
+        "Text columns only",
+        "The first row"
+       ],
+       "answer": "NULL values",
+       "explain": "avg returns the average of all non-NULL X."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "Explain to a colleague the difference between WHERE and HAVING, using a made-up spend example.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "JOIN tables",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can write an INNER JOIN with an ON condition and table aliases.",
+      "By the end you can explain which rows an INNER JOIN drops.",
+      "By the end you can use a LEFT JOIN with IS NULL to find unmatched rows.",
+      "By the end you can combine a join with GROUP BY to report by a reference field."
+     ],
+     "details": "## Why join\n\nGood databases keep each kind of thing in its own table, as in the star schema of Module 3. The practice database has clinics in one table and sessions in another. To report sessions by specialty, you must join them.\n\n## How SQLite describes joins\n\nThe [SELECT](https://www.sqlite.org/lang_select.html) page says: \"If there is more than one table or subquery in the FROM clause then the contents of all tables and/or subqueries are joined into a single dataset for the simple SELECT statement to operate on.\"\n\nIt explains that joins start from every combination of rows: \"All joins in SQLite are based on the cartesian product of the left and right-hand datasets.\" The ON clause then keeps the matching ones: \"If there is an ON clause then the ON expression is evaluated for each row of the cartesian product as a boolean expression. Only rows for which the expression evaluates to true are included from the dataset.\"\n\n## INNER JOIN: matches only\n\n```sql\nSELECT s.session_date, c.clinic_name, c.specialty, s.slots_used\nFROM sessions AS s\nJOIN clinics AS c ON s.clinic_code = c.clinic_code\nORDER BY s.session_date;\n```\n\nThe letters s and c are short names (aliases), so you do not repeat full table names. This returns 6 rows. Session 7 (OPH-D) is missing, because no clinic matches. ENT-C is missing, because it has no sessions.\n\n## LEFT JOIN: keep everything on the left\n\nThe page says that for a LEFT JOIN, \"an extra row is added to the output for each row in the original left-hand input dataset that does not match any row in the right-hand dataset.\" It goes on: \"The added rows contain NULL values in the columns that would normally contain values copied from the right-hand input dataset.\"\n\n**Find clinics with no sessions:**\n\n```sql\nSELECT c.clinic_code, c.clinic_name, s.session_id\nFROM clinics AS c\nLEFT JOIN sessions AS s ON s.clinic_code = c.clinic_code\nWHERE s.session_id IS NULL;\n```\n\nThis returns ENT-C.\n\n**Find sessions with an unknown clinic code** (a data quality check):\n\n```sql\nSELECT s.*\nFROM sessions AS s\nLEFT JOIN clinics AS c ON s.clinic_code = c.clinic_code\nWHERE c.clinic_code IS NULL;\n```\n\nThis returns session 7 (OPH-D). In real work this would be a code missing from the reference list, like the 'Not in list' rows in Module 1's XLOOKUP lesson.\n\n## ON or WHERE? It matters for LEFT JOIN\n\nThe page warns: \"For a JOIN or INNER JOIN or CROSS JOIN, there is no difference between a constraint expression in the WHERE clause and one in the ON clause. However, for a LEFT or RIGHT or FULL OUTER JOIN, the difference is very important.\"\n\nIn plain words (course summary): with a LEFT JOIN, put the matching rule in ON. A filter on the right-hand table in WHERE can remove the NULL rows you wanted to keep.\n\n## Join and group together\n\n```sql\nSELECT c.specialty,\n       count(s.session_id) AS sessions,\n       sum(s.hosp_cancelled) AS hosp_cancelled\nFROM clinics AS c\nLEFT JOIN sessions AS s ON s.clinic_code = c.clinic_code\nGROUP BY c.specialty\nORDER BY c.specialty;\n```\n\nENT shows 0 sessions, because count(column) does not count the NULL from the LEFT JOIN (Lesson 2). All data in this lesson is made up for practice. Never use real patient, staff or supplier data for practice.\n\n## Avoid NATURAL joins\n\nThe page has a clear view: \"Best practice is to avoid the use of NATURAL joins in any SQL database engine, not just in SQLite.\" Write the ON condition yourself so readers can see the join rule.\n\n## Further practice\n\nThe Microsoft Learn path [Query and modify data with Transact-SQL](https://learn.microsoft.com/en-us/training/paths/get-started-querying-with-transact-sql/) includes a module \"Combine multiple tables with JOINs in T-SQL\" and one called \"Use built-in functions and GROUP BY in Transact-SQL\".\n\n## Why it matters for jobs\n\nThe Skills England page for the Level 4 [Data analyst](https://skillsengland.education.gov.uk/apprenticeships/st0118-v1-1) standard lists knowledge of \"approaches to combining data from different sources\". The version 1.0 page of the Level 3 [Data technician](https://skillsengland.education.gov.uk/apprenticeships/st0795-v1-0) standard lists the skill to \"Manipulate and link different data sets as required.\" Course description: in SQL, a join is how you link two tables.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Use LEFT JOIN checks to find codes in an activity list that are missing from the reference list, and report them to whoever maintains the list.\n2. Count rows before and after a join; an unexpected rise often means a duplicate key.\n3. Keep joins to reference tables (clinics, specialties) in practice work, not patient tables.\n4. Ask the BI team to review any query before its results are used.\n\n**In a corporate office:**\n\n1. Join orders to suppliers to report spend by supplier category.\n2. Use a LEFT JOIN from suppliers to orders to find suppliers with no orders this year, for a supplier review.\n3. Check for orders whose supplier code is not in the master list.\n4. Always write the ON condition in full, and never use NATURAL JOIN.\n",
+     "keyTerms": [
+      {
+       "term": "Join",
+       "definition": "Combining rows from two or more tables into one dataset."
+      },
+      {
+       "term": "Cartesian product",
+       "definition": "Every combination of a row from the left and right datasets; joins are based on it."
+      },
+      {
+       "term": "ON clause",
+       "definition": "The condition that keeps only matching rows of a join."
+      },
+      {
+       "term": "INNER JOIN",
+       "definition": "Returns only rows that match the ON condition."
+      },
+      {
+       "term": "LEFT JOIN",
+       "definition": "Keeps every left-hand row, adding NULLs where there is no match on the right."
+      },
+      {
+       "term": "Alias",
+       "definition": "A short name for a table in a query, such as s for sessions."
+      },
+      {
+       "term": "NATURAL join",
+       "definition": "A join on all same-named columns; SQLite advises avoiding it."
+      }
+     ],
+     "example": "A made-up admin officer reports hospital cancellations by specialty and checks codes.\n\n1. **Joins sessions to clinics with an INNER JOIN on clinic_code.** Why: specialty lives in the clinics table.\n2. **Notices only 6 of 7 sessions appear.** Why: an INNER JOIN drops rows with no match.\n3. **Runs a LEFT JOIN from sessions to clinics with WHERE c.clinic_code IS NULL.** Why: this finds session 7's unknown code, OPH-D.\n4. **Runs a LEFT JOIN from clinics to sessions to find ENT-C with no sessions.** Why: the manager may want to know about unused clinics.\n5. **Groups the LEFT JOIN by specialty.** Why: every specialty appears, even with zero sessions.\n6. **Reports OPH-D to the reference list owner.** Why: the fix belongs at source.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "SELECT",
+       "url": "https://www.sqlite.org/lang_select.html",
+       "source": "SQLite (sqlite.org)",
+       "section": "2.1. Determination of input data (FROM clause processing)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "DB Browser for SQLite",
+       "url": "https://sqlitebrowser.org/",
+       "source": "DB Browser for SQLite (sqlitebrowser.org)",
+       "section": "DB Browser for SQLite",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Join and check the made-up tables",
+       "instructions": "Using the practice database in SQLite3 Fiddle, write: 1) an INNER JOIN listing session date, clinic name and specialty; 2) a LEFT JOIN that finds clinics with no sessions; 3) a LEFT JOIN that finds sessions with an unknown clinic code; 4) hospital cancellations by specialty, including specialties with no sessions.",
+       "doneWhen": "Query 1 returns 6 rows, query 2 returns ENT-C, query 3 returns session 7, and query 4 lists all three specialties.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What are all joins in SQLite based on?",
+       "kind": "choice",
+       "options": [
+        "The cartesian product of the left and right datasets",
+        "Alphabetical order",
+        "The first column only",
+        "Random sampling"
+       ],
+       "answer": "The cartesian product of the left and right datasets",
+       "explain": "The SELECT page says this."
+      },
+      {
+       "question": "Which rows does the ON clause keep?",
+       "kind": "choice",
+       "options": [
+        "Rows where the ON expression is true",
+        "All rows",
+        "Rows where it is false",
+        "Only NULL rows"
+       ],
+       "answer": "Rows where the ON expression is true",
+       "explain": "Only rows where the expression evaluates to true are included."
+      },
+      {
+       "question": "What does a LEFT JOIN add for unmatched left-hand rows?",
+       "kind": "choice",
+       "options": [
+        "An extra row with NULLs in the right-hand columns",
+        "Nothing",
+        "An error",
+        "A duplicate of the right table"
+       ],
+       "answer": "An extra row with NULLs in the right-hand columns",
+       "explain": "The page describes the extra NULL rows."
+      },
+      {
+       "question": "In the practice data, why does an INNER JOIN miss session 7?",
+       "kind": "choice",
+       "options": [
+        "Its clinic code is not in the clinics table",
+        "It has a NULL",
+        "It is the last row",
+        "It is in March"
+       ],
+       "answer": "Its clinic code is not in the clinics table",
+       "explain": "OPH-D has no match in clinics."
+      },
+      {
+       "question": "For which join type does ON versus WHERE matter a lot?",
+       "kind": "choice",
+       "options": [
+        "LEFT, RIGHT or FULL OUTER JOIN",
+        "INNER JOIN",
+        "CROSS JOIN",
+        "JOIN"
+       ],
+       "answer": "LEFT, RIGHT or FULL OUTER JOIN",
+       "explain": "The page says the difference is very important for outer joins."
+      },
+      {
+       "question": "What does SQLite advise about NATURAL joins?",
+       "kind": "choice",
+       "options": [
+        "Avoid them in any SQL database engine",
+        "Always use them",
+        "Use them only in SQLite",
+        "Use them for speed"
+       ],
+       "answer": "Avoid them in any SQL database engine",
+       "explain": "The page says best practice is to avoid NATURAL joins."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "Explain in plain words when you would use a LEFT JOIN instead of an INNER JOIN, with one made-up example from clinics or suppliers.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 25,
+     "details": "This test covers SELECT, WHERE, ORDER BY and LIMIT, aggregate functions with GROUP BY and HAVING, and joins. You need 70% to pass. The capstone task uses a made-up suppliers and orders database.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: query a made-up procurement database",
+       "instructions": "In SQLite3 Fiddle, create two made-up tables: suppliers (supplier_code, supplier_name, category) with 5 rows, and orders (order_id, order_date, supplier_code, amount) with 15 rows, including one order with an unknown supplier code and one supplier with no orders. Write queries to: 1) list orders over 500, largest first (Lesson 1); 2) total spend and order count per supplier, with HAVING for spend over 1,000 (Lesson 2); 3) spend by category using a join, and two LEFT JOIN checks for unmatched rows (Lesson 3). Save all queries in a text file with a comment above each.",
+       "doneWhen": "All queries run, totals match a hand check, and both LEFT JOIN checks find the planted rows.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Does SQLite3 Fiddle use HTTP cookies?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, for login",
+        "Yes, for tracking",
+        "Only on mobile"
+       ],
+       "answer": "No",
+       "explain": "The Fiddle page says it does not use any HTTP cookies.",
+       "topic": "SELECT, WHERE and ORDER BY"
+      },
+      {
+       "question": "Does SQLite require a licence?",
+       "kind": "choice",
+       "options": [
+        "No, it is in the public domain",
+        "Yes, a paid licence",
+        "Only for businesses",
+        "Only for the NHS"
+       ],
+       "answer": "No, it is in the public domain",
+       "explain": "The copyright page says it does not require a license.",
+       "topic": "SELECT, WHERE and ORDER BY"
+      },
+      {
+       "question": "Which keys run input in Fiddle's split-view mode, besides the Run button?",
+       "kind": "choice",
+       "options": [
+        "Ctrl-enter or Shift-enter",
+        "Alt-F4",
+        "Ctrl-Z",
+        "F1"
+       ],
+       "answer": "Ctrl-enter or Shift-enter",
+       "explain": "The Fiddle usage summary lists Ctrl-enter or Shift-enter.",
+       "topic": "SELECT, WHERE and ORDER BY"
+      },
+      {
+       "question": "What does SELECT * return?",
+       "kind": "choice",
+       "options": [
+        "All columns in the input data",
+        "Only the first column",
+        "Only numbers",
+        "Only distinct rows"
+       ],
+       "answer": "All columns in the input data",
+       "explain": "The page says * substitutes all columns.",
+       "topic": "SELECT, WHERE and ORDER BY"
+      },
+      {
+       "question": "Which keyword sorts largest first?",
+       "kind": "choice",
+       "options": [
+        "DESC",
+        "ASC",
+        "LIMIT",
+        "DISTINCT"
+       ],
+       "answer": "DESC",
+       "explain": "DESC returns larger values first.",
+       "topic": "SELECT, WHERE and ORDER BY"
+      },
+      {
+       "question": "What does LIMIT do?",
+       "kind": "choice",
+       "options": [
+        "Places an upper bound on the number of rows returned",
+        "Filters by date",
+        "Removes NULLs",
+        "Sorts rows"
+       ],
+       "answer": "Places an upper bound on the number of rows returned",
+       "explain": "The page describes LIMIT this way.",
+       "topic": "SELECT, WHERE and ORDER BY"
+      },
+      {
+       "question": "What is the stated prerequisite for Microsoft's Transact-SQL path?",
+       "kind": "choice",
+       "options": [
+        "Familiarity with working with tables of data, for example in a spreadsheet",
+        "A degree in computing",
+        "PL-300",
+        "Five years of SQL"
+       ],
+       "answer": "Familiarity with working with tables of data, for example in a spreadsheet",
+       "explain": "The path page states this.",
+       "topic": "SELECT, WHERE and ORDER BY"
+      },
+      {
+       "question": "Which function returns the largest value in a group?",
+       "kind": "choice",
+       "options": [
+        "max()",
+        "min()",
+        "count()",
+        "avg()"
+       ],
+       "answer": "max()",
+       "explain": "max returns the maximum value.",
+       "topic": "GROUP BY and aggregates"
+      },
+      {
+       "question": "Which function returns the minimum non-NULL value?",
+       "kind": "choice",
+       "options": [
+        "min()",
+        "max()",
+        "sum()",
+        "count(*)"
+       ],
+       "answer": "min()",
+       "explain": "The aggregate page says min returns the minimum non-NULL value.",
+       "topic": "GROUP BY and aggregates"
+      },
+      {
+       "question": "In the practice data, what do count(*) and count(slots_used) return?",
+       "kind": "choice",
+       "options": [
+        "7 and 6",
+        "6 and 7",
+        "7 and 7",
+        "6 and 6"
+       ],
+       "answer": "7 and 6",
+       "explain": "Session 6 has a NULL in slots_used.",
+       "topic": "GROUP BY and aggregates"
+      },
+      {
+       "question": "What makes a SELECT an aggregate query?",
+       "kind": "choice",
+       "options": [
+        "A GROUP BY clause or aggregate functions in the result",
+        "An ORDER BY clause",
+        "A LIMIT clause",
+        "A WHERE clause"
+       ],
+       "answer": "A GROUP BY clause or aggregate functions in the result",
+       "explain": "The SELECT page defines it this way.",
+       "topic": "GROUP BY and aggregates"
+      },
+      {
+       "question": "How many result rows does each group contribute?",
+       "kind": "choice",
+       "options": [
+        "A single row",
+        "One per input row",
+        "Two rows",
+        "None"
+       ],
+       "answer": "A single row",
+       "explain": "Each group contributes a single row.",
+       "topic": "GROUP BY and aggregates"
+      },
+      {
+       "question": "A non-aggregate column not in GROUP BY is evaluated against what?",
+       "kind": "choice",
+       "options": [
+        "A single arbitrarily chosen row from the group",
+        "The first row of the table",
+        "The last row of the table",
+        "All rows summed"
+       ],
+       "answer": "A single arbitrarily chosen row from the group",
+       "explain": "The page says an arbitrarily chosen row.",
+       "topic": "GROUP BY and aggregates"
+      },
+      {
+       "question": "Which clause filters groups after grouping?",
+       "kind": "choice",
+       "options": [
+        "HAVING",
+        "WHERE",
+        "ORDER BY",
+        "LIMIT"
+       ],
+       "answer": "HAVING",
+       "explain": "HAVING is evaluated once per group.",
+       "topic": "GROUP BY and aggregates"
+      },
+      {
+       "question": "In a LEFT JOIN query to find clinics with no sessions, which test is used?",
+       "kind": "choice",
+       "options": [
+        "WHERE s.session_id IS NULL",
+        "WHERE s.session_id = 0",
+        "HAVING count(*) > 1",
+        "ORDER BY s.session_id"
+       ],
+       "answer": "WHERE s.session_id IS NULL",
+       "explain": "Unmatched rows have NULL in right-hand columns.",
+       "topic": "JOIN tables"
+      },
+      {
+       "question": "Which clinic in the practice data has no sessions?",
+       "kind": "choice",
+       "options": [
+        "ENT-C",
+        "DERM-A",
+        "CARD-B",
+        "OPH-D"
+       ],
+       "answer": "ENT-C",
+       "explain": "ENT-C has no rows in sessions.",
+       "topic": "JOIN tables"
+      },
+      {
+       "question": "How many rows does the lesson's INNER JOIN of sessions to clinics return?",
+       "kind": "choice",
+       "options": [
+        "6",
+        "7",
+        "3",
+        "10"
+       ],
+       "answer": "6",
+       "explain": "Session 7 has no matching clinic.",
+       "topic": "JOIN tables"
+      },
+      {
+       "question": "With a LEFT JOIN, where should the matching rule go?",
+       "kind": "choice",
+       "options": [
+        "In the ON clause",
+        "In the WHERE clause",
+        "In ORDER BY",
+        "In LIMIT"
+       ],
+       "answer": "In the ON clause",
+       "explain": "The lesson summarises the page's ON versus WHERE warning this way.",
+       "topic": "JOIN tables"
+      },
+      {
+       "question": "What are s and c in FROM sessions AS s JOIN clinics AS c?",
+       "kind": "choice",
+       "options": [
+        "Aliases for the tables",
+        "Column names",
+        "Functions",
+        "Databases"
+       ],
+       "answer": "Aliases for the tables",
+       "explain": "They are short names for the tables.",
+       "topic": "JOIN tables"
+      },
+      {
+       "question": "Why does ENT show 0 sessions in the grouped LEFT JOIN?",
+       "kind": "choice",
+       "options": [
+        "count(column) does not count the NULL",
+        "ENT has an error",
+        "ENT is filtered by WHERE",
+        "ENT is sorted last"
+       ],
+       "answer": "count(column) does not count the NULL",
+       "explain": "count(X) counts only non-NULL values.",
+       "topic": "JOIN tables"
+      },
+      {
+       "question": "For an INNER JOIN, is there a difference between a condition in WHERE and in ON?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, always",
+        "Only with NULLs",
+        "Only with LIMIT"
+       ],
+       "answer": "No",
+       "explain": "The page says there is no difference for JOIN or INNER JOIN.",
+       "topic": "JOIN tables"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
