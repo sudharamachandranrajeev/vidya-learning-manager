@@ -1,0 +1,17 @@
+/// The practice games Vidya ships (see practice.dart), and which program
+/// pages offer them.
+library;
+
+import 'practice.dart';
+import 'rtt_clock.dart';
+
+const practiceGames = <PracticeGame>[RttClockGame()];
+
+/// The game with [id], null when there is none.
+PracticeGame? practiceGame(String id) => practiceGames.where((g) => g.id == id).firstOrNull;
+
+/// The games a program titled [programTitle] offers.
+List<PracticeGame> gamesFor(String programTitle) => [
+  for (final g in practiceGames)
+    if (g.programs.contains(programTitle.trim().toLowerCase())) g,
+];

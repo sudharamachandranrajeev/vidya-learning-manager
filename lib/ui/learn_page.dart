@@ -17,6 +17,7 @@ import 'interview_pages.dart';
 import 'markdown.dart';
 import 'journey_page.dart';
 import 'plan_import.dart';
+import 'practice_page.dart';
 import 'readiness_page.dart';
 import 'ready_by_card.dart';
 import 'resource_search.dart';
@@ -336,6 +337,7 @@ class ProgramPage extends ConsumerWidget {
                         _JobCourseTile(id),
                         JourneyTile(id),
                         FrameworkTile(id),
+                        PracticeGamesTile(p.title),
                         SectionCard(
                           title: 'Courses',
                           child: courses.isEmpty

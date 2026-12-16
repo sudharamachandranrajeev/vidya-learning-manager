@@ -329,6 +329,41 @@ class LearnFacts extends Table with SyncedRow {
   TextColumn get updated => text()();
 }
 
+/// One run of a practice game (learn by playing, see practice.dart): the
+/// made-up cases it was played on, the choices made so far and, once
+/// every step is chosen, the result. A run with no [finished] time can be
+/// continued after the app was closed.
+@DataClassName('PlayRow')
+class LearnPlays extends Table with SyncedRow {
+  /// The game's id (`rtt-clock`).
+  TextColumn get game => text()();
+
+  /// `practice` (feedback after each choice) or `check` (the mastery
+  /// check: no feedback until the end).
+  TextColumn get mode => text().withDefault(const Constant('practice'))();
+
+  /// The seed the cases were made from; never used twice for a game.
+  IntColumn get seed => integer()();
+  TextColumn get day => text()();
+
+  /// The scenario played, as JSON (see `PracticeScenario.toJson`), so a
+  /// run replays the same way after the game's cases change.
+  TextColumn get scenario => text()();
+
+  /// The ids of the choices made, one per step so far, as a JSON list.
+  TextColumn get choices => text().withDefault(const Constant('[]'))();
+
+  /// When the last step was chosen (an ISO time), null while it runs.
+  TextColumn get finished => text().nullable()();
+
+  /// Choices that matched the rules, out of [steps].
+  IntColumn get score => integer().withDefault(const Constant(0))();
+  IntColumn get steps => integer().withDefault(const Constant(0))();
+
+  /// `win`, `lose` or `partial` once finished, '' before.
+  TextColumn get result => text().withDefault(const Constant(''))();
+}
+
 /// A skill and how far it has come against where it should be.
 @DataClassName('Skill')
 class LearnSkills extends Table with SyncedRow {

@@ -8527,6 +8527,643 @@ class LearnFactsCompanion extends UpdateCompanion<FactCard> {
   }
 }
 
+class $LearnPlaysTable extends LearnPlays with TableInfo<$LearnPlaysTable, PlayRow> {
+  @override
+  final GeneratedDatabase attachedDatabase;
+  final String? _alias;
+  $LearnPlaysTable(this.attachedDatabase, [this._alias]);
+  static const VerificationMeta _idMeta = const VerificationMeta('id');
+  @override
+  late final GeneratedColumn<String> id = GeneratedColumn<String>(
+    'id',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _hlcMeta = const VerificationMeta('hlc');
+  @override
+  late final GeneratedColumn<String> hlc = GeneratedColumn<String>(
+    'hlc',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(''),
+  );
+  static const VerificationMeta _deletedMeta = const VerificationMeta('deleted');
+  @override
+  late final GeneratedColumn<bool> deleted = GeneratedColumn<bool>(
+    'deleted',
+    aliasedName,
+    false,
+    type: DriftSqlType.bool,
+    requiredDuringInsert: false,
+    defaultConstraints: GeneratedColumn.constraintIsAlways('CHECK ("deleted" IN (0, 1))'),
+    defaultValue: const Constant(false),
+  );
+  static const VerificationMeta _gameMeta = const VerificationMeta('game');
+  @override
+  late final GeneratedColumn<String> game = GeneratedColumn<String>(
+    'game',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _modeMeta = const VerificationMeta('mode');
+  @override
+  late final GeneratedColumn<String> mode = GeneratedColumn<String>(
+    'mode',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    defaultValue: const Constant('practice'),
+  );
+  static const VerificationMeta _seedMeta = const VerificationMeta('seed');
+  @override
+  late final GeneratedColumn<int> seed = GeneratedColumn<int>(
+    'seed',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _dayMeta = const VerificationMeta('day');
+  @override
+  late final GeneratedColumn<String> day = GeneratedColumn<String>(
+    'day',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _scenarioMeta = const VerificationMeta('scenario');
+  @override
+  late final GeneratedColumn<String> scenario = GeneratedColumn<String>(
+    'scenario',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _choicesMeta = const VerificationMeta('choices');
+  @override
+  late final GeneratedColumn<String> choices = GeneratedColumn<String>(
+    'choices',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    defaultValue: const Constant('[]'),
+  );
+  static const VerificationMeta _finishedMeta = const VerificationMeta('finished');
+  @override
+  late final GeneratedColumn<String> finished = GeneratedColumn<String>(
+    'finished',
+    aliasedName,
+    true,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+  );
+  static const VerificationMeta _scoreMeta = const VerificationMeta('score');
+  @override
+  late final GeneratedColumn<int> score = GeneratedColumn<int>(
+    'score',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(0),
+  );
+  static const VerificationMeta _stepsMeta = const VerificationMeta('steps');
+  @override
+  late final GeneratedColumn<int> steps = GeneratedColumn<int>(
+    'steps',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(0),
+  );
+  static const VerificationMeta _resultMeta = const VerificationMeta('result');
+  @override
+  late final GeneratedColumn<String> result = GeneratedColumn<String>(
+    'result',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(''),
+  );
+  @override
+  List<GeneratedColumn> get $columns => [
+    id,
+    hlc,
+    deleted,
+    game,
+    mode,
+    seed,
+    day,
+    scenario,
+    choices,
+    finished,
+    score,
+    steps,
+    result,
+  ];
+  @override
+  String get aliasedName => _alias ?? actualTableName;
+  @override
+  String get actualTableName => $name;
+  static const String $name = 'learn_plays';
+  @override
+  VerificationContext validateIntegrity(Insertable<PlayRow> instance, {bool isInserting = false}) {
+    final context = VerificationContext();
+    final data = instance.toColumns(true);
+    if (data.containsKey('id')) {
+      context.handle(_idMeta, id.isAcceptableOrUnknown(data['id']!, _idMeta));
+    } else if (isInserting) {
+      context.missing(_idMeta);
+    }
+    if (data.containsKey('hlc')) {
+      context.handle(_hlcMeta, hlc.isAcceptableOrUnknown(data['hlc']!, _hlcMeta));
+    }
+    if (data.containsKey('deleted')) {
+      context.handle(_deletedMeta, deleted.isAcceptableOrUnknown(data['deleted']!, _deletedMeta));
+    }
+    if (data.containsKey('game')) {
+      context.handle(_gameMeta, game.isAcceptableOrUnknown(data['game']!, _gameMeta));
+    } else if (isInserting) {
+      context.missing(_gameMeta);
+    }
+    if (data.containsKey('mode')) {
+      context.handle(_modeMeta, mode.isAcceptableOrUnknown(data['mode']!, _modeMeta));
+    }
+    if (data.containsKey('seed')) {
+      context.handle(_seedMeta, seed.isAcceptableOrUnknown(data['seed']!, _seedMeta));
+    } else if (isInserting) {
+      context.missing(_seedMeta);
+    }
+    if (data.containsKey('day')) {
+      context.handle(_dayMeta, day.isAcceptableOrUnknown(data['day']!, _dayMeta));
+    } else if (isInserting) {
+      context.missing(_dayMeta);
+    }
+    if (data.containsKey('scenario')) {
+      context.handle(_scenarioMeta, scenario.isAcceptableOrUnknown(data['scenario']!, _scenarioMeta));
+    } else if (isInserting) {
+      context.missing(_scenarioMeta);
+    }
+    if (data.containsKey('choices')) {
+      context.handle(_choicesMeta, choices.isAcceptableOrUnknown(data['choices']!, _choicesMeta));
+    }
+    if (data.containsKey('finished')) {
+      context.handle(_finishedMeta, finished.isAcceptableOrUnknown(data['finished']!, _finishedMeta));
+    }
+    if (data.containsKey('score')) {
+      context.handle(_scoreMeta, score.isAcceptableOrUnknown(data['score']!, _scoreMeta));
+    }
+    if (data.containsKey('steps')) {
+      context.handle(_stepsMeta, steps.isAcceptableOrUnknown(data['steps']!, _stepsMeta));
+    }
+    if (data.containsKey('result')) {
+      context.handle(_resultMeta, result.isAcceptableOrUnknown(data['result']!, _resultMeta));
+    }
+    return context;
+  }
+
+  @override
+  Set<GeneratedColumn> get $primaryKey => {id};
+  @override
+  PlayRow map(Map<String, dynamic> data, {String? tablePrefix}) {
+    final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
+    return PlayRow(
+      id: attachedDatabase.typeMapping.read(DriftSqlType.string, data['${effectivePrefix}id'])!,
+      hlc: attachedDatabase.typeMapping.read(DriftSqlType.string, data['${effectivePrefix}hlc'])!,
+      deleted: attachedDatabase.typeMapping.read(DriftSqlType.bool, data['${effectivePrefix}deleted'])!,
+      game: attachedDatabase.typeMapping.read(DriftSqlType.string, data['${effectivePrefix}game'])!,
+      mode: attachedDatabase.typeMapping.read(DriftSqlType.string, data['${effectivePrefix}mode'])!,
+      seed: attachedDatabase.typeMapping.read(DriftSqlType.int, data['${effectivePrefix}seed'])!,
+      day: attachedDatabase.typeMapping.read(DriftSqlType.string, data['${effectivePrefix}day'])!,
+      scenario: attachedDatabase.typeMapping.read(DriftSqlType.string, data['${effectivePrefix}scenario'])!,
+      choices: attachedDatabase.typeMapping.read(DriftSqlType.string, data['${effectivePrefix}choices'])!,
+      finished: attachedDatabase.typeMapping.read(DriftSqlType.string, data['${effectivePrefix}finished']),
+      score: attachedDatabase.typeMapping.read(DriftSqlType.int, data['${effectivePrefix}score'])!,
+      steps: attachedDatabase.typeMapping.read(DriftSqlType.int, data['${effectivePrefix}steps'])!,
+      result: attachedDatabase.typeMapping.read(DriftSqlType.string, data['${effectivePrefix}result'])!,
+    );
+  }
+
+  @override
+  $LearnPlaysTable createAlias(String alias) {
+    return $LearnPlaysTable(attachedDatabase, alias);
+  }
+}
+
+class PlayRow extends DataClass implements Insertable<PlayRow> {
+  final String id;
+  final String hlc;
+  final bool deleted;
+
+  /// The game's id (`rtt-clock`).
+  final String game;
+
+  /// `practice` (feedback after each choice) or `check` (the mastery
+  /// check: no feedback until the end).
+  final String mode;
+
+  /// The seed the cases were made from; never used twice for a game.
+  final int seed;
+  final String day;
+
+  /// The scenario played, as JSON (see `PracticeScenario.toJson`), so a
+  /// run replays the same way after the game's cases change.
+  final String scenario;
+
+  /// The ids of the choices made, one per step so far, as a JSON list.
+  final String choices;
+
+  /// When the last step was chosen (an ISO time), null while it runs.
+  final String? finished;
+
+  /// Choices that matched the rules, out of [steps].
+  final int score;
+  final int steps;
+
+  /// `win`, `lose` or `partial` once finished, '' before.
+  final String result;
+  const PlayRow({
+    required this.id,
+    required this.hlc,
+    required this.deleted,
+    required this.game,
+    required this.mode,
+    required this.seed,
+    required this.day,
+    required this.scenario,
+    required this.choices,
+    this.finished,
+    required this.score,
+    required this.steps,
+    required this.result,
+  });
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    map['id'] = Variable<String>(id);
+    map['hlc'] = Variable<String>(hlc);
+    map['deleted'] = Variable<bool>(deleted);
+    map['game'] = Variable<String>(game);
+    map['mode'] = Variable<String>(mode);
+    map['seed'] = Variable<int>(seed);
+    map['day'] = Variable<String>(day);
+    map['scenario'] = Variable<String>(scenario);
+    map['choices'] = Variable<String>(choices);
+    if (!nullToAbsent || finished != null) {
+      map['finished'] = Variable<String>(finished);
+    }
+    map['score'] = Variable<int>(score);
+    map['steps'] = Variable<int>(steps);
+    map['result'] = Variable<String>(result);
+    return map;
+  }
+
+  LearnPlaysCompanion toCompanion(bool nullToAbsent) {
+    return LearnPlaysCompanion(
+      id: Value(id),
+      hlc: Value(hlc),
+      deleted: Value(deleted),
+      game: Value(game),
+      mode: Value(mode),
+      seed: Value(seed),
+      day: Value(day),
+      scenario: Value(scenario),
+      choices: Value(choices),
+      finished: finished == null && nullToAbsent ? const Value.absent() : Value(finished),
+      score: Value(score),
+      steps: Value(steps),
+      result: Value(result),
+    );
+  }
+
+  factory PlayRow.fromJson(Map<String, dynamic> json, {ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return PlayRow(
+      id: serializer.fromJson<String>(json['id']),
+      hlc: serializer.fromJson<String>(json['hlc']),
+      deleted: serializer.fromJson<bool>(json['deleted']),
+      game: serializer.fromJson<String>(json['game']),
+      mode: serializer.fromJson<String>(json['mode']),
+      seed: serializer.fromJson<int>(json['seed']),
+      day: serializer.fromJson<String>(json['day']),
+      scenario: serializer.fromJson<String>(json['scenario']),
+      choices: serializer.fromJson<String>(json['choices']),
+      finished: serializer.fromJson<String?>(json['finished']),
+      score: serializer.fromJson<int>(json['score']),
+      steps: serializer.fromJson<int>(json['steps']),
+      result: serializer.fromJson<String>(json['result']),
+    );
+  }
+  @override
+  Map<String, dynamic> toJson({ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return <String, dynamic>{
+      'id': serializer.toJson<String>(id),
+      'hlc': serializer.toJson<String>(hlc),
+      'deleted': serializer.toJson<bool>(deleted),
+      'game': serializer.toJson<String>(game),
+      'mode': serializer.toJson<String>(mode),
+      'seed': serializer.toJson<int>(seed),
+      'day': serializer.toJson<String>(day),
+      'scenario': serializer.toJson<String>(scenario),
+      'choices': serializer.toJson<String>(choices),
+      'finished': serializer.toJson<String?>(finished),
+      'score': serializer.toJson<int>(score),
+      'steps': serializer.toJson<int>(steps),
+      'result': serializer.toJson<String>(result),
+    };
+  }
+
+  PlayRow copyWith({
+    String? id,
+    String? hlc,
+    bool? deleted,
+    String? game,
+    String? mode,
+    int? seed,
+    String? day,
+    String? scenario,
+    String? choices,
+    Value<String?> finished = const Value.absent(),
+    int? score,
+    int? steps,
+    String? result,
+  }) => PlayRow(
+    id: id ?? this.id,
+    hlc: hlc ?? this.hlc,
+    deleted: deleted ?? this.deleted,
+    game: game ?? this.game,
+    mode: mode ?? this.mode,
+    seed: seed ?? this.seed,
+    day: day ?? this.day,
+    scenario: scenario ?? this.scenario,
+    choices: choices ?? this.choices,
+    finished: finished.present ? finished.value : this.finished,
+    score: score ?? this.score,
+    steps: steps ?? this.steps,
+    result: result ?? this.result,
+  );
+  PlayRow copyWithCompanion(LearnPlaysCompanion data) {
+    return PlayRow(
+      id: data.id.present ? data.id.value : this.id,
+      hlc: data.hlc.present ? data.hlc.value : this.hlc,
+      deleted: data.deleted.present ? data.deleted.value : this.deleted,
+      game: data.game.present ? data.game.value : this.game,
+      mode: data.mode.present ? data.mode.value : this.mode,
+      seed: data.seed.present ? data.seed.value : this.seed,
+      day: data.day.present ? data.day.value : this.day,
+      scenario: data.scenario.present ? data.scenario.value : this.scenario,
+      choices: data.choices.present ? data.choices.value : this.choices,
+      finished: data.finished.present ? data.finished.value : this.finished,
+      score: data.score.present ? data.score.value : this.score,
+      steps: data.steps.present ? data.steps.value : this.steps,
+      result: data.result.present ? data.result.value : this.result,
+    );
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('PlayRow(')
+          ..write('id: $id, ')
+          ..write('hlc: $hlc, ')
+          ..write('deleted: $deleted, ')
+          ..write('game: $game, ')
+          ..write('mode: $mode, ')
+          ..write('seed: $seed, ')
+          ..write('day: $day, ')
+          ..write('scenario: $scenario, ')
+          ..write('choices: $choices, ')
+          ..write('finished: $finished, ')
+          ..write('score: $score, ')
+          ..write('steps: $steps, ')
+          ..write('result: $result')
+          ..write(')'))
+        .toString();
+  }
+
+  @override
+  int get hashCode =>
+      Object.hash(id, hlc, deleted, game, mode, seed, day, scenario, choices, finished, score, steps, result);
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      (other is PlayRow &&
+          other.id == this.id &&
+          other.hlc == this.hlc &&
+          other.deleted == this.deleted &&
+          other.game == this.game &&
+          other.mode == this.mode &&
+          other.seed == this.seed &&
+          other.day == this.day &&
+          other.scenario == this.scenario &&
+          other.choices == this.choices &&
+          other.finished == this.finished &&
+          other.score == this.score &&
+          other.steps == this.steps &&
+          other.result == this.result);
+}
+
+class LearnPlaysCompanion extends UpdateCompanion<PlayRow> {
+  final Value<String> id;
+  final Value<String> hlc;
+  final Value<bool> deleted;
+  final Value<String> game;
+  final Value<String> mode;
+  final Value<int> seed;
+  final Value<String> day;
+  final Value<String> scenario;
+  final Value<String> choices;
+  final Value<String?> finished;
+  final Value<int> score;
+  final Value<int> steps;
+  final Value<String> result;
+  final Value<int> rowid;
+  const LearnPlaysCompanion({
+    this.id = const Value.absent(),
+    this.hlc = const Value.absent(),
+    this.deleted = const Value.absent(),
+    this.game = const Value.absent(),
+    this.mode = const Value.absent(),
+    this.seed = const Value.absent(),
+    this.day = const Value.absent(),
+    this.scenario = const Value.absent(),
+    this.choices = const Value.absent(),
+    this.finished = const Value.absent(),
+    this.score = const Value.absent(),
+    this.steps = const Value.absent(),
+    this.result = const Value.absent(),
+    this.rowid = const Value.absent(),
+  });
+  LearnPlaysCompanion.insert({
+    required String id,
+    this.hlc = const Value.absent(),
+    this.deleted = const Value.absent(),
+    required String game,
+    this.mode = const Value.absent(),
+    required int seed,
+    required String day,
+    required String scenario,
+    this.choices = const Value.absent(),
+    this.finished = const Value.absent(),
+    this.score = const Value.absent(),
+    this.steps = const Value.absent(),
+    this.result = const Value.absent(),
+    this.rowid = const Value.absent(),
+  }) : id = Value(id),
+       game = Value(game),
+       seed = Value(seed),
+       day = Value(day),
+       scenario = Value(scenario);
+  static Insertable<PlayRow> custom({
+    Expression<String>? id,
+    Expression<String>? hlc,
+    Expression<bool>? deleted,
+    Expression<String>? game,
+    Expression<String>? mode,
+    Expression<int>? seed,
+    Expression<String>? day,
+    Expression<String>? scenario,
+    Expression<String>? choices,
+    Expression<String>? finished,
+    Expression<int>? score,
+    Expression<int>? steps,
+    Expression<String>? result,
+    Expression<int>? rowid,
+  }) {
+    return RawValuesInsertable({
+      if (id != null) 'id': id,
+      if (hlc != null) 'hlc': hlc,
+      if (deleted != null) 'deleted': deleted,
+      if (game != null) 'game': game,
+      if (mode != null) 'mode': mode,
+      if (seed != null) 'seed': seed,
+      if (day != null) 'day': day,
+      if (scenario != null) 'scenario': scenario,
+      if (choices != null) 'choices': choices,
+      if (finished != null) 'finished': finished,
+      if (score != null) 'score': score,
+      if (steps != null) 'steps': steps,
+      if (result != null) 'result': result,
+      if (rowid != null) 'rowid': rowid,
+    });
+  }
+
+  LearnPlaysCompanion copyWith({
+    Value<String>? id,
+    Value<String>? hlc,
+    Value<bool>? deleted,
+    Value<String>? game,
+    Value<String>? mode,
+    Value<int>? seed,
+    Value<String>? day,
+    Value<String>? scenario,
+    Value<String>? choices,
+    Value<String?>? finished,
+    Value<int>? score,
+    Value<int>? steps,
+    Value<String>? result,
+    Value<int>? rowid,
+  }) {
+    return LearnPlaysCompanion(
+      id: id ?? this.id,
+      hlc: hlc ?? this.hlc,
+      deleted: deleted ?? this.deleted,
+      game: game ?? this.game,
+      mode: mode ?? this.mode,
+      seed: seed ?? this.seed,
+      day: day ?? this.day,
+      scenario: scenario ?? this.scenario,
+      choices: choices ?? this.choices,
+      finished: finished ?? this.finished,
+      score: score ?? this.score,
+      steps: steps ?? this.steps,
+      result: result ?? this.result,
+      rowid: rowid ?? this.rowid,
+    );
+  }
+
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    if (id.present) {
+      map['id'] = Variable<String>(id.value);
+    }
+    if (hlc.present) {
+      map['hlc'] = Variable<String>(hlc.value);
+    }
+    if (deleted.present) {
+      map['deleted'] = Variable<bool>(deleted.value);
+    }
+    if (game.present) {
+      map['game'] = Variable<String>(game.value);
+    }
+    if (mode.present) {
+      map['mode'] = Variable<String>(mode.value);
+    }
+    if (seed.present) {
+      map['seed'] = Variable<int>(seed.value);
+    }
+    if (day.present) {
+      map['day'] = Variable<String>(day.value);
+    }
+    if (scenario.present) {
+      map['scenario'] = Variable<String>(scenario.value);
+    }
+    if (choices.present) {
+      map['choices'] = Variable<String>(choices.value);
+    }
+    if (finished.present) {
+      map['finished'] = Variable<String>(finished.value);
+    }
+    if (score.present) {
+      map['score'] = Variable<int>(score.value);
+    }
+    if (steps.present) {
+      map['steps'] = Variable<int>(steps.value);
+    }
+    if (result.present) {
+      map['result'] = Variable<String>(result.value);
+    }
+    if (rowid.present) {
+      map['rowid'] = Variable<int>(rowid.value);
+    }
+    return map;
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('LearnPlaysCompanion(')
+          ..write('id: $id, ')
+          ..write('hlc: $hlc, ')
+          ..write('deleted: $deleted, ')
+          ..write('game: $game, ')
+          ..write('mode: $mode, ')
+          ..write('seed: $seed, ')
+          ..write('day: $day, ')
+          ..write('scenario: $scenario, ')
+          ..write('choices: $choices, ')
+          ..write('finished: $finished, ')
+          ..write('score: $score, ')
+          ..write('steps: $steps, ')
+          ..write('result: $result, ')
+          ..write('rowid: $rowid')
+          ..write(')'))
+        .toString();
+  }
+}
+
 class $LearnUnlocksTable extends LearnUnlocks with TableInfo<$LearnUnlocksTable, Unlock> {
   @override
   final GeneratedDatabase attachedDatabase;
@@ -11905,6 +12542,7 @@ abstract class _$AppDatabase extends GeneratedDatabase {
   late final $LearnJourneysTable learnJourneys = $LearnJourneysTable(this);
   late final $LearnFactSourcesTable learnFactSources = $LearnFactSourcesTable(this);
   late final $LearnFactsTable learnFacts = $LearnFactsTable(this);
+  late final $LearnPlaysTable learnPlays = $LearnPlaysTable(this);
   late final $LearnUnlocksTable learnUnlocks = $LearnUnlocksTable(this);
   late final $LearnCardsTable learnCards = $LearnCardsTable(this);
   late final $LearnReviewsTable learnReviews = $LearnReviewsTable(this);
@@ -11935,6 +12573,7 @@ abstract class _$AppDatabase extends GeneratedDatabase {
     learnJourneys,
     learnFactSources,
     learnFacts,
+    learnPlays,
     learnUnlocks,
     learnCards,
     learnReviews,
@@ -15855,6 +16494,289 @@ typedef $$LearnFactsTableProcessedTableManager =
       FactCard,
       PrefetchHooks Function()
     >;
+typedef $$LearnPlaysTableCreateCompanionBuilder = LearnPlaysCompanion Function({
+  required String id,
+  Value<String> hlc,
+  Value<bool> deleted,
+  required String game,
+  Value<String> mode,
+  required int seed,
+  required String day,
+  required String scenario,
+  Value<String> choices,
+  Value<String?> finished,
+  Value<int> score,
+  Value<int> steps,
+  Value<String> result,
+  Value<int> rowid,
+});
+typedef $$LearnPlaysTableUpdateCompanionBuilder = LearnPlaysCompanion Function({
+  Value<String> id,
+  Value<String> hlc,
+  Value<bool> deleted,
+  Value<String> game,
+  Value<String> mode,
+  Value<int> seed,
+  Value<String> day,
+  Value<String> scenario,
+  Value<String> choices,
+  Value<String?> finished,
+  Value<int> score,
+  Value<int> steps,
+  Value<String> result,
+  Value<int> rowid,
+});
+
+class $$LearnPlaysTableFilterComposer extends Composer<_$AppDatabase, $LearnPlaysTable> {
+  $$LearnPlaysTableFilterComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnFilters<String> get id =>
+      $composableBuilder(column: $table.id, builder: (column) => ColumnFilters(column));
+
+  ColumnFilters<String> get hlc =>
+      $composableBuilder(column: $table.hlc, builder: (column) => ColumnFilters(column));
+
+  ColumnFilters<bool> get deleted =>
+      $composableBuilder(column: $table.deleted, builder: (column) => ColumnFilters(column));
+
+  ColumnFilters<String> get game =>
+      $composableBuilder(column: $table.game, builder: (column) => ColumnFilters(column));
+
+  ColumnFilters<String> get mode =>
+      $composableBuilder(column: $table.mode, builder: (column) => ColumnFilters(column));
+
+  ColumnFilters<int> get seed =>
+      $composableBuilder(column: $table.seed, builder: (column) => ColumnFilters(column));
+
+  ColumnFilters<String> get day =>
+      $composableBuilder(column: $table.day, builder: (column) => ColumnFilters(column));
+
+  ColumnFilters<String> get scenario =>
+      $composableBuilder(column: $table.scenario, builder: (column) => ColumnFilters(column));
+
+  ColumnFilters<String> get choices =>
+      $composableBuilder(column: $table.choices, builder: (column) => ColumnFilters(column));
+
+  ColumnFilters<String> get finished =>
+      $composableBuilder(column: $table.finished, builder: (column) => ColumnFilters(column));
+
+  ColumnFilters<int> get score =>
+      $composableBuilder(column: $table.score, builder: (column) => ColumnFilters(column));
+
+  ColumnFilters<int> get steps =>
+      $composableBuilder(column: $table.steps, builder: (column) => ColumnFilters(column));
+
+  ColumnFilters<String> get result =>
+      $composableBuilder(column: $table.result, builder: (column) => ColumnFilters(column));
+}
+
+class $$LearnPlaysTableOrderingComposer extends Composer<_$AppDatabase, $LearnPlaysTable> {
+  $$LearnPlaysTableOrderingComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnOrderings<String> get id =>
+      $composableBuilder(column: $table.id, builder: (column) => ColumnOrderings(column));
+
+  ColumnOrderings<String> get hlc =>
+      $composableBuilder(column: $table.hlc, builder: (column) => ColumnOrderings(column));
+
+  ColumnOrderings<bool> get deleted =>
+      $composableBuilder(column: $table.deleted, builder: (column) => ColumnOrderings(column));
+
+  ColumnOrderings<String> get game =>
+      $composableBuilder(column: $table.game, builder: (column) => ColumnOrderings(column));
+
+  ColumnOrderings<String> get mode =>
+      $composableBuilder(column: $table.mode, builder: (column) => ColumnOrderings(column));
+
+  ColumnOrderings<int> get seed =>
+      $composableBuilder(column: $table.seed, builder: (column) => ColumnOrderings(column));
+
+  ColumnOrderings<String> get day =>
+      $composableBuilder(column: $table.day, builder: (column) => ColumnOrderings(column));
+
+  ColumnOrderings<String> get scenario =>
+      $composableBuilder(column: $table.scenario, builder: (column) => ColumnOrderings(column));
+
+  ColumnOrderings<String> get choices =>
+      $composableBuilder(column: $table.choices, builder: (column) => ColumnOrderings(column));
+
+  ColumnOrderings<String> get finished =>
+      $composableBuilder(column: $table.finished, builder: (column) => ColumnOrderings(column));
+
+  ColumnOrderings<int> get score =>
+      $composableBuilder(column: $table.score, builder: (column) => ColumnOrderings(column));
+
+  ColumnOrderings<int> get steps =>
+      $composableBuilder(column: $table.steps, builder: (column) => ColumnOrderings(column));
+
+  ColumnOrderings<String> get result =>
+      $composableBuilder(column: $table.result, builder: (column) => ColumnOrderings(column));
+}
+
+class $$LearnPlaysTableAnnotationComposer extends Composer<_$AppDatabase, $LearnPlaysTable> {
+  $$LearnPlaysTableAnnotationComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  GeneratedColumn<String> get id => $composableBuilder(column: $table.id, builder: (column) => column);
+
+  GeneratedColumn<String> get hlc => $composableBuilder(column: $table.hlc, builder: (column) => column);
+
+  GeneratedColumn<bool> get deleted =>
+      $composableBuilder(column: $table.deleted, builder: (column) => column);
+
+  GeneratedColumn<String> get game => $composableBuilder(column: $table.game, builder: (column) => column);
+
+  GeneratedColumn<String> get mode => $composableBuilder(column: $table.mode, builder: (column) => column);
+
+  GeneratedColumn<int> get seed => $composableBuilder(column: $table.seed, builder: (column) => column);
+
+  GeneratedColumn<String> get day => $composableBuilder(column: $table.day, builder: (column) => column);
+
+  GeneratedColumn<String> get scenario =>
+      $composableBuilder(column: $table.scenario, builder: (column) => column);
+
+  GeneratedColumn<String> get choices =>
+      $composableBuilder(column: $table.choices, builder: (column) => column);
+
+  GeneratedColumn<String> get finished =>
+      $composableBuilder(column: $table.finished, builder: (column) => column);
+
+  GeneratedColumn<int> get score => $composableBuilder(column: $table.score, builder: (column) => column);
+
+  GeneratedColumn<int> get steps => $composableBuilder(column: $table.steps, builder: (column) => column);
+
+  GeneratedColumn<String> get result =>
+      $composableBuilder(column: $table.result, builder: (column) => column);
+}
+
+class $$LearnPlaysTableTableManager
+    extends
+        RootTableManager<
+          _$AppDatabase,
+          $LearnPlaysTable,
+          PlayRow,
+          $$LearnPlaysTableFilterComposer,
+          $$LearnPlaysTableOrderingComposer,
+          $$LearnPlaysTableAnnotationComposer,
+          $$LearnPlaysTableCreateCompanionBuilder,
+          $$LearnPlaysTableUpdateCompanionBuilder,
+          (PlayRow, BaseReferences<_$AppDatabase, $LearnPlaysTable, PlayRow>),
+          PlayRow,
+          PrefetchHooks Function()
+        > {
+  $$LearnPlaysTableTableManager(_$AppDatabase db, $LearnPlaysTable table)
+    : super(
+        TableManagerState(
+          db: db,
+          table: table,
+          createFilteringComposer: () => $$LearnPlaysTableFilterComposer($db: db, $table: table),
+          createOrderingComposer: () => $$LearnPlaysTableOrderingComposer($db: db, $table: table),
+          createComputedFieldComposer: () => $$LearnPlaysTableAnnotationComposer($db: db, $table: table),
+          updateCompanionCallback:
+              ({
+                Value<String> id = const Value.absent(),
+                Value<String> hlc = const Value.absent(),
+                Value<bool> deleted = const Value.absent(),
+                Value<String> game = const Value.absent(),
+                Value<String> mode = const Value.absent(),
+                Value<int> seed = const Value.absent(),
+                Value<String> day = const Value.absent(),
+                Value<String> scenario = const Value.absent(),
+                Value<String> choices = const Value.absent(),
+                Value<String?> finished = const Value.absent(),
+                Value<int> score = const Value.absent(),
+                Value<int> steps = const Value.absent(),
+                Value<String> result = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => LearnPlaysCompanion(
+                id: id,
+                hlc: hlc,
+                deleted: deleted,
+                game: game,
+                mode: mode,
+                seed: seed,
+                day: day,
+                scenario: scenario,
+                choices: choices,
+                finished: finished,
+                score: score,
+                steps: steps,
+                result: result,
+                rowid: rowid,
+              ),
+          createCompanionCallback:
+              ({
+                required String id,
+                Value<String> hlc = const Value.absent(),
+                Value<bool> deleted = const Value.absent(),
+                required String game,
+                Value<String> mode = const Value.absent(),
+                required int seed,
+                required String day,
+                required String scenario,
+                Value<String> choices = const Value.absent(),
+                Value<String?> finished = const Value.absent(),
+                Value<int> score = const Value.absent(),
+                Value<int> steps = const Value.absent(),
+                Value<String> result = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => LearnPlaysCompanion.insert(
+                id: id,
+                hlc: hlc,
+                deleted: deleted,
+                game: game,
+                mode: mode,
+                seed: seed,
+                day: day,
+                scenario: scenario,
+                choices: choices,
+                finished: finished,
+                score: score,
+                steps: steps,
+                result: result,
+                rowid: rowid,
+              ),
+          withReferenceMapper: (p0) => p0
+              .map(
+                (e) => (
+                  e.readTable<$LearnPlaysTable, PlayRow>(table),
+                  BaseReferences<_$AppDatabase, $LearnPlaysTable, PlayRow>(db, table, e),
+                ),
+              )
+              .toList(),
+          prefetchHooksCallback: null,
+        ),
+      );
+}
+
+typedef $$LearnPlaysTableProcessedTableManager =
+    ProcessedTableManager<
+      _$AppDatabase,
+      $LearnPlaysTable,
+      PlayRow,
+      $$LearnPlaysTableFilterComposer,
+      $$LearnPlaysTableOrderingComposer,
+      $$LearnPlaysTableAnnotationComposer,
+      $$LearnPlaysTableCreateCompanionBuilder,
+      $$LearnPlaysTableUpdateCompanionBuilder,
+      (PlayRow, BaseReferences<_$AppDatabase, $LearnPlaysTable, PlayRow>),
+      PlayRow,
+      PrefetchHooks Function()
+    >;
 typedef $$LearnUnlocksTableCreateCompanionBuilder = LearnUnlocksCompanion Function({
   required String id,
   Value<String> hlc,
@@ -17603,6 +18525,7 @@ class $AppDatabaseManager {
   $$LearnFactSourcesTableTableManager get learnFactSources =>
       $$LearnFactSourcesTableTableManager(_db, _db.learnFactSources);
   $$LearnFactsTableTableManager get learnFacts => $$LearnFactsTableTableManager(_db, _db.learnFacts);
+  $$LearnPlaysTableTableManager get learnPlays => $$LearnPlaysTableTableManager(_db, _db.learnPlays);
   $$LearnUnlocksTableTableManager get learnUnlocks => $$LearnUnlocksTableTableManager(_db, _db.learnUnlocks);
   $$LearnCardsTableTableManager get learnCards => $$LearnCardsTableTableManager(_db, _db.learnCards);
   $$LearnReviewsTableTableManager get learnReviews => $$LearnReviewsTableTableManager(_db, _db.learnReviews);
