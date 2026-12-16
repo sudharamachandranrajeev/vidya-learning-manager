@@ -11,6 +11,7 @@ import 'export.dart';
 import 'framework.dart';
 import 'import.dart';
 import 'journey_book.dart';
+import 'lesson.dart';
 import 'quiz.dart';
 import 'review.dart';
 import 'stats.dart';
@@ -401,7 +402,15 @@ class LearningBook {
   /// [planNoteTag] so it earns nothing until the learner writes in it.
   /// Returns whether a note was made.
   Future<bool> _ensureTopicNote(Topic t, String courseTitle, String body, String tag, String today) async {
-    if (t.noteId.isNotEmpty || body.trim().isEmpty) return false;
+    if (body.trim().isEmpty) return false;
+    if (t.noteId.isNotEmpty) {
+      // A plan note the learner never wrote in follows the plan sent again.
+      final n = await (db.select(db.learnNotes)..where((x) => x.id.equals(t.noteId))).getSingleOrNull();
+      if (n != null && !n.deleted && hasPlanNoteTag(n) && n.body != body.trim()) {
+        await save(db.learnNotes, n.copyWith(body: body.trim(), updated: today), n.id);
+      }
+      return false;
+    }
     final id = topicNoteId(t.id);
     final old = await (db.select(db.learnNotes)..where((n) => n.id.equals(id))).getSingleOrNull();
     if (old == null) {
@@ -1037,6 +1046,7 @@ class LearningBook {
       final criteria = await _savePlanCriteria(pid, plan.criteria);
       if (plan.journey case final j?) await saveJourney(pid, j, now: today);
       if (plan.framework case final f?) await saveFramework(pid, f);
+      if (plan.overview case final o?) await saveOverview(pid, o);
       if (plan.stories.isNotEmpty || plan.cards.isNotEmpty) {
         await saveTaggedStories(pid, plan.stories, whole: _wholePlan(plan.part));
       }
@@ -1108,6 +1118,7 @@ class LearningBook {
           // Every part of a plan holds whole topics, so any part can retire.
           retiredItems += await _retirePlanItems(tid, {for (final p in sent) planItemId(tid, p.ref)}, today);
           await _ensureTopicNote(topic, c.title, topicGuideMarkdown(t), tag, today);
+          if (t.lesson case final l?) await saveLesson(tid, l);
         }
         if (c.hasGuide) {
           await note('${c.title} — study guide', courseGuideMarkdown(c, due: due), '$tag, study guide');

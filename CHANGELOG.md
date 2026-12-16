@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **Detailed courses.** A course plan can now hold whole lessons: what you will be able to do, full notes, key terms and a worked example, each marked when written by AI. The program page shows the job it is for, the person specification it covers, the hours, a weekly schedule and the training that follows the job. Each reference shows the part to read, whether it is free or its price, and whether its site is a checked source. Plan format 4.
+- **Course links checked monthly.** Vidya opens each reference link once a month, one a second, and marks a link that fails twice or whose page has changed. On by default; Settings, Course links has the switch and **Check links now**.
+
 ## 0.6.2 (2026-12-16)
 
 - **Signed updates.** Each release's checksum list is now signed with Vidya's own publisher key. The in-app updater checks the signature, and that it names Vidya and this version, before it downloads the installer; an unsigned or mismatched release is refused with the reason. Updating from 0.6.1 works inside the app; 0.6.0 and older must be updated by hand once.

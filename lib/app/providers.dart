@@ -8,6 +8,7 @@ import 'package:http/http.dart' as http;
 
 import '../db/database.dart';
 import '../domain/achievements.dart';
+import '../domain/link_check.dart';
 import '../domain/audio_rehearsal.dart' show defaultRehearsalPause, rehearsalPauseMax, rehearsalPauseMin;
 import '../domain/next_up.dart';
 import '../domain/quiz.dart';
@@ -24,9 +25,10 @@ final sessionProvider = Provider<AppSession>((ref) => throw StateError('No sessi
 
 /// What main() and the tests override: the session, under both its Vidya
 /// and its shared type, and the app's identity and hints.
-List<Override> vidyaOverrides(AppSession session, {AppUpdater? updater}) => [
+List<Override> vidyaOverrides(AppSession session, {AppUpdater? updater, TitleReader? linkReader}) => [
   sessionProvider.overrideWithValue(session),
   if (updater != null) updaterProvider.overrideWithValue(updater),
+  if (linkReader != null) linkReaderProvider.overrideWithValue(linkReader),
   coreSessionProvider.overrideWithValue(session),
   appIdentityProvider.overrideWithValue(vidyaIdentity),
   hintTextsProvider.overrideWithValue({...coreHints, ...vidyaHints}),
@@ -364,4 +366,63 @@ final resourceCataloguesProvider = FutureProvider<List<ResourceCatalogue>>((ref)
     ...ref.watch(freeCataloguesProvider),
     if (key.isNotEmpty) YouTubeCatalogue(ref.watch(httpClientProvider), key),
   ];
+});
+
+// ---- course link check ----
+
+/// Reads a page's title for the monthly link check. main() sets it in a
+/// real run; null in tests, which then never go to the web.
+final linkReaderProvider = Provider<TitleReader?>((ref) => null);
+
+/// Where the link check is: running with [done] of [total] links, or idle
+/// with the [last] result of this run (null before one).
+typedef LinkCheckStatus = ({bool running, int done, int total, LinkCheckResult? last});
+
+/// Runs the course link check (see link_check.dart) and tells the screens
+/// how far it is. Once a month by itself, when turned on; "Check links
+/// now" in Settings runs it any time.
+class LinkCheckRun extends Notifier<LinkCheckStatus> {
+  @override
+  LinkCheckStatus build() => (running: false, done: 0, total: 0, last: null);
+
+  /// Runs when it is on and a month has passed since the last full check.
+  Future<void> runIfDue() async {
+    final book = ref.read(sessionProvider).book;
+    if (!await book.linkCheckOn()) return;
+    if (!linkCheckDue(await book.lastLinkCheck(), ref.read(todayProvider))) return;
+    await run();
+  }
+
+  Future<void> run() async {
+    final read = ref.read(linkReaderProvider);
+    if (read == null || state.running) return;
+    state = (running: true, done: 0, total: 0, last: state.last);
+    LinkCheckResult? result;
+    try {
+      result = await ref
+          .read(sessionProvider)
+          .book
+          .checkLinks(
+            read,
+            today: ref.read(todayProvider),
+            onProgress: (done, total) {
+              if (ref.mounted) state = (running: true, done: done, total: total, last: state.last);
+            },
+          );
+    } finally {
+      if (ref.mounted) {
+        state = (running: false, done: state.done, total: state.total, last: result ?? state.last);
+        ref.read(revisionProvider.notifier).bump();
+      }
+    }
+  }
+}
+
+final linkCheckProvider = NotifierProvider<LinkCheckRun, LinkCheckStatus>(LinkCheckRun.new);
+
+/// This device's link check results, by link, read again after each write
+/// (a finished check bumps the revision).
+final linkStatesProvider = FutureProvider<Map<String, LinkState>>((ref) {
+  ref.watch(revisionProvider);
+  return ref.watch(sessionProvider).book.linkStates();
 });

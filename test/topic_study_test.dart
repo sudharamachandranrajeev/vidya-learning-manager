@@ -134,7 +134,7 @@ void main() {
         throwsA(isA<FormatException>().having((e) => e.message, 'message', contains('Too many items'))),
       );
       expect(
-        () => parseCurriculum(jsonEncode({...v2Plan(), 'version': 4})),
+        () => parseCurriculum(jsonEncode({...v2Plan(), 'version': curriculumVersion + 1})),
         throwsA(isA<FormatException>().having((e) => e.message, 'message', contains('newer Vidya'))),
       );
     });

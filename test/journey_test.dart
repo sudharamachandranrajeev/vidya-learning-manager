@@ -151,7 +151,7 @@ void main() {
       expect((j.sector, j.closes), ('other', null));
     });
 
-    test('formats 1 and 2 still import without a journey; format 4 is refused', () {
+    test('formats 1 and 2 still import without a journey; format 5 is refused', () {
       for (final v in [1, 2]) {
         final plan = {...jobPlan(version: v)}..remove('journey');
         plan['courses'] = [
@@ -166,9 +166,9 @@ void main() {
       }
       // Udyoga sends its journey on a version 1 plan; it is read all the same.
       expect(parseCurriculum(jsonEncode(jobPlan(version: 1))).journey!.role, 'Example Officer');
-      expect(curriculumVersion, 3);
+      expect(curriculumVersion, 4);
       expect(
-        () => parseCurriculum(jsonEncode(jobPlan(version: 4))),
+        () => parseCurriculum(jsonEncode(jobPlan(version: 5))),
         throwsA(isA<FormatException>().having((e) => e.message, 'message', contains('newer Vidya'))),
       );
       // A journey alone is a whole plan.

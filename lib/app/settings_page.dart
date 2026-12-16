@@ -10,6 +10,7 @@ import 'package:interview_engine/interview_engine.dart' as ie show VideoTake, Vi
 
 import '../domain/dossier_readers.dart';
 import '../domain/export.dart';
+import '../domain/link_check.dart';
 import '../domain/resources.dart';
 import '../domain/review.dart';
 import '../ui/common.dart';
@@ -36,6 +37,7 @@ class SettingsPage extends StatelessWidget {
       _SchedulerCard(),
       _RemindersCard(),
       _CareerFileCard(),
+      _LinkCheckCard(),
       _WorkLogCard(),
       _VideoTakesCard(),
       _HistoryCard(),
@@ -46,8 +48,9 @@ class SettingsPage extends StatelessWidget {
       SyncCard(),
       SecurityCard(
         network:
-            'Vidya goes online only when you search for free resources, read a pasted link\'s title or look '
-            'an employer up for a job dossier, and talks to your sync server only if you sign in.',
+            'Vidya goes online only when you search for free resources, read a pasted link\'s title, check your '
+            'courses\' links once a month (when on) or look an employer up for a job dossier, and talks to your '
+            'sync server only if you sign in.',
       ),
       AboutCard(
         description:
@@ -629,4 +632,68 @@ class _HistoryCard extends ConsumerWidget {
       ],
     ),
   );
+}
+
+typedef _LinkCheckView = ({bool on, String last, int links, int dead, int changed});
+
+final _linkCheckViewProvider = FutureProvider<_LinkCheckView>((ref) async {
+  ref.watch(revisionProvider);
+  final book = ref.watch(sessionProvider).book;
+  final states = await book.linkStates();
+  final links = await book.courseLinks();
+  return (
+    on: await book.linkCheckOn(),
+    last: await book.lastLinkCheck(),
+    links: links.length,
+    dead: links.keys.where((u) => states[u]?.dead ?? false).length,
+    changed: links.keys.where((u) => states[u]?.changed ?? false).length,
+  );
+});
+
+/// The monthly check of the courses' reference links: on or off, when it
+/// last ran, what it found, and "Check links now".
+class _LinkCheckCard extends ConsumerWidget {
+  const _LinkCheckCard();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final v = ref.watch(_linkCheckViewProvider).value;
+    final run = ref.watch(linkCheckProvider);
+    final canRun = ref.watch(linkReaderProvider) != null;
+    final left = run.total - run.done;
+    return SectionCard(
+      title: 'Course links',
+      padding: const EdgeInsets.only(bottom: 8),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          SwitchListTile(
+            title: const Text('Check course links each month'),
+            subtitle: const Text(
+              'Opens each reference link in your courses, one a second, to see it still works and is the same '
+              'page. A link that fails twice is marked "Link not working" on its topic.',
+            ),
+            value: v?.on ?? true,
+            onChanged: (on) => ref.mutate((s) => s.book.setLinkCheckOn(on), report: false),
+          ),
+          ListTile(
+            title: Text(
+              run.running
+                  ? 'Checking ${run.done} of ${run.total}${left > 0 ? ' · about ${(left / 60).ceil()} min left' : ''}'
+                  : v == null || v.last.isEmpty
+                  ? 'Not checked yet · ${v?.links ?? 0} links'
+                  : 'Last checked ${niceDate(v.last)} · ${v.links} links · ${v.dead} not working · ${v.changed} changed',
+            ),
+            subtitle: run.running
+                ? LinearProgressIndicator(value: run.total == 0 ? null : run.done / run.total)
+                : null,
+            trailing: TextButton(
+              onPressed: run.running || !canRun ? null : () => ref.read(linkCheckProvider.notifier).run(),
+              child: const Text('Check links now'),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
 }

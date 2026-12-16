@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../app/providers.dart';
 import '../db/database.dart';
 import '../domain/book.dart';
+import '../domain/lesson.dart';
 import '../domain/stats.dart';
 import 'charts.dart';
 import 'common.dart';
@@ -12,6 +13,7 @@ import 'course_page.dart';
 import 'dialogs.dart';
 import 'framework_page.dart';
 import 'interview_pages.dart';
+import 'markdown.dart';
 import 'journey_page.dart';
 import 'plan_import.dart';
 import 'readiness_page.dart';
@@ -80,6 +82,7 @@ class LearnPage extends ConsumerWidget {
                           ),
                         ],
                       ),
+                    const LinkCheckProgress(),
                     for (final (i, p) in s.programs.indexed) BlurFadeIn(index: i, child: _ProgramCard(s, p)),
                     if (loose.isNotEmpty)
                       SectionCard(
@@ -326,6 +329,7 @@ class ProgramPage extends ConsumerWidget {
                           trailing: '${(s.programProgress(p) * 100).round()}%',
                         ),
                         const SizedBox(height: 12),
+                        _OverviewCard(id),
                         ReadyByCard(programId: id),
                         _ReadinessTile(id),
                         JourneyTile(id),
@@ -370,6 +374,103 @@ class _ReadinessTile extends ConsumerWidget {
         ),
         trailing: const Icon(Icons.chevron_right),
         onTap: () => openReadiness(context, programId),
+      ),
+    );
+  }
+}
+
+/// A program's overview from a detailed course (format 4).
+final overviewProvider = FutureProvider.family<ProgramOverview?, String>((ref, programId) {
+  ref.watch(revisionProvider);
+  return ref.watch(sessionProvider).book.overview(programId);
+});
+
+/// The job a course is for, the person-specification points it covers,
+/// where it starts, its hours and weekly schedule, and the training that
+/// follows once you have the job. Nothing when the plan sent no overview.
+class _OverviewCard extends ConsumerWidget {
+  const _OverviewCard(this.programId);
+  final String programId;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final o = ref.watch(overviewProvider(programId)).value;
+    if (o == null) return const SizedBox.shrink();
+    final t = Theme.of(context).textTheme;
+    Widget part(String title, IconData icon, Widget body, {String key = ''}) => ExpansionTile(
+      key: ValueKey('overview-$key'),
+      leading: Icon(icon),
+      title: Text(title),
+      childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+      expandedCrossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [body],
+    );
+    return Card(
+      clipBehavior: Clip.antiAlias,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 14, 16, 4),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(o.job.isNotEmpty ? 'For the job: ${o.job}' : 'About this course', style: t.titleMedium),
+                if (o.hours > 0 || o.entryLevel.isNotEmpty)
+                  Text(
+                    [
+                      if (o.hours > 0) 'About ${o.hours} hours',
+                      if (o.entryLevel.isNotEmpty) o.entryLevel,
+                    ].join(' · '),
+                    style: t.bodyMedium?.copyWith(color: muted(context)),
+                  ),
+                if (o.ai) Text(aiCheckLine, style: t.labelMedium),
+              ],
+            ),
+          ),
+          if (o.personSpec.isNotEmpty)
+            part(
+              'Person specification it covers (${o.personSpec.length})',
+              Icons.checklist,
+              Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [for (final p in o.personSpec) Text('• $p')],
+              ),
+              key: 'spec',
+            ),
+          if (o.schedule.isNotEmpty)
+            part('Weekly schedule', Icons.calendar_month_outlined, MarkdownText(o.schedule), key: 'schedule'),
+          if (o.afterJob.isNotEmpty)
+            part('After you get the job', Icons.trending_up, MarkdownText(o.afterJob), key: 'after'),
+        ],
+      ),
+    );
+  }
+}
+
+/// While the monthly link check runs: how far it is. Stay or leave; it
+/// carries on in the background while Vidya is open.
+class LinkCheckProgress extends ConsumerWidget {
+  const LinkCheckProgress({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(linkCheckProvider);
+    if (!s.running) return const SizedBox.shrink();
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(14),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text(
+              s.total == 0 ? 'Checking course links…' : 'Checking course links: ${s.done} of ${s.total}',
+              style: Theme.of(context).textTheme.bodyMedium,
+            ),
+            const SizedBox(height: 8),
+            LinearProgressIndicator(value: s.total == 0 ? null : s.done / s.total),
+          ],
+        ),
       ),
     );
   }
