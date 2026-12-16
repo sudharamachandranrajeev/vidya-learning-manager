@@ -1,0 +1,858 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Data protection, information governance and cyber awareness",
+  "goal": "Handle personal data lawfully and safely in the NHS or any office: UK GDPR, confidentiality, records and cyber awareness, with optional certificates.",
+  "overview": {
+   "job": "Any admin, digital, project or support role in the NHS or a company that handles personal or business data",
+   "personSpec": [
+    "Knows the UK GDPR principles, lawful bases and people's rights, and how to pass on a subject access request",
+    "Recognises a personal data breach and knows the 72-hour reporting rule",
+    "Applies the duty of confidentiality, the Caldicott Principles and the data security standards",
+    "Keeps, reviews and disposes of records to a retention schedule",
+    "Spots and reports phishing and keeps accounts and devices secure"
+   ],
+   "entryLevel": "No experience needed. Office or NHS admin experience helps.",
+   "hours": 14,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 3.5 hours\n- Module 3: about 3 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Complete your employer's annual data security training, read its information governance and records policies, and ask your IG lead who to contact about requests and breaches.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. NHS confidentiality, Caldicott and the DSPT",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module covers the NHS's own confidentiality and security rules, and how the same ideas apply in any business.\n\nYou will learn how to:\n\n- **apply the duty of confidentiality** and avoid inappropriate access;\n- **use the eight Caldicott Principles** to plan reports and sharing;\n- **explain the 10 data security standards and the DSPT**, including the annual training target.\n\nEach lesson ends with why it matters for jobs and practical steps for both an NHS office and a corporate office. Facts come from the National Data Guardian, NHS England, the DSPT site and the NCSC, as of 2026-12-16. All people in the examples are made up.\n\nContains public sector information licensed under the Open Government Licence v3.0. ICO, NCSC, GOV.UK and NHS England pages are used as sources; this course is not made or approved by them. All people, teams and organisations in examples are made up.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "The duty of confidentiality",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain when a duty of confidentiality arises.",
+      "By the end you can list the five main exceptions in NHS England's policy.",
+      "By the end you can explain why role-based access does not mean a reason to look.",
+      "By the end you can name the possible consequences of inappropriate access.",
+      "By the end you can apply confidentiality to commercial information such as prices and bids."
+     ],
+     "details": "## A duty older than data protection law\n\nData protection law (Module 1) is not the only rule. In health and care there is also the common law duty of confidentiality. The National Data Guardian's 2026 report [Confidentiality Matters: Understanding inappropriate access to health and social records by staff](https://www.gov.uk/government/publications/understanding-inappropriate-access-to-health-and-care-records-by-staff/confidentiality-matters-understanding-inappropriate-access-to-health-and-social-records-by-staff) explains: \"Under common law, a duty of confidentiality arises when information is imparted within a relationship of trust where it is reasonable to expect it to be kept confidential.\"\n\nNHS England's own staff [Confidentiality policy](https://www.england.nhs.uk/long-read/confidentiality-policy/) (last updated 24 February 2026) puts it like this: \"A duty of confidentiality arises when one person discloses information to another in circumstances where it is reasonable to expect that the information will be held in confidence (for example, patient to clinician).\" This course uses NHS England's policy as the example. Check your own employer's confidentiality policy too.\n\nThe same policy says the duty \"is a legal obligation that is derived from case law, it is a requirement established within professional codes of conduct and it must be included within NHS employment contracts as a specific requirement linked to disciplinary procedures.\" It lists who the duty typically exists between: medical professionals and their patients, employers and their employees, and legal professionals and their clients.\n\n**It still applies after death.** NHS England's [Information governance and data protection](https://www.england.nhs.uk/long-read/information-governance-and-data-protection/) page says \"Data protection laws do not apply to deceased people, but the common law duty of confidentiality does apply.\"\n\n## The five main exceptions\n\nNHS England's policy says \"There are 5 main exceptions to the duty of confidentiality, where the duty does not apply or where it may be overridden\". In short:\n\n1. **Public domain:** the information is already legitimately public. The policy's example is \"when a contract award notice has been published identifying a successful bidder following a procurement exercise\".\n2. **Consent:** \"In the case of confidential patient data, this can be implied consent where information is shared for the direct care of the patient with other members of their healthcare team. Otherwise, express consent is required\".\n3. **Legal requirement:** for example a court order or a statutory duty.\n4. **Statutory power:** a power that expressly overrides the duty, such as a section 251 approval.\n5. **Public interest:** disclosure is justifiable in the public interest.\n\nStaff do not decide exceptions alone. NHS England's policy says approval must be obtained before relying on an exception, and the Caldicott Guardian must also approve public interest disclosures of confidential patient data.\n\n## Confidential is wider than patient data\n\nNHS England's policy also covers commercially sensitive information. It defines it as information \"which, if disclosed, would be likely to prejudice the commercial interests of NHS England or any other person or organisation.\" Its examples include \"prices and pricing structures\" and \"sources of supply and costs of equipment and/or software\". This matters for procurement and finance staff in any organisation.\n\n## Inappropriate access: the real risk\n\nThe biggest confidentiality risk in many offices is not hacking. It is staff looking at records they have no reason to see. The National Data Guardian's report found that \"Personal curiosity emerged as the most frequently cited motivation.\" One interviewee described a mindset of \"If I can access it, then I am allowed to access it\". Having system access through your role is not the same as having a reason to open a particular record.\n\nThe consequences are serious. The report says \"Breaching confidentiality could be considered serious misconduct that can lead to disciplinary action including dismissal.\" It also says \"Section 170 makes it an offence to obtain or disclose personal data without the consent of the data controller if done knowingly or recklessly.\" You can read [Data Protection Act 2018, section 170 (legislation.gov.uk)](https://www.legislation.gov.uk/ukpga/2018/12/section/170).\n\n## Why it matters for jobs\n\nThe closed NHS Jobs advert for an [Information Governance Manager/Data Protection Officer](https://www.jobs.nhs.uk/candidate/jobadvert/C9158-26-0035) listed \"Caldicott Support Function\" among its main duties.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office (made-up example: clinic booking and an electronic patient record):**\n\n1. Only open a patient's record when your task needs it. Never look up family, friends, neighbours, colleagues or yourself through work systems.\n2. If a relative phones asking about a patient, check the record for consent or sharing notes and follow your team's script. If unsure, take a message and ask a senior colleague.\n3. Before sharing, ask whether pseudonymised or anonymised data would do. NHS England's policy says \"always consider whether it can be pseudonymised or anonymised to achieve the purpose\".\n4. Use approved secure routes such as NHSmail. NHS England's policy names \"secure encrypted file transfer (SEFT), NHS Mail and encryption and password protection of documents and email attachments\" as examples.\n5. As a superuser, remind new users at go-live that access is audited.\n\n**In a corporate office (made-up example: procurement and ERP support):**\n\n1. Treat supplier prices and tender scores as commercially confidential until the award is public.\n2. Do not forward quotes or bids outside the evaluation team.\n3. In ERP support, only open the supplier or employee record named in your ticket.\n4. If asked for information you are unsure about, ask your line manager or legal team first.",
+     "keyTerms": [
+      {
+       "term": "Common law duty of confidentiality",
+       "meaning": "A duty that arises when information is shared in a relationship of trust where it is reasonable to expect it to be kept confidential."
+      },
+      {
+       "term": "Implied consent",
+       "meaning": "Consent that can be assumed when patient data is shared for direct care within the healthcare team."
+      },
+      {
+       "term": "Express consent",
+       "meaning": "Consent the person actively gives; needed when sharing is not for direct care."
+      },
+      {
+       "term": "Section 251 approval",
+       "meaning": "A statutory permission that can lift the duty of confidentiality for set purposes."
+      },
+      {
+       "term": "Commercially sensitive information",
+       "meaning": "Information that, if disclosed, would be likely to prejudice someone's commercial interests."
+      },
+      {
+       "term": "Inappropriate access",
+       "meaning": "Opening a record without a legitimate reason, even when your system role allows it."
+      },
+      {
+       "term": "Section 170 offence",
+       "meaning": "Knowingly or recklessly obtaining or disclosing personal data without the controller's consent (Data Protection Act 2018)."
+      }
+     ],
+     "example": "**Situation (made up):** Jo is an Epic superuser in a made-up outpatient department. A colleague says: 'My neighbour was admitted last night. Can you quickly check how she is? You have full access.'\n\n**What Jo does, step by step:**\n\n1. **Says no, politely.** Why: having access through your role is not a legitimate reason to open a record.\n2. **Explains that every look-up is logged and audited.** Why: this protects the colleague as well as the patient.\n3. **Suggests the colleague contacts the neighbour or her family directly.** Why: the patient decides who she tells.\n4. **Mentions it to her manager if the colleague tries again.** Why: repeated requests may need a reminder of the policy.\n\n**Why this works:** Jo protects the patient, the colleague and herself, and keeps trust in the system she supports.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Confidentiality policy",
+       "url": "https://www.england.nhs.uk/long-read/confidentiality-policy/",
+       "source": "NHS England",
+       "section": "3. Policy statement",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Confidentiality Matters: Understanding inappropriate access to health and social records by staff",
+       "url": "https://www.gov.uk/government/publications/understanding-inappropriate-access-to-health-and-care-records-by-staff/confidentiality-matters-understanding-inappropriate-access-to-health-and-social-records-by-staff",
+       "source": "National Data Guardian (GOV.UK)",
+       "section": "7.1. Finding 1: Staff tend to rationalise their inappropriate access",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Data Protection Act 2018",
+       "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/170",
+       "source": "legislation.gov.uk",
+       "section": "Unlawful obtaining etc of personal data",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Script a confidentiality conversation",
+       "instructions": "1. Write a made-up phone call where a caller asks about someone else's appointment.\n2. Write what you say, step by step, without sharing anything you should not.\n3. Write a second made-up case where a supplier asks how their bid compares to others.\n4. For each, name the rule you are applying (duty of confidentiality, need-to-know, or commercially sensitive information).",
+       "doneWhen": "Two scripts that share nothing confidential and name the rule each time.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "When does a duty of confidentiality arise, per NHS England's policy?",
+       "kind": "choice",
+       "options": [
+        "When information is disclosed where it is reasonable to expect it will be held in confidence",
+        "Only when a form is signed",
+        "Only for written records",
+        "Only after a court order"
+       ],
+       "answer": "When information is disclosed where it is reasonable to expect it will be held in confidence",
+       "explain": "NHS England's policy uses the 'reasonable to expect' test, for example patient to clinician."
+      },
+      {
+       "question": "Does the duty of confidentiality apply to people who have died?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No",
+        "Only for one year",
+        "Only for celebrities"
+       ],
+       "answer": "Yes",
+       "explain": "NHS England says data protection laws do not apply, but the duty of confidentiality does."
+      },
+      {
+       "question": "How many main exceptions does NHS England's policy list?",
+       "kind": "choice",
+       "options": [
+        "5",
+        "3",
+        "8",
+        "10"
+       ],
+       "answer": "5",
+       "explain": "Public domain, consent, legal requirement, statutory power and public interest."
+      },
+      {
+       "question": "When can implied consent apply to patient data?",
+       "kind": "choice",
+       "options": [
+        "When it is shared for direct care with the patient's healthcare team",
+        "For any purpose",
+        "For marketing",
+        "For research without approval"
+       ],
+       "answer": "When it is shared for direct care with the patient's healthcare team",
+       "explain": "Otherwise express consent is required."
+      },
+      {
+       "question": "What was the most frequently cited motivation for inappropriate access in the NDG report?",
+       "kind": "choice",
+       "options": [
+        "Personal curiosity",
+        "Money",
+        "Revenge",
+        "Training needs"
+       ],
+       "answer": "Personal curiosity",
+       "explain": "The report says personal curiosity was most often cited."
+      },
+      {
+       "question": "Which of these is commercially sensitive information in NHS England's policy?",
+       "kind": "choice",
+       "options": [
+        "Prices and pricing structures",
+        "A published contract award notice",
+        "A public website",
+        "A press release"
+       ],
+       "answer": "Prices and pricing structures",
+       "explain": "Prices and pricing structures are listed; a published award notice is public domain."
+      },
+      {
+       "question": "What does section 170 of the Data Protection Act 2018 cover?",
+       "kind": "choice",
+       "options": [
+        "Knowingly or recklessly obtaining or disclosing personal data without the controller's consent",
+        "Fees for SARs",
+        "Retention periods",
+        "Password rules"
+       ],
+       "answer": "Knowingly or recklessly obtaining or disclosing personal data without the controller's consent",
+       "explain": "The NDG report describes the section 170 offence."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Explain in your own words why 'I can access it' is not the same as 'I am allowed to access it'.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "The eight Caldicott Principles",
+     "minutes": 45,
+     "outcomes": [
+      "By the end you can list the eight Caldicott Principles in order.",
+      "By the end you can explain Principle 7 and why sharing for care matters.",
+      "By the end you can say when to involve a Caldicott Guardian.",
+      "By the end you can apply Principles 1, 3 and 4 to a work report.",
+      "By the end you can link the Caldicott Principles to corporate data practice."
+     ],
+     "details": "## Where the principles come from\n\nThe National Data Guardian publishes [The Caldicott Principles](https://www.gov.uk/government/publications/the-caldicott-principles) on GOV.UK. The page describes them as \"Eight principles to ensure people's information is kept confidential and used appropriately.\" It was published on 8 December 2020. The NDG's 2026 report adds: \"Established by Dame Fiona Caldicott in 1997, they provide good practice principles to help health and social care organisations protect confidential information while ensuring it is shared where needed to support care.\"\n\n**Who they apply to.** GOV.UK says \"These principles apply to the use of confidential information within health and social care organisations and when such information is shared with other organisations and between individuals, both for individual care and for other purposes.\" It also says \"In some instances, the principles should also be applied to the processing of staff information.\"\n\n## The eight principles\n\n| No. | Principle (exact title from GOV.UK) |\n|---|---|\n| 1 | Justify the purpose(s) for using confidential information |\n| 2 | Use confidential information only when it is necessary |\n| 3 | Use the minimum necessary confidential information |\n| 4 | Access to confidential information should be on a strict need-to-know basis |\n| 5 | Everyone with access to confidential information should be aware of their responsibilities |\n| 6 | Comply with the law |\n| 7 | The duty to share information for individual care is as important as the duty to protect patient confidentiality |\n| 8 | Inform patients and service users about how their confidential information is used |\n\nSome key lines from GOV.UK:\n\n- **Principle 1:** \"Every proposed use or transfer of confidential information should be clearly defined, scrutinised and documented, with continuing uses regularly reviewed by an appropriate guardian.\"\n- **Principle 3:** \"Where use of confidential information is considered to be necessary, each item of information must be justified so that only the minimum amount of confidential information is included as necessary for a given function.\"\n- **Principle 4:** \"Only those who need access to confidential information should have access to it, and then only to the items that they need to see.\"\n- **Principle 7:** \"Health and social care professionals should have the confidence to share confidential information in the best interests of patients and service users within the framework set out by these principles.\"\n- **Principle 8:** the aim is \"no surprises for patients and service users\".\n\n## Sharing is part of the job too\n\nPrinciple 7 is easy to forget. Confidentiality is not a reason to block sharing that the patient needs for their care. A referral letter, a discharge summary sent to a GP, or a booking passed to another clinic all support care. The principles help you share the right information, with the right people, for the right reason.\n\n## Caldicott Guardians\n\nGOV.UK says \"Where a novel and/or difficult judgment or decision is required, it is advisable to involve a Caldicott Guardian.\" Course suggestion: find out who your organisation's Caldicott Guardian is. The DSPT e-learning FAQ ([8.1 e-Learning – data security awareness – frequently asked questions](https://www.dsptoolkit.nhs.uk/Help/30)) says the UK Caldicott Guardian Council has \"developed a free E-learning programme\", with a module for all staff.\n\n## Which principles matter most for admin staff\n\nThe NDG's report says \"Principles 1, 2, 4, and 5 are particularly relevant to the subject of inappropriate access to records\". For clinic and waiting-list work, Principles 3 and 4 shape almost every report and spreadsheet you build.\n\n## Why it matters for jobs\n\nNHS England's own [Confidentiality policy](https://www.england.nhs.uk/long-read/confidentiality-policy/) says its staff must comply with \"the 8 Caldicott Principles issued by the National Data Guardian\". Outside health, the same thinking (justify, minimise, need-to-know, be open) is the core of good data practice in any business, and maps closely to the UK GDPR principles from Module 1.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office (made up):**\n\n1. Before running a report from the patient administration system, write one line on its purpose (Principle 1).\n2. Remove columns the reader does not need (Principle 3).\n3. Share it only with named people who need it, and check folder permissions (Principle 4).\n4. If a clinic or GP needs information for a patient's care, do not refuse out of caution. Check the process and share the right details (Principle 7).\n5. If a request is unusual, ask your IG team or Caldicott Guardian.\n\n**In a corporate office (made up):**\n\n1. For an HR or payroll extract, write the purpose and the minimum fields first.\n2. Restrict ERP roles so staff only see the modules and records their job needs.\n3. Review access lists when people change role or leave.\n4. Tell staff and customers how their information is used, through the privacy notice.",
+     "keyTerms": [
+      {
+       "term": "Caldicott Principles",
+       "meaning": "Eight principles from the National Data Guardian to keep people's information confidential and used appropriately."
+      },
+      {
+       "term": "Caldicott Guardian",
+       "meaning": "A senior person in a health or care organisation who advises on difficult decisions about confidential information."
+      },
+      {
+       "term": "Need-to-know",
+       "meaning": "Principle 4: only those who need access should have it, and only to the items they need."
+      },
+      {
+       "term": "Minimum necessary",
+       "meaning": "Principle 3: each item of information must be justified."
+      },
+      {
+       "term": "Duty to share",
+       "meaning": "Principle 7: sharing for individual care is as important as protecting confidentiality."
+      },
+      {
+       "term": "No surprises",
+       "meaning": "Principle 8: people should know how and why their information is used."
+      },
+      {
+       "term": "National Data Guardian (NDG)",
+       "meaning": "The body that publishes the Caldicott Principles."
+      }
+     ],
+     "example": "**Situation (made up):** A service manager asks Lee, a waiting-list coordinator, for 'a full list of everyone on the waiting list' to plan extra clinics.\n\n**What Lee does, step by step:**\n\n1. **Asks what decision the list will support.** The answer is how many extra clinics are needed per specialty. Why: Principle 1, justify the purpose.\n2. **Decides identifiable data is not needed for that decision.** Why: Principle 2, use confidential information only when necessary.\n3. **Builds counts by specialty, priority and weeks waited.** Why: Principle 3, minimum necessary.\n4. **Shares the file in a folder only the manager and planning lead can open.** Why: Principle 4, need-to-know.\n5. **Later, when clinics are booked, sends named lists only to the booking team.** Why: they need names to book patients, which supports care (Principle 7).\n\n**Why this works:** The manager gets what is needed, and patient details reach only the people who must act on them.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "The Caldicott Principles",
+       "url": "https://www.gov.uk/government/publications/the-caldicott-principles",
+       "source": "National Data Guardian (GOV.UK)",
+       "section": "Details",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Confidentiality Matters: Understanding inappropriate access to health and social records by staff",
+       "url": "https://www.gov.uk/government/publications/understanding-inappropriate-access-to-health-and-care-records-by-staff/confidentiality-matters-understanding-inappropriate-access-to-health-and-social-records-by-staff",
+       "source": "National Data Guardian (GOV.UK)",
+       "section": "4. Legal and professional responsibilities",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Apply the principles to a report",
+       "instructions": "1. Take a made-up request for a waiting-list report.\n2. Write the purpose in one line (Principle 1).\n3. List the fields you will include and justify each one (Principle 3).\n4. List who can open it and why (Principle 4).\n5. Write one sentence on how patients are told about this use (Principle 8).",
+       "doneWhen": "A report plan that shows Principles 1, 3, 4 and 8 in action.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many Caldicott Principles are there?",
+       "kind": "choice",
+       "options": [
+        "Eight",
+        "Seven",
+        "Six",
+        "Ten"
+       ],
+       "answer": "Eight",
+       "explain": "GOV.UK lists eight principles."
+      },
+      {
+       "question": "Which principle is 'Use the minimum necessary confidential information'?",
+       "kind": "choice",
+       "options": [
+        "Principle 3",
+        "Principle 1",
+        "Principle 6",
+        "Principle 8"
+       ],
+       "answer": "Principle 3",
+       "explain": "Principle 3."
+      },
+      {
+       "question": "What does Principle 7 say?",
+       "kind": "choice",
+       "options": [
+        "The duty to share information for individual care is as important as the duty to protect patient confidentiality",
+        "Never share information",
+        "Comply with the law",
+        "Use only anonymous data"
+       ],
+       "answer": "The duty to share information for individual care is as important as the duty to protect patient confidentiality",
+       "explain": "Principle 7 is about the duty to share for care."
+      },
+      {
+       "question": "When is it advisable to involve a Caldicott Guardian?",
+       "kind": "choice",
+       "options": [
+        "Where a novel and/or difficult judgment or decision is required",
+        "For every phone call",
+        "Never",
+        "Only for staff records"
+       ],
+       "answer": "Where a novel and/or difficult judgment or decision is required",
+       "explain": "GOV.UK says for novel or difficult decisions."
+      },
+      {
+       "question": "Which principles does the NDG report call particularly relevant to inappropriate access?",
+       "kind": "choice",
+       "options": [
+        "1, 2, 4 and 5",
+        "3, 6 and 8",
+        "7 only",
+        "All except 1"
+       ],
+       "answer": "1, 2, 4 and 5",
+       "explain": "The report names Principles 1, 2, 4 and 5."
+      },
+      {
+       "question": "What does Principle 4 require?",
+       "kind": "choice",
+       "options": [
+        "Access on a strict need-to-know basis",
+        "Access for all staff",
+        "Access only by managers",
+        "No access controls"
+       ],
+       "answer": "Access on a strict need-to-know basis",
+       "explain": "Only those who need access should have it, and only to what they need."
+      },
+      {
+       "question": "Can the principles apply to staff information?",
+       "kind": "choice",
+       "options": [
+        "Yes, in some instances",
+        "No, never",
+        "Only for doctors",
+        "Only after they leave"
+       ],
+       "answer": "Yes, in some instances",
+       "explain": "GOV.UK says in some instances the principles should also apply to staff information."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Recite the eight Caldicott Principles in order, then give one admin example for Principle 7.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "The 10 data security standards and the DSPT",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can name the three leadership obligations behind the 10 standards.",
+      "By the end you can describe at least five of the 10 data security standards.",
+      "By the end you can explain what the DSPT is and who must use it.",
+      "By the end you can explain the annual training and 95% target.",
+      "By the end you can apply the standards to everyday admin tasks."
+     ],
+     "details": "## The National Data Guardian's 10 standards\n\nIn 2016 the National Data Guardian, Dame Fiona Caldicott, published the [Review of data security, consent and opt-outs](https://www.gov.uk/government/publications/review-of-data-security-consent-and-opt-outs). GOV.UK says the NDG \"proposes new data security standards for the NHS and social care\". The full report ([Review of Data Security, Consent and Opt-Outs (PDF)](https://assets.publishing.service.gov.uk/media/5a7502feed915d3c7d529b39/data-security-review.PDF)) says \"Leaders of all health and social care organisations should commit to the following data security standards.\" The 10 standards sit under three leadership obligations: people, process and technology.\n\n**Leadership Obligation 1: People.** \"Ensure staff are equipped to handle information respectfully and safely, according to the Caldicott Principles.\"\n\n1. \"All staff ensure that personal confidential data is handled, stored and transmitted securely, whether in electronic or paper form.\"\n2. All staff understand their responsibilities under the standards, \"including their obligation to handle information responsibly and their personal accountability for deliberate or avoidable breaches.\"\n3. \"All staff complete appropriate annual data security training and pass a mandatory test, provided through the revised Information Governance Toolkit.\"\n\n**Leadership Obligation 2: Process.** Prevent breaches and respond to incidents or near misses.\n\n4. \"Personal confidential data is only accessible to staff who need it for their current role and access is removed as soon as it is no longer required.\" All access can be attributed to individuals.\n5. Processes are reviewed at least annually, including those \"which force staff to use workarounds which compromise data security.\"\n6. Cyber attacks are identified and resisted, and \"Action is taken immediately following a data breach or a near miss, with a report made to senior management within 12 hours of detection.\"\n7. \"A continuity plan is in place to respond to threats to data security, including significant data breaches or near misses, and it is tested once a year as a minimum, with a report to senior management.\"\n\n**Leadership Obligation 3: Technology.** \"Ensure technology is secure and up-to-date.\"\n\n8. \"No unsupported operating systems, software or internet browsers are used within the IT estate.\"\n9. A strategy for protecting IT systems \"based on a proven cyber security framework such as Cyber Essentials\", reviewed at least annually.\n10. \"IT suppliers are held accountable via contracts for protecting the personal confidential data they process and meeting the National Data Guardian's Data Security Standards.\"\n\nStandard 3 names the Information Governance Toolkit, the tool used in 2016. Today the DSPT FAQ links this standard to the DSPT's training evidence item, covered below.\n\n## The Data Security and Protection Toolkit (DSPT)\n\nThe [Data Security and Protection Toolkit](https://www.dsptoolkit.nhs.uk/) home page says \"The Data Security and Protection Toolkit (DSPT) is an online self-assessment tool that enables organisations to measure their performance in relation to cyber security, data protection and information governance.\" It also says \"All organisations that have access to NHS patient data and systems must use the toolkit to provide assurance that appropriate data security measures are in place and that personal information is handled safely, securely and in accordance with relevant requirements.\"\n\n**Two versions.** Some organisations now complete a CAF-aligned version. The NCSC's [Cyber Assessment Framework](https://www.ncsc.gov.uk/collection/cyber-assessment-framework) page says \"The Cyber Assessment Framework (CAF) is the UK’s approach to assessing and improving cyber resilience.\" The DSPT home page reminds those organisations that \"an Interim DSPT Assessment publication must be published by 31 December 2026.\" (as of 2026-12-16).\n\n## Annual training and the 95% target\n\nThe DSPT FAQ ([8.1 e-Learning – data security awareness – frequently asked questions](https://www.dsptoolkit.nhs.uk/Help/30)) explains what Standard 3 means in practice. Organisations on the NDG-aligned version \"are expected to train all their staff annually, including non-permanent staff with access to personal confidential information.\" For evidence item 3.2.1, \"95% of all staff including new starters, locums, temporary, students and staff contracted to work in the organisation have completed their annual Data Security Awareness Training (including passing a mandatory test).\" The FAQ adds: \"Organisations completing the CAF-aligned version of the DSPT should instead follow the guidance for outcome B6.b\".\n\nModule 4 covers the e-learning itself.\n\n## Why it matters for jobs\n\nDSPT knowledge appears in NHS adverts. The closed [Information Governance Manager/Data Protection Officer](https://www.jobs.nhs.uk/candidate/jobadvert/C9158-26-0035) advert asked for \"Working knowledge of the Data Security and Protection Toolkit.\" For admin staff, your own annual training feeds your organisation's 95% figure, so managers notice who is overdue. For suppliers, the FAQ says that for organisations that are not health or care organisations registered with the CQC, \"only those staff who process health and / or care data need to complete the data security awareness training.\" That is relevant if you move to an IT or ERP supplier that works with the NHS.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office (made up):**\n\n1. Complete your annual data security training before it expires and keep the certificate.\n2. Tell IT or IG when a colleague leaves or changes role, so access can be removed (Standard 4).\n3. Report workarounds, such as a shared login or a personal spreadsheet holding patient data, so the process can be fixed (Standard 5).\n4. Report incidents and near misses straight away (Standard 6).\n5. Do not install unapproved software or browser extensions (Standard 8).\n\n**In a corporate office (made up):**\n\n1. If your company supplies IT or ERP services to the NHS, ask whether it completes the DSPT and whether you must do the training.\n2. Check that supplier contracts include data protection terms (the idea behind Standard 10).\n3. Help keep the business continuity plan up to date for systems you support.\n4. Follow the company's Cyber Essentials controls, covered in Module 4.",
+     "keyTerms": [
+      {
+       "term": "National Data Guardian's data security standards",
+       "meaning": "Ten standards from the NDG's 2016 review, grouped under people, process and technology."
+      },
+      {
+       "term": "DSPT",
+       "meaning": "The Data Security and Protection Toolkit: an online self-assessment for organisations that access NHS patient data and systems."
+      },
+      {
+       "term": "CAF",
+       "meaning": "The Cyber Assessment Framework: the UK's approach to assessing and improving cyber resilience (NCSC)."
+      },
+      {
+       "term": "Evidence item 3.2.1",
+       "meaning": "The DSPT item that 95% of staff have completed annual data security awareness training."
+      },
+      {
+       "term": "Workaround",
+       "meaning": "An unofficial way round a process; Standard 5 asks for processes that force risky workarounds to be fixed."
+      },
+      {
+       "term": "Unsupported software",
+       "meaning": "Software that no longer gets updates; Standard 8 says none should be used."
+      },
+      {
+       "term": "Continuity plan",
+       "meaning": "A plan to respond to data security threats, tested at least once a year (Standard 7)."
+      }
+     ],
+     "example": "**Situation (made up):** A booking team keeps a shared spreadsheet of short-notice patients on a desktop because the main system's report is slow.\n\n**What the team leader does, step by step:**\n\n1. **Recognises it as a workaround that holds patient data outside the approved system.** Why: Standard 5 says such processes should be identified and improved.\n2. **Moves the file to an access-controlled team folder at once.** Why: Standard 1, secure handling and storage.\n3. **Lists who needs access and removes everyone else.** Why: Standard 4, access only for those who need it.\n4. **Logs the issue with IT and IG and asks for a better system report.** Why: fixing the cause is better than living with the risk.\n5. **Raises it at the team meeting as a near miss.** Why: Standard 6 covers near misses as well as breaches.\n\n**Why this works:** The risk is reduced today and the process gets fixed for good.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Review of data security, consent and opt-outs",
+       "url": "https://www.gov.uk/government/publications/review-of-data-security-consent-and-opt-outs",
+       "source": "National Data Guardian (GOV.UK)",
+       "section": "Details",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Data Security and Protection Toolkit",
+       "url": "https://www.dsptoolkit.nhs.uk/",
+       "source": "Data Security and Protection Toolkit (NHS England)",
+       "section": "What's new?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Support",
+       "url": "https://www.dsptoolkit.nhs.uk/Help/30",
+       "source": "Data Security and Protection Toolkit (NHS England)",
+       "section": "8.1 e-Learning – data security awareness – frequently asked questions",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Cyber Assessment Framework",
+       "url": "https://www.ncsc.gov.uk/collection/cyber-assessment-framework",
+       "source": "National Cyber Security Centre (NCSC)",
+       "section": "Cyber Assessment Framework",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8
+      },
+      {
+       "type": "practice task",
+       "title": "Map your work to the 10 standards",
+       "instructions": "1. Write the 10 standards in a table in your own short words.\n2. For each, write one thing a made-up admin officer does (or should do) that supports it.\n3. Mark any standard where you can spot a risky workaround in a made-up team.\n4. Write one improvement you would suggest.",
+       "doneWhen": "A 10-row table with an action for each standard and one improvement.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many data security standards did the National Data Guardian set out?",
+       "kind": "choice",
+       "options": [
+        "10",
+        "8",
+        "7",
+        "12"
+       ],
+       "answer": "10",
+       "explain": "There are 10 standards under three leadership obligations."
+      },
+      {
+       "question": "What are the three leadership obligations?",
+       "kind": "choice",
+       "options": [
+        "People, process and technology",
+        "Cost, time and quality",
+        "Plan, do and check",
+        "Law, policy and training"
+       ],
+       "answer": "People, process and technology",
+       "explain": "Obligation 1 is people, 2 is process and 3 is technology."
+      },
+      {
+       "question": "What does Standard 3 require?",
+       "kind": "choice",
+       "options": [
+        "Annual data security training and a mandatory test for all staff",
+        "A yearly audit by the ICO",
+        "New computers every year",
+        "Encryption of all paper"
+       ],
+       "answer": "Annual data security training and a mandatory test for all staff",
+       "explain": "All staff complete annual training and pass a mandatory test."
+      },
+      {
+       "question": "Who must use the DSPT?",
+       "kind": "choice",
+       "options": [
+        "All organisations that have access to NHS patient data and systems",
+        "Only GP practices",
+        "Only the Department of Health",
+        "Only private companies"
+       ],
+       "answer": "All organisations that have access to NHS patient data and systems",
+       "explain": "The DSPT home page says all organisations with access to NHS patient data and systems."
+      },
+      {
+       "question": "What percentage of staff must complete annual training for evidence item 3.2.1?",
+       "kind": "choice",
+       "options": [
+        "95%",
+        "50%",
+        "80%",
+        "100%"
+       ],
+       "answer": "95%",
+       "explain": "The DSPT FAQ gives 95%."
+      },
+      {
+       "question": "Which standard says no unsupported software should be used?",
+       "kind": "choice",
+       "options": [
+        "Standard 8",
+        "Standard 1",
+        "Standard 4",
+        "Standard 10"
+       ],
+       "answer": "Standard 8",
+       "explain": "Standard 8 covers unsupported operating systems, software and browsers."
+      },
+      {
+       "question": "Which standard says IT suppliers are held accountable via contracts?",
+       "kind": "choice",
+       "options": [
+        "Standard 10",
+        "Standard 2",
+        "Standard 5",
+        "Standard 7"
+       ],
+       "answer": "Standard 10",
+       "explain": "Standard 10."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Explain to a new starter what the DSPT is and why their annual training matters to the whole organisation.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers the duty of confidentiality, the eight Caldicott Principles, and the 10 data security standards with the DSPT. Facts are as of 2026-12-16. You need 70% to pass. You can retake it after 2 days.\n\nContains public sector information licensed under the Open Government Licence v3.0. ICO, NCSC, GOV.UK and NHS England pages are used as sources; this course is not made or approved by them. All people, teams and organisations in examples are made up.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a confidentiality and security check for a made-up team",
+       "instructions": "1. Describe a made-up admin team (NHS or corporate) in five lines: what data it holds and which systems it uses.\n2. List three risks to confidentiality, including one about inappropriate access.\n3. Match each risk to a Caldicott Principle and a data security standard.\n4. Write one action per risk, and who you would tell.\n5. Write how the team's annual training is tracked.",
+       "doneWhen": "A one-page check with three risks, each linked to a principle, a standard, an action and an owner.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "In NHS England's policy, which is an example of information in the public domain?",
+       "kind": "choice",
+       "options": [
+        "A published contract award notice",
+        "A patient's diagnosis",
+        "A draft tender score",
+        "A staff appraisal"
+       ],
+       "answer": "A published contract award notice",
+       "explain": "The policy gives a published contract award notice.",
+       "topic": "The duty of confidentiality"
+      },
+      {
+       "question": "Who must approve public interest disclosures of confidential patient data at NHS England?",
+       "kind": "choice",
+       "options": [
+        "The Caldicott Guardian (as well as the privacy team)",
+        "Any manager",
+        "The patient's neighbour",
+        "No one"
+       ],
+       "answer": "The Caldicott Guardian (as well as the privacy team)",
+       "explain": "The policy requires Caldicott Guardian approval.",
+       "topic": "The duty of confidentiality"
+      },
+      {
+       "question": "Between whom does the duty of confidentiality typically exist, per NHS England's policy?",
+       "kind": "choice",
+       "options": [
+        "Medical professionals and patients, employers and employees, lawyers and clients",
+        "Only doctors and patients",
+        "Only companies",
+        "Only government bodies"
+       ],
+       "answer": "Medical professionals and patients, employers and employees, lawyers and clients",
+       "explain": "The policy lists all three.",
+       "topic": "The duty of confidentiality"
+      },
+      {
+       "question": "A colleague asks you to look up a relative's record. What should you do?",
+       "kind": "choice",
+       "options": [
+        "Refuse: role-based access is not a reason to look",
+        "Look quickly",
+        "Print it for them",
+        "Ask the relative later"
+       ],
+       "answer": "Refuse: role-based access is not a reason to look",
+       "explain": "Inappropriate access breaks the duty and may be misconduct.",
+       "topic": "The duty of confidentiality"
+      },
+      {
+       "question": "What can breaching confidentiality lead to, per the NDG report?",
+       "kind": "choice",
+       "options": [
+        "Disciplinary action including dismissal",
+        "A small reminder only",
+        "Nothing",
+        "A pay rise"
+       ],
+       "answer": "Disciplinary action including dismissal",
+       "explain": "The report says it could be serious misconduct.",
+       "topic": "The duty of confidentiality"
+      },
+      {
+       "question": "Which secure route does NHS England's policy name for sharing confidential information?",
+       "kind": "choice",
+       "options": [
+        "NHS Mail",
+        "Personal email",
+        "Social media",
+        "Unencrypted USB stick"
+       ],
+       "answer": "NHS Mail",
+       "explain": "The policy names SEFT, NHS Mail and encryption.",
+       "topic": "The duty of confidentiality"
+      },
+      {
+       "question": "Who publishes the Caldicott Principles on GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "The National Data Guardian",
+        "The ICO",
+        "NHS Jobs",
+        "The NCSC"
+       ],
+       "answer": "The National Data Guardian",
+       "explain": "The GOV.UK page is from the National Data Guardian.",
+       "topic": "The eight Caldicott Principles"
+      },
+      {
+       "question": "Which principle is 'Comply with the law'?",
+       "kind": "choice",
+       "options": [
+        "Principle 6",
+        "Principle 2",
+        "Principle 4",
+        "Principle 8"
+       ],
+       "answer": "Principle 6",
+       "explain": "Principle 6.",
+       "topic": "The eight Caldicott Principles"
+      },
+      {
+       "question": "What is the aim of Principle 8?",
+       "kind": "choice",
+       "options": [
+        "No surprises for patients and service users",
+        "No sharing at all",
+        "No paper records",
+        "No access logs"
+       ],
+       "answer": "No surprises for patients and service users",
+       "explain": "Principle 8 aims for no surprises.",
+       "topic": "The eight Caldicott Principles"
+      },
+      {
+       "question": "Which principle says every proposed use should be defined, scrutinised and documented?",
+       "kind": "choice",
+       "options": [
+        "Principle 1",
+        "Principle 5",
+        "Principle 7",
+        "Principle 3"
+       ],
+       "answer": "Principle 1",
+       "explain": "Principle 1: justify the purpose.",
+       "topic": "The eight Caldicott Principles"
+      },
+      {
+       "question": "When were the Caldicott Principles first established, per the NDG report?",
+       "kind": "choice",
+       "options": [
+        "1997",
+        "2016",
+        "2020",
+        "2026"
+       ],
+       "answer": "1997",
+       "explain": "Established by Dame Fiona Caldicott in 1997.",
+       "topic": "The eight Caldicott Principles"
+      },
+      {
+       "question": "A GP needs a discharge summary for a patient's care. What does Principle 7 suggest?",
+       "kind": "choice",
+       "options": [
+        "Share the right information for care",
+        "Refuse to share",
+        "Ask for a court order",
+        "Send the full record to everyone"
+       ],
+       "answer": "Share the right information for care",
+       "explain": "The duty to share for care is as important as protecting confidentiality.",
+       "topic": "The eight Caldicott Principles"
+      },
+      {
+       "question": "Which body offers free Caldicott e-learning, per the DSPT FAQ?",
+       "kind": "choice",
+       "options": [
+        "The UK Caldicott Guardian Council",
+        "ISC2",
+        "BCS",
+        "The ICO"
+       ],
+       "answer": "The UK Caldicott Guardian Council",
+       "explain": "The FAQ says the UK Caldicott Guardian Council developed a free e-learning programme.",
+       "topic": "The eight Caldicott Principles"
+      },
+      {
+       "question": "Within how many hours should a breach or near miss be reported to senior management under Standard 6?",
+       "kind": "choice",
+       "options": [
+        "12",
+        "72",
+        "24",
+        "48"
+       ],
+       "answer": "12",
+       "explain": "Standard 6 says 12 hours.",
+       "topic": "The 10 data security standards and the DSPT"
+      },
+      {
+       "question": "How often must the continuity plan be tested under Standard 7?",
+       "kind": "choice",
+       "options": [
+        "Once a year as a minimum",
+        "Every 5 years",
+        "Never",
+        "Every month"
+       ],
+       "answer": "Once a year as a minimum",
+       "explain": "Standard 7 says at least once a year.",
+       "topic": "The 10 data security standards and the DSPT"
+      },
+      {
+       "question": "Which framework does Standard 9 give as an example?",
+       "kind": "choice",
+       "options": [
+        "Cyber Essentials",
+        "PRINCE2",
+        "ITIL",
+        "Lean"
+       ],
+       "answer": "Cyber Essentials",
+       "explain": "Standard 9 names Cyber Essentials.",
+       "topic": "The 10 data security standards and the DSPT"
+      },
+      {
+       "question": "What does the DSPT let organisations measure?",
+       "kind": "choice",
+       "options": [
+        "Performance in cyber security, data protection and information governance",
+        "Staff pay",
+        "Waiting times",
+        "Patient satisfaction"
+       ],
+       "answer": "Performance in cyber security, data protection and information governance",
+       "explain": "The DSPT home page says this.",
+       "topic": "The 10 data security standards and the DSPT"
+      },
+      {
+       "question": "What should organisations on the CAF-aligned DSPT follow for training instead of item 3.2.1?",
+       "kind": "choice",
+       "options": [
+        "Outcome B6.b",
+        "Standard 10",
+        "Article 33",
+        "Principle 8"
+       ],
+       "answer": "Outcome B6.b",
+       "explain": "The DSPT FAQ says outcome B6.b.",
+       "topic": "The 10 data security standards and the DSPT"
+      },
+      {
+       "question": "Under Standard 4, when should access to personal confidential data be removed?",
+       "kind": "choice",
+       "options": [
+        "As soon as it is no longer required",
+        "After one year",
+        "Never",
+        "Only when the person retires"
+       ],
+       "answer": "As soon as it is no longer required",
+       "explain": "Standard 4 says as soon as it is no longer required.",
+       "topic": "The 10 data security standards and the DSPT"
+      },
+      {
+       "question": "Which staff at a non-health supplier need the data security awareness training, per the DSPT FAQ?",
+       "kind": "choice",
+       "options": [
+        "Only those who process health and/or care data",
+        "All staff",
+        "None",
+        "Only directors"
+       ],
+       "answer": "Only those who process health and/or care data",
+       "explain": "The FAQ says only those who process health or care data.",
+       "topic": "The 10 data security standards and the DSPT"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

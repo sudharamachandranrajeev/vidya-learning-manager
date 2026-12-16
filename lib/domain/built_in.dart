@@ -118,6 +118,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/driving-test/module-5.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Data protection, information governance and cyber awareness',
+    about: 'UK GDPR, NHS confidentiality and Caldicott, records retention, and phishing and password safety, for NHS and office jobs.',
+    modules: [
+      'assets/plans/info-gov-cyber/module-1.json',
+      'assets/plans/info-gov-cyber/module-2.json',
+      'assets/plans/info-gov-cyber/module-3.json',
+      'assets/plans/info-gov-cyber/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,
