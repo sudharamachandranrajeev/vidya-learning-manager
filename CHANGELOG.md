@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Second built-in course: NHS and HSC digital roles.** For admin staff moving into digital and data jobs. Three modules so far (the NHS and HSC digital landscape, data and information governance, Excel to Power BI): 12 lessons with tests, sources checked by a second reviewer.
 - **First built-in course: NHS administrator (Band 2 to 4).** In **Start from a template**, under Detailed courses. Ten modules (how the NHS is organised, NHS values, information governance, medical terminology, appointments and RTT waiting times, typing, minutes and letters, Microsoft 365, customer service and difficult calls, equality and inclusion, and the application itself): 40 lessons with tests, every fact linked to an official source and checked by a second reviewer. Lessons are marked as written by AI; check against the linked page.
 - **Detailed courses.** A course plan can now hold whole lessons: what you will be able to do, full notes, key terms and a worked example, each marked when written by AI. The program page shows the job it is for, the person specification it covers, the hours, a weekly schedule and the training that follows the job. Each reference shows the part to read, whether it is free or its price, and whether its site is a checked source. Plan format 4.
 - **Course links checked monthly.** Vidya opens each reference link once a month, one a second, and marks a link that fails twice or whose page has changed. On by default; Settings, Course links has the switch and **Check links now**.

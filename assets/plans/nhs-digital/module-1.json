@@ -1,0 +1,1096 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS and HSC digital roles",
+  "goal": "Move from NHS admin into a digital or data job in the NHS in England or HSC in Northern Ireland.",
+  "overview": {
+   "job": "NHS or HSC digital and data roles, such as data officer, information analyst or digital support (Band 3 to 5)",
+   "personSpec": [
+    "Knows the national digital services and systems used in the NHS and HSC",
+    "Applies data security, data quality and the national data opt-out in daily work",
+    "Builds tables, PivotTables and Power BI reports from health data"
+   ],
+   "entryLevel": "For people who already work in NHS or HSC admin, or have done the NHS administrator course. Basic Excel helps.",
+   "hours": 21,
+   "schedule": "At 8 to 10 hours a week, about three weeks. Take the modules in order:\n\n- Module 1: about 6 hours\n- Module 2: about 6 hours\n- Module 3: about 9 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Digital and data roles keep learning on the job. Ask your manager which training your team expects, such as Microsoft certification or the NHS Digital Academy's programmes.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. The NHS digital landscape",
+   "kind": "course",
+   "hours": 6,
+   "summary": "This module gives you a map of **the NHS digital landscape** for a move from admin into a digital or data role.\n\nYou will learn:\n\n- how **NHS England** now runs national digital services after the **NHS Digital merger** in 2023, and what **Spine**, **e-RS**, **EPS** and the **Summary Care Record** do;\n- what the **NHS App** and **NHS login** offer, and what is still planned;\n- how **GP systems**, hospital **electronic patient records** and the **Federated Data Platform** fit together;\n- how digital health and care works in **Northern Ireland**, including **DHCNI**, **encompass** and **My Care**.\n\n**Why it matters for the job:** digital teams expect you to know which system does what, who controls the data, and which rules apply where.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "NHS England's digital role and national services",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain what happened to NHS Digital in 2023.",
+      "By the end you can describe what Spine does and name services that use it.",
+      "By the end you can say what e-RS, EPS and the Summary Care Record are for.",
+      "By the end you can name role areas in NHS digital, data and informatics."
+     ],
+     "details": "## Who runs national NHS digital services in England\n\nNHS Digital used to be a separate national body. It no longer is. NHS England Digital says: \"NHS Digital merged with Health Education England and NHS England on 1 February 2023\" ([NHS England Digital: About NHS Digital](https://digital.nhs.uk/about-nhs-digital)).\n\nSo national digital and data services in England are now run by NHS England. NHS England's digital transformation page says: \"NHS England is responsible for designing and operating national data infrastructure and digital systems\" ([NHS England: Digital transformation](https://www.england.nhs.uk/digitaltechnology/)).\n\nThe old NHS Digital website, digital.nhs.uk, still exists. Its pages now carry the name \"NHS England Digital\". You will see both names in guidance, so it helps to know they refer to the same work.\n\n## What the national teams do\n\nNHS England Digital describes its work like this: \"Our teams design, develop and operate national IT and data services that support clinicians at work,\" \"help patients get the best care, and use data to improve treatment\" ([NHS England Digital: About NHS Digital](https://digital.nhs.uk/about-nhs-digital)).\n\nThe same page lists areas such as:\n\n- **messaging patients,** for example through the NHS App, text messages or email;\n- **national systems,** which it says \"operate with 99.98% reliability to keep the NHS running\" (as of 2026-12-16);\n- **national data collections,** used to improve health care services;\n- **cyber defence:** \"We defend against cyberattacks nationally and support local organisations to protect themselves.\"\n\nNHS England's digital transformation page lists its programmes. They include the NHS App, the NHS Federated Data Platform, Digital Primary Care, the Single Patient Record and Digitising the frontline ([NHS England: Digital transformation](https://www.england.nhs.uk/digitaltechnology/)). You will meet several of these in this module.\n\n## Spine: the national backbone\n\nMany national services run on Spine. NHS England Digital says: \"Spine provides high-performance secure messaging that facilitates data exchange between systems\" ([NHS England Digital: Spine](https://digital.nhs.uk/services/spine)). It links IT systems across health and social care in England, Wales and the Isle of Man.\n\nServices that use Spine include:\n\n- the Electronic Prescription Service (EPS);\n- the Personal Demographics Service (PDS);\n- GP Connect;\n- the National Care Records Service (NCRS);\n- the Summary Care Record (SCR).\n\nThe **Personal Demographics Service (PDS)** provides \"information to identify individuals\". NHS England Digital also describes an API for accessing patients' personal details through PDS ([Spine](https://digital.nhs.uk/services/spine)).\n\n## Three national services you will hear about\n\n**NHS e-Referral Service (e-RS).** \"The NHS e-Referral Service (e-RS) is a digital platform used to refer patients to service providers\" ([NHS England Digital: e-Referral Service](https://digital.nhs.uk/services/e-referral-service)). Staff use it to create referrals, book appointments or select services for triage, and change or cancel appointments.\n\n**Electronic Prescription Service (EPS).** EPS lets prescribers send prescriptions to the patient's chosen pharmacy. The page says it \"is not a clinical prescribing system\". It only handles the flow of the prescription from prescriber to dispenser ([NHS England Digital: Electronic Prescription Service](https://digital.nhs.uk/services/electronic-prescription-service)).\n\n**Summary Care Record (SCR).** The SCR is \"a national database that holds electronic records of important patient information,\" created from GP records ([NHS England Digital: Summary Care Record](https://digital.nhs.uk/services/summary-care-records-scr)). At a minimum it holds current medication, allergies and bad reactions to medicines, and the patient's name, address, date of birth and NHS number. Only authorised staff involved in the patient's direct care can view it. The page says: \"The patient should be asked for their permission before their SCR is viewed.\"\n\n## Why this matters in a digital or data role\n\nIn an admin job you used these systems. In a digital or data job you may help to support, improve or report on them. For example:\n\n- a service desk analyst may log a problem when e-RS is slow;\n- a data analyst may report on referrals or appointments;\n- a project officer may help a team move to a new system.\n\nYou do not need to know how Spine works inside. You do need to know which service does what, who owns it, and where to find its guidance.\n\n## Digital, data and informatics roles\n\nHealth Careers says: \"Digital, data and informatics is one of the fastest growing areas in the NHS.\" It adds: \"It involves the intelligent use of information and technology to provide better care for patients\" ([Health Careers: Digital, data and informatics](https://www.healthcareers.nhs.uk/explore-roles/health-informatics)).\n\nHealth Careers lists role areas including ([Health Careers: Roles in digital, data and informatics](https://www.healthcareers.nhs.uk/explore-roles/health-informatics/roles-health-informatics)):\n\n- clinical informatics;\n- cyber security;\n- information governance;\n- NHS IT operations;\n- patient record and coding services;\n- products and delivery;\n- user centred design.\n\nHealth Careers says \"Some posts require few academic qualifications\"; others may need postgraduate qualifications or professional membership. Always read the person specification for the job ([Health Careers](https://www.healthcareers.nhs.uk/explore-roles/health-informatics)).\n\nNHS England also runs the NHS Digital Academy. Its stated mission is \"to empower all NHS staff to develop the digital skills needed to enable the best possible healthcare services\" ([NHS Digital Academy](https://digital-transformation.hee.nhs.uk/digital-academy)).",
+     "keyTerms": [
+      {
+       "term": "NHS England Digital",
+       "meaning": "The name now used on digital.nhs.uk for the national digital teams, after NHS Digital merged with NHS England on 1 February 2023."
+      },
+      {
+       "term": "Spine",
+       "meaning": "National secure messaging that lets systems exchange data across health and social care in England, Wales and the Isle of Man."
+      },
+      {
+       "term": "Personal Demographics Service (PDS)",
+       "meaning": "The national service that provides information to identify individuals, accessed through Spine."
+      },
+      {
+       "term": "e-RS",
+       "meaning": "NHS e-Referral Service: a digital platform used to refer patients to service providers."
+      },
+      {
+       "term": "EPS",
+       "meaning": "Electronic Prescription Service: sends prescriptions from prescribers to dispensers. It is not a clinical prescribing system."
+      },
+      {
+       "term": "Summary Care Record (SCR)",
+       "meaning": "A national database of important patient information created from GP records, for authorised staff giving direct care."
+      },
+      {
+       "term": "Informatics",
+       "meaning": "The intelligent use of information and technology to provide better care for patients."
+      }
+     ],
+     "example": "**Situation (made up):** Priya is a Band 3 outpatient booking clerk at the fictional Riverside Hospital. She wants a Band 4 job as a systems support officer. A friend asks her what \"NHS Digital\" does now.\n\n**What Priya does, step by step:**\n\n1. **Checks the facts:** NHS Digital merged with NHS England on 1 February 2023. The national digital teams are now part of NHS England.\n2. **Lists the national services** she already uses at work, such as e-RS for referrals.\n3. **Finds each service page** on the NHS England Digital website and notes what it does.\n4. **Notes the limits:** EPS moves prescriptions but does not do clinical prescribing.\n5. **Adds this to her application notes** as evidence that she understands the systems the job supports.\n\n**Why this is right:** Priya uses current, official names and can explain each service in one line. That shows the panel she understands the systems she would support.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "About NHS Digital",
+       "url": "https://digital.nhs.uk/about-nhs-digital",
+       "source": "NHS England Digital",
+       "section": "About us",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Spine",
+       "url": "https://digital.nhs.uk/services/spine",
+       "source": "NHS England Digital",
+       "section": "About this service",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Summary Care Record",
+       "url": "https://digital.nhs.uk/services/summary-care-records-scr",
+       "source": "NHS England Digital",
+       "section": "About this service; What information is available",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Roles in digital, data and informatics",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/health-informatics/roles-health-informatics",
+       "source": "Health Careers",
+       "section": "Roles in digital, data and informatics",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Make a national services cheat sheet",
+       "instructions": "1. Open the NHS England Digital pages for Spine, e-RS, EPS and the Summary Care Record.\n2. For each, write one line: what it does, who uses it, and one thing it does not do.\n3. Add which of these you used in your admin job and how.",
+       "doneWhen": "You have one line for each of the four services, including a limit for each, and a note of your own experience.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "When did NHS Digital merge with NHS England?",
+       "kind": "choice",
+       "options": [
+        "1 February 2023",
+        "1 April 2013",
+        "1 July 2022",
+        "1 January 2020"
+       ],
+       "answer": "1 February 2023",
+       "explain": "NHS England Digital: \"NHS Digital merged with Health Education England and NHS England on 1 February 2023.\""
+      },
+      {
+       "question": "What does Spine provide?",
+       "kind": "choice",
+       "options": [
+        "High-performance secure messaging that lets systems exchange data",
+        "A clinical prescribing system",
+        "A patient app",
+        "A payroll service"
+       ],
+       "answer": "High-performance secure messaging that lets systems exchange data",
+       "explain": "NHS England Digital: \"Spine provides high-performance secure messaging that facilitates data exchange between systems\"."
+      },
+      {
+       "question": "Which statement about EPS is true?",
+       "kind": "choice",
+       "options": [
+        "It is not a clinical prescribing system",
+        "Patients log in to it to book appointments",
+        "It stores GP records",
+        "It replaces the NHS App"
+       ],
+       "answer": "It is not a clinical prescribing system",
+       "explain": "NHS England Digital: EPS \"is not a clinical prescribing system\"."
+      },
+      {
+       "question": "What is the NHS e-Referral Service used for?",
+       "kind": "choice",
+       "options": [
+        "Referring patients to service providers",
+        "Paying staff",
+        "Ordering medicines from suppliers",
+        "Storing X-ray images"
+       ],
+       "answer": "Referring patients to service providers",
+       "explain": "NHS England Digital: e-RS \"is a digital platform used to refer patients to service providers.\""
+      },
+      {
+       "question": "What should happen before a patient's Summary Care Record is viewed?",
+       "kind": "choice",
+       "options": [
+        "The patient should be asked for their permission",
+        "Nothing, it is public",
+        "The GP must be phoned",
+        "The patient must pay a fee"
+       ],
+       "answer": "The patient should be asked for their permission",
+       "explain": "NHS England Digital: \"The patient should be asked for their permission before their SCR is viewed.\""
+      },
+      {
+       "question": "Which is a role area listed by Health Careers in digital, data and informatics?",
+       "kind": "choice",
+       "options": [
+        "Information governance",
+        "Catering",
+        "Portering",
+        "Midwifery"
+       ],
+       "answer": "Information governance",
+       "explain": "Health Careers lists information governance among the role areas."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "Explain to a new colleague what Spine is and name three services that use it.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "The NHS App and NHS login",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain what the NHS App is and who can use it.",
+      "By the end you can list the main things people can do in the NHS App.",
+      "By the end you can explain how NHS login relates to the NHS App.",
+      "By the end you can tell the difference between live features and planned ones like the Single Patient Record."
+     ],
+     "details": "## What the NHS App is\n\nNHS England Digital says: \"The NHS App provides a simple and secure way for people to access a range of NHS services on their smartphone or tablet\" ([NHS England Digital: NHS App](https://digital.nhs.uk/services/nhs-app)).\n\nThe NHS website adds that people can \"manage your healthcare using a phone, tablet or computer\". It also says: \"You can log in to use all services through the NHS website. You do not need to download anything\" ([NHS: NHS App](https://www.nhs.uk/nhs-app/)).\n\n## Who can use it\n\nThe NHS website says: \"To use the NHS App, you must be aged 13 or over and registered with a GP surgery in England\" ([NHS: NHS App](https://www.nhs.uk/nhs-app/)).\n\nThis matters in a support role. A caller who is 12, or who is registered with a GP outside England, cannot use it. Check the current page before you advise anyone, because rules can change.\n\n## What people can do in it\n\nThe NHS App help page lists help topics. They show what the app covers ([NHS: Help with using the NHS App](https://www.nhs.uk/nhs-app/nhs-app-help-and-support/)):\n\n- **How to log in:** using a password, face or fingerprint;\n- **Prescriptions:** \"How to request and manage prescriptions\";\n- **Appointments:** \"How to book appointments, view notes, request a fit note and more\";\n- **Test results;**\n- **Vaccinations;**\n- **Health conditions and allergies;**\n- **Documents:** such as GP surgery letters;\n- **Messages:** the NHS App inbox;\n- **Family and carer access:** managing health services for someone you care for.\n\nWhen a patient asks how to do something, use the matching help topic. Do not guess: if the help page does not answer it, pass the question to the right team.\n\n## NHS login\n\nThe NHS App uses NHS login. NHS England Digital says: \"NHS login provides patients with a simple, secure and re-usable way to access multiple digital health and care services\" ([NHS England Digital: NHS login](https://digital.nhs.uk/services/nhs-login)).\n\nKey points from the NHS login page:\n\n- People create an account and complete security checks.\n- \"In most cases they can use the service to prove who they are without needing to visit their GP.\"\n- Partner services can rely on NHS login for identity checks: \"partners and developers can trust NHS login to take care of the identity verification of their users securely.\"\n- The NHS App is described as a \"Patient-facing mobile and web application that uses NHS login as the method for accessing the app.\"\n- The page says NHS login is also used by over 120 partner apps and services (as of 2026-12-16).\n\nSo NHS login is the key, and the NHS App is one of the doors it opens.\n\n## Messages from the NHS\n\nNHS England Digital says its \"digital-first approach means we're reaching more patients via the NHS App, text messages or email\" ([NHS England Digital: About NHS Digital](https://digital.nhs.uk/about-nhs-digital)).\n\nFor admin and digital staff, this links to two things you already know:\n\n- accessible information (people may need other formats);\n- data accuracy (a wrong mobile number means a missed message).\n\n## Where the NHS App is going\n\nNHS England is developing a **Single Patient Record (SPR)**. Its page says: \"The Single Patient Record (SPR) will be a digital record that joins patient data together\" ([NHS England: Single Patient Record](https://www.england.nhs.uk/digitaltechnology/the-single-patient-record/)).\n\nIt also says:\n\n- \"The SPR is in the very early stages of development.\"\n- \"From 2028, we expect people to start viewing their SPR data through the NHS App.\"\n\nTreat these as plans, not facts about today (as of 2026-12-16). In a digital role you will often work on things that are planned. Always say clearly what is live and what is planned.\n\n## The NHS App in a digital role\n\nIn a digital or support job, you might:\n\n- help patients or staff with common NHS App questions, using the official help pages;\n- tell patients about the app, using NHS England's promotional and digital inclusion materials ([NHS England Digital: NHS App](https://digital.nhs.uk/services/nhs-app));\n- report data on how many patients use online services;\n- test a new local feature before it goes live.\n\nThe NHS England Digital NHS App page has sections called \"Tell your patients about the NHS App\" and \"Help people use the NHS App\".\n\n## Digital inclusion\n\nNot everyone can or wants to use an app. Some people have no smartphone, no internet, or need support with reading or language. The NHS website notes you can also log in through the website on a computer.\n\nGood digital services keep other routes open. When you design or support a digital process, always ask: \"What happens for someone who cannot use this?\" This links to the Accessible Information Standard and the Equality Act 2010, which you met in the admin course.",
+     "keyTerms": [
+      {
+       "term": "NHS App",
+       "meaning": "A simple and secure way for people to access a range of NHS services on a smartphone or tablet. It can also be used through the NHS website."
+      },
+      {
+       "term": "NHS login",
+       "meaning": "A simple, secure and re-usable way for patients to access multiple digital health and care services, including the NHS App."
+      },
+      {
+       "term": "Identity verification",
+       "meaning": "Checking that a person is who they say they are. NHS login does this for partner services."
+      },
+      {
+       "term": "Single Patient Record (SPR)",
+       "meaning": "A planned digital record that joins patient data together. It is in the very early stages of development."
+      },
+      {
+       "term": "Digital inclusion",
+       "meaning": "Making sure people who cannot or do not want to use digital services can still get care."
+      },
+      {
+       "term": "Family and carer access",
+       "meaning": "An NHS App feature to manage health services for someone you care for."
+      }
+     ],
+     "example": "**Situation (made up):** Tom is a Band 4 digital support officer at the fictional Hillside Primary Care Network. A patient emails: \"My son is 12. Can he use the NHS App to order his inhaler?\"\n\n**What Tom does, step by step:**\n\n1. **Checks the rule** on the NHS website: users must be aged 13 or over and registered with a GP surgery in England.\n2. **Replies politely** that the son cannot use the app himself yet.\n3. **Points to the right help:** the parent can look at the \"Family and carer access\" help topic, and can still order through the surgery's usual routes.\n4. **Does not guess** about anything the help page does not cover.\n5. **Logs the question** so the team can add it to their FAQ.\n\n**Why this is right:** Tom uses the official rule, gives a clear answer, offers another route, and does not promise a feature he has not checked.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "NHS App",
+       "url": "https://www.nhs.uk/nhs-app/",
+       "source": "NHS website",
+       "section": "NHS App",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Help with using the NHS App",
+       "url": "https://www.nhs.uk/nhs-app/nhs-app-help-and-support/",
+       "source": "NHS website",
+       "section": "Help with using the NHS App",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NHS login",
+       "url": "https://digital.nhs.uk/services/nhs-login",
+       "source": "NHS England Digital",
+       "section": "About this service; Benefits",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Single Patient Record – your health at your fingertips",
+       "url": "https://www.england.nhs.uk/digitaltechnology/the-single-patient-record/",
+       "source": "NHS England",
+       "section": "What is the Single Patient Record?; Progress to date",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Write an NHS App quick-help sheet",
+       "instructions": "1. Using only the NHS App help page and the NHS website, write a one-page sheet for a GP reception team.\n2. Include: who can use the app, how people can log in, and five common tasks with the help topic name for each.\n3. Add one line on what to offer someone who cannot use the app.",
+       "doneWhen": "Your sheet states the age and GP registration rule, names five help topics correctly, and includes a non-digital route.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who can use the NHS App, according to the NHS website?",
+       "kind": "choice",
+       "options": [
+        "People aged 13 or over who are registered with a GP surgery in England",
+        "Anyone in the UK of any age",
+        "Only NHS staff",
+        "Only people over 18"
+       ],
+       "answer": "People aged 13 or over who are registered with a GP surgery in England",
+       "explain": "NHS website: \"you must be aged 13 or over and registered with a GP surgery in England.\""
+      },
+      {
+       "question": "Do people have to download the app to use NHS App services?",
+       "kind": "choice",
+       "options": [
+        "No, they can log in through the NHS website",
+        "Yes, always",
+        "Only on Tuesdays",
+        "Only if they are over 65"
+       ],
+       "answer": "No, they can log in through the NHS website",
+       "explain": "NHS website: \"You do not need to download anything.\""
+      },
+      {
+       "question": "What does NHS login provide?",
+       "kind": "choice",
+       "options": [
+        "A simple, secure and re-usable way to access multiple digital health and care services",
+        "A prescribing system",
+        "A hospital record",
+        "A staff payroll login"
+       ],
+       "answer": "A simple, secure and re-usable way to access multiple digital health and care services",
+       "explain": "NHS England Digital: NHS login page."
+      },
+      {
+       "question": "What is the current stage of the Single Patient Record, according to NHS England?",
+       "kind": "choice",
+       "options": [
+        "In the very early stages of development",
+        "Fully live for all patients",
+        "Cancelled",
+        "Only in Wales"
+       ],
+       "answer": "In the very early stages of development",
+       "explain": "NHS England: \"The SPR is in the very early stages of development.\""
+      },
+      {
+       "question": "Which is an NHS App help topic?",
+       "kind": "choice",
+       "options": [
+        "Family and carer access",
+        "Staff rotas",
+        "Pharmacy stock control",
+        "Ward cleaning"
+       ],
+       "answer": "Family and carer access",
+       "explain": "NHS App help page lists \"Family and carer access\"."
+      },
+      {
+       "question": "Which NHS App help topic would you use for a question about booking appointments or requesting a fit note?",
+       "kind": "choice",
+       "options": [
+        "Appointments",
+        "Vaccinations",
+        "Abbreviations",
+        "Profile"
+       ],
+       "answer": "Appointments",
+       "explain": "NHS App help page: Appointments: \"How to book appointments, view notes, request a fit note and more\"."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Explain to a patient, in plain words, what NHS login is and why the NHS App asks them to prove who they are.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "GP systems, hospital records and the Federated Data Platform",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain how GP data is shared through GP Connect.",
+      "By the end you can describe what an EPR is and NHS England's EPR expectation for March 2026.",
+      "By the end you can explain how the Federated Data Platform is organised into instances.",
+      "By the end you can say who is the data controller for an FDP instance."
+     ],
+     "details": "## GP systems\n\nGP practices hold patient records in clinical systems. NHS England Digital calls the main one a \"principal clinical system\". You do not need to know the suppliers. You do need to know how these systems are bought and connected.\n\nNHS England Digital says: \"The GP IT Futures framework expired on 31 March 2023.\" It says this \"framework will be succeeded by a new Digital Primary Care (GP IT) open framework\" ([NHS England Digital: GP IT Futures systems and services](https://digital.nhs.uk/services/gp-it-futures-systems)). Continuity contracts run until September 2027 (as of 2026-12-16).\n\nTwo ways GP data is shared with other systems:\n\n- **GP Connect** is \"a national NHS service that securely connects approved clinical and care systems to GP records\" ([NHS England Digital: GP Connect](https://digital.nhs.uk/services/gp-connect)). It is used for direct care outside the patient's registered practice. Features include \"View GP record information\" and \"Add information to the GP record\".\n- **IM1 Pairing integration** \"allows any supplier to integrate their system with any principal clinical system\" ([NHS England Digital: GP IT Futures](https://digital.nhs.uk/services/gp-it-futures-systems)).\n\n## Hospital electronic patient records\n\nHospitals use an **electronic patient record (EPR)**. NHS England describes an EPR as \"a digital version of a patient's hospital record,\" including diagnoses, treatments, medications and test results ([NHS England: Digitising the frontline](https://www.england.nhs.uk/digitaltechnology/digitising-the-frontline/)).\n\nNHS England's Frontline Digitisation Programme \"is laying the foundations for digital transformation across health and care\". The page says: \"It is expected that 95% of trusts will have implemented or upgraded an EPR by March 2026\", with \"the final 5%\" delivering their plans (as of 2026-12-16). After that, the focus moves to \"maximising the impact and usability of EPRs\".\n\nNHS England uses a \"What Good Looks Like\" framework for digital maturity. The page says it sets out seven success measures.\n\n**Why it matters for you:** if you move into a digital role at a trust, you may join an EPR team. Admin knowledge is valuable there. You know how outpatients, waiting lists and letters really work. EPR teams need people who can explain this to system builders and trainers.\n\n## The NHS Federated Data Platform\n\nNHS England says the NHS Federated Data Platform (FDP) \"connects vital health information across the NHS\". Its aim is \"helping staff deliver better care for patients and work more efficiently\" ([NHS England: NHS Federated Data Platform](https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/)).\n\n**How it is organised.** The FDP is not one big database. Each organisation, such as a trust or an integrated care board (ICB), has its own **instance**, and they are the data controller for it. NHS England is responsible for the national instance ([NHS England: NHS Federated Data Platform explained](https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/nhs-fdp-explained/)).\n\nThe FAQ page says: \"Each NHS trust and ICB is the data controller for their instance\" and \"NHS England is the data controller for the National Instance\" ([NHS England: FDP FAQs](https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/fdp-faqs/)).\n\n**What it is used for.** \"Product solutions\" address specific problems. NHS England gives \"waiting list management\" and \"discharge planning\" as examples ([NHS England: FDP explained](https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/nhs-fdp-explained/)).\n\n**Privacy.** When data is shared nationally for planning, NHS England says \"separate privacy enhancing technology is used to remove personable identifiable information\" such as names and NHS numbers ([FDP explained](https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/nhs-fdp-explained/)).\n\n**The supplier.** The FAQ says the supplier \"will not control the data in the platform, nor will they be permitted to access, use or share it for their own purposes\" ([FDP FAQs](https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/fdp-faqs/)).\n\n**Funding.** The FAQ says NHS England is funding licences for \"all NHS providers and 42 ICBs\" (as of the page update on 14 April 2026). That is about funding, not how many organisations use it.\n\n## Data controller: a reminder\n\nYou met data controllers in the admin course. A **data controller** decides why and how personal data is used. In the FDP, each trust or ICB stays the controller for its own data. This is an important point when people ask \"Who owns the data?\"\n\n## Putting it together\n\nA simple picture of the systems:\n\n| Setting | Main system | Connects through |\n|---|---|---|\n| GP practice | Principal clinical system | GP Connect, IM1, Spine |\n| Hospital | Electronic patient record (EPR) | Spine services, local links |\n| Trust or ICB analytics | FDP instance | National instance for planning |\n\nThis is simplified. Real local set-ups vary. Ask your organisation for its own systems map.\n\n## In a digital or data role\n\nYou might:\n\n- help test a new EPR screen against how the clinic really works;\n- check that data in an FDP product matches the source system;\n- write user guides for staff moving to a new system;\n- report problems through the service desk with clear steps to reproduce them.\n\nEach of these needs the same habits you used in admin: accuracy, clear notes and respect for confidentiality.",
+     "keyTerms": [
+      {
+       "term": "Principal clinical system",
+       "meaning": "The term NHS England Digital uses for the main clinical system a GP practice uses."
+      },
+      {
+       "term": "GP Connect",
+       "meaning": "A national NHS service that securely connects approved clinical and care systems to GP records, for direct care."
+      },
+      {
+       "term": "Electronic patient record (EPR)",
+       "meaning": "A digital version of a patient's hospital record."
+      },
+      {
+       "term": "Federated Data Platform (FDP)",
+       "meaning": "An NHS England platform that connects vital health information across the NHS, organised as separate instances."
+      },
+      {
+       "term": "Instance",
+       "meaning": "One organisation's own copy of the FDP. The trust or ICB is the data controller for it."
+      },
+      {
+       "term": "Privacy enhancing technology",
+       "meaning": "Technology used in the FDP to remove identifying information, such as names and NHS numbers, when data is shared nationally for planning."
+      },
+      {
+       "term": "Data controller",
+       "meaning": "The organisation that decides why and how personal data is used."
+      }
+     ],
+     "example": "**Situation (made up):** At a staff briefing at the fictional Northgate NHS Trust, a receptionist asks: \"Does the new data platform mean the company that built it can see our patients' records?\" Sam, a Band 5 information officer, answers.\n\n**What Sam does, step by step:**\n\n1. **Checks the official FDP FAQ** rather than answering from memory.\n2. **Explains instances:** the trust has its own instance and is the data controller for it.\n3. **Quotes the FAQ:** the supplier will not control the data, nor be permitted to access, use or share it for its own purposes.\n4. **Explains national planning:** NHS England says privacy enhancing technology removes identifying information when data is shared nationally for planning.\n5. **Offers the link** to the FAQ and the trust's privacy notice for anyone who wants more detail.\n\n**Why this is right:** Sam answers a worried question with official sources, explains who controls the data, and avoids overpromising.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "GP Connect",
+       "url": "https://digital.nhs.uk/services/gp-connect",
+       "source": "NHS England Digital",
+       "section": "About GP Connect; Benefits and features",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Digitising the frontline",
+       "url": "https://www.england.nhs.uk/digitaltechnology/digitising-the-frontline/",
+       "source": "NHS England",
+       "section": "Digitising the frontline; Why invest in EPRs?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NHS Federated Data Platform explained",
+       "url": "https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/nhs-fdp-explained/",
+       "source": "NHS England",
+       "section": "What is it?; How does it work?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Frequently asked questions (FAQs)",
+       "url": "https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/fdp-faqs/",
+       "source": "NHS England",
+       "section": "Frequently asked questions (FAQs)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15
+      },
+      {
+       "type": "practice task",
+       "title": "Draw your systems map",
+       "instructions": "1. Draw a simple map of the systems you used in your admin job (or a made-up GP practice and hospital).\n2. Label the principal clinical system or EPR, and any national services (e-RS, EPS, SCR, NHS App).\n3. For an FDP instance, write who is the data controller.\n4. Mark anything you are not sure about as \"check locally\".",
+       "doneWhen": "Your map shows at least four systems, the links between them, the data controller for an FDP instance, and marks uncertain items.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "When did the GP IT Futures framework expire?",
+       "kind": "choice",
+       "options": [
+        "31 March 2023",
+        "1 February 2023",
+        "31 March 2026",
+        "It has not expired"
+       ],
+       "answer": "31 March 2023",
+       "explain": "NHS England Digital: \"The GP IT Futures framework expired on 31 March 2023.\""
+      },
+      {
+       "question": "What is GP Connect?",
+       "kind": "choice",
+       "options": [
+        "A national service that securely connects approved clinical and care systems to GP records",
+        "A patient app",
+        "A payroll system",
+        "A hospital EPR"
+       ],
+       "answer": "A national service that securely connects approved clinical and care systems to GP records",
+       "explain": "NHS England Digital: GP Connect page."
+      },
+      {
+       "question": "What is an EPR?",
+       "kind": "choice",
+       "options": [
+        "A digital version of a patient's hospital record",
+        "An email system",
+        "A prescription form",
+        "A staff rota"
+       ],
+       "answer": "A digital version of a patient's hospital record",
+       "explain": "NHS England: Digitising the frontline."
+      },
+      {
+       "question": "Who is the data controller for a trust's FDP instance?",
+       "kind": "choice",
+       "options": [
+        "The trust",
+        "The software supplier",
+        "The patient",
+        "The Department for Education"
+       ],
+       "answer": "The trust",
+       "explain": "NHS England FAQ: \"Each NHS trust and ICB is the data controller for their instance\"."
+      },
+      {
+       "question": "What does NHS England say about the FDP supplier and the data?",
+       "kind": "choice",
+       "options": [
+        "It will not control the data, nor be permitted to access, use or share it for its own purposes",
+        "It owns all the data",
+        "It can sell anonymised data",
+        "It is the data controller"
+       ],
+       "answer": "It will not control the data, nor be permitted to access, use or share it for its own purposes",
+       "explain": "NHS England FDP FAQs."
+      },
+      {
+       "question": "What does privacy enhancing technology do when FDP data is shared nationally for planning?",
+       "kind": "choice",
+       "options": [
+        "Removes identifying information such as names and NHS numbers",
+        "Adds more patient names",
+        "Deletes all data",
+        "Sends data to patients"
+       ],
+       "answer": "Removes identifying information such as names and NHS numbers",
+       "explain": "NHS England: FDP explained."
+      },
+      {
+       "question": "What did NHS England expect for EPRs by March 2026?",
+       "kind": "choice",
+       "options": [
+        "95% of trusts to have implemented or upgraded an EPR",
+        "No trusts to have an EPR",
+        "All GP practices to close",
+        "100% paper records"
+       ],
+       "answer": "95% of trusts to have implemented or upgraded an EPR",
+       "explain": "NHS England: Digitising the frontline."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "A colleague says the Federated Data Platform is one big national database owned by a private company. Correct them, using the official facts.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l4",
+     "title": "Digital health and care in Northern Ireland",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain the role of Digital Health and Care NI.",
+      "By the end you can describe encompass, who built it and when each Trust went live.",
+      "By the end you can describe NIECR and how access to it is checked.",
+      "By the end you can name guidance that applies only in England."
+     ],
+     "details": "## Health and social care in Northern Ireland\n\nIn Northern Ireland, the service is called Health and Social Care (HSC). DHCNI refers to \"all five Health and Social Care Trusts\" ([DHCNI: encompass](https://dhcni.hscni.net/digital-portfolio/encompass/)). Digital work there has its own bodies and systems. If you work in Northern Ireland, or with colleagues there, you need to know them.\n\n## Digital Health and Care NI (DHCNI)\n\nThe DHCNI website says: \"Digital Health and Care NI (DHCNI) is the data and technology lead to the health and social care system in Northern Ireland\" ([DHCNI](https://dhcni.hscni.net/)).\n\nIts mission is \"to harness the power of digital to improve health and care for our population\". The site has sections on its Digital Portfolio, its Digital Strategy, and news. Its news has included self-referral to maternity services, and its menu links to an HSC Apps Library.\n\n## encompass\n\nThe Department of Health describes **encompass** as \"a clinically and operationally-led integrated care record system\" ([Department of Health: All Trusts go live on encompass](https://www.health-ni.gov.uk/news/new-era-northern-irelands-health-service-all-trusts-go-live-encompass)).\n\nDHCNI says the programme has \"created a single digital care record\" for Health and Social Care service users. It is for \"every citizen in Northern Ireland who receives health and social care\" ([DHCNI: encompass](https://dhcni.hscni.net/digital-portfolio/encompass/)).\n\n**Who built it.** The Department of Health says: \"The Northern Ireland health and social care service has partnered with the global company Epic to build encompass\" ([Department of Health](https://www.health-ni.gov.uk/news/new-era-northern-irelands-health-service-all-trusts-go-live-encompass)).\n\n**When each Trust went live.** DHCNI gives these dates ([DHCNI: encompass](https://dhcni.hscni.net/digital-portfolio/encompass/)):\n\n| HSC Trust | Go-live |\n|---|---|\n| South Eastern | November 2023 |\n| Belfast | June 2024 |\n| Northern | November 2024 |\n| Southern and Western | May 2025 |\n\nThe Department of Health announced on 8 May 2025 that all Trusts had gone live.\n\n**My Care.** encompass has a patient portal called My Care. The Department of Health says: \"My Care is available via app or webpage.\" DHCNI says patients will be able to \"view and update their health information online\".\n\n## The Northern Ireland Electronic Care Record (NIECR)\n\nHSC staff have also used the **Northern Ireland Electronic Care Record (NIECR)**. NI Direct, the Northern Ireland government's information site, describes it. It says NIECR \"is a computer system that health and social care staff can use to get information about your medical history\" ([NI Direct: NIECR](https://www.nidirect.gov.uk/articles/northern-ireland-electronic-care-record-niecr)).\n\nKey points from that page:\n\n- NIECR has information from existing electronic record systems in hospitals and clinics.\n- It lists items such as lab tests, radiology results, referrals, appointments and discharge letters.\n- \"The NIECR is only accessible on HSC's secure network.\"\n- \"An audit trail will check this\": checks are made on who has looked at records.\n\nThe official pages we checked do not say whether NIECR has been fully replaced by encompass. Check locally which system your team uses.\n\n## How Northern Ireland differs from England\n\nSeveral things in this course are England-only. For example:\n\n- The NHS App is for people registered with a GP surgery in England.\n- The national data opt-out in module 2 applies to \"the health and care system in England\".\n- NHS England's programmes, such as the Federated Data Platform, are for the NHS in England.\n\nNorthern Ireland has its own arrangements. When you read guidance, check which country it covers. A page on digital.nhs.uk may not apply in an HSC Trust.\n\n## Audit trails: a common principle\n\nBoth England and Northern Ireland check who looks at records. The NIECR page says an audit trail checks access. In England, NHS England's digital pages recently reported \"new staff training to crack down on snooping\" ([NHS England: Digital transformation](https://www.england.nhs.uk/digitaltechnology/)).\n\nThe message is the same everywhere: only look at records you need for your work. In a digital role, you may have wider system access than in admin. That makes this rule even more important.\n\n## In a digital role in Northern Ireland\n\nYou might:\n\n- support staff using encompass;\n- help patients sign up to My Care;\n- work on data reports from the new system;\n- help with training or user guides.\n\nDHCNI's Digital Portfolio menu also lists other programmes by name, including evolve, Core LIMS and NIPACS+ ([DHCNI: About](https://dhcni.hscni.net/about-dhcni/)). Look these up on the DHCNI site if you apply for a job that mentions them.\n\n## Check the date\n\nDigital programmes move quickly. Dates and names in this lesson are as of 2026-12-16. Before an interview, check the DHCNI and Department of Health websites for the latest news.",
+     "keyTerms": [
+      {
+       "term": "HSC",
+       "meaning": "Health and Social Care: the name of the health and social care service in Northern Ireland."
+      },
+      {
+       "term": "DHCNI",
+       "meaning": "Digital Health and Care NI: the data and technology lead to the health and social care system in Northern Ireland."
+      },
+      {
+       "term": "encompass",
+       "meaning": "A clinically and operationally-led integrated care record system for HSC in Northern Ireland, built with Epic."
+      },
+      {
+       "term": "My Care",
+       "meaning": "The encompass patient portal, available via app or webpage."
+      },
+      {
+       "term": "NIECR",
+       "meaning": "Northern Ireland Electronic Care Record: a system HSC staff can use to get information about a patient's medical history."
+      },
+      {
+       "term": "Audit trail",
+       "meaning": "A record of who has looked at or changed information, used to check access."
+      }
+     ],
+     "example": "**Situation (made up):** Aoife works in admin at a GP practice in Northern Ireland. She is applying for a Band 4 encompass support role at a fictional HSC Trust. She wants to prepare for interview.\n\n**What Aoife does, step by step:**\n\n1. **Reads the DHCNI encompass page** and notes what encompass is and the Trust go-live dates.\n2. **Reads the Department of Health news** from 8 May 2025 and notes that all Trusts have gone live.\n3. **Notes My Care,** the patient portal, and thinks of questions patients might ask.\n4. **Checks what is England-only:** she will not quote NHS App or national data opt-out rules as if they apply in Northern Ireland.\n5. **Prepares an example** of keeping to the \"only look at records you need\" rule from her current job.\n\n**Why this is right:** Aoife uses official Northern Ireland sources, does not mix up England-only rules, and links her admin experience to the new role.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "encompass",
+       "url": "https://dhcni.hscni.net/digital-portfolio/encompass/",
+       "source": "Digital Health and Care NI",
+       "section": "About encompass",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "A new era in Northern Ireland's health service as all Trusts 'Go-Live' on encompass",
+       "url": "https://www.health-ni.gov.uk/news/new-era-northern-irelands-health-service-all-trusts-go-live-encompass",
+       "source": "Department of Health (Northern Ireland)",
+       "section": "Whole page (news, 8 May 2025)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Northern Ireland Electronic Care Record (NIECR)",
+       "url": "https://www.nidirect.gov.uk/articles/northern-ireland-electronic-care-record-niecr",
+       "source": "NI Direct",
+       "section": "How your information is kept safe",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "DHCNI - Digital Health & Care, Northern Ireland",
+       "url": "https://dhcni.hscni.net/",
+       "source": "Digital Health and Care NI",
+       "section": "What is DHCNI?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Compare England and Northern Ireland",
+       "instructions": "1. Make a two-column table: England and Northern Ireland.\n2. Fill in: the national digital lead body, the main patient app or portal, and the main hospital record system or programme.\n3. Add one rule from this course that is England-only.\n4. Add the source link for each cell.",
+       "doneWhen": "Your table has both columns filled with sourced answers and names at least one England-only rule.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is DHCNI?",
+       "kind": "choice",
+       "options": [
+        "The data and technology lead to the health and social care system in Northern Ireland",
+        "A hospital in Belfast",
+        "A Scottish health board",
+        "A private software supplier"
+       ],
+       "answer": "The data and technology lead to the health and social care system in Northern Ireland",
+       "explain": "DHCNI: \"Digital Health and Care NI (DHCNI) is the data and technology lead to the health and social care system in Northern Ireland.\""
+      },
+      {
+       "question": "Which company did HSC partner with to build encompass?",
+       "kind": "choice",
+       "options": [
+        "Epic",
+        "Palantir",
+        "Microsoft",
+        "Amazon"
+       ],
+       "answer": "Epic",
+       "explain": "Department of Health: \"partnered with the global company Epic to build encompass\"."
+      },
+      {
+       "question": "Which Trust went live on encompass first?",
+       "kind": "choice",
+       "options": [
+        "South Eastern (November 2023)",
+        "Western (May 2025)",
+        "Belfast (June 2024)",
+        "Northern (November 2024)"
+       ],
+       "answer": "South Eastern (November 2023)",
+       "explain": "DHCNI encompass page."
+      },
+      {
+       "question": "What is My Care?",
+       "kind": "choice",
+       "options": [
+        "The encompass patient portal, available via app or webpage",
+        "A staff payroll system",
+        "A GP system in England",
+        "A complaints service"
+       ],
+       "answer": "The encompass patient portal, available via app or webpage",
+       "explain": "Department of Health: \"My Care is available via app or webpage.\""
+      },
+      {
+       "question": "Where can NIECR be accessed?",
+       "kind": "choice",
+       "options": [
+        "Only on HSC's secure network",
+        "On any public website",
+        "Through the NHS App",
+        "By email"
+       ],
+       "answer": "Only on HSC's secure network",
+       "explain": "NI Direct: \"The NIECR is only accessible on HSC's secure network.\""
+      },
+      {
+       "question": "Does the national data opt-out apply in Northern Ireland?",
+       "kind": "choice",
+       "options": [
+        "No, it applies to the health and care system in England",
+        "Yes, across the whole UK",
+        "Only in Belfast",
+        "Only for children"
+       ],
+       "answer": "No, it applies to the health and care system in England",
+       "explain": "NHS website: the choice only applies to the health and care system in England."
+      },
+      {
+       "question": "What does an audit trail do?",
+       "kind": "choice",
+       "options": [
+        "Records who has looked at or changed information, so access can be checked",
+        "Deletes old records",
+        "Books appointments",
+        "Sends letters to patients"
+       ],
+       "answer": "Records who has looked at or changed information, so access can be checked",
+       "explain": "NI Direct: \"An audit trail will check this.\""
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d4",
+       "question": "Explain what encompass is and why it matters to patients and staff in Northern Ireland.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers NHS England's digital role and national services, the NHS App and NHS login, GP systems, hospital records and the Federated Data Platform, and digital health and care in Northern Ireland. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a one-page digital landscape briefing",
+       "instructions": "Write a one-page briefing for a new admin colleague who is moving into a digital team.\n\n1. Explain in three sentences who runs national digital services in England, and in Northern Ireland.\n2. List five national or regional services or systems with a one-line description and a source link for each.\n3. Explain who is the data controller for an FDP instance.\n4. Name two things that are England-only.\n5. Mark anything planned (not live) with \"planned\" and its date.\n\nUse only official sources from this module.",
+       "doneWhen": "Your briefing covers England and Northern Ireland, has five sourced systems, states the FDP data controller correctly, and marks planned items.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which organisations merged on 1 February 2023?",
+       "kind": "choice",
+       "options": [
+        "NHS Digital, Health Education England and NHS England",
+        "NHS England and the CQC",
+        "DHCNI and NHS England",
+        "NHS Digital and the ICO"
+       ],
+       "answer": "NHS Digital, Health Education England and NHS England",
+       "explain": "NHS England Digital: About NHS Digital.",
+       "topic": "NHS England's digital role and national services"
+      },
+      {
+       "question": "Who does NHS England say is responsible for designing and operating national data infrastructure and digital systems?",
+       "kind": "choice",
+       "options": [
+        "NHS England",
+        "Each GP practice",
+        "The ICO",
+        "Microsoft"
+       ],
+       "answer": "NHS England",
+       "explain": "NHS England: Digital transformation.",
+       "topic": "NHS England's digital role and national services"
+      },
+      {
+       "question": "Which Spine service provides information to identify individuals?",
+       "kind": "choice",
+       "options": [
+        "Personal Demographics Service (PDS)",
+        "EPS",
+        "e-RS",
+        "NHS App"
+       ],
+       "answer": "Personal Demographics Service (PDS)",
+       "explain": "NHS England Digital: Spine.",
+       "topic": "NHS England's digital role and national services"
+      },
+      {
+       "question": "Which countries' health and care systems does Spine link?",
+       "kind": "choice",
+       "options": [
+        "England, Wales and the Isle of Man",
+        "Only Scotland",
+        "All of Europe",
+        "Only Northern Ireland"
+       ],
+       "answer": "England, Wales and the Isle of Man",
+       "explain": "NHS England Digital: Spine.",
+       "topic": "NHS England's digital role and national services"
+      },
+      {
+       "question": "What does the Summary Care Record contain at a minimum?",
+       "kind": "choice",
+       "options": [
+        "Current medication, allergies and bad reactions, and basic details like name and NHS number",
+        "Full hospital notes",
+        "Staff pay details",
+        "Only the GP's name"
+       ],
+       "answer": "Current medication, allergies and bad reactions, and basic details like name and NHS number",
+       "explain": "NHS England Digital: SCR.",
+       "topic": "NHS England's digital role and national services"
+      },
+      {
+       "question": "What does Health Careers say digital, data and informatics involves?",
+       "kind": "choice",
+       "options": [
+        "The intelligent use of information and technology to provide better care for patients",
+        "Only fixing printers",
+        "Only cleaning data",
+        "Selling software"
+       ],
+       "answer": "The intelligent use of information and technology to provide better care for patients",
+       "explain": "Health Careers.",
+       "topic": "NHS England's digital role and national services"
+      },
+      {
+       "question": "How old must someone be to use the NHS App?",
+       "kind": "choice",
+       "options": [
+        "13 or over",
+        "18 or over",
+        "16 or over",
+        "Any age"
+       ],
+       "answer": "13 or over",
+       "explain": "NHS website.",
+       "topic": "The NHS App and NHS login"
+      },
+      {
+       "question": "What does the NHS App use for people to access it?",
+       "kind": "choice",
+       "options": [
+        "NHS login",
+        "A smartcard",
+        "A paper form",
+        "A fax"
+       ],
+       "answer": "NHS login",
+       "explain": "NHS England Digital: NHS login.",
+       "topic": "The NHS App and NHS login"
+      },
+      {
+       "question": "What does NHS login let most people do without visiting their GP?",
+       "kind": "choice",
+       "options": [
+        "Prove who they are",
+        "Get a prescription without checks",
+        "See any patient's record",
+        "Change their NHS number"
+       ],
+       "answer": "Prove who they are",
+       "explain": "NHS England Digital: NHS login.",
+       "topic": "The NHS App and NHS login"
+      },
+      {
+       "question": "From when does NHS England expect people to start viewing Single Patient Record data in the NHS App?",
+       "kind": "choice",
+       "options": [
+        "2028",
+        "2023",
+        "2025",
+        "2035"
+       ],
+       "answer": "2028",
+       "explain": "NHS England: SPR.",
+       "topic": "The NHS App and NHS login"
+      },
+      {
+       "question": "Which NHS App help topic covers GP surgery letters?",
+       "kind": "choice",
+       "options": [
+        "Documents",
+        "Vaccinations",
+        "Profile",
+        "Abbreviations"
+       ],
+       "answer": "Documents",
+       "explain": "NHS App help page.",
+       "topic": "The NHS App and NHS login"
+      },
+      {
+       "question": "What should good digital services keep open for people who cannot use an app?",
+       "kind": "choice",
+       "options": [
+        "Other routes, such as the website or the surgery",
+        "Nothing",
+        "Only a chatbot",
+        "Only fax"
+       ],
+       "answer": "Other routes, such as the website or the surgery",
+       "explain": "Lesson: digital inclusion.",
+       "topic": "The NHS App and NHS login"
+      },
+      {
+       "question": "What framework is planned to succeed GP IT Futures?",
+       "kind": "choice",
+       "options": [
+        "A new Digital Primary Care (GP IT) open framework",
+        "The NHS App",
+        "encompass",
+        "The DSPT"
+       ],
+       "answer": "A new Digital Primary Care (GP IT) open framework",
+       "explain": "NHS England Digital: GP IT Futures.",
+       "topic": "GP systems, hospital records and the Federated Data Platform"
+      },
+      {
+       "question": "What does IM1 Pairing integration allow?",
+       "kind": "choice",
+       "options": [
+        "Any supplier to integrate their system with any principal clinical system",
+        "Patients to pay bills",
+        "Staff to book leave",
+        "Pharmacies to order stock"
+       ],
+       "answer": "Any supplier to integrate their system with any principal clinical system",
+       "explain": "NHS England Digital: GP IT Futures.",
+       "topic": "GP systems, hospital records and the Federated Data Platform"
+      },
+      {
+       "question": "Which are examples of FDP product solutions given by NHS England?",
+       "kind": "choice",
+       "options": [
+        "Waiting list management and discharge planning",
+        "Payroll and pensions",
+        "Car parking",
+        "Catering"
+       ],
+       "answer": "Waiting list management and discharge planning",
+       "explain": "NHS England: FDP explained.",
+       "topic": "GP systems, hospital records and the Federated Data Platform"
+      },
+      {
+       "question": "Who is the data controller for the FDP national instance?",
+       "kind": "choice",
+       "options": [
+        "NHS England",
+        "Each patient",
+        "The supplier",
+        "The DVLA"
+       ],
+       "answer": "NHS England",
+       "explain": "NHS England FDP FAQs.",
+       "topic": "GP systems, hospital records and the Federated Data Platform"
+      },
+      {
+       "question": "How many ICBs does the FAQ say NHS England is funding FDP licences for?",
+       "kind": "choice",
+       "options": [
+        "42",
+        "7",
+        "200",
+        "1"
+       ],
+       "answer": "42",
+       "explain": "NHS England FDP FAQs (as of 14 April 2026).",
+       "topic": "GP systems, hospital records and the Federated Data Platform"
+      },
+      {
+       "question": "How many success measures does the What Good Looks Like framework set out, according to NHS England?",
+       "kind": "choice",
+       "options": [
+        "Seven",
+        "Three",
+        "Ten",
+        "Twenty"
+       ],
+       "answer": "Seven",
+       "explain": "NHS England: Digitising the frontline.",
+       "topic": "GP systems, hospital records and the Federated Data Platform"
+      },
+      {
+       "question": "What does DHCNI's encompass page say the programme has created?",
+       "kind": "choice",
+       "options": [
+        "A single digital care record",
+        "A new payroll system",
+        "A national data opt-out",
+        "The NHS App"
+       ],
+       "answer": "A single digital care record",
+       "explain": "DHCNI: encompass.",
+       "topic": "Digital health and care in Northern Ireland"
+      },
+      {
+       "question": "When did the last two Trusts (Southern, and Western) go live on encompass?",
+       "kind": "choice",
+       "options": [
+        "May 2025",
+        "November 2023",
+        "June 2024",
+        "November 2024"
+       ],
+       "answer": "May 2025",
+       "explain": "DHCNI: encompass.",
+       "topic": "Digital health and care in Northern Ireland"
+      },
+      {
+       "question": "What does NI Direct say NIECR is?",
+       "kind": "choice",
+       "options": [
+        "A computer system that HSC staff can use to get information about your medical history",
+        "A patient app",
+        "An English GP system",
+        "A complaints form"
+       ],
+       "answer": "A computer system that HSC staff can use to get information about your medical history",
+       "explain": "NI Direct.",
+       "topic": "Digital health and care in Northern Ireland"
+      },
+      {
+       "question": "Which of these is England-only?",
+       "kind": "choice",
+       "options": [
+        "The NHS App (for people registered with a GP surgery in England)",
+        "encompass",
+        "My Care",
+        "NIECR"
+       ],
+       "answer": "The NHS App (for people registered with a GP surgery in England)",
+       "explain": "NHS website.",
+       "topic": "Digital health and care in Northern Ireland"
+      },
+      {
+       "question": "Why is the 'only look at records you need' rule even more important in a digital role?",
+       "kind": "choice",
+       "options": [
+        "You may have wider system access than in admin",
+        "Digital staff are never audited",
+        "Records are public",
+        "It does not apply"
+       ],
+       "answer": "You may have wider system access than in admin",
+       "explain": "Lesson: audit trails.",
+       "topic": "Digital health and care in Northern Ireland"
+      },
+      {
+       "question": "What should you check when reading digital guidance?",
+       "kind": "choice",
+       "options": [
+        "Which country it covers",
+        "The font",
+        "The author's age",
+        "Nothing"
+       ],
+       "answer": "Which country it covers",
+       "explain": "Lesson: how Northern Ireland differs.",
+       "topic": "Digital health and care in Northern Ireland"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
