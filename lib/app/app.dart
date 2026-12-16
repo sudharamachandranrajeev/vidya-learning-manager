@@ -68,7 +68,11 @@ class _VidyaHomeState extends ConsumerState<VidyaHome> {
       },
     );
     unawaited(reporter.request());
-    WidgetsBinding.instance.addPostFrameCallback((_) => unawaited(_offerUpdate()));
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      unawaited(_offerUpdate());
+      // Once a month, when on: checks the courses' reference links.
+      unawaited(ref.read(linkCheckProvider.notifier).runIfDue());
+    });
   }
 
   /// Once a run, at start: when a newer Vidya is out, offers to download,

@@ -10,6 +10,8 @@ import '../db/database.dart';
 import '../domain/capstone.dart' show capstoneType;
 import '../domain/scenario.dart' show scenarioType;
 import '../domain/interview.dart';
+import '../domain/lesson.dart';
+import '../domain/link_check.dart';
 import '../domain/exam.dart';
 import '../domain/next_up.dart';
 import '../domain/quiz.dart';
@@ -55,6 +57,12 @@ typedef TopicView = ({
 
   /// The topic's exam attempts, oldest first (empty for a practice quiz).
   List<Assessment> exams,
+
+  /// Its outcomes, key terms and worked example (format 4), null when none.
+  Lesson? lesson,
+
+  /// This device's link check results, by link.
+  Map<String, LinkState> links,
 });
 
 final topicViewProvider = FutureProvider.family<TopicView?, String>((ref, id) async {
@@ -119,6 +127,8 @@ final topicViewProvider = FutureProvider.family<TopicView?, String>((ref, id) as
     inPortfolio: {for (final p in portfolio) p.id.substring(0, p.id.length - '.portfolio'.length)},
     drills: drills,
     exams: examAttempts(tests, id),
+    lesson: await ref.watch(sessionProvider).book.lesson(id),
+    links: await ref.watch(sessionProvider).book.linkStates(),
   );
 });
 
@@ -228,9 +238,16 @@ class TopicPage extends ConsumerWidget {
                     children: [
                       _Header(v, status),
                       const SizedBox(height: 12),
+                      if (v.lesson case final l? when l.outcomes.isNotEmpty) _Outcomes(l),
                       _WhyItMatters(linked),
+                      // A lesson reads in order: notes, terms and example, then
+                      // what to read and do, then the checks.
+                      if (v.lesson != null) ...[
+                        _MyNotes(v),
+                        if (_TermsAndExample.wanted(v.lesson!)) _TermsAndExample(v.lesson!),
+                      ],
                       SectionCard(
-                        title: 'Items',
+                        title: v.lesson != null ? 'Read and do' : 'Items',
                         trailing: Row(
                           mainAxisSize: MainAxisSize.min,
                           children: [
@@ -259,6 +276,7 @@ class TopicPage extends ConsumerWidget {
                                   first: k == 0,
                                   last: k == study.length - 1,
                                   inPortfolio: v.inPortfolio.contains(i.id),
+                                  links: v.links,
                                 ),
                             Align(
                               alignment: Alignment.centerLeft,
@@ -271,7 +289,7 @@ class TopicPage extends ConsumerWidget {
                           ],
                         ),
                       ),
-                      _MyNotes(v),
+                      if (v.lesson == null) _MyNotes(v),
                       _CheckYourself(
                         t.id,
                         checks,
@@ -427,8 +445,12 @@ class _ItemTile extends ConsumerWidget {
     required this.first,
     required this.last,
     this.inPortfolio = false,
+    this.links = const {},
   });
   final StudyItem i;
+
+  /// This device's link check results, by link.
+  final Map<String, LinkState> links;
   final String today;
   final bool first, last;
 
@@ -443,11 +465,16 @@ class _ItemTile extends ConsumerWidget {
       itemTypes[i.type] ?? i.type,
       if (i.minutes > 0) minutesText(i.minutes),
       if (i.required) 'required',
-      if (accessTypes.contains(i.type) && itemAccess(content) != Access.unknown) itemAccess(content).label,
+      if (accessTypes.contains(i.type) && itemAccess(content) != Access.unknown)
+        content['price'] is String
+            ? '${itemAccess(content).label} ${content['price']}'
+            : itemAccess(content).label,
       if (i.source.isNotEmpty) i.source,
       if (i.licence.isNotEmpty) i.licence,
     ].join(' · ');
     final extra = [
+      if (content['section'] case final String s when s.isNotEmpty) 'Read: $s',
+      if (i.url.isNotEmpty && i.ref.isNotEmpty) referenceLine(i.url, links, content),
       if (content['instructions'] case final String s when task && s.isNotEmpty) s,
       if (content['doneWhen'] case final String s when task && s.isNotEmpty) 'Done when: $s',
       if (i.done != null) 'Done ${relativeDay(i.done!, today)}',
@@ -735,7 +762,7 @@ class _MyNotes extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final n = v.note;
     return SectionCard(
-      title: 'My notes',
+      title: v.lesson != null ? 'Lesson notes' : 'My notes',
       trailing: IconButton(
         tooltip: n == null ? 'Start notes' : 'Edit notes',
         icon: Icon(n == null ? Icons.note_add_outlined : Icons.edit_outlined),
@@ -757,7 +784,13 @@ class _MyNotes extends ConsumerWidget {
                   Padding(
                     padding: const EdgeInsets.only(bottom: 8),
                     child: Text(
-                      'From the plan. Edit it to make it yours.',
+                      v.lesson == null
+                          ? 'From the plan. Edit it to make it yours.'
+                          : [
+                              'From the course.',
+                              if (v.lesson!.ai) aiCheckLine,
+                              'Edit the notes to make them yours.',
+                            ].join(' '),
                       style: Theme.of(context).textTheme.labelMedium,
                     ),
                   ),
@@ -1136,3 +1169,78 @@ class _Retired extends ConsumerWidget {
 String _shortDay(String day) => day.length >= 10
     ? '${int.tryParse(day.substring(8, 10)) ?? 0}/${int.tryParse(day.substring(5, 7)) ?? 0}'
     : day;
+
+/// What the learner can do after the lesson, at the top of its page.
+class _Outcomes extends StatelessWidget {
+  const _Outcomes(this.l);
+  final Lesson l;
+
+  @override
+  Widget build(BuildContext context) => SectionCard(
+    title: 'By the end you can',
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        for (final o in l.outcomes) Padding(padding: const EdgeInsets.only(bottom: 4), child: Text('• $o')),
+      ],
+    ),
+  );
+}
+
+/// The lesson's key terms (opened on demand) and its worked example.
+class _TermsAndExample extends StatelessWidget {
+  const _TermsAndExample(this.l);
+  final Lesson l;
+
+  static bool wanted(Lesson l) => l.keyTerms.isNotEmpty || l.example.isNotEmpty;
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      if (l.keyTerms.isNotEmpty)
+        Card(
+          clipBehavior: Clip.antiAlias,
+          child: ExpansionTile(
+            key: const ValueKey('lesson-terms'),
+            leading: const Icon(Icons.menu_book_outlined),
+            title: Text('Key terms (${l.keyTerms.length})'),
+            childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+            expandedCrossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              for (final k in l.keyTerms)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 8),
+                  child: Text.rich(
+                    TextSpan(
+                      children: [
+                        TextSpan(
+                          text: '${k.term}: ',
+                          style: const TextStyle(fontWeight: FontWeight.w600),
+                        ),
+                        TextSpan(text: k.meaning),
+                      ],
+                    ),
+                  ),
+                ),
+            ],
+          ),
+        ),
+      if (l.example.isNotEmpty)
+        SectionCard(
+          title: 'Worked example',
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              if (l.ai)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 8),
+                  child: Text(aiCheckLine, style: Theme.of(context).textTheme.labelMedium),
+                ),
+              MarkdownText(l.example),
+            ],
+          ),
+        ),
+    ],
+  );
+}

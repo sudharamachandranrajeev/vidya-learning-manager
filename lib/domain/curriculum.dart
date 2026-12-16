@@ -9,6 +9,7 @@ import 'exam.dart';
 import 'framework.dart';
 import 'interview.dart' show drillPersonas;
 import 'journey.dart';
+import 'lesson.dart';
 import 'scenario.dart';
 import 'study_items.dart';
 
@@ -26,6 +27,7 @@ class PlanTopic {
     this.resources = const [],
     this.items = const [],
     this.criteria = const [],
+    this.lesson,
   });
   final String title;
   final int minutes;
@@ -38,6 +40,9 @@ class PlanTopic {
 
   /// Ids of the plan's [CurriculumPlan.criteria] this topic works towards.
   final List<String> criteria;
+
+  /// Its outcomes, key terms and worked example (format 4), null when none.
+  final Lesson? lesson;
 }
 
 /// One study item in a plan (see study_items.dart for the types). [ref] is
@@ -82,8 +87,10 @@ class PlanCourse {
   final List<PlanTopic> topics;
 
   /// Whether the course carries more than its topic titles, worth a note.
+  /// A lesson's notes live in its topic's own note, not in the guide.
   bool get hasGuide =>
-      summary.isNotEmpty || topics.any((t) => t.details.isNotEmpty || t.resources.isNotEmpty);
+      summary.isNotEmpty ||
+      topics.any((t) => t.lesson == null && (t.details.isNotEmpty || t.resources.isNotEmpty));
 }
 
 typedef PlanSkill = ({String name, String category, int target});
@@ -108,8 +115,12 @@ class CurriculumPlan {
     this.journey,
     this.framework,
     this.stories = const [],
+    this.overview,
   });
   final String title, goal, part;
+
+  /// The job the program is for, its schedule and what follows (format 4).
+  final ProgramOverview? overview;
 
   /// The story cards that carry framework `tags` (and `happened`), kept so
   /// a plan imported from a file evidences its framework as Udyoga's do.
@@ -149,10 +160,11 @@ const _maxItems = 50,
     _maxAllItems = 5000;
 
 /// The newest plan format this Vidya reads. Format 1 plans (no items,
-/// quiz, drills or criteria) and format 2 plans (no journey) still import.
+/// quiz, drills or criteria), format 2 plans (no journey) and format 3
+/// plans (no overview, lessons or reference facts) still import.
 /// A `journey` is read whatever the version says: Udyoga adds it to the
 /// plans it sends as version 1, which older Vidyas import without it.
-const curriculumVersion = 3;
+const curriculumVersion = 4;
 
 const _kinds = {'course', 'book', 'certification', 'degree', 'project', 'practice'};
 
@@ -299,7 +311,7 @@ CurriculumPlan parseCurriculum(String text) {
         PlanTopic(
           tt,
           minutes: _int(topic['minutes'], 30, 5, 600),
-          details: _str(topic['details'], _maxText),
+          details: _str(topic['details'], _maxBody),
           resources: [
             for (final r in topic['resources'] is List ? topic['resources'] as List : const [])
               if (_resource(r) case final s when s.isNotEmpty) s,
@@ -309,6 +321,7 @@ CurriculumPlan parseCurriculum(String text) {
             for (final c in _list(topic['criteria'], _maxCriteria, 'criteria in “$tt”'))
               if (_ref(c) case final id when id.isNotEmpty) id,
           ],
+          lesson: Lesson.fromJson(topic),
         ),
       );
     }
@@ -337,6 +350,7 @@ CurriculumPlan parseCurriculum(String text) {
           details: t.details,
           resources: t.resources,
           criteria: t.criteria,
+          lesson: t.lesson,
           items: [
             ...t.items,
             PlanItem(
@@ -434,6 +448,7 @@ CurriculumPlan parseCurriculum(String text) {
     journey: journey,
     framework: framework,
     stories: taggedStoriesInCards(j['cards']),
+    overview: ProgramOverview.fromJson(program['overview'] ?? j['overview']),
   );
 }
 
@@ -465,9 +480,14 @@ List<PlanItem> _items(Map topic, String topicTitle, [Map<String, String> topicNa
     // column or no row is left out.
     final scenario = type == scenarioType ? Scenario.fromJson(x) : null;
     if (type == scenarioType && scenario == null) continue;
+    // A reference (format 4) may say which `section` to read, its `cost`
+    // (free or a price) and the day its link was `checked`.
+    final checked = _str(x['checked'], 10);
     final extra = {
-      for (final k in ['instructions', 'doneWhen'])
+      for (final k in ['instructions', 'doneWhen', 'section'])
         if (_str(x[k], _maxText) case final v when v.isNotEmpty) k: v,
+      ...costExtras(x['cost']),
+      if (isValidIsoDate(checked)) 'checked': checked,
     };
     final id = _str(x['id'], 200);
     add(
@@ -641,6 +661,10 @@ String courseGuideMarkdown(PlanCourse c, {String? due}) {
   if (c.summary.isNotEmpty) out.write('\n${c.summary}\n');
   for (final (i, t) in c.topics.indexed) {
     out.write('\n## ${i + 1}. ${t.title} (${t.minutes} min)\n');
+    if (t.lesson != null) {
+      if (t.details.isNotEmpty) out.write('\nNotes: on the topic page.\n');
+      continue;
+    }
     if (t.details.isNotEmpty) out.write('\n${t.details}\n');
     if (t.resources.isNotEmpty) {
       out.write('\n');
@@ -675,12 +699,21 @@ WHAT TO MAKE:
 FORMAT (follow it exactly; leave out any optional field you have nothing for):
 {
   "format": "vidya-curriculum",
-  "version": 3,
+  "version": 4,
   "part": "1 of 1",
   "program": {
     "title": "Short name of the goal",
     "goal": "One or two sentences: what I will be able to do",
-    "targetDate": "yyyy-mm-dd"
+    "targetDate": "yyyy-mm-dd",
+    "overview": {
+      "job": "The job the plan prepares me for (only when the goal is a job)",
+      "personSpec": ["A person-specification point the plan covers"],
+      "entryLevel": "Where the plan starts and what it assumes",
+      "hours": 80,
+      "schedule": "Markdown: a week-by-week schedule that fits my weekly hours",
+      "afterJob": "Markdown: the training the job expects in its first year, and the next step up",
+      "ai": true
+    }
   },
   "criteria": [{ "id": "c1", "text": "Something the goal or job asks for", "essential": true }],
   "framework": {
@@ -720,10 +753,14 @@ FORMAT (follow it exactly; leave out any optional field you have nothing for):
         {
           "title": "Topic title",
           "minutes": 45,
+          "outcomes": ["By the end I can …"],
           "details": "Key points to learn",
+          "keyTerms": [{ "term": "A word the topic uses", "meaning": "What it means" }],
+          "example": "Markdown: a worked example from the job, step by step",
+          "ai": true,
           "criteria": ["c1"],
           "items": [
-            { "type": "video", "title": "Resource name", "url": "https://…", "source": "Site, channel or publisher", "licence": "Optional, e.g. CC BY", "minutes": 20, "required": true },
+            { "type": "video", "title": "Resource name", "url": "https://…", "source": "Site, channel or publisher", "licence": "Optional, e.g. CC BY", "section": "Optional: the part to read or watch", "cost": "free", "minutes": 20, "required": true },
             { "type": "practice task", "title": "What to do", "instructions": "How to do it", "doneWhen": "What finished looks like", "minutes": 30, "required": true },
             { "type": "scenario", "id": "st1", "title": "Stress test name", "minutes": 20, "brief": "The situation and the task, in Markdown", "columns": ["Item", "Detail", "Waited", "Flags"], "rows": [{ "cells": ["A1", "Made-up detail", "3 weeks", "urgent"], "risk": "high", "expect": "escalate", "why": "Model answer" }], "actions": ["act", "escalate", "leave", "note"], "rubric": "What good work looks like", "criteria": ["c1"], "retakeDays": 7 }
           ],
@@ -755,6 +792,7 @@ RULES:
 - A drill may set "persona": the interview panel that asks it, one of friendly, neutral, probing, quiet or challenging (firm: challenges claims, asks for evidence, interrupts politely, never rude), and "ladder": its difficulty from 1 (rehearsal) to 5 (tough). Use "challenging" for stress tests and cross-examination, and start it at ladder 1 or 2 so the first practice is a safe rehearsal. Leave both out to let me choose.
 - "capstone" is only for a final test of several interview drills taken in one sitting; put it on a topic, or on a course to cover drills from all its topics. "drills" lists the drills' "id"s from the same course (give those drills an "id"); "average" is the lowest average to pass on a 1–5 scale (1.0–5.0), "minimum" the lowest single drill score allowed (1–5), "passesInRow" how many sittings in a row must pass (1–10), "minutes" the time for the whole sitting (5–300). Leave it out otherwise.
 - "framework" is only for a goal judged against a published framework of standards (a leadership or competency framework); leave it out otherwise. At most 6 "stages" and 40 "standards"; each descriptor up to 1000 characters, written in your own words (never copy the framework's text). "status" is "final" only when you know the published final wording, else "draft". "targetStage" is the stage I am aiming for. A standard's "criteria" names criterion ids it supports and "topics" names topics (titles) that teach it. Use these ids so my tagged interview stories match: NHS Leadership and Management Framework "nhs_lmf" (standards self_safety, self_communicating, self_accountability, people_environment, people_performance, people_resources, care_outcomes, care_improvement, care_collaboration); Healthcare Leadership Model "nhs_hlm" (shared_purpose, leading_with_care, evaluating_information, connecting_service, sharing_vision, engaging_team, holding_to_account, developing_capability, influencing_results); NHS Constitution values "nhs_values" (working_together, respect_dignity, quality_of_care, compassion, improving_lives, everyone_counts). I rate myself; nothing is shared.
+- "overview" (on the program), and a topic's "outcomes" (3–5 lines), "keyTerms" and "example", are optional. When you give them, "details" holds full lesson notes in Markdown (it may be long), and every fact in it links its source inline. Set "ai": true on anything you wrote. An item's "cost" is "free" or a price in pounds such as "£150"; paid items are never "required". Never set "checked": Vidya checks links itself.
 - "criteria" lists what the goal asks for (for a job: the essential and desirable criteria); each topic's "criteria" names the ids it works towards. Leave both out if there are none.
 - "journey" is only for a goal that is one job; leave it out otherwise. "sector" is one of: nhs, university, private, civil-service, other. A stage "id" is one of: decide, research, contact, apply, follow-up, prepare, interview-day, after, offer, checks, joining, first-90-days, grow. Vidya fills in every stage you leave out from its own dated guides, so add only what is special to this job. A line with no "source" is shown as general advice; never invent a source or a date.
 - Plain JSON: double quotes, no comments, no trailing commas, \\n for line breaks inside text.

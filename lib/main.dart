@@ -9,6 +9,7 @@ import 'package:path_provider/path_provider.dart';
 import 'app/app.dart';
 import 'app/providers.dart';
 import 'app/session.dart';
+import 'domain/resources.dart' show readLinkInfo;
 import 'ui/zen.dart';
 
 Future<void> main() async {
@@ -21,7 +22,7 @@ Future<void> _start() async {
     final session = await AppSession.open(KeyVault(const DeviceSecretStore(), vidyaIdentity));
     runApp(
       ProviderScope(
-        overrides: vidyaOverrides(session, updater: await _updater()),
+        overrides: vidyaOverrides(session, updater: await _updater(), linkReader: _readTitle),
         // Failures are shown with a retry button; silent retries would hide them.
         retry: (_, _) => null,
         child: const VidyaApp(),
@@ -50,3 +51,8 @@ Future<AppUpdater?> _updater() async {
     dir: Directory('${(await getApplicationSupportDirectory()).path}${Platform.pathSeparator}updates'),
   );
 }
+
+final _web = http.Client();
+
+/// A page's title, for the monthly course link check.
+Future<String> _readTitle(String url) async => (await readLinkInfo(_web, url)).title;
