@@ -1,0 +1,1122 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS administrator (Band 2 to 4)",
+  "goal": "Be ready to apply for, and start, an admin job in the NHS in England: receptionist, ward clerk, booking clerk or medical secretary.",
+  "overview": {
+   "job": "NHS administrator, Agenda for Change Band 2 to 4",
+   "personSpec": [
+    "Knows how the NHS in England is organised and who does what",
+    "Understands the NHS Constitution and shows the NHS values at work",
+    "Handles personal information safely and keeps it confidential",
+    "Knows what to do about a data breach or a suspicious request"
+   ],
+   "entryLevel": "No NHS experience needed. Plain English throughout.",
+   "hours": 18,
+   "schedule": "At 8 to 10 hours a week:\n\n- **Week 1:** Module 1, How the NHS is organised (about 6 hours), then start Module 2.\n- **Week 2:** finish Module 2, NHS values (about 5 hours), then Module 3, Information governance (about 7 hours).\n- Take each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Every NHS employer runs its own induction and mandatory training in your first weeks, including data security. Ask your line manager which courses you must finish and by when.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Confidentiality and information governance",
+   "kind": "course",
+   "hours": 7,
+   "summary": "This module covers **confidentiality and information governance** for NHS admin staff.\n\nYou will learn:\n\n- the basics of **UK GDPR and the Data Protection Act 2018**: personal data, the seven principles, the seven lawful bases, and special category (health) data;\n- the **common law duty of confidentiality** and when information can be shared;\n- the **eight Caldicott principles** and the role of the **Caldicott Guardian**;\n- **smartcards and role-based access**, the **Data Security and Protection Toolkit**, and the mandatory **Data Security Awareness** e-learning;\n- what to do about a **breach**, a **suspicious call**, or a **request for records**.\n\n**Why it matters for the job:** admin staff handle health data every day. One wrong envelope or one tricked phone call can harm a patient and break the law. This module gives you safe, simple habits, and it prepares you for the mandatory training every NHS employer asks for.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "Data protection law: UK GDPR and the Data Protection Act 2018",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can explain how the UK GDPR and the DPA 2018 relate.",
+      "By the end you can define personal data and special category data.",
+      "By the end you can list the seven data protection principles and the seven lawful bases.",
+      "By the end you can explain why health data needs both a lawful basis and an additional condition.",
+      "By the end you can describe the section 170 offence in plain words."
+     ],
+     "details": "## Two laws that work together\n\nIn the UK, data protection law has two main parts:\n\n- the **UK GDPR**, and\n- the **Data Protection Act 2018 (DPA 2018)**.\n\nThe Information Commissioner's Office (ICO) explains that \"a UK version of the EU GDPR has been written into UK law as the UK GDPR to sit alongside the DPA 2018\" ([ICO: About this code](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/data-sharing-a-code-of-practice/about-this-code/)). You do not need to know the articles by number. You do need to know the main ideas, because admin staff handle personal data all day.\n\n## What counts as personal data?\n\nThe UK GDPR defines personal data as \"any information relating to an identified or identifiable natural person\" ([ICO: What is personal data?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/personal-information-what-is-it/what-is-personal-data/what-is-personal-data/)). Examples of identifiers include \"a name, an identification number, location data, an online identifier\" ([ICO: What is personal data?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/personal-information-what-is-it/what-is-personal-data/what-is-personal-data/)). The ICO adds that the UK GDPR only applies to information which relates to an identifiable **living** individual ([ICO: What is personal data?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/personal-information-what-is-it/what-is-personal-data/what-is-personal-data/)).\n\nIn admin work, this includes names, addresses, dates of birth, phone numbers, NHS numbers, appointment details and the content of letters.\n\n## The seven data protection principles\n\nThe ICO lists seven principles ([ICO: A guide to the data protection principles](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/)):\n\n1. Lawfulness, fairness and transparency\n2. Purpose limitation\n3. Data minimisation\n4. Accuracy\n5. Storage limitation\n6. Integrity and confidentiality (security)\n7. Accountability\n\n**Accountability** means the organisation must be responsible for, and able to show, that it complies ([ICO: A guide to the data protection principles](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/)).\n\n**What this means at your desk:** use data only for the job it was collected for; take only what you need; keep it accurate; do not keep it longer than your organisation's rules say; keep it secure.\n\n## Lawful basis\n\n\"You must have a valid lawful basis to handle personal information.\" ([ICO: A guide to lawful basis](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/a-guide-to-lawful-basis/)). As of 16 December 2026, the ICO says there are **seven** lawful bases ([ICO: A guide to lawful basis](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/a-guide-to-lawful-basis/)):\n\n1. Consent\n2. Contract\n3. Legal obligation\n4. Vital interests\n5. Public task\n6. Recognised legitimate interest\n7. Legitimate interests\n\nOlder training materials may say there are six. The ICO page now lists seven, so check the current page.\n\nChoosing the lawful basis is the organisation's job, not yours. But it helps to know that **consent is only one of the bases**. NHS England explains that for individual care, \"you do not need to seek consent to meet data protection laws\" ([NHS England: Consent to using and sharing patient information](https://www.england.nhs.uk/long-read/consent-to-using-and-sharing-patient-information/)). Consent still matters for the separate duty of confidentiality (Lesson 2).\n\n## Special category data, including health\n\nSome data needs extra care. The ICO lists **special category data** as data revealing racial or ethnic origin, political opinions, religious or philosophical beliefs, or trade union membership; genetic data; biometric data (where used for identification); **data concerning health**; and data concerning a person's sex life or sexual orientation ([ICO: What is special category data?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/special-category-data/what-is-special-category-data/)).\n\nThe ICO says these types of data merit special protection because their use can create significant risks to people's fundamental rights and freedoms ([ICO: What is special category data?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/special-category-data/what-is-special-category-data/)).\n\nTo use special category data, an organisation \"must identify both a lawful basis and an additional condition\" ([ICO: A guide to lawful basis](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/a-guide-to-lawful-basis/)). One of the conditions is **health or social care**. It covers, for example, medical diagnosis and the provision of health or social care or treatment ([ICO: What are the conditions for processing?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/special-category-data/what-are-the-conditions-for-processing/)).\n\nAlmost everything you handle in an NHS admin job is health data. Treat it as special category data.\n\n## A criminal offence\n\nThe DPA 2018 makes it an offence for a person knowingly or recklessly to obtain or disclose personal data without the consent of the controller ([legislation.gov.uk: Data Protection Act 2018, section 170](https://www.legislation.gov.uk/ukpga/2018/12/section/170)). The \"controller\" is the organisation responsible for the data, such as your trust or practice. So looking up a neighbour's record out of curiosity, or passing details to someone who tricks you, can break the law.\n\n## Quick recap\n\n- UK GDPR and DPA 2018 work together.\n- Personal data is information about an identified or identifiable living person.\n- Seven principles; seven lawful bases (as of the ICO page checked 16 December 2026).\n- Health data is special category data: it needs a lawful basis **and** an extra condition.\n- Obtaining or disclosing personal data without the controller's consent, knowingly or recklessly, is an offence.\n",
+     "keyTerms": [
+      {
+       "term": "UK GDPR",
+       "meaning": "The UK version of the EU GDPR, written into UK law to sit alongside the Data Protection Act 2018."
+      },
+      {
+       "term": "DPA 2018",
+       "meaning": "The Data Protection Act 2018, which works alongside the UK GDPR."
+      },
+      {
+       "term": "Personal data",
+       "meaning": "Any information relating to an identified or identifiable living person, such as a name or identification number."
+      },
+      {
+       "term": "Special category data",
+       "meaning": "Types of personal data that merit special protection, including data concerning health."
+      },
+      {
+       "term": "Lawful basis",
+       "meaning": "One of seven legal reasons (as of December 2026) that an organisation must have to handle personal information."
+      },
+      {
+       "term": "Additional condition",
+       "meaning": "A further legal condition needed, on top of a lawful basis, to use special category data. One covers health or social care."
+      },
+      {
+       "term": "Controller",
+       "meaning": "The organisation responsible for personal data, such as an NHS trust or GP practice."
+      },
+      {
+       "term": "Data minimisation",
+       "meaning": "A data protection principle: use only the personal data you need."
+      }
+     ],
+     "example": "**Situation (made up):** Tom is a booking coordinator at the fictional Riverside Trust. While booking a clinic, he notices his neighbour's name on the list.\n\n**What Tom does, step by step:**\n\n1. **Does not open the record.** He has no work reason to look at it. Looking would use the data for a purpose it was not collected for (purpose limitation).\n2. **Books only what the task needs** and does not mention it to anyone (integrity and confidentiality).\n3. **Tells his supervisor** that he knows this patient personally, in case the team wants someone else to handle the booking. He follows local guidance.\n4. **Remembers the law.** Knowingly or recklessly obtaining or disclosing personal data without the controller's consent is an offence under section 170 of the DPA 2018.\n\n**Why this is right:** Being able to see a record does not mean you may look at it. You use health data only for the task in hand.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "A guide to lawful basis",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/a-guide-to-lawful-basis/",
+       "source": "Information Commissioner's Office (ICO)",
+       "section": "The list of lawful bases and the note on special category data",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What is special category data?",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/special-category-data/what-is-special-category-data/",
+       "source": "Information Commissioner's Office (ICO)",
+       "section": "The list of special category data",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "A guide to the data protection principles",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/",
+       "source": "Information Commissioner's Office (ICO)",
+       "section": "The list of seven principles",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What is personal data?",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/personal-information-what-is-it/what-is-personal-data/what-is-personal-data/",
+       "source": "Information Commissioner's Office (ICO)",
+       "section": "The definition and identifiers",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Spot the personal data",
+       "instructions": "1. Write a short made-up clinic letter to a fictional patient (use invented details only).\n2. Highlight every piece of personal data in one colour.\n3. Highlight every piece of special category (health) data in another colour.\n4. Cross out anything that is not needed for the purpose of the letter (data minimisation).",
+       "doneWhen": "You have a marked-up made-up letter with personal and health data highlighted and unnecessary data removed.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the ICO describe the relationship between the UK GDPR and the DPA 2018?",
+       "kind": "choice",
+       "options": [
+        "The UK GDPR sits alongside the DPA 2018",
+        "The DPA 2018 replaced the UK GDPR completely",
+        "They apply only in Scotland",
+        "They are NHS policies, not laws"
+       ],
+       "answer": "The UK GDPR sits alongside the DPA 2018",
+       "explain": "ICO: \"a UK version of the EU GDPR has been written into UK law as the UK GDPR to sit alongside the DPA 2018.\""
+      },
+      {
+       "question": "As of the ICO page checked on 16 December 2026, how many lawful bases are there?",
+       "kind": "choice",
+       "options": [
+        "Seven",
+        "Six",
+        "Three",
+        "Ten"
+       ],
+       "answer": "Seven",
+       "explain": "ICO: \"There are seven lawful bases available for you to use.\""
+      },
+      {
+       "question": "Which of these is special category data?",
+       "kind": "choice",
+       "options": [
+        "Data concerning health",
+        "A hospital's opening hours",
+        "A car park map",
+        "The name of a ward"
+       ],
+       "answer": "Data concerning health",
+       "explain": "The ICO lists data concerning health as special category data."
+      },
+      {
+       "question": "What does an organisation need to use special category data?",
+       "kind": "choice",
+       "options": [
+        "Both a lawful basis and an additional condition",
+        "Only a lawful basis",
+        "Nothing extra",
+        "Permission from the CQC"
+       ],
+       "answer": "Both a lawful basis and an additional condition",
+       "explain": "ICO: you \"must identify both a lawful basis and an additional condition\"."
+      },
+      {
+       "question": "Which is one of the seven data protection principles?",
+       "kind": "choice",
+       "options": [
+        "Data minimisation",
+        "Data maximisation",
+        "Keep everything forever",
+        "Share by default"
+       ],
+       "answer": "Data minimisation",
+       "explain": "The ICO lists data minimisation as a principle."
+      },
+      {
+       "question": "Under section 170 of the DPA 2018, what is an offence?",
+       "kind": "choice",
+       "options": [
+        "Knowingly or recklessly obtaining or disclosing personal data without the consent of the controller",
+        "Asking a patient for their date of birth",
+        "Filing a letter in the right record",
+        "Reporting a breach"
+       ],
+       "answer": "Knowingly or recklessly obtaining or disclosing personal data without the consent of the controller",
+       "explain": "DPA 2018 s170(1)(a)."
+      },
+      {
+       "question": "For individual care, does an organisation need to seek consent to meet data protection laws?",
+       "kind": "choice",
+       "options": [
+        "No, according to NHS England",
+        "Yes, always written consent",
+        "Only from the CQC",
+        "Only on weekends"
+       ],
+       "answer": "No, according to NHS England",
+       "explain": "NHS England: for individual care, \"you do not need to seek consent to meet data protection laws\"."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "What do you understand by data protection, and how would it affect your day-to-day work here?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "The duty of confidentiality and the Caldicott principles",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can explain what the common law duty of confidentiality is.",
+      "By the end you can explain implied consent for individual care and when explicit consent is needed.",
+      "By the end you can name the three situations where information may be disclosed without consent.",
+      "By the end you can list the eight Caldicott principles.",
+      "By the end you can explain what a Caldicott Guardian does and when to involve one."
+     ],
+     "details": "## Two sets of rules, not one\n\nData protection law (Lesson 1) is not the only rule. NHS staff must also respect the **common law duty of confidentiality**. Both apply.\n\n## The common law duty of confidentiality\n\nNHS England explains: \"'Common law' is a form of law based on previous court cases decided by judges.\" It is also called \"judge-made\" or case law ([NHS England: Consent to using and sharing patient information](https://www.england.nhs.uk/long-read/consent-to-using-and-sharing-patient-information/)).\n\nFor patients, it means confidential patient information cannot be disclosed without their consent ([NHS England: Consent to using and sharing patient information](https://www.england.nhs.uk/long-read/consent-to-using-and-sharing-patient-information/)).\n\n**Consent and individual care.** \"Consent can be implied when sharing relevant information with those who are directly involved in providing care\", unless the patient has objected ([NHS England: Consent to using and sharing patient information](https://www.england.nhs.uk/long-read/consent-to-using-and-sharing-patient-information/)). For purposes beyond individual care, you generally need explicit consent: \"a very clear and specific statement of consent\" ([NHS England: Consent to using and sharing patient information](https://www.england.nhs.uk/long-read/consent-to-using-and-sharing-patient-information/)).\n\n**When information can be disclosed without consent.** NHS England lists these situations ([NHS England: Consent to using and sharing patient information](https://www.england.nhs.uk/long-read/consent-to-using-and-sharing-patient-information/)):\n\n- there is a legal requirement (for example, a court order);\n- there is an overriding public interest (judged case by case);\n- there is support under section 251 of the NHS Act 2006 from the Confidentiality Advisory Group (CAG), which enables the duty to be lifted for a period, subject to review.\n\nThese decisions are made by senior or specialist staff, not by admin staff on their own. Your job is to recognise the request and pass it to the right person.\n\nThe NHS Constitution puts this into staff duties: \"You have a duty to protect the confidentiality of personal information that you hold.\" ([NHS Constitution for England](https://www.gov.uk/government/publications/the-nhs-constitution-for-england/the-nhs-constitution-for-england)). Patients also have \"the right to privacy and confidentiality\" ([NHS Constitution for England](https://www.gov.uk/government/publications/the-nhs-constitution-for-england/the-nhs-constitution-for-england)).\n\n## The eight Caldicott principles\n\nThe Caldicott principles guide how confidential information is used in health and care. The current eight were published on GOV.UK on 8 December 2020 ([GOV.UK: The Caldicott Principles](https://www.gov.uk/government/publications/the-caldicott-principles)):\n\n1. **Justify the purpose(s) for using confidential information.**\n2. **Use confidential information only when it is necessary.**\n3. **Use the minimum necessary confidential information.**\n4. **Access to confidential information should be on a strict need-to-know basis.**\n5. **Everyone with access to confidential information should be aware of their responsibilities.**\n6. **Comply with the law.** \"Every use of confidential information must be lawful.\"\n7. **The duty to share information for individual care is as important as the duty to protect patient confidentiality.**\n8. **Inform patients and service users about how their confidential information is used.** Steps should be taken to ensure \"no surprises\" for patients and service users.\n\n**At your desk:**\n\n- Principles 3 and 4: send only what the recipient needs, and only to people who need it.\n- Principle 5: you are responsible, even as a new starter.\n- Principle 7: do not refuse to pass information to the care team just because it is confidential. Sharing for individual care matters too.\n\n## Caldicott Guardians\n\n\"A Caldicott Guardian is a senior person responsible for protecting the confidentiality of people's health\" and care information \"and making sure it is used properly\" ([GOV.UK: UK Caldicott Guardian Council](https://www.gov.uk/government/groups/uk-caldicott-guardian-council)).\n\n\"All NHS organisations and local authorities which provide social services must have a Caldicott Guardian.\" ([GOV.UK: UK Caldicott Guardian Council](https://www.gov.uk/government/groups/uk-caldicott-guardian-council)).\n\nThe Caldicott Principles page advises: \"Where a novel and/or difficult judgment or decision is required, it is advisable to involve a Caldicott Guardian.\" ([GOV.UK: The Caldicott Principles](https://www.gov.uk/government/publications/the-caldicott-principles)).\n\n**Know who yours is.** In your first week, find out the name of your organisation's Caldicott Guardian and how to contact the information governance team.\n\n## Quick recap\n\n- Common law duty of confidentiality: judge-made law; confidential patient information is not disclosed without consent, except in limited cases.\n- Implied consent can cover sharing with people directly involved in a patient's care, unless the patient objected.\n- Eight Caldicott principles: justify, necessary, minimum, need-to-know, responsibilities, law, duty to share, inform.\n- Every NHS organisation must have a Caldicott Guardian.\n",
+     "keyTerms": [
+      {
+       "term": "Common law duty of confidentiality",
+       "meaning": "A duty from judge-made (case) law: confidential patient information cannot be disclosed without consent, except in limited cases."
+      },
+      {
+       "term": "Implied consent",
+       "meaning": "Consent that can be assumed when sharing relevant information with people directly involved in a patient's care, unless the patient has objected."
+      },
+      {
+       "term": "Explicit consent",
+       "meaning": "A very clear and specific statement of consent; generally needed for purposes beyond individual care."
+      },
+      {
+       "term": "Section 251 / CAG",
+       "meaning": "Support from the Confidentiality Advisory Group under section 251 of the NHS Act 2006 that lets the duty of confidentiality be lifted for a period, subject to review."
+      },
+      {
+       "term": "Caldicott principles",
+       "meaning": "Eight principles (published 8 December 2020) for using confidential information in health and care."
+      },
+      {
+       "term": "Caldicott Guardian",
+       "meaning": "A senior person responsible for protecting the confidentiality of people's health and care information and making sure it is used properly."
+      },
+      {
+       "term": "Need-to-know",
+       "meaning": "Caldicott principle 4: only those who need access to confidential information should have it."
+      }
+     ],
+     "example": "**Situation (made up):** Grace is a medical secretary at the fictional Hillcrest Trust. A consultant asks her to send a clinic letter about a patient to (a) the patient's GP and (b) the patient's employer, \"because they asked how he is\".\n\n**What Grace does, step by step:**\n\n1. **GP copy: sends it.** The GP is directly involved in the patient's care. Implied consent can cover this, unless the patient has objected. Caldicott principle 7: the duty to share for individual care matters.\n2. **Employer copy: does not send it.** An employer is not providing care. This is a purpose beyond individual care, which generally needs explicit consent.\n3. **Raises it politely with the consultant:** \"I can't see the patient's consent for the employer copy on the record. Shall I hold it until we've checked?\"\n4. **Asks for advice if unsure.** If it is a difficult case, Grace asks the information governance team, who may involve the Caldicott Guardian.\n\n**Why this is right:** Grace shared for care, protected confidentiality for a non-care purpose, and did not make a legal judgement alone.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "The Caldicott Principles",
+       "url": "https://www.gov.uk/government/publications/the-caldicott-principles",
+       "source": "GOV.UK",
+       "section": "The eight principles",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Consent to using and sharing patient information",
+       "url": "https://www.england.nhs.uk/long-read/consent-to-using-and-sharing-patient-information/",
+       "source": "NHS England",
+       "section": "The common law duty of confidentiality, implied and explicit consent, and disclosure without consent",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "UK Caldicott Guardian Council",
+       "url": "https://www.gov.uk/government/groups/uk-caldicott-guardian-council",
+       "source": "GOV.UK",
+       "section": "What a Caldicott Guardian is",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Caldicott flashcards",
+       "instructions": "1. Make eight cards, one per Caldicott principle.\n2. On the front, write the principle number. On the back, write the principle in your own words and one admin example.\n3. Shuffle and test yourself until you get all eight right twice in a row.",
+       "doneWhen": "You can name all eight principles from the number alone, with an admin example for each.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What kind of law is the common law duty of confidentiality?",
+       "kind": "choice",
+       "options": [
+        "Law based on previous court cases decided by judges",
+        "A rule made by the CQC",
+        "A local hospital policy only",
+        "Part of the NHS pay system"
+       ],
+       "answer": "Law based on previous court cases decided by judges",
+       "explain": "NHS England: \"'Common law' is a form of law based on previous court cases decided by judges.\""
+      },
+      {
+       "question": "When can consent be implied?",
+       "kind": "choice",
+       "options": [
+        "When sharing relevant information with those directly involved in providing care, unless the patient has objected",
+        "Whenever anyone asks",
+        "When sharing with an employer",
+        "Never"
+       ],
+       "answer": "When sharing relevant information with those directly involved in providing care, unless the patient has objected",
+       "explain": "NHS England: consent can be implied when sharing relevant information with those directly involved in providing care."
+      },
+      {
+       "question": "How many Caldicott principles are there?",
+       "kind": "choice",
+       "options": [
+        "Eight",
+        "Seven",
+        "Six",
+        "Ten"
+       ],
+       "answer": "Eight",
+       "explain": "GOV.UK lists eight Caldicott principles."
+      },
+      {
+       "question": "Which Caldicott principle says sharing for individual care is as important as protecting confidentiality?",
+       "kind": "choice",
+       "options": [
+        "Principle 7",
+        "Principle 1",
+        "Principle 3",
+        "Principle 8"
+       ],
+       "answer": "Principle 7",
+       "explain": "Principle 7: the duty to share information for individual care is as important as the duty to protect patient confidentiality."
+      },
+      {
+       "question": "Who must have a Caldicott Guardian?",
+       "kind": "choice",
+       "options": [
+        "All NHS organisations and local authorities which provide social services",
+        "Only GP practices",
+        "Only private companies",
+        "Only the CQC"
+       ],
+       "answer": "All NHS organisations and local authorities which provide social services",
+       "explain": "GOV.UK UK Caldicott Guardian Council page."
+      },
+      {
+       "question": "Which of these allows information to be disclosed without consent, according to NHS England?",
+       "kind": "choice",
+       "options": [
+        "A legal requirement, such as a court order",
+        "A caller who says they are a relative",
+        "A request from a newspaper",
+        "Curiosity from a colleague"
+       ],
+       "answer": "A legal requirement, such as a court order",
+       "explain": "NHS England lists a legal requirement, an overriding public interest, and section 251 support."
+      },
+      {
+       "question": "What does Caldicott principle 3 say?",
+       "kind": "choice",
+       "options": [
+        "Use the minimum necessary confidential information",
+        "Share everything by default",
+        "Never use confidential information",
+        "Use as much information as possible"
+       ],
+       "answer": "Use the minimum necessary confidential information",
+       "explain": "Principle 3: use the minimum necessary confidential information."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "What does patient confidentiality mean to you? Give an example of how you would protect it at the front desk.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Smartcards, access control and data security training",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain what an NHS smartcard is and the main rules for using it.",
+      "By the end you can explain role-based access control and why seeing a record is not permission to look.",
+      "By the end you can describe the Registration Authority's role.",
+      "By the end you can explain what the DSPT is and how your training feeds into it.",
+      "By the end you can describe the mandatory Data Security Awareness training (modules, pass mark, frequency)."
+     ],
+     "details": "## Getting into NHS systems safely\n\nMany NHS clinical systems need more than a username and password. Staff use an **NHS smartcard** or another approved authenticator.\n\n## Smartcards\n\nNHS England Digital says: \"An NHS smartcard is an authenticator token containing a chip with electronic certificates issued to it alongside a passcode.\" You use it to access clinical and personal data ([NHS England Digital: Smartcards and authenticators](https://digital.nhs.uk/services/care-identity-service/smartcard-and-authentication-users)). Other authenticators, such as Microsoft Authenticator, passkeys and security keys, can also be registered ([NHS England Digital: Smartcards and authenticators](https://digital.nhs.uk/services/care-identity-service/smartcard-and-authentication-users)).\n\nNHS England's good practice guidance for GP records says smartcards \"are like chip and pin bank cards and are used in conjunction with a passcode known only to the smartcard holder\". They provide secure and auditable access to NHS Spine-enabled health record systems ([NHS England: Smartcards and access controls](https://www.england.nhs.uk/long-read/smartcards-and-access-controls/)).\n\n**Auditable** means a record is kept of who accessed what. Your smartcard links every action to you.\n\n## The smartcard rules\n\nFrom NHS England and NHS England Digital:\n\n- \"Never allow anyone else to use your smartcard.\" ([NHS England: Smartcards and access controls](https://www.england.nhs.uk/long-read/smartcards-and-access-controls/))\n- \"Passcodes should never be shared and should be kept safe and secure.\" ([NHS England: Smartcards and access controls](https://www.england.nhs.uk/long-read/smartcards-and-access-controls/))\n- \"Never leave your smartcard in a smartcard reader when you are not using it.\" ([NHS England: Smartcards and access controls](https://www.england.nhs.uk/long-read/smartcards-and-access-controls/))\n- \"Any lost, stolen or damaged smartcards must be reported immediately to the local RA team or local smartcard administrator.\" ([NHS England: Smartcards and access controls](https://www.england.nhs.uk/long-read/smartcards-and-access-controls/))\n- Smartcards usually become locked after a number of failed attempts to log in with a personal passcode ([NHS England: Smartcards and access controls](https://www.england.nhs.uk/long-read/smartcards-and-access-controls/)).\n- Breaches of the smartcard terms and conditions should be linked to an organisation's disciplinary measures ([NHS England: Smartcards and access controls](https://www.england.nhs.uk/long-read/smartcards-and-access-controls/)).\n\n## Role-based access control (RBAC)\n\n\"Each NHS smartcard will have role-based access codes (RBAC) assigned\". \"This role will determine what each user can see and what they can do in a patient record.\" ([NHS England: Smartcards and access controls](https://www.england.nhs.uk/long-read/smartcards-and-access-controls/)).\n\nSo a receptionist and a doctor see different things. If your access lets you see something, that does not mean you should look. Use access only for your current task (Caldicott principle 4: need-to-know).\n\n## The Registration Authority (RA)\n\nThe **Registration Authority** sets up and controls access. NHS England Digital says it \"consists of trained personnel and processes responsible for governing authorised access to health and care systems\", by managing digital identities, access permissions, authenticators, monitoring and auditing ([NHS England Digital: What is a Registration Authority (RA)?](https://digital.nhs.uk/services/care-identity-service/registration-authority-users/registration-authority-help/what-is-a-registration-authority-ra)). RA Agents are authorised to verify and create identities and assign access permissions to a user ([NHS England Digital: What is a Registration Authority (RA)?](https://digital.nhs.uk/services/care-identity-service/registration-authority-users/registration-authority-help/what-is-a-registration-authority-ra)).\n\nIn practice: when you start, the RA team checks your identity and gives your card the right role. If your role changes, ask your manager to contact the RA.\n\n## The Data Security and Protection Toolkit (DSPT)\n\nThe DSPT is \"an online self-assessment tool\" that lets organisations \"measure their performance in relation to cyber security, data protection and information governance\". \"All organisations that have access to NHS patient data and systems must use the toolkit.\" ([Data Security and Protection Toolkit](https://www.dsptoolkit.nhs.uk/)).\n\nYour training record feeds into it. The DSPT help page explains that, to meet evidence item 3.2.1, 95% of all staff, including new starters, locums, temporary staff and students, must have completed their annual Data Security Awareness training, including passing a mandatory test ([DSPT: 8.1 e-Learning – data security awareness – FAQ](https://dsptoolkit.nhs.uk/Help/30)). The same FAQ says organisations completing the CAF-aligned version of the DSPT should follow the guidance for outcome B6.b instead ([DSPT FAQ](https://dsptoolkit.nhs.uk/Help/30)).\n\n## Mandatory Data Security Awareness training\n\nOrganisations using the NDG-aligned DSPT \"are expected to train all their staff annually\", including non-permanent staff with access to personal confidential information ([DSPT FAQ](https://dsptoolkit.nhs.uk/Help/30)).\n\nWhat the DSPT help page says about the national e-learning, as checked on 16 December 2026 ([DSPT FAQ](https://dsptoolkit.nhs.uk/Help/30)):\n\n- **Four modules:** Introduction to data security awareness; Introduction to the law; Data security – protecting information; Breaches and incidents.\n- **Time:** each module takes around 20 minutes.\n- **Pass mark:** 80% for each of the four modules.\n- **Assessment only:** a separate assessment module lets a learner take only the assessment, but a certificate needs all five modules.\n- **Cost:** asked \"Is there a cost to access the learning?\", the answer is \"No.\"\n\nThe e-Learning for Healthcare session \"Data Security Awareness - Level 1\" says it and its eAssessment meet the statutory and mandatory training requirements for Information Governance in the UK Core Skills Training Framework, and are aligned to the data security standards from the National Data Guardian's 2016 review ([e-LfH: Data Security Awareness - Level 1](https://portal.e-lfh.org.uk/Component/Details/508599)).\n\nYour employer may use its own version. The FAQ says local training can count if it covers the same learning objectives ([DSPT FAQ](https://dsptoolkit.nhs.uk/Help/30)).\n",
+     "keyTerms": [
+      {
+       "term": "NHS smartcard",
+       "meaning": "An authenticator token with a chip holding electronic certificates, used with a passcode to access clinical and personal data."
+      },
+      {
+       "term": "RBAC",
+       "meaning": "Role-based access control: codes on your smartcard that decide what you can see and do in a patient record."
+      },
+      {
+       "term": "Registration Authority (RA)",
+       "meaning": "Trained people and processes that govern authorised access to health and care systems: identities, access permissions, authenticators, monitoring and auditing."
+      },
+      {
+       "term": "Auditable",
+       "meaning": "A record is kept of who did what, so access can be checked later."
+      },
+      {
+       "term": "DSPT",
+       "meaning": "Data Security and Protection Toolkit: an online self-assessment tool that all organisations with access to NHS patient data and systems must use."
+      },
+      {
+       "term": "Data Security Awareness training",
+       "meaning": "Annual mandatory training with a test. The national e-learning has four modules, each with an 80% pass mark."
+      },
+      {
+       "term": "UK Core Skills Training Framework",
+       "meaning": "The framework whose Information Governance learning outcomes the e-LfH Data Security Awareness Level 1 session meets."
+      }
+     ],
+     "example": "**Situation (made up):** Ravi is a ward clerk at the fictional Greenfield Hospital. At the end of a busy shift, a bank (temporary) colleague says: \"My card's at home. Can I just use yours for ten minutes? You're logged in anyway.\"\n\n**What Ravi does, step by step:**\n\n1. **Says no, politely.** \"Sorry, I can't. Smartcards must never be shared.\"\n2. **Removes his card** from the reader before he steps away, because a card must never be left in a reader when not in use.\n3. **Helps the colleague find the right route:** speak to the nurse in charge, and contact the local RA team or smartcard administrator for help with access.\n4. **Thinks about the audit trail.** Every action on his card is recorded against his name. If the colleague made a mistake, it would look like Ravi's.\n\n**Why this is right:** Ravi followed the smartcard rules, protected patients and himself, and pointed his colleague to the right help.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Smartcards and access controls",
+       "url": "https://www.england.nhs.uk/long-read/smartcards-and-access-controls/",
+       "source": "NHS England",
+       "section": "The smartcard rules and role-based access",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "8.1 e-Learning – data security awareness – frequently asked questions",
+       "url": "https://dsptoolkit.nhs.uk/Help/30",
+       "source": "Data Security and Protection Toolkit (NHS England)",
+       "section": "All questions",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Data Security Awareness - Level 1",
+       "url": "https://portal.e-lfh.org.uk/Component/Details/508599",
+       "source": "e-Learning for Healthcare",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 90,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Complete the Data Security Awareness e-learning",
+       "instructions": "1. Register free with e-Learning for Healthcare (e-LfH), or use your employer's learning system if you already have a job.\n2. Search for \"Data Security Awareness\" and start Level 1.\n3. Work through the four modules. Take notes on anything new.\n4. Take the assessment. The pass mark is 80% per module.\n5. Save or print your certificate. Employers may ask for it.",
+       "doneWhen": "You have passed the assessment and saved your certificate (or a screenshot of your completion record).",
+       "minutes": 90,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does NHS England say you must never do with your smartcard?",
+       "kind": "choice",
+       "options": [
+        "Allow anyone else to use it",
+        "Use it to log in",
+        "Report it if lost",
+        "Keep it with you"
+       ],
+       "answer": "Allow anyone else to use it",
+       "explain": "NHS England: \"Never allow anyone else to use your smartcard.\""
+      },
+      {
+       "question": "What decides what you can see and do in a patient record?",
+       "kind": "choice",
+       "options": [
+        "The role-based access (RBAC) codes on your smartcard",
+        "Your personal preference",
+        "The patient's postcode",
+        "The time of day"
+       ],
+       "answer": "The role-based access (RBAC) codes on your smartcard",
+       "explain": "NHS England: \"This role will determine what each user can see and what they can do in a patient record.\""
+      },
+      {
+       "question": "Who should a lost or stolen smartcard be reported to?",
+       "kind": "choice",
+       "options": [
+        "The local RA team or local smartcard administrator, immediately",
+        "Nobody, just order a new one",
+        "The patient",
+        "The CQC"
+       ],
+       "answer": "The local RA team or local smartcard administrator, immediately",
+       "explain": "NHS England: lost, stolen or damaged smartcards must be reported immediately to the local RA team or local smartcard administrator."
+      },
+      {
+       "question": "What is the pass mark for each module of the national Data Security Awareness e-learning?",
+       "kind": "choice",
+       "options": [
+        "80%",
+        "50%",
+        "100%",
+        "60%"
+       ],
+       "answer": "80%",
+       "explain": "DSPT FAQ: \"The pass mark is 80% for each of the four modules.\""
+      },
+      {
+       "question": "How often are organisations expected to train all staff in data security?",
+       "kind": "choice",
+       "options": [
+        "Annually",
+        "Once in a career",
+        "Every five years",
+        "Only after a breach"
+       ],
+       "answer": "Annually",
+       "explain": "DSPT FAQ: organisations completing the NDG-aligned DSPT \"are expected to train all their staff annually\"."
+      },
+      {
+       "question": "Who must use the Data Security and Protection Toolkit?",
+       "kind": "choice",
+       "options": [
+        "All organisations that have access to NHS patient data and systems",
+        "Only ambulance trusts",
+        "Only patients",
+        "Only the ICO"
+       ],
+       "answer": "All organisations that have access to NHS patient data and systems",
+       "explain": "DSPT: \"All organisations that have access to NHS patient data and systems must use the toolkit.\""
+      },
+      {
+       "question": "Which is one of the four modules of the national Data Security Awareness e-learning?",
+       "kind": "choice",
+       "options": [
+        "Breaches and incidents",
+        "Advanced coding",
+        "Clinical diagnosis",
+        "Payroll"
+       ],
+       "answer": "Breaches and incidents",
+       "explain": "The DSPT FAQ lists: Introduction to data security awareness; Introduction to the law; Data security – protecting information; Breaches and incidents."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "A colleague asks to borrow your smartcard because theirs is not working. What do you do?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l4",
+     "title": "Breaches, suspicious calls and requests for records",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can define a personal data breach and give three examples.",
+      "By the end you can explain the 72-hour reporting rule and why you must report internally at once.",
+      "By the end you can handle a suspicious call safely.",
+      "By the end you can recognise a subject access request in any form and state the time limit."
+     ],
+     "details": "## What is a personal data breach?\n\nThe ICO says: \"A personal data breach means a breach of security leading to the accidental or unlawful destruction, loss, alteration\", unauthorised disclosure of, or access to, personal data ([ICO: Personal data breaches: a guide](https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/)).\n\nIt is not only hacking. The ICO's examples include ([ICO: Personal data breaches: a guide](https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/)):\n\n- access by an unauthorised third party;\n- sending personal data to an incorrect recipient;\n- computing devices containing personal data being lost or stolen.\n\nIn admin work, common risks include a letter in the wrong envelope, an email to the wrong address, or a printout left at the printer.\n\n## Why speed matters\n\nOrganisations have a legal deadline. \"You must report a notifiable breach to the ICO without undue delay, but not later than 72 hours after becoming aware of it.\" ([ICO: Personal data breaches: a guide](https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/)).\n\nIf a breach is likely to result in a high risk to people's rights and freedoms, the organisation must also inform those people directly and without undue delay ([ICO: Personal data breaches: a guide](https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/)). The ICO also says organisations should record all breaches, whether or not they need to be reported ([ICO: Personal data breaches: a guide](https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/)).\n\nDeciding whether a breach must be reported is the organisation's job. **Your job is to report it internally straight away**, so the clock does not run out.\n\n## What to do if you cause or spot a breach\n\n1. **Stop and contain it if you safely can.** For example, ask the wrong recipient not to open or share the item and to return or delete it, following local guidance.\n2. **Report it at once** to your line manager and the information governance (IG) team, using your organisation's incident process.\n3. **Write down the facts:** what happened, when, what data, who was affected, what you did.\n4. **Do not hide it, and do not investigate on your own.** Honest, fast reporting protects patients.\n\n## Suspicious calls\n\nPeople sometimes try to trick staff into giving out personal data. The ICO's guidance on access requests warns about information being sent to someone else \"either accidentally or as a result of deception\" ([ICO: What should we consider when responding to a request?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-should-we-consider-when-responding-to-a-request/)). Obtaining or disclosing personal data without the controller's consent, knowingly or recklessly, is an offence ([legislation.gov.uk: DPA 2018, section 170](https://www.legislation.gov.uk/ukpga/2018/12/section/170)).\n\n**Warning signs:** the caller is in a hurry, will not give details, claims authority (\"I'm from the police\", \"I'm their solicitor\"), or asks you to confirm whether someone is a patient.\n\n**Safe steps:**\n\n1. **Do not confirm or give any information** until you know who the caller is and that they are entitled to it.\n2. **Check identity** in line with your organisation's procedure. If your procedure allows, offer to call back on a number already held on record, not one the caller gives you.\n3. **Share only the minimum necessary**, and only with someone who needs to know (Caldicott principles 3 and 4).\n4. **If in doubt, pass it on** to your manager or the IG team.\n5. **Report a suspected scam call** through your local incident process.\n\n## Requests for records: the right of access\n\nPeople have the right to ask an organisation if it is using or storing their personal information, and for copies. This is the **right of access**, also called a subject access request (SAR or DSAR) ([ICO: Getting copies of your information (SAR)](https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/)). The NHS Constitution also gives patients the right of access to their own health records ([NHS Constitution](https://www.gov.uk/government/publications/the-nhs-constitution-for-england/the-nhs-constitution-for-england)).\n\nKey facts from the ICO ([ICO: A guide to subject access](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/subject-access-requests/a-guide-to-subject-access/)):\n\n- \"A person can make a SAR verbally or in writing, including via social media.\"\n- They do not need to use a specific form of words, refer to the law, or send it to a specific contact.\n- The organisation must respond at the latest within one month, and can extend by up to a further two months where necessary.\n- \"In most cases, you cannot charge a fee to comply with a SAR.\"\n\n**Identity:** organisations should be reasonable and proportionate about what identity checks they ask for ([ICO: A guide to subject access](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/subject-access-requests/a-guide-to-subject-access/)). The ICO gives a GP practice example: the risk to a former patient if the practice sends their health records to the wrong person is high ([ICO: What should we consider when responding to a request?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-should-we-consider-when-responding-to-a-request/)).\n\n**What you do:** recognise a request in any form, note the date and details, and pass it at once to the team that handles SARs. Do not insist that the person uses particular words or writes to a particular contact.\n",
+     "keyTerms": [
+      {
+       "term": "Personal data breach",
+       "meaning": "A breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data."
+      },
+      {
+       "term": "72 hours",
+       "meaning": "The latest time, after becoming aware, by which an organisation must report a notifiable breach to the ICO."
+      },
+      {
+       "term": "ICO",
+       "meaning": "Information Commissioner's Office: the body that notifiable personal data breaches are reported to."
+      },
+      {
+       "term": "Information governance (IG) team",
+       "meaning": "The team in your organisation that handles data protection, breaches and access requests."
+      },
+      {
+       "term": "Subject access request (SAR)",
+       "meaning": "A request from a person for the personal information an organisation holds about them; can be verbal or written."
+      },
+      {
+       "term": "Deception",
+       "meaning": "Tricking staff into giving out information, for example by pretending to be someone else."
+      },
+      {
+       "term": "One month",
+       "meaning": "The usual latest time to respond to a SAR; it can be extended by up to two further months where necessary."
+      }
+     ],
+     "example": "**Situation (made up):** Ella is a receptionist at the fictional Parkway Medical Centre. A caller says: \"I'm calling from the bank about Mr Daniel Ford. I need his date of birth and address to stop a fraud on his account. Quickly, please.\"\n\n**What Ella does, step by step:**\n\n1. **Notices the warning signs:** urgency, a claim of authority, and a request for personal data.\n2. **Does not confirm** whether Mr Ford is a patient, and gives no details.\n3. **Follows the practice procedure:** \"I can't give out any information over the phone. Please put your request in writing to the practice, and it will be dealt with by the right team.\"\n4. **Writes down** the time, the number shown (if any), what was asked and what she said.\n5. **Reports the call** to the practice manager through the incident process.\n\n**Later that day,** Mr Ford (the real patient) comes to the desk and says: \"Can I have a copy of everything in my record?\" Ella recognises this as a subject access request, even though he did not use those words. She notes the date and passes it to the team that handles SARs, following the practice's identity-check procedure.\n\n**Why this is right:** Ella protected the patient from possible deception, and she recognised a genuine request for records in a different form.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Personal data breaches: a guide",
+       "url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/",
+       "source": "Information Commissioner's Office (ICO)",
+       "section": "What a breach is, the 72-hour rule, and recording breaches",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "A guide to subject access",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/subject-access-requests/a-guide-to-subject-access/",
+       "source": "Information Commissioner's Office (ICO)",
+       "section": "How a SAR can be made, time limits and fees",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Getting copies of your information (SAR)",
+       "url": "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/",
+       "source": "Information Commissioner's Office (ICO)",
+       "section": "What the right of access is",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Breach and call drill",
+       "instructions": "1. Write three short made-up scenarios: a letter sent to the wrong address; an email sent to the wrong recipient; a suspicious phone call asking for a patient's details.\n2. For each, write the steps you would take, in order, using this lesson.\n3. Mark the step where you report internally. Check it is as early as possible.\n4. Write one sentence on why speed matters (the 72-hour rule).",
+       "doneWhen": "You have three scenarios with ordered steps, internal reporting early in each, and a sentence on the 72-hour rule.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which is an ICO example of a personal data breach?",
+       "kind": "choice",
+       "options": [
+        "Sending personal data to an incorrect recipient",
+        "Filing a letter in the correct record",
+        "Booking an appointment",
+        "Answering a call politely"
+       ],
+       "answer": "Sending personal data to an incorrect recipient",
+       "explain": "The ICO lists \"sending personal data to an incorrect recipient\" as an example."
+      },
+      {
+       "question": "By when must an organisation report a notifiable breach to the ICO?",
+       "kind": "choice",
+       "options": [
+        "Without undue delay, and not later than 72 hours after becoming aware of it",
+        "Within 30 days",
+        "Within one year",
+        "Only if the press finds out"
+       ],
+       "answer": "Without undue delay, and not later than 72 hours after becoming aware of it",
+       "explain": "ICO: \"You must report a notifiable breach to the ICO without undue delay, but not later than 72 hours after becoming aware of it.\""
+      },
+      {
+       "question": "Should organisations record breaches that do not need to be reported to the ICO?",
+       "kind": "choice",
+       "options": [
+        "Yes, they should record all breaches",
+        "No, never",
+        "Only if over 100 people are affected",
+        "Only on paper"
+       ],
+       "answer": "Yes, they should record all breaches",
+       "explain": "ICO: record all breaches, regardless of whether or not they need to be reported."
+      },
+      {
+       "question": "How can a person make a subject access request?",
+       "kind": "choice",
+       "options": [
+        "Verbally or in writing, including via social media",
+        "Only on an official form",
+        "Only by post",
+        "Only through a solicitor"
+       ],
+       "answer": "Verbally or in writing, including via social media",
+       "explain": "ICO: \"A person can make a SAR verbally or in writing, including via social media.\""
+      },
+      {
+       "question": "What is the usual latest time to respond to a SAR?",
+       "kind": "choice",
+       "options": [
+        "One month",
+        "One week",
+        "Six months",
+        "One year"
+       ],
+       "answer": "One month",
+       "explain": "ICO: respond at the latest within one month; extendable by up to two further months where necessary."
+      },
+      {
+       "question": "Can an organisation usually charge a fee for a SAR?",
+       "kind": "choice",
+       "options": [
+        "No, in most cases it cannot",
+        "Yes, always £50",
+        "Yes, but only for health records",
+        "Only on weekends"
+       ],
+       "answer": "No, in most cases it cannot",
+       "explain": "ICO: \"In most cases, you cannot charge a fee to comply with a SAR.\""
+      },
+      {
+       "question": "A caller claiming to be from a bank urgently asks for a patient's address. What should you do first?",
+       "kind": "choice",
+       "options": [
+        "Give no information until identity and entitlement are checked under your procedure",
+        "Give the address to help stop the fraud",
+        "Confirm the person is a patient but give nothing else",
+        "Hang up and tell no one"
+       ],
+       "answer": "Give no information until identity and entitlement are checked under your procedure",
+       "explain": "The ICO warns about disclosure as a result of deception; Caldicott principles require need-to-know and the minimum necessary. Report the call through your incident process."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d4",
+       "question": "You realise you have just emailed a patient's letter to the wrong person. Walk me through what you would do.",
+       "criterion": ""
+      },
+      {
+       "id": "m3-d5",
+       "question": "A caller says they are a relative and asks when their mother's next appointment is. How would you handle it?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers data protection law (UK GDPR and the DPA 2018), the common law duty of confidentiality and the Caldicott principles, smartcards, access control, the DSPT and mandatory data security training, and breaches, suspicious calls and subject access requests. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a front-desk confidentiality card",
+       "instructions": "Make a one-page quick-reference card for a new receptionist at a fictional GP practice.\n\n1. **Top:** the eight Caldicott principles, one line each.\n2. **Middle left:** \"Suspicious call?\" with five safe steps.\n3. **Middle right:** \"Breach?\" with four steps, and the 72-hour rule explained in one line.\n4. **Bottom left:** \"Request for records?\" (verbal or written; one month; usually free; pass to the SAR team).\n5. **Bottom right:** the smartcard rules (never share; never leave in reader; report loss at once).\n6. Add the sources you used (official pages only) and the date checked.",
+       "doneWhen": "You have a one-page card covering all five areas, with sources and a checked date.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the UK GDPR define as personal data?",
+       "kind": "choice",
+       "options": [
+        "Any information relating to an identified or identifiable natural person",
+        "Only medical records",
+        "Only bank details",
+        "Only information on paper"
+       ],
+       "answer": "Any information relating to an identified or identifiable natural person",
+       "explain": "ICO: What is personal data?",
+       "topic": "Data protection law: UK GDPR and the Data Protection Act 2018"
+      },
+      {
+       "question": "Which is NOT one of the seven data protection principles?",
+       "kind": "choice",
+       "options": [
+        "Keep data as long as possible",
+        "Accuracy",
+        "Storage limitation",
+        "Accountability"
+       ],
+       "answer": "Keep data as long as possible",
+       "explain": "ICO lists the seven principles; storage limitation is the opposite of keeping data as long as possible.",
+       "topic": "Data protection law: UK GDPR and the Data Protection Act 2018"
+      },
+      {
+       "question": "Which lawful basis is listed by the ICO as of December 2026?",
+       "kind": "choice",
+       "options": [
+        "Recognised legitimate interest",
+        "Personal curiosity",
+        "Media interest",
+        "Commercial advantage"
+       ],
+       "answer": "Recognised legitimate interest",
+       "explain": "ICO: A guide to lawful basis lists recognised legitimate interest.",
+       "topic": "Data protection law: UK GDPR and the Data Protection Act 2018"
+      },
+      {
+       "question": "Why does special category data merit special protection, according to the ICO?",
+       "kind": "choice",
+       "options": [
+        "Its use can create significant risks to people's fundamental rights and freedoms",
+        "It is always public",
+        "It is never used in the NHS",
+        "It is cheaper to store"
+       ],
+       "answer": "Its use can create significant risks to people's fundamental rights and freedoms",
+       "explain": "ICO: What is special category data?",
+       "topic": "Data protection law: UK GDPR and the Data Protection Act 2018"
+      },
+      {
+       "question": "Which additional condition for special category data covers medical diagnosis and providing health or social care?",
+       "kind": "choice",
+       "options": [
+        "Health or social care",
+        "Archiving only",
+        "Marketing",
+        "Employment tribunal"
+       ],
+       "answer": "Health or social care",
+       "explain": "ICO: What are the conditions for processing?",
+       "topic": "Data protection law: UK GDPR and the Data Protection Act 2018"
+      },
+      {
+       "question": "Which two laws form the core of UK data protection?",
+       "kind": "choice",
+       "options": [
+        "The UK GDPR and the Data Protection Act 2018",
+        "The NHS Constitution and the CQC Act",
+        "Agenda for Change and the Health Bill",
+        "The Caldicott principles and the DSPT"
+       ],
+       "answer": "The UK GDPR and the Data Protection Act 2018",
+       "explain": "ICO: the UK GDPR sits alongside the DPA 2018.",
+       "topic": "Data protection law: UK GDPR and the Data Protection Act 2018"
+      },
+      {
+       "question": "For purposes beyond individual care, what kind of consent is generally needed to meet the duty of confidentiality?",
+       "kind": "choice",
+       "options": [
+        "Explicit consent",
+        "No consent",
+        "Implied consent only",
+        "A manager's consent"
+       ],
+       "answer": "Explicit consent",
+       "explain": "NHS England: explicit consent is generally needed beyond individual care.",
+       "topic": "The duty of confidentiality and the Caldicott principles"
+      },
+      {
+       "question": "Which Caldicott principle says access should be on a strict need-to-know basis?",
+       "kind": "choice",
+       "options": [
+        "Principle 4",
+        "Principle 2",
+        "Principle 6",
+        "Principle 8"
+       ],
+       "answer": "Principle 4",
+       "explain": "GOV.UK: The Caldicott Principles.",
+       "topic": "The duty of confidentiality and the Caldicott principles"
+      },
+      {
+       "question": "Which Caldicott principle says every use of confidential information must be lawful?",
+       "kind": "choice",
+       "options": [
+        "Comply with the law (principle 6)",
+        "Inform patients (principle 8)",
+        "Justify the purpose (principle 1)",
+        "Use only when necessary (principle 2)"
+       ],
+       "answer": "Comply with the law (principle 6)",
+       "explain": "GOV.UK: The Caldicott Principles.",
+       "topic": "The duty of confidentiality and the Caldicott principles"
+      },
+      {
+       "question": "When is it advisable to involve a Caldicott Guardian?",
+       "kind": "choice",
+       "options": [
+        "Where a novel and/or difficult judgment or decision is required",
+        "For every routine booking",
+        "Never",
+        "Only when a smartcard is lost"
+       ],
+       "answer": "Where a novel and/or difficult judgment or decision is required",
+       "explain": "GOV.UK: The Caldicott Principles.",
+       "topic": "The duty of confidentiality and the Caldicott principles"
+      },
+      {
+       "question": "What does Caldicott principle 8 aim for?",
+       "kind": "choice",
+       "options": [
+        "No surprises for patients and service users about how their information is used",
+        "Sharing everything with everyone",
+        "Keeping patients unaware",
+        "Deleting all records"
+       ],
+       "answer": "No surprises for patients and service users about how their information is used",
+       "explain": "GOV.UK: The Caldicott Principles.",
+       "topic": "The duty of confidentiality and the Caldicott principles"
+      },
+      {
+       "question": "What can section 251 support from the Confidentiality Advisory Group do?",
+       "kind": "choice",
+       "options": [
+        "Enable the common law duty of confidentiality to be lifted for a period, subject to review",
+        "Set NHS pay",
+        "Register smartcards",
+        "Inspect GP practices"
+       ],
+       "answer": "Enable the common law duty of confidentiality to be lifted for a period, subject to review",
+       "explain": "NHS England: Consent to using and sharing patient information.",
+       "topic": "The duty of confidentiality and the Caldicott principles"
+      },
+      {
+       "question": "What is an NHS smartcard?",
+       "kind": "choice",
+       "options": [
+        "An authenticator token with a chip holding electronic certificates, used with a passcode",
+        "A bank card for staff expenses",
+        "A staff car parking pass",
+        "A patient's appointment card"
+       ],
+       "answer": "An authenticator token with a chip holding electronic certificates, used with a passcode",
+       "explain": "NHS England Digital: Smartcards and authenticators.",
+       "topic": "Smartcards, access control and data security training"
+      },
+      {
+       "question": "What should you never do with your smartcard when you are not using it?",
+       "kind": "choice",
+       "options": [
+        "Leave it in a smartcard reader",
+        "Keep it with you",
+        "Lock it away",
+        "Remove it from the reader"
+       ],
+       "answer": "Leave it in a smartcard reader",
+       "explain": "NHS England: Smartcards and access controls.",
+       "topic": "Smartcards, access control and data security training"
+      },
+      {
+       "question": "What usually happens after several failed passcode attempts?",
+       "kind": "choice",
+       "options": [
+        "The smartcard becomes locked",
+        "Access to every system is granted",
+        "The card is posted to the CQC",
+        "Nothing"
+       ],
+       "answer": "The smartcard becomes locked",
+       "explain": "NHS England: Smartcards and access controls.",
+       "topic": "Smartcards, access control and data security training"
+      },
+      {
+       "question": "What share of staff must have completed annual Data Security Awareness training to meet DSPT evidence item 3.2.1?",
+       "kind": "choice",
+       "options": [
+        "95%",
+        "50%",
+        "75%",
+        "100% of managers only"
+       ],
+       "answer": "95%",
+       "explain": "DSPT FAQ.",
+       "topic": "Smartcards, access control and data security training"
+      },
+      {
+       "question": "About how long does each module of the national Data Security Awareness e-learning take?",
+       "kind": "choice",
+       "options": [
+        "Around 20 minutes",
+        "Around 3 hours",
+        "Around 2 minutes",
+        "A full day"
+       ],
+       "answer": "Around 20 minutes",
+       "explain": "DSPT FAQ: \"Each module takes around 20 minutes to complete\".",
+       "topic": "Smartcards, access control and data security training"
+      },
+      {
+       "question": "What does the DSPT help page say about the cost of the national e-learning?",
+       "kind": "choice",
+       "options": [
+        "There is no cost",
+        "£50 per module",
+        "£200 per year",
+        "It depends on your band"
+       ],
+       "answer": "There is no cost",
+       "explain": "DSPT FAQ: \"Is there a cost to access the learning?\" \"No.\"",
+       "topic": "Smartcards, access control and data security training"
+      },
+      {
+       "question": "What does the Registration Authority do?",
+       "kind": "choice",
+       "options": [
+        "Governs authorised access to health and care systems",
+        "Inspects hospitals",
+        "Sets pay bands",
+        "Handles patient complaints"
+       ],
+       "answer": "Governs authorised access to health and care systems",
+       "explain": "NHS England Digital: What is a Registration Authority (RA)?",
+       "topic": "Smartcards, access control and data security training"
+      },
+      {
+       "question": "Which is an ICO example of a personal data breach?",
+       "kind": "choice",
+       "options": [
+        "Computing devices containing personal data being lost or stolen",
+        "Locking your screen",
+        "Shredding confidential waste",
+        "Using your own smartcard"
+       ],
+       "answer": "Computing devices containing personal data being lost or stolen",
+       "explain": "ICO: Personal data breaches: a guide.",
+       "topic": "Breaches, suspicious calls and requests for records"
+      },
+      {
+       "question": "If a breach is likely to result in a high risk to people's rights and freedoms, what must the organisation also do?",
+       "kind": "choice",
+       "options": [
+        "Inform those concerned directly and without undue delay",
+        "Nothing more",
+        "Wait a year",
+        "Only tell the press"
+       ],
+       "answer": "Inform those concerned directly and without undue delay",
+       "explain": "ICO: Personal data breaches: a guide.",
+       "topic": "Breaches, suspicious calls and requests for records"
+      },
+      {
+       "question": "By how much can the time limit for a SAR be extended, where necessary?",
+       "kind": "choice",
+       "options": [
+        "Up to a further two months",
+        "Up to a further two years",
+        "It can never be extended",
+        "Up to a further two days"
+       ],
+       "answer": "Up to a further two months",
+       "explain": "ICO: A guide to subject access.",
+       "topic": "Breaches, suspicious calls and requests for records"
+      },
+      {
+       "question": "A patient at the desk says \"I'd like a copy of my notes\" but does not use the words \"subject access\". Is it a valid request?",
+       "kind": "choice",
+       "options": [
+        "Yes, no specific form of words is needed",
+        "No, they must use the exact legal words",
+        "No, it must be on an official form",
+        "Only if a solicitor sends it"
+       ],
+       "answer": "Yes, no specific form of words is needed",
+       "explain": "ICO: a person does not need to use a specific form of words or refer to legislation.",
+       "topic": "Breaches, suspicious calls and requests for records"
+      },
+      {
+       "question": "Which of these should an admin worker do when they discover a breach?",
+       "kind": "choice",
+       "options": [
+        "Report it internally straight away",
+        "Wait to see if anyone notices",
+        "Report it to the ICO yourself after 3 months",
+        "Delete the evidence"
+       ],
+       "answer": "Report it internally straight away",
+       "explain": "The organisation has 72 hours to report notifiable breaches, so internal reporting must be immediate.",
+       "topic": "Breaches, suspicious calls and requests for records"
+      },
+      {
+       "question": "Which DPA 2018 section makes it an offence to knowingly or recklessly obtain or disclose personal data without the controller's consent?",
+       "kind": "choice",
+       "options": [
+        "Section 170",
+        "Section 1",
+        "Section 251",
+        "Section 72"
+       ],
+       "answer": "Section 170",
+       "explain": "legislation.gov.uk: DPA 2018 section 170.",
+       "topic": "Breaches, suspicious calls and requests for records"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

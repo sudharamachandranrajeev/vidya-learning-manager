@@ -1,11 +1,13 @@
 import 'package:brahma_core/brahma_core.dart';
 import 'package:drift/drift.dart' show Value;
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../app/providers.dart';
 import '../db/database.dart';
 import '../domain/book.dart';
+import '../domain/built_in.dart';
 import '../domain/templates.dart';
 import 'common.dart';
 import 'zen.dart';
@@ -33,14 +35,29 @@ Future<void> addProgramDialog(BuildContext context, WidgetRef ref) async {
 
 Future<void> templateDialog(BuildContext context, WidgetRef ref) async {
   // The kit's sheet: follows the finger, swipes down to close.
-  final picked = await showSheet<ProgramTemplate>(
+  final picked = await showSheet<Object>(
     context,
     // Transparent material, for the list tiles' ink.
     builder: (context) => Material(
       type: MaterialType.transparency,
       child: Column(
         mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          if (builtInCourses.isNotEmpty)
+            Text('Detailed courses', style: Theme.of(context).textTheme.titleSmall),
+          for (final b in builtInCourses)
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              leading: const Icon(Icons.school_outlined),
+              title: Text(b.title),
+              subtitle: Text('${b.modules.length} modules · ${b.about}'),
+              onTap: () => Navigator.pop(context, b),
+            ),
+          if (builtInCourses.isNotEmpty) ...[
+            const SizedBox(height: 8),
+            Text('Starter outlines', style: Theme.of(context).textTheme.titleSmall),
+          ],
           for (final t in programTemplates)
             ListTile(
               contentPadding: EdgeInsets.zero,
@@ -55,9 +72,20 @@ Future<void> templateDialog(BuildContext context, WidgetRef ref) async {
       ),
     ),
   );
-  if (picked == null) return;
-  await ref.mutate((s) => s.book.importTemplate(picked, today: today()));
-  if (context.mounted) notify(context, '${picked.title} added. Edit anything to make it yours.');
+  switch (picked) {
+    case ProgramTemplate t:
+      await ref.mutate((s) => s.book.importTemplate(t, today: today()));
+      if (context.mounted) notify(context, '${t.title} added. Edit anything to make it yours.');
+    case BuiltInCourse b:
+      final plans = await loadBuiltIn(b, rootBundle.loadString);
+      await ref.mutate((s) async {
+        // Modules merge by program title into one program.
+        for (final p in plans) {
+          await s.book.importCurriculum(p, today: today());
+        }
+      });
+      if (context.mounted) notify(context, '${b.title} added. Open a topic for its lesson.');
+  }
 }
 
 Future<void> addCourseDialog(BuildContext context, WidgetRef ref, {String? programId}) async {
