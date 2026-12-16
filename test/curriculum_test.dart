@@ -167,8 +167,12 @@ Good luck!''');
         hours: '6',
         deadline: '',
         other: '',
+        learnStyle: 'Videos',
+        holds: '',
       ));
       expect(p, contains('- Goal, exam or qualification: Pass exam 7612\n'));
+      expect(p, contains('- How I learn best: Videos\n'));
+      expect(p, contains('- What I already hold: not given\n'));
       expect(p, contains(': not given\n'));
       expect(p, contains('- Where I am now: beginner\n'));
       expect(p, contains('- Time I can study each week: 6\n'));

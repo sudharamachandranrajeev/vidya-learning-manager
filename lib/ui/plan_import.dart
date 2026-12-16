@@ -8,13 +8,24 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../app/providers.dart';
 import '../domain/curriculum.dart';
+import '../domain/job_course.dart' show learnStyles;
 import 'common.dart';
 
 /// Imports a whole study plan: let a connected AI write it, or copy the
 /// prompt into any AI chat and paste the reply (or open a saved file); check
 /// what it holds; import.
-Future<void> importPlanDialog(BuildContext context, WidgetRef ref) async {
+/// [start]: a request filled in already (a course for a job); the AI step
+/// opens first with it.
+Future<void> importPlanDialog(BuildContext context, WidgetRef ref, {PlanRequest? start}) async {
   final reply = TextEditingController();
+  if (start != null) {
+    final made = await showDialog<String>(
+      context: context,
+      builder: (_) => _MakePlanDialog(start: start),
+    );
+    if (made == null || !context.mounted) return;
+    reply.text = made;
+  }
   var plans = <CurriculumPlan>[];
   String? problem;
   void read() {
@@ -28,6 +39,7 @@ Future<void> importPlanDialog(BuildContext context, WidgetRef ref) async {
     }
   }
 
+  read();
   String? done;
   await showFormDialog(
     context,
@@ -202,7 +214,10 @@ Future<void> importPlanDialog(BuildContext context, WidgetRef ref) async {
 /// returns the replies for the import box. A chat website cannot answer
 /// here, so then it copies the filled-in prompt instead.
 class _MakePlanDialog extends ConsumerStatefulWidget {
-  const _MakePlanDialog();
+  const _MakePlanDialog({this.start});
+
+  /// Answers filled in already.
+  final PlanRequest? start;
 
   @override
   ConsumerState<_MakePlanDialog> createState() => _MakePlanDialogState();
@@ -220,14 +235,31 @@ class _MakePlanDialogState extends ConsumerState<_MakePlanDialog> {
   final _hours = TextEditingController();
   final _deadline = TextEditingController();
   final _other = TextEditingController();
+  final _holds = TextEditingController();
+  String _learnStyle = '';
   String? _status, _error;
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.start case final r?) {
+      _goal.text = r.goal;
+      _source.text = r.source;
+      _level.text = r.level;
+      _hours.text = r.hours;
+      _deadline.text = r.deadline;
+      _other.text = r.other;
+      _holds.text = r.holds;
+      _learnStyle = r.learnStyle;
+    }
+  }
 
   /// Parts written before an error, handed back on Close.
   String? _kept;
 
   @override
   void dispose() {
-    for (final c in [_goal, _source, _level, _hours, _deadline, _other]) {
+    for (final c in [_goal, _source, _level, _hours, _deadline, _other, _holds]) {
       c.dispose();
     }
     super.dispose();
@@ -240,6 +272,8 @@ class _MakePlanDialogState extends ConsumerState<_MakePlanDialog> {
     hours: _hours.text,
     deadline: _deadline.text,
     other: _other.text,
+    learnStyle: _learnStyle,
+    holds: _holds.text,
   ));
 
   Future<void> _make(HelpAiSetup setup) async {
@@ -350,6 +384,26 @@ class _MakePlanDialogState extends ConsumerState<_MakePlanDialog> {
             field(_hours, 'Hours a week (optional)', hint: '6'),
             field(_deadline, 'Deadline or exam date (optional)', hint: 'yyyy-mm-dd'),
             field(_other, 'Anything else (optional)', hint: 'Weak areas, preferred resources, language'),
+            Text('How you learn best (optional)', style: theme.textTheme.labelLarge),
+            const SizedBox(height: 6),
+            Wrap(
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                for (final l in learnStyles)
+                  ChoiceChip(
+                    label: Text(l),
+                    selected: _learnStyle == l,
+                    onSelected: busy ? null : (on) => setState(() => _learnStyle = on ? l : ''),
+                  ),
+              ],
+            ),
+            const SizedBox(height: 10),
+            field(
+              _holds,
+              'What you already hold (optional)',
+              hint: 'ECDL, typing 40 words a minute, NVQ Level 2',
+            ),
             if (_status case final status?)
               Row(
                 children: [

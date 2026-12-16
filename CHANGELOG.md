@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **Detailed course for a job.** A job program with criteria (for example one from your career file) has **Detailed course for this job**. It fills in the job's person specification and where your work stands on each point, weakest first, then your AI writes lessons aimed at the gaps. Nothing is sent until you choose to.
+- **Setup questions.** Making a plan with AI now asks how you learn best and what you already hold (for example a typing speed or a qualification), so the plan sets the pace and starting point.
+
 ## 0.7.0 (2026-12-16)
 
 - **Second built-in course: NHS and HSC digital roles.** For admin staff moving into digital and data jobs. Nine modules (the NHS and HSC digital landscape, data and information governance, Excel to Power BI, service desk and ITIL basics, cyber security, clinical coding, digital clinical safety, project and change basics, and moving from admin to digital): 36 lessons with tests, sources checked by a second reviewer.
