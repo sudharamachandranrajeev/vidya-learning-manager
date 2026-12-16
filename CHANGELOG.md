@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Built-in course: Service users' rights and care.** The NHS Constitution and consent, safeguarding adults and children (including Prevent), the Mental Capacity Act 2005 and deprivation of liberty, accessible information, complaints and advocacy. Four modules, checked against legislation.gov.uk and GOV.UK by a second reviewer.
 - **Built-in course: NHS referral to treatment (RTT) in depth.** The October 2022 national clock rules worked through made-up patients, RTT validation, and waiting-list management with the national targets. Three modules, sources checked by a second reviewer.
 - **Built-in course: NHS leadership.** The Healthcare Leadership Model (with its self-assessment), NHS leadership development you can start now, and using the model in applications, appraisals and 360 feedback. Three modules, sources checked by a second reviewer.
 - **Detailed course for a job.** A job program with criteria (for example one from your career file) has **Detailed course for this job**. It fills in the job's person specification and where your work stands on each point, weakest first, then your AI writes lessons aimed at the gaps. Nothing is sent until you choose to.

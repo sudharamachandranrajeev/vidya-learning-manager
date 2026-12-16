@@ -68,6 +68,17 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/nhs-rtt/module-3.json',
     ],
   ),
+  BuiltInCourse(
+    title: "Service users' rights and care",
+    about:
+        'Rights and consent, safeguarding, the Mental Capacity Act, accessible information and complaints.',
+    modules: [
+      'assets/plans/service-user-rights/module-1.json',
+      'assets/plans/service-user-rights/module-2.json',
+      'assets/plans/service-user-rights/module-3.json',
+      'assets/plans/service-user-rights/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

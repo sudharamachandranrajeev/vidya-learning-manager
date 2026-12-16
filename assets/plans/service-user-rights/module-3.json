@@ -1,0 +1,1139 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Service users' rights and care",
+  "goal": "Know the rights of the people you serve, and act correctly on consent, safeguarding, mental capacity, accessible information and complaints.",
+  "overview": {
+   "job": "Any NHS or care role that meets patients, service users or families, including admin and reception",
+   "personSpec": [
+    "Knows the rights and pledges in the NHS Constitution, and the basics of valid consent",
+    "Recognises abuse and neglect and knows who to tell, including Prevent",
+    "Understands the Mental Capacity Act principles, best interests, LPAs and DoLS",
+    "Meets accessible information needs and helps people complain or get advocacy"
+   ],
+   "entryLevel": "No experience needed. Builds on the NHS administrator course.",
+   "hours": 20,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 5 hours\n- Module 2: about 5 hours\n- Module 3: about 5 hours\n- Module 4: about 5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask for your organisation's safeguarding, consent and complaints policies, and who your safeguarding lead is.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. The Mental Capacity Act 2005",
+   "kind": "course",
+   "hours": 5,
+   "summary": "This module covers the Mental Capacity Act 2005 for NHS admin staff. It builds on module 1 of this course.\n\nYou will learn how to:\n\n- **apply the five principles** in section 1 of the Act;\n- **explain the two-stage test of capacity** in sections 2 and 3;\n- **understand best interests and lasting powers of attorney**, and how to check the OPG registers;\n- **explain the Deprivation of Liberty Safeguards** after the Supreme Court judgment of 2 June 2026, and the status of the Liberty Protection Safeguards as of 2026-12-16.\n\nThe main sources are the Mental Capacity Act 2005 on legislation.gov.uk, the NHS website's Mental Capacity Act page, and GOV.UK guidance from the Office of the Public Guardian and DHSC. All people and organisations in the examples are made up. Always follow your organisation's local process, and ask your MCA lead if unsure.\n\n**Why it matters for the job:** admin staff speak to patients, relatives and attorneys every day. Knowing what the law says helps you respect people's rights without making decisions that belong to others.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "The five principles of the Mental Capacity Act",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can state the five principles in section 1 of the Mental Capacity Act 2005.",
+      "By the end you can explain that capacity is decision-specific.",
+      "By the end you can list practical steps that help a person make their own decision.",
+      "By the end you can say who the Act applies to, including support staff."
+     ],
+     "details": "## What the Act is for\n\nThe NHS website says: \"The Mental Capacity Act (MCA) is designed to protect and empower people who may lack the mental capacity to make their own decisions about their care and treatment. It applies to people aged 16 and over.\" ([Mental Capacity Act](https://www.nhs.uk/social-care-and-support/making-decisions-for-someone-else/mental-capacity-act/))\n\nIt covers everyday decisions, \"like what to wear or what to buy for the weekly shop\", and serious ones, \"like whether to move into a care home or have major surgery\".\n\nModule 1 of this course introduced capacity and consent. This module goes into the Act itself.\n\n## The five principles in section 1\n\n[Section 1 of the Mental Capacity Act 2005](https://www.legislation.gov.uk/ukpga/2005/9/section/1) is called \"The principles\". Subsections (2) to (6) set them out:\n\n1. \"A person must be assumed to have capacity unless it is established that he lacks capacity.\"\n2. \"A person is not to be treated as unable to make a decision unless all practicable steps to help him to do so have been taken without success.\"\n3. \"A person is not to be treated as unable to make a decision merely because he makes an unwise decision.\"\n4. \"An act done, or decision made, under this Act for or on behalf of a person who lacks capacity must be done, or made, in his best interests.\"\n5. \"Before the act is done, or the decision is made, regard must be had to whether the purpose for which it is needed can be as effectively achieved in a way that is less restrictive of the person's rights and freedom of action.\"\n\nThe NHS website puts them in plain words:\n\n- assume a person has the capacity to make a decision themselves, unless it's proved otherwise;\n- wherever possible, help people to make their own decisions;\n- do not treat a person as lacking the capacity to make a decision just because they make an unwise decision;\n- if you make a decision for someone who does not have capacity, it must be in their best interests;\n- treatment and care provided to someone who lacks capacity should be the least restrictive of their basic rights and freedoms.\n\n## Capacity is about one decision at a time\n\nThe NHS website says: \"Someone can lack capacity to make some decisions (for example, to decide on complex financial issues) but still have the capacity to make other decisions (for example, to decide what items to buy at the local shop).\"\n\nIt also says having a condition such as dementia, a severe learning disability or a brain injury \"does not necessarily mean they lack the capacity to make a specific decision\".\n\n## Helping people decide (principle 2)\n\nBefore deciding a person lacks capacity, the NHS website says \"it's important to take steps to enable them to try to make the decision themselves\". Its examples include:\n\n- does the person have all the relevant information they need?\n- could information be explained or presented in a way that's easier for them to understand, for example by using simple language or visual aids?\n- have different methods of communication been explored, such as non-verbal communication?\n- could anyone else help with communication, such as a family member, carer or advocate?\n- are there particular times of day when the person's understanding is better?\n- are there particular locations where the person may feel more at ease?\n- could the decision be delayed until they might be better able to make the decision?\n\nCourse note: many of these are things admin staff arrange: the time and place of appointments, letters in the right format, and booking interpreters or advocates. Module 4 of this course covers the Accessible Information Standard.\n\n## Who the Act applies to\n\nThe NHS website says: \"The Mental Capacity Act applies to all professions – doctors, nurses, social workers, occupational therapists, healthcare assistants, and support staff.\" It adds that \"These staff and their employers have a duty to ensure they know how to use it\", and that most trusts and local authorities \"will have a Mental Capacity Act lead who provides specialist advice on how the Act works\".\n\nThe Office of the Public Guardian's guide for staff, [Making decisions: a guide for people who work in health and social care](https://www.gov.uk/government/publications/health-and-social-care-workers-mental-capacity-act-decisions/making-decisions-about-your-health-welfare-or-finances), says: \"The MCA applies to everyone who works in health and social care and is involved in the care, treatment or support of people aged 16 and over who live in England and Wales and who are unable to make all or some decisions for themselves.\"\n\n## What this means for admin staff\n\nCourse suggestions:\n\n- **Start from the assumption of capacity.** Speak to the patient, not only to the person with them.\n- **Do not label anyone.** A diagnosis on the record does not tell you whether someone can make a particular decision.\n- **Help with practical steps** that make decisions easier, such as a quieter time or an accessible letter, using your local process.\n- **Ask your MCA lead or the clinical team** if you are unsure.",
+     "keyTerms": [
+      {
+       "term": "Mental Capacity Act 2005 (MCA)",
+       "meaning": "The law designed to protect and empower people aged 16 and over who may lack capacity to make their own decisions."
+      },
+      {
+       "term": "Presumption of capacity",
+       "meaning": "Principle 1: a person must be assumed to have capacity unless it is established that they lack it."
+      },
+      {
+       "term": "Practicable steps",
+       "meaning": "Principle 2: all practicable steps to help a person decide must be tried before treating them as unable to decide."
+      },
+      {
+       "term": "Unwise decision",
+       "meaning": "Principle 3: a decision others disagree with. It does not by itself mean a person lacks capacity."
+      },
+      {
+       "term": "Best interests",
+       "meaning": "Principle 4: any act or decision for a person who lacks capacity must be in their best interests."
+      },
+      {
+       "term": "Less restrictive option",
+       "meaning": "Principle 5: considering whether the purpose can be achieved in a way that restricts the person's rights and freedom less."
+      },
+      {
+       "term": "MCA lead",
+       "meaning": "A person in most trusts and local authorities who gives specialist advice on how the Act works."
+      }
+     ],
+     "example": "**Situation (made up):** Nadia is an outpatient booking clerk at the fictional Brookvale NHS Trust. Mr Patel, who has a learning disability, needs to agree a date for a scan. His support worker phones and says: \"Just book whatever, he won't understand.\"\n\n**What Nadia does, step by step:**\n\n1. **She starts from the presumption of capacity** (principle 1). A diagnosis does not decide it.\n2. **She thinks about practicable steps** (principle 2). She asks whether Mr Patel prefers a certain time of day and whether an easy read letter would help.\n3. **She offers to speak to Mr Patel directly,** with his support worker there to help.\n4. **She sends the appointment in easy read,** using the trust's process for accessible letters.\n5. **She records his communication needs** so the next person sees them.\n\n**Why this is right:** the Act says a person must not be treated as unable to decide unless all practicable steps to help have been tried without success. Nadia's actions are practicable steps.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Mental Capacity Act 2005, Section 1",
+       "url": "https://www.legislation.gov.uk/ukpga/2005/9/section/1",
+       "source": "legislation.gov.uk",
+       "section": "1 The principles",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Mental Capacity Act",
+       "url": "https://www.nhs.uk/social-care-and-support/making-decisions-for-someone-else/mental-capacity-act/",
+       "source": "NHS website",
+       "section": "Helping people make their own decisions",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Making decisions: a guide for people who work in health and social care",
+       "url": "https://www.gov.uk/government/publications/health-and-social-care-workers-mental-capacity-act-decisions/making-decisions-about-your-health-welfare-or-finances",
+       "source": "GOV.UK (Office of the Public Guardian)",
+       "section": "Section 4. The five principles of the MCA",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Principles at the front desk",
+       "instructions": "1. Write the five principles of the MCA in your own words.\n2. For each, write one made-up situation at a reception desk or on the phone where it applies.\n3. For each situation, write what you would do, and where you would follow your local process or ask the MCA lead.",
+       "doneWhen": "Five principles are explained correctly, each with a realistic admin situation and a sensible action.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the first principle in section 1 of the Mental Capacity Act 2005?",
+       "kind": "choice",
+       "options": [
+        "A person must be assumed to have capacity unless it is established that he lacks capacity",
+        "A person over 65 is assumed to lack capacity",
+        "Capacity must be proved by the person",
+        "Relatives decide capacity"
+       ],
+       "answer": "A person must be assumed to have capacity unless it is established that he lacks capacity",
+       "explain": "Section 1(2) sets out the presumption of capacity."
+      },
+      {
+       "question": "A patient makes a choice staff think is unwise. Under the MCA, what follows?",
+       "kind": "choice",
+       "options": [
+        "They are not to be treated as unable to decide merely because the decision is unwise",
+        "They lack capacity",
+        "Their family must decide",
+        "The receptionist decides"
+       ],
+       "answer": "They are not to be treated as unable to decide merely because the decision is unwise",
+       "explain": "Section 1(4) says this."
+      },
+      {
+       "question": "Who does the MCA apply to, according to the NHS website?",
+       "kind": "choice",
+       "options": [
+        "People aged 16 and over",
+        "People aged 18 and over only",
+        "People aged 65 and over only",
+        "Children under 16 only"
+       ],
+       "answer": "People aged 16 and over",
+       "explain": "The NHS website says it applies to people aged 16 and over."
+      },
+      {
+       "question": "Which is an example of a practicable step to help someone make a decision?",
+       "kind": "choice",
+       "options": [
+        "Explaining information using simple language or visual aids",
+        "Deciding for them to save time",
+        "Asking only their relative",
+        "Sending a longer letter"
+       ],
+       "answer": "Explaining information using simple language or visual aids",
+       "explain": "The NHS website lists simple language or visual aids as an example."
+      },
+      {
+       "question": "Does the MCA apply to support staff?",
+       "kind": "choice",
+       "options": [
+        "Yes, the NHS website includes support staff",
+        "No, only doctors",
+        "Only nurses",
+        "Only social workers"
+       ],
+       "answer": "Yes, the NHS website includes support staff",
+       "explain": "The NHS website says it applies to all professions, including support staff."
+      },
+      {
+       "question": "What does principle 5 ask before an act is done or a decision made?",
+       "kind": "choice",
+       "options": [
+        "Whether the purpose can be as effectively achieved in a less restrictive way",
+        "Whether it is cheaper",
+        "Whether the family agrees",
+        "Whether it is quicker"
+       ],
+       "answer": "Whether the purpose can be as effectively achieved in a less restrictive way",
+       "explain": "Section 1(6) is about the less restrictive option."
+      },
+      {
+       "question": "A man with dementia can choose his lunch but not manage complex finances. What does this show?",
+       "kind": "choice",
+       "options": [
+        "Capacity is decision-specific",
+        "He lacks capacity for everything",
+        "He has capacity for everything",
+        "Dementia always removes capacity"
+       ],
+       "answer": "Capacity is decision-specific",
+       "explain": "The NHS website says someone can lack capacity for some decisions but have it for others."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Name the five principles of the Mental Capacity Act 2005 in order.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "The two-stage test of capacity",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can explain the two questions in the test of capacity.",
+      "By the end you can name the four things in section 3(1) a person must be able to do to make a decision.",
+      "By the end you can explain why a lack of capacity cannot be based on age, appearance or condition alone.",
+      "By the end you can explain the balance of probabilities and why records matter.",
+      "By the end you can avoid giving an opinion on capacity in admin work."
+     ],
+     "details": "## Two questions\n\nThe NHS website says: \"The MCA sets out a 2-stage test of capacity\". ([Mental Capacity Act](https://www.nhs.uk/social-care-and-support/making-decisions-for-someone-else/mental-capacity-act/)) The test comes from sections 2 and 3 of the Act.\n\n## Section 2: the impairment question\n\n[Section 2](https://www.legislation.gov.uk/ukpga/2005/9/section/2) is called \"People who lack capacity\". Section 2(1) says: \"For the purposes of this Act, a person lacks capacity in relation to a matter if at the material time he is unable to make a decision for himself in relation to the matter because of an impairment of, or a disturbance in the functioning of, the mind or brain.\"\n\nSection 2 also says:\n\n- \"It does not matter whether the impairment or disturbance is permanent or temporary.\"\n- A lack of capacity \"cannot be established merely by reference to\" a person's age or appearance, or a condition or aspect of behaviour \"which might lead others to make unjustified assumptions about his capacity\".\n- Any question about whether a person lacks capacity \"must be decided on the balance of probabilities\".\n\n## Section 3: the decision question\n\n[Section 3](https://www.legislation.gov.uk/ukpga/2005/9/section/3) is called \"Inability to make decisions\". It says a person is unable to make a decision for himself if he is unable:\n\n- \"(a) to understand the information relevant to the decision,\"\n- \"(b) to retain that information,\"\n- \"(c) to use or weigh that information as part of the process of making the decision, or\"\n- \"(d) to communicate his decision (whether by talking, using sign language or any other means).\"\n\nSection 3 adds three important points:\n\n- A person is not unable to understand \"if he is able to understand an explanation of it given to him in a way that is appropriate to his circumstances (using simple language, visual aids or any other means)\".\n- Being able to retain information \"for a short period only does not prevent him from being regarded as able to make the decision\".\n- The relevant information includes the \"reasonably foreseeable consequences\" of deciding one way or another, or of failing to make the decision.\n\n## How the two stages fit together\n\nThe Office of the Public Guardian's guide for staff, [Making decisions: a guide for people who work in health and social care](https://www.gov.uk/government/publications/health-and-social-care-workers-mental-capacity-act-decisions/making-decisions-about-your-health-welfare-or-finances), describes the test like this: \"you must first decide whether there is an impairment of, or disturbance in, the functioning of the person’s mind or brain (it does not matter if this is permanent or temporary).\" Then: \"If so, the second question you must answer is does the impairment or disturbance make the person unable to make the particular decision?\"\n\nThe NHS website lists the same two questions, but puts the question about whether the person can make the specific decision first. Both sources set out the same two questions. Course note: assessing capacity is for the right professional, using your organisation's policy.\n\n## Communication comes first\n\nThe OPG guide says: \"Every effort should be made to find ways of communicating with someone before deciding that they lack the capacity to make a decision based solely on their inability to communicate.\" It says very few people lack capacity on this ground alone, and that in many cases \"such simple actions as blinking or squeezing a hand may be enough\".\n\n## Records\n\nThe guide says: \"An assessment must be made on the balance of probabilities - is it more likely than not that the person lacks capacity? You should be able to show in your records why you have come to the conclusion that the person lacks capacity to make the particular decision.\"\n\nIt also says: \"You should never express an opinion, without first conducting a proper assessment of the person’s capacity to make a decision.\"\n\n## Capacity can fluctuate\n\nThe guide gives an example of Ridwaan, who has dementia and whose capacity fluctuates. A care record notes that at lunch he lacked capacity to decide what to eat, and that staff will assess his capacity at each mealtime. The guide says an assessment of capacity must be \"decision-specific\".\n\n## What this means for admin staff\n\nThe OPG guide says you should never express an opinion on capacity without a proper assessment. Course suggestions:\n\n- **Do not comment on whether a person has capacity,** in notes, letters or conversations. Record facts, such as \"patient asked for the letter to be read aloud\".\n- **Help with communication,** because section 3(2) says an explanation in an appropriate way can make the difference.\n- **Pass on concerns** to the clinical team using your local process.",
+     "keyTerms": [
+      {
+       "term": "Impairment or disturbance",
+       "meaning": "An impairment of, or disturbance in the functioning of, the mind or brain. It can be permanent or temporary."
+      },
+      {
+       "term": "Understand",
+       "meaning": "The first ability in section 3(1): to understand the information relevant to the decision."
+      },
+      {
+       "term": "Retain",
+       "meaning": "To keep the information in mind. Retaining it for a short period only does not prevent a person being able to decide."
+      },
+      {
+       "term": "Use or weigh",
+       "meaning": "To use or weigh the information as part of making the decision."
+      },
+      {
+       "term": "Communicate",
+       "meaning": "To communicate the decision by talking, sign language or any other means."
+      },
+      {
+       "term": "Balance of probabilities",
+       "meaning": "Whether it is more likely than not that the person lacks capacity."
+      },
+      {
+       "term": "Decision-specific",
+       "meaning": "An assessment about the particular decision at a particular time."
+      }
+     ],
+     "example": "**Situation (made up):** Leon is a ward clerk at the fictional Brookvale NHS Trust. A daughter at the desk says: \"Write in her notes that Mum's lost capacity. She's got Alzheimer's.\"\n\n**What Leon does, step by step:**\n\n1. **He explains calmly** that he cannot record that. Capacity is assessed by the right professional, for a specific decision.\n2. **He notes the law in plain words:** section 2(3) says lack of capacity cannot be established merely by a condition.\n3. **He offers to pass her concern on** to the nurse in charge, so the team can consider it.\n4. **He records the facts only:** the daughter's concern and the time.\n5. **He tells the nurse in charge** before the end of his shift.\n\n**Why this is right:** the OPG guide says never to express an opinion on capacity without a proper assessment. Leon passes on the concern without labelling the patient.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Mental Capacity Act 2005, Section 3",
+       "url": "https://www.legislation.gov.uk/ukpga/2005/9/section/3",
+       "source": "legislation.gov.uk",
+       "section": "3 Inability to make decisions",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Mental Capacity Act 2005, Section 2",
+       "url": "https://www.legislation.gov.uk/ukpga/2005/9/section/2",
+       "source": "legislation.gov.uk",
+       "section": "2 People who lack capacity",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Making decisions: a guide for people who work in health and social care",
+       "url": "https://www.gov.uk/government/publications/health-and-social-care-workers-mental-capacity-act-decisions/making-decisions-about-your-health-welfare-or-finances",
+       "source": "GOV.UK (Office of the Public Guardian)",
+       "section": "The functional test of capacity",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Fact or opinion?",
+       "instructions": "1. Write ten made-up lines an admin worker might put in a record, such as 'Patient confused' or 'Patient asked for large print'.\n2. Mark each as fact or opinion.\n3. Rewrite each opinion as a fact you could observe, or remove it.\n4. Mark any line that comments on capacity, and explain why an admin worker should not write it.",
+       "doneWhen": "Ten lines are correctly marked, opinions are rewritten as facts, and capacity comments are removed with a reason.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under section 3(1), which of these is one of the four things a person must be able to do to make a decision?",
+       "kind": "choice",
+       "options": [
+        "Retain the information",
+        "Read and write",
+        "Speak English",
+        "Remember their NHS number"
+       ],
+       "answer": "Retain the information",
+       "explain": "Section 3(1)(b) is to retain the information."
+      },
+      {
+       "question": "Can a lack of capacity be established merely because of a person's age or appearance?",
+       "kind": "choice",
+       "options": [
+        "No, section 2(3) says it cannot",
+        "Yes, for people over 80",
+        "Yes, if a relative agrees",
+        "Only in hospital"
+       ],
+       "answer": "No, section 2(3) says it cannot",
+       "explain": "Section 2(3) says this."
+      },
+      {
+       "question": "A person can only retain information for a short time. Under section 3(3), what follows?",
+       "kind": "choice",
+       "options": [
+        "That does not prevent them being regarded as able to make the decision",
+        "They lack capacity",
+        "They cannot consent to anything",
+        "They need a court order"
+       ],
+       "answer": "That does not prevent them being regarded as able to make the decision",
+       "explain": "Section 3(3) says retaining information for a short period only does not prevent a person being able to decide."
+      },
+      {
+       "question": "How must any question about whether a person lacks capacity be decided under the MCA?",
+       "kind": "choice",
+       "options": [
+        "On the balance of probabilities",
+        "Beyond reasonable doubt",
+        "By a vote of relatives",
+        "By the receptionist"
+       ],
+       "answer": "On the balance of probabilities",
+       "explain": "Section 2(4) sets the balance of probabilities."
+      },
+      {
+       "question": "Does it matter whether the impairment or disturbance is permanent or temporary?",
+       "kind": "choice",
+       "options": [
+        "No, section 2(2) says it does not matter",
+        "Yes, only permanent counts",
+        "Yes, only temporary counts",
+        "Only if it lasts a year"
+       ],
+       "answer": "No, section 2(2) says it does not matter",
+       "explain": "Section 2(2) says this."
+      },
+      {
+       "question": "What does the OPG guide say before deciding someone lacks capacity only because they cannot communicate?",
+       "kind": "choice",
+       "options": [
+        "Every effort should be made to find ways of communicating with them",
+        "Ask a relative to decide",
+        "Record that they lack capacity",
+        "Book a court hearing"
+       ],
+       "answer": "Every effort should be made to find ways of communicating with them",
+       "explain": "The guide says every effort should be made to find ways of communicating."
+      },
+      {
+       "question": "A relative asks a receptionist to record that a patient 'has no capacity'. What should the receptionist do?",
+       "kind": "choice",
+       "options": [
+        "Not record an opinion on capacity, and pass the concern to the clinical team",
+        "Record it as asked",
+        "Tell the patient they have no capacity",
+        "Cancel the patient's appointments"
+       ],
+       "answer": "Not record an opinion on capacity, and pass the concern to the clinical team",
+       "explain": "The OPG guide says never to express an opinion on capacity without a proper assessment."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Explain the two questions in the test of capacity and the four abilities in section 3(1), in plain words.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Best interests and lasting powers of attorney",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can list the main points of the best interests checklist in section 4.",
+      "By the end you can name whose views must be taken into account under section 4(7).",
+      "By the end you can explain the two types of LPA and when each can be used.",
+      "By the end you can explain how to check the OPG registers and what it costs.",
+      "By the end you can describe an advance decision in one sentence."
+     ],
+     "details": "## Best interests: section 4\n\n[Section 4 of the Mental Capacity Act 2005](https://www.legislation.gov.uk/ukpga/2005/9/section/4) is called \"Best interests\". It sets out what a person must do when deciding what is in someone's best interests. In summary, they:\n\n- must not decide \"merely on the basis of\" the person's age or appearance, or a condition or behaviour \"which might lead others to make unjustified assumptions\";\n- \"must consider all the relevant circumstances\";\n- must consider whether the person is likely to have capacity at some time, and if so, when;\n- \"must, so far as reasonably practicable, permit and encourage the person to participate, or to improve his ability to participate, as fully as possible\";\n- must consider the person's \"past and present wishes and feelings (and, in particular, any relevant written statement made by him when he had capacity)\", their beliefs and values, and other factors they would be likely to consider.\n\nSection 4(7) says they must take into account, if it is practicable and appropriate to consult them, the views of:\n\n- \"(a) anyone named by the person as someone to be consulted\";\n- \"(b) anyone engaged in caring for the person or interested in his welfare\";\n- \"(c) any donee of a lasting power of attorney granted by the person\";\n- \"(d) any deputy appointed for the person by the court\".\n\nFor life-sustaining treatment, section 4(5) says the person deciding \"must not ... be motivated by a desire to bring about his death\".\n\nThe NHS website calls this \"a checklist\" and adds: \"It's vital to consult with others for their views about the person's best interests.\" ([Mental Capacity Act](https://www.nhs.uk/social-care-and-support/making-decisions-for-someone-else/mental-capacity-act/))\n\n## The least restrictive option\n\nThe NHS website says: \"Before you make a decision or act on behalf of someone who lacks capacity, always question if you can do something else that would interfere less with their basic rights and freedoms.\" It adds that \"sometimes it may be necessary to choose an option that is not the least restrictive alternative if that option is in the person's best interests\".\n\n## Lasting powers of attorney: section 9\n\n[Section 9](https://www.legislation.gov.uk/ukpga/2005/9/section/9) says a lasting power of attorney (LPA) is a power of attorney under which the donor gives the attorney authority to make decisions about the donor's \"personal welfare\" or \"property and affairs\", or both, \"and which includes authority to make such decisions in circumstances where P no longer has capacity\".\n\nAn LPA is not created unless, among other things, it is \"made and registered in accordance with Schedule 1\" and, when the donor signs it, the donor \"has reached 18 and has capacity to execute it\". Section 9(4) says an attorney's authority is subject to the principles in section 1 and the best interests rules in section 4.\n\n## The two types of LPA\n\nGOV.UK's guide, [Make, register or end a lasting power of attorney](https://www.gov.uk/power-of-attorney), says there are 2 types:\n\n- **Health and welfare:** for decisions about things like daily routine, medical care, moving into a care home and life-sustaining treatment. \"It can only be used when you’re unable to make your own decisions.\"\n- **Property and financial affairs:** for decisions about money and property, such as managing a bank account or paying bills. \"It can be used as soon as it’s registered, with your permission.\"\n\nAs of 2026-12-16, GOV.UK says: \"Applying to register an LPA costs £92 unless you get a reduction or exemption.\" Registration takes 8 to 10 weeks if there are no mistakes.\n\nThe NHS website adds that when acting under an LPA, an attorney must check whether the person has the capacity to make that particular decision themselves, and \"if they do, a personal welfare LPA cannot be used and the person must make the decision\".\n\n## Checking whether someone has an attorney or deputy\n\nGOV.UK's page [Find out if someone has an attorney, deputy or guardian acting for them](https://www.gov.uk/find-someones-attorney-deputy-or-guardian) explains how to apply to search the Office of the Public Guardian (OPG) registers. It says: \"This is a free service.\" It also says: \"OPG will respond within 5 working days.\" It may take longer if they contact you by post.\n\n## Deputies and the Court of Protection\n\nThe NHS website says the Court of Protection can appoint deputies to make health and welfare or financial decisions if the person lacks capacity. Deputies \"come into action when the court needs to delegate an ongoing series of decisions rather than one decision\".\n\n## Advance decisions\n\nThe NHS website says an advance decision is \"a legally binding decision that allows someone aged 18 or over, while still capable, to refuse specified medical treatment for a time in the future when they may lack capacity\". If it refuses life-sustaining treatment, it must be in writing, signed and witnessed, and state clearly that it applies even if life is at risk.\n\n## What this means for admin staff\n\nCourse suggestions:\n\n- **Record what you are told** about an LPA, deputy or advance decision, and pass it to the clinical team using your local process.\n- **Do not accept or reject documents yourself.** Your organisation will have a process for checking them.\n- **Remember the type matters.** GOV.UK lists medical care under the health and welfare LPA, and money and property under the property and financial affairs LPA.",
+     "keyTerms": [
+      {
+       "term": "Best interests checklist",
+       "meaning": "The steps in section 4 of the MCA for deciding what is in a person's best interests."
+      },
+      {
+       "term": "Donor",
+       "meaning": "The person who makes a lasting power of attorney."
+      },
+      {
+       "term": "Attorney (donee)",
+       "meaning": "The person appointed under an LPA to make decisions for the donor."
+      },
+      {
+       "term": "Health and welfare LPA",
+       "meaning": "Covers things like daily routine, medical care and moving into a care home. It can only be used when the donor cannot decide."
+      },
+      {
+       "term": "Property and financial affairs LPA",
+       "meaning": "Covers money and property. It can be used as soon as it is registered, with the donor's permission."
+      },
+      {
+       "term": "Deputy",
+       "meaning": "A person appointed by the Court of Protection to make an ongoing series of decisions for someone who lacks capacity."
+      },
+      {
+       "term": "Office of the Public Guardian (OPG)",
+       "meaning": "The body that registers LPAs and keeps registers that can be searched for free."
+      },
+      {
+       "term": "Advance decision",
+       "meaning": "A legally binding decision by someone aged 18 or over to refuse specified treatment in future if they lack capacity."
+      }
+     ],
+     "example": "**Situation (made up):** Grace works in a GP practice admin team at the fictional Riverside Surgery. Mr Shah phones about his father's medication review. He says: \"I'm Dad's attorney, so you can talk to me about his treatment.\"\n\n**What Grace does, step by step:**\n\n1. **She asks which type of LPA it is.** He says it is for property and financial affairs.\n2. **She explains in plain words** that GOV.UK describes this type as being for decisions about money and property. GOV.UK lists medical care under the health and welfare type.\n3. **She checks the practice record** for any LPA details already held, and follows the practice process for confidentiality.\n4. **She passes the request to the GP,** noting what Mr Shah said about the LPA type.\n5. **She tells Mr Shah** that the GP will decide what can be discussed, and that his father can also be asked directly.\n\n**Why this is right:** the type of LPA matters. Grace records facts and leaves the decision to the GP, in line with the practice's confidentiality process.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Mental Capacity Act 2005, Section 4",
+       "url": "https://www.legislation.gov.uk/ukpga/2005/9/section/4",
+       "source": "legislation.gov.uk",
+       "section": "4 Best interests",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Make, register or end a lasting power of attorney",
+       "url": "https://www.gov.uk/power-of-attorney",
+       "source": "GOV.UK",
+       "section": "Overview",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Find out if someone has an attorney, deputy or guardian acting for them",
+       "url": "https://www.gov.uk/find-someones-attorney-deputy-or-guardian",
+       "source": "GOV.UK",
+       "section": "Find out if someone has an attorney, deputy or guardian acting for them",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 3,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Giving someone power of attorney",
+       "url": "https://www.nhs.uk/social-care-and-support/making-decisions-for-someone-else/giving-someone-power-of-attorney/",
+       "source": "NHS website",
+       "section": "Lasting Power of Attorney (LPA)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "LPA or not?",
+       "instructions": "1. Write six made-up calls from relatives who say they can act for a patient: two with a health and welfare LPA, two with a property and financial affairs LPA, one with a court-appointed deputy and one with no legal role.\n2. For each, write what the GOV.UK or NHS pages say the role covers.\n3. Write what you would record and who you would pass it to, using 'follow your local process'.",
+       "doneWhen": "Six calls are handled with the correct description of each role and a correct admin action.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under section 4(7), whose views must be taken into account, if practicable and appropriate?",
+       "kind": "choice",
+       "options": [
+        "Anyone named by the person, carers, any LPA attorney and any court-appointed deputy",
+        "Only the GP",
+        "Only the oldest relative",
+        "Only the hospital manager"
+       ],
+       "answer": "Anyone named by the person, carers, any LPA attorney and any court-appointed deputy",
+       "explain": "Section 4(7) lists these four groups."
+      },
+      {
+       "question": "What must a best interests decision not be based merely on?",
+       "kind": "choice",
+       "options": [
+        "The person's age or appearance, or a condition or behaviour that might lead to unjustified assumptions",
+        "The person's wishes",
+        "The person's beliefs",
+        "The views of carers"
+       ],
+       "answer": "The person's age or appearance, or a condition or behaviour that might lead to unjustified assumptions",
+       "explain": "Section 4(1) says this."
+      },
+      {
+       "question": "When can a health and welfare LPA be used?",
+       "kind": "choice",
+       "options": [
+        "Only when the donor is unable to make their own decisions",
+        "As soon as it is signed",
+        "Only after the donor dies",
+        "At any time the attorney chooses"
+       ],
+       "answer": "Only when the donor is unable to make their own decisions",
+       "explain": "GOV.UK says it can only be used when you're unable to make your own decisions."
+      },
+      {
+       "question": "As of 2026-12-16, how much does GOV.UK say it costs to apply to register an LPA?",
+       "kind": "choice",
+       "options": [
+        "£92, unless you get a reduction or exemption",
+        "£0 for everyone",
+        "£500",
+        "£15"
+       ],
+       "answer": "£92, unless you get a reduction or exemption",
+       "explain": "GOV.UK says applying to register an LPA costs £92 unless you get a reduction or exemption."
+      },
+      {
+       "question": "What does it cost to apply to search the OPG registers?",
+       "kind": "choice",
+       "options": [
+        "Nothing, it is a free service",
+        "£92",
+        "£25",
+        "£10 per name"
+       ],
+       "answer": "Nothing, it is a free service",
+       "explain": "GOV.UK says this is a free service."
+      },
+      {
+       "question": "How old must a donor be when signing an LPA, under section 9?",
+       "kind": "choice",
+       "options": [
+        "18",
+        "16",
+        "21",
+        "65"
+       ],
+       "answer": "18",
+       "explain": "Section 9(2)(c) says the donor must have reached 18 and have capacity."
+      },
+      {
+       "question": "What does an advance decision allow?",
+       "kind": "choice",
+       "options": [
+        "Someone aged 18 or over, while capable, to refuse specified treatment for a time in the future when they may lack capacity",
+        "A relative to choose treatment",
+        "A doctor to refuse to treat",
+        "A child to consent"
+       ],
+       "answer": "Someone aged 18 or over, while capable, to refuse specified treatment for a time in the future when they may lack capacity",
+       "explain": "This is the NHS website's description."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Explain the difference between a health and welfare LPA and a property and financial affairs LPA, and when each can be used.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l4",
+     "title": "Deprivation of liberty: DoLS and the status of LPS",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can explain what the Deprivation of Liberty Safeguards are and who applies.",
+      "By the end you can summarise the 2 June 2026 Supreme Court judgment as described by DHSC.",
+      "By the end you can state that DoLS still apply in hospitals and care homes, as of 2026-12-16.",
+      "By the end you can explain the status of the Liberty Protection Safeguards, with dates."
+     ],
+     "details": "## What DoLS are\n\nThe NHS website explains: \"In certain cases, the restrictions placed upon a person who lacks capacity may amount to 'deprivation of liberty'. This must be judged on a case-by-case basis.\" It says that where it appears a deprivation of liberty might happen, \"the provider of care (usually a hospital or a care home) has to apply to their local authority\". If the local authority finds it is in the person's best interests, it grants a legal authorisation. \"This system is known as the Deprivation of Liberty Safeguards.\" ([Mental Capacity Act](https://www.nhs.uk/social-care-and-support/making-decisions-for-someone-else/mental-capacity-act/))\n\n## The 2026 Supreme Court judgment\n\nDHSC's update, [UK Supreme Court 2026 judgment on what constitutes a deprivation of liberty](https://www.gov.uk/government/publications/changes-to-the-definition-of-deprivation-of-liberty/uk-supreme-court-2026-judgment-on-what-constitutes-a-deprivation-of-liberty), says: \"On 2 June 2026, the Supreme Court published a judgment changing the definition of deprivation of liberty.\" It adds: \"These changes apply with immediate effect and extend across the UK.\"\n\nBefore this, the 2014 Cheshire West judgment set an \"‘acid test’\". The update says that judgment \"concluded that someone is confined if they are under continuous supervision and control and are not free to leave\".\n\nThe update says the Supreme Court concluded that:\n\n- \"the Cheshire West 2014 judgment was incorrect\";\n- instead of a single acid test, the assessment \"must now consider multiple factors - that is, it is multifactorial\";\n- the starting point is the person's specific situation, taking into account \"the type, duration, effects and manner of implementation of restrictions\", and \"crucially, no single factor is determinative\";\n- \"A person can give valid consent if they are conscious of their environment, have a basic level of understanding and are capable of expressing a view that they accept and/or are happy with the situation. However, if there is serious doubt, no conclusion of valid consent can be drawn\".\n\nThe update also says \"there is no longer an acid test\" for the objective element. It adds that \"Any objection would point towards a deprivation of liberty\", with examples such as attempts to leave, or pushing staff away when care is given.\n\n## DoLS still apply\n\nThe update is clear: \"Where there is reason to believe that a person is deprived of their liberty, the DoLS process still applies in hospitals and care homes, and the court process still applies in other settings.\"\n\nWhere practitioners are in doubt about whether someone is objecting, \"a referral should be made to the local authority for consideration of a DoLS authorisation, or the Court of Protection\".\n\nIt explains that \"the supervisory body is the local authority\". It also says local authorities should ensure that \"essential safeguards such as independent advocacy and access to an appointed relevant person’s representative (RPR) continue where applicable\".\n\nThe parent page, [Changes to the definition of deprivation of liberty](https://www.gov.uk/government/publications/changes-to-the-definition-of-deprivation-of-liberty), was published on 15 June 2026 and last updated on 22 September 2026.\n\n## The DoLS code of practice\n\nThe Office of the Public Guardian published the [Deprivation of Liberty Code of Practice](https://www.gov.uk/government/publications/deprivation-of-liberty-code-of-practice) on GOV.UK on 2 June 2026. The DHSC update says: \"The DoLS code of practice was originally published in 2008 before the judgment in Cheshire West 2014. The 2008 code of practice was republished on 2 June 2026.\" It adds that chapter 2 \"does not reflect fully the Supreme Court’s 2026 decision\".\n\n## The status of the Liberty Protection Safeguards (LPS)\n\nLPS were meant to replace DoLS. The DHSC collection page says: \"The Liberty Protection Safeguards (LPS) were introduced in the Mental Capacity (Amendment) Act 2019.\" It says LPS will provide protection for people aged 16 and above, and that \"The government has committed to bringing LPS into force to replace the Deprivation of Liberty Safeguards (DoLS).\" It also says: \"In December 2021, we announced a delay to the implementation of LPS.\" ([Mental Capacity (Amendment) Act 2019: Liberty Protection Safeguards (LPS)](https://www.gov.uk/government/collections/mental-capacity-amendment-act-2019-liberty-protection-safeguards-lps)) That page was last updated on 14 June 2022.\n\nOn legislation.gov.uk, [section 1 of the Mental Capacity (Amendment) Act 2019](https://www.legislation.gov.uk/ukpga/2019/18/section/1), which sets up the new authorisation scheme, says: \"This version of this provision is prospective.\"\n\nOn 18 October 2025, a DHSC press release, [Improved safeguarding and protections for vulnerable people](https://www.gov.uk/government/news/improved-safeguarding-and-protections-for-vulnerable-people), said: \"A consultation on the Liberty Protection Safeguards will be launched in the first half of next year\". It also said: \"The last time the Mental Capacity Act Code of Practice and Liberty Protection Safeguards were consulted on was in 2022, which did not lead to any changes.\"\n\n**Summary, as of 2026-12-16:** LPS are in an Act passed in 2019, but legislation.gov.uk shows the main provision as prospective, and the official pages above say DoLS still apply. Check GOV.UK for any later news before relying on this.\n\n## What this means for admin staff\n\nCourse suggestions:\n\n- **Do not decide whether someone is deprived of their liberty.** The update says this needs an assessment of many factors.\n- **Pass on what you see,** such as a patient repeatedly trying to leave, to the nurse in charge, using your local process.\n- **Help with paperwork** for DoLS applications only as your local process says.",
+     "keyTerms": [
+      {
+       "term": "Deprivation of Liberty Safeguards (DoLS)",
+       "meaning": "The system where a hospital or care home applies to the local authority to authorise a deprivation of liberty."
+      },
+      {
+       "term": "Supervisory body",
+       "meaning": "In DoLS, the local authority."
+      },
+      {
+       "term": "Acid test",
+       "meaning": "The 2014 Cheshire West test. The 2026 judgment said Cheshire West was incorrect, and there is no longer an acid test."
+      },
+      {
+       "term": "Multifactorial assessment",
+       "meaning": "An assessment of many factors, such as the type, duration, effects and manner of restrictions. No single factor is determinative."
+      },
+      {
+       "term": "Relevant person's representative (RPR)",
+       "meaning": "A safeguard local authorities should ensure continues where applicable."
+      },
+      {
+       "term": "Liberty Protection Safeguards (LPS)",
+       "meaning": "The planned replacement for DoLS in the Mental Capacity (Amendment) Act 2019. The main provision was shown as prospective as of 2026-12-16."
+      },
+      {
+       "term": "Prospective",
+       "meaning": "legislation.gov.uk says a version of a provision is prospective where it has never come into force, or where its changes have no date yet appointed to come into force."
+      }
+     ],
+     "example": "**Situation (made up):** Femi is a ward clerk on an older people's ward at the fictional Brookvale NHS Trust. Over two days he sees Mrs Doyle, who has dementia, try to leave the ward several times. Staff bring her back each time. Her son asks Femi: \"Are they allowed to keep her here?\"\n\n**What Femi does, step by step:**\n\n1. **He does not give a legal answer.** Whether this is a deprivation of liberty needs a multifactorial assessment.\n2. **He tells the nurse in charge** what he has seen, with dates and times. The DHSC update gives attempts to leave as a sign of objection.\n3. **He tells the son** that the nurse in charge will speak with him.\n4. **He follows the ward's process** if asked to help with paperwork for a DoLS application to the local authority.\n\n**Why this is right:** the DHSC update says DoLS still apply in hospitals where there is reason to believe a person is deprived of their liberty, and that objection points towards a deprivation of liberty. Femi passes on facts so the right people can decide.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "UK Supreme Court 2026 judgment on what constitutes a deprivation of liberty",
+       "url": "https://www.gov.uk/government/publications/changes-to-the-definition-of-deprivation-of-liberty/uk-supreme-court-2026-judgment-on-what-constitutes-a-deprivation-of-liberty",
+       "source": "GOV.UK (DHSC)",
+       "section": "The 2026 judgment",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Deprivation of Liberty Code of Practice",
+       "url": "https://www.gov.uk/government/publications/deprivation-of-liberty-code-of-practice",
+       "source": "GOV.UK (Office of the Public Guardian)",
+       "section": "Details",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 3,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Mental Capacity (Amendment) Act 2019: Liberty Protection Safeguards (LPS)",
+       "url": "https://www.gov.uk/government/collections/mental-capacity-amendment-act-2019-liberty-protection-safeguards-lps",
+       "source": "GOV.UK (DHSC)",
+       "section": "Mental Capacity (Amendment) Act 2019: Liberty Protection Safeguards (LPS)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Improved safeguarding and protections for vulnerable people",
+       "url": "https://www.gov.uk/government/news/improved-safeguarding-and-protections-for-vulnerable-people",
+       "source": "GOV.UK (DHSC press release, 18 October 2025)",
+       "section": "Improved safeguarding and protections for vulnerable people",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "DoLS and LPS timeline",
+       "instructions": "1. Make a timeline with these dates: 2008 (DoLS code first published), 2014 (Cheshire West), 2019 (Mental Capacity (Amendment) Act), December 2021 (LPS delay), 2022 (consultation), 18 October 2025 (press release), 2 June 2026 (judgment and code republished), 15 June 2026 (DHSC update).\n2. Next to each, write one line on what happened, using the GOV.UK pages.\n3. Write two sentences on what applies today, and add 'as of' with the date you checked.",
+       "doneWhen": "The timeline has all eight dates with correct events, and the summary says DoLS still apply with a checked date.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under DoLS, who does the provider of care (usually a hospital or care home) apply to?",
+       "kind": "choice",
+       "options": [
+        "The local authority",
+        "The Court of Appeal",
+        "NHS England",
+        "The patient's GP"
+       ],
+       "answer": "The local authority",
+       "explain": "The NHS website says the provider has to apply to their local authority."
+      },
+      {
+       "question": "What did the Supreme Court decide on 2 June 2026, according to DHSC?",
+       "kind": "choice",
+       "options": [
+        "The Cheshire West 2014 judgment was incorrect, and the assessment is now multifactorial",
+        "DoLS were abolished",
+        "LPS came into force",
+        "Nothing changed"
+       ],
+       "answer": "The Cheshire West 2014 judgment was incorrect, and the assessment is now multifactorial",
+       "explain": "The DHSC update lists these conclusions."
+      },
+      {
+       "question": "As of 2026-12-16, do DoLS still apply in hospitals and care homes?",
+       "kind": "choice",
+       "options": [
+        "Yes, where there is reason to believe a person is deprived of their liberty",
+        "No, they ended on 2 June 2026",
+        "Only in Wales",
+        "Only for children"
+       ],
+       "answer": "Yes, where there is reason to believe a person is deprived of their liberty",
+       "explain": "The DHSC update says the DoLS process still applies in hospitals and care homes."
+      },
+      {
+       "question": "In the DHSC update, what would any objection point towards?",
+       "kind": "choice",
+       "options": [
+        "A deprivation of liberty",
+        "Valid consent",
+        "No need for assessment",
+        "Discharge"
+       ],
+       "answer": "A deprivation of liberty",
+       "explain": "The update says any objection would point towards a deprivation of liberty."
+      },
+      {
+       "question": "When was the 2008 DoLS code of practice republished?",
+       "kind": "choice",
+       "options": [
+        "2 June 2026",
+        "1 October 2007",
+        "17 March 2022",
+        "18 October 2025"
+       ],
+       "answer": "2 June 2026",
+       "explain": "The DHSC update says the 2008 code was republished on 2 June 2026."
+      },
+      {
+       "question": "As of 2026-12-16, how does legislation.gov.uk describe section 1 of the Mental Capacity (Amendment) Act 2019?",
+       "kind": "choice",
+       "options": [
+        "Prospective",
+        "Repealed",
+        "In force since 2020",
+        "Expired"
+       ],
+       "answer": "Prospective",
+       "explain": "The page says this version of this provision is prospective."
+      },
+      {
+       "question": "What did the DHSC press release of 18 October 2025 say about an LPS consultation?",
+       "kind": "choice",
+       "options": [
+        "It will be launched in the first half of next year",
+        "It closed in 2025",
+        "It will never happen",
+        "It started in 2019"
+       ],
+       "answer": "It will be launched in the first half of next year",
+       "explain": "The press release said a consultation will be launched in the first half of next year."
+      },
+      {
+       "question": "In DoLS, which body is the supervisory body?",
+       "kind": "choice",
+       "options": [
+        "The local authority",
+        "The care home",
+        "The hospital ward",
+        "The patient's family"
+       ],
+       "answer": "The local authority",
+       "explain": "The DHSC update says the supervisory body is the local authority."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d4",
+       "question": "Explain the status of DoLS and LPS as of 2026-12-16, with the key dates and sources.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers the five principles of the Mental Capacity Act, the two-stage test of capacity, best interests and lasting powers of attorney, and DoLS and the status of LPS. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: an MCA guide for admin colleagues",
+       "instructions": "Use made-up examples only.\n\n1. Write a two-page guide called 'The Mental Capacity Act at the desk'.\n2. Include: the five principles; the two questions in the test of capacity and the four abilities in section 3(1); whose views count in best interests; the two types of LPA and how to check the OPG registers; and the status of DoLS and LPS with an 'as of' date.\n3. Name the source for each point (legislation.gov.uk, GOV.UK or the NHS website).\n4. Add a box called 'What admin staff do', with record, pass on and follow your local process.",
+       "doneWhen": "The guide covers all five points with sources, gives a dated status for DoLS and LPS, and never asks admin staff to judge capacity.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which principle says all practicable steps must be taken to help a person decide?",
+       "kind": "choice",
+       "options": [
+        "Principle 2, section 1(3)",
+        "Principle 5, section 1(6)",
+        "Principle 4, section 1(5)",
+        "Section 9"
+       ],
+       "answer": "Principle 2, section 1(3)",
+       "explain": "Section 1(3) sets this out.",
+       "topic": "The five principles of the Mental Capacity Act"
+      },
+      {
+       "question": "What age does the MCA apply from, according to the NHS website?",
+       "kind": "choice",
+       "options": [
+        "16 and over",
+        "18 and over",
+        "21 and over",
+        "Any age"
+       ],
+       "answer": "16 and over",
+       "explain": "The NHS website says it applies to people aged 16 and over.",
+       "topic": "The five principles of the Mental Capacity Act"
+      },
+      {
+       "question": "Who do most trusts and local authorities have to give specialist advice on the MCA?",
+       "kind": "choice",
+       "options": [
+        "A Mental Capacity Act lead",
+        "A Prevent lead",
+        "A PALS officer",
+        "A Caldicott guardian"
+       ],
+       "answer": "A Mental Capacity Act lead",
+       "explain": "The NHS website says most have a Mental Capacity Act lead.",
+       "topic": "The five principles of the Mental Capacity Act"
+      },
+      {
+       "question": "Which principle covers the less restrictive option?",
+       "kind": "choice",
+       "options": [
+        "Section 1(6)",
+        "Section 1(2)",
+        "Section 1(4)",
+        "Section 3(1)"
+       ],
+       "answer": "Section 1(6)",
+       "explain": "Section 1(6) is about a less restrictive way.",
+       "topic": "The five principles of the Mental Capacity Act"
+      },
+      {
+       "question": "Which is a practicable step listed on the NHS website?",
+       "kind": "choice",
+       "options": [
+        "Choosing a time of day when the person's understanding is better",
+        "Deciding for them",
+        "Asking only the doctor",
+        "Booking the earliest slot without asking"
+       ],
+       "answer": "Choosing a time of day when the person's understanding is better",
+       "explain": "The NHS website lists particular times of day.",
+       "topic": "The five principles of the Mental Capacity Act"
+      },
+      {
+       "question": "A diagnosis of dementia on the record means what for a specific decision?",
+       "kind": "choice",
+       "options": [
+        "It does not necessarily mean the person lacks capacity for that decision",
+        "The person lacks capacity for all decisions",
+        "The family decides",
+        "The person can never consent"
+       ],
+       "answer": "It does not necessarily mean the person lacks capacity for that decision",
+       "explain": "The NHS website says this.",
+       "topic": "The five principles of the Mental Capacity Act"
+      },
+      {
+       "question": "Which section of the MCA is called 'Inability to make decisions'?",
+       "kind": "choice",
+       "options": [
+        "Section 3",
+        "Section 1",
+        "Section 4",
+        "Section 9"
+       ],
+       "answer": "Section 3",
+       "explain": "Section 3 has this heading.",
+       "topic": "The two-stage test of capacity"
+      },
+      {
+       "question": "Which is NOT one of the four abilities in section 3(1)?",
+       "kind": "choice",
+       "options": [
+        "To write the decision down",
+        "To understand the information",
+        "To use or weigh the information",
+        "To communicate the decision"
+       ],
+       "answer": "To write the decision down",
+       "explain": "Writing is not required. Communication can be by any means.",
+       "topic": "The two-stage test of capacity"
+      },
+      {
+       "question": "Under section 3(2), when is a person not regarded as unable to understand?",
+       "kind": "choice",
+       "options": [
+        "If they can understand an explanation given in a way appropriate to their circumstances",
+        "Only if they understand written English",
+        "Only if a relative explains",
+        "Never"
+       ],
+       "answer": "If they can understand an explanation given in a way appropriate to their circumstances",
+       "explain": "Section 3(2) says this, including simple language or visual aids.",
+       "topic": "The two-stage test of capacity"
+      },
+      {
+       "question": "What standard of proof applies to whether a person lacks capacity?",
+       "kind": "choice",
+       "options": [
+        "The balance of probabilities",
+        "Beyond reasonable doubt",
+        "Certainty",
+        "A majority vote"
+       ],
+       "answer": "The balance of probabilities",
+       "explain": "Section 2(4) says the balance of probabilities.",
+       "topic": "The two-stage test of capacity"
+      },
+      {
+       "question": "What does the OPG guide say about expressing an opinion on capacity?",
+       "kind": "choice",
+       "options": [
+        "Never without first conducting a proper assessment",
+        "Always give one",
+        "Only on the phone",
+        "Only if the family asks"
+       ],
+       "answer": "Never without first conducting a proper assessment",
+       "explain": "The guide says this.",
+       "topic": "The two-stage test of capacity"
+      },
+      {
+       "question": "The relevant information for a decision includes what, under section 3(4)?",
+       "kind": "choice",
+       "options": [
+        "The reasonably foreseeable consequences of deciding one way or another, or not deciding",
+        "Only the cost",
+        "Only the date",
+        "Only what the family wants"
+       ],
+       "answer": "The reasonably foreseeable consequences of deciding one way or another, or not deciding",
+       "explain": "Section 3(4) says this.",
+       "topic": "The two-stage test of capacity"
+      },
+      {
+       "question": "Under section 4, what must the person deciding encourage?",
+       "kind": "choice",
+       "options": [
+        "The person's participation as fully as possible",
+        "Quick decisions",
+        "The cheapest option",
+        "Silence"
+       ],
+       "answer": "The person's participation as fully as possible",
+       "explain": "Section 4(4) says to permit and encourage participation.",
+       "topic": "Best interests and lasting powers of attorney"
+      },
+      {
+       "question": "Whose views does section 4(7) include?",
+       "kind": "choice",
+       "options": [
+        "Any deputy appointed for the person by the court",
+        "The person's employer",
+        "A neighbour who has never met them",
+        "The receptionist"
+       ],
+       "answer": "Any deputy appointed for the person by the court",
+       "explain": "Section 4(7)(d) includes any court-appointed deputy.",
+       "topic": "Best interests and lasting powers of attorney"
+      },
+      {
+       "question": "When can a property and financial affairs LPA be used?",
+       "kind": "choice",
+       "options": [
+        "As soon as it is registered, with the donor's permission",
+        "Only when the donor lacks capacity",
+        "Only after death",
+        "Never"
+       ],
+       "answer": "As soon as it is registered, with the donor's permission",
+       "explain": "GOV.UK says it can be used as soon as it is registered, with your permission.",
+       "topic": "Best interests and lasting powers of attorney"
+      },
+      {
+       "question": "How long does GOV.UK say LPA registration takes if there are no mistakes?",
+       "kind": "choice",
+       "options": [
+        "8 to 10 weeks",
+        "1 day",
+        "1 year",
+        "5 working days"
+       ],
+       "answer": "8 to 10 weeks",
+       "explain": "GOV.UK says 8 to 10 weeks.",
+       "topic": "Best interests and lasting powers of attorney"
+      },
+      {
+       "question": "How quickly does GOV.UK say OPG will respond to a register search?",
+       "kind": "choice",
+       "options": [
+        "Within 5 working days",
+        "Within 8 to 10 weeks",
+        "Within 1 year",
+        "Immediately"
+       ],
+       "answer": "Within 5 working days",
+       "explain": "GOV.UK says OPG will respond within 5 working days.",
+       "topic": "Best interests and lasting powers of attorney"
+      },
+      {
+       "question": "An attorney under a personal welfare LPA finds the person has capacity for this decision. What does the NHS website say?",
+       "kind": "choice",
+       "options": [
+        "The LPA cannot be used and the person must make the decision",
+        "The attorney decides anyway",
+        "A court must decide",
+        "The GP decides"
+       ],
+       "answer": "The LPA cannot be used and the person must make the decision",
+       "explain": "The NHS website says this.",
+       "topic": "Best interests and lasting powers of attorney"
+      },
+      {
+       "question": "An advance decision refusing life-sustaining treatment must be what?",
+       "kind": "choice",
+       "options": [
+        "In writing, signed and witnessed, and state it applies even if life is at risk",
+        "Spoken to a receptionist",
+        "Sent by text",
+        "Agreed by the family"
+       ],
+       "answer": "In writing, signed and witnessed, and state it applies even if life is at risk",
+       "explain": "The NHS website lists these requirements.",
+       "topic": "Best interests and lasting powers of attorney"
+      },
+      {
+       "question": "What 2014 judgment set the 'acid test'?",
+       "kind": "choice",
+       "options": [
+        "Cheshire West",
+        "Gillick",
+        "Montgomery",
+        "Bolam"
+       ],
+       "answer": "Cheshire West",
+       "explain": "The DHSC update names Cheshire West 2014.",
+       "topic": "Deprivation of liberty: DoLS and the status of LPS"
+      },
+      {
+       "question": "According to the DHSC update, is any single factor determinative in deciding deprivation of liberty?",
+       "kind": "choice",
+       "options": [
+        "No, no single factor is determinative",
+        "Yes, being in a locked ward",
+        "Yes, age",
+        "Yes, diagnosis"
+       ],
+       "answer": "No, no single factor is determinative",
+       "explain": "The update says crucially, no single factor is determinative.",
+       "topic": "Deprivation of liberty: DoLS and the status of LPS"
+      },
+      {
+       "question": "Where there is doubt whether a person is objecting, where does the DHSC update say a referral should be made?",
+       "kind": "choice",
+       "options": [
+        "To the local authority for consideration of a DoLS authorisation, or the Court of Protection",
+        "To PALS",
+        "To the Ombudsman",
+        "Nowhere"
+       ],
+       "answer": "To the local authority for consideration of a DoLS authorisation, or the Court of Protection",
+       "explain": "The update says this.",
+       "topic": "Deprivation of liberty: DoLS and the status of LPS"
+      },
+      {
+       "question": "Which Act introduced the Liberty Protection Safeguards?",
+       "kind": "choice",
+       "options": [
+        "The Mental Capacity (Amendment) Act 2019",
+        "The Care Act 2014",
+        "The Health and Care Act 2022",
+        "The Mental Health Act 1983"
+       ],
+       "answer": "The Mental Capacity (Amendment) Act 2019",
+       "explain": "The DHSC collection page says this.",
+       "topic": "Deprivation of liberty: DoLS and the status of LPS"
+      },
+      {
+       "question": "When did the government announce a delay to LPS implementation?",
+       "kind": "choice",
+       "options": [
+        "December 2021",
+        "June 2026",
+        "October 2025",
+        "March 2019"
+       ],
+       "answer": "December 2021",
+       "explain": "The DHSC collection page says December 2021.",
+       "topic": "Deprivation of liberty: DoLS and the status of LPS"
+      },
+      {
+       "question": "What safeguards should local authorities ensure continue, according to the DHSC update?",
+       "kind": "choice",
+       "options": [
+        "Independent advocacy and access to an appointed relevant person's representative (RPR)",
+        "Free parking",
+        "Private rooms",
+        "Weekly court hearings"
+       ],
+       "answer": "Independent advocacy and access to an appointed relevant person's representative (RPR)",
+       "explain": "The update names these safeguards.",
+       "topic": "Deprivation of liberty: DoLS and the status of LPS"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
