@@ -37,7 +37,7 @@ const builtInCourses = <BuiltInCourse>[
   ),
   BuiltInCourse(
     title: 'NHS and HSC digital roles',
-    about: 'From admin into digital and data: national systems, data rules, Excel to Power BI, service desk, cyber security and clinical coding. Free sources first.',
+    about: 'From admin into digital and data: national systems, data rules, Excel to Power BI, service desk, cyber security, clinical coding, clinical safety and projects. Free sources first.',
     modules: [
       'assets/plans/nhs-digital/module-1.json',
       'assets/plans/nhs-digital/module-2.json',
@@ -45,6 +45,9 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/nhs-digital/module-4.json',
       'assets/plans/nhs-digital/module-5.json',
       'assets/plans/nhs-digital/module-6.json',
+      'assets/plans/nhs-digital/module-7.json',
+      'assets/plans/nhs-digital/module-8.json',
+      'assets/plans/nhs-digital/module-9.json',
     ],
   ),
 ];

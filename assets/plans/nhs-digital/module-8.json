@@ -1,0 +1,1046 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS and HSC digital roles",
+  "goal": "Move from NHS admin into a digital or data job in the NHS in England or HSC in Northern Ireland.",
+  "overview": {
+   "job": "NHS or HSC digital and data roles, such as data officer, information analyst or digital support (Band 3 to 5)",
+   "personSpec": [
+    "Knows the national digital services and systems used in the NHS and HSC",
+    "Applies data security, data quality and the national data opt-out in daily work",
+    "Builds tables, PivotTables and Power BI reports from health data",
+    "Logs and handles incidents and requests on a service desk",
+    "Spots phishing and follows cyber security good practice",
+    "Understands SNOMED CT, ICD-10 and OPCS-4 and the clinical coder role",
+    "Understands digital clinical safety (DCB0129 and DCB0160) and the clinical safety officer role",
+    "Uses project, improvement (PDSA) and agile basics",
+    "Writes a supporting statement and builds evidence for a digital role"
+   ],
+   "entryLevel": "For people who already work in NHS or HSC admin, or have done the NHS administrator course. Basic Excel helps.",
+   "hours": 57,
+   "schedule": "At 8 to 10 hours a week, about 7 weeks. Take the modules in order:\n\n- Module 1: about 6 hours\n- Module 2: about 6 hours\n- Module 3: about 9 hours\n- Module 4: about 6 hours\n- Module 5: about 6 hours\n- Module 6: about 6 hours\n- Module 7: about 6 hours\n- Module 8: about 6 hours\n- Module 9: about 6 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Digital and data roles keep learning on the job. Ask your manager which training your team expects, such as Microsoft certification or the NHS Digital Academy's programmes.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "8. Project and change basics",
+   "kind": "course",
+   "hours": 6,
+   "summary": "This module teaches the **basics of projects and change** used across NHS and digital teams. It uses free NHS improvement tools and the free GOV.UK Service Manual.\n\nYou will learn:\n\n- what a **project** is, and the QSIR **six stage approach**;\n- the **model for improvement** and **PDSA** cycles for testing change safely;\n- how to do a **stakeholder analysis**;\n- **agile** basics: phases, team meetings and **user stories**.\n\nPaid qualifications such as PRINCE2 and AgilePM are mentioned by name and price only. You do not need them for this course.\n\n**Why it matters for the job:** many project tasks, such as keeping logs, booking meetings and tracking actions, build on admin skills you already have.",
+   "topics": [
+    {
+     "id": "m8-l1",
+     "title": "Projects and the six stage approach",
+     "minutes": 45,
+     "outcomes": [
+      "By the end you can explain how a project differs from day-to-day work.",
+      "By the end you can name the six stages in the QSIR project management approach.",
+      "By the end you can describe a project charter, project board, logs and gateway criteria.",
+      "By the end you can turn an action plan into a scheduled plan."
+     ],
+     "details": "## Free NHS improvement tools\n\nThe Quality, Service Improvement and Redesign (QSIR) tools are on the Aqua NHS website. The old NHS England QSIR tools link now redirects there. The QSIR Tools page describes them as \"a comprehensive collection of proven quality, service improvement and redesign tools\" ([QSIR Tools](https://aqua.nhs.uk/QSIR/)). The guides used in this module are PDFs marked \"NHS England and NHS Improvement\".\n\nThis module uses three of them, plus the GOV.UK Service Manual for agile.\n\n## What a project is\n\nThe QSIR guide *Project management: an overview* starts with a clear definition ([Project management: an overview](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-project-management-an-overview.pdf)):\n\n- \"Projects are the way that organisations accomplish change and specific objectives.\"\n- They \"are directed to a clear and planned ending (with specific outcomes and definite start and end dates), not at maintaining a continuous activity.\"\n- \"Projects are one-off and unique.\"\n- \"For example, building a hotel is a project. Running it, once it is built, is a day-to-day process.\"\n\nIn an NHS setting, moving a clinic to a new booking system is a project. Booking patients every day afterwards is business as usual.\n\n## The six stage approach\n\nThe guide says: \"The six stage project management approach illustrated in figure 1 below provides a framework for managing improvement projects in the NHS.\" It also says: \"It is important to realise that this guide is a suggested approach as each project is unique.\"\n\nIt notes you can use other approaches too, \"eg the six stage project management approach outlined below or PRINCE2\" (from a longer sentence).\n\nHere are the six stages, with the desired output the guide gives for each:\n\n| Stage | Question | Desired output (quoted) |\n|---|---|---|\n| 1. Start out | What is the opportunity or problem? | \"clear scope of the problem and support for the improvement activity.\" |\n| 2. Define and scope | What is the current situation? | \"the current situation is understood and shared in a format appropriate to the size of the project.\" |\n| 3. Measure and understand | What are the benefits and impacts? | \"measures are identified to determine whether the change is an improvement.\" |\n| 4. Design and plan | What does the future look like? | \"clear and shared understanding of the future and agreed action plan.\" |\n| 5. Implement | Action planning and reporting | \"an implemented improvement plan.\" |\n| 6. Handover and sustain | Deployment and business as usual | \"the improvement has become `business as usual' with benefits realised, shared learning and a plan for sustainability.\" |\n\n## Key project documents and roles\n\nThe guide mentions several documents and roles you will meet in NHS projects:\n\n- **Project charter.** \"By outlining the opportunity or problem in a simple document, you can gain buy-in and support for the improvement work (eg from a senior sponsor) and initiate the project.\" It says: \"For example, you may use a project charter.\"\n- **Project initiation document.** \"More technical and complex projects may use a project initiation document.\"\n- **Project board.** \"Obtain agreement from a few of these key individuals to act as a project board for the progress of the work.\" It adds: \"This board should include the project sponsor and the project lead.\"\n- **Logs.** \"Establish a way to identify all the issues and potential risks.\" \"Develop risk and issue logs to record these.\" \"A lessons learnt log will be helpful.\" \"The logs should be updated throughout the life of the project.\"\n- **Gateway criteria.** \"The gateway criteria will help to ensure that the project only moves to the next stage if certain criteria are met.\"\n\n## Action plans\n\nIn stage 4, the guide says: \"For each task, produce a list of all the activities required to deliver it.\" \"This is often called an action plan.\" Then: \"Having produced an action plan, the next stage is to put some target dates against these actions and decide who undertakes them.\" \"This provides a scheduled plan.\"\n\nIt warns that software \"may make the plan appear complicated so make sure you have a simple visual version for those who do not need to see the detail.\"\n\n## Where admin skills fit\n\nMany of these tasks use skills you already have from admin work:\n\n- keeping logs and documents up to date;\n- booking meetings and taking notes;\n- tracking actions and dates;\n- writing short, clear updates.\n\nModule 9 looks at digital roles, including delivery roles.\n\n## Made-up example\n\nA fictional GP practice wants to cut the number of letters returned undelivered.\n\n1. **Start out:** the practice manager agrees the problem and a sponsor.\n2. **Define and scope:** the team maps how addresses are updated now.\n3. **Measure and understand:** they count returned letters each week as a baseline.\n4. **Design and plan:** they write an action plan with owners and dates.\n5. **Implement:** they try the changes and record issues in a log.\n6. **Handover and sustain:** the new process becomes part of normal work, and they keep counting.",
+     "keyTerms": [
+      {
+       "term": "Project",
+       "meaning": "A one-off, unique piece of work directed to a clear and planned ending, with specific outcomes and definite start and end dates."
+      },
+      {
+       "term": "Six stage approach",
+       "meaning": "Start out; define and scope; measure and understand; design and plan; implement; handover and sustain."
+      },
+      {
+       "term": "Project charter",
+       "meaning": "A simple document outlining the opportunity or problem, used to gain buy-in and initiate the project."
+      },
+      {
+       "term": "Project initiation document",
+       "meaning": "A document more technical and complex projects may use instead of a project charter."
+      },
+      {
+       "term": "Project board",
+       "meaning": "A few key individuals overseeing the progress of the work, including the project sponsor and the project lead."
+      },
+      {
+       "term": "Risk and issue logs",
+       "meaning": "Logs recording potential risks and issues, updated throughout the life of the project."
+      },
+      {
+       "term": "Gateway criteria",
+       "meaning": "Criteria that make sure a project only moves to the next stage if they are met."
+      },
+      {
+       "term": "Action plan",
+       "meaning": "A list of all the activities required to deliver each task."
+      }
+     ],
+     "example": "**Situation (made up):** Nadia is a Band 4 project support officer at the fictional Meadow ICB. A new project to move GP practices onto a shared online form has just started.\n\n**What Nadia does, step by step:**\n\n1. **Sets up the logs:** a risk log, an issue log and a lessons learnt log.\n2. **Drafts the project charter** with the project lead, starting with the overall aims.\n3. **Books the first project board,** making sure the sponsor and project lead can attend.\n4. **Turns the action plan into a scheduled plan,** adding owners and target dates.\n5. **Makes a one-page visual version** of the plan for people who do not need the detail.\n6. **Updates the logs** after every meeting.\n\n**Why this is right:** Nadia uses the documents and habits the QSIR guide describes, and her admin skills keep the project organised.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "QSIR Tools",
+       "url": "https://aqua.nhs.uk/QSIR/",
+       "source": "Aqua NHS",
+       "section": "QSIR Tools",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Project management: an overview",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-project-management-an-overview.pdf",
+       "source": "NHS England and NHS Improvement (QSIR, hosted by Aqua)",
+       "section": "The six stage project management approach",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 25,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Map a project to the six stages",
+       "instructions": "1. Pick a small made-up improvement at work, such as reducing returned letters.\n2. Write one or two sentences for each of the six stages.\n3. List the documents you would keep (charter, logs, action plan).\n4. Write who would sit on the project board.",
+       "doneWhen": "All six stages are covered, the documents are sensible, and the board includes a sponsor and a project lead.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the QSIR guide say projects are?",
+       "kind": "choice",
+       "options": [
+        "The way that organisations accomplish change and specific objectives",
+        "Day-to-day activities",
+        "Only IT upgrades",
+        "Annual appraisals"
+       ],
+       "answer": "The way that organisations accomplish change and specific objectives",
+       "explain": "Project management: an overview."
+      },
+      {
+       "question": "Which is the first stage of the six stage approach?",
+       "kind": "choice",
+       "options": [
+        "Start out",
+        "Implement",
+        "Handover and sustain",
+        "Design and plan"
+       ],
+       "answer": "Start out",
+       "explain": "Project management: an overview."
+      },
+      {
+       "question": "Who should the project board include, according to the guide?",
+       "kind": "choice",
+       "options": [
+        "The project sponsor and the project lead",
+        "Only patients",
+        "Only the supplier",
+        "Nobody in particular"
+       ],
+       "answer": "The project sponsor and the project lead",
+       "explain": "Project management: an overview."
+      },
+      {
+       "question": "What do gateway criteria help ensure?",
+       "kind": "choice",
+       "options": [
+        "That the project only moves to the next stage if certain criteria are met",
+        "That staff get paid",
+        "That the project never ends",
+        "That logs are deleted"
+       ],
+       "answer": "That the project only moves to the next stage if certain criteria are met",
+       "explain": "Project management: an overview."
+      },
+      {
+       "question": "What is the desired output of stage 6, handover and sustain?",
+       "kind": "choice",
+       "options": [
+        "The improvement has become business as usual with benefits realised",
+        "A new project starts",
+        "The logs are deleted",
+        "The sponsor leaves"
+       ],
+       "answer": "The improvement has become business as usual with benefits realised",
+       "explain": "Project management: an overview."
+      },
+      {
+       "question": "What turns an action plan into a scheduled plan?",
+       "kind": "choice",
+       "options": [
+        "Putting target dates against the actions and deciding who undertakes them",
+        "Deleting half the actions",
+        "Printing it in colour",
+        "Sending it to patients"
+       ],
+       "answer": "Putting target dates against the actions and deciding who undertakes them",
+       "explain": "Project management: an overview."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m8-d1",
+       "question": "Explain the difference between a project and day-to-day work, with a made-up NHS example.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m8-l2",
+     "title": "The model for improvement and PDSA",
+     "minutes": 45,
+     "outcomes": [
+      "By the end you can state the three key questions of the model for improvement.",
+      "By the end you can describe the four stages of a PDSA cycle.",
+      "By the end you can plan a small-scale PDSA test using the guide's tips.",
+      "By the end you can explain how PDSA fits into the implement stage of a project."
+     ],
+     "details": "## Testing change safely\n\nThe QSIR tools include the **model for improvement** with **Plan, Do, Study, Act (PDSA) cycles**. The QSIR guide explains them ([Plan, Do, Study, Act (PDSA) cycles and the model for improvement](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-pdsa-cycles-model-for-improvement.pdf)).\n\nIt says: \"The model for improvement provides a framework for developing, testing and implementing changes leading to improvement.\"\n\nIt adds: \"Using PDSA cycles enables you to test out changes on a small scale, building on the learning from these test cycles in a structured way before wholesale implementation.\" \"This way, the process of change is safer and less disruptive for patients and staff.\"\n\n## The three key questions\n\nThe guide says the framework \"includes three key questions to answer before testing an improvement concept and a process for testing change ideas.\" The questions are:\n\n1. \"What are we trying to accomplish? (The aims statement).\"\n2. \"How will we know if the change is an improvement? What measures of success will we use?\"\n3. \"What changes can we make that will result in improvement? (The change concepts to be tested).\"\n\nOn the first question, the guide says: \"Teams need to set clear and focused goals with measurable targets.\"\n\nOn the second, it says: \"The measures in this model are tools for learning and demonstrating improvement, not for judgement.\" Teams report progress \"on time series graphs known as run charts or statistical process control (SPC) charts\" (from a longer sentence).\n\n## The four stages of PDSA\n\nThe guide lists them:\n\n- **Plan** \"- the change to be tested or implemented\"\n- **Do** \"- carry out the test or change\"\n- **Study** \"- based on the measurable outcomes agreed before starting out, collect data before and after the change and reflect on the impact of the change and what was learned\"\n- **Act** \"- plan the next change cycle or full implementation.\"\n\n## The steps\n\nThe guide sets out three steps:\n\n- **Step 1:** \"Start by answering the three essential questions.\"\n- **Step 2:** \"You should now start the PDSA cycle.\" It says: \"There may be several PDSA cycles running sequentially (figure 3), or even simultaneously (figure 4).\"\n- **Step 3:** \"Record you PDSAs over time to capture the learning and to demonstrate the improvement journey, which is often lost or not recorded.\" (The guide's own wording.)\n\n## Tips from the guide\n\nThe guide gives these tips:\n\n- \"Plan multiple cycles to test ideas.\"\n- \"Test on a really small scale. For example, start with one patient or one clinician at one afternoon clinic and increase the numbers as you refine the ideas.\"\n- \"Test the proposed change with people who believe in the improvement. Don't try to convert people into accepting the change at this stage.\"\n- \"Only implement the idea when you're confident you have considered and tested all the possible ways of achieving the change.\"\n\nIt also says: \"If you involve a range of colleagues in trying something out on a small scale before it is fully operational, you will reduce the barriers to change.\"\n\n## Where PDSA fits in a project\n\nThe project management guide from lesson 1 links the two. In stage 5, it says: \"Once you implement the early steps, make sure you test them to ensure they are doing what they should do.\" \"This process can be done in continuous cycles (PDSA - plan, do, study, act) until the whole change is implemented\" ([Project management: an overview](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-project-management-an-overview.pdf)).\n\n## A made-up PDSA cycle\n\nA fictional outpatient team wants fewer patients to miss appointments.\n\n**The three questions:**\n\n1. Aim: reduce missed appointments in one clinic.\n2. Measure: the weekly number of missed appointments, before and after.\n3. Change idea: send a text reminder two days before.\n\n**Cycle 1:**\n\n- **Plan:** test text reminders for one afternoon clinic for two weeks. Decide who sends them and what data to collect.\n- **Do:** send the reminders and count missed appointments.\n- **Study:** compare the numbers with the two weeks before. Note what staff and patients said.\n- **Act:** the numbers improved a little, but some mobile numbers were out of date. Plan cycle 2: check numbers at booking, then test again.\n\nThis is a small test, as the guide's tips suggest. The team only rolls it out to more clinics when they are confident.\n\n## Why this matters for digital roles\n\nDigital change is still change. Testing a new form, a new text message or a new screen on a small scale first fits the PDSA approach. It also fits the agile approach in lesson 4, which also builds, tests and learns in small steps.",
+     "keyTerms": [
+      {
+       "term": "Model for improvement",
+       "meaning": "A framework for developing, testing and implementing changes leading to improvement."
+      },
+      {
+       "term": "PDSA",
+       "meaning": "Plan, Do, Study, Act: a cycle for testing changes on a small scale."
+      },
+      {
+       "term": "Aims statement",
+       "meaning": "The answer to 'What are we trying to accomplish?'"
+      },
+      {
+       "term": "Measures of success",
+       "meaning": "How you will know if the change is an improvement. Tools for learning, not for judgement."
+      },
+      {
+       "term": "Change concepts",
+       "meaning": "The changes to be tested."
+      },
+      {
+       "term": "Run chart",
+       "meaning": "A time series graph used to report progress."
+      },
+      {
+       "term": "Sequential cycles",
+       "meaning": "PDSA cycles that run one after another."
+      }
+     ],
+     "example": "**Situation (made up):** Grace is a digital support officer at the fictional Valley Trust. The trust wants to try a new online form for patients to update their contact details.\n\n**What Grace does, step by step:**\n\n1. **Helps answer the three questions:** the aim (fewer out-of-date numbers), the measure (number of updates per week), and the change (the online form).\n2. **Plans a small test:** one clinic, two weeks.\n3. **Does the test** and collects the agreed data.\n4. **Studies the results** with the team, including staff comments.\n5. **Acts:** the team fixes a confusing question and plans cycle 2.\n6. **Records each cycle** so the learning is not lost.\n\n**Why this is right:** Grace follows the model for improvement and tests on a small scale before wider roll-out, as the QSIR guide suggests.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Plan, Do, Study, Act (PDSA) cycles and the model for improvement",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-pdsa-cycles-model-for-improvement.pdf",
+       "source": "NHS England and NHS Improvement (QSIR, hosted by Aqua)",
+       "section": "Key questions; Step 1; Step 2; Step 3; TIPS",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Plan your own PDSA cycle",
+       "instructions": "1. Pick a small made-up change at work.\n2. Answer the three key questions.\n3. Fill in Plan, Do, Study and Act for one cycle.\n4. Say how small your test is (one clinic, one afternoon, one person).\n5. Write what you would do in cycle 2 if the results were mixed.",
+       "doneWhen": "The three questions are answered, all four stages are filled in, and the test is small-scale.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the first key question in the model for improvement?",
+       "kind": "choice",
+       "options": [
+        "What are we trying to accomplish?",
+        "How much will it cost?",
+        "Who is to blame?",
+        "When is the deadline?"
+       ],
+       "answer": "What are we trying to accomplish?",
+       "explain": "PDSA guide: Key questions."
+      },
+      {
+       "question": "What does PDSA stand for?",
+       "kind": "choice",
+       "options": [
+        "Plan, Do, Study, Act",
+        "Prepare, Deliver, Sign, Approve",
+        "Plan, Design, Sell, Audit",
+        "Project, Data, Safety, Action"
+       ],
+       "answer": "Plan, Do, Study, Act",
+       "explain": "PDSA guide."
+      },
+      {
+       "question": "In the Study stage, what do you collect?",
+       "kind": "choice",
+       "options": [
+        "Data before and after the change",
+        "Staff passwords",
+        "Supplier invoices",
+        "Nothing"
+       ],
+       "answer": "Data before and after the change",
+       "explain": "PDSA guide."
+      },
+      {
+       "question": "What does the guide say the measures are for?",
+       "kind": "choice",
+       "options": [
+        "Learning and demonstrating improvement, not for judgement",
+        "Judging staff",
+        "Setting pay",
+        "Ranking patients"
+       ],
+       "answer": "Learning and demonstrating improvement, not for judgement",
+       "explain": "PDSA guide."
+      },
+      {
+       "question": "What scale does the guide suggest for testing?",
+       "kind": "choice",
+       "options": [
+        "A really small scale, such as one patient or one clinician at one afternoon clinic",
+        "The whole NHS at once",
+        "Every clinic on day one",
+        "No testing"
+       ],
+       "answer": "A really small scale, such as one patient or one clinician at one afternoon clinic",
+       "explain": "PDSA guide: TIPS."
+      },
+      {
+       "question": "Who does the guide suggest testing the proposed change with?",
+       "kind": "choice",
+       "options": [
+        "People who believe in the improvement",
+        "People who oppose it most",
+        "Only patients",
+        "Nobody"
+       ],
+       "answer": "People who believe in the improvement",
+       "explain": "PDSA guide: TIPS."
+      },
+      {
+       "question": "What does Step 1 say to do?",
+       "kind": "choice",
+       "options": [
+        "Start by answering the three essential questions",
+        "Implement the change everywhere",
+        "Write a business case",
+        "Buy software"
+       ],
+       "answer": "Start by answering the three essential questions",
+       "explain": "PDSA guide: Step 1."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m8-d2",
+       "question": "Talk through one PDSA cycle for a made-up change, naming all four stages.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m8-l3",
+     "title": "Stakeholder analysis",
+     "minutes": 40,
+     "outcomes": [
+      "By the end you can explain what a stakeholder analysis is and when to do it.",
+      "By the end you can use the 9 Cs to brainstorm stakeholders.",
+      "By the end you can place stakeholders in the four sector table.",
+      "By the end you can list behaviours that build trust with stakeholders."
+     ],
+     "details": "## Who needs to be involved?\n\nChange affects people. If you leave out the right people, a project can stall. The QSIR stakeholder analysis guide helps with this ([Stakeholder analysis](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-stakeholder-analysis.pdf)).\n\nIt says: \"A stakeholder analysis enables you to identify everyone who needs to be involved and assess how much time and resource to give to maintaining their involvement and commitment.\"\n\nOn when to use it: \"Carrying out stakeholder analysis as an early step in your change project can help you avoid conflict and delays caused by inadvertently failing to involve key people.\"\n\nThe guide also says: \"Actively engaging a wide variety of people such as clinicians, administrative staff, patients and user groups will help you deliver your change project.\" Note that it names **administrative staff**.\n\n## Step 1: Identify your stakeholders\n\nThe guide says: \"Start by brainstorming a list of all the people and groups likely to be affected by the proposed change.\"\n\nIt suggests grouping them by the \"9 Cs\": commissioners, customers, collaborators, contributors, channels, commentators, consumers, champions and competitors. For example:\n\n- \"commissioners: those who pay the organisation to do things\"\n- \"consumers: those who are served by our customers: ie patients, families, users\"\n- \"champions: those who believe in and will actively promote the project\"\n\nIt adds: \"Don't be too strict with your classifications, the list helps you look for the broad range of possible stakeholders who may be involved in your project.\"\n\n## Step 2: Prioritise your stakeholders\n\nThe guide says: \"Once you have generated the list of names, analyse it in terms of power, influence and the extent to which they are affected by the project or change.\" You then write each name into a four or nine sector table.\n\nThe four sector table has four boxes. The guide describes each:\n\n- **Manage:** \"Key stakeholders who should be fully engaged through communication and consultation.\"\n- **Satisfy:** \"Opinion formers. Keep them satisfied with what is happening and review your analysis of their position regularly.\"\n- **Monitor:** \"This group may be ignored if time and resources are stretched.\"\n- **Inform:** \"Patients often fall into this category. It may be helpful to take steps to increase their influence by organising them into groups or taking active consultative work.\"\n\nThe guide also suggests a **readiness for change matrix** \"to see who is for or against the proposals\". It uses three columns: in favour, neutral and opposed.\n\n## Step 3: Understand your key stakeholders\n\nThe guide says: \"Involve your stakeholders in developing your thinking - asking their opinions can be the first step in building a successful relationship with them.\"\n\nSome of its prompts:\n\n- \"What motivates them most?\"\n- \"What information do they want from you?\"\n- \"How do they want to receive information from you?\"\n- \"What is their current opinion of your work? Is it based on accurate information?\"\n\n## Step 4: Building trust\n\nThe guide lists behaviours that help build trust, adapted from Keegan (2015):\n\n- \"have empathy with others\"\n- \"be straightforward\"\n- \"admit mistakes\"\n- \"keep promises\"\n- \"show vulnerability (when appropriate)\"\n- \"let go of grievances\"\n- \"be consistent in thought and action.\"\n\n## Where stakeholder analysis fits\n\nThe project management guide from lesson 1 lists stakeholder analysis as a tool in stage 1 and stage 2. It says: \"Stakeholder analysis has the added benefit of determining those individuals who will need to have a level of communication regarding the proposed change and at what level of detail\" ([Project management: an overview](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-project-management-an-overview.pdf)).\n\nIt adds: \"If there are many people to communicate with, you need to develop a simple plan of how and when you will update them.\"\n\nThe PDSA guide's \"What next?\" section also points to stakeholder analysis.\n\n## A made-up stakeholder list\n\nA fictional trust is moving outpatient letters from paper to the NHS App. A project officer brainstorms stakeholders:\n\n- outpatient admin team (they send the letters);\n- consultants and secretaries (they write the letters);\n- patients (they receive them);\n- the IT team and the supplier;\n- information governance staff;\n- the patient experience team.\n\nShe then places each in the four sector table and plans how to keep each group informed or involved. She asks the admin team what information they want, and how they want to receive it.",
+     "keyTerms": [
+      {
+       "term": "Stakeholder",
+       "meaning": "A person or group likely to be affected by, or involved in, a proposed change."
+      },
+      {
+       "term": "Stakeholder analysis",
+       "meaning": "A way to identify everyone who needs to be involved and how much time and resource to give to their involvement."
+      },
+      {
+       "term": "9 Cs",
+       "meaning": "Commissioners, customers, collaborators, contributors, channels, commentators, consumers, champions and competitors."
+      },
+      {
+       "term": "Four sector table",
+       "meaning": "A table with Manage, Satisfy, Monitor and Inform boxes, used to prioritise stakeholders."
+      },
+      {
+       "term": "Readiness for change matrix",
+       "meaning": "A table showing who is in favour, neutral or opposed."
+      },
+      {
+       "term": "Champions",
+       "meaning": "Those who believe in and will actively promote the project."
+      }
+     ],
+     "example": "**Situation (made up):** Ben is a project officer at the fictional Coastline Trust. The trust is replacing its paper referral forms with an online form.\n\n**What Ben does, step by step:**\n\n1. **Brainstorms stakeholders** with two colleagues, using the 9 Cs as a checklist.\n2. **Prioritises them** in a four sector table by power, influence and how much they are affected.\n3. **Builds a readiness for change matrix,** noting who seems in favour, neutral or opposed.\n4. **Asks key stakeholders** what information they want and how they want to receive it.\n5. **Writes a simple communication plan** for when each group will be updated.\n6. **Keeps promises** about updates, to build trust.\n\n**Why this is right:** Ben involves people early, as the QSIR guide suggests, to avoid conflict and delays.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Stakeholder analysis",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-stakeholder-analysis.pdf",
+       "source": "NHS England and NHS Improvement (QSIR, hosted by Aqua)",
+       "section": "What is it?; When to use it; How to use it",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Do a stakeholder analysis",
+       "instructions": "1. Pick a made-up change, such as moving a clinic's letters online.\n2. Brainstorm at least ten stakeholders, using the 9 Cs.\n3. Place each in the four sector table (Manage, Satisfy, Monitor, Inform).\n4. For three key stakeholders, answer: what motivates them, what information they want, and how they want to receive it.",
+       "doneWhen": "At least ten stakeholders are placed in the table, and three are analysed with the guide's prompts.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "When does the guide suggest carrying out stakeholder analysis?",
+       "kind": "choice",
+       "options": [
+        "As an early step in your change project",
+        "After the project ends",
+        "Only if something goes wrong",
+        "Never"
+       ],
+       "answer": "As an early step in your change project",
+       "explain": "Stakeholder analysis: When to use it."
+      },
+      {
+       "question": "What does the guide say stakeholder analysis can help you avoid?",
+       "kind": "choice",
+       "options": [
+        "Conflict and delays caused by failing to involve key people",
+        "All risks",
+        "Paying staff",
+        "Writing a plan"
+       ],
+       "answer": "Conflict and delays caused by failing to involve key people",
+       "explain": "Stakeholder analysis."
+      },
+      {
+       "question": "Which of these is one of the 9 Cs?",
+       "kind": "choice",
+       "options": [
+        "Champions",
+        "Cashiers",
+        "Cleaners",
+        "Couriers"
+       ],
+       "answer": "Champions",
+       "explain": "Stakeholder analysis."
+      },
+      {
+       "question": "In the four sector table, which group should be fully engaged through communication and consultation?",
+       "kind": "choice",
+       "options": [
+        "Manage",
+        "Monitor",
+        "Inform",
+        "Satisfy"
+       ],
+       "answer": "Manage",
+       "explain": "Stakeholder analysis: four sector table."
+      },
+      {
+       "question": "Which group does the guide say patients often fall into?",
+       "kind": "choice",
+       "options": [
+        "Inform",
+        "Manage",
+        "Monitor",
+        "Satisfy"
+       ],
+       "answer": "Inform",
+       "explain": "Stakeholder analysis: four sector table."
+      },
+      {
+       "question": "Which is a trust-building behaviour from the guide?",
+       "kind": "choice",
+       "options": [
+        "Keep promises",
+        "Hide mistakes",
+        "Change your story often",
+        "Avoid people"
+       ],
+       "answer": "Keep promises",
+       "explain": "Stakeholder analysis: Building trust."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m8-d3",
+       "question": "Explain the four sector table and give a made-up stakeholder for each box.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m8-l4",
+     "title": "Agile basics from the GOV.UK Service Manual",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain how agile differs from waterfall, using the GOV.UK Service Manual.",
+      "By the end you can name the phases of an agile project.",
+      "By the end you can describe a standup, sprint planning, show and tell and a retrospective.",
+      "By the end you can write a user story in the GOV.UK format.",
+      "By the end you can name two optional paid qualifications and their checked prices."
+     ],
+     "details": "## What agile means\n\nThe GOV.UK Service Manual has a section on **agile** delivery. Its introduction says: \"Agile methods encourage teams to build quickly, test what they've built and iterate…\" on their work. It adds: \"You continuously learn and improve to build a service that meets user needs\" ([Agile and government services: an introduction](https://www.gov.uk/service-manual/agile-delivery/agile-government-services-introduction)).\n\n## Agile versus waterfall\n\nThe manual compares agile with traditional \"waterfall\" methods. About waterfall it says: \"You only have one chance to get each part of the project right, because you do not return to earlier stages.\"\n\nWith agile: \"You start small in the discovery and alpha phases.\" And: \"You only go live when you have enough feedback and data to show your service works for your users and meets their needs.\"\n\nIt also says: \"Government services also need to be able to respond quickly to policy changes and the needs of the public.\"\n\n## The phases\n\nThe Service Manual's agile delivery page lists the phases of an agile project: \"Discovery, alpha, beta, live and retirement\" ([Agile delivery](https://www.gov.uk/service-manual/agile-delivery)).\n\n- **Discovery.** \"Before you commit to building a service, you need to understand the problem that needs to be solved.\" \"You should not start building your service in discovery.\" \"There's no set time period for a discovery, but around 4 to 8 weeks is typical\" ([How the discovery phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works)).\n- **Alpha.** \"Alpha is where you try out different solutions to the problems\" (from a longer sentence). \"Spend alpha building prototypes and testing different ideas\" ([How the alpha phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works)).\n- **Beta.** \"The beta phase is where you take your best idea from alpha and start building it for real.\" \"You'll start in private beta by inviting a limited number of people to use your service\" ([How the beta phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-beta-phase-works)).\n\n## Common agile ceremonies\n\nThe manual's *Agile tools and techniques* page describes regular team meetings ([Agile tools and techniques](https://www.gov.uk/service-manual/agile-delivery/agile-tools-techniques)):\n\n- **Daily standup:** \"a short meeting that teams have every day\". It says to \"keep it to 15 minutes or less (if your team is very big, you might need a little longer)\".\n- **Sprint planning:** \"a feature of Scrum\". \"You should hold them at the start of each sprint.\"\n- **Team review (show and tell):** \"The team review is a regular meeting which gives team members the opportunity to demonstrate their work.\"\n- **Retrospectives:** \"Retrospectives, sometimes called 'retros', are regular meetings where your whole team talks about…\" the work (from a longer sentence).\n\n## User stories and the backlog\n\nThe same page says: \"User stories are a way for your team to briefly record the things you need to do to build the service.\" And: \"Your team will have a product backlog where you'll store the user stories you have not started…\" on.\n\nThe *Writing user stories* page says: \"User stories describe a user and the reason why they need to use the service you're building\" ([Writing user stories](https://www.gov.uk/service-manual/agile-delivery/writing-user-stories)). It gives this format:\n\n- \"As a… [who is the user?]\"\n- \"I need/want/expect to… [what does the user want to do?]\"\n- \"So that… [why does the user want to do this?]\"\n\nIts example: \"as a UK resident, I want to get my details on the electoral register so that I can vote\".\n\nIt also explains **acceptance criteria**: \"Acceptance criteria are a list of outcomes that you use as a checklist\" (from a longer sentence).\n\nA made-up NHS example: *As a patient, I want to change my appointment online so that I do not have to phone the clinic.*\n\n## Optional paid qualifications\n\nThis course does not require a paid qualification. Two well-known paid options are listed here by name and price only, as of 2026-12-16:\n\n- **PRINCE2 Project Management Foundation (Version 7)** from PeopleCert. The exam bundle was £543.00 including VAT ([PeopleCert: PRINCE2 Project Management Foundation (Version 7)](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2-7-foundation-3579)).\n- **AgilePM Foundation Exam** from APMG International. The store showed £309.00 in GBP ([APMG Store: Agile Project Management (AgilePM) Exams](https://store.apmg-international.com/exams/agile-project-management-agilepm-exams)).\n\nPrices change. Check the vendor's page before you pay, and ask your employer whether they would fund training.\n\n## Bringing the module together\n\n- Lesson 1 gave you the six stage approach for NHS improvement projects.\n- Lesson 2 showed you how to test changes with PDSA.\n- Lesson 3 showed you how to involve the right people.\n- This lesson showed the agile way many digital teams work: start small, test, learn and improve.",
+     "keyTerms": [
+      {
+       "term": "Agile",
+       "meaning": "Methods that encourage teams to build quickly, test what they've built and iterate."
+      },
+      {
+       "term": "Waterfall",
+       "meaning": "A traditional method where you do not return to earlier stages."
+      },
+      {
+       "term": "Discovery",
+       "meaning": "The phase for understanding the problem before you commit to building a service."
+      },
+      {
+       "term": "Alpha",
+       "meaning": "The phase for trying out different solutions, building prototypes and testing ideas."
+      },
+      {
+       "term": "Beta",
+       "meaning": "The phase where you take your best idea from alpha and start building it for real."
+      },
+      {
+       "term": "Daily standup",
+       "meaning": "A short daily team meeting, kept to 15 minutes or less."
+      },
+      {
+       "term": "User story",
+       "meaning": "A short record of a user and the reason why they need to use the service."
+      },
+      {
+       "term": "Product backlog",
+       "meaning": "Where the team stores user stories not yet started."
+      },
+      {
+       "term": "Acceptance criteria",
+       "meaning": "A list of outcomes used as a checklist."
+      }
+     ],
+     "example": "**Situation (made up):** Sam is a delivery officer at the fictional Northgate ICB. The team is in alpha for a new online form for repeat prescription questions.\n\n**What Sam does, step by step:**\n\n1. **Runs the daily standup** and keeps it to 15 minutes.\n2. **Helps write user stories,** such as \"As a patient, I want to ask about my repeat prescription online so that I do not have to phone the practice.\"\n3. **Adds acceptance criteria** to each story as a checklist.\n4. **Keeps the backlog tidy** so the team can plan the next sprint.\n5. **Books the show and tell** so the team can demonstrate its prototype.\n6. **Runs the retrospective** at the end of the sprint.\n\n**Why this is right:** Sam uses the agile tools and techniques described in the GOV.UK Service Manual, and her organising skills from admin work help the team run smoothly.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Agile and government services: an introduction",
+       "url": "https://www.gov.uk/service-manual/agile-delivery/agile-government-services-introduction",
+       "source": "GOV.UK Service Manual",
+       "section": "The differences between traditional and agile methods",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Agile tools and techniques",
+       "url": "https://www.gov.uk/service-manual/agile-delivery/agile-tools-techniques",
+       "source": "GOV.UK Service Manual",
+       "section": "Daily standup; Sprint planning meetings; Team review (show and tell); Retrospective meetings; User stories; The backlog",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Writing user stories",
+       "url": "https://www.gov.uk/service-manual/agile-delivery/writing-user-stories",
+       "source": "GOV.UK Service Manual",
+       "section": "How to write a user story",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "How the discovery phase works",
+       "url": "https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works",
+       "source": "GOV.UK Service Manual",
+       "section": "How long a discovery should take",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Write five user stories",
+       "instructions": "1. Pick a made-up NHS service, such as booking a blood test online.\n2. Write five user stories in the format: As a… I need/want/expect to… So that…\n3. Add two or three acceptance criteria to each.\n4. Put them in order as a simple backlog, most important first.",
+       "doneWhen": "Five stories follow the GOV.UK format, each has acceptance criteria, and the backlog has a clear order.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What do agile methods encourage teams to do, according to the GOV.UK Service Manual?",
+       "kind": "choice",
+       "options": [
+        "Build quickly, test what they've built and iterate",
+        "Plan everything once and never change",
+        "Avoid feedback",
+        "Skip testing"
+       ],
+       "answer": "Build quickly, test what they've built and iterate",
+       "explain": "Agile and government services: an introduction."
+      },
+      {
+       "question": "In waterfall, what does the Service Manual say about earlier stages?",
+       "kind": "choice",
+       "options": [
+        "You do not return to earlier stages",
+        "You return to them every day",
+        "There are no stages",
+        "You skip them"
+       ],
+       "answer": "You do not return to earlier stages",
+       "explain": "Agile and government services: an introduction."
+      },
+      {
+       "question": "Which phase comes first in an agile project?",
+       "kind": "choice",
+       "options": [
+        "Discovery",
+        "Beta",
+        "Live",
+        "Retirement"
+       ],
+       "answer": "Discovery",
+       "explain": "Agile delivery."
+      },
+      {
+       "question": "What should you not do in discovery?",
+       "kind": "choice",
+       "options": [
+        "Start building your service",
+        "Understand the problem",
+        "Talk to users",
+        "Decide whether to move to alpha"
+       ],
+       "answer": "Start building your service",
+       "explain": "How the discovery phase works."
+      },
+      {
+       "question": "How long should a daily standup usually be?",
+       "kind": "choice",
+       "options": [
+        "15 minutes or less",
+        "2 hours",
+        "A full day",
+        "There is no daily meeting"
+       ],
+       "answer": "15 minutes or less",
+       "explain": "Agile tools and techniques."
+      },
+      {
+       "question": "What is the GOV.UK user story format?",
+       "kind": "choice",
+       "options": [
+        "As a… I need/want/expect to… So that…",
+        "Who, what, where, when",
+        "Plan, Do, Study, Act",
+        "Start, stop, continue"
+       ],
+       "answer": "As a… I need/want/expect to… So that…",
+       "explain": "Writing user stories."
+      },
+      {
+       "question": "Do you need PRINCE2 or AgilePM to take this course?",
+       "kind": "choice",
+       "options": [
+        "No, they are optional paid qualifications",
+        "Yes, both",
+        "Yes, PRINCE2 only",
+        "Yes, AgilePM only"
+       ],
+       "answer": "No, they are optional paid qualifications",
+       "explain": "Lesson: optional paid qualifications."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m8-d4",
+       "question": "Explain agile to an admin colleague in plain words, naming the phases and one meeting.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m8-test",
+     "title": "Module 8 test",
+     "minutes": 25,
+     "details": "This test covers projects and the six stage approach, the model for improvement and PDSA, stakeholder analysis, and agile basics from the GOV.UK Service Manual. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a mini project pack",
+       "instructions": "Use a made-up improvement, such as moving a clinic's appointment letters online. Use no real patient data.\n\n1. Write a one-page project charter: the problem, the aim and the sponsor.\n2. Map the work to the six stages.\n3. Answer the three key questions and plan one PDSA cycle.\n4. Do a stakeholder analysis with at least eight stakeholders in the four sector table.\n5. Write five user stories with acceptance criteria.\n6. Set up a simple risk log with three risks.",
+       "doneWhen": "The pack covers all six parts, uses the QSIR and GOV.UK formats correctly, and stays small and realistic.",
+       "minutes": 120,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the QSIR guide say projects differ from day-to-day activities?",
+       "kind": "choice",
+       "options": [
+        "They are directed to a clear and planned ending",
+        "They never end",
+        "They are always IT-related",
+        "They have no outcomes"
+       ],
+       "answer": "They are directed to a clear and planned ending",
+       "explain": "Project management: an overview.",
+       "topic": "Projects and the six stage approach"
+      },
+      {
+       "question": "Which stage asks 'What does the future look like?'",
+       "kind": "choice",
+       "options": [
+        "Design and plan",
+        "Start out",
+        "Implement",
+        "Handover and sustain"
+       ],
+       "answer": "Design and plan",
+       "explain": "Project management: an overview.",
+       "topic": "Projects and the six stage approach"
+      },
+      {
+       "question": "What document might more technical and complex projects use?",
+       "kind": "choice",
+       "options": [
+        "A project initiation document",
+        "A payslip",
+        "A rota",
+        "A discharge letter"
+       ],
+       "answer": "A project initiation document",
+       "explain": "Project management: an overview.",
+       "topic": "Projects and the six stage approach"
+      },
+      {
+       "question": "Which logs does the QSIR guide suggest?",
+       "kind": "choice",
+       "options": [
+        "Risk and issue logs, and a lessons learnt log",
+        "Only a visitor log",
+        "Only a car park log",
+        "No logs"
+       ],
+       "answer": "Risk and issue logs, and a lessons learnt log",
+       "explain": "Project management: an overview.",
+       "topic": "Projects and the six stage approach"
+      },
+      {
+       "question": "What should you make for people who do not need to see the detail of a plan?",
+       "kind": "choice",
+       "options": [
+        "A simple visual version",
+        "A longer version",
+        "Nothing",
+        "A secret version"
+       ],
+       "answer": "A simple visual version",
+       "explain": "Project management: an overview.",
+       "topic": "Projects and the six stage approach"
+      },
+      {
+       "question": "What is the desired output of stage 1, start out?",
+       "kind": "choice",
+       "options": [
+        "Clear scope of the problem and support for the improvement activity",
+        "An implemented improvement plan",
+        "Business as usual",
+        "A finished project"
+       ],
+       "answer": "Clear scope of the problem and support for the improvement activity",
+       "explain": "Project management: an overview.",
+       "topic": "Projects and the six stage approach"
+      },
+      {
+       "question": "What does the model for improvement provide?",
+       "kind": "choice",
+       "options": [
+        "A framework for developing, testing and implementing changes leading to improvement",
+        "A pay scale",
+        "A coding system",
+        "A cyber alert"
+       ],
+       "answer": "A framework for developing, testing and implementing changes leading to improvement",
+       "explain": "PDSA guide.",
+       "topic": "The model for improvement and PDSA"
+      },
+      {
+       "question": "What is the second key question?",
+       "kind": "choice",
+       "options": [
+        "How will we know if the change is an improvement?",
+        "Who will pay?",
+        "Who is in charge?",
+        "What colour is it?"
+       ],
+       "answer": "How will we know if the change is an improvement?",
+       "explain": "PDSA guide.",
+       "topic": "The model for improvement and PDSA"
+      },
+      {
+       "question": "What does Act mean in PDSA?",
+       "kind": "choice",
+       "options": [
+        "Plan the next change cycle or full implementation",
+        "Act out a role play",
+        "Stop the project",
+        "Fire the team"
+       ],
+       "answer": "Plan the next change cycle or full implementation",
+       "explain": "PDSA guide.",
+       "topic": "The model for improvement and PDSA"
+      },
+      {
+       "question": "What charts does the guide name for reporting progress?",
+       "kind": "choice",
+       "options": [
+        "Run charts or statistical process control (SPC) charts",
+        "Pie charts only",
+        "Seating charts",
+        "Organisation charts"
+       ],
+       "answer": "Run charts or statistical process control (SPC) charts",
+       "explain": "PDSA guide.",
+       "topic": "The model for improvement and PDSA"
+      },
+      {
+       "question": "What does Step 3 of the PDSA guide say to do?",
+       "kind": "choice",
+       "options": [
+        "Record your PDSAs over time to capture the learning",
+        "Delete old cycles",
+        "Stop testing",
+        "Skip to full roll-out"
+       ],
+       "answer": "Record your PDSAs over time to capture the learning",
+       "explain": "PDSA guide.",
+       "topic": "The model for improvement and PDSA"
+      },
+      {
+       "question": "When does the guide say to implement the idea?",
+       "kind": "choice",
+       "options": [
+        "When you're confident you have considered and tested all the possible ways of achieving the change",
+        "Straight away",
+        "Before any test",
+        "Never"
+       ],
+       "answer": "When you're confident you have considered and tested all the possible ways of achieving the change",
+       "explain": "PDSA guide: TIPS.",
+       "topic": "The model for improvement and PDSA"
+      },
+      {
+       "question": "Who does the stakeholder guide name among the people to engage?",
+       "kind": "choice",
+       "options": [
+        "Clinicians, administrative staff, patients and user groups",
+        "Only managers",
+        "Only suppliers",
+        "Only IT staff"
+       ],
+       "answer": "Clinicians, administrative staff, patients and user groups",
+       "explain": "Stakeholder analysis.",
+       "topic": "Stakeholder analysis"
+      },
+      {
+       "question": "How does the guide say to start identifying stakeholders?",
+       "kind": "choice",
+       "options": [
+        "By brainstorming a list of all the people and groups likely to be affected",
+        "By asking the supplier only",
+        "By guessing",
+        "By picking names at random"
+       ],
+       "answer": "By brainstorming a list of all the people and groups likely to be affected",
+       "explain": "Stakeholder analysis.",
+       "topic": "Stakeholder analysis"
+      },
+      {
+       "question": "In terms of what does the guide say to analyse the stakeholder list?",
+       "kind": "choice",
+       "options": [
+        "Power, influence and the extent to which they are affected",
+        "Age and height",
+        "Salary and band",
+        "Name and address"
+       ],
+       "answer": "Power, influence and the extent to which they are affected",
+       "explain": "Stakeholder analysis.",
+       "topic": "Stakeholder analysis"
+      },
+      {
+       "question": "Which box does the guide describe as 'Opinion formers'?",
+       "kind": "choice",
+       "options": [
+        "Satisfy",
+        "Manage",
+        "Monitor",
+        "Inform"
+       ],
+       "answer": "Satisfy",
+       "explain": "Stakeholder analysis.",
+       "topic": "Stakeholder analysis"
+      },
+      {
+       "question": "What does the readiness for change matrix show?",
+       "kind": "choice",
+       "options": [
+        "Who is for or against the proposals",
+        "Who is on holiday",
+        "Who is the cheapest supplier",
+        "Who has the most data"
+       ],
+       "answer": "Who is for or against the proposals",
+       "explain": "Stakeholder analysis.",
+       "topic": "Stakeholder analysis"
+      },
+      {
+       "question": "Which prompt does the guide give for understanding key stakeholders?",
+       "kind": "choice",
+       "options": [
+        "What information do they want from you?",
+        "What is their bank balance?",
+        "Where do they live?",
+        "What car do they drive?"
+       ],
+       "answer": "What information do they want from you?",
+       "explain": "Stakeholder analysis.",
+       "topic": "Stakeholder analysis"
+      },
+      {
+       "question": "What does the Service Manual say happens in alpha?",
+       "kind": "choice",
+       "options": [
+        "You try out different solutions to the problems",
+        "You go live to everyone",
+        "You retire the service",
+        "You do nothing"
+       ],
+       "answer": "You try out different solutions to the problems",
+       "explain": "How the alpha phase works.",
+       "topic": "Agile basics from the GOV.UK Service Manual"
+      },
+      {
+       "question": "How does beta start, according to the Service Manual?",
+       "kind": "choice",
+       "options": [
+        "In private beta, inviting a limited number of people",
+        "With every user at once",
+        "By switching off the service",
+        "With a retrospective only"
+       ],
+       "answer": "In private beta, inviting a limited number of people",
+       "explain": "How the beta phase works.",
+       "topic": "Agile basics from the GOV.UK Service Manual"
+      },
+      {
+       "question": "What is a retrospective?",
+       "kind": "choice",
+       "options": [
+        "A regular meeting for the whole team, sometimes called a retro",
+        "A pay review",
+        "A medical check",
+        "A supplier contract"
+       ],
+       "answer": "A regular meeting for the whole team, sometimes called a retro",
+       "explain": "Agile tools and techniques.",
+       "topic": "Agile basics from the GOV.UK Service Manual"
+      },
+      {
+       "question": "Where does a team store user stories not yet started?",
+       "kind": "choice",
+       "options": [
+        "The product backlog",
+        "The bin",
+        "The hazard log",
+        "The payroll system"
+       ],
+       "answer": "The product backlog",
+       "explain": "Agile tools and techniques.",
+       "topic": "Agile basics from the GOV.UK Service Manual"
+      },
+      {
+       "question": "What are acceptance criteria?",
+       "kind": "choice",
+       "options": [
+        "A list of outcomes used as a checklist",
+        "A job advert",
+        "A pay band",
+        "A login code"
+       ],
+       "answer": "A list of outcomes used as a checklist",
+       "explain": "Writing user stories.",
+       "topic": "Agile basics from the GOV.UK Service Manual"
+      },
+      {
+       "question": "What was the checked price of the PRINCE2 7 Foundation exam bundle (as of 2026-12-16)?",
+       "kind": "choice",
+       "options": [
+        "£543.00 including VAT",
+        "Free",
+        "£5",
+        "£5,000"
+       ],
+       "answer": "£543.00 including VAT",
+       "explain": "PeopleCert page.",
+       "topic": "Agile basics from the GOV.UK Service Manual"
+      },
+      {
+       "question": "How long is a typical discovery, according to the Service Manual?",
+       "kind": "choice",
+       "options": [
+        "Around 4 to 8 weeks",
+        "One day",
+        "Five years",
+        "There is no discovery"
+       ],
+       "answer": "Around 4 to 8 weeks",
+       "explain": "How the discovery phase works.",
+       "topic": "Agile basics from the GOV.UK Service Manual"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
