@@ -98,6 +98,15 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/project-coordinator/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'PRINCE2 and project qualifications',
+    about: 'PRINCE2 7, the Foundation and Practitioner exams, APM PFQ, Agile and Scrum, and a study plan.',
+    modules: [
+      'assets/plans/prince2/module-1.json',
+      'assets/plans/prince2/module-2.json',
+      'assets/plans/prince2/module-3.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,
