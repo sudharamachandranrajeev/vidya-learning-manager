@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Built-in course: Project coordinator and administrator.** The project support role, scope and schedules, RAID, change and action logs, status reports with RAG ratings, meetings, minutes and stakeholders, from the government project delivery standard (GovS 002), APM and NHS QSIR material. Four modules, checked by a second reviewer.
 - **Built-in course: NHS interview skills.** How NHS shortlisting and interviews work (including NHS Jobs invites), STAR answers that show the NHS values, and practice sets for admin, booking, digital and leadership roles that use Vidya's story bank, drills and mock interviews. Three modules, checked by a second reviewer.
 - **Built-in course: Service users' rights and care.** The NHS Constitution and consent, safeguarding adults and children (including Prevent), the Mental Capacity Act 2005 and deprivation of liberty, accessible information, complaints and advocacy. Four modules, checked against legislation.gov.uk and GOV.UK by a second reviewer.
 - **Built-in course: NHS referral to treatment (RTT) in depth.** The October 2022 national clock rules worked through made-up patients, RTT validation, and waiting-list management with the national targets. Three modules, sources checked by a second reviewer.

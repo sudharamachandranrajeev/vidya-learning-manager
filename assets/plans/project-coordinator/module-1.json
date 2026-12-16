@@ -1,0 +1,1116 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Project coordinator and administrator",
+  "goal": "Move into project support: understand the role, plan work, keep RAID and change logs, report status, run meetings and keep stakeholders informed.",
+  "overview": {
+   "job": "Project coordinator, project administrator or project support officer, in the NHS or elsewhere",
+   "personSpec": [
+    "Understands the project support role, project life cycle and who does what",
+    "Builds a scope, work breakdown and simple schedule with milestones and dependencies",
+    "Keeps RAID, change and action logs and writes status and highlight reports with RAG ratings",
+    "Runs agendas, minutes and action tracking, and keeps stakeholders informed"
+   ],
+   "entryLevel": "No project experience needed. Admin or digital work experience helps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask to shadow a project or programme office, and offer to keep a RAID log or minutes for a small project.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. The project coordinator role",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module explains the project coordinator role for people moving from NHS admin or digital work. It builds on NHS digital module 8 (project and change basics).\n\nYou will learn how to:\n\n- **describe the coordinator role** using the government Project Support Officer profile;\n- **use the key project words** correctly, from APM and the government standard GovS 002;\n- **explain who does what** in a project, and build a responsibility chart;\n- **follow the project life cycle**, including gates and closure.\n\nThe main sources are the Government Project Delivery website, GOV.UK, the Association for Project Management (APM), Health Careers and NHS QSIR guides. All people and organisations in the examples are made up.\n\n**Why it matters for the job:** knowing the role and the words lets you follow project meetings and reports from day one.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "What project coordinators and administrators do",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can describe what a project coordinator or support officer does.",
+      "By the end you can name the main duties in the government Project Support Officer profile.",
+      "By the end you can explain how the role grows across three levels.",
+      "By the end you can explain the difference between a coordinator and a project manager."
+     ],
+     "details": "## Who this course is for\n\nYou have worked in NHS admin or digital support. Now you want to move into project work. This course is about the support roles in projects.\n\nJob titles vary between employers. You may see project coordinator, project administrator, project support officer or PMO officer. This course uses *project coordinator* for all of them (course description). Always read the job description for what a role really involves.\n\n## A government role profile\n\nThe UK government publishes role profiles for its project delivery profession. One is the [Project Support Officer EO](https://projectdelivery.gov.uk/government-projects-academy/project-delivery-capability-framework/project-delivery-roles-catalogue/project-support-officer/) profile, on the Government Project Delivery website. Course description: it is a close match to many coordinator roles.\n\nIt says: \"The Project Support Officer performs a variety of activities to help achieve the project's objectives.\"\n\nIt also says: \"This role supports the Project Manager by operating project management processes and coordinating business management tasks and activities.\"\n\nThe profile lists typical responsibilities. They include:\n\n- **Planning and scheduling:** \"Helps establish and maintain systems for effective planning and scheduling.\"\n- **Monitoring and reporting:** \"Assists in maintaining project controls and producing project reports.\"\n- **Admin:** \"Manages project files using robust version control.\" It also \"Organises key project meetings and provide secretarial support.\"\n- **Stakeholders:** \"Helps maintain the log for internal and external stakeholders.\"\n- **Risks and issues:** \"Assists in maintaining risk and issue logs and escalates issues as necessary.\"\n- **Digital and data:** \"Collects and shares data in line with data standards.\"\n\nThis course follows the same order of work. Module 2 covers planning and scheduling. Module 3 covers logs, controls and reports. Module 4 covers meetings and stakeholders.\n\n## Levels of the role\n\nThe government's [Project Delivery Capability Framework](https://assets.publishing.service.gov.uk/media/65561f36046ed4000d8b9a33/PDCF-V3.pdf) (December 2021, version 3) sets out three levels of Project Support Officer. Level 1 is at EO grade, level 2 at HEO and level 3 at SEO. These are civil service grades, not NHS bands.\n\nIt explains: \"The grade level of roles within the Project Delivery Profession is generally aligned to the level of project complexity.\"\n\nAt level 1 the framework says: \"Assist in maintaining project controls and in producing project reports.\" At level 2 it says: \"Establish and maintain project controls, keeping the project manager aware of the project status.\"\n\nSo the job grows from helping to running the controls yourself. The framework PDF is dated December 2021, and GOV.UK withdrew it on 10 June 2025. The online profile above uses similar wording.\n\n## Project work in the NHS\n\nHealth Careers has a [Project manager](https://www.healthcareers.nhs.uk/explore-roles/management/roles-management/project-manager) page. It says: \"NHS project managers set up and lead projects that are vital to patient care being of the highest possible standard.\"\n\nOn pay it says: \"Your career in project management in the NHS could start at Agenda for Change Band 6 or 7, with the most senior roles rising to Band 9.\"\n\nThe page showed no review date when checked (as of 2026-12-16). Treat it as a guide and compare it with real adverts on NHS Jobs.\n\n## Coordinator or manager?\n\nThe [Association for Project Management (APM)](https://www.apm.org.uk/about-us/) describes itself as \"the chartered body for the project profession\". Its website has a blog post, [Making the jump from project coordinator to project manager](https://www.apm.org.uk/blog/making-the-jump-from-project-coordinator-to-project-manager/). It was written by the managing director of a project management consulting company, so it is one person's view.\n\nIt says: \"There is a clear gap between the role of project coordinator and project manager – at the heart of that gap is responsibility.\"\n\nIt goes on: \"The coordinator may have used all the tools, built and maintained the schedule, managed the risks, assumptions, issues and dependencies log, and chased signatures for change requests, but they are still not responsible for delivery.\"\n\nThat sentence is a good summary of this course. You will learn the tools, the schedule, the log and change requests. The project manager stays responsible for delivery.\n\nThe post also mentions another route: \"Another option can be a sideways move into the project management office (PMO).\" Lesson 3 explains what a PMO is.\n\n## Skills you already have\n\nCourse suggestion: many NHS admin skills carry across. Look back at these modules:\n\n- NHS admin module 6 lesson 3, *Taking and writing minutes*.\n- NHS admin module 7, Microsoft 365 basics, including Excel and Teams.\n- NHS digital module 8, *Project and change basics*.\n\nMinute-taking, tracking tasks, keeping files in order and chasing replies are all part of project support.\n\n## Where PRINCE2 fits\n\nYou will see PRINCE2 in many job adverts. It is a named project method. This course gives it only a light touch. The next course covers it in more depth.\n",
+     "keyTerms": [
+      {
+       "term": "Project coordinator",
+       "meaning": "Course description: a common job title for a project support role. Titles vary between employers."
+      },
+      {
+       "term": "Project Support Officer",
+       "meaning": "The government role profile that supports the project manager by operating project management processes."
+      },
+      {
+       "term": "Project controls",
+       "meaning": "The processes used to track and control a project. The Project Support Officer assists in maintaining them."
+      },
+      {
+       "term": "Version control",
+       "meaning": "Keeping track of versions of project files. The government profile says the Project Support Officer manages project files using robust version control."
+      },
+      {
+       "term": "Project Delivery Capability Framework",
+       "meaning": "A government framework of job roles, competencies and development for project delivery professionals."
+      },
+      {
+       "term": "APM",
+       "meaning": "The Association for Project Management, the chartered body for the project profession."
+      },
+      {
+       "term": "PMO",
+       "meaning": "Project, programme or portfolio management office. Covered in lesson 3."
+      }
+     ],
+     "example": "**Situation (made up):** Sam has worked for three years as a Band 4 outpatient administrator at the fictional Brookvale NHS Trust. The trust is starting a project to move clinic letters from post to a patient app. Sam sees an advert for a project support officer on the team.\n\n**What Sam does, step by step:**\n\n1. **Reads the job description** and highlights every duty.\n2. **Compares it with the government Project Support Officer profile.** Planning, reports, meetings, files and logs all appear in both.\n3. **Lists matching experience.** Sam takes minutes at clinic governance meetings, tracks actions in a spreadsheet and keeps a shared folder tidy.\n4. **Notes the gaps.** Sam has never kept a risk log or a project plan. Modules 2 and 3 cover both.\n5. **Writes the application** using real examples for each duty.\n\n**Why this works:** the government profile gives Sam an official list of what project support involves. Sam can show which parts he already does and what he is learning.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Project Support Officer EO",
+       "url": "https://projectdelivery.gov.uk/government-projects-academy/project-delivery-capability-framework/project-delivery-roles-catalogue/project-support-officer/",
+       "source": "Government Project Delivery",
+       "section": "Typical role responsibilities",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Project Delivery Capability Framework (withdrawn 10 June 2025, for background only)",
+       "url": "https://assets.publishing.service.gov.uk/media/65561f36046ed4000d8b9a33/PDCF-V3.pdf",
+       "source": "GOV.UK (Government Project Delivery Profession)",
+       "section": "What does a Project Support Officer do?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "article",
+       "title": "Project manager",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/management/roles-management/project-manager",
+       "source": "Health Careers",
+       "section": "Working life",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Duty match",
+       "instructions": "1. Find a real project support, coordinator or PMO advert on NHS Jobs.\n2. List every duty in the job description.\n3. Next to each, write the matching duty from the government Project Support Officer profile, if there is one.\n4. Mark each duty as 'done before', 'done something similar' or 'new to me'.",
+       "doneWhen": "A table lists every duty, its matching profile duty and your experience level.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to the government profile, how does the Project Support Officer support the Project Manager?",
+       "kind": "choice",
+       "options": [
+        "By operating project management processes and coordinating business management tasks and activities",
+        "By approving the business case",
+        "By taking over the project when the manager is away",
+        "By setting the project budget alone"
+       ],
+       "answer": "By operating project management processes and coordinating business management tasks and activities",
+       "explain": "The Project Support Officer EO profile says this role supports the Project Manager by operating project management processes and coordinating business management tasks and activities."
+      },
+      {
+       "question": "Which of these is a typical Project Support Officer responsibility in the government profile?",
+       "kind": "choice",
+       "options": [
+        "Assists in maintaining risk and issue logs and escalates issues as necessary",
+        "Signs off the project's final benefits",
+        "Chairs the project board",
+        "Sets the organisation's strategy"
+       ],
+       "answer": "Assists in maintaining risk and issue logs and escalates issues as necessary",
+       "explain": "Risks and issues is one of the listed responsibilities."
+      },
+      {
+       "question": "In the 2021 framework, which civil service grade matches Project Support Officer level 1?",
+       "kind": "choice",
+       "options": [
+        "EO",
+        "HEO",
+        "SEO",
+        "Grade 7"
+       ],
+       "answer": "EO",
+       "explain": "The framework shows level 1 at EO, level 2 at HEO and level 3 at SEO."
+      },
+      {
+       "question": "According to the framework, what is the grade level of project delivery roles generally aligned to?",
+       "kind": "choice",
+       "options": [
+        "The level of project complexity",
+        "The length of service",
+        "The number of qualifications",
+        "The size of the office"
+       ],
+       "answer": "The level of project complexity",
+       "explain": "It says the grade level is generally aligned to the level of project complexity."
+      },
+      {
+       "question": "In the APM blog post, what is at the heart of the gap between coordinator and project manager?",
+       "kind": "choice",
+       "options": [
+        "Responsibility",
+        "Salary",
+        "Qualifications",
+        "Location"
+       ],
+       "answer": "Responsibility",
+       "explain": "The post says that at the heart of that gap is responsibility."
+      },
+      {
+       "question": "What does Health Careers say about where an NHS project management career could start?",
+       "kind": "choice",
+       "options": [
+        "Agenda for Change Band 6 or 7",
+        "Band 2",
+        "Band 9 only",
+        "There is no band information"
+       ],
+       "answer": "Agenda for Change Band 6 or 7",
+       "explain": "The Project manager page says Band 6 or 7, with the most senior roles rising to Band 9."
+      },
+      {
+       "question": "Why should you treat the Health Careers project manager page as a guide only?",
+       "kind": "choice",
+       "options": [
+        "It showed no review date when checked, so compare it with real adverts",
+        "It is a private company page",
+        "It is about another country",
+        "It says not to use it"
+       ],
+       "answer": "It showed no review date when checked, so compare it with real adverts",
+       "explain": "The lesson notes the page showed no review date and suggests comparing it with adverts on NHS Jobs."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "Tell us what you think a project support officer does day to day, and which parts you have done before.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Projects, programmes, portfolios and business as usual",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can define a project and project management using APM wording.",
+      "By the end you can tell a project apart from business as usual.",
+      "By the end you can give an example of an output, an outcome and a benefit.",
+      "By the end you can explain what programmes, portfolios and GovS 002 are."
+     ],
+     "details": "## Why the words matter\n\nProject teams use a set of shared words. If you know them, meetings and reports make sense quickly. This lesson uses definitions from the APM and from the UK government.\n\n## What is a project?\n\nThe APM page [What is project management?](https://www.apm.org.uk/resources/what-is-project-management/) says: \"A project is a unique, transient endeavour, undertaken to achieve planned objectives, which could be defined in terms of outputs, outcomes or benefits.\"\n\n*Transient* means it does not last for ever. A project has a start and an end.\n\nThe same page says: \"Time, cost and quality are the building blocks of every project.\"\n\n## What is project management?\n\nAPM defines it: \"Project management is the application of processes, methods, skills, knowledge and experience to achieve specific project objectives according to the project acceptance criteria within agreed parameters.\"\n\nIt adds: \"Project management has final deliverables that are constrained to a finite timescale and budget.\"\n\n## Projects and business as usual\n\nAPM says: \"Projects are separate from business-as-usual activities and occur when an organisation wants to deliver a solution to set requirements within an agreed budget and timeframe.\"\n\nThe [APM glossary of project management terms](https://www.apm.org.uk/resources/glossary/) defines business-as-usual as \"An organisation's normal day-to-day operations.\"\n\nAn NHS QSIR guide, [Project management: an overview](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-project-management-an-overview.pdf), gives a simple example: \"For example, building a hotel is a project. Running it, once it is built, is a day-to-day process.\" QSIR stands for Quality, Service Improvement and Redesign. The guide carries NHS England and NHS Improvement branding and is hosted by Aqua, an NHS improvement organisation.\n\nIn an NHS setting (made up): setting up a new phone booking line is a project. Answering the calls each day after it goes live is business as usual.\n\n## Outputs, outcomes and benefits\n\nAPM lists ways a project's objectives may be expressed:\n\n- \"outputs (such as a new HQ building)\"\n- \"outcomes (such as staff being relocated from multiple locations to the new HQ)\"\n- \"benefits (such as reduced travel and facilities management costs)\"\n\nThe glossary defines a benefit as \"A positive and measurable impact of change.\"\n\nA made-up NHS example:\n\n- **Output:** a new online form for patients to change appointments.\n- **Outcome:** patients use the form instead of phoning.\n- **Benefit:** fewer calls, so staff have more time for other work.\n\n## Programmes and portfolios\n\nSome work is bigger than one project.\n\nThe APM glossary defines a programme as \"A unique, transient strategic endeavour undertaken to achieve beneficial change and incorporating a group of related projects and business-as-usual (steady-state) activities.\"\n\nIt defines a portfolio as \"A collection of projects and/or programmes used to structure and manage investments at an organisational or functional level to optimise strategic benefits or operational efficiency.\"\n\nCourse description: a trust might run a digital programme with several projects in it. All of the trust's projects and programmes together form its portfolio.\n\n## The government standard\n\nThe UK government has a standard for this work. The GOV.UK page [Government Functional Standard GovS 002: Project Delivery](https://www.gov.uk/government/publications/project-delivery-functional-standard) says: \"The standard sets expectations for the direction and management of portfolios, programmes, and projects in government.\"\n\nIt also says: \"The Project Delivery Functional Standard is the approved reference for all government departments and arm's length bodies, and is designed to be applicable to all types of government projects, programmes and portfolios.\"\n\nThe page's update history says: \"Version 2.1 of GovS 002 replaces version 2 and has the same purpose, scope and intent.\" That update is dated 17 September 2025. As of 2026-12-16, version 2.1 is the current version on that page.\n\nThe standard is aimed at government departments and arm's length bodies. NHS employers may use their own methods. Course suggestion: follow your local process, and use the standard as a well-made reference.\n\nThe page lists 8 main elements. One is \"Planning and control practices.\" Modules 2 and 3 of this course draw on that part.\n\nThe full text is on the Government Project Delivery website, as [Government Functional Standard GovS 002: Project delivery (HTML)](https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/).\n\n## Why use project management?\n\nAPM lists benefits of investing in project management, including:\n\n- \"providing a greater likelihood of achieving the desired result;\"\n- \"ensuring efficient and best value use of resources;\"\n- \"satisfying the differing needs of the project's stakeholders.\"\n",
+     "keyTerms": [
+      {
+       "term": "Project",
+       "meaning": "APM: a unique, transient endeavour, undertaken to achieve planned objectives."
+      },
+      {
+       "term": "Business as usual",
+       "meaning": "APM glossary: an organisation's normal day-to-day operations."
+      },
+      {
+       "term": "Output",
+       "meaning": "APM glossary: the tangible or intangible product typically delivered by a project."
+      },
+      {
+       "term": "Outcome",
+       "meaning": "APM glossary: the changed circumstances or behaviour that results from the use of an output and leads to realisation of benefits."
+      },
+      {
+       "term": "Benefit",
+       "meaning": "APM glossary: a positive and measurable impact of change."
+      },
+      {
+       "term": "Programme",
+       "meaning": "APM glossary: a strategic endeavour with a group of related projects and business-as-usual activities."
+      },
+      {
+       "term": "Portfolio",
+       "meaning": "APM glossary: a collection of projects and/or programmes used to structure and manage investments."
+      },
+      {
+       "term": "GovS 002",
+       "meaning": "The Government Functional Standard for project delivery. Version 2.1 as of 2026-12-16."
+      }
+     ],
+     "example": "**Situation (made up):** Riverside Integrated Care Board is running a programme called *Easier access*. It has three projects. One of them is a new online form for patients to cancel or change appointments.\n\n**How Priya, the project coordinator, sorts the words, step by step:**\n\n1. **Project:** the online form project. It has a start date, an end date and a budget.\n2. **Programme:** *Easier access*, which groups the form with two related projects.\n3. **Output:** the live online form.\n4. **Outcome:** patients use the form instead of phoning to cancel.\n5. **Benefit:** fewer missed appointments and fewer calls, measured each month.\n6. **Business as usual:** once the form is live, the booking team runs it day to day. The project then closes.\n\n**Why this works:** using the right word for each thing stops confusion in reports. A sponsor asking about benefits wants something different from a manager asking about outputs.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "What is project management?",
+       "url": "https://www.apm.org.uk/resources/what-is-project-management/",
+       "source": "APM",
+       "section": "What is a project?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Government Functional Standard GovS 002: Project Delivery",
+       "url": "https://www.gov.uk/government/publications/project-delivery-functional-standard",
+       "source": "GOV.UK (Government Project Delivery and Cabinet Office)",
+       "section": "Details",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Project management: an overview",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-project-management-an-overview.pdf",
+       "source": "NHS England and NHS Improvement QSIR guide, hosted by Aqua",
+       "section": "Project management: an overview",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Sort the words",
+       "instructions": "1. Think of a change you have seen at work, such as a new system or a new form.\n2. Write one line each for: the project, its output, its outcome and its benefit.\n3. Write what business as usual looked like after it went live.\n4. If it was part of a bigger programme, name that too.",
+       "doneWhen": "You have written a project, output, outcome, benefit and business-as-usual line for one real change.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does APM describe a project?",
+       "kind": "choice",
+       "options": [
+        "A unique, transient endeavour, undertaken to achieve planned objectives",
+        "Any ongoing day-to-day work",
+        "A team's normal weekly tasks",
+        "A permanent department"
+       ],
+       "answer": "A unique, transient endeavour, undertaken to achieve planned objectives",
+       "explain": "This is APM's wording on its What is project management? page."
+      },
+      {
+       "question": "Which three things does APM call the building blocks of every project?",
+       "kind": "choice",
+       "options": [
+        "Time, cost and quality",
+        "People, places and pay",
+        "Risk, issues and changes",
+        "Plans, reports and meetings"
+       ],
+       "answer": "Time, cost and quality",
+       "explain": "APM says time, cost and quality are the building blocks of every project."
+      },
+      {
+       "question": "Which is business as usual rather than a project?",
+       "kind": "choice",
+       "options": [
+        "Answering booking calls each day after a new phone line goes live",
+        "Setting up a new phone booking line",
+        "Moving clinic letters to a patient app",
+        "Building a new online form"
+       ],
+       "answer": "Answering booking calls each day after a new phone line goes live",
+       "explain": "Business as usual is an organisation's normal day-to-day operations."
+      },
+      {
+       "question": "A new online form goes live. Patients then use it instead of phoning. What is 'patients use it instead of phoning'?",
+       "kind": "choice",
+       "options": [
+        "An outcome",
+        "An output",
+        "A portfolio",
+        "A milestone"
+       ],
+       "answer": "An outcome",
+       "explain": "APM's glossary says an outcome is the changed circumstances or behaviour that results from the use of an output."
+      },
+      {
+       "question": "How does the APM glossary define a benefit?",
+       "kind": "choice",
+       "options": [
+        "A positive and measurable impact of change",
+        "Any document the project produces",
+        "A risk that has happened",
+        "The project's budget"
+       ],
+       "answer": "A positive and measurable impact of change",
+       "explain": "This is the glossary definition."
+      },
+      {
+       "question": "Which version of GovS 002 does the GOV.UK page show as current, as of 2026-12-16?",
+       "kind": "choice",
+       "options": [
+        "Version 2.1",
+        "Version 1.2",
+        "Version 2.0",
+        "Version 3.0"
+       ],
+       "answer": "Version 2.1",
+       "explain": "The update dated 17 September 2025 says version 2.1 replaces version 2."
+      },
+      {
+       "question": "Who is GovS 002 the approved reference for, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "All government departments and arm's length bodies",
+        "Only private companies",
+        "Only GP practices",
+        "Only the NHS in Scotland"
+       ],
+       "answer": "All government departments and arm's length bodies",
+       "explain": "The GOV.UK page says it is the approved reference for all government departments and arm's length bodies."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Explain the difference between a project and business as usual, using an NHS example.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Who does what: sponsors, boards, managers and the PMO",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can describe the roles of sponsor, project board, project manager and project team.",
+      "By the end you can explain what a PMO is and what services it can offer.",
+      "By the end you can build a simple responsibility chart.",
+      "By the end you can explain why each task should have one responsible person."
+     ],
+     "details": "## Why roles matter\n\nA coordinator works with many people. You need to know who decides, who does the work and who just needs to know. This lesson covers the main roles.\n\n## The sponsor\n\nAPM's page [What is project sponsorship?](https://www.apm.org.uk/resources/what-is-project-management/what-is-sponsorship/) says: \"The sponsor is accountable for ensuring that the work is governed effectively and delivers the objectives that meet identified needs.\"\n\nIt adds: \"The sponsor's involvement is continuous throughout the life cycle, although the extent of their engagement will tend to fluctuate.\"\n\nIn government, a similar senior role is the senior responsible owner (SRO). The GOV.UK GovS 002 page links to guidance that \"sets out requirements and expectations for Senior Responsible Owners (SROs) of major government projects.\" ([Government Functional Standard GovS 002: Project Delivery](https://www.gov.uk/government/publications/project-delivery-functional-standard))\n\n## The project board\n\nThe [APM glossary of project management terms](https://www.apm.org.uk/resources/glossary/) says \"Project board\" means the same as steering group. It describes a steering group as \"A group, usually comprising the sponsor, senior managers and sometimes key stakeholders, whose remit is to set the strategic direction of a project.\"\n\nThe NHS QSIR guide [Project management: an overview](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-project-management-an-overview.pdf) describes a project board who would sign off progression from stage to stage. It adds: \"Ideally, membership of this board would be small and include the project sponsor.\"\n\n## The project manager\n\nThe glossary defines the project manager as \"The individual responsible for the successful delivery of the project.\"\n\nThe project manager runs the project day to day. A coordinator usually reports to them.\n\n## The project team\n\nThe glossary defines a project team as \"A set of individuals, groups and/or organisations responsible to the project manager for working towards a common purpose.\"\n\nIn an NHS project the team might include clinicians, IT staff, a finance lead and admin staff (made up).\n\n## The PMO\n\nAPM's page [What is a PMO?](https://www.apm.org.uk/resources/what-is-project-management/what-is-a-pmo/) says: \"A project, programme or portfolio management office (PMO) is an organisational structure that provides support to projects.\"\n\nIt names three main benefits: \"deployment support, process improvement and resource flexibility.\"\n\nIt lists services a PMO can provide. Two are close to coordinator work:\n\n- \"Controls and reporting: Collecting, analysing and presenting progress information and managing interdependencies.\"\n- \"Information management: Document management and access to information, tools and services.\"\n\nAPM describes three ways PMOs are organised: embedded, central, and hub-and-spoke. A central PMO is one \"Where the majority of PMO functions sit outside of the teams, providing a service to multiple projects.\"\n\n## Making roles clear with a responsibility chart\n\nConfusion about who does what causes delays. The NHS QSIR tool [Responsibility charting](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-responsibility-charting.pdf) says: \"Responsibility charting is a simple tool you can use to ensure everyone involved in your project is clear about roles and responsibilities.\"\n\nYou list activities down the side and people across the top. Then you mark each person's role for each activity. The tool describes four roles from Beckhard and Harris (1977):\n\n- **R**, responsibility: \"the responsibility to initiate action to ensure that activities/decisions are carried out.\"\n- **A-V**, approval or veto: the person can approve or veto the item.\n- **S**, support: \"providing personal or logistical support and resources for the particular item.\"\n- **I**, inform: \"must be informed and, by inference, cannot influence.\"\n\nOne of its guidelines is: \"Assign responsibility to only one person.\"\n\nThe government standard says something similar. GovS 002 states: \"There should be single point accountability for every component and activity.\" ([Government Functional Standard GovS 002: Project delivery (HTML)](https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/), 7.2.4 Plan characteristics)\n\nCourse description: you may also see a chart called RACI in job adverts. It uses different letters for a similar idea. Follow the chart your team uses.\n\n## Where the coordinator fits\n\nCourse description: the coordinator usually supports the project manager. They may also work for a PMO that supports many projects. They do not usually make the big decisions. They make sure decisions, actions and risks are written down and followed up.\n",
+     "keyTerms": [
+      {
+       "term": "Sponsor",
+       "meaning": "APM: accountable for ensuring the work is governed effectively and delivers objectives that meet identified needs."
+      },
+      {
+       "term": "Senior responsible owner (SRO)",
+       "meaning": "A senior role for major government projects, with guidance linked from the GovS 002 page."
+      },
+      {
+       "term": "Project board",
+       "meaning": "APM glossary: see steering group. A group that sets the strategic direction of a project."
+      },
+      {
+       "term": "Project manager",
+       "meaning": "APM glossary: the individual responsible for the successful delivery of the project."
+      },
+      {
+       "term": "Project team",
+       "meaning": "APM glossary: people or groups responsible to the project manager for working towards a common purpose."
+      },
+      {
+       "term": "PMO",
+       "meaning": "APM: an organisational structure that provides support to projects, programmes or portfolios."
+      },
+      {
+       "term": "Responsibility charting",
+       "meaning": "QSIR: a simple tool to make sure everyone is clear about roles and responsibilities."
+      }
+     ],
+     "example": "**Situation (made up):** Brookvale NHS Trust is replacing paper sign-in sheets with self check-in screens in outpatients. Leon is the project coordinator.\n\n**How Leon builds a responsibility chart, step by step:**\n\n1. **Lists the activities** down the side: choose the screen supplier, agree screen wording, train reception staff, tell patients.\n2. **Lists the people** across the top: sponsor, project manager, outpatient manager, IT lead, Leon.\n3. **Marks one R per row.** For *train reception staff* the outpatient manager is R. The IT lead is S. The project manager is I.\n4. **Checks the approvals.** Only the sponsor has A-V on the supplier choice, so decisions are not slowed down.\n5. **Shares the chart** at the next project meeting and asks for corrections.\n\n**Why this works:** the QSIR tool says to assign responsibility to only one person. Everyone can now see who is doing what.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "What is a PMO?",
+       "url": "https://www.apm.org.uk/resources/what-is-project-management/what-is-a-pmo/",
+       "source": "APM",
+       "section": "The benefits of using a PMO",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Responsibility charting",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-responsibility-charting.pdf",
+       "source": "NHS England and NHS Improvement QSIR tool, hosted by Aqua",
+       "section": "How to use it",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What is project sponsorship?",
+       "url": "https://www.apm.org.uk/resources/what-is-project-management/what-is-sponsorship/",
+       "source": "APM",
+       "section": "Sponsors",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Draw a responsibility chart",
+       "instructions": "1. Pick a small piece of work in your team, such as moving a clinic to a new room (made up or real).\n2. List four to six activities down the side.\n3. List the people involved across the top.\n4. Mark R, A-V, S or I in each cell, or a dash if not involved.\n5. Check each row has exactly one R.",
+       "doneWhen": "Your chart has four or more activities, every row has exactly one R, and approvals are kept to a few people.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to APM, what is the sponsor accountable for?",
+       "kind": "choice",
+       "options": [
+        "Ensuring the work is governed effectively and delivers objectives that meet identified needs",
+        "Typing the minutes",
+        "Building the Gantt chart",
+        "Answering patient phone calls"
+       ],
+       "answer": "Ensuring the work is governed effectively and delivers objectives that meet identified needs",
+       "explain": "This is APM's definition of the sponsor."
+      },
+      {
+       "question": "What does the APM glossary say 'project board' means?",
+       "kind": "choice",
+       "options": [
+        "The same as steering group",
+        "The project's notice board",
+        "The project's budget",
+        "The IT system"
+       ],
+       "answer": "The same as steering group",
+       "explain": "The glossary says: Project board - see Steering group."
+      },
+      {
+       "question": "How does the APM glossary define the project manager?",
+       "kind": "choice",
+       "options": [
+        "The individual responsible for the successful delivery of the project",
+        "The person who funds the project",
+        "Anyone who attends a project meeting",
+        "The most senior clinician"
+       ],
+       "answer": "The individual responsible for the successful delivery of the project",
+       "explain": "This is the glossary definition."
+      },
+      {
+       "question": "Which PMO service is closest to coordinator work, according to APM's list?",
+       "kind": "choice",
+       "options": [
+        "Controls and reporting",
+        "Setting national policy",
+        "Treating patients",
+        "Writing laws"
+       ],
+       "answer": "Controls and reporting",
+       "explain": "APM lists controls and reporting: collecting, analysing and presenting progress information."
+      },
+      {
+       "question": "In a responsibility chart, how many people should have the R for one activity?",
+       "kind": "choice",
+       "options": [
+        "One",
+        "Two",
+        "Everyone",
+        "None"
+       ],
+       "answer": "One",
+       "explain": "The QSIR tool says: assign responsibility to only one person."
+      },
+      {
+       "question": "In the QSIR responsibility chart, what does I mean?",
+       "kind": "choice",
+       "options": [
+        "Inform: must be informed and cannot influence",
+        "Implement the task",
+        "Investigate the problem",
+        "Invoice the supplier"
+       ],
+       "answer": "Inform: must be informed and cannot influence",
+       "explain": "The QSIR tool describes I as must be informed and, by inference, cannot influence."
+      },
+      {
+       "question": "What does GovS 002 say about accountability in plans?",
+       "kind": "choice",
+       "options": [
+        "There should be single point accountability for every component and activity",
+        "Accountability should be shared by the whole team",
+        "Only the board is accountable",
+        "Plans do not need owners"
+       ],
+       "answer": "There should be single point accountability for every component and activity",
+       "explain": "This is from 7.2.4 Plan characteristics."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "A project manager asks you who is responsible for staff training on a new system. How would you find out and record the answer?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l4",
+     "title": "The project life cycle",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can explain what a project life cycle is.",
+      "By the end you can describe linear, iterative and hybrid life cycles.",
+      "By the end you can name the phases of a linear life cycle and explain what a gate is.",
+      "By the end you can describe what a coordinator does at each stage."
+     ],
+     "details": "## What a life cycle is\n\nEvery project moves through stages. The [APM glossary of project management terms](https://www.apm.org.uk/resources/glossary/) defines a life cycle as \"A framework comprising a set of distinct high-level stages required to transform an idea or concept into reality in an orderly and efficient manner.\"\n\nKnowing the stage tells you which documents and meetings to expect.\n\n## Types of life cycle\n\nAPM's page [What is a life cycle?](https://www.apm.org.uk/resources/what-is-project-management/what-is-a-life-cycle/) describes several types.\n\n- **Linear (waterfall):** \"Linear (waterfall) life cycles are sequenced into a set of distinct phases, from the development of the initial concept to the deployment of an ultimate outcome, output or benefits.\"\n- **Iterative (agile):** \"Iterative (agile) life cycles are composed of several iterations, which repeat one or more of the phases before proceeding to the next one.\"\n- **Hybrid:** \"Hybrid life cycles typically fuse together elements to create a new model or approach.\"\n\nAPM adds: \"There is no universal best approach.\"\n\nNHS digital module 8 lesson 4 covered agile phases from the GOV.UK Service Manual. This lesson focuses on the linear life cycle.\n\n## The phases of a linear life cycle\n\nAPM's life cycle page uses four phase names: Concept, Definition, Deployment and Transition. The glossary describes some of them:\n\n- **Concept:** \"The first phase in a linear life cycle that develops an initial idea through initial studies and high-level requirements management, and assessment of viability including an outline business case.\"\n- **Definition:** \"The second phase of a project or programme life cycle where requirements are refined, the preferred solution is identified and ways of achieving it are identified.\"\n- **Transition:** \"The fourth phase in a linear cycle where results are handed over, commissioned and accepted by the sponsor, culminating in formal closure.\"\n\nOn APM's page, Deployment sits between Definition and Transition.\n\nAPM also describes extended life cycles. They add \"adoption and benefits realisation phases to the end of a standard project life cycle.\"\n\n## Gates between stages\n\nProjects often pause between stages for a decision. The glossary defines a gate as \"The point between phases, gates and/or tranches where a go/no go decision can be made about the remainder of the work.\"\n\nGovS 002 makes this a requirement for government projects: \"A project shall comprise stages, each of which shall be preceded by a gate (decision point) to authorise the start of the next stage and commit resources and funding.\" ([Government Functional Standard GovS 002: Project delivery (HTML)](https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/), 6.3 Life cycles)\n\nCourse description: the coordinator often prepares the papers for a gate meeting, records the decision and updates the plan.\n\n## The NHS six stage approach\n\nThe NHS QSIR guide [Project management: an overview](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-project-management-an-overview.pdf) gives a six stage approach for improvement projects. NHS digital module 8 lesson 1 covered it. The stages are: start out; define and scope; measure and understand; design and plan; implement; and handover and sustain.\n\nThe guide asks for logs to be kept from the start: \"Develop risk and issue logs to record these.\" It also says: \"The logs should be updated throughout the life of the project.\"\n\n## Closing a project\n\nThe glossary defines closure as \"The formal end point of a project, programme or portfolio; either because planned work has been completed or because it has been terminated early.\"\n\nLessons learned are captured near the end. The glossary calls them \"Documented experiences that can be used to improve the future management of projects, programmes and portfolios.\"\n\nThe QSIR guide says the post-project review should \"objectively analyse the things that did not go as well as you hoped without apportioning individual blame.\"\n\n## A light touch on PRINCE2\n\nThe QSIR guide mentions PRINCE2 as one possible approach. The APM glossary says PRINCE2 is \"A project management methodology. It is an acronym standing for PRojects IN Controlled Environments.\"\n\nPRINCE2 uses its own names for stages and documents. The next course covers it. For now, know that the ideas in this course (stages, gates, logs, reports) appear in PRINCE2 too, under its own names.\n\n## What the coordinator does at each stage\n\nCourse suggestion, to adapt to your local process:\n\n- **Concept:** set up the project folder and file naming. Book the first meetings.\n- **Definition:** help draft the plan. Start the risk and issue logs.\n- **Deployment:** keep the plan and logs up to date. Run the action log. Draft reports.\n- **Transition:** collect handover documents. Run the lessons learned session. Archive the files.\n",
+     "keyTerms": [
+      {
+       "term": "Life cycle",
+       "meaning": "APM glossary: a framework of distinct high-level stages to turn an idea or concept into reality."
+      },
+      {
+       "term": "Linear (waterfall) life cycle",
+       "meaning": "APM: sequenced into a set of distinct phases, one after another."
+      },
+      {
+       "term": "Iterative (agile) life cycle",
+       "meaning": "APM: several iterations that repeat one or more phases before moving on."
+      },
+      {
+       "term": "Hybrid life cycle",
+       "meaning": "APM: fuses elements together to create a new model or approach."
+      },
+      {
+       "term": "Gate",
+       "meaning": "APM glossary: the point between phases where a go/no go decision can be made."
+      },
+      {
+       "term": "Closure",
+       "meaning": "APM glossary: the formal end point of a project, either completed or terminated early."
+      },
+      {
+       "term": "Lessons learned",
+       "meaning": "APM glossary: documented experiences that can be used to improve future management of projects."
+      },
+      {
+       "term": "PRINCE2",
+       "meaning": "APM glossary: a project management methodology. Covered in the next course."
+      }
+     ],
+     "example": "**Situation (made up):** Hillside GP Federation is moving five practices to one shared online booking system. Aisha is the project coordinator.\n\n**What Aisha does across the life cycle, step by step:**\n\n1. **Concept:** she sets up a shared project folder and books the first meeting with the sponsor.\n2. **Definition:** she helps the project manager draft the plan and opens the risk and issue logs.\n3. **Gate:** she sends the plan and logs to the project board a week before the meeting. She records the decision: go ahead to deployment.\n4. **Deployment:** she updates the plan weekly, runs the action log and drafts the monthly report.\n5. **Transition:** she collects the handover documents for the practice managers and books a lessons learned session.\n6. **Closure:** she writes up the lessons learned and archives the project folder.\n\n**Why this works:** each stage has its own tasks. Knowing the stage helps Aisha prepare the right papers at the right time.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "What is a life cycle?",
+       "url": "https://www.apm.org.uk/resources/what-is-project-management/what-is-a-life-cycle/",
+       "source": "APM",
+       "section": "Types of life cycles",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Government Functional Standard GovS 002: Project delivery (HTML)",
+       "url": "https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/",
+       "source": "Government Project Delivery",
+       "section": "6.3 Life cycles",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "article",
+       "title": "Project management: an overview",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-project-management-an-overview.pdf",
+       "source": "NHS England and NHS Improvement QSIR guide, hosted by Aqua",
+       "section": "The six stage project management approach",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Map a project to its life cycle",
+       "instructions": "1. Pick a project you have seen at work, or make one up.\n2. Write the four linear phases: Concept, Definition, Deployment, Transition.\n3. Under each, write one thing that happened or would happen.\n4. Mark where a gate decision would sit.\n5. Write one coordinator task for each phase.",
+       "doneWhen": "Your map shows four phases, at least one gate and one coordinator task per phase.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which type of life cycle does APM say is sequenced into a set of distinct phases?",
+       "kind": "choice",
+       "options": [
+        "Linear (waterfall)",
+        "Iterative (agile)",
+        "Evolutionary",
+        "Business as usual"
+       ],
+       "answer": "Linear (waterfall)",
+       "explain": "APM says linear (waterfall) life cycles are sequenced into a set of distinct phases."
+      },
+      {
+       "question": "What does APM say is the best life cycle approach?",
+       "kind": "choice",
+       "options": [
+        "There is no universal best approach",
+        "Always waterfall",
+        "Always agile",
+        "Always PRINCE2"
+       ],
+       "answer": "There is no universal best approach",
+       "explain": "APM says there is no universal best approach."
+      },
+      {
+       "question": "According to the APM glossary, which is the first phase in a linear life cycle?",
+       "kind": "choice",
+       "options": [
+        "Concept",
+        "Definition",
+        "Deployment",
+        "Transition"
+       ],
+       "answer": "Concept",
+       "explain": "The glossary says Concept is the first phase in a linear life cycle."
+      },
+      {
+       "question": "What is a gate?",
+       "kind": "choice",
+       "options": [
+        "A point between phases where a go/no go decision can be made",
+        "A login screen",
+        "The final report",
+        "A type of risk"
+       ],
+       "answer": "A point between phases where a go/no go decision can be made",
+       "explain": "This is the APM glossary definition."
+      },
+      {
+       "question": "What does GovS 002 say about stages in government projects?",
+       "kind": "choice",
+       "options": [
+        "Each stage shall be preceded by a gate (decision point)",
+        "Stages are optional",
+        "Only agile projects have stages",
+        "Gates happen only at the end"
+       ],
+       "answer": "Each stage shall be preceded by a gate (decision point)",
+       "explain": "6.3 says a project shall comprise stages, each preceded by a gate."
+      },
+      {
+       "question": "In the APM glossary, what does closure mean?",
+       "kind": "choice",
+       "options": [
+        "The formal end point of a project, either completed or terminated early",
+        "A temporary pause",
+        "Closing the office for the day",
+        "The first meeting"
+       ],
+       "answer": "The formal end point of a project, either completed or terminated early",
+       "explain": "This is the glossary definition."
+      },
+      {
+       "question": "What does the QSIR guide say a post-project review should avoid?",
+       "kind": "choice",
+       "options": [
+        "Apportioning individual blame",
+        "Celebrating achievements",
+        "Looking at what went well",
+        "Writing anything down"
+       ],
+       "answer": "Apportioning individual blame",
+       "explain": "It says to analyse what did not go well without apportioning individual blame."
+      },
+      {
+       "question": "How much PRINCE2 does this course cover?",
+       "kind": "choice",
+       "options": [
+        "A light touch; the next course covers it",
+        "All of it, in module 1",
+        "None, it is banned",
+        "Only the exam"
+       ],
+       "answer": "A light touch; the next course covers it",
+       "explain": "This course gives PRINCE2 a light touch. The next course covers it."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d4",
+       "question": "Explain what a gate is and what a project coordinator might do before and after a gate meeting.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers the coordinator role, key project words, project roles and the project life cycle. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: your role on a made-up project",
+       "instructions": "Brookvale NHS Trust (made up) is moving outpatient letters to a patient app. You are the new project coordinator.\n\n1. Write three lines on what your role involves, using the government Project Support Officer profile.\n2. Name the sponsor, project manager and two team members (made up), and draw a small responsibility chart for three activities.\n3. List the four linear life cycle phases and one task you would do in each.\n4. Say where a gate would sit and what you would prepare for it.",
+       "doneWhen": "You have a role summary, a responsibility chart with one R per row, four phases with a task each, and a gate with its papers.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which government role profile is the closest official match to a project coordinator?",
+       "kind": "choice",
+       "options": [
+        "Project Support Officer",
+        "Senior responsible owner",
+        "Accounting officer",
+        "Portfolio director"
+       ],
+       "answer": "Project Support Officer",
+       "explain": "The lesson uses the Project Support Officer EO profile.",
+       "topic": "What project coordinators and administrators do"
+      },
+      {
+       "question": "The government profile says the Project Support Officer manages project files using what?",
+       "kind": "choice",
+       "options": [
+        "Robust version control",
+        "Paper only",
+        "Personal email folders",
+        "No system"
+       ],
+       "answer": "Robust version control",
+       "explain": "The Admin responsibility says: manages project files using robust version control.",
+       "topic": "What project coordinators and administrators do"
+      },
+      {
+       "question": "Which meeting duty is in the Project Support Officer profile?",
+       "kind": "choice",
+       "options": [
+        "Organises key project meetings and provide secretarial support",
+        "Chairs every board meeting",
+        "Votes on the business case",
+        "Signs contracts"
+       ],
+       "answer": "Organises key project meetings and provide secretarial support",
+       "explain": "This is listed under Admin.",
+       "topic": "What project coordinators and administrators do"
+      },
+      {
+       "question": "At which civil service grade is Project Support Officer level 3 in the 2021 framework?",
+       "kind": "choice",
+       "options": [
+        "SEO",
+        "EO",
+        "AA",
+        "Grade 6"
+       ],
+       "answer": "SEO",
+       "explain": "Level 3 is at SEO.",
+       "topic": "What project coordinators and administrators do"
+      },
+      {
+       "question": "In the APM blog, who stays responsible for delivery?",
+       "kind": "choice",
+       "options": [
+        "The project manager",
+        "The coordinator",
+        "The supplier",
+        "Nobody"
+       ],
+       "answer": "The project manager",
+       "explain": "The post says the coordinator is still not responsible for delivery.",
+       "topic": "What project coordinators and administrators do"
+      },
+      {
+       "question": "Which log does the APM blog say a coordinator may manage?",
+       "kind": "choice",
+       "options": [
+        "The risks, assumptions, issues and dependencies log",
+        "The payroll log",
+        "The patient records log",
+        "The fire log"
+       ],
+       "answer": "The risks, assumptions, issues and dependencies log",
+       "explain": "The post names the risks, assumptions, issues and dependencies log.",
+       "topic": "What project coordinators and administrators do"
+      },
+      {
+       "question": "According to APM, projects are separate from what?",
+       "kind": "choice",
+       "options": [
+        "Business-as-usual activities",
+        "Budgets",
+        "Teams",
+        "Objectives"
+       ],
+       "answer": "Business-as-usual activities",
+       "explain": "APM says projects are separate from business-as-usual activities.",
+       "topic": "Projects, programmes, portfolios and business as usual"
+      },
+      {
+       "question": "Which is an output?",
+       "kind": "choice",
+       "options": [
+        "A new online form",
+        "Patients phoning less",
+        "Lower costs",
+        "Staff morale"
+       ],
+       "answer": "A new online form",
+       "explain": "An output is the product delivered by the project.",
+       "topic": "Projects, programmes, portfolios and business as usual"
+      },
+      {
+       "question": "Which is a benefit?",
+       "kind": "choice",
+       "options": [
+        "Fewer calls, so staff have more time",
+        "A new online form",
+        "A project board",
+        "A Gantt chart"
+       ],
+       "answer": "Fewer calls, so staff have more time",
+       "explain": "A benefit is a positive and measurable impact of change.",
+       "topic": "Projects, programmes, portfolios and business as usual"
+      },
+      {
+       "question": "What does the APM glossary call a collection of projects and/or programmes?",
+       "kind": "choice",
+       "options": [
+        "A portfolio",
+        "A work package",
+        "A gate",
+        "A sprint"
+       ],
+       "answer": "A portfolio",
+       "explain": "This is the glossary definition of a portfolio.",
+       "topic": "Projects, programmes, portfolios and business as usual"
+      },
+      {
+       "question": "Which element is one of the 8 main elements of GovS 002?",
+       "kind": "choice",
+       "options": [
+        "Planning and control practices",
+        "Clinical coding",
+        "Payroll rules",
+        "Patient consent"
+       ],
+       "answer": "Planning and control practices",
+       "explain": "The GOV.UK page lists planning and control practices.",
+       "topic": "Projects, programmes, portfolios and business as usual"
+      },
+      {
+       "question": "When was version 2.1 of GovS 002 published on GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "17 September 2025",
+        "10 October 2018",
+        "15 July 2021",
+        "1 January 2024"
+       ],
+       "answer": "17 September 2025",
+       "explain": "The update history dates version 2.1 to 17 September 2025.",
+       "topic": "Projects, programmes, portfolios and business as usual"
+      },
+      {
+       "question": "What does the QSIR guide's hotel example show?",
+       "kind": "choice",
+       "options": [
+        "Building is a project; running it is day-to-day",
+        "Hotels need PRINCE2",
+        "Projects never end",
+        "Running a hotel is a project"
+       ],
+       "answer": "Building is a project; running it is day-to-day",
+       "explain": "The guide says building a hotel is a project and running it is a day-to-day process.",
+       "topic": "Projects, programmes, portfolios and business as usual"
+      },
+      {
+       "question": "Who usually sits on the project board, according to the APM steering group definition?",
+       "kind": "choice",
+       "options": [
+        "The sponsor, senior managers and sometimes key stakeholders",
+        "Only the coordinator",
+        "Only patients",
+        "Only suppliers"
+       ],
+       "answer": "The sponsor, senior managers and sometimes key stakeholders",
+       "explain": "This is from the steering group definition.",
+       "topic": "Who does what: sponsors, boards, managers and the PMO"
+      },
+      {
+       "question": "What does the QSIR guide say about project board size?",
+       "kind": "choice",
+       "options": [
+        "Ideally small and including the project sponsor",
+        "As large as possible",
+        "It should exclude the sponsor",
+        "It should be the whole trust"
+       ],
+       "answer": "Ideally small and including the project sponsor",
+       "explain": "The guide says membership would ideally be small and include the sponsor.",
+       "topic": "Who does what: sponsors, boards, managers and the PMO"
+      },
+      {
+       "question": "Which three benefits does APM say a PMO brings?",
+       "kind": "choice",
+       "options": [
+        "Deployment support, process improvement and resource flexibility",
+        "Lower pay, fewer staff and less work",
+        "Patient care, prescribing and diagnosis",
+        "Marketing, sales and advertising"
+       ],
+       "answer": "Deployment support, process improvement and resource flexibility",
+       "explain": "These are the three main benefits APM names.",
+       "topic": "Who does what: sponsors, boards, managers and the PMO"
+      },
+      {
+       "question": "What kind of PMO provides a service to multiple projects from outside the teams?",
+       "kind": "choice",
+       "options": [
+        "Central PMO",
+        "Embedded PMO",
+        "Hidden PMO",
+        "Personal PMO"
+       ],
+       "answer": "Central PMO",
+       "explain": "APM describes a central PMO this way.",
+       "topic": "Who does what: sponsors, boards, managers and the PMO"
+      },
+      {
+       "question": "In the QSIR responsibility chart, what does S mean?",
+       "kind": "choice",
+       "options": [
+        "Support",
+        "Sign",
+        "Stop",
+        "Schedule"
+       ],
+       "answer": "Support",
+       "explain": "S is support: providing personal or logistical support and resources.",
+       "topic": "Who does what: sponsors, boards, managers and the PMO"
+      },
+      {
+       "question": "Why should approval-veto be given to only a few people?",
+       "kind": "choice",
+       "options": [
+        "Too many approvers slow down task completion",
+        "It is illegal to have more",
+        "Approvers must be patients",
+        "It saves paper"
+       ],
+       "answer": "Too many approvers slow down task completion",
+       "explain": "The QSIR guidelines warn that too many approval-veto functions slow down or negate task completion.",
+       "topic": "Who does what: sponsors, boards, managers and the PMO"
+      },
+      {
+       "question": "Which life cycle does APM say combines elements to create a new model?",
+       "kind": "choice",
+       "options": [
+        "Hybrid",
+        "Linear",
+        "Closed",
+        "Fixed"
+       ],
+       "answer": "Hybrid",
+       "explain": "APM says hybrid life cycles fuse together elements.",
+       "topic": "The project life cycle"
+      },
+      {
+       "question": "Which phase does the APM glossary call the fourth phase in a linear cycle?",
+       "kind": "choice",
+       "options": [
+        "Transition",
+        "Concept",
+        "Definition",
+        "Adoption"
+       ],
+       "answer": "Transition",
+       "explain": "The glossary says Transition is the fourth phase.",
+       "topic": "The project life cycle"
+      },
+      {
+       "question": "What does GovS 002 say a gate authorises?",
+       "kind": "choice",
+       "options": [
+        "The start of the next stage and commitment of resources and funding",
+        "The end of all reporting",
+        "The hiring of a sponsor",
+        "The deletion of logs"
+       ],
+       "answer": "The start of the next stage and commitment of resources and funding",
+       "explain": "6.3 says the gate authorises the start of the next stage and commits resources and funding.",
+       "topic": "The project life cycle"
+      },
+      {
+       "question": "When does the QSIR guide say the risk and issue logs should be updated?",
+       "kind": "choice",
+       "options": [
+        "Throughout the life of the project",
+        "Only at the end",
+        "Only at the start",
+        "Never"
+       ],
+       "answer": "Throughout the life of the project",
+       "explain": "The guide says the logs should be updated throughout the life of the project.",
+       "topic": "The project life cycle"
+      },
+      {
+       "question": "What does PRINCE2 stand for, according to the APM glossary?",
+       "kind": "choice",
+       "options": [
+        "PRojects IN Controlled Environments",
+        "Project Reporting In National Care",
+        "Planning Risks In NHS Care",
+        "Programme Review In New Contexts"
+       ],
+       "answer": "PRojects IN Controlled Environments",
+       "explain": "This is the glossary entry.",
+       "topic": "The project life cycle"
+      },
+      {
+       "question": "What are lessons learned, according to the APM glossary?",
+       "kind": "choice",
+       "options": [
+        "Documented experiences that can be used to improve future management of projects",
+        "Training courses for patients",
+        "A type of Gantt chart",
+        "The project budget"
+       ],
+       "answer": "Documented experiences that can be used to improve future management of projects",
+       "explain": "This is the glossary definition.",
+       "topic": "The project life cycle"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
