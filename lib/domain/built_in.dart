@@ -35,6 +35,15 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/nhs-admin/module-10.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'NHS and HSC digital roles',
+    about: 'From admin into digital and data: national systems, data rules, Excel to Power BI. Free sources first.',
+    modules: [
+      'assets/plans/nhs-digital/module-1.json',
+      'assets/plans/nhs-digital/module-2.json',
+      'assets/plans/nhs-digital/module-3.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

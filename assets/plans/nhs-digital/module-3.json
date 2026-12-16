@@ -1,0 +1,1083 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS and HSC digital roles",
+  "goal": "Move from NHS admin into a digital or data job in the NHS in England or HSC in Northern Ireland.",
+  "overview": {
+   "job": "NHS or HSC digital and data roles, such as data officer, information analyst or digital support (Band 3 to 5)",
+   "personSpec": [
+    "Knows the national digital services and systems used in the NHS and HSC",
+    "Applies data security, data quality and the national data opt-out in daily work",
+    "Builds tables, PivotTables and Power BI reports from health data"
+   ],
+   "entryLevel": "For people who already work in NHS or HSC admin, or have done the NHS administrator course. Basic Excel helps.",
+   "hours": 21,
+   "schedule": "At 8 to 10 hours a week, about three weeks. Take the modules in order:\n\n- Module 1: about 6 hours\n- Module 2: about 6 hours\n- Module 3: about 9 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Digital and data roles keep learning on the job. Ask your manager which training your team expects, such as Microsoft certification or the NHS Digital Academy's programmes.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Data skills: from Excel to Power BI",
+   "kind": "course",
+   "hours": 9,
+   "summary": "This module takes you from **Excel** to **Power BI**, using made-up NHS clinic data.\n\nYou will learn:\n\n- how to shape data, build **Excel tables** and **PivotTables**, and check your totals;\n- how **Power Query** records cleaning steps so they repeat safely on new data;\n- how to build a **star schema** model in **Power BI Desktop**, link tables with relationships, and write simple **DAX measures**;\n- how to design a useful report, share it safely, and use Microsoft's **free PL-300 learning paths**.\n\n**Why it matters for the job:** Band 3 to 5 data roles ask for Excel and, increasingly, Power BI. A small portfolio built on made-up data shows employers what you can do.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "Excel for NHS data: tables and PivotTables",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can shape data so it is ready for analysis.",
+      "By the end you can turn a range into an Excel table and name it.",
+      "By the end you can build a PivotTable in Excel for Windows and check its totals.",
+      "By the end you can find NHS published statistics to practise on."
+     ],
+     "details": "## From lists to analysis\n\nIn the admin course you used Excel for lists, formulas, sorting and filtering. A data role asks a new question: not \"what is in this list?\" but \"what does this data tell us?\"\n\nThis module uses a **made-up** data set throughout. It counts outpatient clinic activity by day. There are no patient details in it.\n\n| Date | Clinic | Booked | Attended | Did not attend |\n|---|---|---|---|---|\n| 02/03/2026 | Cardiology A | 40 | 36 | 4 |\n| 02/03/2026 | Dermatology B | 30 | 25 | 5 |\n| 03/03/2026 | Cardiology A | 38 | 35 | 3 |\n| 03/03/2026 | Dermatology B | 32 | 28 | 4 |\n\n## Shape your data first\n\nGood analysis starts with well-shaped data. Microsoft's PivotTable article gives clear rules ([Microsoft Support: Create a PivotTable to analyze worksheet data](https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576)):\n\n- \"Make sure all columns have headers, with a single row of unique, non-blank labels for each column.\"\n- \"Your data should be organized in a tabular format, and not have any blank rows or columns.\"\n- \"Ideally, you can use an Excel table.\"\n\nIn practice this means:\n\n- **one row per record** (here, one clinic on one day);\n- **one column per field** (Date, Clinic, Booked and so on);\n- **no merged cells, totals rows or blank rows** inside the data;\n- **one type of value per column** (all dates in the Date column).\n\n## Excel tables\n\nAn Excel table turns a plain range into a managed list. Microsoft's article says you can \"turn a range of cells into an Excel table\" ([Microsoft Support: Overview of Excel tables](https://support.microsoft.com/en-us/office/overview-of-excel-tables-7ab0bb7d-3a9e-4b56-a3c9-6c94334e492c)). Benefits it lists include:\n\n- \"Every table column has filtering enabled in the header row.\"\n- You can \"use structured references that reference table names in a formula\".\n- Banded rows \"helps to better distinguish the data\".\n\nThe article's steps to create one: select the data, then go to **Home > Format as Table**, choose a style, and confirm whether your table has headers.\n\n**Name your table.** A name like ClinicActivity is easier to understand than Table1, in Excel and later in Power BI.\n\n## PivotTables\n\nMicrosoft says: \"A PivotTable is a powerful tool to calculate, summarize, and analyze data\" ([Microsoft Support: Create a PivotTable](https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576)).\n\nThe article's steps for **Excel for Windows** are:\n\n1. Select the cells you want to use as the source.\n2. Select **Insert > PivotTable**.\n3. Choose the table or range, and whether to place the PivotTable on a new or existing worksheet.\n4. Select **OK**.\n\nThe steps are different in Excel for the web, Mac and iPad. The same article has a section for each, so pick the one for your version.\n\nThen you build the summary by placing fields in areas. The article explains the defaults: non-numeric fields go to **Rows**, date and time fields go to **Columns**, and numeric fields go to **Values**.\n\n**Made-up example:** put Clinic in Rows and Booked, Attended and Did not attend in Values. You get a total for each clinic in seconds.\n\n| Clinic | Booked | Attended | Did not attend |\n|---|---|---|---|\n| Cardiology A | 78 | 71 | 7 |\n| Dermatology B | 62 | 53 | 9 |\n\nThis is one reason to use a table. Microsoft's PivotTable article says rows added to a table are included automatically when you refresh ([Create a PivotTable](https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576)).\n\n## Checking your results\n\nAlways check a summary against the source. For example, the Booked total for Cardiology A should equal 40 + 38 = 78. A quick check like this catches most mistakes before anyone else sees them.\n\nAlso check the data quality dimensions from module 2: are any days missing (completeness)? Is the same clinic spelled two ways (consistency)?\n\n## A real public data set\n\nNHS England publishes **Referral to Treatment (RTT) waiting times** statistics. They \"monitor the length of time from referral through to elective treatment\" and monthly data \"has been published since March 2007\" ([NHS England: RTT Waiting Times](https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/)). The page has a dashboard and data files you can download.\n\nThese are published statistics, not patient-level data. They are a safe way to practise on real NHS numbers.\n\n## Why Excel still matters\n\nExcel skills carry straight into Power BI: tables, clean columns and careful checking are the same ideas. The next lessons show how.",
+     "keyTerms": [
+      {
+       "term": "Tabular format",
+       "meaning": "Data with one row per record, one column per field, headers, and no blank rows or columns."
+      },
+      {
+       "term": "Excel table",
+       "meaning": "A range turned into a managed list, with filters in the header row and structured references."
+      },
+      {
+       "term": "Structured reference",
+       "meaning": "A formula reference that uses the table and column names instead of cell addresses."
+      },
+      {
+       "term": "PivotTable",
+       "meaning": "A tool to calculate, summarize, and analyze data."
+      },
+      {
+       "term": "Rows, Columns, Values",
+       "meaning": "Areas where you place fields to build a PivotTable."
+      },
+      {
+       "term": "RTT waiting times",
+       "meaning": "NHS England statistics that monitor the time from referral to elective treatment, published monthly."
+      }
+     ],
+     "example": "**Situation (made up):** Femi, a Band 3 admin moving into a Band 4 information assistant role at the fictional Parkway Hospital, is asked how many appointments each clinic had last month and how many patients did not attend.\n\n**What Femi does, step by step:**\n\n1. **Checks the export** has one header row and no blank rows or totals.\n2. **Turns the range into a table** with Home > Format as Table, and names it ClinicActivity.\n3. **Creates a PivotTable** with Insert > PivotTable (he uses Excel for Windows).\n4. **Puts Clinic in Rows** and Booked, Attended and Did not attend in Values.\n5. **Checks one total by hand** against the source.\n6. **Notes a problem:** one clinic appears twice with different spellings. He reports it as a consistency issue.\n\n**Why this is right:** Femi shapes the data first, uses a table so it can grow, checks his result, and reports a data quality problem instead of hiding it.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Create a PivotTable to analyze worksheet data",
+       "url": "https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576",
+       "source": "Microsoft Support",
+       "section": "Create a PivotTable in Excel for Windows; Data format tips and tricks",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Overview of Excel tables",
+       "url": "https://support.microsoft.com/en-us/office/overview-of-excel-tables-7ab0bb7d-3a9e-4b56-a3c9-6c94334e492c",
+       "source": "Microsoft Support",
+       "section": "Learn about the elements of an Excel table; Create a table",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Referral to Treatment (RTT) Waiting Times",
+       "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/",
+       "source": "NHS England",
+       "section": "Latest data; Monthly RTT data dashboard",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Build a clinic summary",
+       "instructions": "1. Type the made-up clinic data from the lesson into Excel, then add six more rows of your own made-up data.\n2. Turn it into a table and name it ClinicActivity.\n3. Build a PivotTable with Clinic in Rows and Booked, Attended and Did not attend in Values.\n4. Check one clinic's totals by hand.\n5. Add a new row to the table, refresh the PivotTable, and confirm it updates.",
+       "doneWhen": "Your PivotTable shows totals per clinic, one total is checked by hand, and the refresh picks up the new row.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does Microsoft say about column headers for PivotTable data?",
+       "kind": "choice",
+       "options": [
+        "All columns should have headers, with a single row of unique, non-blank labels",
+        "Headers are not needed",
+        "Use merged cells for headers",
+        "Put headers in the last row"
+       ],
+       "answer": "All columns should have headers, with a single row of unique, non-blank labels",
+       "explain": "Microsoft Support: \"Make sure all columns have headers, with a single row of unique, non-blank labels for each column.\""
+      },
+      {
+       "question": "Should PivotTable source data have blank rows?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, between each clinic",
+        "Yes, one every ten rows",
+        "Only at the top"
+       ],
+       "answer": "No",
+       "explain": "Microsoft Support: data should \"not have any blank rows or columns.\""
+      },
+      {
+       "question": "In Excel for Windows, what is the second step to create a PivotTable?",
+       "kind": "choice",
+       "options": [
+        "Select Insert > PivotTable",
+        "Select OK",
+        "Choose where to place it",
+        "Select the source cells"
+       ],
+       "answer": "Select Insert > PivotTable",
+       "explain": "Microsoft Support steps: 1 select cells, 2 Insert > PivotTable, 3 choose source and location, 4 OK."
+      },
+      {
+       "question": "By default, where does a PivotTable put numeric fields?",
+       "kind": "choice",
+       "options": [
+        "Values",
+        "Rows",
+        "Columns",
+        "Filters"
+       ],
+       "answer": "Values",
+       "explain": "Microsoft Support: numeric fields are added to Values."
+      },
+      {
+       "question": "What is a benefit of an Excel table?",
+       "kind": "choice",
+       "options": [
+        "Every table column has filtering enabled in the header row",
+        "It deletes duplicate patients automatically",
+        "It sends data to Power BI by email",
+        "It stops all errors"
+       ],
+       "answer": "Every table column has filtering enabled in the header row",
+       "explain": "Microsoft Support: Overview of Excel tables."
+      },
+      {
+       "question": "Since when has NHS England published monthly RTT waiting times data?",
+       "kind": "choice",
+       "options": [
+        "March 2007",
+        "February 2023",
+        "January 2020",
+        "April 1948"
+       ],
+       "answer": "March 2007",
+       "explain": "NHS England: \"Monthly RTT waiting times data has been published since March 2007.\""
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Explain to a manager how you would turn a messy appointment export into a clean table ready for a PivotTable.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "Power Query: get and clean data",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can explain what Power Query does and name its four phases.",
+      "By the end you can explain why recorded steps make cleaning repeatable.",
+      "By the end you can list common cleaning steps and link them to data quality dimensions.",
+      "By the end you can describe the free Microsoft Learn path for preparing data in Power BI."
+     ],
+     "details": "## Why Power Query\n\nCleaning the same export by hand every week is slow and error-prone. Power Query lets you record the cleaning steps once and repeat them.\n\nMicrosoft says: \"With Power Query (known as Get & Transform in Excel), you can import or connect to external data\" and then shape it ([Microsoft Support: About Power Query in Excel](https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a)).\n\n## The four phases\n\nMicrosoft says: \"There are four phases to using Power Query.\" ([About Power Query in Excel](https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a))\n\n1. **Connect:** \"Make connections to data in the cloud, on a service, or locally\".\n2. **Transform:** \"Shape data to meet your needs, while the original source remains unchanged\".\n3. **Combine:** \"Integrate data from multiple sources to get a unique view into the data\".\n4. **Load:** \"Complete your query and load it into a worksheet or Data Model and periodically refresh it.\"\n\nNotice the second phase: **the original source remains unchanged.** This is safer than editing the export itself.\n\n## Recorded steps\n\nThe Power Query Editor \"keeps track of everything you do with the data by recording and labelling each transformation\". And: \"When you refresh a query, each step runs automatically\" ([About Power Query in Excel](https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a)).\n\nSo next month, you drop in the new export and select Refresh. The same cleaning happens again, in the same order. This makes your work repeatable, and someone else can check each step.\n\n## Common cleaning steps\n\nThese are typical steps you might record for a clinic export (made-up example):\n\n- **Remove columns you do not need.** Fewer columns means less data to protect.\n- **Remove blank rows** and totals rows that came with the export.\n- **Set data types:** dates as dates, numbers as numbers. Wrong types cause wrong totals.\n- **Trim and tidy text,** so \"Cardiology A \" and \"Cardiology A\" become the same value.\n- **Rename columns** to clear names.\n- **Filter out test records** if the system adds them.\n\nEach of these links to a data quality dimension from module 2. For example, setting types checks **validity**; tidying text helps **consistency**.\n\n## Power Query in Power BI\n\nPower Query is not only in Excel. Microsoft says: \"Power BI semantic models depend on Power Query to import or connect to data\" ([Microsoft Learn: Understand star schema and the importance for Power BI](https://learn.microsoft.com/en-us/power-bi/guidance/star-schema)).\n\nThe free Microsoft Learn path **Prepare data for analysis with Power BI** teaches this. Its description says you will learn \"to profile, clean, and load data into Power BI before you model your data\" ([Microsoft Learn: Prepare data for analysis with Power BI](https://learn.microsoft.com/en-us/training/paths/prepare-data-power-bi/)). It has three modules:\n\n- Get data in Power BI;\n- Clean, transform, and load data in Power BI;\n- Choose a Power BI model framework.\n\nThe path lists its prerequisites as \"None\".\n\nSo the skills you learn in Excel's Power Query carry straight into Power BI.\n\n## Profile before you trust\n\n\"Profiling\" means looking at what is in each column before you use it: how many blanks, how many distinct values, the lowest and highest values. The Microsoft Learn module \"Clean, transform, and load data in Power BI\" includes profiling columns.\n\nSimple checks you can do in any tool:\n\n- Count rows before and after cleaning. Did you lose any you needed?\n- Look at the distinct values in a text column. Are there spelling variants?\n- Check the lowest and highest dates. Is anything in the future or far in the past?\n\n## Keep data safe while cleaning\n\nModule 2 applies here:\n\n- **Use only the data you need.** Remove identifying columns early if the analysis does not need them.\n- **Keep files in approved locations,** not on your desktop or personal storage.\n- **Do not share queries that contain connection details** for systems others should not access.\n\nAsk your team where data files and queries should be stored.\n\n## A habit for every query\n\nBefore you share any output, write down:\n\n1. where the data came from and when it was extracted;\n2. the main cleaning steps;\n3. the row count before and after;\n4. any known data quality problems.\n\nThis short note makes your work trustworthy and easy for others to check.",
+     "keyTerms": [
+      {
+       "term": "Power Query",
+       "meaning": "A tool (known as Get & Transform in Excel) to import or connect to data and shape it. Also used by Power BI."
+      },
+      {
+       "term": "Connect, Transform, Combine, Load",
+       "meaning": "The four phases of using Power Query."
+      },
+      {
+       "term": "Applied steps",
+       "meaning": "The recorded and labelled transformations that run automatically when you refresh a query."
+      },
+      {
+       "term": "Data type",
+       "meaning": "What kind of value a column holds, such as date, number or text."
+      },
+      {
+       "term": "Profiling",
+       "meaning": "Looking at what is in each column, such as blanks, distinct values and ranges, before you use it."
+      },
+      {
+       "term": "Refresh",
+       "meaning": "Re-running a query so each recorded step runs again on the latest data."
+      }
+     ],
+     "example": "**Situation (made up):** Every Monday, Grace at the fictional Meadow Health ICB cleans the same clinic export by hand. It takes an hour and she sometimes misses a step.\n\n**What Grace does, step by step:**\n\n1. **Connects** to the export file with Power Query in Excel.\n2. **Records her cleaning steps:** remove unused columns, remove blank rows, set dates and numbers, trim text.\n3. **Checks row counts** before and after.\n4. **Loads** the result into a table.\n5. **Writes a short note** of the source, steps and row counts.\n6. **Next Monday,** replaces the file and selects Refresh. The steps run automatically.\n\n**Why this is right:** the cleaning is now repeatable, the source file stays unchanged, and anyone can check the steps.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "About Power Query in Excel",
+       "url": "https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a",
+       "source": "Microsoft Support",
+       "section": "The four phases of Power Query",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Prepare data for analysis with Power BI",
+       "url": "https://learn.microsoft.com/en-us/training/paths/prepare-data-power-bi/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 180
+      },
+      {
+       "type": "practice task",
+       "title": "Record a cleaning query",
+       "instructions": "1. Make a messy copy of the made-up clinic data: add a blank row, a totals row, a clinic name with a trailing space, and a date stored as text.\n2. Use Power Query in Excel to connect to it.\n3. Record steps to remove the blank and totals rows, trim text and set data types.\n4. Load the result and compare row counts.\n5. Change the source, refresh, and check the steps ran again.",
+       "doneWhen": "Your query fixes all four problems, the row counts are recorded, and a refresh applies the steps to changed data.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is Power Query known as in Excel?",
+       "kind": "choice",
+       "options": [
+        "Get & Transform",
+        "PivotChart",
+        "Mail merge",
+        "Track Changes"
+       ],
+       "answer": "Get & Transform",
+       "explain": "Microsoft Support: \"Power Query (known as Get & Transform in Excel)\"."
+      },
+      {
+       "question": "What are the four phases of Power Query, in order?",
+       "kind": "choice",
+       "options": [
+        "Connect, Transform, Combine, Load",
+        "Load, Combine, Transform, Connect",
+        "Sort, Filter, Print, Save",
+        "Copy, Paste, Delete, Close"
+       ],
+       "answer": "Connect, Transform, Combine, Load",
+       "explain": "Microsoft Support: About Power Query in Excel."
+      },
+      {
+       "question": "What happens to the original source when you transform data in Power Query?",
+       "kind": "choice",
+       "options": [
+        "It remains unchanged",
+        "It is deleted",
+        "It is emailed to your manager",
+        "It is overwritten"
+       ],
+       "answer": "It remains unchanged",
+       "explain": "Microsoft Support: \"while the original source remains unchanged\"."
+      },
+      {
+       "question": "What happens when you refresh a query?",
+       "kind": "choice",
+       "options": [
+        "Each step runs automatically",
+        "All steps are deleted",
+        "Excel closes",
+        "Nothing"
+       ],
+       "answer": "Each step runs automatically",
+       "explain": "Microsoft Support: \"When you refresh a query, each step runs automatically.\""
+      },
+      {
+       "question": "Which Power BI component do semantic models depend on to import or connect to data?",
+       "kind": "choice",
+       "options": [
+        "Power Query",
+        "Outlook",
+        "Teams",
+        "OneNote"
+       ],
+       "answer": "Power Query",
+       "explain": "Microsoft Learn: \"Power BI semantic models depend on Power Query to import or connect to data\"."
+      },
+      {
+       "question": "Setting a date column to the date data type mainly supports which data quality dimension?",
+       "kind": "choice",
+       "options": [
+        "Validity",
+        "Uniqueness",
+        "Timeliness",
+        "Accuracy"
+       ],
+       "answer": "Validity",
+       "explain": "Validity: data in the range and format expected (module 2)."
+      },
+      {
+       "question": "What are the prerequisites for the Prepare data for analysis with Power BI learning path?",
+       "kind": "choice",
+       "options": [
+        "None",
+        "A degree in statistics",
+        "The PL-300 exam",
+        "Five years of Power BI"
+       ],
+       "answer": "None",
+       "explain": "Microsoft Learn: Prerequisites \"None\"."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Explain to a colleague why recording cleaning steps in Power Query is safer than cleaning an export by hand.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Power BI Desktop: models, relationships and DAX",
+     "minutes": 90,
+     "outcomes": [
+      "By the end you can explain the difference between Power BI Desktop and the Power BI service.",
+      "By the end you can design a simple star schema with fact and dimension tables.",
+      "By the end you can explain one-to-many relationships.",
+      "By the end you can write a simple DAX measure using SUM."
+     ],
+     "details": "## Getting Power BI Desktop\n\nMicrosoft says you can \"Download Power BI Desktop for free to build advanced queries, models, and reports that visualize data\" ([Microsoft Learn: Download Power BI Desktop](https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-get-the-desktop)). You can install it from the Microsoft Store or as a direct download.\n\nIt runs on Windows. The minimum requirements include \"Windows 10 or Windows Server 2016 or later\" (as of 2026-12-16). The page also says: \"Use a client version of Windows, such as Windows 10, instead of Windows Server.\"\n\n**At work,** you usually cannot install software yourself. Ask your IT team. Many NHS organisations manage which version staff use.\n\n## Desktop and the service\n\nPower BI has two main parts ([Microsoft Learn: What is Power BI?](https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-what-is-desktop)):\n\n- **Power BI Desktop:** a Windows app. Microsoft says Desktop is best for data modelling and report creation.\n- **Power BI service:** a cloud platform for publishing, sharing and collaboration. Microsoft calls it ideal for sharing and collaboration.\n\nYou build in Desktop and share through the service. Sharing is covered in lesson 4.\n\n## The model: fact and dimension tables\n\nPower BI works best when data is arranged as a **star schema**. Microsoft explains it like this ([Microsoft Learn: Understand star schema and the importance for Power BI](https://learn.microsoft.com/en-us/power-bi/guidance/star-schema)):\n\n- \"Dimension tables describe business entities—the things you model.\" Microsoft says entities can include products, people, places, and concepts including time itself.\n- \"Fact tables store observations or events\".\n\nIt also says: \"Dimension tables enable filtering and grouping\" and \"Fact tables enable summarization.\"\n\n**Made-up NHS example:**\n\n| Table | Type | Columns |\n|---|---|---|\n| ClinicActivity | Fact | Date, ClinicKey, Booked, Attended, Did not attend |\n| Clinic | Dimension | ClinicKey, Clinic name, Specialty, Site |\n| Date | Dimension | Date, Month, Year |\n\nMicrosoft says: \"The most consistent table you'll find in a star schema is a date dimension table.\"\n\n## Relationships\n\nTables are linked by **relationships**. Microsoft says a common relationship type is one-to-many, and: \"The 'one' side is always a dimension table while the 'many' side is always a fact table\" ([star schema](https://learn.microsoft.com/en-us/power-bi/guidance/star-schema)).\n\nIn our example, one clinic in the Clinic table has many rows in ClinicActivity. When you filter the report by Specialty, the filter flows from Clinic to ClinicActivity.\n\nMicrosoft also advises: \"Avoid mixing the two types together for a single table.\"\n\n## DAX and measures\n\n**DAX** stands for Data Analysis Expressions ([star schema](https://learn.microsoft.com/en-us/power-bi/guidance/star-schema)). Microsoft says: \"DAX is a collection of functions, operators, and constants that can be used in a formula, or expression, to calculate and return one or more values\" ([Microsoft Learn: Learn DAX basics in Power BI Desktop](https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-quickstart-learn-dax-basics)).\n\nMicrosoft's simple example of a measure is:\n\nTotal Sales = SUM(Sales[SalesAmount])\n\nIt explains each part: the measure name, the equals sign, the SUM function, and the table and column. Column names are in square brackets. Microsoft says it is \"a good practice to include the table name in your measure formulas\".\n\n**Made-up NHS version:**\n\nTotal Booked = SUM(ClinicActivity[Booked])\n\nTotal Did Not Attend = SUM(ClinicActivity[Did not attend])\n\nMicrosoft's article also shows a measure, [Total Sales], used inside another formula.\n\n**Explicit and implicit measures.** Microsoft says explicit measures are \"based on a formula written in Data Analysis Expressions (DAX)\". Implicit measures are columns that can be summarised in a visual without writing a measure ([star schema](https://learn.microsoft.com/en-us/power-bi/guidance/star-schema)). Writing explicit measures gives you control over how numbers are summarised.\n\n## Context in one paragraph\n\nMicrosoft describes two types of context in DAX: row context and filter context. Filter context is easiest to see in a report: \"when you add TotalCost to a visualization, and then add Year and Region, you're defining a filter context\" ([DAX basics](https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-quickstart-learn-dax-basics)). In our example, putting Total Booked in a chart by Specialty means each bar shows the total for that specialty only.\n\n## The free learning path\n\nThe Microsoft Learn path **Model data with Power BI** has six modules, including configuring a semantic model, writing DAX formulas and DAX time intelligence ([Microsoft Learn: Model data with Power BI](https://learn.microsoft.com/en-us/training/paths/model-power-bi/)). Its prerequisites say you should be familiar with Power BI Desktop and have \"a basic understanding of data analysis concepts and terminology, such as tables, relationships, and calculations.\" This lesson gives you that starting point.\n\n## Check your numbers\n\nAlways compare a Power BI total with your Excel PivotTable from lesson 1. If Total Booked for Cardiology A is not 78 in both, find out why before you share anything.",
+     "keyTerms": [
+      {
+       "term": "Power BI Desktop",
+       "meaning": "A free Windows app for data modelling and report creation."
+      },
+      {
+       "term": "Power BI service",
+       "meaning": "A cloud platform for publishing, sharing and collaboration."
+      },
+      {
+       "term": "Star schema",
+       "meaning": "A modelling approach where tables are classed as dimension or fact tables."
+      },
+      {
+       "term": "Fact table",
+       "meaning": "A table that stores observations or events, with keys to dimension tables and numbers to summarise."
+      },
+      {
+       "term": "Dimension table",
+       "meaning": "A table that describes business entities, such as clinics, people or dates. Used for filtering and grouping."
+      },
+      {
+       "term": "Relationship",
+       "meaning": "A link between two tables. In one-to-many, the 'one' side is the dimension and the 'many' side is the fact table."
+      },
+      {
+       "term": "DAX",
+       "meaning": "Data Analysis Expressions: functions, operators and constants used in formulas to calculate values."
+      },
+      {
+       "term": "Measure",
+       "meaning": "A calculation, often written in DAX, that summarises values, such as Total Booked = SUM(ClinicActivity[Booked])."
+      }
+     ],
+     "example": "**Situation (made up):** Omar, a Band 5 information analyst at the fictional Westmoor Trust, is asked for a report of clinic activity by specialty.\n\n**What Omar does, step by step:**\n\n1. **Loads three tables** into Power BI Desktop through Power Query: ClinicActivity, Clinic and Date.\n2. **Checks the relationships:** Clinic to ClinicActivity and Date to ClinicActivity, both one-to-many.\n3. **Writes explicit measures:** Total Booked = SUM(ClinicActivity[Booked]) and Total Did Not Attend = SUM(ClinicActivity[Did not attend]).\n4. **Adds a chart** of Total Booked by Specialty.\n5. **Compares totals** with his Excel PivotTable. They match.\n6. **Notes the source and date** of the data on the report.\n\n**Why this is right:** Omar uses a star schema, writes clear measures with table names, and checks his numbers before sharing.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Download Power BI Desktop",
+       "url": "https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-get-the-desktop",
+       "source": "Microsoft Learn",
+       "section": "Minimum requirements",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Understand star schema and the importance for Power BI",
+       "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+       "source": "Microsoft Learn",
+       "section": "Star schema overview; Star schema relevance to Power BI semantic models; Measures",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Learn DAX basics in Power BI Desktop",
+       "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-quickstart-learn-dax-basics",
+       "source": "Microsoft Learn",
+       "section": "What is DAX?; Syntax",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Model data with Power BI",
+       "url": "https://learn.microsoft.com/en-us/training/paths/model-power-bi/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 300
+      },
+      {
+       "type": "practice task",
+       "title": "Build a three-table model",
+       "instructions": "1. In Excel, make three made-up tables: ClinicActivity (Date, ClinicKey, Booked, Attended, Did not attend), Clinic (ClinicKey, Clinic name, Specialty) and Date (Date, Month, Year).\n2. Load them into Power BI Desktop (on a computer where you are allowed to install it).\n3. Create one-to-many relationships from Clinic and Date to ClinicActivity.\n4. Write two measures with SUM, including the table name.\n5. Build a chart by Specialty and check one total against Excel.",
+       "doneWhen": "Your model has two one-to-many relationships, two working measures, and one total checked against Excel.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is Power BI Desktop best for?",
+       "kind": "choice",
+       "options": [
+        "Data modelling and report creation",
+        "Sending email",
+        "Booking appointments",
+        "Storing patient records"
+       ],
+       "answer": "Data modelling and report creation",
+       "explain": "Microsoft Learn: Desktop is best for data modelling and report creation."
+      },
+      {
+       "question": "What do fact tables store?",
+       "kind": "choice",
+       "options": [
+        "Observations or events",
+        "Only clinic names",
+        "Passwords",
+        "Report colours"
+       ],
+       "answer": "Observations or events",
+       "explain": "Microsoft Learn: \"Fact tables store observations or events\"."
+      },
+      {
+       "question": "What do dimension tables enable?",
+       "kind": "choice",
+       "options": [
+        "Filtering and grouping",
+        "Only summarization",
+        "Printing",
+        "Encryption"
+       ],
+       "answer": "Filtering and grouping",
+       "explain": "Microsoft Learn: \"Dimension tables enable filtering and grouping\"."
+      },
+      {
+       "question": "In a one-to-many relationship, which side is always the dimension table?",
+       "kind": "choice",
+       "options": [
+        "The 'one' side",
+        "The 'many' side",
+        "Neither",
+        "Both"
+       ],
+       "answer": "The 'one' side",
+       "explain": "Microsoft Learn: \"The 'one' side is always a dimension table\"."
+      },
+      {
+       "question": "What does DAX stand for?",
+       "kind": "choice",
+       "options": [
+        "Data Analysis Expressions",
+        "Digital Access Exchange",
+        "Data Archive XML",
+        "Direct Admin Export"
+       ],
+       "answer": "Data Analysis Expressions",
+       "explain": "Microsoft Learn: star schema and DAX basics."
+      },
+      {
+       "question": "In Total Booked = SUM(ClinicActivity[Booked]), what is in square brackets?",
+       "kind": "choice",
+       "options": [
+        "The column name",
+        "The table name",
+        "The measure name",
+        "The function name"
+       ],
+       "answer": "The column name",
+       "explain": "Microsoft Learn: column names are in brackets, after the table name."
+      },
+      {
+       "question": "Is Power BI Desktop free to download, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No, it costs £100",
+        "Only for students",
+        "Only on Mac"
+       ],
+       "answer": "Yes",
+       "explain": "Microsoft Learn: \"Download Power BI Desktop for free\"."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Explain fact tables and dimension tables to a manager, using a made-up clinic example.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l4",
+     "title": "Reports, the PL-300 learning paths and sharing safely",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can plan a report around its audience and decision.",
+      "By the end you can apply data protection rules when sharing a Power BI report.",
+      "By the end you can name the free Microsoft Learn paths that help prepare for PL-300.",
+      "By the end you can explain which parts of PL-300 are free and which cost money."
+     ],
+     "details": "## Designing a report people can use\n\nA report is only useful if the right people understand it quickly. The free Microsoft Learn path **Design effective reports in Power BI** starts with \"Scope report design requirements\": identifying your audience and choosing suitable report types ([Microsoft Learn: Design effective reports in Power BI](https://learn.microsoft.com/en-us/training/paths/power-bi-effective/)).\n\nBefore you build, ask:\n\n1. **Who** will use the report? A clinic manager, a board, a booking team?\n2. **What decision** will it help them make?\n3. **How often** do they need it, and how up to date must it be?\n4. **What is the smallest set of numbers** that answers the question?\n\n**Made-up example:** a clinic manager wants to know which clinics have the most patients not attending, so they can send reminders. One chart of Did not attend by clinic, and a table of the last four weeks, may be all they need.\n\n## Good habits for NHS reports\n\n- **Title every page** with what it shows and the date range.\n- **Show the data source and refresh date** on the report.\n- **Use plain labels:** \"Did not attend\", not an abbreviation the reader may not know.\n- **Check readability:** do not rely on colour alone, and use readable text sizes.\n- **Check totals** against a trusted source before you publish.\n\n## Sharing safely\n\nMicrosoft lists security features of the Power BI service, including the ability to \"Implement security with RLS, sensitivity labels, usage metrics, and audit logs\" ([Microsoft Learn: What is Power BI?](https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-what-is-desktop)). Ask your Power BI administrator how your organisation uses these features.\n\nYour organisation decides how these features are set up. Your part is to apply module 2:\n\n- **Use the minimum data** the report needs. Aggregated counts are often enough.\n- **Do not include identifiable data** unless there is a clear need, agreement and approval.\n- **Ask about a DPIA** if the report is new and uses personal data.\n- **Share only through approved routes,** such as your organisation's Power BI service, never personal accounts or email attachments.\n- **Remember the national data opt-out** if the report is for planning, and ask your IG team whether it applies.\n\n## The free PL-300 learning paths\n\nMicrosoft's **Power BI Data Analyst Associate** certification uses exam **PL-300** ([Microsoft Learn: Microsoft Certified: Power BI Data Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/)). The exam assesses four areas:\n\n- Prepare the data\n- Model the data\n- Visualize and analyze the data\n- Manage and secure Power BI\n\nYou can learn all of this for free. Microsoft says: \"Microsoft Learn training is free and available to anyone who has an interest to learn about Microsoft products\" ([Microsoft Learn FAQ](https://learn.microsoft.com/en-us/training/support/faq)).\n\nFree self-paced learning paths that help you prepare include:\n\n| Learning path | Modules | Prerequisites |\n|---|---|---|\n| [Get started with Microsoft data analytics](https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/) | 4 | None |\n| [Prepare data for analysis with Power BI](https://learn.microsoft.com/en-us/training/paths/prepare-data-power-bi/) | 3 | None |\n| [Model data with Power BI](https://learn.microsoft.com/en-us/training/paths/model-power-bi/) | 6 | Familiar with Power BI Desktop |\n| [Design effective reports in Power BI](https://learn.microsoft.com/en-us/training/paths/power-bi-effective/) | 4 | None |\n\nAll four are listed at Intermediate level on Microsoft Learn (as of 2026-12-16). A gentle first step is the beginner module **Get started building with Power BI**, which has six units and no prerequisites ([Microsoft Learn](https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/)).\n\n## The exam itself is optional\n\nThe learning is free. The **exam is not free**: Microsoft says the \"Price based on the country or region in which the exam is proctored.\" The exam lasts 100 minutes and is proctored. If you fail, you can retake it 24 hours after the first attempt. The certification must be renewed every 12 months, and Microsoft says you can renew \"at no cost\" by passing an online assessment ([Microsoft Learn: certification page](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/)).\n\nYou do not need the certificate to learn the skills or to apply for jobs. Many people study the free paths, build a small portfolio, and decide later whether the exam is worth it. Check whether your employer will fund it.\n\n## A portfolio with made-up data\n\nEmployers want to see what you can do. A small portfolio could include:\n\n- an Excel workbook with a clean table and a PivotTable;\n- a Power Query with recorded cleaning steps;\n- a Power BI report built on a star schema, with clear measures;\n- a one-page note explaining the purpose, source, checks and data protection steps.\n\nUse only made-up data or published statistics, such as NHS England's RTT waiting times. Never use real patient data from work in a personal portfolio.\n\n## Plan your study\n\nAt 8 to 10 hours a week, a realistic plan is:\n\n- **Weeks 1–2:** this module's lessons and the Get started path.\n- **Weeks 3–4:** Prepare data path, and practise Power Query.\n- **Weeks 5–7:** Model data path, and build your three-table model.\n- **Weeks 8–9:** Design effective reports path, and finish your portfolio report.\n\nAdjust it to your pace. Steady practice matters more than speed.",
+     "keyTerms": [
+      {
+       "term": "PL-300",
+       "meaning": "The exam for Microsoft's Power BI Data Analyst Associate certification."
+      },
+      {
+       "term": "Learning path",
+       "meaning": "A set of free Microsoft Learn modules on one topic."
+      },
+      {
+       "term": "RLS",
+       "meaning": "One of the Power BI service security features Microsoft lists, with sensitivity labels, usage metrics and audit logs."
+      },
+      {
+       "term": "Sensitivity label",
+       "meaning": "A Power BI service feature used to mark and protect content, listed by Microsoft among its security features."
+      },
+      {
+       "term": "Proctored exam",
+       "meaning": "An exam that is supervised. The PL-300 exam is proctored."
+      },
+      {
+       "term": "Portfolio",
+       "meaning": "A small collection of your own work, using made-up or published data, to show employers your skills."
+      }
+     ],
+     "example": "**Situation (made up):** Nadia, a Band 3 medical secretary, wants to move into a Band 4 data role within a year. She has 8 hours a week to study.\n\n**What Nadia does, step by step:**\n\n1. **Starts with the free beginner module** Get started building with Power BI.\n2. **Follows a study plan:** Get started path, then Prepare data, Model data, and Design effective reports.\n3. **Builds a portfolio** using made-up clinic data and NHS England's published RTT statistics.\n4. **Adds a one-page note** to each piece: purpose, source, checks and data protection steps.\n5. **Asks her manager** whether the trust funds the PL-300 exam, rather than paying straight away.\n6. **Uses her portfolio** as evidence in her supporting statement.\n\n**Why this is right:** Nadia uses the free learning, builds real evidence without using patient data, and treats the paid exam as optional.",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "Get started with Microsoft data analytics",
+       "url": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 180
+      },
+      {
+       "type": "course",
+       "title": "Design effective reports in Power BI",
+       "url": "https://learn.microsoft.com/en-us/training/paths/power-bi-effective/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 240
+      },
+      {
+       "type": "article",
+       "title": "Microsoft Certified: Power BI Data Analyst Associate",
+       "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+       "source": "Microsoft Learn",
+       "section": "Take the exam; Renew your certification",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Get started building with Power BI",
+       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/",
+       "source": "Microsoft Learn",
+       "section": "Learning objectives",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 30,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Publish-ready report checklist",
+       "instructions": "1. Take the report from lesson 3 (made-up data only).\n2. Add a page title with the date range, a data source and refresh-date note, and plain labels.\n3. Write a one-page note: audience, decision supported, data used, checks done, and data protection steps (minimum data, approval route, DPIA question).\n4. Write a 9-week study plan for the free PL-300 learning paths that fits your week.",
+       "doneWhen": "Your report has a title, source and refresh date, your note covers all five points, and your study plan names the four learning paths.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the first module in the Design effective reports in Power BI path?",
+       "kind": "choice",
+       "options": [
+        "Scope report design requirements",
+        "Perform analytics in Power BI",
+        "Design Power BI reports",
+        "Enhance Power BI report designs for the user experience"
+       ],
+       "answer": "Scope report design requirements",
+       "explain": "Microsoft Learn: the path starts with \"Scope report design requirements\"."
+      },
+      {
+       "question": "Which of these does Microsoft list as a Power BI service security feature?",
+       "kind": "choice",
+       "options": [
+        "Sensitivity labels",
+        "Mail merge",
+        "Track Changes",
+        "Slide transitions"
+       ],
+       "answer": "Sensitivity labels",
+       "explain": "Microsoft Learn: \"Implement security with RLS, sensitivity labels, usage metrics, and audit logs\"."
+      },
+      {
+       "question": "Which exam is linked to the Power BI Data Analyst Associate certification?",
+       "kind": "choice",
+       "options": [
+        "PL-300",
+        "AZ-900",
+        "MS-900",
+        "DP-100"
+       ],
+       "answer": "PL-300",
+       "explain": "Microsoft Learn: certification page."
+      },
+      {
+       "question": "Is Microsoft Learn training free?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No",
+        "Only for NHS staff",
+        "Only on weekends"
+       ],
+       "answer": "Yes",
+       "explain": "Microsoft Learn FAQ: \"Microsoft Learn training is free and available to anyone\"."
+      },
+      {
+       "question": "What does Microsoft say about the PL-300 exam price?",
+       "kind": "choice",
+       "options": [
+        "It is based on the country or region in which the exam is proctored",
+        "It is free for everyone",
+        "It is always £10",
+        "There is no exam"
+       ],
+       "answer": "It is based on the country or region in which the exam is proctored",
+       "explain": "Microsoft Learn: \"Price based on the country or region in which the exam is proctored.\""
+      },
+      {
+       "question": "How often must the certification be renewed?",
+       "kind": "choice",
+       "options": [
+        "Every 12 months",
+        "Every 10 years",
+        "Never",
+        "Every week"
+       ],
+       "answer": "Every 12 months",
+       "explain": "Microsoft Learn: renewal frequency 12 months."
+      },
+      {
+       "question": "What data should you use in a personal portfolio?",
+       "kind": "choice",
+       "options": [
+        "Made-up data or published statistics",
+        "Real patient data from work",
+        "A colleague's records",
+        "Data from a friend's GP record"
+       ],
+       "answer": "Made-up data or published statistics",
+       "explain": "Lesson: never use real patient data in a personal portfolio."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d4",
+       "question": "Tell me about a report or summary you made. Who was it for, and how did you make sure it was accurate and safe?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers Excel tables and PivotTables, Power Query, Power BI Desktop models, relationships and DAX, and report design, the PL-300 learning paths and safe sharing. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a clinic activity report from start to finish",
+       "instructions": "Use only made-up data or NHS England published statistics.\n\n1. Make a messy clinic activity file with at least 40 rows and three problems (for example, blank rows, text dates, spelling variants).\n2. Clean it with recorded Power Query steps and note row counts.\n3. Build a star schema in Power BI Desktop with a fact table and at least two dimension tables, with one-to-many relationships.\n4. Write at least three DAX measures, including the table name in each.\n5. Build a one-page report with a title, date range, data source and refresh date.\n6. Check two totals against an Excel PivotTable.\n7. Write a one-page note covering audience, decision, checks and data protection steps.",
+       "doneWhen": "Your report works, two totals match Excel, measures use table names, and the note covers audience, checks and data protection.",
+       "minutes": 180,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What layout should PivotTable source data have?",
+       "kind": "choice",
+       "options": [
+        "Tabular, with headers and no blank rows or columns",
+        "Merged cells and totals rows",
+        "One cell per page",
+        "Any layout"
+       ],
+       "answer": "Tabular, with headers and no blank rows or columns",
+       "explain": "Microsoft Support.",
+       "topic": "Excel for NHS data: tables and PivotTables"
+      },
+      {
+       "question": "Where does a PivotTable put non-numeric fields by default?",
+       "kind": "choice",
+       "options": [
+        "Rows",
+        "Values",
+        "Filters",
+        "Nowhere"
+       ],
+       "answer": "Rows",
+       "explain": "Microsoft Support.",
+       "topic": "Excel for NHS data: tables and PivotTables"
+      },
+      {
+       "question": "According to Microsoft's PivotTable article, what happens to rows added to a table when you refresh?",
+       "kind": "choice",
+       "options": [
+        "They are included automatically",
+        "They are ignored",
+        "They are deleted",
+        "They move to a new sheet"
+       ],
+       "answer": "They are included automatically",
+       "explain": "Microsoft Support: Create a PivotTable.",
+       "topic": "Excel for NHS data: tables and PivotTables"
+      },
+      {
+       "question": "Why check a PivotTable total by hand?",
+       "kind": "choice",
+       "options": [
+        "To catch mistakes before others see them",
+        "To slow down",
+        "Because PivotTables are always wrong",
+        "It is not needed"
+       ],
+       "answer": "To catch mistakes before others see them",
+       "explain": "Lesson.",
+       "topic": "Excel for NHS data: tables and PivotTables"
+      },
+      {
+       "question": "What do RTT waiting times statistics monitor?",
+       "kind": "choice",
+       "options": [
+        "The length of time from referral through to elective treatment",
+        "Staff sickness",
+        "Car parking",
+        "Prescription costs"
+       ],
+       "answer": "The length of time from referral through to elective treatment",
+       "explain": "NHS England.",
+       "topic": "Excel for NHS data: tables and PivotTables"
+      },
+      {
+       "question": "Why do PivotTable steps differ by version?",
+       "kind": "choice",
+       "options": [
+        "Excel for Windows, web, Mac and iPad have different steps",
+        "They do not differ",
+        "Only Mac has PivotTables",
+        "Only the web has PivotTables"
+       ],
+       "answer": "Excel for Windows, web, Mac and iPad have different steps",
+       "explain": "Microsoft Support.",
+       "topic": "Excel for NHS data: tables and PivotTables"
+      },
+      {
+       "question": "What does the Transform phase of Power Query do?",
+       "kind": "choice",
+       "options": [
+        "Shapes data to meet your needs while the original source remains unchanged",
+        "Deletes the source",
+        "Prints the data",
+        "Emails the data"
+       ],
+       "answer": "Shapes data to meet your needs while the original source remains unchanged",
+       "explain": "Microsoft Support.",
+       "topic": "Power Query: get and clean data"
+      },
+      {
+       "question": "Which phase loads a query into a worksheet or Data Model?",
+       "kind": "choice",
+       "options": [
+        "Load",
+        "Connect",
+        "Combine",
+        "Transform"
+       ],
+       "answer": "Load",
+       "explain": "Microsoft Support.",
+       "topic": "Power Query: get and clean data"
+      },
+      {
+       "question": "What does the Power Query Editor do with each transformation?",
+       "kind": "choice",
+       "options": [
+        "Records and labels it",
+        "Hides it",
+        "Sends it to Microsoft",
+        "Deletes it"
+       ],
+       "answer": "Records and labels it",
+       "explain": "Microsoft Support.",
+       "topic": "Power Query: get and clean data"
+      },
+      {
+       "question": "Why remove columns you do not need?",
+       "kind": "choice",
+       "options": [
+        "Less data to protect and process",
+        "To make the file bigger",
+        "Because Power BI cannot read columns",
+        "No reason"
+       ],
+       "answer": "Less data to protect and process",
+       "explain": "Lesson and module 2.",
+       "topic": "Power Query: get and clean data"
+      },
+      {
+       "question": "What should you record before sharing any output?",
+       "kind": "choice",
+       "options": [
+        "Source and extract date, main steps, row counts, and known data quality problems",
+        "Only your name",
+        "Nothing",
+        "Your password"
+       ],
+       "answer": "Source and extract date, main steps, row counts, and known data quality problems",
+       "explain": "Lesson.",
+       "topic": "Power Query: get and clean data"
+      },
+      {
+       "question": "Which module is in the Prepare data for analysis with Power BI path?",
+       "kind": "choice",
+       "options": [
+        "Clean, transform, and load data in Power BI",
+        "Write DAX formulas for semantic models",
+        "Scope report design requirements",
+        "Get started with Copilot in Power BI"
+       ],
+       "answer": "Clean, transform, and load data in Power BI",
+       "explain": "Microsoft Learn.",
+       "topic": "Power Query: get and clean data"
+      },
+      {
+       "question": "Which operating system does Power BI Desktop need?",
+       "kind": "choice",
+       "options": [
+        "Windows (10 or later, or Windows Server 2016 or later)",
+        "Only macOS",
+        "Only Linux",
+        "Any phone"
+       ],
+       "answer": "Windows (10 or later, or Windows Server 2016 or later)",
+       "explain": "Microsoft Learn: Download Power BI Desktop.",
+       "topic": "Power BI Desktop: models, relationships and DAX"
+      },
+      {
+       "question": "What is the Power BI service best for?",
+       "kind": "choice",
+       "options": [
+        "Publishing, sharing and collaboration",
+        "Writing letters",
+        "Booking clinics",
+        "Taking minutes"
+       ],
+       "answer": "Publishing, sharing and collaboration",
+       "explain": "Microsoft Learn: What is Power BI?",
+       "topic": "Power BI Desktop: models, relationships and DAX"
+      },
+      {
+       "question": "What do dimension tables describe?",
+       "kind": "choice",
+       "options": [
+        "Business entities, such as clinics, people or dates",
+        "Only numbers to add up",
+        "Passwords",
+        "Report themes"
+       ],
+       "answer": "Business entities, such as clinics, people or dates",
+       "explain": "Microsoft Learn: star schema.",
+       "topic": "Power BI Desktop: models, relationships and DAX"
+      },
+      {
+       "question": "Which table does Microsoft call the most consistent in a star schema?",
+       "kind": "choice",
+       "options": [
+        "A date dimension table",
+        "A password table",
+        "A fact table of colours",
+        "A notes table"
+       ],
+       "answer": "A date dimension table",
+       "explain": "Microsoft Learn: star schema.",
+       "topic": "Power BI Desktop: models, relationships and DAX"
+      },
+      {
+       "question": "What does Microsoft advise about mixing fact and dimension in one table?",
+       "kind": "choice",
+       "options": [
+        "Avoid it",
+        "Always do it",
+        "It is required",
+        "It does not matter"
+       ],
+       "answer": "Avoid it",
+       "explain": "Microsoft Learn: \"Avoid mixing the two types together for a single table.\"",
+       "topic": "Power BI Desktop: models, relationships and DAX"
+      },
+      {
+       "question": "What are the two types of context in DAX?",
+       "kind": "choice",
+       "options": [
+        "Row context and filter context",
+        "Red and green",
+        "Local and global",
+        "Past and future"
+       ],
+       "answer": "Row context and filter context",
+       "explain": "Microsoft Learn: DAX basics.",
+       "topic": "Power BI Desktop: models, relationships and DAX"
+      },
+      {
+       "question": "What does Microsoft say is good practice in measure formulas?",
+       "kind": "choice",
+       "options": [
+        "Include the table name",
+        "Leave out column names",
+        "Use no brackets",
+        "Write in capitals only"
+       ],
+       "answer": "Include the table name",
+       "explain": "Microsoft Learn: DAX basics.",
+       "topic": "Power BI Desktop: models, relationships and DAX"
+      },
+      {
+       "question": "Which area is assessed on the PL-300 exam?",
+       "kind": "choice",
+       "options": [
+        "Model the data",
+        "Write minutes",
+        "Book appointments",
+        "Manage payroll"
+       ],
+       "answer": "Model the data",
+       "explain": "Microsoft Learn: certification page.",
+       "topic": "Reports, the PL-300 learning paths and sharing safely"
+      },
+      {
+       "question": "How long is the PL-300 exam?",
+       "kind": "choice",
+       "options": [
+        "100 minutes",
+        "10 minutes",
+        "3 days",
+        "8 hours"
+       ],
+       "answer": "100 minutes",
+       "explain": "Microsoft Learn: certification page.",
+       "topic": "Reports, the PL-300 learning paths and sharing safely"
+      },
+      {
+       "question": "Which learning path lists familiarity with Power BI Desktop as a prerequisite?",
+       "kind": "choice",
+       "options": [
+        "Model data with Power BI",
+        "Get started with Microsoft data analytics",
+        "Prepare data for analysis with Power BI",
+        "Design effective reports in Power BI"
+       ],
+       "answer": "Model data with Power BI",
+       "explain": "Microsoft Learn.",
+       "topic": "Reports, the PL-300 learning paths and sharing safely"
+      },
+      {
+       "question": "What should you show on a report besides the charts?",
+       "kind": "choice",
+       "options": [
+        "The data source and refresh date",
+        "Your home address",
+        "Patient names",
+        "Nothing"
+       ],
+       "answer": "The data source and refresh date",
+       "explain": "Lesson: good habits.",
+       "topic": "Reports, the PL-300 learning paths and sharing safely"
+      },
+      {
+       "question": "How can you renew the certification, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "At no cost, by passing an online assessment on Microsoft Learn",
+        "By paying for the exam again every week",
+        "By writing a letter",
+        "It cannot be renewed"
+       ],
+       "answer": "At no cost, by passing an online assessment on Microsoft Learn",
+       "explain": "Microsoft Learn: certification page.",
+       "topic": "Reports, the PL-300 learning paths and sharing safely"
+      },
+      {
+       "question": "Through which route should you share a work report?",
+       "kind": "choice",
+       "options": [
+        "Approved routes, such as your organisation's Power BI service",
+        "A personal account",
+        "An email to a personal address",
+        "Social media"
+       ],
+       "answer": "Approved routes, such as your organisation's Power BI service",
+       "explain": "Lesson: sharing safely.",
+       "topic": "Reports, the PL-300 learning paths and sharing safely"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1099 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS and HSC digital roles",
+  "goal": "Move from NHS admin into a digital or data job in the NHS in England or HSC in Northern Ireland.",
+  "overview": {
+   "job": "NHS or HSC digital and data roles, such as data officer, information analyst or digital support (Band 3 to 5)",
+   "personSpec": [
+    "Knows the national digital services and systems used in the NHS and HSC",
+    "Applies data security, data quality and the national data opt-out in daily work",
+    "Builds tables, PivotTables and Power BI reports from health data"
+   ],
+   "entryLevel": "For people who already work in NHS or HSC admin, or have done the NHS administrator course. Basic Excel helps.",
+   "hours": 21,
+   "schedule": "At 8 to 10 hours a week, about three weeks. Take the modules in order:\n\n- Module 1: about 6 hours\n- Module 2: about 6 hours\n- Module 3: about 9 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Digital and data roles keep learning on the job. Ask your manager which training your team expects, such as Microsoft certification or the NHS Digital Academy's programmes.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Data and information governance for digital roles",
+   "kind": "course",
+   "hours": 6,
+   "summary": "This module builds on the confidentiality and information governance you learned in the admin course, for **digital and data roles**.\n\nYou will learn:\n\n- how the **CAF-aligned DSPT** works, and how your everyday actions become its evidence;\n- the six **data quality** dimensions and how to report data problems clearly;\n- what the **national data opt-out** covers, how patients choose, and when it does not apply;\n- how to share data safely with a **DSPA**, why **pseudonymised** data is still personal data, and when you need a **DPIA**.\n\n**Why it matters for the job:** digital and data staff handle more data, more often. Knowing these rules keeps patients safe and keeps your organisation within the law.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "The DSPT and cyber security assurance",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain what the CAF-aligned DSPT is and which organisations use it.",
+      "By the end you can describe the outcomes-based approach and the kind of evidence it needs.",
+      "By the end you can find the current DSPT deadlines and statuses.",
+      "By the end you can list everyday actions in a digital role that support the DSPT."
+     ],
+     "details": "## What you already know\n\nIn the admin course you learned the basics of the Data Security and Protection Toolkit (DSPT): what it is, who must use it, and how annual data security training feeds into it. This lesson goes further, because in a digital role you may help your organisation complete it.\n\nA quick reminder from the DSPT website: \"The Data Security and Protection Toolkit (DSPT) is an online self-assessment tool\" that \"enables organisations to measure their performance\" on cyber security, data protection and information governance. \"All organisations that have access to NHS patient data and systems must use the toolkit\" ([DSPT](https://www.dsptoolkit.nhs.uk/)).\n\n## The CAF-aligned DSPT\n\nThe DSPT has changed. For many NHS bodies it is now aligned with the **Cyber Assessment Framework (CAF)**. NHS England Digital says the DSPT was changed to \"align with the National Cyber Security Centre's (NCSC) Cyber Assessment Framework (CAF)\" ([NHS England Digital: CAF-aligned DSPT](https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/caf-aligned-dspt-guidance/audit-guides/for-organisations/cyber-assessment-framework-caf-aligned-data-security-and-protection-toolkit-dspt)).\n\nWho moved, and when (as of 2026-12-16, from the same page):\n\n- **Since September 2024:** NHS trusts and foundation trusts (acute, mental health, community and ambulance), integrated care boards, commissioning support units, and arm's length bodies of the Department of Health and Social Care.\n- **Since September 2025:** independent providers that are designated operators of essential services, and genomics organisations nominated by DHSC.\n\nOther organisations may complete a different version of the DSPT. Check which version your organisation completes.\n\n## How the CAF-aligned DSPT works\n\nThe CAF-aligned DSPT is **outcomes-based**. The guidance talks about \"expected achievement levels\" and \"indicators of good practice\" rather than a simple checklist ([NHS England Digital: CAF-aligned DSPT](https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/caf-aligned-dspt-guidance/audit-guides/for-organisations/cyber-assessment-framework-caf-aligned-data-security-and-protection-toolkit-dspt)).\n\nThis means organisations must show *evidence* that they achieve an outcome, not just tick a box. Digital and data staff may help gather evidence, for example:\n\n- lists of systems and who has access;\n- records of security updates;\n- backup and recovery tests;\n- records of data security training.\n\nThe page you are reading sits in NHS England Digital's CAF-aligned DSPT audit guides.\n\n## Deadlines and statuses\n\nAs of 2026-12-16:\n\n- The CAF-aligned DSPT guidance page sets a \"mandatory deadline of 30 June 2027\" for completing the assessment ([NHS England Digital: CAF-aligned DSPT](https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/caf-aligned-dspt-guidance/audit-guides/for-organisations/cyber-assessment-framework-caf-aligned-data-security-and-protection-toolkit-dspt)).\n- The DSPT website says organisations completing a CAF-aligned DSPT must publish an Interim DSPT Assessment by 31 December 2026 ([DSPT](https://www.dsptoolkit.nhs.uk/)).\n- Organisations rated \"Approaching Standards\" or \"Standards Not Met\" under the previous version (v8) must also submit an updated improvement plan by that date.\n\nDates change every year. Always check the DSPT website's \"What's new?\" section for the current ones.\n\n## The national picture\n\nNHS England also protects the system at national level. Its digital pages say: \"We defend against cyberattacks nationally and support local organisations to protect themselves.\" They also say: \"Our Data Security Centre keeps patient data and information stored in safe and secure systems\" ([NHS England Digital: About NHS Digital](https://digital.nhs.uk/about-nhs-digital)).\n\nSo there are two layers:\n\n1. **National:** NHS England runs national defences and support.\n2. **Local:** each organisation is responsible for its own security, and shows this through the DSPT.\n\n## Your part in a digital role\n\nYou will not complete the DSPT alone. Ask who leads it in your organisation. Your everyday actions can become its evidence:\n\n- **Access:** remove leavers' access quickly, and give new starters only what they need.\n- **Updates:** install updates when IT asks you to. Do not delay them.\n- **Suspicious emails:** report them, as you learned in the admin course.\n- **Records:** keep clear notes of changes you make to systems.\n- **Incidents:** report anything that might be a data breach or cyber incident straight away, using your local process.\n\nA good habit: when you make a change to a system, ask \"How would we prove this to an assessor?\" Then keep that proof.\n\n## Northern Ireland\n\nThe DSPT is run by NHS England for organisations with access to NHS patient data and systems. If you work in an HSC Trust in Northern Ireland, ask your information governance team which framework applies to you.",
+     "keyTerms": [
+      {
+       "term": "DSPT",
+       "meaning": "Data Security and Protection Toolkit: an online self-assessment tool that all organisations with access to NHS patient data and systems must use."
+      },
+      {
+       "term": "Cyber Assessment Framework (CAF)",
+       "meaning": "The National Cyber Security Centre's framework that the DSPT is now aligned with for many NHS bodies."
+      },
+      {
+       "term": "Outcomes-based",
+       "meaning": "An approach where you show evidence that you achieve an outcome, not just tick a checklist."
+      },
+      {
+       "term": "Indicators of good practice",
+       "meaning": "Signs, used in the CAF-aligned DSPT, that show an outcome is being achieved."
+      },
+      {
+       "term": "Approaching Standards",
+       "meaning": "A DSPT status. Under DSPT v8, organisations rated Approaching Standards or Standards Not Met must submit an updated improvement plan."
+      },
+      {
+       "term": "Interim DSPT Assessment",
+       "meaning": "A part-way publication that organisations on the CAF-aligned DSPT must publish by a set date (31 December 2026 for the current cycle)."
+      }
+     ],
+     "example": "**Situation (made up):** Leah is a new Band 4 systems administrator at the fictional Eastvale Community Trust. The information governance lead asks her for DSPT evidence about who can access the appointment system.\n\n**What Leah does, step by step:**\n\n1. **Asks what outcome** the evidence is for, so she provides the right thing.\n2. **Exports the list** of active user accounts and their roles from the system.\n3. **Checks it against the staff list** and finds two leavers who still have access.\n4. **Removes their access** using the local process, and records the date and reason.\n5. **Sends the evidence** to the IG lead: the list, the fixes made, and how often the check is done.\n6. **Suggests a monthly check** so the evidence stays current.\n\n**Why this is right:** Leah provides real evidence for an outcome, fixes the problem she found, and keeps a record. That is what the outcomes-based DSPT looks for.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Data Security and Protection Toolkit",
+       "url": "https://www.dsptoolkit.nhs.uk/",
+       "source": "NHS England (DSPT website)",
+       "section": "What's new?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Cyber Assessment Framework (CAF)-aligned Data Security and Protection Toolkit (DSPT)",
+       "url": "https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/caf-aligned-dspt-guidance/audit-guides/for-organisations/cyber-assessment-framework-caf-aligned-data-security-and-protection-toolkit-dspt",
+       "source": "NHS England Digital",
+       "section": "Goals of moving to the CAF-aligned DSPT; Outcomes-based approach, with certain national directive policy requirement",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Map your actions to DSPT evidence",
+       "instructions": "1. List five things you do (or would do) in a digital role that affect data security, such as removing leavers' access.\n2. For each, write what record would prove you did it.\n3. Write who in your organisation would collect that evidence for the DSPT (for example, the IG lead).",
+       "doneWhen": "You have five actions, each with a matching record and an owner.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which framework is the DSPT now aligned with for many NHS bodies?",
+       "kind": "choice",
+       "options": [
+        "The NCSC's Cyber Assessment Framework (CAF)",
+        "The NHS Constitution",
+        "The Accessible Information Standard",
+        "Agenda for Change"
+       ],
+       "answer": "The NCSC's Cyber Assessment Framework (CAF)",
+       "explain": "NHS England Digital: the DSPT was changed to \"align with the National Cyber Security Centre's (NCSC) Cyber Assessment Framework (CAF)\"."
+      },
+      {
+       "question": "Since when have NHS trusts and ICBs used the CAF-aligned DSPT?",
+       "kind": "choice",
+       "options": [
+        "September 2024",
+        "April 2013",
+        "January 2020",
+        "They do not use it"
+       ],
+       "answer": "September 2024",
+       "explain": "NHS England Digital: CAF-aligned DSPT page."
+      },
+      {
+       "question": "What does an outcomes-based approach need?",
+       "kind": "choice",
+       "options": [
+        "Evidence that you achieve an outcome",
+        "Only a ticked checklist",
+        "No evidence",
+        "A signed letter from a patient"
+       ],
+       "answer": "Evidence that you achieve an outcome",
+       "explain": "The guidance uses expected achievement levels and indicators of good practice."
+      },
+      {
+       "question": "By when must organisations on the CAF-aligned DSPT publish an Interim DSPT Assessment in the current cycle?",
+       "kind": "choice",
+       "options": [
+        "31 December 2026",
+        "1 January 2030",
+        "30 June 2023",
+        "There is no date"
+       ],
+       "answer": "31 December 2026",
+       "explain": "DSPT website, as of 2026-12-16."
+      },
+      {
+       "question": "What must organisations rated \"Approaching Standards\" or \"Standards Not Met\" under v8 submit?",
+       "kind": "choice",
+       "options": [
+        "An updated improvement plan",
+        "Nothing",
+        "A new logo",
+        "A list of patients"
+       ],
+       "answer": "An updated improvement plan",
+       "explain": "DSPT website."
+      },
+      {
+       "question": "Which is an everyday action in a digital role that supports the DSPT?",
+       "kind": "choice",
+       "options": [
+        "Removing leavers' access quickly",
+        "Sharing passwords to save time",
+        "Delaying security updates",
+        "Ignoring suspicious emails"
+       ],
+       "answer": "Removing leavers' access quickly",
+       "explain": "Lesson: your part in a digital role."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Explain to a new colleague how their everyday work helps the organisation meet the DSPT.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Data quality",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain data quality as fitness for purpose.",
+      "By the end you can name and explain the six data quality dimensions.",
+      "By the end you can match a data problem to the right dimension.",
+      "By the end you can write a clear data quality issue report."
+     ],
+     "details": "## What data quality means\n\nThe UK government's Data Quality Framework says \"data quality can be thought of as 'fitness for purpose'\" ([GOV.UK: The Government Data Quality Framework](https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework)).\n\nThat means data is good enough if it does the job it is needed for. A list of clinic attendances might be fine for counting visits, but not for contacting patients if the phone numbers are out of date.\n\n## The six dimensions\n\nThe framework uses six data quality dimensions. Learn them: you will use them to describe problems clearly ([GOV.UK: The Government Data Quality Framework](https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework)).\n\n| Dimension | What the framework says |\n|---|---|\n| **Accuracy** | \"Accuracy describes the degree to which data matches reality.\" |\n| **Completeness** | \"Completeness describes the degree to which records are present.\" |\n| **Uniqueness** | \"Uniqueness describes the degree to which there is no duplication in records.\" |\n| **Consistency** | Values should not contradict other values about the same thing. |\n| **Timeliness** | How well the data reflects the period it represents, and whether it is up to date. |\n| **Validity** | \"Validity describes the degree to which the data is in the range and format expected.\" |\n\n## Made-up NHS examples\n\nThese are made-up examples, to help you match problems to dimensions:\n\n- **Accuracy:** a patient moved house, but the record still shows the old address. Letters go to the wrong place.\n- **Completeness:** 20% of outpatient records have no outcome recorded. Reports undercount follow-ups.\n- **Uniqueness:** the same patient has two records under slightly different spellings. Results may be filed in the wrong one.\n- **Consistency:** one system says a clinic happened on Monday; another says Tuesday.\n- **Timeliness:** discharges are entered three days late, so the bed report looks fuller than it is.\n- **Validity:** a date of birth is in the future, or a postcode is in the wrong format.\n\nSome of these problems can start when data is first entered. Your admin experience is useful here: you know how data gets into systems.\n\n## NHS data quality reporting\n\nNHS England publishes the **Data Quality Maturity Index (DQMI)**. It says: \"The DQMI is a monthly publication about data quality in the NHS\" ([NHS England Digital: Data quality](https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/data-quality)). Its Power BI report \"displays the provider, dataset and national level DQMI scores for the previous year's activity\".\n\nThe same page says: \"Data Quality Assurance (DQA) is enterprise-wide and affects all data we collect, store, share and use in some way.\"\n\nIn a data role you may help your organisation understand its DQMI scores and fix the causes.\n\n## Fix the cause, not just the data\n\nWhen you find bad data, there are two jobs:\n\n1. **Correct the data,** following your local process. Do not change clinical information yourself unless it is your role.\n2. **Fix the cause,** so it does not happen again. For example, a missing drop-down option, a confusing screen, or a training gap.\n\nCleaning data in a spreadsheet without fixing the source means the problem returns next month.\n\n## How to report a data quality issue\n\nA good data quality report is short and specific:\n\n- **What:** which field or report is affected.\n- **Which dimension:** for example, completeness.\n- **How big:** a count or percentage, from a check you can repeat.\n- **Impact:** what goes wrong because of it.\n- **Suggested cause and fix,** if you know.\n\nNever put real patient details into an email about a data quality problem unless your local process allows it and the email is secure. Use counts, or record identifiers that your team has agreed to use.\n\n## Data quality and the law\n\nYou met the UK GDPR principles in the admin course (module 3). One of them is accuracy. So good data quality is part of following the law, not only good practice.\n\n## In Northern Ireland\n\nThe Government Data Quality Framework is a UK government framework. The six dimensions can be a useful common language anywhere in the UK, including HSC.",
+     "keyTerms": [
+      {
+       "term": "Data quality",
+       "meaning": "Fitness for purpose: whether data is good enough for the job it is needed for."
+      },
+      {
+       "term": "Accuracy",
+       "meaning": "The degree to which data matches reality."
+      },
+      {
+       "term": "Completeness",
+       "meaning": "The degree to which records are present."
+      },
+      {
+       "term": "Uniqueness",
+       "meaning": "The degree to which there is no duplication in records."
+      },
+      {
+       "term": "Consistency",
+       "meaning": "Values do not contradict other values about the same thing."
+      },
+      {
+       "term": "Timeliness",
+       "meaning": "How well data reflects the period it represents, and whether it is up to date."
+      },
+      {
+       "term": "Validity",
+       "meaning": "The degree to which data is in the range and format expected."
+      },
+      {
+       "term": "DQMI",
+       "meaning": "Data Quality Maturity Index: a monthly NHS England publication about data quality in the NHS."
+      }
+     ],
+     "example": "**Situation (made up):** Ravi, a Band 4 information assistant at the fictional Lakeside Hospital, notices the weekly clinic report shows 15% of attendances with no outcome.\n\n**What Ravi does, step by step:**\n\n1. **Names the dimension:** this is a completeness problem.\n2. **Checks the size** with a repeatable count: 312 of 2,080 attendances last week had no outcome.\n3. **Looks for a pattern:** most are from two clinics that started using a new screen last month.\n4. **Writes a short report** to the data quality lead: what, dimension, size, impact (follow-up numbers are undercounted) and suspected cause.\n5. **Uses counts, not patient details,** in the email.\n6. **Suggests a fix:** a short guide and a required outcome field on the new screen.\n\n**Why this is right:** Ravi describes the problem in standard terms, measures it, protects patient data, and goes after the cause.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "The Government Data Quality Framework",
+       "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+       "source": "GOV.UK",
+       "section": "Data quality dimensions – how to measure your data quality",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Data quality",
+       "url": "https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/data-quality",
+       "source": "NHS England Digital",
+       "section": "Data quality; Current Data Quality Maturity Index (DQMI)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Spot the dimension",
+       "instructions": "1. Make up ten data problems you might see in a GP practice or hospital (no real data).\n2. Match each to one of the six dimensions.\n3. For three of them, write a short issue report: what, dimension, size, impact and suggested fix.",
+       "doneWhen": "Every problem is matched to a dimension, and three have complete issue reports with no real patient data.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the Government Data Quality Framework describe data quality?",
+       "kind": "choice",
+       "options": [
+        "Fitness for purpose",
+        "Perfect data",
+        "Large amounts of data",
+        "Data stored in the cloud"
+       ],
+       "answer": "Fitness for purpose",
+       "explain": "GOV.UK: \"data quality can be thought of as 'fitness for purpose'.\""
+      },
+      {
+       "question": "A patient has two records under slightly different spellings. Which dimension is affected?",
+       "kind": "choice",
+       "options": [
+        "Uniqueness",
+        "Timeliness",
+        "Validity",
+        "Accuracy only"
+       ],
+       "answer": "Uniqueness",
+       "explain": "Uniqueness: \"the degree to which there is no duplication in records.\""
+      },
+      {
+       "question": "A date of birth is in the future. Which dimension is affected?",
+       "kind": "choice",
+       "options": [
+        "Validity",
+        "Uniqueness",
+        "Completeness",
+        "Consistency"
+       ],
+       "answer": "Validity",
+       "explain": "Validity: \"the degree to which the data is in the range and format expected.\""
+      },
+      {
+       "question": "Discharges are entered three days late. Which dimension is affected?",
+       "kind": "choice",
+       "options": [
+        "Timeliness",
+        "Uniqueness",
+        "Validity",
+        "Completeness"
+       ],
+       "answer": "Timeliness",
+       "explain": "Timeliness: how well data reflects the period it represents and whether it is up to date."
+      },
+      {
+       "question": "How often is the DQMI published?",
+       "kind": "choice",
+       "options": [
+        "Monthly",
+        "Every ten years",
+        "Never",
+        "Daily"
+       ],
+       "answer": "Monthly",
+       "explain": "NHS England Digital: \"The DQMI is a monthly publication about data quality in the NHS\"."
+      },
+      {
+       "question": "What are the two jobs when you find bad data?",
+       "kind": "choice",
+       "options": [
+        "Correct the data following local process, and fix the cause",
+        "Delete the record and say nothing",
+        "Email patient details to everyone",
+        "Ignore it"
+       ],
+       "answer": "Correct the data following local process, and fix the cause",
+       "explain": "Lesson: fix the cause, not just the data."
+      },
+      {
+       "question": "What should a data quality issue email contain?",
+       "kind": "choice",
+       "options": [
+        "Counts or agreed identifiers, not unnecessary patient details",
+        "Full patient records",
+        "Passwords",
+        "Nothing specific"
+       ],
+       "answer": "Counts or agreed identifiers, not unnecessary patient details",
+       "explain": "Lesson: how to report a data quality issue."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Name the six data quality dimensions and give a made-up NHS example of each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "The national data opt-out",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain what the national data opt-out covers and does not cover.",
+      "By the end you can describe how patients make or change their choice.",
+      "By the end you can explain how organisations apply opt-outs.",
+      "By the end you can list situations where the choice does not apply."
+     ],
+     "details": "## What the national data opt-out is\n\nNHS England Digital describes the National Data Opt-Out as \"a service that allows patients to opt out of their confidential patient information\" being used for research and planning ([NHS England Digital: National Data Opt-Out](https://digital.nhs.uk/services/national-data-opt-out)).\n\nOn the NHS website, the patient-facing page is called \"Choose if data from your health records is shared for research and planning\" ([NHS website](https://www.nhs.uk/your-nhs-data-matters/)).\n\n## Key ideas\n\n**Confidential patient information.** The NHS website says: \"Confidential patient information is when 2 types of information from your health records are joined together.\" Its example is your name joined with the medicine you take ([NHS website: Overview](https://www.nhs.uk/your-nhs-data-matters/overview/)).\n\n**Research and planning.** The NHS website gives two uses: to \"plan and improve health and care services\" and to \"research and develop cures for serious illnesses\".\n\n**Individual care is not affected.** \"Any choice you make will not impact your individual care\" ([NHS website: Overview](https://www.nhs.uk/your-nhs-data-matters/overview/)).\n\n**England only.** \"Your choice will only apply to the health and care system in England.\"\n\n## How patients make a choice\n\nFrom the NHS website ([Make your choice](https://www.nhs.uk/your-nhs-data-matters/manage-your-choice/)) and NHS England Digital ([National Data Opt-Out](https://digital.nhs.uk/services/national-data-opt-out)):\n\n- **Online:** using the online service. People need to be 13 or over and have their NHS number or registered GP postcode.\n- **NHS App:** NHS England Digital says patients can set it in the NHS App, under \"Your Health\".\n- **Phone:** the NHS Digital Contact Centre on 0300 303 5678, Monday to Friday, 9am to 5pm, except bank holidays (as of 2026-12-16).\n- **Form:** by email or post.\n\nA parent or legal guardian can make a choice for a child under 13. Someone can make a choice for another adult only if they hold a health and welfare or property and financial affairs lasting power of attorney, or are a Court of Protection deputy for that person.\n\n\"You can make or change your choice at any time.\"\n\n## How organisations apply it\n\nNHS England Digital says the choice is \"recorded against their NHS number on the Spine\". Organisations where the policy applies use a \"check for NDOO\" service to apply it ([NHS England Digital: National Data Opt-Out](https://digital.nhs.uk/services/national-data-opt-out)).\n\nThe page also says: \"The deadline for health and care organisations to comply with national data opt-out policy is now 31 July 2022.\" So all organisations it applies to should already be compliant.\n\n## When the choice does not apply\n\nThe NHS website lists situations where data might still be used ([NHS website: When your choice does not apply](https://www.nhs.uk/your-nhs-data-matters/where-your-choice-does-not-apply/)):\n\n- **When required by law:** \"If there's a legal requirement to provide it, such as a court order.\"\n- **When you have given consent:** \"If you have given your consent, such as for a medical research study.\"\n- **When there is an overriding public interest:** \"In an emergency or in a situation when the safety of others is most important.\"\n- **When information that can identify you is removed** first.\n- **When there is a specific exclusion:** for example, official national statistics like a population census.\n\nNHS England Digital also notes that the opt-out \"does not apply to the data collected by the National Disease Registration Service\". People must opt out of that separately.\n\nThe NHS website's \"Make your choice\" page also says the opt-out does not apply to the NHS Federated Data Platform or other systems that process data for direct care ([Make your choice](https://www.nhs.uk/your-nhs-data-matters/manage-your-choice/)).\n\n## What this means in a data role\n\nIf you work with data for planning or analysis:\n\n- **Know whether your work is direct care or planning.** The opt-out is about research and planning, not individual care.\n- **Ask your IG team** whether the opt-out applies to your project. Do not decide alone.\n- **Use the agreed process** to apply opt-outs before data leaves for a covered purpose.\n- **Prefer data that cannot identify people** when that is enough for the job.\n\nIf you work on a helpdesk or front desk:\n\n- **Never tell a patient their care will change** because of their choice. It will not.\n- **Point them to the official page** or the contact centre. Do not make the choice for them.\n\n## Common mistakes\n\n- Thinking the opt-out stops a GP from sharing records with a hospital for treatment. It does not: that is individual care.\n- Thinking the opt-out applies in Northern Ireland, Scotland or Wales. It applies to the health and care system in England.\n- Assuming that removing names alone makes data anonymous. You will learn more about this in lesson 4.",
+     "keyTerms": [
+      {
+       "term": "National data opt-out",
+       "meaning": "A service that allows patients to opt out of their confidential patient information being used for research and planning."
+      },
+      {
+       "term": "Confidential patient information",
+       "meaning": "When 2 types of information from health records are joined together, such as a name and the medicine taken."
+      },
+      {
+       "term": "Research and planning",
+       "meaning": "Using data to plan and improve services, and to research cures. Not the same as individual care."
+      },
+      {
+       "term": "Individual care",
+       "meaning": "Care for one patient. The opt-out does not affect it."
+      },
+      {
+       "term": "Check for NDOO",
+       "meaning": "The service that organisations where the policy applies use to apply the national data opt-out."
+      },
+      {
+       "term": "Overriding public interest",
+       "meaning": "An emergency or a situation when the safety of others is most important; the choice may not apply."
+      }
+     ],
+     "example": "**Situation (made up):** A patient phones the fictional Brookside GP surgery, upset: \"If I opt out, will the hospital still get my referral letter?\" Jess, a Band 3 receptionist training to become a data officer, answers.\n\n**What Jess does, step by step:**\n\n1. **Listens** and acknowledges the worry.\n2. **Explains in plain words:** the national data opt-out is about research and planning. It does not affect individual care, so the referral still goes to the hospital.\n3. **Gives the official routes:** the online service on the NHS website, the NHS App, or the contact centre.\n4. **Does not make the choice** for the patient or tell them what to choose.\n5. **Mentions England only,** because the patient says they are moving to Scotland.\n\n**Why this is right:** Jess gives accurate facts from the official pages, separates care from research and planning, and leaves the choice with the patient.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Choose if data from your health records is shared for research and planning – Overview",
+       "url": "https://www.nhs.uk/your-nhs-data-matters/overview/",
+       "source": "NHS website",
+       "section": "What is confidential patient information; Your individual care; Your choice",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "When your choice about sharing data from your health records does not apply",
+       "url": "https://www.nhs.uk/your-nhs-data-matters/where-your-choice-does-not-apply/",
+       "source": "NHS website",
+       "section": "When your choice about sharing data from your health records does not apply",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Make your choice about sharing data from your health records",
+       "url": "https://www.nhs.uk/your-nhs-data-matters/manage-your-choice/",
+       "source": "NHS website",
+       "section": "Make your choice online; Other ways to make a choice",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "National Data Opt-Out",
+       "url": "https://digital.nhs.uk/services/national-data-opt-out",
+       "source": "NHS England Digital",
+       "section": "About this service; How this service works",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Write a patient FAQ",
+       "instructions": "1. Write five questions patients often ask about the national data opt-out.\n2. Answer each in two or three plain sentences, using only the NHS website and NHS England Digital pages.\n3. Include one question about whether it affects their care, and one about Northern Ireland, Scotland or Wales.",
+       "doneWhen": "All five answers match the official pages, and the care and England-only points are correct.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the national data opt-out cover?",
+       "kind": "choice",
+       "options": [
+        "Use of confidential patient information for research and planning",
+        "All sharing for individual care",
+        "Only paper records",
+        "Staff data"
+       ],
+       "answer": "Use of confidential patient information for research and planning",
+       "explain": "NHS England Digital: National Data Opt-Out."
+      },
+      {
+       "question": "Does the choice affect a patient's individual care?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, they lose access to their GP",
+        "Yes, they cannot be referred",
+        "Only in emergencies"
+       ],
+       "answer": "No",
+       "explain": "NHS website: \"Any choice you make will not impact your individual care.\""
+      },
+      {
+       "question": "Where does the choice apply?",
+       "kind": "choice",
+       "options": [
+        "The health and care system in England",
+        "The whole UK",
+        "Only Northern Ireland",
+        "Only London"
+       ],
+       "answer": "The health and care system in England",
+       "explain": "NHS website: \"Your choice will only apply to the health and care system in England.\""
+      },
+      {
+       "question": "Where is a patient's choice recorded?",
+       "kind": "choice",
+       "options": [
+        "Against their NHS number on the Spine",
+        "On a paper card they carry",
+        "In the hospital's car park system",
+        "Nowhere"
+       ],
+       "answer": "Against their NHS number on the Spine",
+       "explain": "NHS England Digital: \"recorded against their NHS number on the Spine.\""
+      },
+      {
+       "question": "Which is a situation where the choice does not apply?",
+       "kind": "choice",
+       "options": [
+        "When there is a legal requirement, such as a court order",
+        "When a researcher asks politely",
+        "On weekends",
+        "When the data is in Excel"
+       ],
+       "answer": "When there is a legal requirement, such as a court order",
+       "explain": "NHS website: \"If there's a legal requirement to provide it, such as a court order.\""
+      },
+      {
+       "question": "What is confidential patient information, according to the NHS website?",
+       "kind": "choice",
+       "options": [
+        "When 2 types of information from your health records are joined together",
+        "Any number",
+        "Only your NHS number on its own",
+        "Staff rota data"
+       ],
+       "answer": "When 2 types of information from your health records are joined together",
+       "explain": "NHS website: Overview."
+      },
+      {
+       "question": "Which data collection does the opt-out not apply to, according to NHS England Digital?",
+       "kind": "choice",
+       "options": [
+        "Data collected by the National Disease Registration Service",
+        "GP appointment bookings",
+        "NHS App messages",
+        "Staff training records"
+       ],
+       "answer": "Data collected by the National Disease Registration Service",
+       "explain": "NHS England Digital: National Data Opt-Out."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "A patient asks whether opting out will stop their GP sending their records to the hospital for treatment. Answer them.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l4",
+     "title": "Data sharing, pseudonymisation and DPIAs",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain what a DSPA is and when it must be completed.",
+      "By the end you can explain why pseudonymised data is still personal data.",
+      "By the end you can say when a DPIA is needed and list its seven steps.",
+      "By the end you can describe your part in safe data sharing."
+     ],
+     "details": "## Sharing data safely\n\nIn digital and data roles you may be asked to share data with another team or organisation. The Information Commissioner's Office (ICO) has a code of practice on this.\n\nThe ICO's foreword says the code \"will guide practitioners through the practical steps they need to take to share data\". It says: \"This code demonstrates that the legal framework is an enabler to responsible data sharing\" ([ICO: Data sharing: a code of practice](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/data-sharing-a-code-of-practice/)).\n\nThe ICO also notes that, because of changes made by the Data (Use and Access) Act, \"this guidance is under review and may be subject to change\" (as of 2026-12-16).\n\n## Data sharing agreements\n\nNHS England publishes **universal information governance (IG) templates**. They include a DPIA template, a **data sharing and processing agreement (DSPA)**, an information assets and flows register, and a privacy notice. \"The adoption of the templates is non-mandatory\", but \"all organisations using and sharing health and care information are encouraged to use these templates\" ([NHS England Digital: Universal IG templates](https://digital.nhs.uk/data-and-information/information-governance/templates/universal-ig-templates)).\n\nA DSPA is \"a legal document which sets out the roles and responsibilities for two or more parties\". It \"combines the requirements of a data processing agreement (DPA), data sharing agreement (DSA)\" and a joint controller arrangement ([NHS England Digital: DSPA](https://digital.nhs.uk/data-and-information/information-governance/templates/universal-ig-templates/data-sharing-and-processing-agreement-dspa)).\n\nKey points from the DSPA page:\n\n- Where a DSPA or equivalent is a legal obligation, \"you must complete the DSPA (or equivalent) before using or sharing any data with the organisation.\"\n- \"The template should not be used for research purposes.\"\n- \"it is unlikely to be appropriate to complete a DSPA for one off or ad hoc specialist referrals\" between health and care organisations.\n\n## Pseudonymisation is not anonymisation\n\nPeople often say data is \"anonymised\" when it is not. Learn the difference.\n\n**Pseudonymisation** replaces identifying details with something else, such as a code. The UK GDPR defines it as processing personal data so that it \"can no longer be attributed to a specific data subject\" without additional information ([ICO: Pseudonymisation](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/pseudonymisation)).\n\nThe ICO is clear:\n\n- \"Pseudonymised data is personal data in the hands of someone who holds the additional information.\"\n- \"Pseudonymisation is a way of reducing risk and improving security.\"\n- It \"is not a way of transforming personal data to the extent the law no longer applies.\"\n\n**Made-up example:** you replace NHS numbers with codes like P0001 in a spreadsheet, and keep a separate key file. Your team still holds the key. So the spreadsheet is still personal data for your team, and the law still applies.\n\n## Data protection impact assessments (DPIAs)\n\nA **DPIA** \"is a process designed to help you systematically analyse, identify and minimise\" the data protection risks of a project ([ICO: What is a DPIA?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/what-is-a-dpia/)).\n\n**When you need one.** The general rule is that a DPIA is needed where processing is \"likely to result in a high risk to the rights and freedoms of natural persons\" ([ICO: When do we need to do a DPIA?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/when-do-we-need-to-do-a-dpia/)). Three types of processing automatically need one:\n\n1. \"Systematic and extensive profiling with significant effects\";\n2. \"processing on a large scale of special categories of data\";\n3. \"a systematic monitoring of a publicly accessible area on a large scale.\"\n\nYou met special category data, which includes health data, in the admin course. The ICO gives \"a hospital (but not an individual doctor) processing patient data\" as an example of large scale. If in doubt, the ICO \"would always recommend that you do a DPIA.\"\n\n**When to do it.** Early. The ICO says DPIAs work best \"at an early stage, when there is most scope for influencing how the proposal is developed and implemented\". It also says: \"A DPIA is a 'living' process to help you manage and review the risks of the processing.\"\n\n**The seven steps** ([ICO: How do we do a DPIA?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/how-do-we-do-a-dpia/)):\n\n1. Identify the need for a DPIA.\n2. Describe the processing.\n3. Consider consultation.\n4. Assess necessity and proportionality.\n5. Identify and assess risks.\n6. Identify measures to mitigate the risks.\n7. Sign off and record outcomes.\n\n**Who is involved.** \"If you have a DPO, you must seek their advice.\" If a high risk remains after you have mitigated it, \"you need to consult the ICO before you can go ahead with the processing.\"\n\n**If you skip it.** The ICO warns that \"failure to carry out a DPIA when required may leave you open to enforcement action.\"\n\n## Your part\n\nIn a digital or data role you will rarely sign off a DPIA. But you may:\n\n- spot that a new project needs one, and raise it early;\n- describe the data flows for step 2;\n- suggest ways to reduce risk, such as using less data or pseudonymised data;\n- check that a DSPA is in place before you send data.\n\nA simple rule: **no new data flow without asking IG first.**",
+     "keyTerms": [
+      {
+       "term": "Data sharing code",
+       "meaning": "The ICO's code of practice that guides practitioners through the practical steps of sharing data."
+      },
+      {
+       "term": "DSPA",
+       "meaning": "Data sharing and processing agreement: a legal document setting out roles and responsibilities for two or more parties."
+      },
+      {
+       "term": "Universal IG templates",
+       "meaning": "NHS England's non-mandatory templates: DPIA, DSPA, information assets and flows register, and privacy notice."
+      },
+      {
+       "term": "Pseudonymisation",
+       "meaning": "Processing personal data so it can no longer be linked to a person without additional information. It is still personal data for anyone holding that information."
+      },
+      {
+       "term": "Anonymisation",
+       "meaning": "Making data so that people can no longer be identified. The ICO warns not to confuse it with pseudonymisation."
+      },
+      {
+       "term": "DPIA",
+       "meaning": "Data protection impact assessment: a process to systematically analyse, identify and minimise data protection risks."
+      },
+      {
+       "term": "Special category data",
+       "meaning": "More sensitive personal data, including health data, that needs extra protection."
+      },
+      {
+       "term": "DPO",
+       "meaning": "Data Protection Officer. If you have one, you must seek their advice on a DPIA."
+      }
+     ],
+     "example": "**Situation (made up):** At the fictional Fairmead ICB, a manager asks Kai, a Band 5 data analyst, to send a GP federation a spreadsheet of patients who missed appointments, so they can phone them.\n\n**What Kai does, step by step:**\n\n1. **Pauses** before sending anything: this is a new data flow.\n2. **Asks the IG team** whether a DSPA is in place with the federation and whether a DPIA is needed.\n3. **Asks what the purpose needs:** the federation needs contact details to phone patients, but only for its own patients. He asks IG whether this counts as individual care.\n4. **Suggests less data:** only the fields needed, not diagnoses.\n5. **Waits for IG confirmation** that the agreement is in place.\n6. **Sends the file securely,** as agreed, and records what was sent and when.\n\n**Why this is right:** Kai checks the agreement first, uses only the data needed, involves IG, and keeps a record.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Data sharing and processing agreement (DSPA)",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/templates/universal-ig-templates/data-sharing-and-processing-agreement-dspa",
+       "source": "NHS England Digital",
+       "section": "What is a DSPA?; At what point should a DSPA be completed?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Pseudonymisation",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/pseudonymisation",
+       "source": "ICO",
+       "section": "What is pseudonymisation?; Is pseudonymised data still personal data?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "How do we do a DPIA?",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/how-do-we-do-a-dpia/",
+       "source": "ICO",
+       "section": "What is the role of the DPO?; Step 1: How do we decide whether to do a DPIA?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Data sharing: a code of practice",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/data-sharing-a-code-of-practice/",
+       "source": "ICO",
+       "section": "Information Commissioner's foreword",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Draft step 2 of a DPIA",
+       "instructions": "1. Invent a small project, for example a dashboard of missed appointments for a fictional clinic.\n2. Write \"step 2: describe the processing\": what data, where it comes from, who sees it, where it is stored and for how long.\n3. List three risks and one way to reduce each.\n4. Note who you would ask for advice (DPO, IG team).",
+       "doneWhen": "Your draft describes the data flow fully, lists three risks with mitigations, and names the DPO or IG team.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is a DSPA?",
+       "kind": "choice",
+       "options": [
+        "A legal document setting out roles and responsibilities for two or more parties",
+        "A type of spreadsheet",
+        "A patient app",
+        "A cyber attack"
+       ],
+       "answer": "A legal document setting out roles and responsibilities for two or more parties",
+       "explain": "NHS England Digital: DSPA page."
+      },
+      {
+       "question": "Where a DSPA is a legal obligation, when must it be completed?",
+       "kind": "choice",
+       "options": [
+        "Before using or sharing any data with the organisation",
+        "After sharing the data",
+        "Only if there is a complaint",
+        "Never"
+       ],
+       "answer": "Before using or sharing any data with the organisation",
+       "explain": "NHS England Digital: \"you must complete the DSPA (or equivalent) before using or sharing any data with the organisation.\""
+      },
+      {
+       "question": "Is pseudonymised data personal data for someone who holds the additional information?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No, never",
+        "Only on paper",
+        "Only for children"
+       ],
+       "answer": "Yes",
+       "explain": "ICO: \"Pseudonymised data is personal data in the hands of someone who holds the additional information.\""
+      },
+      {
+       "question": "What is a DPIA?",
+       "kind": "choice",
+       "options": [
+        "A process to systematically analyse, identify and minimise data protection risks",
+        "A type of database",
+        "A complaint form",
+        "A staff appraisal"
+       ],
+       "answer": "A process to systematically analyse, identify and minimise data protection risks",
+       "explain": "ICO: What is a DPIA?"
+      },
+      {
+       "question": "What is the first step of a DPIA in the ICO guidance?",
+       "kind": "choice",
+       "options": [
+        "Identify the need for a DPIA",
+        "Sign off and record outcomes",
+        "Identify and assess risks",
+        "Consult the ICO"
+       ],
+       "answer": "Identify the need for a DPIA",
+       "explain": "ICO: \"Step 1: identify the need for a DPIA\"."
+      },
+      {
+       "question": "If a high risk remains after mitigation, what must you do?",
+       "kind": "choice",
+       "options": [
+        "Consult the ICO before going ahead",
+        "Go ahead anyway",
+        "Delete the DPIA",
+        "Ask the supplier to sign it"
+       ],
+       "answer": "Consult the ICO before going ahead",
+       "explain": "ICO: \"you need to consult the ICO before you can go ahead with the processing.\""
+      },
+      {
+       "question": "What does the ICO say about the timing of a DPIA?",
+       "kind": "choice",
+       "options": [
+        "It works best at an early stage",
+        "Only after the project ends",
+        "Only if a breach happens",
+        "Timing does not matter"
+       ],
+       "answer": "It works best at an early stage",
+       "explain": "ICO: \"at an early stage, when there is most scope for influencing how the proposal is developed\"."
+      },
+      {
+       "question": "Is use of NHS England's universal IG templates mandatory?",
+       "kind": "choice",
+       "options": [
+        "No, but organisations are encouraged to use them",
+        "Yes, always",
+        "Only in Wales",
+        "Only for research"
+       ],
+       "answer": "No, but organisations are encouraged to use them",
+       "explain": "NHS England Digital: \"The adoption of the templates is non-mandatory\"."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d4",
+       "question": "Explain the difference between pseudonymised and anonymised data, with a made-up example.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers the DSPT and cyber security assurance, data quality, the national data opt-out, and data sharing, pseudonymisation and DPIAs. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: an IG checklist for a new data project",
+       "instructions": "Use a made-up project: a monthly Power BI report on missed outpatient appointments for a fictional trust.\n\n1. Write the purpose: direct care, or planning?\n2. Say whether the national data opt-out might apply, and who you would ask.\n3. List the data fields you need and say which you could remove or pseudonymise.\n4. Say whether a DPIA is needed, using the ICO tests, and draft step 2.\n5. Say whether a DSPA is needed if the report is shared with another organisation.\n6. List three data quality checks, each linked to a dimension.\n7. Name two DSPT-relevant actions you would take (for example, access control).",
+       "doneWhen": "Your checklist answers all seven points, cites official sources, and names the IG team or DPO for decisions.",
+       "minutes": 75,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who must use the DSPT?",
+       "kind": "choice",
+       "options": [
+        "All organisations that have access to NHS patient data and systems",
+        "Only GP practices",
+        "Only private companies",
+        "Only patients"
+       ],
+       "answer": "All organisations that have access to NHS patient data and systems",
+       "explain": "DSPT website.",
+       "topic": "The DSPT and cyber security assurance"
+      },
+      {
+       "question": "Which organisations moved to the CAF-aligned DSPT from September 2025?",
+       "kind": "choice",
+       "options": [
+        "Independent providers that are designated operators of essential services, and nominated genomics organisations",
+        "All GP practices",
+        "All patients",
+        "Schools"
+       ],
+       "answer": "Independent providers that are designated operators of essential services, and nominated genomics organisations",
+       "explain": "NHS England Digital: CAF-aligned DSPT.",
+       "topic": "The DSPT and cyber security assurance"
+      },
+      {
+       "question": "What mandatory deadline does the CAF-aligned DSPT guidance page set (as of 2026-12-16)?",
+       "kind": "choice",
+       "options": [
+        "30 June 2027",
+        "1 January 2025",
+        "31 March 2023",
+        "There is no deadline"
+       ],
+       "answer": "30 June 2027",
+       "explain": "NHS England Digital: CAF-aligned DSPT.",
+       "topic": "The DSPT and cyber security assurance"
+      },
+      {
+       "question": "What does NHS England's Data Security Centre do, according to its digital pages?",
+       "kind": "choice",
+       "options": [
+        "Keeps patient data and information stored in safe and secure systems",
+        "Books appointments",
+        "Pays staff",
+        "Runs the NHS App store"
+       ],
+       "answer": "Keeps patient data and information stored in safe and secure systems",
+       "explain": "NHS England Digital: About NHS Digital.",
+       "topic": "The DSPT and cyber security assurance"
+      },
+      {
+       "question": "What two layers of protection does the lesson describe?",
+       "kind": "choice",
+       "options": [
+        "National (NHS England) and local (each organisation)",
+        "Only national",
+        "Only patients",
+        "Only suppliers"
+       ],
+       "answer": "National (NHS England) and local (each organisation)",
+       "explain": "Lesson: the national picture.",
+       "topic": "The DSPT and cyber security assurance"
+      },
+      {
+       "question": "Which data quality dimension is \"the degree to which data matches reality\"?",
+       "kind": "choice",
+       "options": [
+        "Accuracy",
+        "Validity",
+        "Uniqueness",
+        "Timeliness"
+       ],
+       "answer": "Accuracy",
+       "explain": "GOV.UK Data Quality Framework.",
+       "topic": "Data quality"
+      },
+      {
+       "question": "Which dimension is \"the degree to which records are present\"?",
+       "kind": "choice",
+       "options": [
+        "Completeness",
+        "Accuracy",
+        "Consistency",
+        "Validity"
+       ],
+       "answer": "Completeness",
+       "explain": "GOV.UK Data Quality Framework.",
+       "topic": "Data quality"
+      },
+      {
+       "question": "Two systems disagree on the date of the same clinic. Which dimension is affected?",
+       "kind": "choice",
+       "options": [
+        "Consistency",
+        "Uniqueness",
+        "Completeness",
+        "Validity"
+       ],
+       "answer": "Consistency",
+       "explain": "Consistency: values should not contradict other values about the same thing.",
+       "topic": "Data quality"
+      },
+      {
+       "question": "Which UK GDPR principle links directly to data quality?",
+       "kind": "choice",
+       "options": [
+        "Accuracy",
+        "Storage of passwords",
+        "Freedom of speech",
+        "Equal pay"
+       ],
+       "answer": "Accuracy",
+       "explain": "Lesson: data quality and the law.",
+       "topic": "Data quality"
+      },
+      {
+       "question": "What does the DQMI Power BI report display?",
+       "kind": "choice",
+       "options": [
+        "Provider, dataset and national level DQMI scores for the previous year's activity",
+        "Staff pay",
+        "Patient names",
+        "Car parking data"
+       ],
+       "answer": "Provider, dataset and national level DQMI scores for the previous year's activity",
+       "explain": "NHS England Digital: Data quality.",
+       "topic": "Data quality"
+      },
+      {
+       "question": "Why should you fix the cause of bad data, not only the data?",
+       "kind": "choice",
+       "options": [
+        "So the problem does not return",
+        "To hide the problem",
+        "Because cleaning is not allowed",
+        "It does not matter"
+       ],
+       "answer": "So the problem does not return",
+       "explain": "Lesson.",
+       "topic": "Data quality"
+      },
+      {
+       "question": "How old must someone be to use the online opt-out service for themselves?",
+       "kind": "choice",
+       "options": [
+        "13 or over",
+        "18 or over",
+        "Any age",
+        "65 or over"
+       ],
+       "answer": "13 or over",
+       "explain": "NHS website: Make your choice.",
+       "topic": "The national data opt-out"
+      },
+      {
+       "question": "Who can make a choice for a child under 13?",
+       "kind": "choice",
+       "options": [
+        "A parent or legal guardian",
+        "Any neighbour",
+        "The child's teacher",
+        "Nobody"
+       ],
+       "answer": "A parent or legal guardian",
+       "explain": "NHS website: Make your choice.",
+       "topic": "The national data opt-out"
+      },
+      {
+       "question": "By what date did health and care organisations have to comply with national data opt-out policy?",
+       "kind": "choice",
+       "options": [
+        "31 July 2022",
+        "1 February 2023",
+        "30 June 2027",
+        "1 January 2030"
+       ],
+       "answer": "31 July 2022",
+       "explain": "NHS England Digital: National Data Opt-Out.",
+       "topic": "The national data opt-out"
+      },
+      {
+       "question": "Which is a situation where the choice may not apply?",
+       "kind": "choice",
+       "options": [
+        "An emergency where the safety of others is most important",
+        "When a manager is busy",
+        "When data is in a PDF",
+        "When the patient is over 65"
+       ],
+       "answer": "An emergency where the safety of others is most important",
+       "explain": "NHS website: When your choice does not apply.",
+       "topic": "The national data opt-out"
+      },
+      {
+       "question": "Which service do organisations where the policy applies use to apply the opt-out?",
+       "kind": "choice",
+       "options": [
+        "The check for NDOO service",
+        "A phone call to each patient",
+        "The NHS App store",
+        "Social media"
+       ],
+       "answer": "The check for NDOO service",
+       "explain": "NHS England Digital.",
+       "topic": "The national data opt-out"
+      },
+      {
+       "question": "A GP sends a referral to a hospital for treatment. Does the opt-out stop this?",
+       "kind": "choice",
+       "options": [
+        "No, it is individual care",
+        "Yes, always",
+        "Only in London",
+        "Only for adults"
+       ],
+       "answer": "No, it is individual care",
+       "explain": "NHS website: the choice will not impact individual care.",
+       "topic": "The national data opt-out"
+      },
+      {
+       "question": "What does the DSPA combine?",
+       "kind": "choice",
+       "options": [
+        "A data processing agreement, data sharing agreement and joint controller arrangement",
+        "A payslip and a contract",
+        "A DPIA and a privacy notice only",
+        "Nothing"
+       ],
+       "answer": "A data processing agreement, data sharing agreement and joint controller arrangement",
+       "explain": "NHS England Digital: DSPA.",
+       "topic": "Data sharing, pseudonymisation and DPIAs"
+      },
+      {
+       "question": "Should the universal DSPA template be used for research?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only on Fridays",
+        "Only with pseudonymised data"
+       ],
+       "answer": "No",
+       "explain": "NHS England Digital: \"The template should not be used for research purposes.\"",
+       "topic": "Data sharing, pseudonymisation and DPIAs"
+      },
+      {
+       "question": "What does the ICO say pseudonymisation is?",
+       "kind": "choice",
+       "options": [
+        "A way of reducing risk and improving security",
+        "A way to make the law stop applying",
+        "A type of encryption key",
+        "A data breach"
+       ],
+       "answer": "A way of reducing risk and improving security",
+       "explain": "ICO: Pseudonymisation.",
+       "topic": "Data sharing, pseudonymisation and DPIAs"
+      },
+      {
+       "question": "Which processing automatically needs a DPIA?",
+       "kind": "choice",
+       "options": [
+        "Processing on a large scale of special categories of data",
+        "Sending one email",
+        "Printing a letter",
+        "Booking a meeting room"
+       ],
+       "answer": "Processing on a large scale of special categories of data",
+       "explain": "ICO: When do we need to do a DPIA?",
+       "topic": "Data sharing, pseudonymisation and DPIAs"
+      },
+      {
+       "question": "What does the ICO give as an example of large-scale processing?",
+       "kind": "choice",
+       "options": [
+        "A hospital processing patient data",
+        "An individual doctor's notes",
+        "A personal diary",
+        "A shopping list"
+       ],
+       "answer": "A hospital processing patient data",
+       "explain": "ICO.",
+       "topic": "Data sharing, pseudonymisation and DPIAs"
+      },
+      {
+       "question": "If you have a DPO, what must you do in a DPIA?",
+       "kind": "choice",
+       "options": [
+        "Seek their advice",
+        "Keep it secret from them",
+        "Ask them to sign without reading",
+        "Nothing"
+       ],
+       "answer": "Seek their advice",
+       "explain": "ICO: How do we do a DPIA?",
+       "topic": "Data sharing, pseudonymisation and DPIAs"
+      },
+      {
+       "question": "What does the ICO say a DPIA is, in terms of process?",
+       "kind": "choice",
+       "options": [
+        "A 'living' process to manage and review risks",
+        "A one-off form you never look at again",
+        "Optional for every project",
+        "A type of software"
+       ],
+       "answer": "A 'living' process to manage and review risks",
+       "explain": "ICO: What is a DPIA?",
+       "topic": "Data sharing, pseudonymisation and DPIAs"
+      },
+      {
+       "question": "What simple rule does the lesson give?",
+       "kind": "choice",
+       "options": [
+        "No new data flow without asking IG first",
+        "Share first, ask later",
+        "Never share any data",
+        "Only share by fax"
+       ],
+       "answer": "No new data flow without asking IG first",
+       "explain": "Lesson.",
+       "topic": "Data sharing, pseudonymisation and DPIAs"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
