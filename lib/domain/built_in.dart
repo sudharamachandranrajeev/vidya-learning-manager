@@ -50,6 +50,15 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/nhs-digital/module-9.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'NHS leadership',
+    about: 'The Healthcare Leadership Model, development you can start now, and using it at work.',
+    modules: [
+      'assets/plans/nhs-leadership/module-1.json',
+      'assets/plans/nhs-leadership/module-2.json',
+      'assets/plans/nhs-leadership/module-3.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

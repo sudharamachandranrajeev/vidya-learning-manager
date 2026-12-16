@@ -1,0 +1,1055 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS leadership",
+  "goal": "Understand the NHS Healthcare Leadership Model, find development you can start now, and use the model in applications, appraisals and feedback.",
+  "overview": {
+   "job": "Any NHS role that leads people or work, from a team lead to a manager",
+   "personSpec": [
+    "Knows the nine dimensions of the Healthcare Leadership Model and rates themselves honestly",
+    "Knows the NHS leadership development on offer, and which of it costs money",
+    "Uses leadership evidence in applications, appraisals and 360 feedback"
+   ],
+   "entryLevel": "No leadership role needed. Useful from Band 3 upwards.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 5 hours\n- Module 2: about 5 hours\n- Module 3: about 6 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask your line manager which leadership programmes your organisation funds, and add your leadership goals to your appraisal.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. The Healthcare Leadership Model",
+   "kind": "course",
+   "hours": 5,
+   "summary": "This module introduces the **Healthcare Leadership Model**, the NHS Leadership Academy's model of leadership behaviour.\n\nYou will learn:\n\n- what the model is and who it is for (everyone, not only managers);\n- its **nine dimensions**, explained in plain words with made-up NHS examples;\n- its **four-part scale**: essential, proficient, strong and exemplary;\n- how to **rate yourself** honestly, with evidence.\n\nThe model's leaflet says all rights are reserved by the NHS Leadership Academy, so this course describes it in its own words with short, sourced quotes. Read the full model on the Academy's website.\n\n**Why it matters for the job:** many NHS roles, appraisals and leadership programmes refer to leadership behaviours. Knowing the model helps you describe what you already do and plan what to develop.",
+   "framework": {
+    "id": "nhs_hlm",
+    "name": "Healthcare Leadership Model",
+    "status": "final",
+    "stages": [
+     {
+      "id": "1",
+      "name": "Essential"
+     },
+     {
+      "id": "2",
+      "name": "Proficient"
+     },
+     {
+      "id": "3",
+      "name": "Strong"
+     },
+     {
+      "id": "4",
+      "name": "Exemplary"
+     }
+    ],
+    "targetStage": "1",
+    "standards": [
+     {
+      "id": "shared_purpose",
+      "title": "Inspiring shared purpose",
+      "topics": [
+       "Purpose, care, information and connection",
+       "The four-part scale and rating yourself"
+      ]
+     },
+     {
+      "id": "leading_with_care",
+      "title": "Leading with care",
+      "topics": [
+       "Purpose, care, information and connection",
+       "The four-part scale and rating yourself"
+      ]
+     },
+     {
+      "id": "evaluating_information",
+      "title": "Evaluating information",
+      "topics": [
+       "Purpose, care, information and connection",
+       "The four-part scale and rating yourself"
+      ]
+     },
+     {
+      "id": "connecting_service",
+      "title": "Connecting our service",
+      "topics": [
+       "Purpose, care, information and connection",
+       "The four-part scale and rating yourself"
+      ]
+     },
+     {
+      "id": "sharing_vision",
+      "title": "Sharing the vision",
+      "topics": [
+       "Vision, team, accountability, capability and influence",
+       "The four-part scale and rating yourself"
+      ]
+     },
+     {
+      "id": "engaging_team",
+      "title": "Engaging the team",
+      "topics": [
+       "Vision, team, accountability, capability and influence",
+       "The four-part scale and rating yourself"
+      ]
+     },
+     {
+      "id": "holding_to_account",
+      "title": "Holding to account",
+      "topics": [
+       "Vision, team, accountability, capability and influence",
+       "The four-part scale and rating yourself"
+      ]
+     },
+     {
+      "id": "developing_capability",
+      "title": "Developing capability",
+      "topics": [
+       "Vision, team, accountability, capability and influence",
+       "The four-part scale and rating yourself"
+      ]
+     },
+     {
+      "id": "influencing_results",
+      "title": "Influencing for results",
+      "topics": [
+       "Vision, team, accountability, capability and influence",
+       "The four-part scale and rating yourself"
+      ]
+     }
+    ]
+   },
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "What the Healthcare Leadership Model is",
+     "minutes": 40,
+     "outcomes": [
+      "By the end you can explain what the Healthcare Leadership Model is and who it is for.",
+      "By the end you can name the nine dimensions.",
+      "By the end you can name the four points on the model's scale.",
+      "By the end you can explain what the model's copyright notice means for how you quote it."
+     ],
+     "details": "## A model for everyone who leads\n\nThe **Healthcare Leadership Model** was developed by the NHS Leadership Academy. Its overview leaflet says it was made \"to help staff who work in health and care to become better leaders\" ([Introducing the... Healthcare Leadership Model](https://www.westmidlandsdeanery.nhs.uk/Portals/0/Denistry/2013%2012%2003%20Healthcare%20Leadership%20Model%20A4%20flyer%20-%20overview.pdf)).\n\nYou do not need a manager's job title to use it. The leaflet says the model is \"useful for everyone\" (from a longer sentence). In plain words, it is meant for people with or without formal leadership duties, in clinical or other settings, and in small or very large teams.\n\nThe leaflet also says the model \"describes the things you can see leaders doing at work\". So it is about **behaviour**: what you do and how you do it, not your band or title.\n\n## The nine dimensions\n\nThe model groups leadership behaviour into **nine dimensions**. The leaflet calls them \"behavioural dimensions\". Their names are:\n\n1. Inspiring shared purpose\n2. Leading with care\n3. Evaluating information\n4. Connecting our service\n5. Sharing the vision\n6. Engaging the team\n7. Holding to account\n8. Developing capability\n9. Influencing for results\n\nLessons 2 and 3 explain each one in plain words.\n\n## The four-part scale\n\nThe leaflet says: \"For each dimension, leadership behaviours are shown on a four-part scale\". The scale runs from **essential**, through **proficient** and **strong**, to **exemplary**. It then asks: \"Where on the scale are you?\"\n\nLesson 4 looks at the scale and how to use it to rate yourself.\n\n## What the model is for\n\nAn NHS England and NHS Improvement improvement guide (the QSIR series) also describes the model. It says key characteristics, attitudes and behaviours expected of NHS leaders \"have been pulled together in this framework\" (from a longer sentence) ([Healthcare leadership model](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-healthcare-leadership-model.pdf)).\n\nThe same guide says: \"You can use this framework to review your own general leadership abilities\". It adds that you can use it with your team or colleagues, and \"as a focus for personal development\".\n\nSo you can use the model to:\n\n- look honestly at your own leadership behaviour;\n- talk about leadership with your team;\n- plan what to develop next.\n\n## Is it still in use?\n\nAs of 2026-12-16, NHS England's talent management resource tool (part of its inclusive pharmacy practice work, last updated 1 September 2025) lists the model under \"leadership frameworks\". It describes it as a \"self-assessment tool\" for \"Clinical and non-clinical leaders or those aspiring to their first leadership role\" ([NHS England: Talent management resource tool](https://www.england.nhs.uk/long-read/talent-management-resource-tool/)).\n\nIn July 2026, NHS England launched a newer **NHS Leadership and Management Framework** for all leaders and managers ([NHS England: NHS Leadership and Management Framework](https://www.england.nhs.uk/leaders/nhs-leadership-and-management-framework/)). Module 2 covers it. You may meet either one, or both, at work.\n\n## Who owns the model, and what you may copy\n\nThe overview leaflet carries this notice: \"©NHS Leadership Academy 2013. All rights reserved.\" ([Introducing the... Healthcare Leadership Model](https://www.westmidlandsdeanery.nhs.uk/Portals/0/Denistry/2013%2012%2003%20Healthcare%20Leadership%20Model%20A4%20flyer%20-%20overview.pdf)).\n\n\"All rights reserved\" means the Academy keeps the copyright. This course was not able to read the Academy's own website terms, because its website blocked automated checks on 2026-12-16. So the course takes a careful approach:\n\n- it describes the nine dimensions **in its own words**;\n- it uses only **short quotes**, each with a link to the source;\n- it does not copy the leaflet's full descriptions.\n\nUK copyright law has some exceptions. GOV.UK says: \"Fair dealing for criticism, review or quotation is allowed for any type of copyright work.\" It adds that \"a sufficient acknowledgement will be required\" for these uses ([GOV.UK: Exceptions to copyright](https://www.gov.uk/guidance/exceptions-to-copyright)).\n\nOn how much you can use, GOV.UK says: \"There is no statutory definition of fair dealing - it will always be a matter of fact, degree and impression in each case.\" It also says: \"Usually only part of a work may be used\".\n\n**What this means for you:** read the model on the NHS Leadership Academy website. Quote it briefly and say where it came from. If you want to copy large parts, for example into a training pack, ask the Academy for permission first, or follow your organisation's process.\n\n## Made-up example\n\nAmira is a Band 4 team administrator at the fictional Oakfield Trust. She has no line management duties. She reads that the model is meant for everyone, so she decides to use it to think about how she helps her team. She picks one dimension, Engaging the team, to focus on first.",
+     "keyTerms": [
+      {
+       "term": "Healthcare Leadership Model",
+       "meaning": "An NHS Leadership Academy model that describes leadership behaviour in nine dimensions."
+      },
+      {
+       "term": "Dimension",
+       "meaning": "One of the nine areas of leadership behaviour in the model."
+      },
+      {
+       "term": "Four-part scale",
+       "meaning": "The scale each dimension is shown on: essential, proficient, strong and exemplary."
+      },
+      {
+       "term": "Behaviour",
+       "meaning": "What you can be seen doing at work. The model describes leadership in terms of behaviour."
+      },
+      {
+       "term": "Copyright",
+       "meaning": "The owner's legal rights over a work. The model's leaflet says all rights are reserved by the NHS Leadership Academy."
+      },
+      {
+       "term": "Fair dealing",
+       "meaning": "A legal test for some copyright exceptions, such as quotation, judged case by case."
+      },
+      {
+       "term": "Sufficient acknowledgement",
+       "meaning": "Saying where a quote came from. GOV.UK says it is required for quotation."
+      }
+     ],
+     "example": "**Situation (made up):** Daniel is a Band 5 ward administrator at the fictional Riverbank Trust. His manager asks him to give a five-minute talk about the Healthcare Leadership Model at a team meeting.\n\n**What Daniel does, step by step:**\n\n1. **Reads the model** on the NHS Leadership Academy website and the overview leaflet.\n2. **Writes his slides in his own words,** naming the nine dimensions and the four-part scale.\n3. **Uses one short quote,** with the source named on the slide.\n4. **Does not paste in the full descriptions,** because the leaflet says all rights are reserved.\n5. **Ends with a question:** \"Which dimension do you want to work on this year?\"\n\n**Why this is right:** Daniel shares the model accurately, gives credit, and respects the Academy's copyright.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Introducing the... Healthcare Leadership Model",
+       "url": "https://www.westmidlandsdeanery.nhs.uk/Portals/0/Denistry/2013%2012%2003%20Healthcare%20Leadership%20Model%20A4%20flyer%20-%20overview.pdf",
+       "source": "NHS Leadership Academy (hosted by West Midlands Deanery)",
+       "section": "Introducing the... Healthcare Leadership Model",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Healthcare leadership model",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-healthcare-leadership-model.pdf",
+       "source": "NHS England and NHS Improvement (QSIR, hosted by Aqua)",
+       "section": "What is it?; When to use it?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Exceptions to copyright",
+       "url": "https://www.gov.uk/guidance/exceptions-to-copyright",
+       "source": "GOV.UK",
+       "section": "Criticism, review and reporting current events; Fair dealing",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Your first look at the model",
+       "instructions": "1. Read the overview leaflet.\n2. Write the nine dimension names from memory, then check them.\n3. Pick the two dimensions you think you use most at work now, and write one sentence on each.\n4. Pick one dimension you want to develop.",
+       "doneWhen": "All nine names are correct, two current strengths are explained, and one development area is chosen.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who developed the Healthcare Leadership Model?",
+       "kind": "choice",
+       "options": [
+        "The NHS Leadership Academy",
+        "The Care Quality Commission",
+        "NHS Jobs",
+        "The General Medical Council"
+       ],
+       "answer": "The NHS Leadership Academy",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "Who is the model for, according to its overview leaflet?",
+       "kind": "choice",
+       "options": [
+        "Everyone, whether or not you have formal leadership responsibility",
+        "Only chief executives",
+        "Only doctors",
+        "Only people in Band 8 and above"
+       ],
+       "answer": "Everyone, whether or not you have formal leadership responsibility",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "How many dimensions does the model have?",
+       "kind": "choice",
+       "options": [
+        "Nine",
+        "Four",
+        "Six",
+        "Twelve"
+       ],
+       "answer": "Nine",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "What does the model describe?",
+       "kind": "choice",
+       "options": [
+        "The things you can see leaders doing at work",
+        "Pay bands",
+        "Clinical procedures",
+        "IT systems"
+       ],
+       "answer": "The things you can see leaders doing at work",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "Which is the first point on the four-part scale?",
+       "kind": "choice",
+       "options": [
+        "Essential",
+        "Exemplary",
+        "Strong",
+        "Proficient"
+       ],
+       "answer": "Essential",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "What does the leaflet's copyright notice say?",
+       "kind": "choice",
+       "options": [
+        "All rights reserved",
+        "Free to copy in full",
+        "Public domain",
+        "No notice is given"
+       ],
+       "answer": "All rights reserved",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "What does GOV.UK say is required for quotation under fair dealing?",
+       "kind": "choice",
+       "options": [
+        "A sufficient acknowledgement",
+        "A fee",
+        "A licence number",
+        "Nothing"
+       ],
+       "answer": "A sufficient acknowledgement",
+       "explain": "GOV.UK: Exceptions to copyright."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "Explain the Healthcare Leadership Model to a new colleague in under two minutes, in your own words.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Purpose, care, information and connection",
+     "minutes": 40,
+     "outcomes": [
+      "By the end you can explain Inspiring shared purpose in your own words.",
+      "By the end you can explain Leading with care in your own words.",
+      "By the end you can explain Evaluating information and Connecting our service in your own words.",
+      "By the end you can give a made-up admin example for each of the four dimensions."
+     ],
+     "details": "## The first four dimensions\n\nThis lesson covers four dimensions. For each one you get a plain-English summary, a short quote from the overview leaflet, and made-up examples of what it can look like in an NHS admin or support role ([Introducing the... Healthcare Leadership Model](https://www.westmidlandsdeanery.nhs.uk/Portals/0/Denistry/2013%2012%2003%20Healthcare%20Leadership%20Model%20A4%20flyer%20-%20overview.pdf)). Read the full wording on the NHS Leadership Academy website.\n\nThe leaflet sets out each dimension under two questions: \"What is it?\" and \"Why is it important?\"\n\n## 1. Inspiring shared purpose\n\n**In plain words:** caring about the service you give, being curious about how to make it better for patients, and acting in line with NHS principles and values.\n\n**Short quote:** the leaflet speaks of \"Valuing a service ethos\".\n\n**Why it matters, in plain words:** people in a team do very different jobs. A leader helps them believe in the same values, so the work adds up to a better service for patients, families and the community.\n\n**What it can look like (made up):**\n\n- A receptionist explains to a new colleague why getting a patient's details right matters for their care.\n- An admin officer suggests a small change to a letter after noticing patients were confused by it.\n\n## 2. Leading with care\n\n**In plain words:** having the personal qualities a leader in health and care needs, understanding what your team needs, and creating a safe, caring place to work.\n\n**Short quote:** the leaflet speaks of \"providing a caring, safe environment\" (from a longer phrase).\n\n**Why it matters, in plain words:** leaders notice the feelings that affect their team. They care for people as individuals and help them cope with worry, so they can focus on giving a good service.\n\n**What it can look like (made up):**\n\n- A team leader notices a colleague is quiet after a difficult phone call and checks in with them privately.\n- A supervisor makes sure new starters know who to ask for help.\n\n## 3. Evaluating information\n\n**In plain words:** looking for different kinds of information, using it to come up with ideas and plans, and making decisions based on evidence that consider different points of view and all service users.\n\n**Short quote:** the leaflet speaks of \"making evidence-based decisions\" (from a longer phrase).\n\n**Why it matters, in plain words:** leaders stay alert to what is really happening now. That helps them think clearly about how to improve things.\n\n**What it can look like (made up):**\n\n- An admin officer counts how many letters are returned each week before suggesting a fix.\n- A medical secretary asks patients and clinicians what they think of a new process, not just one group.\n\nThis links to the PDSA work in the NHS digital course: measure, test, learn.\n\n## 4. Connecting our service\n\n**In plain words:** understanding how health and care services fit together, and how different people, teams and organisations link up and affect each other.\n\n**Short quote:** the leaflet speaks of understanding \"how health and social care services fit together\" (from a longer phrase).\n\n**Why it matters, in plain words:** leaders understand how other teams and organisations work, including their goals and cultures. That helps them make links, share risks and work together well.\n\n**What it can look like (made up):**\n\n- A ward clerk learns how the discharge team works, so referrals are sent in the way they need.\n- A GP practice administrator builds a good working contact at the local hospital's appointments team.\n\n## How the four fit together\n\nThese four dimensions are about **why** you lead and **how you understand** your work:\n\n- shared purpose gives the team a reason;\n- care looks after the people;\n- information grounds decisions in facts;\n- connection looks beyond your own team.\n\n## Try it on yourself\n\nFor each of the four dimensions, ask:\n\n1. When did I last do something like this at work?\n2. What happened as a result?\n3. What could I do more of?\n\nWrite your answers down. You will use them in module 3 to build evidence.\n\n## A note on wording\n\nThe summaries above are this course's own words. They are not the model's official text. If you need the exact wording, for example for an application or appraisal form that asks for it, read the NHS Leadership Academy's own pages and quote briefly with the source.",
+     "keyTerms": [
+      {
+       "term": "Inspiring shared purpose",
+       "meaning": "Valuing a service ethos, being curious about improving care, and acting in line with NHS values."
+      },
+      {
+       "term": "Leading with care",
+       "meaning": "Understanding your team's needs and providing a caring, safe place to work."
+      },
+      {
+       "term": "Evaluating information",
+       "meaning": "Seeking varied information and using it to make evidence-based decisions and plans."
+      },
+      {
+       "term": "Connecting our service",
+       "meaning": "Understanding how health and care services, teams and organisations fit together."
+      },
+      {
+       "term": "Service ethos",
+       "meaning": "A shared commitment to serving patients and the public well."
+      },
+      {
+       "term": "Evidence-based decision",
+       "meaning": "A decision based on facts and information, not guesswork."
+      }
+     ],
+     "example": "**Situation (made up):** Grace is a Band 3 outpatient receptionist at the fictional Hillview Trust. Patients often arrive at the wrong building because the appointment letter is unclear.\n\n**What Grace does, step by step:**\n\n1. **Counts the problem** for two weeks: how many patients arrive at the wrong building (Evaluating information).\n2. **Talks to the letters team and the clinic** to understand how the letter is made (Connecting our service).\n3. **Suggests clearer directions** on the letter, explaining it will help patients arrive on time (Inspiring shared purpose).\n4. **Supports a worried colleague** who has been taking the brunt of patient complaints (Leading with care).\n\n**Why this is right:** Grace shows four dimensions in one small piece of work, without needing a management title.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Introducing the... Healthcare Leadership Model",
+       "url": "https://www.westmidlandsdeanery.nhs.uk/Portals/0/Denistry/2013%2012%2003%20Healthcare%20Leadership%20Model%20A4%20flyer%20-%20overview.pdf",
+       "source": "NHS Leadership Academy (hosted by West Midlands Deanery)",
+       "section": "Inspiring shared purpose; Leading with care; Evaluating information; Connecting our service",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Four dimensions, four examples",
+       "instructions": "1. For each of the four dimensions in this lesson, write one real example from your own work. Use no patient details.\n2. For each, write what happened as a result.\n3. Mark the one you feel strongest in and the one you want to develop.",
+       "doneWhen": "Four specific examples are written, each with a result, and a strength and development area are chosen.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which dimension includes valuing a service ethos?",
+       "kind": "choice",
+       "options": [
+        "Inspiring shared purpose",
+        "Holding to account",
+        "Developing capability",
+        "Sharing the vision"
+       ],
+       "answer": "Inspiring shared purpose",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "Which dimension is about providing a caring, safe environment for the team?",
+       "kind": "choice",
+       "options": [
+        "Leading with care",
+        "Evaluating information",
+        "Influencing for results",
+        "Connecting our service"
+       ],
+       "answer": "Leading with care",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "Which dimension includes making evidence-based decisions?",
+       "kind": "choice",
+       "options": [
+        "Evaluating information",
+        "Leading with care",
+        "Engaging the team",
+        "Sharing the vision"
+       ],
+       "answer": "Evaluating information",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "Which dimension is about how health and social care services fit together?",
+       "kind": "choice",
+       "options": [
+        "Connecting our service",
+        "Holding to account",
+        "Inspiring shared purpose",
+        "Developing capability"
+       ],
+       "answer": "Connecting our service",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "Counting returned letters before suggesting a fix is an example of which dimension?",
+       "kind": "choice",
+       "options": [
+        "Evaluating information",
+        "Leading with care",
+        "Sharing the vision",
+        "Holding to account"
+       ],
+       "answer": "Evaluating information",
+       "explain": "Lesson example."
+      },
+      {
+       "question": "What two questions does the leaflet set out for each dimension?",
+       "kind": "choice",
+       "options": [
+        "What is it? and Why is it important?",
+        "Who pays? and When?",
+        "How long? and How much?",
+        "Where? and Who else?"
+       ],
+       "answer": "What is it? and Why is it important?",
+       "explain": "Overview leaflet."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Pick one of the four dimensions in this lesson and describe a time you showed it at work.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Vision, team, accountability, capability and influence",
+     "minutes": 40,
+     "outcomes": [
+      "By the end you can explain Sharing the vision and Engaging the team in your own words.",
+      "By the end you can explain Holding to account and Developing capability in your own words.",
+      "By the end you can explain Influencing for results in your own words.",
+      "By the end you can tell apart dimensions that sound alike."
+     ],
+     "details": "## The other five dimensions\n\nThis lesson covers the remaining five dimensions. As before, each has a plain-English summary, a short quote from the overview leaflet, and made-up examples ([Introducing the... Healthcare Leadership Model](https://www.westmidlandsdeanery.nhs.uk/Portals/0/Denistry/2013%2012%2003%20Healthcare%20Leadership%20Model%20A4%20flyer%20-%20overview.pdf)). The summaries are this course's own words.\n\n## 5. Sharing the vision\n\n**In plain words:** describing a believable picture of the future in a way that makes it feel possible and worth working towards.\n\n**Short quote:** the leaflet speaks of a \"compelling and credible vision of the future\" (from a longer phrase).\n\n**Why it matters, in plain words:** when leaders explain clearly and honestly where the team is heading, people feel hopeful and can see how their own work fits in.\n\n**What it can look like (made up):** a team leader explains why the booking team is moving to a new system, what will be better for patients, and what each person's part will be.\n\n## 6. Engaging the team\n\n**In plain words:** involving people and showing that their ideas and work really matter to the service.\n\n**Short quote:** the leaflet speaks of \"Involving individuals\" (from a longer phrase).\n\n**Why it matters, in plain words:** valuing people's ideas builds teamwork and pride. It creates a place where good behaviour, such as respect and care, is backed by everyone.\n\n**What it can look like (made up):** an admin supervisor asks the whole team for ideas on reducing phone queues, then tries the best one and credits the person who suggested it.\n\n## 7. Holding to account\n\n**In plain words:** agreeing clear goals and quality measures, helping people and teams take responsibility for results, and giving fair, balanced feedback.\n\n**Short quote:** the leaflet speaks of \"providing balanced feedback\".\n\n**Why it matters, in plain words:** when expectations are clear, people know what success looks like. They can manage their own work and help standards improve.\n\n**What it can look like (made up):** a team leader agrees with each person how many referrals should be processed each day, checks in weekly, and gives praise as well as points to improve.\n\n## 8. Developing capability\n\n**In plain words:** building people's skills for the future, using everyday experiences as chances to learn, and being a role model for your own development.\n\n**Short quote:** the leaflet speaks of \"acting as a role model for personal development\".\n\n**Why it matters, in plain words:** leaders who support learning help themselves and others get ready for what the service will need next, and learn from both success and failure.\n\n**What it can look like (made up):** a senior medical secretary shows a new colleague how to use the dictation system, and shares what she learned on a recent course.\n\n## 9. Influencing for results\n\n**In plain words:** thinking about how to have a positive effect on others, building relationships, and understanding people and organisations well enough to persuade and work together.\n\n**Short quote:** the leaflet speaks of using understanding \"to persuade and build collaboration\" (from a longer phrase).\n\n**Why it matters, in plain words:** leaders notice what matters to different people and groups. They use this to build support and reach agreement on priorities and ways of working.\n\n**What it can look like (made up):** a practice administrator finds out what worries the GPs about a new online form, addresses those worries, and wins their support for a trial.\n\n## How the five fit together\n\nThese five dimensions are more about **working with and through people**:\n\n- vision gives direction;\n- engagement brings people in;\n- accountability makes expectations clear;\n- capability grows skills;\n- influence builds agreement.\n\n## Common mix-ups\n\nSome dimensions sound alike. A quick way to tell them apart:\n\n| Pair | Difference, in plain words |\n|---|---|\n| Inspiring shared purpose and Sharing the vision | Purpose is about shared values and why we serve. Vision is about a picture of the future. |\n| Engaging the team and Influencing for results | Engaging is about involving your own team. Influencing is about persuading people and groups, often beyond your team. |\n| Holding to account and Developing capability | Accountability is about clear goals and feedback on results. Capability is about learning and growing skills. |\n\n## Linking to the NHS digital course\n\nIf you took the NHS digital course, you may notice links. Stakeholder analysis (module 8 of that course) supports Influencing for results. Show and tell sessions support Engaging the team.",
+     "keyTerms": [
+      {
+       "term": "Sharing the vision",
+       "meaning": "Communicating a compelling and credible picture of the future that feels achievable."
+      },
+      {
+       "term": "Engaging the team",
+       "meaning": "Involving people and showing their contributions and ideas are valued."
+      },
+      {
+       "term": "Holding to account",
+       "meaning": "Agreeing clear goals, supporting people to take responsibility, and giving balanced feedback."
+      },
+      {
+       "term": "Developing capability",
+       "meaning": "Building people's skills for the future and being a role model for development."
+      },
+      {
+       "term": "Influencing for results",
+       "meaning": "Building relationships and understanding to persuade and build collaboration."
+      },
+      {
+       "term": "Balanced feedback",
+       "meaning": "Feedback that covers what went well as well as what could improve."
+      }
+     ],
+     "example": "**Situation (made up):** Kofi is a Band 5 admin team leader at the fictional Westbrook ICB. His team is moving to a new shared inbox.\n\n**What Kofi does, step by step:**\n\n1. **Explains where the team is heading** and why it will help patients get quicker replies (Sharing the vision).\n2. **Asks the team for ideas** on how to sort emails, and uses two of them (Engaging the team).\n3. **Agrees clear response times** with each person and gives weekly feedback (Holding to account).\n4. **Pairs confident users with less confident ones** to share skills (Developing capability).\n5. **Meets the clinical leads** to explain the change and listen to their concerns (Influencing for results).\n\n**Why this is right:** Kofi uses all five dimensions from this lesson to lead a change well.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Introducing the... Healthcare Leadership Model",
+       "url": "https://www.westmidlandsdeanery.nhs.uk/Portals/0/Denistry/2013%2012%2003%20Healthcare%20Leadership%20Model%20A4%20flyer%20-%20overview.pdf",
+       "source": "NHS Leadership Academy (hosted by West Midlands Deanery)",
+       "section": "Sharing the vision; Engaging the team; Holding to account; Developing capability; Influencing for results",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Spot the dimension",
+       "instructions": "1. Write down five things a good leader you have worked with did. Use no names.\n2. Match each to one of the five dimensions in this lesson.\n3. For one of them, write how you could do something similar in your own role.",
+       "doneWhen": "Five behaviours are matched to the right dimensions, and one realistic action is planned.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which dimension is about a compelling and credible vision of the future?",
+       "kind": "choice",
+       "options": [
+        "Sharing the vision",
+        "Inspiring shared purpose",
+        "Holding to account",
+        "Leading with care"
+       ],
+       "answer": "Sharing the vision",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "Which dimension includes providing balanced feedback?",
+       "kind": "choice",
+       "options": [
+        "Holding to account",
+        "Engaging the team",
+        "Connecting our service",
+        "Evaluating information"
+       ],
+       "answer": "Holding to account",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "Which dimension includes acting as a role model for personal development?",
+       "kind": "choice",
+       "options": [
+        "Developing capability",
+        "Sharing the vision",
+        "Influencing for results",
+        "Leading with care"
+       ],
+       "answer": "Developing capability",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "Which dimension is about using understanding to persuade and build collaboration?",
+       "kind": "choice",
+       "options": [
+        "Influencing for results",
+        "Engaging the team",
+        "Holding to account",
+        "Developing capability"
+       ],
+       "answer": "Influencing for results",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "Asking the whole team for ideas and crediting the person whose idea is used shows which dimension?",
+       "kind": "choice",
+       "options": [
+        "Engaging the team",
+        "Holding to account",
+        "Evaluating information",
+        "Sharing the vision"
+       ],
+       "answer": "Engaging the team",
+       "explain": "Lesson example."
+      },
+      {
+       "question": "According to the lesson, how do Engaging the team and Influencing for results differ?",
+       "kind": "choice",
+       "options": [
+        "Engaging is about involving your own team; influencing is often about persuading people beyond it",
+        "They are the same",
+        "Influencing is only for chief executives",
+        "Engaging is only about pay"
+       ],
+       "answer": "Engaging is about involving your own team; influencing is often about persuading people beyond it",
+       "explain": "Lesson: common mix-ups."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Describe a time you gave balanced feedback or received it, and say which dimension it shows.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l4",
+     "title": "The four-part scale and rating yourself",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can name the four points on the scale in order.",
+      "By the end you can rate yourself on one dimension using real examples.",
+      "By the end you can choose a next step to move towards the next point.",
+      "By the end you can tag your examples with the dimensions they show."
+     ],
+     "details": "## The four points on the scale\n\nThe overview leaflet says: \"For each dimension, leadership behaviours are shown on a four-part scale which ranges from…\" essential, through proficient and strong, to exemplary ([Introducing the... Healthcare Leadership Model](https://www.westmidlandsdeanery.nhs.uk/Portals/0/Denistry/2013%2012%2003%20Healthcare%20Leadership%20Model%20A4%20flyer%20-%20overview.pdf)). In order:\n\n1. **Essential**\n2. **Proficient**\n3. **Strong**\n4. **Exemplary**\n\nThe leaflet then asks: \"Where on the scale are you?\"\n\nThe full model, on the NHS Leadership Academy website, describes what behaviour looks like at each point for each dimension. This course does not copy those descriptions. Read them on the Academy's own pages.\n\n## Using the scale to reflect\n\nThe QSIR guide says: \"You can use this framework to review your own general leadership abilities\". It also says you can use it \"as a focus for personal development\" ([Healthcare leadership model](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-healthcare-leadership-model.pdf)).\n\nNHS England's talent management resource tool lists the model's key feature as a \"self-assessment tool\" ([Talent management resource tool](https://www.england.nhs.uk/long-read/talent-management-resource-tool/)). So rating yourself against the model is one of its main uses.\n\n## A simple way to rate yourself\n\nThis is a course suggestion, not the Academy's official method. If your organisation uses the Academy's own tool or a set form, follow that instead.\n\n1. **Read the Academy's description** of each point on the scale for one dimension.\n2. **Think of real examples** from the last six months.\n3. **Pick the point** that best matches what you do most of the time, not your best day.\n4. **Write one example** that supports your choice.\n5. **Pick a next step** that would move you towards the next point.\n6. **Repeat** for the other dimensions over a few weeks, rather than all at once.\n\n## Be honest, not harsh\n\nRating yourself is hard. Some tips:\n\n- **Use evidence.** If you cannot think of an example, that is useful to know.\n- **Do not compare yourself with senior leaders.** The model is for everyone, at any level.\n- **Expect a mix.** Most people are stronger in some dimensions than others.\n- **Ask others.** Module 3 covers feedback from colleagues, including 360 feedback.\n\n## Rating yourself in Vidya\n\nThis module comes with a self-rating page for the nine dimensions. Vidya uses its own 0 to 4 scale for your ratings (Not yet, Starting, Developing, Secure, Strong). This is not the model's scale. It is a simple way to track how you see yourself over time. Your ratings are your own view and stay in your account. There is no 360 feedback and no sharing in Vidya.\n\nEach rating is dated, so you can see whether you are moving up over the months. You can add a short note to each rating, for example the example that supports it.\n\nYou can choose which point on the model's scale you are aiming for, such as Essential or Proficient, and rate yourself against it over time.\n\n## Linking examples to dimensions\n\nWhen you write an example, tag it with the dimension it shows. One example can show more than one dimension. Over time, you will see:\n\n- which dimensions have plenty of examples;\n- which have few, and need work.\n\nModule 3 shows how to use these examples in applications and appraisals.\n\n## Made-up worked example\n\nLeah is a Band 4 patient services officer. She rates herself on Engaging the team.\n\n1. She reads the Academy's description of each point for that dimension.\n2. Her example: she asked her team for ideas to cut phone queues, and one idea was tried.\n3. She decides this happens sometimes, not regularly, so she picks the lower point she thinks fits.\n4. Next step: ask for ideas at every monthly team meeting, not just once.\n5. In three months she will rate herself again and compare.\n\n## A final reminder on wording\n\nWhen you write about the scale in an application or appraisal, use the model's own point names (essential, proficient, strong, exemplary). Describe your behaviour in your own words, with real examples.",
+     "keyTerms": [
+      {
+       "term": "Essential",
+       "meaning": "The first point on the model's four-part scale."
+      },
+      {
+       "term": "Proficient",
+       "meaning": "The second point on the scale."
+      },
+      {
+       "term": "Strong",
+       "meaning": "The third point on the scale."
+      },
+      {
+       "term": "Exemplary",
+       "meaning": "The fourth and highest point on the scale."
+      },
+      {
+       "term": "Self-assessment",
+       "meaning": "Rating your own behaviour against the model, using real examples."
+      },
+      {
+       "term": "Tag",
+       "meaning": "A label linking an example to the dimension it shows."
+      }
+     ],
+     "example": "**Situation (made up):** Sunita is a Band 6 office manager at the fictional Lakeside Trust. Her appraisal is next month.\n\n**What Sunita does, step by step:**\n\n1. **Reads the Academy's descriptions** for Holding to account.\n2. **Lists three recent examples,** such as agreeing daily targets with her team.\n3. **Chooses the point** that matches what she does most of the time.\n4. **Writes a next step:** give balanced feedback in every one-to-one, not only when there is a problem.\n5. **Tags each example** with the dimensions it shows.\n6. **Brings her notes** to her appraisal.\n\n**Why this is right:** Sunita rates herself with evidence and turns the rating into a clear next step.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Healthcare leadership model",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-healthcare-leadership-model.pdf",
+       "source": "NHS England and NHS Improvement (QSIR, hosted by Aqua)",
+       "section": "When to use it?; How to use it?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Talent management resource tool",
+       "url": "https://www.england.nhs.uk/long-read/talent-management-resource-tool/",
+       "source": "NHS England",
+       "section": "Table 1: leadership frameworks",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Rate yourself on three dimensions",
+       "instructions": "1. Choose three dimensions.\n2. For each, read the Academy's description of the scale.\n3. Pick the point that fits you most of the time, with one real example.\n4. Write one next step for each.\n5. Set a date to rate yourself again in three months.",
+       "doneWhen": "Three dimensions are rated with an example and a next step each, and a review date is set.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the order of the four-part scale, from first to last?",
+       "kind": "choice",
+       "options": [
+        "Essential, proficient, strong, exemplary",
+        "Strong, essential, exemplary, proficient",
+        "Proficient, essential, strong, exemplary",
+        "Exemplary, strong, proficient, essential"
+       ],
+       "answer": "Essential, proficient, strong, exemplary",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "What is the highest point on the scale?",
+       "kind": "choice",
+       "options": [
+        "Exemplary",
+        "Strong",
+        "Essential",
+        "Proficient"
+       ],
+       "answer": "Exemplary",
+       "explain": "Overview leaflet."
+      },
+      {
+       "question": "How does NHS England's talent management resource tool describe the model's key feature?",
+       "kind": "choice",
+       "options": [
+        "A self-assessment tool",
+        "A pay scale",
+        "A coding system",
+        "A job advert"
+       ],
+       "answer": "A self-assessment tool",
+       "explain": "Talent management resource tool."
+      },
+      {
+       "question": "When rating yourself, the lesson suggests matching what you do...",
+       "kind": "choice",
+       "options": [
+        "Most of the time, not on your best day",
+        "Only on your best day",
+        "Only on your worst day",
+        "What your manager does"
+       ],
+       "answer": "Most of the time, not on your best day",
+       "explain": "Lesson: a simple way to rate yourself."
+      },
+      {
+       "question": "Where should you read the official description of each point on the scale?",
+       "kind": "choice",
+       "options": [
+        "The NHS Leadership Academy's own pages",
+        "A social media post",
+        "A colleague's notes",
+        "Nowhere"
+       ],
+       "answer": "The NHS Leadership Academy's own pages",
+       "explain": "Lesson."
+      },
+      {
+       "question": "What does the QSIR guide say you can use the model as a focus for?",
+       "kind": "choice",
+       "options": [
+        "Personal development",
+        "Payroll",
+        "Clinical coding",
+        "IT support"
+       ],
+       "answer": "Personal development",
+       "explain": "Healthcare leadership model guide."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d4",
+       "question": "Rate yourself on one dimension and explain your choice with a real example and a next step.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers what the Healthcare Leadership Model is, its nine dimensions, and its four-part scale. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: your leadership snapshot",
+       "instructions": "Use real work examples but no patient or confidential details.\n\n1. Write a one-paragraph summary of the Healthcare Leadership Model in your own words, with one short quote and its source.\n2. For each of the nine dimensions, write one example from your work, or note that you do not have one yet.\n3. Rate yourself on three dimensions using the four-part scale, after reading the Academy's descriptions.\n4. Choose two dimensions to develop and write one next step for each.",
+       "doneWhen": "The summary is in your own words with a sourced quote, all nine dimensions are covered honestly, and two clear next steps are set.",
+       "minutes": 90,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What was the Healthcare Leadership Model made to do, according to its leaflet?",
+       "kind": "choice",
+       "options": [
+        "Help staff in health and care become better leaders",
+        "Set pay bands",
+        "Train surgeons",
+        "Replace appraisals"
+       ],
+       "answer": "Help staff in health and care become better leaders",
+       "explain": "Overview leaflet.",
+       "topic": "What the Healthcare Leadership Model is"
+      },
+      {
+       "question": "Does the model apply only to people with formal leadership responsibility?",
+       "kind": "choice",
+       "options": [
+        "No, the leaflet says it is useful for everyone",
+        "Yes",
+        "Only to doctors",
+        "Only to board members"
+       ],
+       "answer": "No, the leaflet says it is useful for everyone",
+       "explain": "Overview leaflet.",
+       "topic": "What the Healthcare Leadership Model is"
+      },
+      {
+       "question": "What year is on the leaflet's copyright notice?",
+       "kind": "choice",
+       "options": [
+        "2013",
+        "1999",
+        "2026",
+        "2020"
+       ],
+       "answer": "2013",
+       "explain": "Overview leaflet.",
+       "topic": "What the Healthcare Leadership Model is"
+      },
+      {
+       "question": "Which framework did NHS England launch in July 2026?",
+       "kind": "choice",
+       "options": [
+        "The NHS Leadership and Management Framework",
+        "The Healthcare Leadership Model",
+        "ITIL 4",
+        "The Agile Manifesto"
+       ],
+       "answer": "The NHS Leadership and Management Framework",
+       "explain": "NHS Leadership and Management Framework page.",
+       "topic": "What the Healthcare Leadership Model is"
+      },
+      {
+       "question": "According to GOV.UK, is there a statutory definition of fair dealing?",
+       "kind": "choice",
+       "options": [
+        "No, it is a matter of fact, degree and impression",
+        "Yes, 10% of a work",
+        "Yes, 400 words",
+        "Yes, one page"
+       ],
+       "answer": "No, it is a matter of fact, degree and impression",
+       "explain": "Exceptions to copyright.",
+       "topic": "What the Healthcare Leadership Model is"
+      },
+      {
+       "question": "How does this course describe the dimensions?",
+       "kind": "choice",
+       "options": [
+        "In its own words, with short quotes",
+        "By copying the full official text",
+        "With no sources",
+        "Only in pictures"
+       ],
+       "answer": "In its own words, with short quotes",
+       "explain": "Lesson.",
+       "topic": "What the Healthcare Leadership Model is"
+      },
+      {
+       "question": "Which dimension is about acting in a way that reflects NHS principles and values?",
+       "kind": "choice",
+       "options": [
+        "Inspiring shared purpose",
+        "Holding to account",
+        "Developing capability",
+        "Influencing for results"
+       ],
+       "answer": "Inspiring shared purpose",
+       "explain": "Overview leaflet.",
+       "topic": "Purpose, care, information and connection"
+      },
+      {
+       "question": "Which dimension is about understanding the emotions that affect your team?",
+       "kind": "choice",
+       "options": [
+        "Leading with care",
+        "Evaluating information",
+        "Sharing the vision",
+        "Connecting our service"
+       ],
+       "answer": "Leading with care",
+       "explain": "Overview leaflet.",
+       "topic": "Purpose, care, information and connection"
+      },
+      {
+       "question": "Which dimension involves seeking out varied information?",
+       "kind": "choice",
+       "options": [
+        "Evaluating information",
+        "Engaging the team",
+        "Leading with care",
+        "Holding to account"
+       ],
+       "answer": "Evaluating information",
+       "explain": "Overview leaflet.",
+       "topic": "Purpose, care, information and connection"
+      },
+      {
+       "question": "A ward clerk learning how the discharge team works shows which dimension?",
+       "kind": "choice",
+       "options": [
+        "Connecting our service",
+        "Holding to account",
+        "Sharing the vision",
+        "Developing capability"
+       ],
+       "answer": "Connecting our service",
+       "explain": "Lesson example.",
+       "topic": "Purpose, care, information and connection"
+      },
+      {
+       "question": "Which dimension helps leaders make links, share risks and collaborate across organisations?",
+       "kind": "choice",
+       "options": [
+        "Connecting our service",
+        "Leading with care",
+        "Developing capability",
+        "Sharing the vision"
+       ],
+       "answer": "Connecting our service",
+       "explain": "Overview leaflet.",
+       "topic": "Purpose, care, information and connection"
+      },
+      {
+       "question": "Which dimension aims to make the future feel achievable and exciting?",
+       "kind": "choice",
+       "options": [
+        "Sharing the vision",
+        "Holding to account",
+        "Evaluating information",
+        "Leading with care"
+       ],
+       "answer": "Sharing the vision",
+       "explain": "Overview leaflet.",
+       "topic": "Vision, team, accountability, capability and influence"
+      },
+      {
+       "question": "Which dimension is about agreeing clear performance goals and quality indicators?",
+       "kind": "choice",
+       "options": [
+        "Holding to account",
+        "Engaging the team",
+        "Connecting our service",
+        "Inspiring shared purpose"
+       ],
+       "answer": "Holding to account",
+       "explain": "Overview leaflet.",
+       "topic": "Vision, team, accountability, capability and influence"
+      },
+      {
+       "question": "Which dimension is about building capability to meet future challenges?",
+       "kind": "choice",
+       "options": [
+        "Developing capability",
+        "Influencing for results",
+        "Sharing the vision",
+        "Evaluating information"
+       ],
+       "answer": "Developing capability",
+       "explain": "Overview leaflet.",
+       "topic": "Vision, team, accountability, capability and influence"
+      },
+      {
+       "question": "Which dimension involves building relationships to recognise other people's passions and concerns?",
+       "kind": "choice",
+       "options": [
+        "Influencing for results",
+        "Leading with care",
+        "Holding to account",
+        "Evaluating information"
+       ],
+       "answer": "Influencing for results",
+       "explain": "Overview leaflet.",
+       "topic": "Vision, team, accountability, capability and influence"
+      },
+      {
+       "question": "Which dimension is about showing that people's contributions and ideas are valued?",
+       "kind": "choice",
+       "options": [
+        "Engaging the team",
+        "Holding to account",
+        "Connecting our service",
+        "Evaluating information"
+       ],
+       "answer": "Engaging the team",
+       "explain": "Overview leaflet.",
+       "topic": "Vision, team, accountability, capability and influence"
+      },
+      {
+       "question": "How does the lesson tell Inspiring shared purpose apart from Sharing the vision?",
+       "kind": "choice",
+       "options": [
+        "Purpose is about shared values; vision is a picture of the future",
+        "They are identical",
+        "Vision is about pay",
+        "Purpose is only for doctors"
+       ],
+       "answer": "Purpose is about shared values; vision is a picture of the future",
+       "explain": "Lesson: common mix-ups.",
+       "topic": "Vision, team, accountability, capability and influence"
+      },
+      {
+       "question": "Which point comes between proficient and exemplary?",
+       "kind": "choice",
+       "options": [
+        "Strong",
+        "Essential",
+        "Basic",
+        "Expert"
+       ],
+       "answer": "Strong",
+       "explain": "Overview leaflet.",
+       "topic": "The four-part scale and rating yourself"
+      },
+      {
+       "question": "What question does the leaflet ask about the scale?",
+       "kind": "choice",
+       "options": [
+        "Where on the scale are you?",
+        "How much do you earn?",
+        "Who is your manager?",
+        "When did you start?"
+       ],
+       "answer": "Where on the scale are you?",
+       "explain": "Overview leaflet.",
+       "topic": "The four-part scale and rating yourself"
+      },
+      {
+       "question": "What does the lesson suggest you write to support each self-rating?",
+       "kind": "choice",
+       "options": [
+        "One real example",
+        "Your salary",
+        "Your manager's view only",
+        "Nothing"
+       ],
+       "answer": "One real example",
+       "explain": "Lesson: a simple way to rate yourself.",
+       "topic": "The four-part scale and rating yourself"
+      },
+      {
+       "question": "What is the lesson's advice on rating all nine dimensions?",
+       "kind": "choice",
+       "options": [
+        "Repeat over a few weeks rather than all at once",
+        "Do all nine in five minutes",
+        "Only rate one, ever",
+        "Let someone else do it"
+       ],
+       "answer": "Repeat over a few weeks rather than all at once",
+       "explain": "Lesson.",
+       "topic": "The four-part scale and rating yourself"
+      },
+      {
+       "question": "Where do your Vidya self-ratings stay?",
+       "kind": "choice",
+       "options": [
+        "In your own account",
+        "On a public website",
+        "With your employer automatically",
+        "With the Leadership Academy"
+       ],
+       "answer": "In your own account",
+       "explain": "Lesson: rating yourself in Vidya.",
+       "topic": "The four-part scale and rating yourself"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
