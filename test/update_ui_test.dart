@@ -10,6 +10,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:vidya/app/session.dart';
+import 'package:vidya/app/update_keys.dart';
 
 import 'app_harness.dart';
 
@@ -71,5 +72,21 @@ void main() {
     // brahma_core's AppUpdater trusts unsigned checksums only for apps with
     // no keys; lib/app/update_keys.dart must never be emptied.
     expect(vidyaIdentity.updateKeys, isNotEmpty);
+    // The release signer writes this id into the signed checksums.
+    expect(vidyaIdentity.id, 'vidya');
   });
+
+  // Skipped while lib/app/update_keys.dart holds the placeholder; once the
+  // maintainer adds the real key, every key must be a real one.
+  test(
+    'every shipped update key is a base64 32-byte Ed25519 public key',
+    () {
+      for (final key in updateKeys) {
+        expect(decodeFixedBase64(key, 32), isNotNull, reason: key);
+      }
+    },
+    skip: updateKeys.any((k) => k.startsWith('PLACEHOLDER'))
+        ? 'lib/app/update_keys.dart still holds the placeholder key'
+        : false,
+  );
 }
