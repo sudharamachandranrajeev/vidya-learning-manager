@@ -79,6 +79,15 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/service-user-rights/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'NHS interview skills',
+    about: 'How NHS interviews work, answering with examples and values, and practice rounds by role.',
+    modules: [
+      'assets/plans/nhs-interviews/module-1.json',
+      'assets/plans/nhs-interviews/module-2.json',
+      'assets/plans/nhs-interviews/module-3.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

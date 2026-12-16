@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Built-in course: NHS interview skills.** How NHS shortlisting and interviews work (including NHS Jobs invites), STAR answers that show the NHS values, and practice sets for admin, booking, digital and leadership roles that use Vidya's story bank, drills and mock interviews. Three modules, checked by a second reviewer.
 - **Built-in course: Service users' rights and care.** The NHS Constitution and consent, safeguarding adults and children (including Prevent), the Mental Capacity Act 2005 and deprivation of liberty, accessible information, complaints and advocacy. Four modules, checked against legislation.gov.uk and GOV.UK by a second reviewer.
 - **Built-in course: NHS referral to treatment (RTT) in depth.** The October 2022 national clock rules worked through made-up patients, RTT validation, and waiting-list management with the national targets. Three modules, sources checked by a second reviewer.
 - **Built-in course: NHS leadership.** The Healthcare Leadership Model (with its self-assessment), NHS leadership development you can start now, and using the model in applications, appraisals and 360 feedback. Three modules, sources checked by a second reviewer.
