@@ -1,0 +1,1218 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS administrator (Band 2 to 4)",
+  "goal": "Be ready to apply for, and start, an admin job in the NHS in England: receptionist, ward clerk, booking clerk or medical secretary.",
+  "overview": {
+   "job": "NHS administrator, Agenda for Change Band 2 to 4",
+   "personSpec": [
+    "Knows how the NHS in England is organised and who does what",
+    "Understands the NHS Constitution and shows the NHS values at work",
+    "Handles personal information safely and keeps it confidential",
+    "Knows what to do about a data breach or a suspicious request",
+    "Understands common medical terms and abbreviations on letters and clinic lists",
+    "Books appointments and keeps waiting lists accurate under the 18-week referral-to-treatment rules",
+    "Writes clear letters and minutes, and types accurately",
+    "Uses Outlook, Teams, Word and Excel safely for everyday admin",
+    "Handles difficult calls and complaints calmly, and arranges accessible information and interpreters",
+    "Treats everyone fairly under the Equality Act 2010 and makes reasonable adjustments",
+    "Writes a supporting statement and answers values-based interview questions"
+   ],
+   "entryLevel": "No NHS experience needed. Plain English throughout.",
+   "hours": 61,
+   "schedule": "At 8 to 10 hours a week, about 7 weeks. Take the modules in order:\n\n- Module 1: about 6 hours\n- Module 2: about 5 hours\n- Module 3: about 7 hours\n- Module 4: about 6 hours\n- Module 5: about 7 hours\n- Module 6: about 6 hours\n- Module 7: about 7 hours\n- Module 8: about 6 hours\n- Module 9: about 5 hours\n- Module 10: about 6 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Every NHS employer runs its own induction and mandatory training in your first weeks, including data security. Ask your line manager which courses you must finish and by when.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "7. Microsoft 365 for admin",
+   "kind": "course",
+   "hours": 7,
+   "summary": "This module covers **Microsoft 365 for NHS admin**: Outlook, Teams, Word and Excel, plus NHSmail basics.\n\nYou will learn:\n\n- how to use **NHSmail** safely: encryption with [secure], Bcc for patient group emails, suspicious emails and reporting mistakes;\n- how to use **Teams** for chats, channels and meetings, and how to manage your **status** and **out of office**;\n- how to use **Word** for letters, **track changes**, **mail merge** and the **Accessibility Checker**;\n- how to use **Excel** for lists: **formulas**, **SUM**, **sorting**, **filtering** and **freeze panes**.\n\nAll the training linked here is free. Microsoft Learn says its training is free and you can read it without a profile (checked 2026-12-16).\n\n**Why it matters for the job:** NHS admin job adverts often ask for IT skills. Safe email and accurate documents protect patients and save time.",
+   "topics": [
+    {
+     "id": "m7-l1",
+     "title": "Outlook and NHSmail: safe email",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can explain what NHSmail is and the basic rules for using it.",
+      "By the end you can send confidential information safely, including using [secure] in the subject line.",
+      "By the end you can use Bcc correctly for a group email to patients.",
+      "By the end you can say what to do with a suspicious email or an email sent to the wrong person.",
+      "By the end you can set up an automatic reply in Outlook."
+     ],
+     "details": "## What NHSmail is\n\nMany NHS admin jobs use email all day. Your employer may use NHSmail. NHS England describes it like this: \"NHSmail is a secure encrypted email and collaboration service approved and owned by NHS England\" ([NHS England: NHSmail](https://www.england.nhs.uk/long-read/nhs-mail/)).\n\nNHS England Digital says \"NHSmail is a secure email service\", so data can be sent safely between secure services ([NHS England Digital: Guidance for sending secure email (including to patients)](https://digital.nhs.uk/services/nhsmail/guidance-for-sending-secure-email)).\n\nYour employer will tell you whether you use NHSmail or another system. The rules below come from the two NHS pages above. Your local policy comes first: NHS England Digital says to \"check local organisation policies and processes on sharing personal confidential data\", and says those local rules take precedence over its guidance ([NHS England Digital](https://digital.nhs.uk/services/nhsmail/guidance-for-sending-secure-email)).\n\n## The basic rules of use\n\nNHS England's NHSmail page sets some plain rules ([NHS England: NHSmail](https://www.england.nhs.uk/long-read/nhs-mail/)):\n\n- \"NHSmail must be used for business purposes only\".\n- You must \"never access, change, or use another person's username/password/email account\".\n- New users must read and accept the NHSmail Acceptable Use Policy.\n\nSo never log in as a colleague, even to \"just check\" their inbox. If you need access to a shared mailbox, ask your manager to arrange it properly.\n\n## Sending confidential information safely\n\nThis is the rule that matters most. NHS England Digital says: \"You must never send personal, sensitive or confidential information to a non-secure email address unless it is encrypted\" ([NHS England Digital](https://digital.nhs.uk/services/nhsmail/guidance-for-sending-secure-email)).\n\nNHS England's NHSmail page puts it another way. Information \"sent in an email to an address that does not end in @nhs.net must be encrypted\", \"unless it is listed on the DCB1596 secure email standard\" ([NHS England: NHSmail](https://www.england.nhs.uk/long-read/nhs-mail/)). Your IT team can tell you which addresses meet the DCB1596 standard.\n\n**How to encrypt from NHSmail.** NHS England Digital says: \"All you need to do is add the word [secure] in the subject line of a message - with the inclusion of the square brackets\" ([NHS England Digital](https://digital.nhs.uk/services/nhsmail/guidance-for-sending-secure-email)).\n\n**Sending to another secure service.** \"When sending email from NHSmail to another secure service you do not need to take any action\" ([NHS England Digital](https://digital.nhs.uk/services/nhsmail/guidance-for-sending-secure-email)).\n\n**When a patient gets an encrypted email.** \"When a patient receives an encrypted email, they will need to register for the service if they haven't done so already\" ([NHS England Digital](https://digital.nhs.uk/services/nhsmail/guidance-for-sending-secure-email)). So warn a patient to expect this.\n\n## Getting the address right\n\nEmail mistakes can be costly. NHS England says \"care must be taken in addressing emails (especially when using 'copies to', address books and distribution lists)\" ([NHS England: NHSmail](https://www.england.nhs.uk/long-read/nhs-mail/)).\n\nIt gives a real warning: \"Breaches have occurred when sending batch emails to a group of patients using the Cc field of an email instead of Bcc\" ([NHS England: NHSmail](https://www.england.nhs.uk/long-read/nhs-mail/)).\n\nWhy does this matter? Everyone in the To and Cc fields can see every other address. In a patient group email, that tells each patient who else is on the list. Bcc (blind copy) hides the addresses from each other.\n\nA good habit before you press Send:\n\n1. Check the name and the full address, not just the first few letters. Address books can hold people with similar names.\n2. Check To, Cc and Bcc.\n3. Check the attachment is the right one.\n4. Check whether the address is secure. If not, and the email holds personal data, encrypt it.\n\n## Suspicious emails and mistakes\n\nNHS England's page advises staff not to \"open or forward any suspicious messages, attachments, etc.\" It says \"any such potentially harmful content can be reported to your local ICT service desk\" ([NHS England: NHSmail](https://www.england.nhs.uk/long-read/nhs-mail/)).\n\nIf you send something to the wrong person, do not hide it. NHS England says: \"If you accidentally share sensitive or patient data with an incorrect recipient, it is your responsibility to report this\" ([NHS England: NHSmail](https://www.england.nhs.uk/long-read/nhs-mail/)). Report it straight away, using your local incident process.\n\n## Automatic replies when you are away\n\nOutlook can send automatic replies. Microsoft says these \"notify senders that you're unavailable and won't respond immediately\" ([Microsoft Support: How to set up out of office automatic replies in Outlook](https://support.microsoft.com/en-us/outlook/mail/how-to-set-up-out-of-office-automatic-replies-in-outlook)).\n\nIn classic Outlook, the steps are **File** > **Automatic Replies**, then **Send automatic replies**, then **OK**. In the new Outlook, open **View settings**, then **Accounts** > **Automatic Replies**, turn on the toggle and select **Save**. In Outlook on the web, go to **Settings** > **Account** > **Automatic replies** ([Microsoft Support](https://support.microsoft.com/en-us/outlook/mail/how-to-set-up-out-of-office-automatic-replies-in-outlook)).\n\nTwo options are useful:\n\n- **Send replies only during a time period** lets you set start and end times.\n- **Send replies outside your organization** sends replies to outside senders too. Microsoft warns this can reply to every email, including newsletters and junk. It suggests **Send replies only to contacts** instead.\n\nA good automatic reply says when you are back and who to contact instead. Do not include personal details about why you are away.\n\n## Free practice\n\nMicrosoft's free Outlook training page has short topics for Windows: \"Quick Start\", \"Create and send email\", \"Manage email\", \"Organize your inbox\", \"Contacts and tasks\" and \"Calendar\" ([Microsoft Support: Outlook training](https://support.microsoft.com/en-gb/office/outlook-training-8a5b816d-9052-4190-a5eb-494512343cca)).\n\nAs of 2026-12-16, these pages were free to read with no sign-in.",
+     "keyTerms": [
+      {
+       "term": "NHSmail",
+       "meaning": "A secure encrypted email and collaboration service approved and owned by NHS England."
+      },
+      {
+       "term": "Encryption",
+       "meaning": "Scrambling an email so only the right person can read it. From NHSmail you add [secure] to the subject line."
+      },
+      {
+       "term": "[secure]",
+       "meaning": "The word you type in the subject line, with the square brackets, to encrypt an NHSmail message to a non-secure address."
+      },
+      {
+       "term": "DCB1596",
+       "meaning": "The secure email standard. Addresses that meet it do not need encryption from NHSmail."
+      },
+      {
+       "term": "Bcc",
+       "meaning": "Blind carbon copy. Recipients cannot see each other's addresses. Use it for group emails to patients."
+      },
+      {
+       "term": "Cc",
+       "meaning": "Carbon copy. Every recipient can see the other addresses."
+      },
+      {
+       "term": "Automatic reply",
+       "meaning": "An Outlook message that tells senders you are away and will not reply straight away."
+      },
+      {
+       "term": "ICT service desk",
+       "meaning": "Your local IT helpdesk. Report suspicious emails to it."
+      }
+     ],
+     "example": "**Situation (made up):** Femi is a booking coordinator at the fictional Riverside Community Trust. He must email 12 patients about a cancelled clinic. He also needs to send a referral letter to a private physiotherapy clinic whose address ends in @riversidephysio.example.\n\n**What Femi does, step by step:**\n\n1. **Checks local policy** on emailing patients. His trust allows it for appointment changes.\n2. **Puts all 12 patient addresses in Bcc,** not To or Cc. NHS England warns that breaches have happened when Cc was used for batch emails to patients.\n3. **Keeps the message short** and leaves out any clinical details.\n4. **For the referral,** sees the address does not end in @nhs.net. He checks with IT whether it meets the DCB1596 standard. It does not.\n5. **Adds [secure] to the subject line,** with the square brackets, so NHSmail encrypts it.\n6. **Checks the attachment** is the right patient's letter before sending.\n7. **Later spots a strange email** asking him to \"confirm his password\". He does not open the link. He reports it to the ICT service desk.\n\n**Why this is right:** Femi protects patients' addresses, encrypts personal data to a non-secure address, and reports a suspicious email, as NHS England guidance says.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Guidance for sending secure email (including to patients)",
+       "url": "https://digital.nhs.uk/services/nhsmail/guidance-for-sending-secure-email",
+       "source": "NHS England Digital",
+       "section": "Sending sensitive information to non-secure email addresses (including patients)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NHSmail",
+       "url": "https://www.england.nhs.uk/long-read/nhs-mail/",
+       "source": "NHS England",
+       "section": "NHSmail security considerations; Avoiding data breaches",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "How to set up out of office automatic replies in Outlook",
+       "url": "https://support.microsoft.com/en-us/outlook/mail/how-to-set-up-out-of-office-automatic-replies-in-outlook",
+       "source": "Microsoft Support",
+       "section": "How to set up an automatic reply",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Outlook training",
+       "url": "https://support.microsoft.com/en-gb/office/outlook-training-8a5b816d-9052-4190-a5eb-494512343cca",
+       "source": "Microsoft Support",
+       "section": "Windows",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 30
+      },
+      {
+       "type": "practice task",
+       "title": "Write a safe-email checklist and an automatic reply",
+       "instructions": "1. Write a 6-point checklist to use before you send any email at work. Include: name and full address, To/Cc/Bcc, attachment, secure address or not, [secure] if needed, local policy.\n2. Write a made-up automatic reply for a fictional admin job. Say when you are back and who to contact. Do not give personal reasons.\n3. If you have Outlook, find the Automatic Replies setting and look at the \"Send replies only during a time period\" option. Do not turn it on unless you need it.",
+       "doneWhen": "You have a 6-point checklist and a short automatic reply that names a return date and an alternative contact, with no personal details.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does NHS England Digital say you must never do?",
+       "kind": "choice",
+       "options": [
+        "Send personal, sensitive or confidential information to a non-secure email address unless it is encrypted",
+        "Send any email to a patient",
+        "Use the subject line",
+        "Email another NHSmail user"
+       ],
+       "answer": "Send personal, sensitive or confidential information to a non-secure email address unless it is encrypted",
+       "explain": "NHS England Digital: \"You must never send personal, sensitive or confidential information to a non-secure email address unless it is encrypted.\""
+      },
+      {
+       "question": "How do you encrypt an NHSmail message to a non-secure address?",
+       "kind": "choice",
+       "options": [
+        "Add [secure] in the subject line, with the square brackets",
+        "Write SECURE at the end of the message",
+        "Send it twice",
+        "Use a red font"
+       ],
+       "answer": "Add [secure] in the subject line, with the square brackets",
+       "explain": "NHS England Digital: add the word [secure] in the subject line, with the square brackets."
+      },
+      {
+       "question": "Which field should you use for a group email to patients?",
+       "kind": "choice",
+       "options": [
+        "Bcc",
+        "Cc",
+        "To",
+        "Subject"
+       ],
+       "answer": "Bcc",
+       "explain": "NHS England: breaches have occurred when Cc was used instead of Bcc for batch emails to patients."
+      },
+      {
+       "question": "What must NHSmail be used for?",
+       "kind": "choice",
+       "options": [
+        "Business purposes only",
+        "Personal shopping",
+        "Any purpose",
+        "Social media sign-ups"
+       ],
+       "answer": "Business purposes only",
+       "explain": "NHS England: \"NHSmail must be used for business purposes only\"."
+      },
+      {
+       "question": "You get a suspicious email with an attachment. What does NHS England advise?",
+       "kind": "choice",
+       "options": [
+        "Do not open or forward it, and report it to your local ICT service desk",
+        "Forward it to all colleagues as a warning",
+        "Open the attachment to check it",
+        "Reply and ask who sent it"
+       ],
+       "answer": "Do not open or forward it, and report it to your local ICT service desk",
+       "explain": "NHS England: do not open or forward suspicious messages; report them to the local ICT service desk."
+      },
+      {
+       "question": "You email a patient letter to the wrong person by mistake. What should you do?",
+       "kind": "choice",
+       "options": [
+        "Report it, as NHS England says it is your responsibility",
+        "Say nothing",
+        "Delete your sent copy",
+        "Wait to see if anyone notices"
+       ],
+       "answer": "Report it, as NHS England says it is your responsibility",
+       "explain": "NHS England: \"If you accidentally share sensitive or patient data with an incorrect recipient, it is your responsibility to report this\"."
+      },
+      {
+       "question": "Which Outlook option does Microsoft suggest instead of replying to all outside senders?",
+       "kind": "choice",
+       "options": [
+        "Send replies only to contacts",
+        "Reply to junk mail",
+        "Forward everything to your manager",
+        "Turn off email"
+       ],
+       "answer": "Send replies only to contacts",
+       "explain": "Microsoft Support recommends \"Send replies only to contacts\" instead of replying to every outside sender."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m7-d1",
+       "question": "Talk me through how you would check an email containing patient information before you send it.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m7-l2",
+     "title": "Microsoft Teams: chats, meetings and your status",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain the difference between a Teams channel and a chat.",
+      "By the end you can set and change your Teams status, and say what each status means.",
+      "By the end you can schedule an out of office status that also sets your Outlook automatic replies.",
+      "By the end you can follow good privacy habits in Teams chats, channels and meetings.",
+      "By the end you can find and start Microsoft's free Teams learning path."
+     ],
+     "details": "## What Teams is for\n\nMicrosoft Teams is used for chat, calls, meetings and shared files. If your employer uses it, you may use it to ask a quick question, join a team meeting or share a document.\n\nMicrosoft has a free learning path called \"Collaborating with Microsoft Teams\" on Microsoft Learn. It is for beginners and has 4 modules ([Microsoft Learn: Collaborating with Microsoft Teams](https://learn.microsoft.com/en-us/training/paths/teamwork-specialist/)):\n\n1. Introduction to collaborating with Microsoft Teams\n2. Create and manage teams and channels with Microsoft Teams\n3. Collaborate in teams and channels with Microsoft Teams\n4. Facilitate meetings and events with Microsoft Teams\n\n**Is it free?** Microsoft's FAQ says: \"Microsoft Learn training is free and available to anyone who has an interest to learn about Microsoft products.\" It also says you do not need a profile: \"If you don't have a profile, you can still access and consume all content\" ([Microsoft Learn FAQ](https://learn.microsoft.com/en-us/training/support/faq)). Signing in lets you track progress and earn badges. This was checked on 2026-12-16.\n\n## Channels, chats and calls\n\nThe module \"Collaborate in teams and channels with Microsoft Teams\" lists these learning objectives ([Microsoft Learn](https://learn.microsoft.com/en-us/training/modules/collaborate-teams-channels-microsoft-teams/)):\n\n- \"Post and interact with conversations in channels\"\n- \"Share between Outlook and Teams\"\n- \"Start chats and calls\"\n- \"Share and work on files with teammates\"\n- \"Organize your teams list, channels, and chats\"\n- \"Manage notifications\"\n\nA simple way to think about it:\n\n- A **channel** is a space inside a team for one topic, such as \"Outpatient bookings\". Team members post there so the whole team can follow it.\n- A **chat** is a private conversation with one person or a small group.\n\n**Privacy still applies.** Teams is not a place to be casual with patient data. Follow your local policy on what can be shared in chats and channels. Share only what the other person needs to know. Check you have picked the right person or channel before you post.\n\n## Meetings\n\nThe module \"Facilitate meetings and events with Microsoft Teams\" covers how to ([Microsoft Learn](https://learn.microsoft.com/en-us/training/modules/facilitate-meetings-events-microsoft-teams/)):\n\n- \"Create and join meetings\"\n- \"Share content during meetings\"\n- \"Participate in meetings\"\n- \"Manage breakout rooms for your meeting\"\n\nAs an admin, you may book meetings, send invites, share an agenda on screen or take minutes. Module 6 covered minutes.\n\nBefore you share your screen, close anything with patient data that the meeting does not need to see. That includes email previews and open records.\n\n## Your status\n\nYour status tells colleagues whether you can talk. Microsoft lists these statuses ([Microsoft Support: Change your status in Microsoft Teams](https://support.microsoft.com/en-us/teams/notifications-settings/change-your-status-in-microsoft-teams)):\n\n- **Available:** you are active in Teams with nothing on your calendar.\n- **Busy:** you want to focus but still want notifications.\n- **Do not disturb:** you want to focus or present, and do not want notifications.\n- **Be right back:** you are away for a short time. Microsoft says it is never set automatically.\n- **Appear away:** you are working but cannot reply straight away.\n- **Appear offline:** you want to show you are not signed in.\n\nTeams also changes your status for you. Microsoft says: \"Teams will automatically set your status from Available to Away when you lock your computer.\" When you are in a meeting or call, it shows \"In a meeting\" or \"In a call\", unless you have set Do not disturb ([Microsoft Support](https://support.microsoft.com/en-us/teams/notifications-settings/change-your-status-in-microsoft-teams)).\n\nTo change it on a computer, select your profile picture at the top right of Teams. Then select your current status and choose another ([Microsoft Support](https://support.microsoft.com/en-us/teams/notifications-settings/change-your-status-in-microsoft-teams)).\n\n**Tip:** Do not disturb silences notifications. If you use it, remember to switch it back. Microsoft lets you set a duration so the status resets by itself.\n\n## Out of office in Teams\n\nYou can schedule an out of office status in Teams. Microsoft says: \"Your out of office status will also sync with automatic replies in your Outlook calendar\" ([Microsoft Support: Schedule an out of office status in Microsoft Teams](https://support.microsoft.com/en-us/teams/notifications-settings/schedule-an-out-of-office-status-in-microsoft-teams)).\n\nThe steps from your profile picture are:\n\n1. Select your profile picture and choose to set a status message.\n2. Choose the option to schedule out of office.\n3. Turn on automatic replies and write your message. A message is required.\n4. If you want, set the dates and times.\n5. Save.\n\nSo you do not need to set it up twice. Setting it in one place updates the other.\n\n## Good Teams habits for admin work\n\n- Keep messages short and clear. Put the question first.\n- Use the right channel, so the right people see it.\n- Keep your status up to date, so colleagues know when to call.\n- Turn notifications on for the channels you must watch, such as a bookings channel.\n- Do not use Teams chat for anything your local policy says must go in the patient record.\n\n## Free practice\n\nStart with \"Introduction to collaborating with Microsoft Teams\". It is a beginner module with 6 units ([Microsoft Learn](https://learn.microsoft.com/en-us/training/modules/introduction-to-collaborating-microsoft-teams/)). Then work through the other modules in the path. Each module ends with an assessment. Microsoft says: \"Sign in and answer all questions correctly to earn a pass designation on your profile.\"",
+     "keyTerms": [
+      {
+       "term": "Microsoft Teams",
+       "meaning": "Microsoft's app for chat, calls, meetings and shared files."
+      },
+      {
+       "term": "Channel",
+       "meaning": "A shared space in a team for a topic. Everyone in the team can see it."
+      },
+      {
+       "term": "Chat",
+       "meaning": "A private conversation with one person or a small group."
+      },
+      {
+       "term": "Status",
+       "meaning": "Shows colleagues if you are available, busy, away or offline."
+      },
+      {
+       "term": "Do not disturb",
+       "meaning": "A status that silences notifications so you can focus or present."
+      },
+      {
+       "term": "Microsoft Learn",
+       "meaning": "Microsoft's free training website, with modules and learning paths."
+      },
+      {
+       "term": "Learning path",
+       "meaning": "A set of Microsoft Learn modules on one topic."
+      }
+     ],
+     "example": "**Situation (made up):** Leah is a ward clerk at the fictional Northgate Hospital. She is going on leave for a week. She also needs to share a rota on screen in a team meeting.\n\n**What Leah does, step by step:**\n\n1. **Schedules out of office in Teams** from her profile picture. She writes: \"I'm on leave until Monday 9 March. For urgent ward admin, please contact the ward manager.\"\n2. **Checks Outlook.** Her automatic replies are already on, because the Teams out of office syncs with Outlook.\n3. **Before the meeting,** closes her email and the patient system, so only the rota is on screen.\n4. **Shares her screen** and shows only the rota window.\n5. **After the meeting,** posts the final rota in the ward team channel, as her manager asked, so the team can find it.\n6. **Sets her status to Available** again after presenting.\n\n**Why this is right:** Leah sets her out of office once, protects patient data when sharing her screen, and puts shared information where the team can see it.",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "Collaborating with Microsoft Teams",
+       "url": "https://learn.microsoft.com/en-us/training/paths/teamwork-specialist/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 180
+      },
+      {
+       "type": "article",
+       "title": "Introduction to collaborating with Microsoft Teams",
+       "url": "https://learn.microsoft.com/en-us/training/modules/introduction-to-collaborating-microsoft-teams/",
+       "source": "Microsoft Learn",
+       "section": "Learning objectives",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Change your status in Microsoft Teams",
+       "url": "https://support.microsoft.com/en-us/teams/notifications-settings/change-your-status-in-microsoft-teams",
+       "source": "Microsoft Support",
+       "section": "Change your status",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Schedule an out of office status in Microsoft Teams",
+       "url": "https://support.microsoft.com/en-us/teams/notifications-settings/schedule-an-out-of-office-status-in-microsoft-teams",
+       "source": "Microsoft Support",
+       "section": "Schedule an out of office from your profile picture",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Collaborate in teams and channels with Microsoft Teams",
+       "url": "https://learn.microsoft.com/en-us/training/modules/collaborate-teams-channels-microsoft-teams/",
+       "source": "Microsoft Learn",
+       "section": "Learning objectives",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 30
+      },
+      {
+       "type": "practice task",
+       "title": "Complete a Teams module and plan your status",
+       "instructions": "1. Open \"Introduction to collaborating with Microsoft Teams\" on Microsoft Learn. You do not need to sign in to read it.\n2. Read the units and try the module assessment.\n3. Write down which Teams status you would use for: a) taking calls at the desk, b) typing urgent letters with no interruptions, c) a 10-minute break, d) presenting in a meeting.",
+       "doneWhen": "You have read the module and written a status for each of the four situations, with one reason for each.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does Microsoft's FAQ say Microsoft Learn training costs?",
+       "kind": "choice",
+       "options": [
+        "It is free",
+        "£10 a module",
+        "£100 a year",
+        "It is free only for NHS staff"
+       ],
+       "answer": "It is free",
+       "explain": "Microsoft Learn FAQ: \"Microsoft Learn training is free and available to anyone who has an interest to learn about Microsoft products.\""
+      },
+      {
+       "question": "Which Teams status silences notifications?",
+       "kind": "choice",
+       "options": [
+        "Do not disturb",
+        "Available",
+        "Busy",
+        "Be right back"
+       ],
+       "answer": "Do not disturb",
+       "explain": "Microsoft Support: Do not disturb is for when you do not want notifications. Busy still gives notifications."
+      },
+      {
+       "question": "What does Teams do when you lock your computer?",
+       "kind": "choice",
+       "options": [
+        "Sets your status from Available to Away",
+        "Signs you out of Outlook",
+        "Deletes your chats",
+        "Sets Do not disturb"
+       ],
+       "answer": "Sets your status from Available to Away",
+       "explain": "Microsoft Support: \"Teams will automatically set your status from Available to Away when you lock your computer.\""
+      },
+      {
+       "question": "Which status does Microsoft say is never set automatically?",
+       "kind": "choice",
+       "options": [
+        "Be right back",
+        "Away",
+        "In a meeting",
+        "Available"
+       ],
+       "answer": "Be right back",
+       "explain": "Microsoft Support: Be right back is never set automatically."
+      },
+      {
+       "question": "You schedule out of office in Teams. What happens in Outlook?",
+       "kind": "choice",
+       "options": [
+        "It syncs with your Outlook automatic replies",
+        "Nothing",
+        "Outlook is closed",
+        "Your calendar is deleted"
+       ],
+       "answer": "It syncs with your Outlook automatic replies",
+       "explain": "Microsoft Support: \"Your out of office status will also sync with automatic replies in your Outlook calendar.\""
+      },
+      {
+       "question": "Which is a learning objective of the Microsoft Learn module on meetings?",
+       "kind": "choice",
+       "options": [
+        "Manage breakout rooms for your meeting",
+        "Write a mail merge",
+        "Freeze panes in Excel",
+        "Encrypt NHSmail"
+       ],
+       "answer": "Manage breakout rooms for your meeting",
+       "explain": "Microsoft Learn: Facilitate meetings and events with Microsoft Teams lists \"Manage breakout rooms for your meeting\"."
+      },
+      {
+       "question": "What should you do before sharing your screen in a meeting?",
+       "kind": "choice",
+       "options": [
+        "Close anything with patient data the meeting does not need",
+        "Open every patient record",
+        "Turn on Do not disturb for a week",
+        "Nothing"
+       ],
+       "answer": "Close anything with patient data the meeting does not need",
+       "explain": "The lesson advises closing patient data the meeting does not need to see before sharing your screen."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m7-d2",
+       "question": "How do you use tools like Teams and Outlook to keep colleagues informed while protecting patient information?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m7-l3",
+     "title": "Word: letters, track changes and mail merge",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can create a Word document from a template and format text.",
+      "By the end you can turn on track changes, and accept or reject changes.",
+      "By the end you can run a mail merge for letters and preview the results safely.",
+      "By the end you can run the Accessibility Checker before you share a document.",
+      "By the end you can follow a safe checking routine before a letter goes out."
+     ],
+     "details": "## Word in NHS admin\n\nWord is a common tool for letters, reports and forms. Module 4 noted that medical secretaries type letters and clinical reports. This lesson covers four Word skills that come up often: creating a document, track changes, mail merge and the Accessibility Checker.\n\n## Creating a document\n\nMicrosoft's \"Create a document in Word\" page shows the basics ([Microsoft Support: Create a document in Word](https://support.microsoft.com/en-us/word/training/create-a-document-in-word)):\n\n- To start, go to the **File** tab and select **New**. Then choose **Blank document**, or double-click a template.\n- You can search for a template with \"Search for online templates\".\n- To format text: \"Select text to format and choose font options on the Home tab.\" The Home tab has **Bold**, **Italic**, **Bullets** and **Numbering**.\n- The **Insert** tab adds tables, pictures, shapes and charts.\n\n**Use your organisation's template if it has one.** An approved letter template already has the right logo, address and layout. Module 6 covered NHS identity for letters. Do not make your own letterhead.\n\n## Track changes\n\nWhen a letter or policy goes back and forth for review, track changes shows who changed what. Microsoft says: \"When tracked changes are turned on, Word marks any changes made by any authors of the document\" ([Microsoft Support: Track changes in Word](https://support.microsoft.com/en-us/office/track-changes-in-word-197ba630-0f5f-4a8e-9a77-3712475e806a)).\n\n- Deleted text shows with a line through it. Added text is underlined.\n- You turn it on from the **Review** tab.\n- You can accept or reject each change. When you go through them in order, Word moves to the next change after each one.\n\n**Comments are separate.** Microsoft says: \"Comments are no longer part of the Track Changes function\" ([Microsoft Support](https://support.microsoft.com/en-us/office/track-changes-in-word-197ba630-0f5f-4a8e-9a77-3712475e806a)). So accepting all changes does not delete comments. Check and remove comments yourself before a document goes out.\n\n**Why it matters:** A letter can go out with hidden tracked changes or comments still inside it. Always accept or reject every change, delete comments, and check the final version before you send it outside your team.\n\n## Mail merge\n\nMail merge makes many letters from one template and a list. Microsoft says: \"Mail merge lets you create a batch of personalized letters\" ([Microsoft Support: Use mail merge to personalize letters](https://support.microsoft.com/en-us/word/use-mail-merge-to-personalize-letters)). Each letter has the same text. Only the personal parts change.\n\nThe list is called the data source. Microsoft says: \"Your mailing list is a data source that contains the information that Word uses to customize your letter.\"\n\nThe main steps in Word for Windows are ([Microsoft Support](https://support.microsoft.com/en-us/word/use-mail-merge-to-personalize-letters)):\n\n1. Go to **Mailings** > **Start Mail Merge** > **Letters**. Type the main letter.\n2. Set up or choose your mailing list.\n3. Add the personal parts, such as **Address Block** and **Greeting Line**.\n4. Go to **Mailings** > **Preview Results** to check the letters.\n5. Select **Finish & Merge** > **Print Documents**.\n\n**Preview is a safety step.** A merge error can put one patient's name on another patient's letter. Always preview several letters. Check the first, the last and some in the middle. Check names match addresses.\n\nOnly use a mailing list your organisation has approved for that purpose. Keep it secure. Module 3 covered data protection.\n\n## The Accessibility Checker\n\nModule 6 covered accessible writing. Word can help. Microsoft says you should \"run the Accessibility Checker to make your content easier for people to read and edit\" ([Microsoft Support: Improve accessibility with the Accessibility Checker](https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f)).\n\n- In Word for Windows, select the **Review** tab, then **Check Accessibility**.\n- In Word for Windows, the results show as **Errors** and **Warnings**. The web and Mac versions also show **Tips**.\n- It works in Word, Excel, PowerPoint, Outlook and OneNote.\n\nMicrosoft recommends running it before you send an Outlook email or share a Word, Excel, PowerPoint or OneNote file.\n\nThe checker helps with how a file is built. It cannot tell you if your words are plain and clear. You still need the plain English skills from module 6.\n\n## A safe routine for any letter\n\n1. Start from the approved template.\n2. Type or merge the content.\n3. Check names, dates, NHS numbers and addresses against the source.\n4. Run the spelling check and the Accessibility Checker.\n5. Accept or reject all tracked changes and delete comments.\n6. Save in the right place, with a clear file name, as your local policy says.\n\n## Free practice\n\nMicrosoft's Word help pages are free to read. As of 2026-12-16, the \"Create a document in Word\" page had no sign-in. Try each step on a practice document with made-up names only.",
+     "keyTerms": [
+      {
+       "term": "Template",
+       "meaning": "A ready-made document layout. NHS organisations usually have approved letter templates."
+      },
+      {
+       "term": "Track changes",
+       "meaning": "A Word feature that marks every change made by any author, so others can accept or reject it."
+      },
+      {
+       "term": "Comment",
+       "meaning": "A note added to a document. Microsoft says comments are no longer part of track changes."
+      },
+      {
+       "term": "Mail merge",
+       "meaning": "A Word feature that makes a batch of personalised letters from one template and a list."
+      },
+      {
+       "term": "Data source",
+       "meaning": "The mailing list Word uses to fill in each letter in a mail merge."
+      },
+      {
+       "term": "Merge field",
+       "meaning": "A placeholder, such as Address Block or Greeting Line, that Word fills from the data source."
+      },
+      {
+       "term": "Accessibility Checker",
+       "meaning": "A tool on the Review tab that finds things that make a document hard to read or use."
+      }
+     ],
+     "example": "**Situation (made up):** Omar is a medical secretary at the fictional Hillside Hospital. He must send 40 letters inviting patients to a new group session. The service lead has edited his draft with track changes.\n\n**What Omar does, step by step:**\n\n1. **Opens the approved letter template** from the shared drive.\n2. **Goes through the tracked changes** one by one on the Review tab, and accepts the lead's edits.\n3. **Deletes the comments,** because accepting changes does not remove them.\n4. **Starts a mail merge:** Mailings > Start Mail Merge > Letters. He uses the approved invite list as the data source.\n5. **Adds Address Block and Greeting Line.**\n6. **Uses Preview Results.** He checks the first, last and three middle letters. He spots a blank address on one and fixes the list.\n7. **Runs Check Accessibility** on the Review tab and fixes the one issue it lists.\n8. **Selects Finish & Merge > Print Documents.**\n\n**Why this is right:** Omar uses the approved template, cleans out changes and comments, previews the merge to catch errors, and checks accessibility before letters go out.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Create a document in Word",
+       "url": "https://support.microsoft.com/en-us/word/training/create-a-document-in-word",
+       "source": "Microsoft Support",
+       "section": "Create a new document; Add and format text",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Track changes in Word",
+       "url": "https://support.microsoft.com/en-us/office/track-changes-in-word-197ba630-0f5f-4a8e-9a77-3712475e806a",
+       "source": "Microsoft Support",
+       "section": "Turn Track Changes on and off; Accept or Reject tracked changes",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Use mail merge to personalize letters",
+       "url": "https://support.microsoft.com/en-us/word/use-mail-merge-to-personalize-letters",
+       "source": "Microsoft Support",
+       "section": "Prepare your letter; Add personalized content to your letter; Preview and print the letters",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Improve accessibility with the Accessibility Checker",
+       "url": "https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f",
+       "source": "Microsoft Support",
+       "section": "Use the Accessibility Checker",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Practise a mail merge with made-up data",
+       "instructions": "1. In Excel or Word, make a list of 5 made-up people with columns: First name, Last name, Address line 1, Town, Postcode. Invent every detail.\n2. In Word, start a mail merge for Letters and write a short invite letter.\n3. Add Address Block and Greeting Line.\n4. Preview all 5 letters. Then finish the merge to a new document (not the printer).\n5. Turn on track changes, make two edits, then accept one and reject one.\n6. Run the Accessibility Checker and fix anything it finds.",
+       "doneWhen": "You have 5 merged letters with correct names and addresses, a document where you have accepted and rejected a tracked change, and an Accessibility Checker with no errors.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does Microsoft say happens when track changes is on?",
+       "kind": "choice",
+       "options": [
+        "Word marks any changes made by any authors of the document",
+        "Word blocks all changes",
+        "Word deletes comments",
+        "Word emails the author"
+       ],
+       "answer": "Word marks any changes made by any authors of the document",
+       "explain": "Microsoft Support: \"When tracked changes are turned on, Word marks any changes made by any authors of the document.\""
+      },
+      {
+       "question": "Does accepting all tracked changes remove comments?",
+       "kind": "choice",
+       "options": [
+        "No, comments are no longer part of track changes",
+        "Yes, always",
+        "Only in Excel",
+        "Only if you print"
+       ],
+       "answer": "No, comments are no longer part of track changes",
+       "explain": "Microsoft Support: \"Comments are no longer part of the Track Changes function.\""
+      },
+      {
+       "question": "What is the first step to start a mail merge for letters?",
+       "kind": "choice",
+       "options": [
+        "Mailings > Start Mail Merge > Letters",
+        "File > Print",
+        "Review > Check Accessibility",
+        "Insert > Picture"
+       ],
+       "answer": "Mailings > Start Mail Merge > Letters",
+       "explain": "Microsoft Support: \"Go to Mailings > Start Mail Merge > Letters.\""
+      },
+      {
+       "question": "What does Microsoft call the mailing list in a mail merge?",
+       "kind": "choice",
+       "options": [
+        "A data source",
+        "A template",
+        "A comment",
+        "A macro"
+       ],
+       "answer": "A data source",
+       "explain": "Microsoft Support: \"Your mailing list is a data source...\""
+      },
+      {
+       "question": "Why should you preview a mail merge before printing?",
+       "kind": "choice",
+       "options": [
+        "To catch errors such as a name on the wrong letter",
+        "Because printing is not allowed",
+        "To delete the list",
+        "To add tracked changes"
+       ],
+       "answer": "To catch errors such as a name on the wrong letter",
+       "explain": "Preview Results lets you check the letters. The lesson advises checking several before you finish."
+      },
+      {
+       "question": "Where is Check Accessibility in Word for Windows?",
+       "kind": "choice",
+       "options": [
+        "On the Review tab",
+        "On the Mailings tab",
+        "On the File tab only",
+        "In Teams"
+       ],
+       "answer": "On the Review tab",
+       "explain": "Microsoft Support: select the Review tab, then Check Accessibility."
+      },
+      {
+       "question": "Which letter layout should you use in an NHS job?",
+       "kind": "choice",
+       "options": [
+        "Your organisation's approved template",
+        "A layout you design yourself",
+        "Any colourful template from the internet",
+        "A handwritten note"
+       ],
+       "answer": "Your organisation's approved template",
+       "explain": "The lesson advises using your organisation's approved template, which has the right logo and layout."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m7-d3",
+       "question": "Describe how you check a batch of letters for accuracy before they go out to patients.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m7-l4",
+     "title": "Excel: lists, formulas, sorting and filtering",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can explain cells, rows, columns and cell references.",
+      "By the end you can write a simple formula and use the SUM function.",
+      "By the end you can sort a list safely so whole rows move together.",
+      "By the end you can filter a list and freeze the heading row.",
+      "By the end you can follow basic rules to keep spreadsheets safe."
+     ],
+     "details": "## Excel in NHS admin\n\nAdmin teams often keep lists in Excel. Examples are a staff rota, a stock list, a training tracker or a list of meeting actions. Your patient administration system (module 5) holds the official patient record. Excel is not a replacement for it. Use spreadsheets only as your local policy allows, especially for anything with patient details.\n\nMicrosoft's \"Excel help & learning\" page is a free hub. Its quick links include \"Get started\", \"Formulas & functions\" and \"Format data\" ([Microsoft Support: Excel help & learning](https://support.microsoft.com/en-gb/office/excel-video-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb)).\n\n## Cells, rows and columns\n\nA worksheet is a grid. Columns have letters. Rows have numbers. Each box is a cell.\n\nA cell reference names a cell. Microsoft says: \"A reference identifies a cell or a range of cells on a worksheet.\" For example, B2 \"refers to the cell at the intersection of column B and row 2\" ([Microsoft Support: Overview of formulas in Excel for the web](https://support.microsoft.com/en-us/office/overview-of-formulas-34519a4e-1e8d-4f4b-84d4-d642c4f63263)).\n\nA range is a block of cells. A2:A10 means cells A2 to A10.\n\n**Good list habits:**\n\n- Put one heading in each column of the first row, such as Date, Name, Item, Status.\n- Put one record in each row.\n- Do not leave blank rows in the middle of a list.\n- Use the same date format all the way down.\n\n## Formulas start with =\n\nMicrosoft says: \"A formula always starts with an equal sign (=)\" ([Microsoft Support: Overview of formulas](https://support.microsoft.com/en-us/office/overview-of-formulas-34519a4e-1e8d-4f4b-84d4-d642c4f63263)). After the equal sign come numbers, operators such as + and -, cell references and functions.\n\nExamples:\n\n- =B2+C2 adds two cells.\n- =B2-C2 subtracts C2 from B2.\n\nWithout the =, what you type is not a formula.\n\n## The SUM function\n\nA function is a ready-made formula. Microsoft says: \"The SUM function adds values\" ([Microsoft Support: SUM function](https://support.microsoft.com/en-us/office/sum-function-043e1c7d-7726-4e80-8f32-07b23e057f89)). Its example is =SUM(A2:A10), which adds the values in cells A2 to A10.\n\nUse SUM for totals, such as the number of hours on a rota or items ordered.\n\nWhen you use cell references, the formula uses whatever is in those cells. So if you change a number in the list, check the total again.\n\n## Sorting\n\nSorting puts rows in order. Microsoft says: \"Sorting data helps you quickly visualize and understand your data better\" ([Microsoft Support: Sort data in a range or table in Excel](https://support.microsoft.com/en-us/office/sort-data-in-a-range-or-table-in-excel-62d0b95d-2a90-4610-a6ae-2e545c4a4654)).\n\n- To sort one column, go to the **Data** tab and choose **Sort A to Z** or **Sort Z to A**.\n- To sort by more than one column, select **Sort** on the Data tab and add levels.\n- Microsoft says: \"For best results, the range of cells that you sort should have column headings.\"\n\n**The big risk.** If you sort only part of a list, the rows can split up. Microsoft warns that sorting a range within a larger range \"disassociates the sorted range from its original data\". Excel shows a warning. Choose **Expand the selection** so whole rows move together ([Microsoft Support](https://support.microsoft.com/en-us/office/sort-data-in-a-range-or-table-in-excel-62d0b95d-2a90-4610-a6ae-2e545c4a4654)).\n\nThink what that means in a real list. Names could end up next to the wrong dates. Always check a few rows after sorting.\n\n## Filtering\n\nFiltering shows only the rows you want. Microsoft says: \"Filtered data displays only the rows that meet criteria that you specify and hides rows that you do not want displayed\" ([Microsoft Support: Filter data in a range or table in Excel](https://support.microsoft.com/en-us/office/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e)).\n\n- Select **Data** > **Filter**. Small arrows appear in the heading row.\n- Use an arrow to pick what to show, such as Status = \"Open\".\n- Clearing the filter shows all your data again.\n\nFiltered rows are hidden, not deleted. But be careful when you copy or total a filtered list. Check what you are copying.\n\n## Freeze panes\n\nIn a long list, the heading row scrolls out of sight. Freeze panes keeps it on screen. Microsoft says: \"Freeze Panes freezes the rows above and the columns left of the selected cell\" ([Microsoft Support: Freeze panes to lock rows and columns](https://support.microsoft.com/en-us/office/freeze-panes-to-lock-rows-and-columns-dab2ffc9-020d-4026-8121-67dd25f2508f)).\n\n- Select the cell below the rows and to the right of the columns you want to keep.\n- Select **View** > **Freeze Panes** > **Freeze Panes**.\n- To undo it, select **View** > **Freeze Panes** > **Unfreeze Panes**.\n\n## Keeping spreadsheets safe\n\n- Save spreadsheets in the place your organisation says, not on your desktop or a memory stick.\n- Do not email a spreadsheet with patient details to a non-secure address. Lesson 1 covered encryption.\n- Use the Accessibility Checker (lesson 3) before you share a spreadsheet.\n\n## Free practice\n\nThe Microsoft Support pages above are free to read. As of 2026-12-16, they did not need a sign-in. Practise with made-up data only.",
+     "keyTerms": [
+      {
+       "term": "Cell",
+       "meaning": "One box in a worksheet, named by its column letter and row number, such as B2."
+      },
+      {
+       "term": "Cell reference",
+       "meaning": "Identifies a cell or range of cells on a worksheet."
+      },
+      {
+       "term": "Range",
+       "meaning": "A block of cells, such as A2:A10."
+      },
+      {
+       "term": "Formula",
+       "meaning": "A calculation in a cell. It always starts with an equal sign (=)."
+      },
+      {
+       "term": "SUM",
+       "meaning": "An Excel function that adds values, such as =SUM(A2:A10)."
+      },
+      {
+       "term": "Sort",
+       "meaning": "Putting rows in order, for example A to Z or newest to oldest."
+      },
+      {
+       "term": "Filter",
+       "meaning": "Showing only rows that meet criteria and hiding the rest."
+      },
+      {
+       "term": "Freeze panes",
+       "meaning": "Keeps rows above and columns to the left of the selected cell on screen as you scroll."
+      }
+     ],
+     "example": "**Situation (made up):** Ruth is an admin assistant at the fictional Brookfield Health Centre. She keeps a training tracker for 30 staff. Columns are Name, Role, Course, Due date, Status. She must find who is overdue and count total course hours.\n\n**What Ruth does, step by step:**\n\n1. **Checks the list** has one heading row and no blank rows.\n2. **Freezes the heading row:** selects cell A2, then View > Freeze Panes > Freeze Panes.\n3. **Sorts by Due date:** clicks one cell in the list, then Data > Sort. When Excel warns about the selection, she chooses Expand the selection.\n4. **Checks three rows** to make sure names still match their courses.\n5. **Filters Status** to show only \"Not done\". She now sees the overdue staff.\n6. **Adds a total** of hours with =SUM(F2:F31).\n7. **Clears the filter** so the full list shows again, and saves it in the team's shared folder.\n\n**Why this is right:** Ruth keeps whole rows together when sorting, uses a filter rather than deleting rows, and saves the file where it should be.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Excel help & learning",
+       "url": "https://support.microsoft.com/en-gb/office/excel-video-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb",
+       "source": "Microsoft Support",
+       "section": "Quick access: Get started; Formulas & functions",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "article",
+       "title": "Overview of formulas in Excel for the web",
+       "url": "https://support.microsoft.com/en-us/office/overview-of-formulas-34519a4e-1e8d-4f4b-84d4-d642c4f63263",
+       "source": "Microsoft Support",
+       "section": "The parts of a formula; Using references in formulas",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "SUM function",
+       "url": "https://support.microsoft.com/en-us/office/sum-function-043e1c7d-7726-4e80-8f32-07b23e057f89",
+       "source": "Microsoft Support",
+       "section": "Syntax",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Sort data in a range or table in Excel",
+       "url": "https://support.microsoft.com/en-us/office/sort-data-in-a-range-or-table-in-excel-62d0b95d-2a90-4610-a6ae-2e545c4a4654",
+       "source": "Microsoft Support",
+       "section": "Sort text; Sort a range within a larger range",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Filter data in a range or table in Excel",
+       "url": "https://support.microsoft.com/en-us/office/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e",
+       "source": "Microsoft Support",
+       "section": "Filter a range of data",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Freeze panes to lock rows and columns",
+       "url": "https://support.microsoft.com/en-us/office/freeze-panes-to-lock-rows-and-columns-dab2ffc9-020d-4026-8121-67dd25f2508f",
+       "source": "Microsoft Support",
+       "section": "Freeze rows or columns",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Build a made-up tracker",
+       "instructions": "1. Make a list of 15 made-up items with columns: Item, Team, Date ordered, Quantity, Status (Ordered or Received). Invent all data.\n2. Freeze the heading row.\n3. Sort by Date ordered, choosing Expand the selection if asked. Check three rows.\n4. Filter to show only Status = Ordered.\n5. Clear the filter. Add a total of Quantity with SUM.\n6. Write one sentence on what could go wrong if you sorted only one column.",
+       "doneWhen": "Your tracker has a frozen heading row, is sorted by date with rows intact, shows a working SUM total, and you have written one sentence on the sorting risk.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does every Excel formula start with?",
+       "kind": "choice",
+       "options": [
+        "An equal sign (=)",
+        "A full stop",
+        "The word SUM",
+        "A capital letter"
+       ],
+       "answer": "An equal sign (=)",
+       "explain": "Microsoft Support: \"A formula always starts with an equal sign (=).\""
+      },
+      {
+       "question": "What does the cell reference B2 mean?",
+       "kind": "choice",
+       "options": [
+        "The cell where column B and row 2 meet",
+        "Row B, column 2",
+        "Two cells in column B",
+        "The second sheet"
+       ],
+       "answer": "The cell where column B and row 2 meet",
+       "explain": "Microsoft Support: B2 refers to the cell at the intersection of column B and row 2."
+      },
+      {
+       "question": "What does =SUM(A2:A10) do?",
+       "kind": "choice",
+       "options": [
+        "Adds the values in cells A2 to A10",
+        "Counts the words in A2",
+        "Deletes A2 to A10",
+        "Sorts A2 to A10"
+       ],
+       "answer": "Adds the values in cells A2 to A10",
+       "explain": "Microsoft Support: \"The SUM function adds values.\""
+      },
+      {
+       "question": "Excel warns you when sorting part of a list. What should you usually choose?",
+       "kind": "choice",
+       "options": [
+        "Expand the selection",
+        "Continue with the current selection",
+        "Delete the list",
+        "Close Excel"
+       ],
+       "answer": "Expand the selection",
+       "explain": "Microsoft Support: choose Expand the selection so the rows stay with their data."
+      },
+      {
+       "question": "What does a filter do to rows that do not match?",
+       "kind": "choice",
+       "options": [
+        "Hides them",
+        "Deletes them for ever",
+        "Moves them to another file",
+        "Changes their data"
+       ],
+       "answer": "Hides them",
+       "explain": "Microsoft Support: filtered data shows only matching rows and hides the others."
+      },
+      {
+       "question": "What does Freeze Panes do?",
+       "kind": "choice",
+       "options": [
+        "Freezes the rows above and the columns left of the selected cell",
+        "Locks the file with a password",
+        "Stops formulas working",
+        "Prints the sheet"
+       ],
+       "answer": "Freezes the rows above and the columns left of the selected cell",
+       "explain": "Microsoft Support: \"Freeze Panes freezes the rows above and the columns left of the selected cell.\""
+      },
+      {
+       "question": "Microsoft says a range you sort should have what, for best results?",
+       "kind": "choice",
+       "options": [
+        "Column headings",
+        "Blank rows",
+        "Pictures",
+        "Comments"
+       ],
+       "answer": "Column headings",
+       "explain": "Microsoft Support: \"For best results, the range of cells that you sort should have column headings.\""
+      }
+     ],
+     "drills": [
+      {
+       "id": "m7-d4",
+       "question": "Tell me about a time you used a spreadsheet to organise information. How did you make sure it was accurate?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m7-test",
+     "title": "Module 7 test",
+     "minutes": 25,
+     "details": "This test covers Outlook and NHSmail safe email, Microsoft Teams chats, meetings and status, Word letters, track changes and mail merge, and Excel lists, formulas, sorting and filtering. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: an office skills pack",
+       "instructions": "Use made-up data only. Invent every name and detail.\n\n1. **Email:** write a made-up email to 6 patients about a moved clinic. Show which field holds the addresses (Bcc) and write the subject line you would use if it went to a non-secure address with personal data.\n2. **Teams:** write the out of office message you would schedule for a week of leave, and list the status you would use for three tasks.\n3. **Word:** produce 5 mail-merged letters from a made-up list, with track changes accepted and comments removed. Run the Accessibility Checker.\n4. **Excel:** build a 15-row tracker, sort it safely, filter it, freeze the heading row and add a SUM total.\n5. Write a short note saying which official guidance each step follows, with links.",
+       "doneWhen": "You have the email, the Teams message and statuses, 5 checked letters, a working tracker, and a note linking each part to its source.",
+       "minutes": 120,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does NHS England describe NHSmail?",
+       "kind": "choice",
+       "options": [
+        "A secure encrypted email and collaboration service approved and owned by NHS England",
+        "A free personal email service",
+        "A social media site",
+        "A patient record system"
+       ],
+       "answer": "A secure encrypted email and collaboration service approved and owned by NHS England",
+       "explain": "NHS England: NHSmail.",
+       "topic": "Outlook and NHSmail: safe email"
+      },
+      {
+       "question": "What should you type in the subject line to encrypt an NHSmail message to a non-secure address?",
+       "kind": "choice",
+       "options": [
+        "[secure]",
+        "URGENT",
+        "PRIVATE",
+        "encrypt"
+       ],
+       "answer": "[secure]",
+       "explain": "NHS England Digital: add [secure] with the square brackets.",
+       "topic": "Outlook and NHSmail: safe email"
+      },
+      {
+       "question": "Sending from NHSmail to another secure service: what must you do to encrypt it?",
+       "kind": "choice",
+       "options": [
+        "Nothing, no action is needed",
+        "Add [secure] twice",
+        "Phone the recipient first",
+        "Print it instead"
+       ],
+       "answer": "Nothing, no action is needed",
+       "explain": "NHS England Digital.",
+       "topic": "Outlook and NHSmail: safe email"
+      },
+      {
+       "question": "What happens when a patient receives an encrypted email for the first time?",
+       "kind": "choice",
+       "options": [
+        "They need to register for the service",
+        "They cannot open it at all",
+        "It is deleted",
+        "It goes to their GP"
+       ],
+       "answer": "They need to register for the service",
+       "explain": "NHS England Digital.",
+       "topic": "Outlook and NHSmail: safe email"
+      },
+      {
+       "question": "Which takes precedence over the NHS England Digital secure email guidance?",
+       "kind": "choice",
+       "options": [
+        "Local organisation policies on sharing personal confidential data",
+        "Your own preferences",
+        "The patient's email provider",
+        "Nothing"
+       ],
+       "answer": "Local organisation policies on sharing personal confidential data",
+       "explain": "NHS England Digital.",
+       "topic": "Outlook and NHSmail: safe email"
+      },
+      {
+       "question": "Can you log in to a colleague's NHSmail account to check their inbox?",
+       "kind": "choice",
+       "options": [
+        "No, never use another person's account",
+        "Yes, if they are on leave",
+        "Yes, if you know the password",
+        "Only on Fridays"
+       ],
+       "answer": "No, never use another person's account",
+       "explain": "NHS England: NHSmail.",
+       "topic": "Outlook and NHSmail: safe email"
+      },
+      {
+       "question": "Which addresses does NHS England say can receive information from NHSmail without encryption, apart from @nhs.net?",
+       "kind": "choice",
+       "options": [
+        "Addresses listed on the DCB1596 secure email standard",
+        "Any Gmail address",
+        "Any address the patient gives",
+        "None at all"
+       ],
+       "answer": "Addresses listed on the DCB1596 secure email standard",
+       "explain": "NHS England: NHSmail.",
+       "topic": "Outlook and NHSmail: safe email"
+      },
+      {
+       "question": "What do Outlook automatic replies do?",
+       "kind": "choice",
+       "options": [
+        "Notify senders that you are unavailable and will not respond immediately",
+        "Delete incoming email",
+        "Forward all email to IT",
+        "Encrypt every email"
+       ],
+       "answer": "Notify senders that you are unavailable and will not respond immediately",
+       "explain": "Microsoft Support.",
+       "topic": "Outlook and NHSmail: safe email"
+      },
+      {
+       "question": "Which Teams status still gives you notifications?",
+       "kind": "choice",
+       "options": [
+        "Busy",
+        "Do not disturb",
+        "Appear offline",
+        "None of them"
+       ],
+       "answer": "Busy",
+       "explain": "Microsoft Support: Change your status in Microsoft Teams.",
+       "topic": "Microsoft Teams: chats, meetings and your status"
+      },
+      {
+       "question": "Teams shows you are in a call. What status does it set, unless you chose Do not disturb?",
+       "kind": "choice",
+       "options": [
+        "In a call",
+        "Appear offline",
+        "Be right back",
+        "Available"
+       ],
+       "answer": "In a call",
+       "explain": "Microsoft Support.",
+       "topic": "Microsoft Teams: chats, meetings and your status"
+      },
+      {
+       "question": "How do you change your status in Teams on a computer?",
+       "kind": "choice",
+       "options": [
+        "Select your profile picture, then your current status",
+        "Restart the computer",
+        "Email IT",
+        "Open Excel"
+       ],
+       "answer": "Select your profile picture, then your current status",
+       "explain": "Microsoft Support.",
+       "topic": "Microsoft Teams: chats, meetings and your status"
+      },
+      {
+       "question": "Do you need a Microsoft Learn profile to read the training?",
+       "kind": "choice",
+       "options": [
+        "No, you can access all content without one",
+        "Yes, and it costs money",
+        "Only NHS staff can read it",
+        "Only with a work email"
+       ],
+       "answer": "No, you can access all content without one",
+       "explain": "Microsoft Learn FAQ.",
+       "topic": "Microsoft Teams: chats, meetings and your status"
+      },
+      {
+       "question": "How many modules are in the Microsoft Learn path Collaborating with Microsoft Teams?",
+       "kind": "choice",
+       "options": [
+        "4",
+        "1",
+        "12",
+        "30"
+       ],
+       "answer": "4",
+       "explain": "Microsoft Learn.",
+       "topic": "Microsoft Teams: chats, meetings and your status"
+      },
+      {
+       "question": "What is required when you schedule out of office in Teams?",
+       "kind": "choice",
+       "options": [
+        "An out of office message",
+        "A doctor's note",
+        "A manager's password",
+        "A new status colour"
+       ],
+       "answer": "An out of office message",
+       "explain": "Microsoft Support: Schedule an out of office status.",
+       "topic": "Microsoft Teams: chats, meetings and your status"
+      },
+      {
+       "question": "Which is a learning objective of Collaborate in teams and channels with Microsoft Teams?",
+       "kind": "choice",
+       "options": [
+        "Start chats and calls",
+        "Run a mail merge",
+        "Sort data in Excel",
+        "Book a hospital bed"
+       ],
+       "answer": "Start chats and calls",
+       "explain": "Microsoft Learn.",
+       "topic": "Microsoft Teams: chats, meetings and your status"
+      },
+      {
+       "question": "In Word, how does deleted text show when track changes is on?",
+       "kind": "choice",
+       "options": [
+        "With a line through it",
+        "In bold",
+        "It disappears with no mark",
+        "In a comment"
+       ],
+       "answer": "With a line through it",
+       "explain": "Microsoft Support: Track changes in Word.",
+       "topic": "Word: letters, track changes and mail merge"
+      },
+      {
+       "question": "Which tab do you use to turn on track changes?",
+       "kind": "choice",
+       "options": [
+        "Review",
+        "Mailings",
+        "Insert",
+        "View"
+       ],
+       "answer": "Review",
+       "explain": "Microsoft Support.",
+       "topic": "Word: letters, track changes and mail merge"
+      },
+      {
+       "question": "What does Microsoft say mail merge lets you do?",
+       "kind": "choice",
+       "options": [
+        "Create a batch of personalized letters",
+        "Delete old letters",
+        "Translate letters",
+        "Encrypt letters"
+       ],
+       "answer": "Create a batch of personalized letters",
+       "explain": "Microsoft Support: Use mail merge to personalize letters.",
+       "topic": "Word: letters, track changes and mail merge"
+      },
+      {
+       "question": "Which mail merge fields add a name and address and a greeting?",
+       "kind": "choice",
+       "options": [
+        "Address Block and Greeting Line",
+        "Header and Footer",
+        "Bold and Italic",
+        "Sort and Filter"
+       ],
+       "answer": "Address Block and Greeting Line",
+       "explain": "Microsoft Support.",
+       "topic": "Word: letters, track changes and mail merge"
+      },
+      {
+       "question": "How do you finish a mail merge to print letters?",
+       "kind": "choice",
+       "options": [
+        "Finish & Merge > Print Documents",
+        "File > Close",
+        "Review > Accept All",
+        "View > Freeze Panes"
+       ],
+       "answer": "Finish & Merge > Print Documents",
+       "explain": "Microsoft Support.",
+       "topic": "Word: letters, track changes and mail merge"
+      },
+      {
+       "question": "How does the Accessibility Checker group its findings?",
+       "kind": "choice",
+       "options": [
+        "Errors and Warnings, plus Tips in the web and Mac versions",
+        "Red, amber and green only",
+        "Pass or fail only",
+        "By page number"
+       ],
+       "answer": "Errors and Warnings, plus Tips in the web and Mac versions",
+       "explain": "Microsoft Support: the Windows steps list Errors and Warnings; the web and Mac steps also list Tips.",
+       "topic": "Word: letters, track changes and mail merge"
+      },
+      {
+       "question": "Which apps on Windows have the Accessibility Checker?",
+       "kind": "choice",
+       "options": [
+        "Word, Excel, PowerPoint, Outlook and OneNote",
+        "Only Word",
+        "Only Teams",
+        "None"
+       ],
+       "answer": "Word, Excel, PowerPoint, Outlook and OneNote",
+       "explain": "Microsoft Support.",
+       "topic": "Word: letters, track changes and mail merge"
+      },
+      {
+       "question": "You type B2+C2 without an equal sign. What happens?",
+       "kind": "choice",
+       "options": [
+        "Excel does not treat it as a formula",
+        "Excel adds the cells",
+        "Excel deletes the cells",
+        "Excel sorts the column"
+       ],
+       "answer": "Excel does not treat it as a formula",
+       "explain": "Microsoft Support: a formula always starts with =.",
+       "topic": "Excel: lists, formulas, sorting and filtering"
+      },
+      {
+       "question": "Which tab has the Sort and Filter commands?",
+       "kind": "choice",
+       "options": [
+        "Data",
+        "Home only",
+        "Mailings",
+        "Review"
+       ],
+       "answer": "Data",
+       "explain": "Microsoft Support.",
+       "topic": "Excel: lists, formulas, sorting and filtering"
+      },
+      {
+       "question": "What does A2:A10 mean?",
+       "kind": "choice",
+       "options": [
+        "Cells A2 to A10",
+        "Cell A2 divided by A10",
+        "Ten copies of A2",
+        "Sheet A2"
+       ],
+       "answer": "Cells A2 to A10",
+       "explain": "Lesson: a range is a block of cells.",
+       "topic": "Excel: lists, formulas, sorting and filtering"
+      },
+      {
+       "question": "How do you undo frozen panes?",
+       "kind": "choice",
+       "options": [
+        "View > Freeze Panes > Unfreeze Panes",
+        "Data > Filter",
+        "File > New",
+        "Review > Accept"
+       ],
+       "answer": "View > Freeze Panes > Unfreeze Panes",
+       "explain": "Microsoft Support: Freeze panes.",
+       "topic": "Excel: lists, formulas, sorting and filtering"
+      },
+      {
+       "question": "You clear a filter. What happens?",
+       "kind": "choice",
+       "options": [
+        "All your data shows again",
+        "Hidden rows are deleted",
+        "The file closes",
+        "Formulas stop working"
+       ],
+       "answer": "All your data shows again",
+       "explain": "Microsoft Support: clearing filters shows all your data.",
+       "topic": "Excel: lists, formulas, sorting and filtering"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
