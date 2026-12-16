@@ -1,0 +1,1107 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS administrator (Band 2 to 4)",
+  "goal": "Be ready to apply for, and start, an admin job in the NHS in England: receptionist, ward clerk, booking clerk or medical secretary.",
+  "overview": {
+   "job": "NHS administrator, Agenda for Change Band 2 to 4",
+   "personSpec": [
+    "Knows how the NHS in England is organised and who does what",
+    "Understands the NHS Constitution and shows the NHS values at work",
+    "Handles personal information safely and keeps it confidential",
+    "Knows what to do about a data breach or a suspicious request",
+    "Understands common medical terms and abbreviations on letters and clinic lists",
+    "Books appointments and keeps waiting lists accurate under the 18-week referral-to-treatment rules",
+    "Writes clear letters and minutes, and types accurately"
+   ],
+   "entryLevel": "No NHS experience needed. Plain English throughout.",
+   "hours": 37,
+   "schedule": "At 8 to 10 hours a week, about four weeks:\n\n- **Week 1:** Module 1, How the NHS is organised (6 hours), and start Module 2, NHS values (5 hours).\n- **Week 2:** finish Module 2, then Module 3, Information governance (7 hours).\n- **Week 3:** Module 4, Medical terminology (6 hours), and start Module 5, Appointments and RTT (7 hours).\n- **Week 4:** finish Module 5, then Module 6, Typing, minutes and correspondence (6 hours).\n- Take each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Every NHS employer runs its own induction and mandatory training in your first weeks, including data security. Ask your line manager which courses you must finish and by when.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "5. Patient administration systems, appointments and RTT waiting times",
+   "kind": "course",
+   "hours": 7,
+   "summary": "This module covers **patient administration systems, appointments and referral to treatment (RTT) waiting times**.\n\nYou will learn:\n\n- what a **patient administration system (PAS)** is, how it links to national systems such as the **PDS**, and how to keep records accurate;\n- how the **NHS e-Referral Service (e-RS)** works, including UBRNs, worklists, appointment slot issues and Advice and Guidance;\n- the **18-week RTT standard**: when the clock starts, how it stops, and why it cannot be paused;\n- how to record **DNAs and cancellations** correctly and help keep **waiting lists accurate**.\n\n**Why it matters for the job:** booking and clinic staff record the outcomes that decide whether a patient's clock is running. Getting them right keeps patients on the right list, at the right time.",
+   "topics": [
+    {
+     "id": "m5-l1",
+     "title": "Patient administration systems and accurate records",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain what a patient administration system (PAS) is used for.",
+      "By the end you can describe the Personal Demographics Service and the Spine in plain words.",
+      "By the end you can write an NHS number in the correct 3 3 4 format.",
+      "By the end you can list good habits that keep patient records accurate."
+     ],
+     "details": "## What is a PAS?\n\nA **patient administration system (PAS)** is a key admin computer system in hospitals. NHS England Digital's glossary says: \"The Patient Administration System is a core component of a hospital computer system\". It records the patient's name, home address, date of birth and each contact with the outpatient department, or admission and discharge. The glossary adds that the patient's record and appointment tracking system \"is often called PAS, depending on the NHS Hospital Trust\" ([NHS England Digital: Glossary of developer terms](https://digital.nhs.uk/developer/guides-and-documentation/glossary-of-developer-terms)). The e-Referral Service glossary describes a PAS as \"A third-party system that referrers and providers use to manage their patients\" ([NHS England Digital: e-RS glossary](https://digital.nhs.uk/services/e-referral-service/document-library/acronym-and-terms-glossary)).\n\nSo in a hospital, the PAS helps staff plan, track and record each patient's contacts: outpatient appointments, admissions and discharges. Screens and names differ between trusts. Your employer will train you on its system. The ideas in this lesson apply to all of them.\n\n## The PAS and other records\n\nYou will hear about other systems too:\n\n- **Electronic patient record (EPR)**: \"An Electronic Patient Record is an electronic record of periodic health care of a single individual\" ([NHS England Digital: Glossary of developer terms](https://digital.nhs.uk/developer/guides-and-documentation/glossary-of-developer-terms)).\n- **Spine**: \"Spine is a collection of national applications, services and directories which support the health and social care sector\" ([NHS England Digital: Glossary of developer terms](https://digital.nhs.uk/developer/guides-and-documentation/glossary-of-developer-terms)).\n- **Organisation Data Service (ODS)**: \"The Organisation Data Service is responsible for publishing organisation and practitioner codes\" ([NHS England Digital: Glossary of developer terms](https://digital.nhs.uk/developer/guides-and-documentation/glossary-of-developer-terms)). You may see ODS codes on referrals and letters.\n\n## The Personal Demographics Service (PDS)\n\nThe PDS is \"the national electronic database of NHS patient details\", such as name, address, date of birth and NHS number ([NHS England Digital: Personal Demographics Service](https://digital.nhs.uk/services/personal-demographics-service)). The same page says: \"PDS holds basic non-clinical information about each patient.\" It also says that information on PDS \"is managed and maintained to ensure it is accurate and of the best quality\".\n\nYour local system may connect to the PDS. Follow your local process for tracing and updating patient details.\n\n## The NHS number\n\nThe NHS website says: \"Your NHS number is a 10-digit number, for example 485 777 3456\" ([NHS: Find your NHS number](https://www.nhs.uk/nhs-services/online-services/find-nhs-number/)). It also says: \"You do not need to know your NHS number to use NHS services.\" So never turn a patient away because they do not know it.\n\nThe NHS digital service manual says to write the NHS number as 3 groups of numbers with a single space between them: \"The format is 3 3 4\" ([NHS digital service manual: A to Z of NHS health writing](https://service-manual.nhs.uk/content/a-to-z-of-nhs-health-writing)).\n\nNHS England Digital's glossary explains that \"A valid NHS number is one that has the correct format and passes the number check digit calculation\" ([NHS England Digital: Glossary of developer terms](https://digital.nhs.uk/developer/guides-and-documentation/glossary-of-developer-terms)). A number can be valid in format and still belong to someone else. So always check the number against the patient's other details.\n\n## Why accuracy matters\n\nThe National Careers Service lists updating patient records and dealing with confidential information as part of a medical secretary's work ([National Careers Service: Medical secretary](https://nationalcareers.service.gov.uk/job-profiles/medical-secretary)). Wrong details cause real harm:\n\n- letters go to an old address, so the patient misses an appointment;\n- results are filed in the wrong record;\n- two records are created for one person, so part of their history is missing.\n\n## Good habits at the PAS\n\nThese are good-practice habits. Always follow your organisation's own procedure.\n\n1. **Search before you create.** Look for an existing record first to avoid duplicates.\n2. **Confirm identity** using more than one detail, such as full name, date of birth and address, in line with local policy.\n3. **Ask the patient to tell you** their details, rather than reading them out and asking \"Is that right?\".\n4. **Check contact details** at each visit, including mobile number and GP.\n5. **Record outcomes the same day**, such as attended, did not attend or cancelled.\n6. **Never share your login.** Module 3 covers smartcards and access.\n7. **Report suspected errors** in a record to your supervisor or records team. Do not try to merge or delete records unless you are trained and allowed to.\n",
+     "keyTerms": [
+      {
+       "term": "PAS",
+       "meaning": "Patient administration system: a core part of a hospital computer system, used to manage patients."
+      },
+      {
+       "term": "EPR",
+       "meaning": "Electronic patient record: an electronic record of periodic health care of a single person."
+      },
+      {
+       "term": "Spine",
+       "meaning": "A collection of national applications, services and directories that support health and social care."
+      },
+      {
+       "term": "PDS",
+       "meaning": "Personal Demographics Service: the national electronic database of NHS patient details such as name, address, date of birth and NHS number."
+      },
+      {
+       "term": "NHS number",
+       "meaning": "A 10-digit number, written in groups of 3, 3 and 4."
+      },
+      {
+       "term": "Valid NHS number",
+       "meaning": "A number in the correct format that passes the check digit calculation."
+      },
+      {
+       "term": "ODS code",
+       "meaning": "A code published by the Organisation Data Service for an organisation or practitioner."
+      }
+     ],
+     "example": "**Situation (made up):** Mia is a receptionist in the outpatient department of the fictional Meadow Hospital. A patient, Mr Jones, arrives for his first appointment. His letter shows an address he moved from last year.\n\n**What Mia does, step by step:**\n\n1. **Asks him to say** his full name, date of birth and current address, rather than reading them out.\n2. **Finds the mismatch.** The address on the PAS is the old one.\n3. **Searches for other records** before changing anything, to check there is not a second record for him.\n4. **Updates the address** using the local process, which checks against the national record.\n5. **Checks his mobile number and GP** while he is there.\n6. **Records that he attended** on the PAS before the end of the clinic.\n\n**Why this is right:** Accurate details mean his next letter reaches him. Searching first avoids a duplicate record. Recording attendance on the day keeps the waiting list right.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Personal Demographics Service",
+       "url": "https://digital.nhs.uk/services/personal-demographics-service",
+       "source": "NHS England Digital",
+       "section": "Further information",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Find your NHS number",
+       "url": "https://www.nhs.uk/nhs-services/online-services/find-nhs-number/",
+       "source": "NHS website",
+       "section": "The opening section",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Glossary of developer terms",
+       "url": "https://digital.nhs.uk/developer/guides-and-documentation/glossary-of-developer-terms",
+       "source": "NHS England Digital",
+       "section": "Entries for EPR, ODS, PAS, PDS and Spine",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15
+      },
+      {
+       "type": "practice task",
+       "title": "Check a made-up registration",
+       "instructions": "1. Write a made-up patient record: name, date of birth, address, mobile, GP and NHS number (invent all details; start the NHS number with 999, like the example in the NHS style guide).\n2. Write the NHS number in the 3 3 4 format.\n3. Write the three questions you would ask the patient to confirm identity, phrased so the patient tells you the answer.\n4. List three things that could go wrong if the address were out of date.",
+       "doneWhen": "You have a made-up record with a correctly formatted number, three open identity questions and three risks.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does NHS England Digital's glossary describe the Patient Administration System?",
+       "kind": "choice",
+       "options": [
+        "A core component of a hospital computer system",
+        "A national database of clinical notes",
+        "A patient's appointment card",
+        "A type of smartcard"
+       ],
+       "answer": "A core component of a hospital computer system",
+       "explain": "Developer glossary: \"The Patient Administration System is a core component of a hospital computer system\"."
+      },
+      {
+       "question": "What kind of information does the PDS hold?",
+       "kind": "choice",
+       "options": [
+        "Basic non-clinical information about each patient",
+        "Full clinical notes",
+        "Staff pay records",
+        "Hospital budgets"
+       ],
+       "answer": "Basic non-clinical information about each patient",
+       "explain": "NHS England Digital: \"PDS holds basic non-clinical information about each patient.\""
+      },
+      {
+       "question": "How many digits does an NHS number have?",
+       "kind": "choice",
+       "options": [
+        "10",
+        "8",
+        "12",
+        "6"
+       ],
+       "answer": "10",
+       "explain": "NHS website: \"Your NHS number is a 10-digit number\"."
+      },
+      {
+       "question": "Which shows the NHS number written in the service manual format?",
+       "kind": "choice",
+       "options": [
+        "999 123 4567",
+        "9991234567",
+        "99-91-23-45-67",
+        "9991 2345 67"
+       ],
+       "answer": "999 123 4567",
+       "explain": "Service manual: the format is 3 3 4, for example 999 123 4567."
+      },
+      {
+       "question": "A patient does not know their NHS number. What should you do?",
+       "kind": "choice",
+       "options": [
+        "Carry on and find their record another way; they do not need to know it to use NHS services",
+        "Refuse the appointment",
+        "Ask them to come back with it",
+        "Make up a number"
+       ],
+       "answer": "Carry on and find their record another way; they do not need to know it to use NHS services",
+       "explain": "NHS website: \"You do not need to know your NHS number to use NHS services.\""
+      },
+      {
+       "question": "Before creating a new patient record, what should you do first?",
+       "kind": "choice",
+       "options": [
+        "Search for an existing record",
+        "Create it straight away",
+        "Ask the patient to log in",
+        "Delete old records"
+       ],
+       "answer": "Search for an existing record",
+       "explain": "Searching first avoids duplicate records."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d1",
+       "question": "Why is accurate data entry important in a patient administration system? Give an example of what could go wrong.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-l2",
+     "title": "Referrals and the NHS e-Referral Service",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain what the NHS e-Referral Service does and who uses it.",
+      "By the end you can define a UBRN, a directly bookable service and an appointment slot issue.",
+      "By the end you can describe how a referral moves from GP to hospital in simple steps.",
+      "By the end you can explain what Advice and Guidance is."
+     ],
+     "details": "## What is the e-Referral Service?\n\nNHS England Digital says: \"The NHS e-Referral Service (e-RS) is a digital platform used to refer patients to service providers\" ([NHS England Digital: e-Referral Service](https://digital.nhs.uk/services/e-referral-service)). It is designed for a range of roles, and the list includes administrative staff.\n\nThe same page says e-RS uses the referral information \"to help patients find appropriate clinics, book and manage appointments\". It gives patients choice, at the point of referral, of place, date and time for a first outpatient appointment. Staff can use it to create referrals, book appointments or select services for triage, change or cancel appointments, and hold advice conversations.\n\n## Patient choice\n\nThe NHS website says: \"In most cases, you have the legal right to choose the hospital or service you'd like to go to\" ([NHS: Guide to NHS waiting times in England](https://www.nhs.uk/nhs-services/hospitals/guide-to-nhs-waiting-times-in-england/)). The e-Referral Service supports this choice.\n\n## Key e-RS words\n\nThese definitions come from the e-RS glossary ([NHS England Digital: e-RS glossary](https://digital.nhs.uk/services/e-referral-service/document-library/acronym-and-terms-glossary)).\n\n- **Request**: \"An initial request created within the application generating a unique booking reference number (UBRN).\" At this stage, a shortlist of services the patient can book into is created.\n- **UBRN**: \"Unique Booking Reference Number - a unique number which is assigned by e-RS\" to identify a request or referral through the system.\n- **Directly bookable service**: \"A service which does have slots pulled directly through from a patient administration system (PAS).\"\n- **Indirectly bookable service**: \"A service which does not have slots pulled through from a patient administration system (PAS).\"\n- **Appointment slot issue (ASI)**: occurs when a referrer \"is unable to book a patient into an appropriate appointment slot\", generally for a technical reason, for example there are no slots to book into.\n- **Triage**: a type of referral within e-RS that is usually assessed by a clinician before a shortlist of services is created.\n- **Clinical Assessment Service (CAS)**: an intermediate service that allows for a greater level of clinical expertise in assessing a patient than would normally be expected of a referring clinician (such as a GP).\n- **Advice and Guidance (A&G)**: a form of communication through e-RS between a referring clinician and a service provider, either to get advice on how to treat a patient or to arrange for the patient to be booked into a specific service. \"An advice and guidance referral can be converted into a standard appointment referral if necessary.\"\n- **Worklists**: \"Worklists let an e-RS user view information about patients and their referrals as well as manage referrals.\"\n\n## How a referral moves (a simple picture)\n\n1. A GP decides a patient needs a specialist opinion and creates a referral request in e-RS. A UBRN is generated.\n2. The patient (or practice staff) chooses a service from the shortlist and books a slot. If the service is directly bookable, the slots come through from the hospital's PAS.\n3. If no suitable slot is available, this is an **appointment slot issue**, and the referral needs to be followed up so the patient is booked.\n4. The hospital team reviews the referral, and the patient is booked and seen.\n\nThe exact steps differ by service. Some referrals go to triage or a clinical assessment service first. Some start as Advice and Guidance.\n\n## Why booking a UBRN matters for waiting times\n\nThe national waiting-times rules say that \"When an appointment has been booked via the NHS e-Referral Service, the UBRN is converted\" ([GOV.UK: Referral to treatment rules suite](https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022)). Their example says a patient's clock started \"when Mr S converted his NHS e-Referral UBRN on 5 January.\" You will learn more about the clock in Lesson 3.\n\n## Advice and Guidance is growing\n\nNHS England's elective reform plan, published in January 2025, says: \"This expansion will deliver up to 4 million advice requests from GPs in 2025/26\" ([NHS England: Reforming elective care for patients](https://www.england.nhs.uk/long-read/reforming-elective-care-for-patients/)).\n\n## Admin tasks on e-RS\n\nDepending on your role, you may:\n\n- book or rebook appointments for patients who phone in;\n- work through worklists, such as appointment slot issues;\n- send letters about appointments;\n- make sure referral letters and attachments reach the right clinic.\n\nUse only the functions your role allows, and follow local procedures. Never share your smartcard or login.\n",
+     "keyTerms": [
+      {
+       "term": "e-RS",
+       "meaning": "The NHS e-Referral Service: a digital platform used to refer patients to service providers."
+      },
+      {
+       "term": "UBRN",
+       "meaning": "Unique Booking Reference Number, assigned by e-RS to identify a request or referral."
+      },
+      {
+       "term": "Directly bookable service",
+       "meaning": "A service whose slots come directly through from a patient administration system (PAS)."
+      },
+      {
+       "term": "Indirectly bookable service",
+       "meaning": "A service whose slots do not come through from a PAS."
+      },
+      {
+       "term": "Appointment slot issue (ASI)",
+       "meaning": "When a referrer cannot book a patient into an appropriate slot, usually for a technical reason such as no slots."
+      },
+      {
+       "term": "Advice and Guidance (A&G)",
+       "meaning": "A conversation in e-RS between a referring clinician and a provider, for advice or to arrange the right booking."
+      },
+      {
+       "term": "Worklist",
+       "meaning": "A list in e-RS that lets users view patients and their referrals and manage referrals."
+      },
+      {
+       "term": "Triage",
+       "meaning": "A type of e-RS referral, usually assessed by a clinician before a shortlist of services is made."
+      }
+     ],
+     "example": "**Situation (made up):** Jack is a booking coordinator at the fictional Valley Trust. On Monday his e-RS worklist shows 12 appointment slot issues for the dermatology clinic.\n\n**What Jack does, step by step:**\n\n1. **Understands the cause.** An appointment slot issue means the referrer could not book a suitable slot, for example because none were available.\n2. **Checks capacity** on the PAS and with the clinic manager, following local procedure.\n3. **Books patients** into new slots as they are released, in the order his trust's access policy sets, with any referral a clinician has marked urgent handled as the policy says.\n4. **Records each booking** so the e-RS and PAS match, and sends the appointment letters.\n5. **Escalates** to his manager the referrals he cannot book within the local timescale.\n\n**Why this is right:** Each referral on the worklist is a waiting patient. Working the list in order and escalating problems stops anyone being lost.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "e-Referral Service",
+       "url": "https://digital.nhs.uk/services/e-referral-service",
+       "source": "NHS England Digital",
+       "section": "Who e-RS is for",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Acronym and terms glossary for the NHS e-Referral Service (e-RS)",
+       "url": "https://digital.nhs.uk/services/e-referral-service/document-library/acronym-and-terms-glossary",
+       "source": "NHS England Digital",
+       "section": "Entries for ASI, A&G, CAS, directly and indirectly bookable service, triage, UBRN and worklists",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Guide to NHS waiting times in England",
+       "url": "https://www.nhs.uk/nhs-services/hospitals/guide-to-nhs-waiting-times-in-england/",
+       "source": "NHS website",
+       "section": "The opening section",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Draw a referral journey",
+       "instructions": "1. Draw a simple flow chart of a made-up referral: GP request, UBRN, shortlist, booking, appointment.\n2. Add one branch for an appointment slot issue and one for Advice and Guidance.\n3. Under each box, write who acts at that step (GP practice, patient, hospital admin, clinician).\n4. Mark the box where the waiting-time clock starts if the patient books through e-RS.",
+       "doneWhen": "You have a flow chart with both branches, an owner for every step and the clock start marked at UBRN conversion.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the NHS e-Referral Service?",
+       "kind": "choice",
+       "options": [
+        "A digital platform used to refer patients to service providers",
+        "A national phone line for patients",
+        "A pay system for staff",
+        "A hospital's internal email"
+       ],
+       "answer": "A digital platform used to refer patients to service providers",
+       "explain": "NHS England Digital: e-RS is \"a digital platform used to refer patients to service providers\"."
+      },
+      {
+       "question": "What is a UBRN?",
+       "kind": "choice",
+       "options": [
+        "A Unique Booking Reference Number assigned by e-RS to identify a request or referral",
+        "A type of blood test",
+        "A GP's staff number",
+        "A ward code"
+       ],
+       "answer": "A Unique Booking Reference Number assigned by e-RS to identify a request or referral",
+       "explain": "e-RS glossary."
+      },
+      {
+       "question": "What is a directly bookable service?",
+       "kind": "choice",
+       "options": [
+        "A service with slots pulled directly through from a PAS",
+        "A service that only takes phone calls",
+        "A private service",
+        "A service with no appointments"
+       ],
+       "answer": "A service with slots pulled directly through from a PAS",
+       "explain": "e-RS glossary: \"A service which does have slots pulled directly through from a patient administration system (PAS).\""
+      },
+      {
+       "question": "What is an appointment slot issue (ASI)?",
+       "kind": "choice",
+       "options": [
+        "When a referrer cannot book a patient into an appropriate slot",
+        "When a patient arrives late",
+        "When a letter is misfiled",
+        "When a doctor is off sick"
+       ],
+       "answer": "When a referrer cannot book a patient into an appropriate slot",
+       "explain": "e-RS glossary: an ASI occurs when a referrer is unable to book a patient into an appropriate slot."
+      },
+      {
+       "question": "Can an Advice and Guidance referral become a standard appointment referral?",
+       "kind": "choice",
+       "options": [
+        "Yes, if necessary",
+        "No, never",
+        "Only after a year",
+        "Only for children"
+       ],
+       "answer": "Yes, if necessary",
+       "explain": "e-RS glossary: \"An advice and guidance referral can be converted into a standard appointment referral if necessary.\""
+      },
+      {
+       "question": "Is administrative staff one of the roles e-RS is designed for?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No, only doctors",
+        "No, only patients",
+        "No, only managers"
+       ],
+       "answer": "Yes",
+       "explain": "NHS England Digital: the list of roles includes administrative staff."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d2",
+       "question": "You find a long list of referrals that have not been booked. How would you prioritise and manage them?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-l3",
+     "title": "Referral to treatment: the 18-week clock",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can state the 18-week maximum wait and what consultant-led means.",
+      "By the end you can explain when an RTT clock starts, including through e-RS.",
+      "By the end you can list four ways a clock stops.",
+      "By the end you can explain that an RTT clock cannot be paused.",
+      "By the end you can state the national 92% standard and its target date, as of the plan checked."
+     ],
+     "details": "## The 18-week right\n\nThe NHS website says: \"The maximum waiting time for non-urgent, consultant-led treatments (also known as planned care) is 18 weeks\" ([NHS: Guide to NHS waiting times in England](https://www.nhs.uk/nhs-services/hospitals/guide-to-nhs-waiting-times-in-england/)). NHS England's RTT page says: \"The NHS Constitution sets out that patients should wait no longer than 18 weeks from GP referral to treatment\" ([NHS England: Referral to treatment](https://www.england.nhs.uk/rtt/)).\n\nThis is called **referral to treatment (RTT)**. The NHS website adds: \"This right only applies to services commissioned by the NHS in England and does not include public health services.\"\n\n**Consultant-led** means a consultant keeps overall clinical responsibility for the service, team or treatment. The consultant will not necessarily be physically present for each appointment ([GOV.UK: Referral to treatment rules suite](https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022)).\n\n## The national standard and targets (as of December 2026)\n\nNHS England's elective care plan, published in January 2025, aims to \"return to the constitutional standard of 92% of patients receiving treatment within 18 weeks\". It says: \"We will meet the 18-week standard by March 2029.\" It also set a milestone: \"By March 2026 the percentage of patients waiting less than 18 weeks for elective treatment will be 65% nationally\" ([NHS England: Reforming elective care for patients](https://www.england.nhs.uk/long-read/reforming-elective-care-for-patients/)). Targets change, so check the latest NHS England pages.\n\n## The rules suite\n\nThe detailed rules are in the **RTT rules suite**. NHS England says it \"aims to set out clearly and succinctly the rules and definitions for referral to treatment\" ([NHS England: Referral to treatment](https://www.england.nhs.uk/rtt/)). The current version on GOV.UK is dated October 2022 ([GOV.UK: Consultant-led treatment: right to start within 18 weeks](https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks)).\n\n## When the clock starts\n\nThe rules suite says a clock starts when any care professional or service permitted by an English NHS commissioner makes a referral to a consultant-led service. A clock \"also starts upon a self-referral by a patient on to a consultant-led treatment pathway\" ([GOV.UK: Referral to treatment rules suite](https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022)).\n\nThe NHS website puts it simply: \"Your waiting time starts from when the hospital or service receives your referral letter\" ([NHS: Guide to NHS waiting times in England](https://www.nhs.uk/nhs-services/hospitals/guide-to-nhs-waiting-times-in-england/)).\n\nFor e-RS, the clock starts when the UBRN is converted, which happens when an appointment is booked. The rules suite example says the clock started \"when Mr S converted his NHS e-Referral UBRN on 5 January\" ([GOV.UK: Referral to treatment rules suite](https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022)).\n\n## When the clock stops\n\nThe main ways a clock stops ([GOV.UK: Referral to treatment rules suite](https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022)):\n\n1. **First definitive treatment starts.** This is \"an intervention intended to manage a patient's disease\". \"The date that first definitive treatment starts will stop the clock.\" In one case study, \"Mrs B's clock should stop when the patient is admitted for surgery.\"\n2. **A decision not to treat.** \"Where a decision not to treat is made then this decision (and communication with the patient) stops a waiting time clock.\"\n3. **Active monitoring.** A clock may stop when \"a clinical decision is made to start a period of active monitoring\".\n4. **The patient declines treatment.** \"Only stop a clock where a patient declines treatment having been offered it.\"\n\nThe NHS website also says: \"Your waiting time ends if a clinician decides no treatment is necessary at this time\" ([NHS: Guide to NHS waiting times in England](https://www.nhs.uk/nhs-services/hospitals/guide-to-nhs-waiting-times-in-england/)).\n\n## No pausing\n\nThe rules suite says: \"From 1 October 2015, there is no provision to pause or suspend an RTT waiting time clock under any circumstances\" ([GOV.UK: Referral to treatment rules suite](https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022)). A clock is either running or stopped.\n\n## Other maximum waits\n\nThe same NHS page lists cancer standards ([NHS: Guide to NHS waiting times in England](https://www.nhs.uk/nhs-services/hospitals/guide-to-nhs-waiting-times-in-england/)):\n\n- faster diagnosis standard: \"cancer should be diagnosed or ruled out within 28 days of referral\";\n- \"treatment should start within 31 days of agreeing to a treatment plan\";\n- \"treatment should start within 62 days of being referred\".\n\n## If a patient may wait too long\n\nThe NHS website says patients have \"the legal right to ask your Integrated Care Board (ICB) if you can change to a different NHS provider\" if they are likely to wait longer than the maximum waiting time ([NHS: Guide to NHS waiting times in England](https://www.nhs.uk/nhs-services/hospitals/guide-to-nhs-waiting-times-in-england/)). If a patient asks about this, give them the official information and follow your local procedure.\n\n## Your part as an admin worker\n\nClinicians make the clinical decisions that stop a clock. Admin staff make sure those decisions are **recorded correctly and on time** on the PAS, using the outcome form or process your trust uses. A wrong outcome can make a patient disappear from a waiting list, or stay on it by mistake.\n",
+     "keyTerms": [
+      {
+       "term": "RTT",
+       "meaning": "Referral to treatment: the waiting time from referral to the start of treatment."
+      },
+      {
+       "term": "18 weeks",
+       "meaning": "The maximum waiting time for non-urgent, consultant-led treatment in England."
+      },
+      {
+       "term": "Clock start",
+       "meaning": "When the referral is received by a consultant-led service, or when an e-RS UBRN is converted."
+      },
+      {
+       "term": "First definitive treatment",
+       "meaning": "An intervention intended to manage a patient's disease. Its start stops the clock."
+      },
+      {
+       "term": "Active monitoring",
+       "meaning": "A clinical decision to monitor rather than treat for now. It can stop the clock."
+      },
+      {
+       "term": "Rules suite",
+       "meaning": "The national document of rules and definitions for referral to treatment waiting times."
+      },
+      {
+       "term": "92% standard",
+       "meaning": "The constitutional standard: 92% of patients receiving treatment within 18 weeks."
+      }
+     ],
+     "example": "**Situation (made up):** Zara is a clinic clerk at the fictional Hilltop Hospital. After an orthopaedic clinic, the doctor's outcome form for a patient says: \"Discussed options. Patient wishes to think about surgery. Review in 3 months.\"\n\n**What Zara does, step by step:**\n\n1. **Notices it is unclear.** The form does not say whether this is active monitoring, a decision to treat, or something else.\n2. **Does not choose an outcome herself.** Clock stops are clinical decisions. She must not guess.\n3. **Asks the doctor** to confirm the outcome on the form, following local procedure.\n4. **Records the confirmed outcome** on the PAS the same day and books the review.\n\n**Why this is right:** The outcome decides whether the clock keeps running. A wrong entry could take the patient off the waiting list or leave a false wait on it. Zara checks, then records accurately.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Guide to NHS waiting times in England",
+       "url": "https://www.nhs.uk/nhs-services/hospitals/guide-to-nhs-waiting-times-in-england/",
+       "source": "NHS website",
+       "section": "Maximum waiting times and when your waiting time starts and ends",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Referral to treatment consultant-led waiting times: rules suite (October 2022)",
+       "url": "https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022",
+       "source": "GOV.UK",
+       "section": "Clock starts and clock stops",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 30,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Referral to treatment",
+       "url": "https://www.england.nhs.uk/rtt/",
+       "source": "NHS England",
+       "section": "The whole page",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Reforming elective care for patients",
+       "url": "https://www.england.nhs.uk/long-read/reforming-elective-care-for-patients/",
+       "source": "NHS England",
+       "section": "The 18-week standard and milestones",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15
+      },
+      {
+       "type": "practice task",
+       "title": "Clock start or stop?",
+       "instructions": "1. Write each made-up event on a card:\n   a) Hospital receives a GP referral letter.\n   b) Patient converts their UBRN by booking on e-RS.\n   c) Patient is admitted for surgery.\n   d) Consultant decides to start active monitoring.\n   e) Patient goes on holiday for two weeks.\n   f) Consultant decides not to treat and tells the patient.\n2. Sort the cards into \"clock starts\", \"clock stops\" and \"neither\".\n3. Write one line from the rules suite or NHS website that supports each answer.",
+       "doneWhen": "You have sorted all six cards correctly, with a supporting line for each. (a, b start; c, d, f stop; e neither, because clocks cannot be paused.)",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the maximum waiting time for non-urgent, consultant-led treatment in England?",
+       "kind": "choice",
+       "options": [
+        "18 weeks",
+        "6 weeks",
+        "52 weeks",
+        "28 days"
+       ],
+       "answer": "18 weeks",
+       "explain": "NHS website: \"The maximum waiting time for non-urgent, consultant-led treatments ... is 18 weeks\"."
+      },
+      {
+       "question": "According to the NHS website, when does your waiting time start?",
+       "kind": "choice",
+       "options": [
+        "When the hospital or service receives your referral letter",
+        "When you first see a consultant",
+        "When the GP thinks about referring you",
+        "When you are admitted"
+       ],
+       "answer": "When the hospital or service receives your referral letter",
+       "explain": "NHS website: \"Your waiting time starts from when the hospital or service receives your referral letter\"."
+      },
+      {
+       "question": "For e-RS referrals, when does the clock start?",
+       "kind": "choice",
+       "options": [
+        "When the UBRN is converted (an appointment is booked)",
+        "When the GP practice opens",
+        "On the day of the first appointment",
+        "When treatment ends"
+       ],
+       "answer": "When the UBRN is converted (an appointment is booked)",
+       "explain": "Rules suite: when an appointment is booked via e-RS, the UBRN is converted, and the clock starts then."
+      },
+      {
+       "question": "Which event stops an RTT clock?",
+       "kind": "choice",
+       "options": [
+        "The start of first definitive treatment",
+        "The patient going on holiday",
+        "A letter being typed",
+        "The patient changing their phone number"
+       ],
+       "answer": "The start of first definitive treatment",
+       "explain": "Rules suite: \"The date that first definitive treatment starts will stop the clock.\""
+      },
+      {
+       "question": "Can an RTT clock be paused?",
+       "kind": "choice",
+       "options": [
+        "No, not since 1 October 2015, under any circumstances",
+        "Yes, for holidays",
+        "Yes, for up to 6 weeks",
+        "Only by admin staff"
+       ],
+       "answer": "No, not since 1 October 2015, under any circumstances",
+       "explain": "Rules suite: no provision to pause or suspend since 1 October 2015."
+      },
+      {
+       "question": "As of NHS England's January 2025 plan, by when does it aim to meet the 18-week standard?",
+       "kind": "choice",
+       "options": [
+        "March 2029",
+        "March 2026",
+        "December 2024",
+        "April 2035"
+       ],
+       "answer": "March 2029",
+       "explain": "NHS England: \"We will meet the 18-week standard by March 2029.\""
+      },
+      {
+       "question": "Who decides that a patient's clock should stop because of active monitoring?",
+       "kind": "choice",
+       "options": [
+        "A clinician makes the decision; admin staff record it",
+        "The receptionist",
+        "The patient's employer",
+        "The post room"
+       ],
+       "answer": "A clinician makes the decision; admin staff record it",
+       "explain": "The rules suite says the clock stops when a clinical decision is made. Admin staff record it accurately."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d3",
+       "question": "In your own words, explain the 18-week referral to treatment standard to a patient who is worried about their wait.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-l4",
+     "title": "DNAs, cancellations and accurate waiting lists",
+     "minutes": 70,
+     "outcomes": [
+      "By the end you can define a DNA and tell it apart from a patient cancellation.",
+      "By the end you can explain what happens to the clock after a first and a later DNA.",
+      "By the end you can list the four conditions for discharge after a later DNA.",
+      "By the end you can explain why accurate contact details and outcomes matter for waiting lists.",
+      "By the end you can describe waiting list validation and patient-initiated follow-up."
+     ],
+     "details": "## What counts as a DNA?\n\n**DNA** means \"did not attend\". The rules suite defines it, for consultant-led waiting times, as \"where a patient fails to attend an appointment or admission without prior notice\" ([GOV.UK: Referral to treatment rules suite](https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022)).\n\nSo a patient who rings in advance to cancel has **not** DNA'd. The rules suite says: \"Patients who cancel their appointments in advance should not be classed as a DNA\", and therefore their clocks should not be nullified.\n\n## What happens to the clock after a DNA?\n\n**First appointment DNA.** \"A clock is nullified on first appointment DNA as, effectively, the patient has chosen not to start their pathway.\" If the patient then rebooks, a new clock starts \"when a patient rebooks their appointment following a first appointment 'did not attend' (DNA) that stopped and nullified their earlier clock\" ([GOV.UK: Referral to treatment rules suite](https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022)).\n\n**Later DNA.** \"Unlike a first appointment DNA, it is not the act of DNAing a further appointment that stops a waiting time clock.\" A clock can stop if the patient DNAs another appointment and is then discharged back to their GP, but only if all of these are true ([GOV.UK: Referral to treatment rules suite](https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022)):\n\n- \"the provider can demonstrate that the appointment was clearly communicated to the patient\";\n- \"discharging the patient is not contrary to their best clinical interests\";\n- \"discharging the patient is carried out according to local, publicly available or published policies on DNA\";\n- \"these local policies are clearly defined and specifically protect the clinical interests of vulnerable patients\".\n\nThe first point is where admin work matters most. If the appointment was not clearly communicated, for example a letter went to an old address, the conditions are not met.\n\n## Notice and reasonable offers\n\nThe rules suite says: \"Patients should be given 3 weeks' notice for appointments.\" It also says: \"'Reasonable' will be defined by each NHS England region recognising the variance in the geography\" ([GOV.UK: Referral to treatment rules suite](https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022)). Your trust's access policy will explain the local rules.\n\nThe NHS website says the 18-week right does not apply if \"you choose to wait longer\", or if \"you fail to attend appointments that you had chosen from a set of reasonable options\" ([NHS: Guide to NHS waiting times in England](https://www.nhs.uk/nhs-services/hospitals/guide-to-nhs-waiting-times-in-england/)).\n\n## Cancelled operations\n\nThe NHS website says that for a last-minute cancellation on or after the day of admission for non-clinical reasons, the hospital \"should offer another binding date within 28 days\" or fund treatment at a hospital of the patient's choice ([NHS: Guide to NHS waiting times in England](https://www.nhs.uk/nhs-services/hospitals/guide-to-nhs-waiting-times-in-england/)).\n\n## Missed appointments cost everyone\n\nNHS England's elective care plan says: \"In 2023/24 there were 8 million missed appointments in elective care\" ([NHS England: Reforming elective care for patients](https://www.england.nhs.uk/long-read/reforming-elective-care-for-patients/)). It says a 2023 national effort to improve two-way communication \"reduced missed appointments by 0.6 percentage points in participating trusts\".\n\nGood admin helps patients attend:\n\n- correct address and mobile number on the PAS;\n- clear letters and texts that say when, where and how to change the appointment;\n- easy ways to cancel or rebook.\n\n## Keeping waiting lists accurate\n\nThe same plan says that \"validation is a well-established practice that ensures waiting lists are accurate\" ([NHS England: Reforming elective care for patients](https://www.england.nhs.uk/long-read/reforming-elective-care-for-patients/)). In practice, this means checking that the list is correct. If you are asked to help with validation, follow local guidance.\n\n## Other changes you may see (as of the January 2025 plan)\n\n- **Patient-initiated follow-up (PIFU).** \"PIFU gives patients greater control of their elective care\" by letting them request appointments when needed. The plan aims for PIFU to reach \"at least 5% of all outpatient appointments\" by March 2029.\n- **The NHS App.** By March 2026, trusts should \"make at least 70% of all elective care appointments available for people to view and manage through the NHS App\" ([NHS England: Reforming elective care for patients](https://www.england.nhs.uk/long-read/reforming-elective-care-for-patients/)).\n\n## Your part, in short\n\n1. **Record attendance outcomes accurately** and on the day: attended, DNA, cancelled by patient, cancelled by hospital.\n2. **Never record a phoned-in cancellation as a DNA.**\n3. **Keep contact details right**, so appointments are clearly communicated.\n4. **Follow your trust's access policy** for notice, reasonable offers and DNA rules.\n5. **Ask a clinician** before discharging after a DNA. Discharge is a clinical decision.\n",
+     "keyTerms": [
+      {
+       "term": "DNA",
+       "meaning": "Did not attend: a patient fails to attend an appointment or admission without prior notice."
+      },
+      {
+       "term": "Nullified clock",
+       "meaning": "After a first appointment DNA, the clock is nullified. A new clock starts if the patient rebooks."
+      },
+      {
+       "term": "Patient cancellation",
+       "meaning": "The patient cancels in advance. This is not a DNA and does not nullify the clock."
+      },
+      {
+       "term": "3 weeks' notice",
+       "meaning": "The rules suite says patients should be given 3 weeks' notice for appointments."
+      },
+      {
+       "term": "Validation",
+       "meaning": "A well-established practice that ensures waiting lists are accurate."
+      },
+      {
+       "term": "PIFU",
+       "meaning": "Patient-initiated follow-up: patients request follow-up appointments when they need them."
+      },
+      {
+       "term": "Access policy",
+       "meaning": "A trust's local policy on waiting lists, including DNA and reasonable offers."
+      }
+     ],
+     "example": "**Situation (made up):** Ben is a booking clerk at the fictional Riverbank Trust. A patient, Mrs Ali, did not come to her first appointment. When Ben checks, he sees she rang the day before and left a voicemail to cancel. The voicemail was not actioned.\n\n**What Ben does, step by step:**\n\n1. **Checks the facts.** The patient gave notice before the appointment, so this is not a DNA under the rules suite definition.\n2. **Records it correctly** as a patient cancellation, following local procedure, not as a DNA.\n3. **Rebooks her** and sends a clear letter with the new date.\n4. **Reports the missed voicemail** to his supervisor so the process can be fixed.\n\n**Why this is right:** Recording a DNA wrongly would have nullified her clock and could have led to discharge. Accurate outcomes protect the patient and the waiting list.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Referral to treatment consultant-led waiting times: rules suite (October 2022)",
+       "url": "https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022",
+       "source": "GOV.UK",
+       "section": "DNAs, cancellations and the definitions section",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 30,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Guide to NHS waiting times in England",
+       "url": "https://www.nhs.uk/nhs-services/hospitals/guide-to-nhs-waiting-times-in-england/",
+       "source": "NHS website",
+       "section": "When the 18-week right does not apply; cancelled operations",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Reforming elective care for patients",
+       "url": "https://www.england.nhs.uk/long-read/reforming-elective-care-for-patients/",
+       "source": "NHS England",
+       "section": "Missed appointments, validation, PIFU and the NHS App",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15
+      },
+      {
+       "type": "practice task",
+       "title": "Outcome sorting drill",
+       "instructions": "1. Write these made-up events on cards:\n   a) Patient rings the day before to cancel.\n   b) Patient does not arrive for first appointment and did not call.\n   c) Hospital cancels the clinic because the doctor is ill.\n   d) Patient does not arrive for a follow-up appointment.\n2. For each, write the outcome you would record and what happens to the RTT clock, using the rules suite.\n3. For (d), list the four conditions that must all be met before a clock can stop through discharge to the GP.",
+       "doneWhen": "You have recorded an outcome and clock effect for every card, and listed all four discharge conditions.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the rules suite define a DNA?",
+       "kind": "choice",
+       "options": [
+        "A patient fails to attend an appointment or admission without prior notice",
+        "A patient cancels a week ahead",
+        "A hospital cancels a clinic",
+        "A patient arrives 5 minutes late"
+       ],
+       "answer": "A patient fails to attend an appointment or admission without prior notice",
+       "explain": "Rules suite: DNA is \"where a patient fails to attend an appointment or admission without prior notice\"."
+      },
+      {
+       "question": "A patient cancels their appointment in advance. Is it a DNA?",
+       "kind": "choice",
+       "options": [
+        "No, they should not be classed as a DNA",
+        "Yes, always",
+        "Only if it is their first appointment",
+        "Only if they cancel by email"
+       ],
+       "answer": "No, they should not be classed as a DNA",
+       "explain": "Rules suite: \"Patients who cancel their appointments in advance should not be classed as a DNA\"."
+      },
+      {
+       "question": "What happens to the clock after a first appointment DNA?",
+       "kind": "choice",
+       "options": [
+        "It is nullified",
+        "It keeps running",
+        "It is paused",
+        "It doubles"
+       ],
+       "answer": "It is nullified",
+       "explain": "Rules suite: \"A clock is nullified on first appointment DNA\"."
+      },
+      {
+       "question": "Does the act of DNAing a later appointment stop the clock by itself?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, always",
+        "Only on Fridays",
+        "Only if the patient is under 18"
+       ],
+       "answer": "No",
+       "explain": "Rules suite: \"it is not the act of DNAing a further appointment that stops a waiting time clock.\""
+      },
+      {
+       "question": "How much notice does the rules suite say patients should be given for appointments?",
+       "kind": "choice",
+       "options": [
+        "3 weeks",
+        "3 days",
+        "24 hours",
+        "3 months"
+       ],
+       "answer": "3 weeks",
+       "explain": "Rules suite: \"Patients should be given 3 weeks' notice for appointments.\""
+      },
+      {
+       "question": "According to NHS England's plan, how many missed appointments were there in elective care in 2023/24?",
+       "kind": "choice",
+       "options": [
+        "8 million",
+        "8 thousand",
+        "80 million",
+        "800"
+       ],
+       "answer": "8 million",
+       "explain": "NHS England: \"In 2023/24 there were 8 million missed appointments in elective care.\""
+      },
+      {
+       "question": "Which is one of the conditions for discharge after a later DNA?",
+       "kind": "choice",
+       "options": [
+        "The provider can show the appointment was clearly communicated to the patient",
+        "The patient lives far away",
+        "The clinic is busy",
+        "The admin team agrees"
+       ],
+       "answer": "The provider can show the appointment was clearly communicated to the patient",
+       "explain": "Rules suite rule 5(f) conditions."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d4",
+       "question": "A patient is upset because they were discharged after missing an appointment. They say they never got the letter. How would you handle the call?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-test",
+     "title": "Module 5 test",
+     "minutes": 25,
+     "details": "This test covers patient administration systems and accurate records, the NHS e-Referral Service, referral to treatment (RTT) clock starts and stops, and DNAs, cancellations and waiting list accuracy. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a booking desk RTT guide",
+       "instructions": "Make a one-page guide for a new booking clerk at a fictional trust.\n\n1. **Box 1:** what a PAS is, and five good habits for accurate records.\n2. **Box 2:** five e-RS words (UBRN, directly bookable service, ASI, A&G, worklist) with one-line meanings.\n3. **Box 3:** a timeline showing when an RTT clock starts and four ways it stops. Add \"no pausing since 1 October 2015\".\n4. **Box 4:** a table of outcomes: attended, DNA (first), DNA (later), cancelled by patient, cancelled by hospital, and what each means for the clock.\n5. Add the official sources and the date checked.",
+       "doneWhen": "You have a one-page guide with all four boxes, correct clock rules and sources with dates.",
+       "minutes": 50,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the e-RS glossary say a PAS is?",
+       "kind": "choice",
+       "options": [
+        "A third-party system that referrers and providers use to manage their patients",
+        "A national pay scale",
+        "A clinical guideline",
+        "A type of smartcard"
+       ],
+       "answer": "A third-party system that referrers and providers use to manage their patients",
+       "explain": "e-RS glossary.",
+       "topic": "Patient administration systems and accurate records"
+      },
+      {
+       "question": "What is the PDS?",
+       "kind": "choice",
+       "options": [
+        "The national electronic database of NHS patient details",
+        "A private hospital",
+        "A pay system",
+        "A clinic letter template"
+       ],
+       "answer": "The national electronic database of NHS patient details",
+       "explain": "NHS England Digital: Personal Demographics Service.",
+       "topic": "Patient administration systems and accurate records"
+      },
+      {
+       "question": "What makes an NHS number valid, according to NHS England Digital's glossary?",
+       "kind": "choice",
+       "options": [
+        "The correct format and passing the check digit calculation",
+        "Being printed in bold",
+        "Having 8 digits",
+        "Starting with 0"
+       ],
+       "answer": "The correct format and passing the check digit calculation",
+       "explain": "Developer glossary: Validated NHS number.",
+       "topic": "Patient administration systems and accurate records"
+      },
+      {
+       "question": "What is Spine?",
+       "kind": "choice",
+       "options": [
+        "A collection of national applications, services and directories supporting health and social care",
+        "A hospital ward",
+        "A spinal clinic",
+        "A staff rota"
+       ],
+       "answer": "A collection of national applications, services and directories supporting health and social care",
+       "explain": "Developer glossary.",
+       "topic": "Patient administration systems and accurate records"
+      },
+      {
+       "question": "Which question is the best way to confirm a patient's date of birth?",
+       "kind": "choice",
+       "options": [
+        "\"Can you tell me your date of birth, please?\"",
+        "\"Your date of birth is 1 May 1980, isn't it?\"",
+        "\"Is this you on the screen?\"",
+        "\"I'll assume it's right.\""
+       ],
+       "answer": "\"Can you tell me your date of birth, please?\"",
+       "explain": "Ask the patient to tell you their details.",
+       "topic": "Patient administration systems and accurate records"
+      },
+      {
+       "question": "What does the ODS publish?",
+       "kind": "choice",
+       "options": [
+        "Organisation and practitioner codes",
+        "Patient clinical notes",
+        "Clinic rotas",
+        "Waiting time statistics"
+       ],
+       "answer": "Organisation and practitioner codes",
+       "explain": "Developer glossary: ODS.",
+       "topic": "Patient administration systems and accurate records"
+      },
+      {
+       "question": "What does the e-Referral Service help patients do?",
+       "kind": "choice",
+       "options": [
+        "Find appropriate clinics, book and manage appointments",
+        "Order medicines",
+        "Pay for treatment",
+        "See their full GP record"
+       ],
+       "answer": "Find appropriate clinics, book and manage appointments",
+       "explain": "NHS England Digital: e-Referral Service.",
+       "topic": "Referrals and the NHS e-Referral Service"
+      },
+      {
+       "question": "What is an indirectly bookable service?",
+       "kind": "choice",
+       "options": [
+        "A service whose slots are not pulled through from a PAS",
+        "A service you cannot refer to",
+        "A private clinic",
+        "A service with no staff"
+       ],
+       "answer": "A service whose slots are not pulled through from a PAS",
+       "explain": "e-RS glossary.",
+       "topic": "Referrals and the NHS e-Referral Service"
+      },
+      {
+       "question": "What is a Clinical Assessment Service (CAS)?",
+       "kind": "choice",
+       "options": [
+        "An intermediate service allowing a greater level of clinical expertise in assessing a patient than a referring clinician would normally have",
+        "A hospital pharmacy",
+        "A booking phone line",
+        "A cash office"
+       ],
+       "answer": "An intermediate service allowing a greater level of clinical expertise in assessing a patient than a referring clinician would normally have",
+       "explain": "e-RS glossary.",
+       "topic": "Referrals and the NHS e-Referral Service"
+      },
+      {
+       "question": "What do worklists in e-RS let a user do?",
+       "kind": "choice",
+       "options": [
+        "View information about patients and their referrals and manage referrals",
+        "Pay staff",
+        "Order supplies",
+        "Book annual leave"
+       ],
+       "answer": "View information about patients and their referrals and manage referrals",
+       "explain": "e-RS glossary.",
+       "topic": "Referrals and the NHS e-Referral Service"
+      },
+      {
+       "question": "What does the NHS website say about choosing a hospital?",
+       "kind": "choice",
+       "options": [
+        "In most cases, you have the legal right to choose the hospital or service",
+        "You can never choose",
+        "Only private patients can choose",
+        "Only the ICB chooses"
+       ],
+       "answer": "In most cases, you have the legal right to choose the hospital or service",
+       "explain": "NHS website: Guide to NHS waiting times.",
+       "topic": "Referrals and the NHS e-Referral Service"
+      },
+      {
+       "question": "How many advice requests from GPs did NHS England's plan expect in 2025/26?",
+       "kind": "choice",
+       "options": [
+        "Up to 4 million",
+        "Up to 4 thousand",
+        "Up to 40 million",
+        "Up to 400"
+       ],
+       "answer": "Up to 4 million",
+       "explain": "NHS England: Reforming elective care for patients.",
+       "topic": "Referrals and the NHS e-Referral Service"
+      },
+      {
+       "question": "What does the NHS Constitution set out about referral to treatment?",
+       "kind": "choice",
+       "options": [
+        "Patients should wait no longer than 18 weeks from GP referral to treatment",
+        "Patients should wait no longer than 52 weeks",
+        "There is no maximum wait",
+        "Patients must wait at least 18 weeks"
+       ],
+       "answer": "Patients should wait no longer than 18 weeks from GP referral to treatment",
+       "explain": "NHS England: Referral to treatment.",
+       "topic": "Referral to treatment: the 18-week clock"
+      },
+      {
+       "question": "What is first definitive treatment?",
+       "kind": "choice",
+       "options": [
+        "An intervention intended to manage a patient's disease",
+        "The first phone call",
+        "A booking letter",
+        "A GP referral"
+       ],
+       "answer": "An intervention intended to manage a patient's disease",
+       "explain": "Rules suite.",
+       "topic": "Referral to treatment: the 18-week clock"
+      },
+      {
+       "question": "Which of these stops an RTT clock?",
+       "kind": "choice",
+       "options": [
+        "A decision not to treat, communicated to the patient",
+        "The patient moving house",
+        "A clinic letter being typed",
+        "A patient asking a question"
+       ],
+       "answer": "A decision not to treat, communicated to the patient",
+       "explain": "Rules suite: a decision not to treat (and communication with the patient) stops a clock.",
+       "topic": "Referral to treatment: the 18-week clock"
+      },
+      {
+       "question": "What constitutional standard does NHS England's elective plan aim to return to?",
+       "kind": "choice",
+       "options": [
+        "92% of patients receiving treatment within 18 weeks",
+        "50% within 52 weeks",
+        "100% within 6 weeks",
+        "75% within 18 days"
+       ],
+       "answer": "92% of patients receiving treatment within 18 weeks",
+       "explain": "NHS England: Reforming elective care for patients.",
+       "topic": "Referral to treatment: the 18-week clock"
+      },
+      {
+       "question": "What is the cancer faster diagnosis standard on the NHS website?",
+       "kind": "choice",
+       "options": [
+        "Cancer should be diagnosed or ruled out within 28 days of referral",
+        "Within 18 weeks",
+        "Within 52 weeks",
+        "Within 7 days"
+       ],
+       "answer": "Cancer should be diagnosed or ruled out within 28 days of referral",
+       "explain": "NHS website: Guide to NHS waiting times.",
+       "topic": "Referral to treatment: the 18-week clock"
+      },
+      {
+       "question": "Does the 18-week right include public health services?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only in Scotland",
+        "Only for children"
+       ],
+       "answer": "No",
+       "explain": "NHS website: it does not include public health services.",
+       "topic": "Referral to treatment: the 18-week clock"
+      },
+      {
+       "question": "If a patient is likely to wait longer than the maximum time, who can they ask to change provider?",
+       "kind": "choice",
+       "options": [
+        "Their Integrated Care Board (ICB)",
+        "The CQC",
+        "Their employer",
+        "The police"
+       ],
+       "answer": "Their Integrated Care Board (ICB)",
+       "explain": "NHS website: the legal right to ask your ICB.",
+       "topic": "Referral to treatment: the 18-week clock"
+      },
+      {
+       "question": "A patient misses their first appointment without telling anyone. What happens to their clock?",
+       "kind": "choice",
+       "options": [
+        "It is nullified",
+        "It is paused",
+        "It keeps running",
+        "It is doubled"
+       ],
+       "answer": "It is nullified",
+       "explain": "Rules suite.",
+       "topic": "DNAs, cancellations and accurate waiting lists"
+      },
+      {
+       "question": "When a patient rebooks after a first appointment DNA, what happens?",
+       "kind": "choice",
+       "options": [
+        "A new clock starts",
+        "The old clock is paused",
+        "Nothing",
+        "They are always discharged"
+       ],
+       "answer": "A new clock starts",
+       "explain": "Rules suite rule 3(e).",
+       "topic": "DNAs, cancellations and accurate waiting lists"
+      },
+      {
+       "question": "Who defines 'reasonable' offers, according to the rules suite?",
+       "kind": "choice",
+       "options": [
+        "Each NHS England region",
+        "Each receptionist",
+        "The patient's employer",
+        "The CQC"
+       ],
+       "answer": "Each NHS England region",
+       "explain": "Rules suite.",
+       "topic": "DNAs, cancellations and accurate waiting lists"
+      },
+      {
+       "question": "Which is a condition for discharge to the GP after a later DNA?",
+       "kind": "choice",
+       "options": [
+        "Discharge is not contrary to the patient's best clinical interests",
+        "The waiting list is long",
+        "It is the end of the month",
+        "The patient is over 65"
+       ],
+       "answer": "Discharge is not contrary to the patient's best clinical interests",
+       "explain": "Rules suite rule 5(f).",
+       "topic": "DNAs, cancellations and accurate waiting lists"
+      },
+      {
+       "question": "What does NHS England's plan say validation does?",
+       "kind": "choice",
+       "options": [
+        "Ensures waiting lists are accurate",
+        "Deletes old patients",
+        "Books extra clinics",
+        "Pays staff"
+       ],
+       "answer": "Ensures waiting lists are accurate",
+       "explain": "NHS England: Reforming elective care for patients.",
+       "topic": "DNAs, cancellations and accurate waiting lists"
+      },
+      {
+       "question": "By March 2026, what share of elective care appointments should trusts make viewable and manageable in the NHS App, according to the January 2025 plan?",
+       "kind": "choice",
+       "options": [
+        "At least 70%",
+        "At least 7%",
+        "100%",
+        "At least 50%"
+       ],
+       "answer": "At least 70%",
+       "explain": "NHS England: Reforming elective care for patients.",
+       "topic": "DNAs, cancellations and accurate waiting lists"
+      },
+      {
+       "question": "A patient phones to cancel the day before. How do you record it?",
+       "kind": "choice",
+       "options": [
+        "As a patient cancellation, not a DNA",
+        "As a DNA",
+        "As attended",
+        "You do not record it"
+       ],
+       "answer": "As a patient cancellation, not a DNA",
+       "explain": "Rules suite: cancelling in advance is not a DNA.",
+       "topic": "DNAs, cancellations and accurate waiting lists"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
