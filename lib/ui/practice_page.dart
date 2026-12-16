@@ -76,7 +76,7 @@ class _Refs extends StatelessWidget {
   Widget build(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
-      for (final r in refs)
+      for (final r in refs.where((r) => r.isWebLink))
         TextButton.icon(
           style: TextButton.styleFrom(alignment: Alignment.centerLeft),
           icon: const Icon(Icons.open_in_new, size: 18),
@@ -137,15 +137,23 @@ class PracticeGamePage extends ConsumerStatefulWidget {
 class _PracticeGamePageState extends ConsumerState<PracticeGamePage> {
   String? _working;
 
+  /// Starts a run. With [discard] (Restart), the new run is made first and
+  /// the old one dropped after it, in one transaction: either both happen
+  /// or neither does.
   Future<void> _start(PracticeGame g, String mode, {String? discard}) async {
     setState(() => _working = mode == checkMode ? 'Making a new check…' : 'Making a new practice run…');
     try {
-      final id = await ref.mutate((s) async {
-        if (discard != null) await s.book.discardPlay(discard);
-        return s.book.startPlay(g, mode: mode, today: today());
-      });
+      final id = await ref.mutate(
+        (s) => s.db.transaction(() async {
+          final id = await s.book.startPlay(g, mode: mode, today: today());
+          if (discard != null) await s.book.discardPlay(discard);
+          return id;
+        }),
+      );
       if (mounted) await openPracticeRun(context, g.id, id);
     } catch (e) {
+      // Read the runs again, so the page never shows one that is gone.
+      ref.invalidate(practiceStandingProvider(g.id));
       if (mounted) notify(context, 'Could not start the run: $e', status: KitStatus.warning);
     } finally {
       if (mounted) setState(() => _working = null);
@@ -219,7 +227,18 @@ class _PracticeGamePageState extends ConsumerState<PracticeGamePage> {
                         key: const Key('practice-restart'),
                         icon: const Icon(Icons.restart_alt),
                         label: const Text('Restart'),
-                        onPressed: busy ? null : () => _start(g, open.row.mode, discard: open.row.id),
+                        onPressed: busy
+                            ? null
+                            : () async {
+                                final n = open.choices.length;
+                                final sure = await askSure(
+                                  context,
+                                  'Restart?',
+                                  'Your $n ${n == 1 ? 'choice' : 'choices'} will be lost.',
+                                  action: 'Restart',
+                                );
+                                if (sure && mounted) await _start(g, open.row.mode, discard: open.row.id);
+                              },
                       ),
                     ],
                   ),
@@ -316,10 +335,16 @@ class _PracticeRunPageState extends ConsumerState<PracticeRunPage> {
     final next = [...?_choices, choiceId];
     setState(() => _working = 'Saving your choice…');
     try {
-      await ref.mutate(
+      final play = await ref.mutate(
         (s) => s.book.choosePlay(p.row.id, next, g.model, now: DateTime.now().toUtc().toIso8601String()),
       );
       if (!mounted) return;
+      if (play == null) {
+        // Finished or restarted elsewhere: nothing here can be saved.
+        notify(context, 'This run changed on another device.', status: KitStatus.warning);
+        await Navigator.of(context).maybePop();
+        return;
+      }
       setState(() {
         _choices = next;
         if (!p.isCheck) _feedback = next.length - 1;

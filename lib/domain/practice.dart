@@ -39,6 +39,13 @@ class PracticeRef {
   Map<String, Object> toJson() => {'title': title, 'url': url};
 
   static PracticeRef fromJson(Map j) => PracticeRef(_s(j['title']), _s(j['url']));
+
+  /// Only an https address with a host is shown or opened; anything else
+  /// read back from saved data is dropped.
+  bool get isWebLink {
+    final u = Uri.tryParse(url);
+    return u != null && u.scheme == 'https' && u.host.isNotEmpty;
+  }
 }
 
 /// When a rule applies: the step's kind is one of [kinds] (any when
@@ -115,7 +122,7 @@ class PracticeRule {
     feedback: _s(j['feedback']),
     refs: [
       for (final r in j['refs'] is List ? j['refs'] as List : const [])
-        if (r is Map) PracticeRef.fromJson(r),
+        if (r is Map && PracticeRef.fromJson(r).isWebLink) PracticeRef.fromJson(r),
     ],
     trace: _s(j['trace']),
   );

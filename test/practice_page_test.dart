@@ -99,16 +99,46 @@ void main() {
     expect(find.textContaining('Practice run ·'), findsOneWidget);
     expect(find.textContaining('Check ·'), findsOneWidget);
 
-    // Restart drops the run under way and starts a fresh variant.
+    // Restart asks first; Cancel keeps the run, Restart drops it and starts a fresh variant.
     await app.tap(find.text('Start a practice run'));
+    await app.tap(find.byKey(const Key('practice-begin')));
     final first = await underWay(app);
+    await play(app, lawfulChoices(first.scenario).take(1).toList(), feedback: true);
     await tester.pageBack();
     await app.settle();
     await app.tap(find.byKey(const Key('practice-restart')));
+    expect(find.text('Restart?'), findsOneWidget);
+    expect(find.text('Your 1 choice will be lost.'), findsOneWidget);
+    await app.tapText('Cancel');
+    expect((await underWay(app)).row.id, first.row.id);
+    expect(find.byKey(const Key('practice-continue')), findsOneWidget);
+    await app.tap(find.byKey(const Key('practice-restart')));
+    await app.tap(find.widgetWithText(FilledButton, 'Restart'));
     final second = await underWay(app);
     expect(second.row.id, isNot(first.row.id));
     expect(second.row.seed, isNot(first.row.seed));
+    expect(await tester.runAsync(() => app.book.savedPlay(first.row.id)), isNull);
     expect(find.byKey(const Key('practice-begin')), findsOneWidget);
+    await app.close();
+  });
+
+  testWidgets('a run finished or restarted elsewhere is not saved over; the page goes back', (tester) async {
+    final app = AppHarness(tester)..desktop();
+    await app.open(seed: seed);
+    await app.run();
+    await app.go('Learn');
+    await app.tapText(rtt);
+    await app.tap(find.byKey(const Key('practice-tile-rtt-clock')));
+    await app.tap(find.text('Take the starting check'));
+    await app.tap(find.byKey(const Key('practice-begin')));
+    final run = await underWay(app);
+    // Another device restarts the run; this screen has not heard yet.
+    await tester.runAsync(() => app.book.discardPlay(run.row.id));
+    await app.tap(find.byKey(Key('choice-${lawfulChoices(run.scenario).first}')));
+    expect(find.text('This run changed on another device.'), findsOneWidget);
+    expect(find.byKey(const Key('practice-run')), findsNothing);
+    expect(find.byKey(const Key('practice-game')), findsOneWidget);
+    expect(await tester.runAsync(() => app.book.savedPlay(run.row.id)), isNull);
     await app.close();
   });
 }

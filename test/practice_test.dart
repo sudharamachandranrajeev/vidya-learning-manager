@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:brahma_core/brahma_core.dart';
@@ -210,6 +211,23 @@ void main() {
       expect(a.cases, hasLength(4));
       expect(game.generate(77, cases: 3).cases, hasLength(3));
       expect(PracticeScenario.decode('not json'), isNull);
+    });
+
+    test('saved data keeps only https links; any other address is dropped', () {
+      final j = jsonDecode(game.generate(5, cases: 1).encode()) as Map<String, Object?>;
+      final rule = (j['rules'] as List).first as Map<String, Object?>;
+      rule['refs'] = [
+        {'title': 'Good', 'url': rulesSuiteUrl},
+        {'title': 'Plain', 'url': 'http://example.org/rules'},
+        {'title': 'Script', 'url': 'javascript:alert(1)'},
+        {'title': 'File', 'url': 'file:///etc/passwd'},
+        {'title': 'No host', 'url': 'https:///path'},
+        {'title': 'Junk', 'url': 'not a link'},
+      ];
+      final back = PracticeScenario.decode(jsonEncode(j))!;
+      expect([for (final r in back.rules.first.refs) r.title], ['Good']);
+      expect(const PracticeRef('x', 'http://example.org').isWebLink, isFalse);
+      expect(const PracticeRef('x', rulesSuiteUrl).isWebLink, isTrue);
     });
 
     test('every rule cites its rule number, the GOV.UK rules suite and a ledger row', () {
