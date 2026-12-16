@@ -1,0 +1,1104 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS administrator (Band 2 to 4)",
+  "goal": "Be ready to apply for, and start, an admin job in the NHS in England: receptionist, ward clerk, booking clerk or medical secretary.",
+  "overview": {
+   "job": "NHS administrator, Agenda for Change Band 2 to 4",
+   "personSpec": [
+    "Knows how the NHS in England is organised and who does what",
+    "Understands the NHS Constitution and shows the NHS values at work",
+    "Handles personal information safely and keeps it confidential",
+    "Knows what to do about a data breach or a suspicious request",
+    "Understands common medical terms and abbreviations on letters and clinic lists",
+    "Books appointments and keeps waiting lists accurate under the 18-week referral-to-treatment rules",
+    "Writes clear letters and minutes, and types accurately"
+   ],
+   "entryLevel": "No NHS experience needed. Plain English throughout.",
+   "hours": 37,
+   "schedule": "At 8 to 10 hours a week, about four weeks:\n\n- **Week 1:** Module 1, How the NHS is organised (6 hours), and start Module 2, NHS values (5 hours).\n- **Week 2:** finish Module 2, then Module 3, Information governance (7 hours).\n- **Week 3:** Module 4, Medical terminology (6 hours), and start Module 5, Appointments and RTT (7 hours).\n- **Week 4:** finish Module 5, then Module 6, Typing, minutes and correspondence (6 hours).\n- Take each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Every NHS employer runs its own induction and mandatory training in your first weeks, including data security. Ask your line manager which courses you must finish and by when.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "6. Typing, minutes and correspondence",
+   "kind": "course",
+   "hours": 6,
+   "summary": "This module covers **typing, minutes and correspondence** for NHS admin staff.\n\nYou will learn:\n\n- how to write in **plain English** for patients, following NHS writing guidance, and how the **Accessible Information Standard** works;\n- the national timings for **clinic letters and discharge summaries**, **NHS identity** basics for letters, and NHS style for dates, times and NHS numbers;\n- how to **take and write minutes** that are short, clear and fair, and why NHS minutes may be requested under Freedom of Information;\n- how to build **typing and audio typing** skills with free tools, and where to find fully funded digital skills courses.\n\n**Why it matters for the job:** letters, minutes and messages are what patients and colleagues see of your work. Clear, accurate, on-time writing helps patients act and keeps care moving.",
+   "topics": [
+    {
+     "id": "m6-l1",
+     "title": "Plain English and accessible writing",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain health literacy and why plain English matters.",
+      "By the end you can apply NHS writing rules: short sentences, active voice, no jargon.",
+      "By the end you can write a patient message with one clear action.",
+      "By the end you can list the six steps of the Accessible Information Standard."
+     ],
+     "details": "## Why plain English matters\n\nMany people find health information hard. The NHS digital service manual defines health literacy: \"Health literacy is about a person's ability to understand and use information to make decisions about their health.\" It reports research that \"more than 4 in 10 adults struggle with health content for the public\" and \"more than 6 in 10 adults struggle with health content that includes numbers and statistics\" ([NHS digital service manual: Health literacy](https://service-manual.nhs.uk/content/health-literacy)).\n\nSo if you write letters, texts or notices that patients read, plain English is part of the job.\n\n## How the NHS writes\n\nThe NHS digital service manual sets out how NHS content is written ([NHS digital service manual: How we write](https://service-manual.nhs.uk/content/how-we-write)):\n\n- \"We use plain English and do research to find out which words work best for them.\"\n- \"We use short sentences of up to 20 words.\"\n- \"We use short paragraphs of up to 3 sentences.\"\n- \"We use the active voice, for example \"find a pharmacy\" rather than \"a pharmacy can be found\".\"\n- \"We avoid medical jargon and technical terms.\"\n- \"We aim for a reading age of 9 to 11 years old.\"\n\nThis guide is written for the NHS website. It is still a good model for any message a patient reads.\n\n## Writing messages that work\n\nNHS England Digital's messaging guidance covers texts, app messages and letters ([NHS England Digital: Messaging best practice](https://digital.nhs.uk/services/messaging-best-practice)). Its tips include:\n\n- \"use plain simple English\";\n- \"check your sender name makes it clear who the message is from\";\n- \"make it clear who the message is for, especially if you are writing to someone with a carer\";\n- \"try to only include one action for the recipient to take\";\n- \"put all the information the patient needs to complete the task first\";\n- \"only include extra information if it helps the recipient complete the task\".\n\nIt also warns: \"Patients are less likely to understand a message if it contains clinical terminology, acronyms, and internal NHS language.\"\n\n## Formatting for easy reading\n\nThe service manual's formatting guide says ([NHS digital service manual: Formatting](https://service-manual.nhs.uk/content/formatting)):\n\n- \"Use bold sparingly. Do not use italics or underlining (except for links, which are underlined by default).\"\n- \"Do not use bold to emphasise text.\"\n- \"Bulleted lists should be short and snappy. If possible, limit your list to no more than 6 items.\"\n- headings are written in sentence case.\n\n## Accessible information\n\nSome patients need information in a different format or need support to communicate. NHS England's **Accessible Information Standard** applies to all organisations providing NHS or adult social care services. Its page \"How to meet the standard\" sets out six steps ([NHS England: How to meet the standard](https://www.england.nhs.uk/accessible-information-standard/how-to-meet-the-standard/)):\n\n1. **Ask**: \"find out if people have communication and information needs.\"\n2. **Record**: \"record those needs in a clear and standardised way in electronic or paper based systems.\"\n3. **Flag**: \"use alert systems to generate specific formats or to clearly indicate needs to others.\"\n4. **Share**: \"include records as part of data sharing and treatment and referral processes.\"\n5. **Act**: \"take steps to ensure people's information and communications needs are met.\"\n6. **Review**: \"regularly review needs and ensure records are up to date.\"\n\nAt the desk, you may be the person who asks, records or flags a need, so these steps matter in admin work.\n\nNHS England Digital's messaging guidance adds: \"Digital-first does not mean digital-only.\" It notes that \"letters cannot be used with assistive technology such as screen readers\", and mentions letters in \"large print, braille or translations\" ([NHS England Digital: Messaging best practice](https://digital.nhs.uk/services/messaging-best-practice)).\n\n## A simple check before you send\n\n1. Who is this for? Is that clear at the top?\n2. What must they do? Is it near the start, and is there only one main action?\n3. Are sentences short? Could you cut any word?\n4. Are there unexplained abbreviations or medical words?\n5. Does this patient have a recorded communication need? If so, does this format meet it?\n",
+     "keyTerms": [
+      {
+       "term": "Health literacy",
+       "meaning": "A person's ability to understand and use information to make decisions about their health."
+      },
+      {
+       "term": "Plain English",
+       "meaning": "Clear, simple words that most readers understand first time."
+      },
+      {
+       "term": "Active voice",
+       "meaning": "Writing where the subject does the action, for example \"find a pharmacy\" rather than \"a pharmacy can be found\"."
+      },
+      {
+       "term": "Reading age",
+       "meaning": "The NHS website aims for a reading age of 9 to 11 years old."
+      },
+      {
+       "term": "Accessible Information Standard",
+       "meaning": "An NHS England standard for meeting people's information and communication needs: ask, record, flag, share, act, review."
+      },
+      {
+       "term": "Sentence case",
+       "meaning": "Writing a heading like a normal sentence, with a capital only at the start and for names. The NHS service manual says headings are written in sentence case."
+      }
+     ],
+     "example": "**Situation (made up):** Nina is an admin assistant at the fictional Oakwood Practice. She is asked to update a text reminder that says: \"Pls be advised that your appt has been scheduled. Failure to attend may result in removal from the waiting list. Contact the surgery to rearrange if necessary.\"\n\n**What Nina does, step by step:**\n\n1. **Puts the sender first,** so the patient knows who it is from: \"Oakwood Practice:\".\n2. **Puts the key information first:** the date, time and place.\n3. **Uses one action:** how to change the appointment.\n4. **Cuts jargon and abbreviations** such as \"appt\" and \"Pls be advised\".\n5. **Drafts:** \"Oakwood Practice: You have an appointment on Tuesday 3 March at 2:30pm. If you cannot come, please call us on [practice number].\"\n6. **Asks her manager** to approve it, following local sign-off.\n\n**Why this is right:** The new message is short, clear and has one action, as NHS messaging guidance advises.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "How we write",
+       "url": "https://service-manual.nhs.uk/content/how-we-write",
+       "source": "NHS digital service manual",
+       "section": "The whole page",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Messaging best practice",
+       "url": "https://digital.nhs.uk/services/messaging-best-practice",
+       "source": "NHS England Digital",
+       "section": "Test your messages; accessible and inclusive messages",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "How to meet the standard",
+       "url": "https://www.england.nhs.uk/accessible-information-standard/how-to-meet-the-standard/",
+       "source": "NHS England",
+       "section": "The six steps",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Health literacy",
+       "url": "https://service-manual.nhs.uk/content/health-literacy",
+       "source": "NHS digital service manual",
+       "section": "The whole page",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Rewrite a made-up letter in plain English",
+       "instructions": "1. Copy this made-up paragraph: \"Further to your recent referral, we wish to inform you that an appointment has been allocated for you at the above clinic. It is imperative that you attend punctually, and in the event that you are unable to attend, notification should be provided to the department at the earliest opportunity.\"\n2. Rewrite it in plain English: sentences of 20 words or fewer, active voice, one clear action.\n3. Count the words before and after.",
+       "doneWhen": "Your rewrite has no sentence over 20 words, uses the active voice and has one clear action, and is shorter than the original.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the NHS digital service manual say is the maximum sentence length it uses?",
+       "kind": "choice",
+       "options": [
+        "Up to 20 words",
+        "Up to 50 words",
+        "Up to 5 words",
+        "There is no limit"
+       ],
+       "answer": "Up to 20 words",
+       "explain": "Service manual: \"We use short sentences of up to 20 words.\""
+      },
+      {
+       "question": "Which is in the active voice?",
+       "kind": "choice",
+       "options": [
+        "Find a pharmacy",
+        "A pharmacy can be found",
+        "It is to be found",
+        "A pharmacy may be located by you"
+       ],
+       "answer": "Find a pharmacy",
+       "explain": "Service manual example: \"find a pharmacy\" rather than \"a pharmacy can be found\"."
+      },
+      {
+       "question": "What reading age does the NHS website aim for?",
+       "kind": "choice",
+       "options": [
+        "9 to 11 years old",
+        "16 to 18 years old",
+        "5 to 7 years old",
+        "Degree level"
+       ],
+       "answer": "9 to 11 years old",
+       "explain": "Service manual: \"We aim for a reading age of 9 to 11 years old.\""
+      },
+      {
+       "question": "How many adults struggle with health content for the public, according to research cited by the service manual?",
+       "kind": "choice",
+       "options": [
+        "More than 4 in 10",
+        "Fewer than 1 in 100",
+        "Exactly half",
+        "Nobody"
+       ],
+       "answer": "More than 4 in 10",
+       "explain": "Service manual: \"more than 4 in 10 adults struggle with health content for the public\"."
+      },
+      {
+       "question": "How many actions should a patient message try to include, according to NHS England Digital?",
+       "kind": "choice",
+       "options": [
+        "Only one",
+        "At least five",
+        "As many as possible",
+        "None"
+       ],
+       "answer": "Only one",
+       "explain": "Messaging best practice: \"try to only include one action for the recipient to take\"."
+      },
+      {
+       "question": "Which is the first step of the Accessible Information Standard?",
+       "kind": "choice",
+       "options": [
+        "Ask",
+        "Flag",
+        "Share",
+        "Review"
+       ],
+       "answer": "Ask",
+       "explain": "NHS England: the steps are ask, record, flag, share, act, review."
+      },
+      {
+       "question": "What does the service manual say about italics?",
+       "kind": "choice",
+       "options": [
+        "Do not use italics",
+        "Use italics for emphasis",
+        "Use italics for all headings",
+        "Use italics for dates"
+       ],
+       "answer": "Do not use italics",
+       "explain": "Service manual Formatting: \"Do not use italics or underlining (except for links...)\"."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m6-d1",
+       "question": "How would you adapt your communication for a patient who has difficulty reading?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m6-l2",
+     "title": "Clinic letters and NHS identity basics",
+     "minutes": 70,
+     "outcomes": [
+      "By the end you can state the NHS Standard Contract timings for clinic letters and discharge summaries.",
+      "By the end you can describe NHS identity rules for letterheads and fonts.",
+      "By the end you can write dates, times and NHS numbers in NHS style.",
+      "By the end you can follow safe steps to type a dictated clinic letter."
+     ],
+     "details": "## Letters in admin work\n\nThe National Careers Service says medical secretaries \"type letters, clinical reports, minutes of meetings and do filing\". It also mentions \"a qualification or experience in audio typing along with excellent IT skills\" ([National Careers Service: Medical secretary](https://nationalcareers.service.gov.uk/job-profiles/medical-secretary)). Audio typing means typing from a recording, such as a doctor's dictated clinic letter.\n\n## Clinic letters to GPs: the national rules\n\nThe NHS Standard Contract sets rules for hospitals that send letters to GP practices. NHS England's technical guidance for the 2026/27 contract says ([NHS England: NHS Standard Contract 2026/27 Technical Guidance](https://www.england.nhs.uk/wp-content/uploads/2026/01/08-nhssc-technical-guidance-2627.pdf), paragraph 39.23):\n\n- **Timing:** discharge summaries after inpatient or day case care and A&E attendance \"must be issued to general practice within 24 hours; clinic letters must be issued within seven days\". It adds that this is \"not expressed in Operational Days, but normal calendar days\".\n- **Transmission:** \"Discharge summaries and clinic letters must be sent to general practice only by direct electronic transmission.\"\n- **Structure:** they must be built \"using coded data and standardised clinical headings\", so data can be automatically extracted into GP records.\n\nThe same guidance says: \"A provider is not necessarily required to send a clinic letter to the GP after each individual clinic attendance\". It depends on the clinical circumstances (paragraph 39.26).\n\n**What this means for you:** if you type clinic letters, the seven-day clock is real. Keep your typing queue moving and tell your manager early if it is building up. Use your trust's templates and send letters by the approved electronic route, not by personal email.\n\n## NHS identity basics\n\nThe NHS has national identity guidelines for letters and other materials.\n\n- **Logo:** \"On a letterhead, the NHS organisation's logo should go top right\" ([NHS England: NHS branded letterhead](https://www.england.nhs.uk/nhsidentity/examples/nhs-branded-letterhead/)).\n- **Sites:** a list of the organisation's hospitals or units \"can appear top left or as a footer at the bottom of the page\".\n- **Address:** if the first line of the address is the name of the location of care, it can be highlighted \"in bold or NHS Blue so that it stands out\".\n- **Fonts:** \"Only Frutiger and Arial fonts should be used for NHS communications.\" \"The secondary font, Arial, should be used when Frutiger is not available\" ([NHS England: Do we have to use Frutiger and Arial fonts for everything?](https://www.england.nhs.uk/nhsidentity/faq/do-we-have-to-use-fruitger-and-arial-fonts-for-everything/)).\n\nYour organisation's letter templates should already follow these rules. Do not change logos, fonts or layout in a template.\n\n## Dates, times and numbers\n\nThe NHS digital service manual gives clear rules ([NHS digital service manual: Numbers, measurements, dates and time](https://service-manual.nhs.uk/content/numbers-measurements-dates-time)):\n\n- **Dates:** \"We use this format: 6 August 2018.\" With the day: \"Wednesday 6 August 2018\". \"As far as possible, spell out months in full.\"\n- **Times:** use forms such as 5pm, 5:30pm, midday and midnight. Avoid \"5.00pm or 1700hrs\".\n- **Ranges:** \"We use \"to\" for time, date and numerical ranges, not hyphens or dashes.\"\n- **Numbers:** \"We use numerals for numbers (including 1 and 2).\"\n\nThe NHS number should be written in 3 groups with a single space between them: \"The format is 3 3 4\", for example 999 123 4567 ([NHS digital service manual: A to Z of NHS health writing](https://service-manual.nhs.uk/content/a-to-z-of-nhs-health-writing)).\n\n## Building a good appointment letter\n\nUse your template. Then check:\n\n1. **Who it is for**: the patient's name and address are correct and match the PAS.\n2. **What, when, where**: the clinic, date (for example, Tuesday 3 March 2026), time (for example, 9:30am) and exact place.\n3. **What to do**: one clear action, such as how to change the appointment.\n4. **Plain words**: no unexplained abbreviations (Module 4).\n5. **Format needs**: any recorded communication need is met (Lesson 1).\n6. **Copies**: only the people who need a copy get one (Module 3).\n\n## Typing a dictated clinic letter\n\n1. Use the correct template for the clinic.\n2. Check patient identifiers against the PAS before you start.\n3. Type exactly what is dictated. Do not change clinical meaning.\n4. Mark any word you cannot hear or are unsure of, and query it with the author.\n5. Send the letter for checking and sign-off as your department requires.\n6. Send it by the approved route, and file a copy in the record.\n",
+     "keyTerms": [
+      {
+       "term": "Clinic letter",
+       "meaning": "A letter, usually to the GP, after an outpatient attendance. Under the NHS Standard Contract it must be issued within seven calendar days where one is needed."
+      },
+      {
+       "term": "Discharge summary",
+       "meaning": "A summary sent to the GP after inpatient, day case or A&E care, due within 24 hours under the NHS Standard Contract."
+      },
+      {
+       "term": "Direct electronic transmission",
+       "meaning": "The required route for sending clinic letters and discharge summaries to general practice."
+      },
+      {
+       "term": "Audio typing",
+       "meaning": "Typing from a recording, such as a dictated letter."
+      },
+      {
+       "term": "Frutiger and Arial",
+       "meaning": "The only fonts for NHS communications. Arial is used when Frutiger is not available."
+      },
+      {
+       "term": "NHS Blue",
+       "meaning": "The NHS colour that can be used to highlight the location of care on a letterhead."
+      },
+      {
+       "term": "Calendar days",
+       "meaning": "Every day counts, including weekends. The clinic letter standard uses calendar days."
+      }
+     ],
+     "example": "**Situation (made up):** Grace is a medical secretary at the fictional Elm Park Hospital. On Monday she has 40 clinic letters to type from last Tuesday's and Thursday's clinics. She is off on Friday.\n\n**What Grace does, step by step:**\n\n1. **Works out the deadlines.** Clinic letters must be issued within seven calendar days of the attendance. Last Tuesday's letters must go by tomorrow (Tuesday) at the latest. Thursday's must go by this Thursday.\n2. **Types the oldest letters first,** using the correct template for each clinic.\n3. **Marks unclear words** and queries them with the doctor straight away, so sign-off is not delayed.\n4. **Tells her manager** on Monday morning that she may not finish all of Thursday's letters by Thursday, so help can be arranged.\n5. **Sends signed letters** by the approved electronic route.\n\n**Why this is right:** Grace understands the national timescale, works in order, and raises the risk early instead of missing it quietly.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "NHS branded letterhead",
+       "url": "https://www.england.nhs.uk/nhsidentity/examples/nhs-branded-letterhead/",
+       "source": "NHS England (NHS Identity Guidelines)",
+       "section": "The whole page",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Do we have to use Frutiger and Arial fonts for everything?",
+       "url": "https://www.england.nhs.uk/nhsidentity/faq/do-we-have-to-use-fruitger-and-arial-fonts-for-everything/",
+       "source": "NHS England (NHS Identity Guidelines)",
+       "section": "The whole answer",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Numbers, measurements, dates and time",
+       "url": "https://service-manual.nhs.uk/content/numbers-measurements-dates-time",
+       "source": "NHS digital service manual",
+       "section": "Dates and times",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NHS Standard Contract 2026/27 Technical Guidance",
+       "url": "https://www.england.nhs.uk/wp-content/uploads/2026/01/08-nhssc-technical-guidance-2627.pdf",
+       "source": "NHS England",
+       "section": "Paragraphs 39.23 to 39.26 (discharge summaries and clinic letters)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15
+      },
+      {
+       "type": "practice task",
+       "title": "Format a made-up appointment letter",
+       "instructions": "1. Write a made-up appointment letter for a fictional patient (invent every detail; use an NHS number starting 999).\n2. Write the date in NHS style with the day, and the time in NHS style (for example, 2:30pm).\n3. Write the NHS number in the 3 3 4 format.\n4. Include one clear action and no unexplained abbreviations.\n5. Note where the logo would go on the letterhead, and which font you would use.",
+       "doneWhen": "Your letter uses NHS date, time and number styles, has one action, and notes logo position (top right) and font (Frutiger, or Arial if Frutiger is not available).",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under the NHS Standard Contract technical guidance, within how long must clinic letters be issued to general practice?",
+       "kind": "choice",
+       "options": [
+        "Seven days",
+        "Seven weeks",
+        "24 hours",
+        "One month"
+       ],
+       "answer": "Seven days",
+       "explain": "Technical guidance 39.23: \"clinic letters must be issued within seven days\"."
+      },
+      {
+       "question": "Are those seven days working days or calendar days?",
+       "kind": "choice",
+       "options": [
+        "Normal calendar days",
+        "Operational (working) days",
+        "Hours",
+        "Weekdays only"
+       ],
+       "answer": "Normal calendar days",
+       "explain": "Technical guidance: \"not expressed in Operational Days, but normal calendar days\"."
+      },
+      {
+       "question": "How must clinic letters be sent to general practice under the contract?",
+       "kind": "choice",
+       "options": [
+        "Only by direct electronic transmission",
+        "By fax",
+        "By the patient",
+        "By personal email"
+       ],
+       "answer": "Only by direct electronic transmission",
+       "explain": "Technical guidance: \"only by direct electronic transmission\"."
+      },
+      {
+       "question": "Where should the NHS organisation's logo go on a letterhead?",
+       "kind": "choice",
+       "options": [
+        "Top right",
+        "Top left",
+        "Bottom centre",
+        "Anywhere"
+       ],
+       "answer": "Top right",
+       "explain": "NHS Identity: \"the NHS organisation's logo should go top right\"."
+      },
+      {
+       "question": "Which fonts should be used for NHS communications?",
+       "kind": "choice",
+       "options": [
+        "Only Frutiger and Arial",
+        "Any font the writer likes",
+        "Comic Sans for children",
+        "Times New Roman only"
+       ],
+       "answer": "Only Frutiger and Arial",
+       "explain": "NHS Identity FAQ: \"Only Frutiger and Arial fonts should be used for NHS communications.\""
+      },
+      {
+       "question": "Which date is written in NHS service manual style?",
+       "kind": "choice",
+       "options": [
+        "Wednesday 6 August 2018",
+        "06/08/18",
+        "Wed 6th Aug '18",
+        "August 6th, 2018"
+       ],
+       "answer": "Wednesday 6 August 2018",
+       "explain": "Service manual: \"Wednesday 6 August 2018\"."
+      },
+      {
+       "question": "Which time is written in NHS service manual style?",
+       "kind": "choice",
+       "options": [
+        "5:30pm",
+        "1730hrs",
+        "5.30 p.m.",
+        "17:30:00"
+       ],
+       "answer": "5:30pm",
+       "explain": "Service manual: use 5:30pm; avoid 1700hrs."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m6-d2",
+       "question": "You have a large backlog of letters to type and a deadline. How would you manage your workload?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m6-l3",
+     "title": "Taking and writing minutes",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain what minutes are for.",
+      "By the end you can list what to record: attendance, apologies, decisions and actions.",
+      "By the end you can explain why minutes are not a word-for-word record.",
+      "By the end you can explain why NHS minutes and notes may be requested under FOI."
+     ],
+     "details": "## Minutes are part of admin work\n\nMinute-taking is a common admin task. NHS Health Careers lists \"arranging meetings and taking minutes\" among the tasks of a medical secretary or personal assistant ([NHS Health Careers: Medical secretary/personal assistant](https://www.healthcareers.nhs.uk/explore-roles/administration/medical-secretarypersonal-assistant)). The National Careers Service says medical secretaries type \"minutes of meetings\" ([National Careers Service: Medical secretary](https://nationalcareers.service.gov.uk/job-profiles/medical-secretary)).\n\n## What minutes are\n\nChorley Council's guide describes minutes simply: \"Minutes are simply notes taken during the meeting to remind you what was discussed and agreed\" ([Chorley Council: How to hold meetings](https://chorley.gov.uk/holdingmeetings)). West Dunbartonshire Council says: \"The minute is a record of the meeting\" ([West Dunbartonshire Council: Taking a minute of your meeting](https://www.west-dunbarton.gov.uk/housing/council-housing/tenant-participation/tenants-residents-groups/taking-a-minute-of-your-meeting)).\n\nThese guides are written for community groups, but the basics are the same in the NHS. Your organisation may have its own template and style. Use it.\n\n## What to record\n\nFrom the two council guides:\n\n- **The basics:** \"the name of your group, and the date, time and place of meeting\" ([Chorley Council](https://chorley.gov.uk/holdingmeetings)); \"Who was present, when and where\" ([West Dunbartonshire Council](https://www.west-dunbarton.gov.uk/housing/council-housing/tenant-participation/tenants-residents-groups/taking-a-minute-of-your-meeting)).\n- **Apologies:** record people who said they could not attend. Chorley's guide adds: \"Don't record people who just haven't turned up.\"\n- **Follow the agenda:** \"It should follow the agenda items\" ([West Dunbartonshire Council](https://www.west-dunbarton.gov.uk/housing/council-housing/tenant-participation/tenants-residents-groups/taking-a-minute-of-your-meeting)).\n- **Decisions and actions:** minutes should \"record clearly and simply what decisions were made at the meeting and who is going to carry them out\" ([Chorley Council](https://chorley.gov.uk/holdingmeetings)).\n- **An action column:** \"include an option column stating who is responsible for carrying out decisions made or actions to be done\" ([West Dunbartonshire Council](https://www.west-dunbarton.gov.uk/housing/council-housing/tenant-participation/tenants-residents-groups/taking-a-minute-of-your-meeting)).\n\n## What not to record\n\n\"Minutes are not a blow-by-blow description of what was said\" ([Chorley Council](https://chorley.gov.uk/holdingmeetings)). Summarise the discussion and focus on decisions and actions. West Dunbartonshire's guide says minutes should \"Be short, clear, easy to read and understand\" ([West Dunbartonshire Council](https://www.west-dunbarton.gov.uk/housing/council-housing/tenant-participation/tenants-residents-groups/taking-a-minute-of-your-meeting)).\n\n## Timing and approval\n\n- Write up quickly. Chorley says: \"Don't put the job off for weeks\" ([Chorley Council](https://chorley.gov.uk/holdingmeetings)). West Dunbartonshire says to write up the minute \"as soon as possible after meeting while your memory is still fresh\" ([West Dunbartonshire Council](https://www.west-dunbarton.gov.uk/housing/council-housing/tenant-participation/tenants-residents-groups/taking-a-minute-of-your-meeting)).\n- Circulate in good time: \"The minute should be circulated to all members before the next meeting\" ([West Dunbartonshire Council](https://www.west-dunbarton.gov.uk/housing/council-housing/tenant-participation/tenants-residents-groups/taking-a-minute-of-your-meeting)).\n- Some groups have a \"minutes of the last meeting\" agenda item, where members confirm the previous minutes are accurate ([Chorley Council](https://chorley.gov.uk/holdingmeetings)).\n\n## Minutes in the NHS can be requested\n\nNHS bodies are public authorities under the Freedom of Information Act. The ICO says: \"Public authorities include government departments, local authorities, the NHS, state schools and police forces.\" It also says: \"The Act covers all recorded information held by a public authority.\" This is \"not limited to official documents and it covers, for example, drafts, emails, notes, recordings of telephone conversations and CCTV recordings\" ([ICO: What is the FOI Act and are we covered?](https://ico.org.uk/for-organisations/foi/what-is-the-foi-act-and-are-we-covered/)). The ICO adds that \"Anyone can make a freedom of information request\".\n\nThe ICO's publication scheme guide lists \"minutes of meetings\" among information that should be routinely available. It says: \"The ICO would normally expect you to publish redacted minutes of meetings\" ([ICO: Publication schemes: a guide](https://ico.org.uk/for-organisations/foi/publication-schemes-a-guide/)).\n\n**What this means for you:** write minutes as if anyone could read them one day, because they might. Be accurate, neutral and professional. Your rough notes may count as recorded information too, so keep or dispose of them in line with your organisation's records policy.\n\n## Confidentiality in minutes\n\nSome NHS meetings discuss patients or staff. Use only the personal details the minutes need (Module 3). Follow your organisation's rules for confidential items, which may be recorded separately.\n\n## A simple minute template\n\n1. Title, date, time, place.\n2. Present; apologies; in attendance.\n3. Minutes of the last meeting: agreed or amended.\n4. One numbered section per agenda item: short summary, decision, action.\n5. Action table: action, owner, due date.\n6. Date of next meeting.\n",
+     "keyTerms": [
+      {
+       "term": "Minutes",
+       "meaning": "Notes taken during a meeting to record what was discussed and agreed."
+      },
+      {
+       "term": "Apologies",
+       "meaning": "People who told the group in advance that they could not attend."
+      },
+      {
+       "term": "Action",
+       "meaning": "A task agreed at a meeting, with a named person responsible."
+      },
+      {
+       "term": "Action column",
+       "meaning": "A column in the minutes showing who is responsible for each decision or action."
+      },
+      {
+       "term": "Freedom of Information Act",
+       "meaning": "A law that lets anyone request recorded information held by public authorities, including the NHS."
+      },
+      {
+       "term": "Publication scheme",
+       "meaning": "A public authority's commitment to make certain information, such as minutes of meetings, routinely available."
+      }
+     ],
+     "example": "**Situation (made up):** Tom is an admin assistant at the fictional Birchwood Community Trust. He takes minutes at a team meeting. One item becomes a long debate about car parking, with several people speaking.\n\n**What Tom does, step by step:**\n\n1. **Does not record every comment.** Minutes are not a blow-by-blow account.\n2. **Waits for the outcome.** When the chair sums up, Tom notes the decision: \"Team agreed to trial a car-share rota from 1 May.\"\n3. **Records the action and owner:** \"Action: set up rota. Owner: R. Patel. Due: 24 April.\"\n4. **Writes up the minutes the next day,** while his memory is fresh.\n5. **Sends the draft to the chair to check,** following local practice, and then circulates them before the next meeting.\n\n**Why this is right:** The minutes are short, clear and neutral. They show what was decided and who will do it. They could be read by anyone without embarrassment.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "How to hold meetings",
+       "url": "https://chorley.gov.uk/holdingmeetings",
+       "source": "Chorley Council (council website)",
+       "section": "Minutes",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Taking a minute of your meeting",
+       "url": "https://www.west-dunbarton.gov.uk/housing/council-housing/tenant-participation/tenants-residents-groups/taking-a-minute-of-your-meeting",
+       "source": "West Dunbartonshire Council (council website)",
+       "section": "The whole page",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What is the FOI Act and are we covered?",
+       "url": "https://ico.org.uk/for-organisations/foi/what-is-the-foi-act-and-are-we-covered/",
+       "source": "Information Commissioner's Office (ICO)",
+       "section": "Recorded information and who is covered",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Publication schemes: a guide",
+       "url": "https://ico.org.uk/for-organisations/foi/publication-schemes-a-guide/",
+       "source": "Information Commissioner's Office (ICO)",
+       "section": "Minutes of meetings",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Minute a made-up meeting",
+       "instructions": "1. Watch or listen to any short public meeting recording you can find for free, such as a local council meeting, or role-play a 15-minute team meeting with a friend using a made-up agenda.\n2. Take minutes using the six-part template in the notes.\n3. Keep each item summary to 3 sentences or fewer.\n4. Add an action table with owner and due date.\n5. Read it back: would it be fair and professional if anyone read it?",
+       "doneWhen": "You have one page of minutes with attendance, numbered items, decisions and an action table, with no blow-by-blow quotes.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to Chorley Council's guide, what are minutes?",
+       "kind": "choice",
+       "options": [
+        "Notes taken during the meeting to remind you what was discussed and agreed",
+        "A word-for-word transcript",
+        "A personal diary",
+        "A list of attendees only"
+       ],
+       "answer": "Notes taken during the meeting to remind you what was discussed and agreed",
+       "explain": "Chorley Council: \"Minutes are simply notes taken during the meeting to remind you what was discussed and agreed\"."
+      },
+      {
+       "question": "Should minutes be a blow-by-blow description of what was said?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only for long meetings",
+        "Only if the chair asks"
+       ],
+       "answer": "No",
+       "explain": "Chorley Council: \"Minutes are not a blow-by-blow description of what was said.\""
+      },
+      {
+       "question": "Which should minutes record clearly?",
+       "kind": "choice",
+       "options": [
+        "What decisions were made and who is going to carry them out",
+        "Every joke told",
+        "People's private opinions of each other",
+        "Only the start time"
+       ],
+       "answer": "What decisions were made and who is going to carry them out",
+       "explain": "Chorley Council guide."
+      },
+      {
+       "question": "Should you record as apologies people who just did not turn up?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only if they are senior",
+        "Only on Fridays"
+       ],
+       "answer": "No",
+       "explain": "Chorley Council: \"Don't record people who just haven't turned up.\""
+      },
+      {
+       "question": "Does the Freedom of Information Act cover drafts and notes held by NHS bodies?",
+       "kind": "choice",
+       "options": [
+        "Yes, it covers all recorded information, including drafts and notes",
+        "No, only final documents",
+        "No, the NHS is exempt",
+        "Only emails"
+       ],
+       "answer": "Yes, it covers all recorded information, including drafts and notes",
+       "explain": "ICO: the Act covers all recorded information, including drafts, emails and notes."
+      },
+      {
+       "question": "When should you write up minutes?",
+       "kind": "choice",
+       "options": [
+        "As soon as possible, while your memory is fresh",
+        "A month later",
+        "Only if someone asks",
+        "Just before the next meeting"
+       ],
+       "answer": "As soon as possible, while your memory is fresh",
+       "explain": "West Dunbartonshire Council: write up the minute as soon as possible after the meeting."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m6-d3",
+       "question": "Have you taken minutes before? How do you make sure they are accurate and useful?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m6-l4",
+     "title": "Typing skills and free practice",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can name the three skills involved in touch typing.",
+      "By the end you can set up a good typing posture and break routine.",
+      "By the end you can use a free tool to practise typing and track your speed.",
+      "By the end you can practise audio typing for free."
+     ],
+     "details": "## Why typing matters\n\nTyping is a key skill in many admin jobs. The National Careers Service says medical secretaries \"type letters, clinical reports, minutes of meetings and do filing\". Some employers ask for \"a qualification or experience in audio typing along with excellent IT skills\". It also lists the skill \"to be able to use a computer and the main software packages competently\" ([National Careers Service: Medical secretary](https://nationalcareers.service.gov.uk/job-profiles/medical-secretary)). The page does not set a typing speed. Check each job advert for what the employer wants.\n\n## Three skills in one\n\nMonmouthshire County Council's touch typing page says: \"There are three skills involved in touch typing.\" It lists them as knowing the keyboard layout, typing accurately and typing quickly. It also warns: \"Don't overload the user by trying to teach them too many skills at once\" ([Monmouthshire County Council: Touchtyping](https://www.monmouthshire.gov.uk/touchtyping/)).\n\nThe page does not set a fixed order, but one program it describes teaches the keyboard layout first, then accuracy, then speed. This course suggests the same order: the layout first, then accuracy, then speed.\n\n## Sit well and take breaks\n\nDevon County Council's keyboard skills page says: \"When typing make sure you are sitting up straight, your feet flat on the floor.\" It also stresses good posture from the start and \"the habit of taking regular breaks\". Its first rule is to \"Use two hands on the keyboard where physically possible\" ([Devon County Council: Developing keyboard skills](https://www.devon.gov.uk/support-schools-settings/send/areas-of-need/sensory-and-or-physical/send-it/developing-keyboard-skills/)).\n\nIf you have pain or a health condition that affects typing, tell your manager.\n\n## Free practice: TypingClub\n\nTypingClub is a free touch typing website. Its home page says: \"TypingClub is (and will always be) free for both individuals and schools.\" It also says: \"You do not need to create an account\" ([TypingClub](https://www.typingclub.com/)). An account is optional; it lets you save your progress.\n\nDevon County Council names TypingClub in its guide to using a typing tutor ([Devon County Council: Using a Typing Tutor: Typing Club](https://www.devon.gov.uk/support-schools-settings/send/areas-of-need/sensory-and-or-physical/send-it/developing-keyboard-skills/using-a-typing-tutor-typing-club/)). It says the tool shows \"the correct hand posture on every key as you type\" ([Devon County Council: Developing keyboard skills](https://www.devon.gov.uk/support-schools-settings/send/areas-of-need/sensory-and-or-physical/send-it/developing-keyboard-skills/)).\n\n## A simple weekly plan\n\nYou study 8 to 10 hours a week. Try this:\n\n1. **Short daily sessions.** 15 to 20 minutes of typing lessons, most days.\n2. **Accuracy first.** Do not move to the next lesson until you are accurate.\n3. **Real admin text.** Once a week, type a made-up clinic letter or minutes from this module.\n4. **Track progress.** Once a week, time yourself for 5 minutes. Count the words you typed correctly and divide by 5. That is your words per minute. Write it down.\n\n## Audio typing practice\n\nAudio typing means typing from a recording. To practise for free:\n\n1. Ask a friend to read a made-up clinic letter aloud and record it on a phone.\n2. Play it back and type it, pausing as needed.\n3. Compare your text to the original. Mark every error.\n4. Note words you misheard. Check the spelling of medical words against official sources (Module 4).\n\nAt work, your employer will train you on its own dictation system.\n\n## Free digital skills qualifications\n\nIf you want to build wider computer skills, GOV.UK says adults \"aged 19 and over\" who are assessed as lacking essential digital skills can get fully funded study in England. The qualifications are \"Essential Digital Skills qualifications (EDSQs)\" and \"Digital Functional Skills qualifications (FSQs)\", at \"entry level and level 1\". In most cases \"you will need to be resident in England on the day learning starts\" ([GOV.UK: Fully-funded qualifications for adults with low digital skills](https://www.gov.uk/guidance/free-qualifications-for-adults-with-low-digital-skills), last updated 14 March 2024). To find a course, contact the National Careers Service.\n\n## Paid qualifications\n\nThe National Careers Service mentions AMSPAR qualifications such as the \"Level 2 Certificate and Diploma in Medical Administration\" and a \"Certificate in Medical Terminology\" ([National Careers Service: Medical secretary](https://nationalcareers.service.gov.uk/job-profiles/medical-secretary)). These are optional. Their prices were not checked for this course, so none are listed, and you do not need them to complete this course.\n",
+     "keyTerms": [
+      {
+       "term": "Touch typing",
+       "meaning": "Typing using the keyboard layout from memory. It involves three skills: layout, accuracy and speed."
+      },
+      {
+       "term": "Audio typing",
+       "meaning": "Typing from a recording, such as a dictated letter."
+      },
+      {
+       "term": "Words per minute",
+       "meaning": "Words typed correctly divided by the minutes taken."
+      },
+      {
+       "term": "TypingClub",
+       "meaning": "A free touch typing website. You do not need an account to start."
+      },
+      {
+       "term": "EDSQ",
+       "meaning": "Essential Digital Skills qualification, fully funded in England for eligible adults aged 19 and over."
+      }
+     ],
+     "example": "**Situation (made up):** Kofi wants to apply for a medical secretary job at the fictional Ashford Trust. The advert asks for good typing and audio typing.\n\n**What Kofi does, step by step:**\n\n1. **Checks his starting point.** He types a made-up letter for 5 minutes, counts correct words, and divides by 5.\n2. **Uses TypingClub** for 20 minutes most days, focusing on accuracy before speed.\n3. **Sits well** with feet flat on the floor and takes regular breaks.\n4. **Practises audio typing** each weekend from recordings a friend makes of made-up clinic letters.\n5. **Re-tests every week** and records his words per minute and errors.\n6. **Writes about it** in his application: what he practised, how often, and how he improved.\n\n**Why this is right:** Kofi uses free tools, builds accuracy first, and can give real evidence of progress at interview.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "TypingClub",
+       "url": "https://www.typingclub.com/",
+       "source": "TypingClub",
+       "section": "Start the first lessons (no account needed)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Developing keyboard skills",
+       "url": "https://www.devon.gov.uk/support-schools-settings/send/areas-of-need/sensory-and-or-physical/send-it/developing-keyboard-skills/",
+       "source": "Devon County Council (council website)",
+       "section": "Posture and the typing tutor section",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Fully-funded qualifications for adults with low digital skills",
+       "url": "https://www.gov.uk/guidance/free-qualifications-for-adults-with-low-digital-skills",
+       "source": "GOV.UK",
+       "section": "Who can get funded study",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Touchtyping",
+       "url": "https://www.monmouthshire.gov.uk/touchtyping/",
+       "source": "Monmouthshire County Council (council website)",
+       "section": "The three skills involved in touch typing",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "One-week typing log",
+       "instructions": "1. Day 1: type a made-up clinic letter for 5 minutes. Count correct words and divide by 5. Record your words per minute and number of errors.\n2. Days 2 to 6: do 15 to 20 minutes of TypingClub lessons each day. Do not move on until you are accurate.\n3. Day 7: repeat the 5-minute test with a new made-up letter.\n4. Write two lines on what improved and what you will practise next week.",
+       "doneWhen": "You have a 7-day log with a start and end speed, error counts and a next-step note.",
+       "minutes": 120,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to Monmouthshire County Council, how many skills are involved in touch typing?",
+       "kind": "choice",
+       "options": [
+        "Three",
+        "One",
+        "Ten",
+        "Five"
+       ],
+       "answer": "Three",
+       "explain": "Monmouthshire: \"There are three skills involved in touch typing.\""
+      },
+      {
+       "question": "What posture does Devon County Council advise when typing?",
+       "kind": "choice",
+       "options": [
+        "Sitting up straight with your feet flat on the floor",
+        "Leaning back with feet on the desk",
+        "Standing on one leg",
+        "Slouching forward"
+       ],
+       "answer": "Sitting up straight with your feet flat on the floor",
+       "explain": "Devon: \"sitting up straight, your feet flat on the floor\"."
+      },
+      {
+       "question": "Do you need an account to start using TypingClub?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, a paid account",
+        "Yes, an NHS email",
+        "Only for schools"
+       ],
+       "answer": "No",
+       "explain": "TypingClub: \"You do not need to create an account.\""
+      },
+      {
+       "question": "How do you work out your words per minute from a 5-minute test?",
+       "kind": "choice",
+       "options": [
+        "Divide the words typed correctly by 5",
+        "Multiply the words by 5",
+        "Count the errors only",
+        "Divide 5 by the words"
+       ],
+       "answer": "Divide the words typed correctly by 5",
+       "explain": "The notes: count correct words and divide by the minutes."
+      },
+      {
+       "question": "What is audio typing?",
+       "kind": "choice",
+       "options": [
+        "Typing from a recording, such as a dictated letter",
+        "Typing while listening to music",
+        "Typing very loudly",
+        "Reading a letter aloud"
+       ],
+       "answer": "Typing from a recording, such as a dictated letter",
+       "explain": "The notes define audio typing as typing from a recording."
+      },
+      {
+       "question": "Who can get fully funded essential digital skills study in England, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "Adults aged 19 and over assessed as lacking essential digital skills",
+        "Only NHS staff",
+        "Only people under 16",
+        "Anyone worldwide"
+       ],
+       "answer": "Adults aged 19 and over assessed as lacking essential digital skills",
+       "explain": "GOV.UK: Fully-funded qualifications for adults with low digital skills."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m6-d4",
+       "question": "How would you describe your typing and IT skills, and what have you done to improve them?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m6-test",
+     "title": "Module 6 test",
+     "minutes": 25,
+     "details": "This test covers plain English and accessible writing, clinic letters and NHS identity basics, taking and writing minutes, and typing skills and free practice. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a correspondence portfolio",
+       "instructions": "Build a small portfolio of made-up documents (invent every name and detail).\n\n1. **A patient appointment letter** in NHS style: date with day, time like 2:30pm, NHS number 3 3 4 (starting 999), one clear action, no unexplained abbreviations.\n2. **A typed clinic letter** from a recording a friend makes of a made-up dictation, with any unclear words marked as queries.\n3. **Minutes** of a 15-minute role-play meeting, with numbered items, decisions and an action table.\n4. **A plain-English text reminder** of 30 words or fewer.\n5. **Your typing log** showing start and end words per minute.\n6. Add a short checklist showing which NHS guidance each document follows, with sources.",
+       "doneWhen": "You have all five documents and a checklist that links each one to the official guidance it follows.",
+       "minutes": 120,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the NHS digital service manual define health literacy?",
+       "kind": "choice",
+       "options": [
+        "A person's ability to understand and use information to make decisions about their health",
+        "The ability to read medical textbooks",
+        "A qualification for doctors",
+        "A type of reading test"
+       ],
+       "answer": "A person's ability to understand and use information to make decisions about their health",
+       "explain": "Service manual: Health literacy.",
+       "topic": "Plain English and accessible writing"
+      },
+      {
+       "question": "What does the service manual say about paragraph length?",
+       "kind": "choice",
+       "options": [
+        "Short paragraphs of up to 3 sentences",
+        "Paragraphs of at least 10 sentences",
+        "One paragraph per page",
+        "No paragraphs"
+       ],
+       "answer": "Short paragraphs of up to 3 sentences",
+       "explain": "Service manual: How we write.",
+       "topic": "Plain English and accessible writing"
+      },
+      {
+       "question": "How many adults struggle with health content that includes numbers and statistics, according to research cited by the service manual?",
+       "kind": "choice",
+       "options": [
+        "More than 6 in 10",
+        "Fewer than 1 in 10",
+        "None",
+        "Exactly 2 in 10"
+       ],
+       "answer": "More than 6 in 10",
+       "explain": "Service manual: Health literacy.",
+       "topic": "Plain English and accessible writing"
+      },
+      {
+       "question": "Which step of the Accessible Information Standard means using alert systems to indicate needs to others?",
+       "kind": "choice",
+       "options": [
+        "Flag",
+        "Ask",
+        "Review",
+        "Share"
+       ],
+       "answer": "Flag",
+       "explain": "NHS England: How to meet the standard.",
+       "topic": "Plain English and accessible writing"
+      },
+      {
+       "question": "Who does the Accessible Information Standard apply to?",
+       "kind": "choice",
+       "options": [
+        "All organisations providing NHS or adult social care services",
+        "Only GP practices",
+        "Only private hospitals",
+        "Only ambulance services"
+       ],
+       "answer": "All organisations providing NHS or adult social care services",
+       "explain": "NHS England: How to meet the standard.",
+       "topic": "Plain English and accessible writing"
+      },
+      {
+       "question": "What does NHS England Digital say about digital-first?",
+       "kind": "choice",
+       "options": [
+        "Digital-first does not mean digital-only",
+        "Digital-first means no letters ever",
+        "Digital is banned",
+        "Only email is allowed"
+       ],
+       "answer": "Digital-first does not mean digital-only",
+       "explain": "Messaging best practice.",
+       "topic": "Plain English and accessible writing"
+      },
+      {
+       "question": "Where should the sender be made clear in a patient message?",
+       "kind": "choice",
+       "options": [
+        "The sender name should make it clear who the message is from",
+        "It should be hidden",
+        "At the very end only",
+        "It does not matter"
+       ],
+       "answer": "The sender name should make it clear who the message is from",
+       "explain": "Messaging best practice.",
+       "topic": "Plain English and accessible writing"
+      },
+      {
+       "question": "Within how long must discharge summaries after inpatient care be issued to general practice under the contract guidance?",
+       "kind": "choice",
+       "options": [
+        "24 hours",
+        "Seven days",
+        "One month",
+        "Six weeks"
+       ],
+       "answer": "24 hours",
+       "explain": "NHS Standard Contract 2026/27 Technical Guidance 39.23.",
+       "topic": "Clinic letters and NHS identity basics"
+      },
+      {
+       "question": "Must a provider always send a clinic letter after every clinic attendance?",
+       "kind": "choice",
+       "options": [
+        "No, it depends on the clinical circumstances",
+        "Yes, always",
+        "Only for new patients",
+        "Only on request"
+       ],
+       "answer": "No, it depends on the clinical circumstances",
+       "explain": "Technical guidance 39.26.",
+       "topic": "Clinic letters and NHS identity basics"
+      },
+      {
+       "question": "When should Arial be used for NHS communications?",
+       "kind": "choice",
+       "options": [
+        "When Frutiger is not available",
+        "Never",
+        "Only for children",
+        "Only for headings"
+       ],
+       "answer": "When Frutiger is not available",
+       "explain": "NHS Identity FAQ.",
+       "topic": "Clinic letters and NHS identity basics"
+      },
+      {
+       "question": "Where can a list of the organisation's hospitals or units appear on a letterhead?",
+       "kind": "choice",
+       "options": [
+        "Top left or as a footer",
+        "Top right over the logo",
+        "In the middle of the letter",
+        "On the envelope only"
+       ],
+       "answer": "Top left or as a footer",
+       "explain": "NHS Identity: NHS branded letterhead.",
+       "topic": "Clinic letters and NHS identity basics"
+      },
+      {
+       "question": "What does the service manual use for time and date ranges?",
+       "kind": "choice",
+       "options": [
+        "The word \"to\"",
+        "A hyphen",
+        "A slash",
+        "An ampersand"
+       ],
+       "answer": "The word \"to\"",
+       "explain": "Service manual: Numbers, measurements, dates and time.",
+       "topic": "Clinic letters and NHS identity basics"
+      },
+      {
+       "question": "Which is the correct NHS number format?",
+       "kind": "choice",
+       "options": [
+        "3 3 4, for example 999 123 4567",
+        "4 4 2",
+        "One block of 10 digits",
+        "2 4 4"
+       ],
+       "answer": "3 3 4, for example 999 123 4567",
+       "explain": "Service manual A to Z: NHS number.",
+       "topic": "Clinic letters and NHS identity basics"
+      },
+      {
+       "question": "You cannot hear a word in a dictated clinic letter. What should you do?",
+       "kind": "choice",
+       "options": [
+        "Mark it and query it with the author",
+        "Guess the word",
+        "Leave a blank and send",
+        "Rewrite the sentence"
+       ],
+       "answer": "Mark it and query it with the author",
+       "explain": "Typing a dictated letter: query unclear words.",
+       "topic": "Clinic letters and NHS identity basics"
+      },
+      {
+       "question": "What does West Dunbartonshire Council say minutes should follow?",
+       "kind": "choice",
+       "options": [
+        "The agenda items",
+        "The order people arrived",
+        "Alphabetical order",
+        "The chair's mood"
+       ],
+       "answer": "The agenda items",
+       "explain": "West Dunbartonshire Council.",
+       "topic": "Taking and writing minutes"
+      },
+      {
+       "question": "What should an action column in minutes show?",
+       "kind": "choice",
+       "options": [
+        "Who is responsible for carrying out decisions or actions",
+        "The weather",
+        "Each person's job title only",
+        "The room number"
+       ],
+       "answer": "Who is responsible for carrying out decisions or actions",
+       "explain": "West Dunbartonshire Council.",
+       "topic": "Taking and writing minutes"
+      },
+      {
+       "question": "When should minutes be circulated, according to West Dunbartonshire Council?",
+       "kind": "choice",
+       "options": [
+        "To all members before the next meeting",
+        "Never",
+        "A year later",
+        "Only to the chair"
+       ],
+       "answer": "To all members before the next meeting",
+       "explain": "West Dunbartonshire Council.",
+       "topic": "Taking and writing minutes"
+      },
+      {
+       "question": "Who can make a freedom of information request?",
+       "kind": "choice",
+       "options": [
+        "Anyone",
+        "Only UK citizens",
+        "Only NHS staff",
+        "Only journalists"
+       ],
+       "answer": "Anyone",
+       "explain": "ICO: \"Anyone can make a freedom of information request\".",
+       "topic": "Taking and writing minutes"
+      },
+      {
+       "question": "What does the ICO normally expect about minutes of meetings?",
+       "kind": "choice",
+       "options": [
+        "That redacted minutes are published",
+        "That minutes are destroyed",
+        "That minutes are never written",
+        "That only drafts are published"
+       ],
+       "answer": "That redacted minutes are published",
+       "explain": "ICO: Publication schemes: a guide.",
+       "topic": "Taking and writing minutes"
+      },
+      {
+       "question": "Which job does NHS Health Careers list for a medical secretary or PA?",
+       "kind": "choice",
+       "options": [
+        "Arranging meetings and taking minutes",
+        "Performing surgery",
+        "Prescribing medicines",
+        "Driving ambulances"
+       ],
+       "answer": "Arranging meetings and taking minutes",
+       "explain": "NHS Health Careers: Medical secretary/personal assistant.",
+       "topic": "Taking and writing minutes"
+      },
+      {
+       "question": "Which order does the lesson suggest for learning to type?",
+       "kind": "choice",
+       "options": [
+        "Layout, then accuracy, then speed",
+        "Speed, then accuracy, then layout",
+        "Speed only",
+        "Accuracy only"
+       ],
+       "answer": "Layout, then accuracy, then speed",
+       "explain": "The lesson suggests this order. Monmouthshire lists the three skills, warns against teaching too many at once, and describes a program that teaches layout, then accuracy, then speed.",
+       "topic": "Typing skills and free practice"
+      },
+      {
+       "question": "What does Devon County Council's first keyboard rule say?",
+       "kind": "choice",
+       "options": [
+        "Use two hands on the keyboard where physically possible",
+        "Use one finger only",
+        "Look at the keys all the time",
+        "Type as fast as possible"
+       ],
+       "answer": "Use two hands on the keyboard where physically possible",
+       "explain": "Devon County Council: Developing keyboard skills.",
+       "topic": "Typing skills and free practice"
+      },
+      {
+       "question": "How much does TypingClub cost for individuals?",
+       "kind": "choice",
+       "options": [
+        "It is free",
+        "£10 a month",
+        "£100 a year",
+        "It depends on your band"
+       ],
+       "answer": "It is free",
+       "explain": "TypingClub: free for individuals and schools.",
+       "topic": "Typing skills and free practice"
+      },
+      {
+       "question": "You type 150 correct words in a 5-minute test. What is your speed?",
+       "kind": "choice",
+       "options": [
+        "30 words per minute",
+        "150 words per minute",
+        "750 words per minute",
+        "5 words per minute"
+       ],
+       "answer": "30 words per minute",
+       "explain": "150 divided by 5 is 30.",
+       "topic": "Typing skills and free practice"
+      },
+      {
+       "question": "Which qualifications does GOV.UK list as fully funded for eligible adults with low digital skills?",
+       "kind": "choice",
+       "options": [
+        "Essential Digital Skills qualifications and Digital Functional Skills qualifications",
+        "University degrees",
+        "Driving licences",
+        "Medical degrees"
+       ],
+       "answer": "Essential Digital Skills qualifications and Digital Functional Skills qualifications",
+       "explain": "GOV.UK: Fully-funded qualifications for adults with low digital skills.",
+       "topic": "Typing skills and free practice"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
