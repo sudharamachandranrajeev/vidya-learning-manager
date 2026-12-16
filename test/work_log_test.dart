@@ -388,7 +388,7 @@ void main() {
     }
 
     test('schema 13 declares and syncs bridge_work_log; Vidya never writes it', () async {
-      expect(book.db.schemaVersion, 13);
+      expect(book.db.schemaVersion, greaterThanOrEqualTo(13));
       expect(book.db.syncedTables, contains('bridge_work_log'));
       await book.refreshWorkLog();
       expect(await book.db.select(book.db.bridgeWorkLog).get(), isEmpty);

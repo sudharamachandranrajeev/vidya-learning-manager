@@ -26,6 +26,7 @@ part 'database.g.dart';
     LearnJourneys,
     LearnFactSources,
     LearnFacts,
+    LearnPlays,
     LearnUnlocks,
     LearnCards,
     LearnReviews,
@@ -61,6 +62,7 @@ class AppDatabase extends _$AppDatabase with SyncedDatabase {
     'learn_journeys',
     'learn_fact_sources',
     'learn_facts',
+    'learn_plays',
     'learn_unlocks',
     'learn_cards',
     'learn_reviews',
@@ -71,7 +73,7 @@ class AppDatabase extends _$AppDatabase with SyncedDatabase {
   ];
 
   @override
-  int get schemaVersion => 13;
+  int get schemaVersion => 14;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -85,6 +87,7 @@ class AppDatabase extends _$AppDatabase with SyncedDatabase {
         ..._v10Indexes,
         ..._v11Indexes,
         ..._v12Indexes,
+        ..._v14Indexes,
       ]) {
         await customStatement(sql);
       }
@@ -218,6 +221,16 @@ class AppDatabase extends _$AppDatabase with SyncedDatabase {
             .get();
         if (!tables.contains(bridgeWorkLog.actualTableName)) await m.createTable(bridgeWorkLog);
       }
+      if (from < 14) {
+        // Practice game runs. A new table only: no row is touched.
+        final tables = await customSelect("SELECT name FROM sqlite_master WHERE type = 'table'")
+            .map((r) => r.read<String>('name'))
+            .get();
+        if (!tables.contains(learnPlays.actualTableName)) await m.createTable(learnPlays);
+        for (final sql in _v14Indexes) {
+          await customStatement(sql);
+        }
+      }
     },
   );
 
@@ -293,4 +306,7 @@ class AppDatabase extends _$AppDatabase with SyncedDatabase {
     'CREATE INDEX IF NOT EXISTS learn_fact_sources_program ON learn_fact_sources (program_id)',
     'CREATE INDEX IF NOT EXISTS learn_facts_program ON learn_facts (program_id)',
   ];
+
+  // Added in version 14.
+  static const _v14Indexes = ['CREATE INDEX IF NOT EXISTS learn_plays_game ON learn_plays (game)'];
 }
