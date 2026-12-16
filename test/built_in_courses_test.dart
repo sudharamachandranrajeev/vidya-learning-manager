@@ -72,6 +72,16 @@ void main() {
     });
   }
 
+  test('every bundled plan file belongs to a listed course (no stray, unreviewed modules)', () {
+    final listed = {for (final c in builtInCourses) ...c.modules};
+    final files = Directory('assets/plans')
+        .listSync(recursive: true)
+        .whereType<File>()
+        .map((f) => f.path.replaceAll(r'\', '/'))
+        .where((p) => p.endsWith('.json'));
+    expect(files.where((p) => !listed.contains(p)), isEmpty);
+  });
+
   test('a lesson written by AI says so', () async {
     for (final c in builtInCourses) {
       for (final p in await loadBuiltIn(c, readAsset)) {
