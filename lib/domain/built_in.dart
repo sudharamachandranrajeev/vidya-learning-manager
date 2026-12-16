@@ -88,6 +88,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/nhs-interviews/module-3.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Project coordinator and administrator',
+    about: 'The role, planning, RAID and change logs, status reports, meetings and stakeholders.',
+    modules: [
+      'assets/plans/project-coordinator/module-1.json',
+      'assets/plans/project-coordinator/module-2.json',
+      'assets/plans/project-coordinator/module-3.json',
+      'assets/plans/project-coordinator/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

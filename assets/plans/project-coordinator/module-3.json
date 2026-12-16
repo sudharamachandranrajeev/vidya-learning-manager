@@ -1,0 +1,1091 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Project coordinator and administrator",
+  "goal": "Move into project support: understand the role, plan work, keep RAID and change logs, report status, run meetings and keep stakeholders informed.",
+  "overview": {
+   "job": "Project coordinator, project administrator or project support officer, in the NHS or elsewhere",
+   "personSpec": [
+    "Understands the project support role, project life cycle and who does what",
+    "Builds a scope, work breakdown and simple schedule with milestones and dependencies",
+    "Keeps RAID, change and action logs and writes status and highlight reports with RAG ratings",
+    "Runs agendas, minutes and action tracking, and keeps stakeholders informed"
+   ],
+   "entryLevel": "No project experience needed. Admin or digital work experience helps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask to shadow a project or programme office, and offer to keep a RAID log or minutes for a small project.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Control",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers the logs and reports that keep a project under control.\n\nYou will learn how to:\n\n- **keep a risk log**, scoring risks by impact and likelihood;\n- **run a RAID log** of risks, assumptions, issues and dependencies;\n- **take a change request through change control**, and keep an action log;\n- **draft status and highlight reports** with honest RAG ratings.\n\nThe main sources are the Association for Project Management (APM), the government standard GovS 002, NHS QSIR tools and GOV.UK reports on government major projects. All people and organisations in the examples are made up.\n\n**Why it matters for the job:** the government Project Support Officer profile includes maintaining risk and issue logs, project controls and project reports.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "Risks and the risk log",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can explain what a risk is, including threats and opportunities.",
+      "By the end you can write a risk with a cause, an event and an effect.",
+      "By the end you can set up a simple risk log with the QSIR headings.",
+      "By the end you can score a risk using impact and likelihood.",
+      "By the end you can explain when a risk should be escalated."
+     ],
+     "details": "## Why control matters\n\nPlans rarely run exactly as written. Project controls help the team notice problems early and act on them.\n\nAPM's page [What is project controls?](https://www.apm.org.uk/resources/what-is-project-management/what-is-project-controls/) says project controls are about \"measuring what has been done objectively, forecasting what might happen in the future, and assessing and suggesting action to correct any failings or exploit any successes.\"\n\nThe government [Project Support Officer EO](https://projectdelivery.gov.uk/government-projects-academy/project-delivery-capability-framework/project-delivery-roles-catalogue/project-support-officer/) profile says the role \"Assists in maintaining risk and issue logs and escalates issues as necessary.\" This module covers those logs and the reports built from them.\n\n## What a risk is\n\nAPM's page [What is risk management?](https://www.apm.org.uk/resources/what-is-project-management/what-is-risk-management/) says: \"A risk is the potential of a situation or event to impact on the achievement of specific objectives\".\n\nIt adds: \"Risk can be perceived either positively (upside opportunities) or negatively (downside threats).\"\n\nThe [APM glossary of project management terms](https://www.apm.org.uk/resources/glossary/) defines a threat as \"A negative risk event\" and an opportunity as \"A positive risk event\".\n\nAPM says: \"Risk management is focused on anticipating what might not go to plan and putting in place actions to reduce uncertainty to a tolerable level.\"\n\n## Writing a risk clearly\n\nAPM advises separating three things: \"causes (facts now), from risk events (situations that may occur), from effects (that have an impact on one or more of the project measures).\"\n\nCourse suggestion: a useful pattern is *Because of [cause], [event] may happen, which would lead to [effect].*\n\nExample (made up): *Because two call handlers leave in March, the new booking line may not be fully staffed at launch, which would lead to long call waits.*\n\n## The risk register or risk log\n\nAPM says: \"A risk register is used to document risks, analysis and responses, and to assign clear ownership of actions.\" The glossary says the term is \"Used interchangeably with risk log or risk repository.\"\n\nThe NHS QSIR tool [Identify your issues and risks](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-identify-issues-risks.pdf) shows a simple risk log with these headings: ID, date identified, last updated, risk author, risk description, risk owner, impact, likelihood and risk rating.\n\nIt explains two roles: \"Risk author is the individual who has recorded the issue. The risk owner is the individual who has taken the responsibility for managing the risk.\"\n\n## Scoring a risk\n\nThe QSIR tool says: \"The risk or issue should be evaluated according to the likelihood of it occurring and the consequence to the project if it did occur\". It adds: \"The two factors are multiplied to determine the overall risk.\"\n\nIt gives example 1 to 5 scales:\n\n- Impact: \"1 - low, 2 - minor, 3 - moderate, 4 - major, 5 - serious\"\n- Likelihood: \"1 - highly unlikely, 2 - unlikely, 3 - possible, 4 - likely, 5 - highly likely\"\n\nIts worked example scores impact 4 (major) and likelihood 3 (possible). The rating is 4 x 3 = 12.\n\nYour trust may use a different scale or matrix. Follow your local risk policy.\n\n## Responding to risks\n\nThe QSIR tool says: \"Create an action plan to determine how to mitigate the risk or issue, by whom and by when.\"\n\nIt also suggests a residual score: \"The residual risk ratings are ratings based on how the original rating would change when an agreed action plan is implemented to try and reduce or mitigate the original risk.\"\n\nThe glossary defines a risk response as \"An action or set of actions to reduce the probability or impact of a threat, or to increase the probability or impact of an opportunity.\"\n\n## Owners and escalation\n\nGovS 002 says risks should be \"identified, assigned an owner and assessed, taking into account the impact, likelihood and proximity\". ([Government Functional Standard GovS 002: Project delivery (HTML)](https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/), 7.6 Risk and issue management)\n\nIt adds: \"Risks and issues which an owner cannot resolve should be escalated or reassigned as necessary.\"\n\n## Keeping the log alive\n\nThe QSIR tool says: \"Risk and issues logs need to be populated at the start of the project and updated regularly.\"\n\nIt suggests keeping them \"as live documents that can be accessed by the project team via a shared drive (consider who has read-only or updating rights).\"\n\nIt also says: \"It is important to have an audit trail to ensure that, as risks and issues are identified, mitigated and ultimately closed, all actions and steps are captured.\"\n\nCourse suggestion: as coordinator, you often keep the log tidy and chase owners for updates. The owner, not you, decides how to manage the risk.\n",
+     "keyTerms": [
+      {
+       "term": "Risk",
+       "meaning": "APM: the potential of a situation or event to impact on the achievement of specific objectives."
+      },
+      {
+       "term": "Threat",
+       "meaning": "APM glossary: a negative risk event."
+      },
+      {
+       "term": "Opportunity",
+       "meaning": "APM glossary: a positive risk event."
+      },
+      {
+       "term": "Risk register",
+       "meaning": "APM: used to document risks, analysis and responses, and to assign clear ownership of actions. Also called a risk log."
+      },
+      {
+       "term": "Risk owner",
+       "meaning": "QSIR: the individual who has taken the responsibility for managing the risk."
+      },
+      {
+       "term": "Risk author",
+       "meaning": "QSIR: the individual who has recorded it."
+      },
+      {
+       "term": "Risk rating",
+       "meaning": "QSIR: impact multiplied by likelihood."
+      },
+      {
+       "term": "Residual risk rating",
+       "meaning": "QSIR: how the original rating would change once the agreed action plan is implemented."
+      }
+     ],
+     "example": "**Situation (made up):** Riverside NHS Foundation Trust is launching text reminders for outpatient clinics. Jo, the project coordinator, runs the weekly risk review.\n\n**What Jo does, step by step:**\n\n1. **Hears a concern** in the team meeting: the supplier may not finish testing on time because their test lead is off sick.\n2. **Writes it as cause, event, effect:** *Because the supplier's test lead is off sick, testing may finish late, which would delay go-live.*\n3. **Adds it to the log** with an ID, today's date, Jo as author and the IT lead as owner.\n4. **Asks the owner to score it.** Impact 4 (major), likelihood 3 (possible): rating 12.\n5. **Records the action the owner agrees:** ask the supplier for a named back-up tester by Friday.\n6. **Adds a residual score** once the back-up is confirmed: impact 4, likelihood 2, rating 8.\n7. **Escalates to the project manager** a different risk that the owner cannot resolve.\n\n**Why this works:** the log shows who owns each risk, what is being done and how the risk has changed over time.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Identify your issues and risks",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-identify-issues-risks.pdf",
+       "source": "NHS England and NHS Improvement QSIR tool, hosted by Aqua",
+       "section": "How to use them",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What is risk management?",
+       "url": "https://www.apm.org.uk/resources/what-is-project-management/what-is-risk-management/",
+       "source": "APM",
+       "section": "What is risk analysis?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Government Functional Standard GovS 002: Project delivery (HTML)",
+       "url": "https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/",
+       "source": "Government Project Delivery",
+       "section": "7.6 Risk and issue management",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Start a risk log",
+       "instructions": "1. Open a spreadsheet.\n2. Add the QSIR headings: ID, date identified, last updated, risk author, risk description, risk owner, impact, likelihood, risk rating.\n3. Add action, residual impact, residual likelihood and residual rating.\n4. Write three made-up risks for your project using cause, event and effect.\n5. Score each and add an action.",
+       "doneWhen": "Your log has the headings, three well-written risks, scores and actions.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to APM, a risk can be perceived in which two ways?",
+       "kind": "choice",
+       "options": [
+        "Positively (opportunities) or negatively (threats)",
+        "Only negatively",
+        "Only as cost",
+        "Only as time"
+       ],
+       "answer": "Positively (opportunities) or negatively (threats)",
+       "explain": "APM says risk can be perceived either positively or negatively."
+      },
+      {
+       "question": "Which three parts does APM say to separate when describing a risk?",
+       "kind": "choice",
+       "options": [
+        "Cause, risk event and effect",
+        "Name, date and time",
+        "Owner, author and sponsor",
+        "Plan, do and study"
+       ],
+       "answer": "Cause, risk event and effect",
+       "explain": "APM says to separate causes, risk events and effects."
+      },
+      {
+       "question": "In the QSIR risk log, who is the risk owner?",
+       "kind": "choice",
+       "options": [
+        "The individual who has taken the responsibility for managing the risk",
+        "The person who typed the entry",
+        "The patient",
+        "The supplier only"
+       ],
+       "answer": "The individual who has taken the responsibility for managing the risk",
+       "explain": "QSIR defines the risk owner this way."
+      },
+      {
+       "question": "Using the QSIR method, impact 3 and likelihood 4 give what rating?",
+       "kind": "choice",
+       "options": [
+        "12",
+        "7",
+        "1",
+        "34"
+       ],
+       "answer": "12",
+       "explain": "The two factors are multiplied: 3 x 4 = 12."
+      },
+      {
+       "question": "On the QSIR likelihood scale, what does 5 mean?",
+       "kind": "choice",
+       "options": [
+        "Highly likely",
+        "Highly unlikely",
+        "Possible",
+        "Serious"
+       ],
+       "answer": "Highly likely",
+       "explain": "The scale runs from 1 highly unlikely to 5 highly likely."
+      },
+      {
+       "question": "What does GovS 002 say should happen to risks an owner cannot resolve?",
+       "kind": "choice",
+       "options": [
+        "They should be escalated or reassigned as necessary",
+        "They should be deleted",
+        "They should be hidden",
+        "They should wait until closure"
+       ],
+       "answer": "They should be escalated or reassigned as necessary",
+       "explain": "This is from 7.6 Risk and issue management."
+      },
+      {
+       "question": "What does QSIR say about when the logs are populated?",
+       "kind": "choice",
+       "options": [
+        "At the start of the project and updated regularly",
+        "Only at the end",
+        "Only when the sponsor asks",
+        "Once a year"
+       ],
+       "answer": "At the start of the project and updated regularly",
+       "explain": "QSIR says logs need to be populated at the start and updated regularly."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "A team member says the new room for the clinic may not be ready on time. How would you record this in the risk log?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "Issues, assumptions and dependencies: the RAID log",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can explain what RAID stands for.",
+      "By the end you can tell a risk from an issue.",
+      "By the end you can keep an issue log with status and priority.",
+      "By the end you can log assumptions and dependencies with owners.",
+      "By the end you can set up a simple RAID log."
+     ],
+     "details": "## What RAID means\n\nRAID stands for risks, assumptions, issues and dependencies (course description). Many teams keep all four in one log.\n\nThe APM blog post [Making the jump from project coordinator to project manager](https://www.apm.org.uk/blog/making-the-jump-from-project-coordinator-to-project-manager/) describes a coordinator who \"managed the risks, assumptions, issues and dependencies log\". So keeping this log is a typical coordinator task. Lesson 1 covered risks. This lesson covers the other three.\n\n## Issues\n\nThe [APM glossary of project management terms](https://www.apm.org.uk/resources/glossary/) defines an issue as \"A problem that is now breaching, or is about to breach, delegated tolerances for work on a project or programme.\"\n\nIt adds: \"Issues require support from the sponsor to agree a resolution.\"\n\nCourse description: the simple difference is timing. A risk might happen. An issue is happening now. Your organisation may use a stricter rule, like APM's, for what counts as an issue. Follow your local process.\n\n## The issue log\n\nThe glossary defines an issue log as \"A log of all issues raised during a project or programme, showing details of each issue, its evaluation, what decisions were made and its current status.\"\n\nThe NHS QSIR tool [Identify your issues and risks](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-identify-issues-risks.pdf) shows a simple issue log. Its headings are: ID, status, date identified, last updated, issue author, issue description, latest update, issue owner, priority rating and issue resolution date.\n\nIt gives a priority scale:\n\n- 1 - Insignificant\n- 2 - Low\n- 3 - Normal\n- 4 - High\n- 5 - Showstopper\n\nOn status it says: \"Status is used to establish if the issue is closed or open.\"\n\nIt adds: \"It is important to keep a record of closed issues until the project is over, they can often be used to establish lessons learned and occasionally provide useful reference points.\"\n\nIt also notes a practical point: \"If Excel is used for the Issue log then it is much easier to filter the Issues on open or closed status.\"\n\n## Assumptions\n\nModule 2 introduced assumptions. The glossary defines them as \"Statements that will be taken for granted as fact and upon which the project business case will be justified.\"\n\nCourse suggestion: log each assumption with an owner and a date to check it. If it proves false, it may become an issue or a risk.\n\n## Dependencies\n\nThe glossary defines a dependency as \"A relationship between activities in a network diagram.\" In a RAID log, dependencies often include links to other teams or projects (course description).\n\nGovS 002 says: \"Dependencies between activities and other work components (such as programmes and projects) should be defined.\" ([Government Functional Standard GovS 002: Project delivery (HTML)](https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/), 7.2.4 Plan characteristics)\n\nExample (made up): the text reminder project depends on another team's project to update patient mobile numbers.\n\n## One log or four?\n\nSome teams keep four tabs in one spreadsheet. Others keep separate logs. The QSIR tool says logs \"can be as simple as a spreadsheet or a more sophisticated system.\" Follow your team's template.\n\n## A simple RAID layout\n\nCourse suggestion: one tab per type, with these shared columns:\n\n| Column | Notes |\n|---|---|\n| ID | R1, A1, I1, D1 |\n| Date raised | When it was logged |\n| Description | Clear and short |\n| Owner | One person |\n| Rating or priority | Risk score, or issue priority 1 to 5 |\n| Action | What will be done, by whom, by when |\n| Status | Open or closed |\n| Last updated | Date of the last review |\n\n## What the coordinator does\n\nThe government [Project Support Officer EO](https://projectdelivery.gov.uk/government-projects-academy/project-delivery-capability-framework/project-delivery-roles-catalogue/project-support-officer/) profile says the role \"Assists in maintaining risk and issue logs and escalates issues as necessary.\"\n\nCourse suggestions:\n\n- Review the RAID log at each project meeting, or before it.\n- Chase owners for updates before the meeting, not during it.\n- Never delete an entry. Close it and say why.\n- Flag any high-priority issue to the project manager the same day.\n",
+     "keyTerms": [
+      {
+       "term": "RAID log",
+       "meaning": "Course description: a log of risks, assumptions, issues and dependencies."
+      },
+      {
+       "term": "Issue",
+       "meaning": "APM glossary: a problem that is now breaching, or is about to breach, delegated tolerances."
+      },
+      {
+       "term": "Issue log",
+       "meaning": "APM glossary: a log of all issues raised, with details, evaluation, decisions and current status."
+      },
+      {
+       "term": "Issue owner",
+       "meaning": "QSIR: the individual who has taken the responsibility for resolving the issue."
+      },
+      {
+       "term": "Priority rating",
+       "meaning": "QSIR: a 1 to 5 scale from Insignificant to Showstopper."
+      },
+      {
+       "term": "Assumption",
+       "meaning": "APM glossary: a statement taken for granted as fact."
+      },
+      {
+       "term": "Dependency",
+       "meaning": "APM glossary: a relationship between activities in a network diagram."
+      }
+     ],
+     "example": "**Situation (made up):** Hillside GP Federation's online booking project. Aisha keeps the RAID log in a shared spreadsheet with four tabs.\n\n**What Aisha does before Tuesday's project meeting, step by step:**\n\n1. **Filters each tab to open items.**\n2. **Emails each owner** on Monday asking for a one-line update.\n3. **Finds a new issue:** one practice's booking system licence has expired, so staff cannot log in. She logs it as I4, priority 4 (High), owner the practice manager.\n4. **Checks an assumption:** A2 says all practices use the same clinical system. The IT lead confirms one does not. Aisha closes A2 and raises a new risk, R6.\n5. **Updates a dependency:** D1, the federation's new phone contract, is now signed. She closes it with a note.\n6. **Tells the project manager about I4 the same day,** as it is high priority.\n7. **Sends the updated log** with the meeting papers.\n\n**Why this works:** the meeting can focus on decisions, because the updates are already in the log.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Identify your issues and risks",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-identify-issues-risks.pdf",
+       "source": "NHS England and NHS Improvement QSIR tool, hosted by Aqua",
+       "section": "Sample issue log",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Government Functional Standard GovS 002: Project delivery (HTML)",
+       "url": "https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/",
+       "source": "Government Project Delivery",
+       "section": "7.2.4 Plan characteristics",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Build a RAID log",
+       "instructions": "1. Add tabs for risks, assumptions, issues and dependencies to your risk log from lesson 1.\n2. Use the shared columns from this lesson.\n3. Add two made-up assumptions, two issues (with priority 1 to 5) and two dependencies.\n4. Close one item with a note explaining why.",
+       "doneWhen": "Your log has four tabs, at least two entries on each, owners for all and one closed item with a note.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does RAID stand for?",
+       "kind": "choice",
+       "options": [
+        "Risks, assumptions, issues and dependencies",
+        "Reports, actions, ideas and decisions",
+        "Risks, approvals, invoices and dates",
+        "Reviews, audits, issues and deadlines"
+       ],
+       "answer": "Risks, assumptions, issues and dependencies",
+       "explain": "RAID stands for risks, assumptions, issues and dependencies."
+      },
+      {
+       "question": "Which is an issue rather than a risk?",
+       "kind": "choice",
+       "options": [
+        "Staff cannot log in today because a licence has expired",
+        "Staff may leave next year",
+        "The supplier might be late",
+        "Prices could rise"
+       ],
+       "answer": "Staff cannot log in today because a licence has expired",
+       "explain": "An issue is a problem happening now. A risk might happen."
+      },
+      {
+       "question": "On the QSIR priority scale, what is 5?",
+       "kind": "choice",
+       "options": [
+        "Showstopper",
+        "Insignificant",
+        "Normal",
+        "Low"
+       ],
+       "answer": "Showstopper",
+       "explain": "The scale runs from 1 Insignificant to 5 Showstopper."
+      },
+      {
+       "question": "Why does QSIR say to keep closed issues until the project is over?",
+       "kind": "choice",
+       "options": [
+        "They can help establish lessons learned",
+        "The law requires deleting them",
+        "They take no space",
+        "Sponsors cannot see open issues"
+       ],
+       "answer": "They can help establish lessons learned",
+       "explain": "QSIR says closed issues can often be used to establish lessons learned."
+      },
+      {
+       "question": "What does QSIR say is easier if Excel is used for the issue log?",
+       "kind": "choice",
+       "options": [
+        "Filtering issues on open or closed status",
+        "Printing in colour",
+        "Emailing the sponsor",
+        "Deleting old issues"
+       ],
+       "answer": "Filtering issues on open or closed status",
+       "explain": "QSIR says it is much easier to filter on open or closed status."
+      },
+      {
+       "question": "An assumption turns out to be false. What may it become, following the course suggestion?",
+       "kind": "choice",
+       "options": [
+        "An issue or a risk",
+        "A milestone",
+        "A benefit",
+        "A gate"
+       ],
+       "answer": "An issue or a risk",
+       "explain": "The course suggests a false assumption may become an issue or a risk."
+      },
+      {
+       "question": "Which is a good RAID habit, according to the course suggestions?",
+       "kind": "choice",
+       "options": [
+        "Close entries with a reason instead of deleting them",
+        "Delete closed entries",
+        "Update the log only at the end",
+        "Let several people own each entry"
+       ],
+       "answer": "Close entries with a reason instead of deleting them",
+       "explain": "The course suggests never deleting an entry: close it and say why."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Explain the difference between a risk and an issue, with an NHS example of each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Change control and the action log",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can explain what change control is and why it matters.",
+      "By the end you can list APM's steps to control change.",
+      "By the end you can explain what a tolerance is.",
+      "By the end you can keep an action log with owners and due dates.",
+      "By the end you can decide which log a new item belongs in."
+     ],
+     "details": "## Why changes need control\n\nOnce the plan is baselined, people will ask for changes. Some are good ideas. Some would add cost or delay. Change control makes sure each one is looked at properly.\n\nAPM's page [What is change control?](https://www.apm.org.uk/resources/what-is-project-management/what-is-change-control/) says: \"Change control is the process through which all requests to change the approved baseline of a project, programme or portfolio are captured, evaluated and then approved, rejected or deferred.\"\n\nGovS 002 puts it simply: \"Change control ensures only beneficial or necessary changes to a baseline are implemented.\" ([Government Functional Standard GovS 002: Project delivery (HTML)](https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/), 7.7 Change control)\n\n## The change request\n\nThe [APM glossary of project management terms](https://www.apm.org.uk/resources/glossary/) defines a change request as \"A request to obtain formal approval for changes to the approved baseline.\"\n\nAPM says: \"Change requests may arise as a result of issues that occur from the management of work or external sources.\"\n\n## The steps\n\nAPM lists the steps to control change:\n\n1. \"Log change request in a change register (or log).\"\n2. \"Initial evaluation where the change is reviewed.\"\n3. A detailed evaluation of the impact on things such as scope, quality, time, resources, costs and risks.\n4. \"A recommendation is made to the sponsor and/or wider governance board to approve, reject or defer the change.\"\n5. \"The plan is updated if a change is approved.\"\n6. \"Implementation where the necessary actions are taken and monitored.\"\n\nGovS 002 adds: \"Change requests should be accepted, rejected or further direction given (see 4.3).\" It also says: \"Once a change has been incorporated into the baseline and affected information updated, the change request should be closed.\"\n\n## Tolerances\n\nThe glossary defines tolerance as \"A level of delegated permission to vary performance from specified parameters.\"\n\nAPM says: \"Formal change control is required when tolerances are breached.\"\n\nExample (made up): the board lets the project manager move dates by up to two weeks. A three-week delay breaches that tolerance, so it goes to the board.\n\n## Change control is not change management\n\nAPM warns against mixing these up: \"Change control is a subset of overall change management and it is useful to not mix up the language.\" It says: \"Change management is a structured approach to move an organisation from a current state to a future desired state.\"\n\n## The coordinator's part\n\nThe APM blog post [Making the jump from project coordinator to project manager](https://www.apm.org.uk/blog/making-the-jump-from-project-coordinator-to-project-manager/) mentions a coordinator who \"chased signatures for change requests\".\n\nCourse suggestions:\n\n- Give each request an ID (CR1, CR2) and log it the day it arrives.\n- Make sure the request says what, why, who asked and the impact.\n- Track it through each step and record the decision and date.\n- After approval, check the plan, RAID log and scope documents are updated.\n- Close the request and file the signed copy.\n\n## The action log\n\nProjects also create many small actions, mostly from meetings. These are not changes. They are things someone has agreed to do.\n\nThe NHS QSIR tool [Develop your action plan](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-develop-your-action-plan.pdf) says: \"Review your action plan at agreed intervals to ensure that actions are being completed in the agreed timescales.\"\n\nCourse description: an action log is a running list of agreed actions. It is separate from the main plan. Typical columns are: ID, action, owner, date raised, due date, status and update.\n\nCourse suggestions:\n\n- Every action has one owner and a due date.\n- Write actions starting with a verb: *Send*, *Book*, *Confirm*.\n- Review open actions at the start of each meeting.\n- Close an action only when the owner confirms it is done.\n- If an action keeps slipping, raise it with the project manager. It may be an issue.\n\n## Which log for what?\n\nCourse description:\n\n| Situation | Where it goes |\n|---|---|\n| Something might go wrong | Risk log |\n| Something has gone wrong | Issue log |\n| Someone wants to change the baseline | Change log |\n| Someone agreed to do a small task | Action log |\n| A planned task with dates and dependencies | Project plan |\n",
+     "keyTerms": [
+      {
+       "term": "Change control",
+       "meaning": "APM: the process through which all requests to change the approved baseline are captured, evaluated and then approved, rejected or deferred."
+      },
+      {
+       "term": "Change request",
+       "meaning": "APM glossary: a request to obtain formal approval for changes to the approved baseline."
+      },
+      {
+       "term": "Change log",
+       "meaning": "APM glossary: a record of all project changes: proposed, authorised, rejected or deferred."
+      },
+      {
+       "term": "Tolerance",
+       "meaning": "APM glossary: a level of delegated permission to vary performance from specified parameters."
+      },
+      {
+       "term": "Change management",
+       "meaning": "APM: a structured approach to move an organisation from a current state to a future desired state."
+      },
+      {
+       "term": "Action log",
+       "meaning": "Course description: a running list of agreed actions, each with one owner and a due date."
+      }
+     ],
+     "example": "**Situation (made up):** Brookvale NHS Trust's physiotherapy clinic move. The baseline says the move happens in June. The clinic lead asks to move in May instead, before a staff holiday period.\n\n**What Grace, the coordinator, does, step by step:**\n\n1. **Logs the request** as CR3 in the change log, with what, why and who asked.\n2. **Asks the project manager for an initial review.** It is worth looking at.\n3. **Gathers the impact:** estates say the room can be ready two weeks early at extra cost; IT says network points need four weeks' notice.\n4. **Writes it up** for the project board, with the project manager's recommendation to defer.\n5. **Records the board's decision:** deferred until IT confirms the network date.\n6. **Adds an action** to the action log: IT lead to confirm network date by 3 March.\n7. **When the action closes,** updates CR3 and brings it back to the board.\n\n**Why this works:** the clinic lead's request was taken seriously and decided by the right people, with the facts in front of them.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "What is change control?",
+       "url": "https://www.apm.org.uk/resources/what-is-project-management/what-is-change-control/",
+       "source": "APM",
+       "section": "Change control",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Develop your action plan",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-develop-your-action-plan.pdf",
+       "source": "NHS England and NHS Improvement QSIR tool, hosted by Aqua",
+       "section": "What next?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Process a change and an action",
+       "instructions": "1. Set up a change log with ID, date, description, requested by, impact, recommendation, decision and decision date.\n2. Write one made-up change request for your project and take it through APM's steps.\n3. Set up an action log with ID, action, owner, date raised, due date, status and update.\n4. Add three actions from an imaginary meeting.",
+       "doneWhen": "Your change log has one request taken to a decision, and your action log has three actions with owners and due dates.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to GovS 002, what does change control ensure?",
+       "kind": "choice",
+       "options": [
+        "Only beneficial or necessary changes to a baseline are implemented",
+        "No changes ever happen",
+        "All changes are approved",
+        "The coordinator decides changes"
+       ],
+       "answer": "Only beneficial or necessary changes to a baseline are implemented",
+       "explain": "This is from 7.7 Change control."
+      },
+      {
+       "question": "What is the first step APM lists to control change?",
+       "kind": "choice",
+       "options": [
+        "Log change request in a change register (or log)",
+        "Implement the change",
+        "Update the plan",
+        "Tell the patients"
+       ],
+       "answer": "Log change request in a change register (or log)",
+       "explain": "APM's first step is to log the change request."
+      },
+      {
+       "question": "Who does APM say receives the recommendation to approve, reject or defer?",
+       "kind": "choice",
+       "options": [
+        "The sponsor and/or wider governance board",
+        "The supplier",
+        "The patient",
+        "Nobody"
+       ],
+       "answer": "The sponsor and/or wider governance board",
+       "explain": "APM says a recommendation is made to the sponsor and/or wider governance board."
+      },
+      {
+       "question": "When does APM say formal change control is required?",
+       "kind": "choice",
+       "options": [
+        "When tolerances are breached",
+        "Never",
+        "Only at closure",
+        "Only for agile projects"
+       ],
+       "answer": "When tolerances are breached",
+       "explain": "APM says formal change control is required when tolerances are breached."
+      },
+      {
+       "question": "What does APM say about change control and change management?",
+       "kind": "choice",
+       "options": [
+        "Change control is a subset of change management, and the language should not be mixed up",
+        "They are the same thing",
+        "Change management is part of change control",
+        "Neither is used in projects"
+       ],
+       "answer": "Change control is a subset of change management, and the language should not be mixed up",
+       "explain": "APM says change control is a subset of overall change management."
+      },
+      {
+       "question": "Someone agreed in a meeting to book a room. Where does this go?",
+       "kind": "choice",
+       "options": [
+        "The action log",
+        "The change log",
+        "The risk log",
+        "The benefits register"
+       ],
+       "answer": "The action log",
+       "explain": "Agreed small tasks go in the action log."
+      },
+      {
+       "question": "According to GovS 002, when should a change request be closed?",
+       "kind": "choice",
+       "options": [
+        "Once incorporated into the baseline and affected information updated",
+        "As soon as it is raised",
+        "Before it is evaluated",
+        "Never"
+       ],
+       "answer": "Once incorporated into the baseline and affected information updated",
+       "explain": "This is from 7.7 Change control."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "A manager emails you asking to add a new report to the project at once. It was not in the plan. What do you do?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l4",
+     "title": "Status and highlight reports with RAG ratings",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can explain the purpose of status, progress and highlight reports.",
+      "By the end you can list what a progress report should contain.",
+      "By the end you can explain RAG ratings using the government definitions.",
+      "By the end you can draft a short report from the plan and logs."
+     ],
+     "details": "## Why reports matter\n\nSponsors and boards cannot read every log. They need a short, regular summary.\n\nGovS 002 says: \"Reporting ensures the management team(s) and interested parties are aware of the current status of the work\". ([Government Functional Standard GovS 002: Project delivery (HTML)](https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/), 7.5 Reporting)\n\nThe government [Project Support Officer EO](https://projectdelivery.gov.uk/government-projects-academy/project-delivery-capability-framework/project-delivery-roles-catalogue/project-support-officer/) profile says the role \"Assists in maintaining project controls and producing project reports.\"\n\n## Names for reports\n\nThe NHS QSIR tool [Report on progress](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-report-on-progress.pdf) says: \"Progress reports are also known as highlight reports or checkpoint reports.\"\n\nThe [APM glossary of project management terms](https://www.apm.org.uk/resources/glossary/) defines a status report as \"A description of where the project currently stands, usually in the form of a written report, issued to both the project team and other responsible people on a regular basis\".\n\nHighlight report is also a PRINCE2 term. The next course covers how PRINCE2 uses it. In this course, treat status, progress and highlight reports as regular summaries of where the project stands. Use the name and template your organisation uses.\n\n## What goes in a report\n\nThe QSIR tool lists \"The key components of a progress report\":\n\n- \"When did the actions start and end - were they delivered as planned?\"\n- \"What actions have occurred since the last report?\"\n- \"What actions are planned to take place between now and the next report, when will they take place and what resources are involved?\"\n- \"What are the identified risks and how are these being managed?\"\n- \"What are the potential issues and how are these being mitigated?\"\n\nIt sums it up: \"Is the project on track to be delivered on time and if not, what are the blockers preventing this?\"\n\nGovS 002 adds: \"Each report should state the period or date the report is related to and the date on which the report was published, or if live, created.\"\n\n## How often\n\nThe QSIR tool says: \"The frequency of the progress report will depend on the needs of stakeholders and project sponsor, and the size of the project.\"\n\nFor government major projects, GovS 002 says they \"shall be reported annually, with quarterly updates\". For your project, follow its reporting plan for how often to report.\n\n## RAG ratings\n\nMany reports use a red, amber or green (RAG) rating. The glossary describes traffic light reports as \"A type of progress report that explains the current status of the programme or project in the form of a traffic light colour\".\n\nThe UK government uses RAG ratings for its biggest projects. The [Infrastructure and Projects Authority Annual Report 2023-24 (HTML)](https://www.gov.uk/government/publications/infrastructure-and-projects-authority-annual-report-2023-24/infrastructure-and-projects-authority-annual-report-2023-24-html) explains them in Annex A: Explanation of DCA colour ratings. DCA means delivery confidence assessment. The three current ratings are:\n\n- **Green:** \"Successful delivery of the project on time, budget and quality appears highly likely and there are no major outstanding issues that at this stage appear to threaten delivery significantly.\"\n- **Amber:** \"Successful delivery appears feasible but significant issues already exist, requiring management attention.\"\n- **Red:** \"Successful delivery of the project appears to be unachievable.\"\n\nThe report notes that the government \"moved from a five-tier to a three-tier DCA rating system in June 2021.\"\n\nA GOV.UK press release, [Government major projects demonstrate strong foundations for delivery](https://www.gov.uk/government/news/government-major-projects-demonstrate-strong-foundations-for-delivery), published 13 July 2026, gives the latest figures: \"at the end of March 2026: 29 projects (15% of the GMPP) were rated Green; 109 projects (58%) were rated Amber; and 34 projects (18%) were rated Red\". So in that portfolio, amber was the most common rating (as of 2026-12-16).\n\n## Using RAG well\n\nThe government definitions are for major projects. Your organisation will have its own. Course suggestions:\n\n- Agree what each colour means at the start, in writing.\n- Rate each area separately if the template asks: for example schedule, budget, risks and issues.\n- Explain every amber or red in one or two sentences, with the action being taken.\n- Do not turn a rating green just to avoid a difficult conversation. Report what is true.\n- Keep the previous rating next to the new one so readers can see the trend.\n\n## Drafting the report as coordinator\n\nCourse suggestion for a routine:\n\n1. Update the plan, RAID log, change log and action log first.\n2. Copy last period's report and change the dates.\n3. Fill in done, next and blockers from the plan and action log.\n4. Pull the top risks and issues from the RAID log.\n5. Suggest a RAG rating, with a reason. The project manager decides the final rating.\n6. Send it on the agreed day.\n\nThe QSIR tool says: \"It is good discipline for the project lead to update the progress report regularly and to note any actions and how these compare with the intention in the previous report.\"\n",
+     "keyTerms": [
+      {
+       "term": "Progress report",
+       "meaning": "QSIR: also known as a highlight report or checkpoint report. Keeps stakeholders up to date."
+      },
+      {
+       "term": "Status report",
+       "meaning": "APM glossary: a description of where the project currently stands, issued on a regular basis."
+      },
+      {
+       "term": "Highlight report",
+       "meaning": "Another name for a progress report (QSIR). Also a PRINCE2 term, covered in the next course."
+      },
+      {
+       "term": "RAG rating",
+       "meaning": "A red, amber or green rating of how a project or area is doing."
+      },
+      {
+       "term": "Traffic light report",
+       "meaning": "APM glossary: a progress report that explains current status as a traffic light colour."
+      },
+      {
+       "term": "Delivery confidence assessment (DCA)",
+       "meaning": "The government's rating of a major project's likelihood of delivering its objectives to time and cost."
+      },
+      {
+       "term": "Blocker",
+       "meaning": "Something preventing the project from being on track. QSIR asks what the blockers are."
+      }
+     ],
+     "example": "**Situation (made up):** Riverside NHS Foundation Trust's text reminder project reports to its board every month. Jo drafts the report.\n\n**What Jo does, step by step:**\n\n1. **Updates the logs** on Monday: plan, RAID, change and action logs.\n2. **Copies last month's report** and changes the period to 1 to 31 May.\n3. **Fills in done:** supplier contract signed; test messages sent to staff phones.\n4. **Fills in next:** patient testing in two clinics; staff briefing.\n5. **Adds the top risk:** supplier testing may finish late (rating 12, back-up tester requested).\n6. **Suggests amber for schedule,** with one sentence: go-live may move by one week if testing finishes late.\n7. **Sends the draft to the project manager,** who agrees amber and adds a note on budget (green).\n8. **Sends the final report** to the board on the agreed day.\n\n**Why this works:** the report is short, dated and honest. The board can see what is late and what is being done about it.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Report on progress",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-report-on-progress.pdf",
+       "source": "NHS England and NHS Improvement QSIR tool, hosted by Aqua",
+       "section": "How to use it",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Infrastructure and Projects Authority Annual Report 2023-24 (HTML)",
+       "url": "https://www.gov.uk/government/publications/infrastructure-and-projects-authority-annual-report-2023-24/infrastructure-and-projects-authority-annual-report-2023-24-html",
+       "source": "GOV.UK (Infrastructure and Projects Authority)",
+       "section": "Annex A: Explanation of DCA colour ratings",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Government major projects demonstrate strong foundations for delivery",
+       "url": "https://www.gov.uk/government/news/government-major-projects-demonstrate-strong-foundations-for-delivery",
+       "source": "GOV.UK press release",
+       "section": "A snapshot of performance prior to GMPP reset",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Draft a one-page report",
+       "instructions": "1. Use your made-up project, plan and RAID log from earlier lessons.\n2. Write a one-page report with: period covered, done, next, top risks and issues, and blockers.\n3. Give an overall RAG rating with one sentence explaining it.\n4. Check it answers QSIR's question: is the project on track and, if not, what are the blockers?",
+       "doneWhen": "Your report fits on one page, is dated, covers QSIR's key components and explains its RAG rating.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to QSIR, what are progress reports also known as?",
+       "kind": "choice",
+       "options": [
+        "Highlight reports or checkpoint reports",
+        "Risk logs",
+        "Change requests",
+        "Business cases"
+       ],
+       "answer": "Highlight reports or checkpoint reports",
+       "explain": "QSIR says progress reports are also known as highlight reports or checkpoint reports."
+      },
+      {
+       "question": "Which question does QSIR say the progress report ultimately asks?",
+       "kind": "choice",
+       "options": [
+        "Is the project on track to be delivered on time and if not, what are the blockers?",
+        "Who is the sponsor?",
+        "How many meetings were held?",
+        "What colour is the logo?"
+       ],
+       "answer": "Is the project on track to be delivered on time and if not, what are the blockers?",
+       "explain": "This is QSIR's summary question."
+      },
+      {
+       "question": "What does GovS 002 say each report should state?",
+       "kind": "choice",
+       "options": [
+        "The period or date the report is related to",
+        "The author's home address",
+        "Every task in the plan",
+        "Nothing about dates"
+       ],
+       "answer": "The period or date the report is related to",
+       "explain": "This is from 7.5 Reporting."
+      },
+      {
+       "question": "What does an Amber DCA rating mean in the government definitions?",
+       "kind": "choice",
+       "options": [
+        "Successful delivery appears feasible but significant issues already exist, requiring management attention",
+        "Delivery appears unachievable",
+        "Delivery is highly likely with no major issues",
+        "The project is exempt"
+       ],
+       "answer": "Successful delivery appears feasible but significant issues already exist, requiring management attention",
+       "explain": "This is the Amber definition in Annex A."
+      },
+      {
+       "question": "When did the government move to a three-tier DCA rating system?",
+       "kind": "choice",
+       "options": [
+        "June 2021",
+        "March 2026",
+        "October 2018",
+        "July 2026"
+       ],
+       "answer": "June 2021",
+       "explain": "The IPA report says the move from five-tier to three-tier was in June 2021."
+      },
+      {
+       "question": "At the end of March 2026, which rating did most GMPP projects have?",
+       "kind": "choice",
+       "options": [
+        "Amber",
+        "Green",
+        "Red",
+        "Exempt"
+       ],
+       "answer": "Amber",
+       "explain": "The press release says 109 projects (58%) were rated Amber."
+      },
+      {
+       "question": "Who decides the final RAG rating, following the course suggestion?",
+       "kind": "choice",
+       "options": [
+        "The project manager",
+        "The coordinator alone",
+        "The supplier",
+        "Any reader"
+       ],
+       "answer": "The project manager",
+       "explain": "The course suggests the coordinator proposes a rating and the project manager decides."
+      },
+      {
+       "question": "Which is a good RAG habit, according to the course suggestions?",
+       "kind": "choice",
+       "options": [
+        "Explain every amber or red with the action being taken",
+        "Always report green",
+        "Leave out reasons",
+        "Change colours without telling anyone"
+       ],
+       "answer": "Explain every amber or red with the action being taken",
+       "explain": "The course suggests explaining every amber or red in one or two sentences."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d4",
+       "question": "Your project is two weeks behind, and the project manager wants to report green. What would you say?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers risks, the RAID log, change control, action logs and status reports with RAG ratings. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: control a made-up project for one month",
+       "instructions": "Use the made-up project you planned in module 2.\n\n1. Build a RAID log with at least three risks, two assumptions, two issues and two dependencies, each with an owner.\n2. Score the risks using impact and likelihood.\n3. Take one made-up change request through APM's change control steps.\n4. Keep an action log with five actions from two imaginary meetings.\n5. Write a one-page monthly report with a RAG rating and reasons.",
+       "doneWhen": "Your RAID log, change log, action log and report are complete, consistent with each other and dated.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to APM, what is a risk?",
+       "kind": "choice",
+       "options": [
+        "The potential of a situation or event to impact on the achievement of specific objectives",
+        "A problem happening now",
+        "A change request",
+        "A meeting action"
+       ],
+       "answer": "The potential of a situation or event to impact on the achievement of specific objectives",
+       "explain": "This is APM's wording.",
+       "topic": "Risks and the risk log"
+      },
+      {
+       "question": "Which is the best-written risk, using cause, event and effect?",
+       "kind": "choice",
+       "options": [
+        "Because two staff leave in March, the line may be understaffed at launch, which would cause long waits",
+        "Staffing",
+        "Bad things might happen",
+        "The project is late"
+       ],
+       "answer": "Because two staff leave in March, the line may be understaffed at launch, which would cause long waits",
+       "explain": "It separates cause, event and effect as APM suggests.",
+       "topic": "Risks and the risk log"
+      },
+      {
+       "question": "In QSIR, who is the risk author?",
+       "kind": "choice",
+       "options": [
+        "The individual who has recorded it",
+        "The sponsor",
+        "The risk owner",
+        "The patient"
+       ],
+       "answer": "The individual who has recorded it",
+       "explain": "QSIR says the risk author is the individual who has recorded it.",
+       "topic": "Risks and the risk log"
+      },
+      {
+       "question": "Impact 5 and likelihood 2 give what QSIR rating?",
+       "kind": "choice",
+       "options": [
+        "10",
+        "7",
+        "3",
+        "52"
+       ],
+       "answer": "10",
+       "explain": "5 x 2 = 10.",
+       "topic": "Risks and the risk log"
+      },
+      {
+       "question": "What is a residual risk rating?",
+       "kind": "choice",
+       "options": [
+        "How the rating would change once the agreed action plan is implemented",
+        "The first rating",
+        "The budget for risks",
+        "A deleted risk"
+       ],
+       "answer": "How the rating would change once the agreed action plan is implemented",
+       "explain": "This is QSIR's description.",
+       "topic": "Risks and the risk log"
+      },
+      {
+       "question": "What does GovS 002 say risks should be assigned?",
+       "kind": "choice",
+       "options": [
+        "An owner",
+        "A colour only",
+        "A supplier",
+        "Nothing"
+       ],
+       "answer": "An owner",
+       "explain": "7.6 says risks should be identified, assigned an owner and assessed.",
+       "topic": "Risks and the risk log"
+      },
+      {
+       "question": "How does the APM glossary define an issue?",
+       "kind": "choice",
+       "options": [
+        "A problem that is now breaching, or is about to breach, delegated tolerances",
+        "Something that might happen",
+        "A planned task",
+        "A positive risk"
+       ],
+       "answer": "A problem that is now breaching, or is about to breach, delegated tolerances",
+       "explain": "This is the glossary definition.",
+       "topic": "Issues, assumptions and dependencies: the RAID log"
+      },
+      {
+       "question": "On the QSIR priority scale, what is 4?",
+       "kind": "choice",
+       "options": [
+        "High",
+        "Low",
+        "Normal",
+        "Insignificant"
+       ],
+       "answer": "High",
+       "explain": "4 is High.",
+       "topic": "Issues, assumptions and dependencies: the RAID log"
+      },
+      {
+       "question": "What does QSIR say the status column shows?",
+       "kind": "choice",
+       "options": [
+        "If the issue is closed or open",
+        "The owner's job title",
+        "The budget",
+        "The risk score"
+       ],
+       "answer": "If the issue is closed or open",
+       "explain": "QSIR says status is used to establish if the issue is closed or open.",
+       "topic": "Issues, assumptions and dependencies: the RAID log"
+      },
+      {
+       "question": "A project needs another team's project to finish first. What is this in a RAID log?",
+       "kind": "choice",
+       "options": [
+        "A dependency",
+        "An assumption",
+        "A risk rating",
+        "A change request"
+       ],
+       "answer": "A dependency",
+       "explain": "It is a dependency on another piece of work.",
+       "topic": "Issues, assumptions and dependencies: the RAID log"
+      },
+      {
+       "question": "What does QSIR say logs can be?",
+       "kind": "choice",
+       "options": [
+        "As simple as a spreadsheet or a more sophisticated system",
+        "Only paper",
+        "Only specialist software",
+        "Only verbal"
+       ],
+       "answer": "As simple as a spreadsheet or a more sophisticated system",
+       "explain": "This is QSIR's wording.",
+       "topic": "Issues, assumptions and dependencies: the RAID log"
+      },
+      {
+       "question": "What should you do with an issue that is resolved, following the course suggestions?",
+       "kind": "choice",
+       "options": [
+        "Close it with a reason, not delete it",
+        "Delete it",
+        "Hide it from the sponsor",
+        "Move it to the risk log"
+       ],
+       "answer": "Close it with a reason, not delete it",
+       "explain": "The course suggests never deleting an entry.",
+       "topic": "Issues, assumptions and dependencies: the RAID log"
+      },
+      {
+       "question": "How does the APM glossary define a change request?",
+       "kind": "choice",
+       "options": [
+        "A request to obtain formal approval for changes to the approved baseline",
+        "A request for a new laptop",
+        "A meeting invitation",
+        "A risk score"
+       ],
+       "answer": "A request to obtain formal approval for changes to the approved baseline",
+       "explain": "This is the glossary definition.",
+       "topic": "Change control and the action log"
+      },
+      {
+       "question": "Which step comes straight after the plan is updated, in APM's list?",
+       "kind": "choice",
+       "options": [
+        "Implementation where the necessary actions are taken and monitored",
+        "Log the change request",
+        "Initial evaluation",
+        "Detailed evaluation"
+       ],
+       "answer": "Implementation where the necessary actions are taken and monitored",
+       "explain": "APM's last step is implementation, after the plan is updated.",
+       "topic": "Change control and the action log"
+      },
+      {
+       "question": "What is a tolerance?",
+       "kind": "choice",
+       "options": [
+        "A level of delegated permission to vary performance from specified parameters",
+        "A type of risk",
+        "A meeting rule",
+        "A Gantt bar"
+       ],
+       "answer": "A level of delegated permission to vary performance from specified parameters",
+       "explain": "This is the glossary definition.",
+       "topic": "Change control and the action log"
+      },
+      {
+       "question": "The project manager may move dates by two weeks. A delay of three weeks happens. What is needed?",
+       "kind": "choice",
+       "options": [
+        "Formal change control, because the tolerance is breached",
+        "Nothing",
+        "A new sponsor",
+        "Deleting the baseline"
+       ],
+       "answer": "Formal change control, because the tolerance is breached",
+       "explain": "APM says formal change control is required when tolerances are breached.",
+       "topic": "Change control and the action log"
+      },
+      {
+       "question": "Which is a well-written action?",
+       "kind": "choice",
+       "options": [
+        "Send the room booking form to estates by Friday (owner: Grace)",
+        "Rooms",
+        "Somebody should look at rooms",
+        "Room stuff - TBC"
+       ],
+       "answer": "Send the room booking form to estates by Friday (owner: Grace)",
+       "explain": "Actions should start with a verb and have one owner and a due date.",
+       "topic": "Change control and the action log"
+      },
+      {
+       "question": "According to the APM blog, what did the coordinator chase for change requests?",
+       "kind": "choice",
+       "options": [
+        "Signatures",
+        "Invoices",
+        "Patients",
+        "Rooms"
+       ],
+       "answer": "Signatures",
+       "explain": "The post says the coordinator chased signatures for change requests.",
+       "topic": "Change control and the action log"
+      },
+      {
+       "question": "What does GovS 002 say reporting ensures?",
+       "kind": "choice",
+       "options": [
+        "The management team(s) and interested parties are aware of the current status of the work",
+        "That nobody needs to meet",
+        "That risks disappear",
+        "That the budget grows"
+       ],
+       "answer": "The management team(s) and interested parties are aware of the current status of the work",
+       "explain": "This is from 7.5 Reporting.",
+       "topic": "Status and highlight reports with RAG ratings"
+      },
+      {
+       "question": "Which is one of QSIR's key components of a progress report?",
+       "kind": "choice",
+       "options": [
+        "What are the identified risks and how are these being managed?",
+        "What is everyone's salary?",
+        "What did the team eat?",
+        "Who sits where?"
+       ],
+       "answer": "What are the identified risks and how are these being managed?",
+       "explain": "This is in QSIR's list.",
+       "topic": "Status and highlight reports with RAG ratings"
+      },
+      {
+       "question": "What does QSIR say decides how often the progress report is produced?",
+       "kind": "choice",
+       "options": [
+        "The needs of stakeholders and project sponsor, and the size of the project",
+        "The weather",
+        "Always daily",
+        "Always yearly"
+       ],
+       "answer": "The needs of stakeholders and project sponsor, and the size of the project",
+       "explain": "This is QSIR's wording.",
+       "topic": "Status and highlight reports with RAG ratings"
+      },
+      {
+       "question": "What does a Green DCA rating mean?",
+       "kind": "choice",
+       "options": [
+        "Successful delivery appears highly likely, with no major outstanding issues threatening delivery significantly",
+        "Delivery is in doubt",
+        "Delivery is unachievable",
+        "The project is reset"
+       ],
+       "answer": "Successful delivery appears highly likely, with no major outstanding issues threatening delivery significantly",
+       "explain": "This is the Green definition in Annex A.",
+       "topic": "Status and highlight reports with RAG ratings"
+      },
+      {
+       "question": "How often does GovS 002 say government major projects are reported?",
+       "kind": "choice",
+       "options": [
+        "Annually, with quarterly updates",
+        "Daily",
+        "Never",
+        "Every ten years"
+       ],
+       "answer": "Annually, with quarterly updates",
+       "explain": "7.5 says annually, with quarterly updates.",
+       "topic": "Status and highlight reports with RAG ratings"
+      },
+      {
+       "question": "What should the coordinator update before drafting a report, following the course routine?",
+       "kind": "choice",
+       "options": [
+        "The plan, RAID log, change log and action log",
+        "Nothing",
+        "Only the cover page",
+        "The sponsor's diary"
+       ],
+       "answer": "The plan, RAID log, change log and action log",
+       "explain": "The routine starts by updating the plan and logs.",
+       "topic": "Status and highlight reports with RAG ratings"
+      },
+      {
+       "question": "What does the APM glossary say a traffic light report explains status as?",
+       "kind": "choice",
+       "options": [
+        "A traffic light colour",
+        "A percentage only",
+        "A list of names",
+        "A chart of costs"
+       ],
+       "answer": "A traffic light colour",
+       "explain": "The glossary says it explains current status in the form of a traffic light colour.",
+       "topic": "Status and highlight reports with RAG ratings"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1056 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Project coordinator and administrator",
+  "goal": "Move into project support: understand the role, plan work, keep RAID and change logs, report status, run meetings and keep stakeholders informed.",
+  "overview": {
+   "job": "Project coordinator, project administrator or project support officer, in the NHS or elsewhere",
+   "personSpec": [
+    "Understands the project support role, project life cycle and who does what",
+    "Builds a scope, work breakdown and simple schedule with milestones and dependencies",
+    "Keeps RAID, change and action logs and writes status and highlight reports with RAG ratings",
+    "Runs agendas, minutes and action tracking, and keeps stakeholders informed"
+   ],
+   "entryLevel": "No project experience needed. Admin or digital work experience helps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask to shadow a project or programme office, and offer to keep a RAID log or minutes for a small project.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. Meetings and stakeholders",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers the people side of project support: meetings, stakeholders, communication and everyday tools.\n\nYou will learn how to:\n\n- **run project meetings**, with agendas, minutes and action tracking;\n- **map stakeholders** by power, impact and support, and keep a stakeholder log;\n- **plan communications** with a communications matrix and feedback routes;\n- **use common tools** such as spreadsheets, Planner, Project and Teams, described in general terms.\n\nThe main sources are the Association for Project Management (APM), the government standard GovS 002, NHS QSIR tools and Microsoft Support. All people and organisations in the examples are made up.\n\n**Why it matters for the job:** the government Project Support Officer profile includes organising meetings, keeping the stakeholder log and using digital tools to present project information.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "Agendas, minutes and action tracking",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can name the common project meetings.",
+      "By the end you can build a project team agenda.",
+      "By the end you can add an agenda and notes to a Teams meeting.",
+      "By the end you can write project minutes focused on decisions and actions.",
+      "By the end you can track actions from one meeting to the next."
+     ],
+     "details": "## Meetings are part of the job\n\nThe government [Project Support Officer EO](https://projectdelivery.gov.uk/government-projects-academy/project-delivery-capability-framework/project-delivery-roles-catalogue/project-support-officer/) profile lists this under admin: \"Organises key project meetings and provide secretarial support.\"\n\nNHS admin module 6 lesson 3, *Taking and writing minutes*, covered the basics of minute-taking. This lesson shows how project meetings are a little different. They are built around the plan, the logs and the report.\n\n## Common project meetings\n\nCourse description: most projects have some of these meetings.\n\n- **Project team meeting:** often weekly. Reviews tasks, actions, risks and issues.\n- **Project board meeting:** often monthly or at gates. Makes decisions and reviews the report.\n- **Kick-off meeting:** at the start. Shares the scope, plan and roles.\n- **Lessons learned session:** near the end (module 1 lesson 4).\n\nThe NHS QSIR tool [Report on progress](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-report-on-progress.pdf) links reports and meetings. It says: \"The progress report may simply be circulated to stakeholders, or discussed as part of a project team meeting - either raising elements for discussion or reviewing the full document.\"\n\n## Building the agenda\n\nCourse suggestion: a project team agenda often follows the same pattern each time:\n\n1. Welcome and apologies.\n2. Notes and actions from the last meeting.\n3. Progress against the plan, including milestones.\n4. RAID log: new and high-rated items.\n5. Change requests, if any.\n6. Decisions needed.\n7. Any other business.\n8. Date of the next meeting.\n\nSend the agenda and papers in good time, so people can read them first. Your organisation may set a deadline for board papers.\n\n## Agendas and notes in Teams\n\nMicrosoft's page [Take meeting notes in Microsoft Teams](https://support.microsoft.com/en-us/teams/meetings/take-meeting-notes-in-microsoft-teams) says: \"Keep your meetings organized and effective with meeting notes. Add an agenda, notes, and tasks for others to see and edit directly in Teams.\"\n\nTo add an agenda when you set up a meeting, the page gives these steps: go to your Teams calendar, select New, then \"In Details, select Add an agenda\".\n\nIt also notes some limits:\n\n- \"External attendees won't be able to access or edit meeting notes.\"\n- \"Meeting notes are stored in the meeting organizer's OneDrive, even when another participant starts the notes.\"\n\nSo if suppliers or other organisations attend, plan another way to share the notes. Menus can change, so follow the page for the current steps.\n\n## Writing project minutes\n\nCourse suggestions for project minutes:\n\n- Record decisions clearly. Who decided what, and when.\n- Record every action with one owner and a due date.\n- Link items to the logs. For example: *Risk R3 discussed; likelihood lowered to 2.*\n- Keep discussion short. Readers mostly need decisions and actions.\n- Do not record patient-identifiable information.\n- Send the draft to the chair to check, then circulate it.\n\n## Tracking actions\n\nModule 3 lesson 3 introduced the action log. Meetings are where most actions start.\n\nThe NHS QSIR tool [Develop your action plan](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-develop-your-action-plan.pdf) says: \"Review your action plan at agreed intervals to ensure that actions are being completed in the agreed timescales.\"\n\nIt also says: \"It is important to agree an approach on updating the actions, ie whether this is the role of the project lead or those who are responsible for delivering each action.\"\n\nMicrosoft's Teams notes page says attendees can \"assign agenda items or tasks to specific people by tagging them.\"\n\nCourse suggestion for the coordinator:\n\n1. During the meeting, write each action as it is agreed. Read them back at the end.\n2. Within a day, add the actions to the action log.\n3. A few days before the next meeting, ask owners for updates.\n4. At the next meeting, go through open actions first.\n5. Raise any action that keeps slipping with the project manager.\n\n## Decisions\n\nCourse suggestion: some teams keep a decision log as well as minutes. It lists each decision, who made it, when and why. It makes decisions easy to find later, for example in a gate review or a lessons learned session.\n",
+     "keyTerms": [
+      {
+       "term": "Agenda",
+       "meaning": "The list of items for a meeting, sent before it."
+      },
+      {
+       "term": "Minutes",
+       "meaning": "The written record of a meeting, covered in NHS admin module 6 lesson 3."
+      },
+      {
+       "term": "Action",
+       "meaning": "Course description: a small task someone agrees to do, with one owner and a due date."
+      },
+      {
+       "term": "Decision log",
+       "meaning": "Course suggestion: a list of decisions, who made them, when and why."
+      },
+      {
+       "term": "Meeting notes (Teams)",
+       "meaning": "Microsoft: an agenda, notes and tasks that others can see and edit directly in Teams."
+      },
+      {
+       "term": "Secretarial support",
+       "meaning": "Part of the Project Support Officer's admin role for key project meetings."
+      }
+     ],
+     "example": "**Situation (made up):** Hillside GP Federation's online booking project has a weekly team meeting on Tuesdays. Aisha is the coordinator.\n\n**What Aisha does each week, step by step:**\n\n1. **Thursday:** sets up next week's Teams meeting and uses Add an agenda to post the standard eight-item agenda.\n2. **Monday:** asks action owners for updates and refreshes the RAID log.\n3. **Monday afternoon:** sends the plan summary and RAID log as papers.\n4. **Tuesday, in the meeting:** writes each action as agreed, with an owner and date, and reads them back at the end.\n5. **Tuesday afternoon:** sends draft notes to the project manager to check.\n6. **Wednesday:** circulates the notes, updates the action log and emails the notes to the supplier, who cannot open the Teams notes as an external attendee.\n\n**Why this works:** the same rhythm each week means nothing is missed, and everyone knows when updates are due.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Take meeting notes in Microsoft Teams",
+       "url": "https://support.microsoft.com/en-us/teams/meetings/take-meeting-notes-in-microsoft-teams",
+       "source": "Microsoft Support",
+       "section": "Start notes before a meeting",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Report on progress",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-report-on-progress.pdf",
+       "source": "NHS England and NHS Improvement QSIR tool, hosted by Aqua",
+       "section": "When to use it",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Run a meeting on paper",
+       "instructions": "1. Write an eight-item agenda for a weekly team meeting on your made-up project.\n2. Imagine the meeting. Write short minutes with two decisions and four actions.\n3. Give each action one owner and a due date.\n4. Add the actions to your action log from module 3.",
+       "doneWhen": "Your agenda, minutes and action log match, and every action has one owner and a due date.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which meeting duty is in the government Project Support Officer profile?",
+       "kind": "choice",
+       "options": [
+        "Organises key project meetings and provide secretarial support",
+        "Chairs all board meetings",
+        "Approves the minutes alone",
+        "Votes on change requests"
+       ],
+       "answer": "Organises key project meetings and provide secretarial support",
+       "explain": "This is listed under admin in the profile."
+      },
+      {
+       "question": "What does QSIR say can happen to a progress report?",
+       "kind": "choice",
+       "options": [
+        "It may be circulated, or discussed as part of a project team meeting",
+        "It must never be discussed",
+        "It is only for patients",
+        "It replaces all meetings"
+       ],
+       "answer": "It may be circulated, or discussed as part of a project team meeting",
+       "explain": "This is QSIR's wording."
+      },
+      {
+       "question": "In Teams, where do you select Add an agenda when setting up a meeting?",
+       "kind": "choice",
+       "options": [
+        "In Details",
+        "In Settings",
+        "In Chat",
+        "In Files"
+       ],
+       "answer": "In Details",
+       "explain": "Microsoft's page says: in Details, select Add an agenda."
+      },
+      {
+       "question": "Who can't access or edit Teams meeting notes, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "External attendees",
+        "The organiser",
+        "Invited staff",
+        "Anyone on the calendar invite"
+       ],
+       "answer": "External attendees",
+       "explain": "Microsoft says external attendees won't be able to access or edit meeting notes."
+      },
+      {
+       "question": "Where are Teams meeting notes stored?",
+       "kind": "choice",
+       "options": [
+        "In the meeting organizer's OneDrive",
+        "On the attendee's desktop",
+        "In the trust's paper files",
+        "Nowhere"
+       ],
+       "answer": "In the meeting organizer's OneDrive",
+       "explain": "Microsoft says they are stored in the meeting organizer's OneDrive."
+      },
+      {
+       "question": "What should project minutes focus on, following the course suggestions?",
+       "kind": "choice",
+       "options": [
+        "Decisions and actions",
+        "Word-for-word discussion",
+        "Who arrived late",
+        "Patient details"
+       ],
+       "answer": "Decisions and actions",
+       "explain": "The course suggests readers mostly need decisions and actions."
+      },
+      {
+       "question": "When should you go through open actions in the next meeting, following the course suggestion?",
+       "kind": "choice",
+       "options": [
+        "First",
+        "Last",
+        "Never",
+        "Only if there is time"
+       ],
+       "answer": "First",
+       "explain": "The course suggests going through open actions first."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "Talk us through how you would prepare for, record and follow up a weekly project team meeting.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Stakeholder maps",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can define stakeholders using APM wording.",
+      "By the end you can list stakeholders using the QSIR 9 Cs.",
+      "By the end you can place stakeholders on a power and impact grid.",
+      "By the end you can keep a simple stakeholder log."
+     ],
+     "details": "## Who are stakeholders?\n\nAPM's page [What is stakeholder engagement?](https://www.apm.org.uk/resources/find-a-resource/stakeholder-engagement/) says: \"Stakeholder is the term used in most instances to refer to individuals or groups who have an interest or role in the project, programme or portfolio, or are impacted by it.\"\n\nIt adds: \"Stakeholders typically exist both within and outside the organisation that is investing in the project, programme or portfolio.\"\n\nIn an NHS project, stakeholders might include patients, clinicians, admin staff, IT, finance, suppliers, GP practices and the integrated care board (made up list).\n\nNHS digital module 8 lesson 3 introduced stakeholder analysis. This lesson builds on it from the coordinator's side.\n\n## Why it matters\n\nGovS 002 says: \"Stakeholders should be identified, and their interests and expectations understood and represented.\" ([Government Functional Standard GovS 002: Project delivery (HTML)](https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/), 7.12 Stakeholder engagement)\n\nThe NHS QSIR tool [Stakeholder analysis](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-stakeholder-analysis.pdf) says: \"Carrying out stakeholder analysis as an early step in your change project can help you avoid conflict and delays caused by inadvertently failing to involve key people.\"\n\n## Step 1: list the stakeholders\n\nThe QSIR tool suggests: \"Start by brainstorming a list of all the people and groups likely to be affected by the proposed change.\"\n\nIt offers a checklist called the 9 Cs. Examples include:\n\n- \"commissioners: those who pay the organisation to do things\"\n- \"consumers: those who are served by our customers: ie patients, families, users\"\n- \"champions: those who believe in and will actively promote the project\"\n\nIt notes the list came from industry, so some groups overlap in health and care. It says: \"Don't be too strict with your classifications\".\n\n## Step 2: map them\n\nAPM says project professionals often analyse stakeholders by considering:\n\n- \"the relative power of the stakeholder to change how things are done;\"\n- \"the degree of interest that the stakeholder is likely to demonstrate actively;\"\n- \"the likelihood of the stakeholder to support the project.\"\n\nThe [APM glossary of project management terms](https://www.apm.org.uk/resources/glossary/) defines a stakeholder grid as \"A matrix used as part of a stakeholder analysis to identify the relative importance of stakeholders to a project; for example, by considering their relative power.\"\n\nThe QSIR tool's four sector table uses power on one side and impact or stakeholding on the other. Its four boxes are:\n\n- **Manage:** high power, high impact. Key stakeholders to engage fully.\n- **Satisfy:** high power, low impact. Keep them satisfied and review their position regularly.\n- **Inform:** low power, high impact. The tool notes patients often fall here.\n- **Monitor:** low power, low impact. The tool says this group may be ignored if time and resources are stretched.\n\nThese box descriptions are summarised from the QSIR figure. Read the tool for the full wording.\n\n## Step 3: check support\n\nThe QSIR tool suggests a readiness for change matrix, to see who is for or against the proposals. Its columns are in favour, neutral and opposed.\n\nAPM adds: \"Stakeholders who support the project can be used to influence stakeholders who do not.\"\n\n## Step 4: understand them\n\nThe QSIR tool gives prompts, including:\n\n- \"What information do they want from you?\"\n- \"How do they want to receive information from you?\"\n- \"What is their current opinion of your work? Is it based on accurate information?\"\n\nThe answers feed into the communication plan (lesson 3).\n\n## The stakeholder log\n\nThe government [Project Support Officer EO](https://projectdelivery.gov.uk/government-projects-academy/project-delivery-capability-framework/project-delivery-roles-catalogue/project-support-officer/) profile says the role \"Helps maintain the log for internal and external stakeholders.\"\n\nCourse suggestion: a simple stakeholder log might have these columns: name or group, role, power, impact, current support, what they need to know, how they like to hear, owner of the relationship, and last contact.\n\nGovS 002 says: \"Stakeholder attitudes should be assessed, updated and validated throughout the work.\" So review the log regularly, not only at the start.\n\nCourse suggestions:\n\n- Use roles or group names where you can, not personal details.\n- Store the log where only the project team can see it. Some notes on attitudes may be sensitive.\n- Update it after key meetings.\n",
+     "keyTerms": [
+      {
+       "term": "Stakeholder",
+       "meaning": "APM: individuals or groups who have an interest or role in the project, or are impacted by it."
+      },
+      {
+       "term": "Stakeholder engagement",
+       "meaning": "APM: the systematic identification, analysis, planning and implementation of actions designed to influence stakeholders."
+      },
+      {
+       "term": "Stakeholder grid",
+       "meaning": "APM glossary: a matrix to identify the relative importance of stakeholders, for example by power."
+      },
+      {
+       "term": "9 Cs",
+       "meaning": "QSIR: a checklist of stakeholder groups, from commissioners to competitors."
+      },
+      {
+       "term": "Readiness for change matrix",
+       "meaning": "QSIR: a table showing who is in favour, neutral or opposed."
+      },
+      {
+       "term": "Stakeholder log",
+       "meaning": "A record of stakeholders that the Project Support Officer helps maintain."
+      }
+     ],
+     "example": "**Situation (made up):** Brookvale NHS Trust is moving outpatient letters to a patient app. Sam, the coordinator, helps the project manager map stakeholders.\n\n**What Sam does, step by step:**\n\n1. **Brainstorms a list** with the team using the 9 Cs: patients, clinic staff, medical secretaries, IT, the app supplier, the patient panel, GP practices and the communications team.\n2. **Places each on the four sector grid.** Medical secretaries: high impact, medium power, so Manage. Patients: high impact, low power, so Inform, with steps to involve the patient panel.\n3. **Marks support:** most clinic staff are in favour; the medical secretaries are neutral, worried about workload.\n4. **Notes what each group needs to know** and how they like to hear.\n5. **Enters it all in the stakeholder log,** using group names, and stores it in the project's private channel.\n\n**Why this works:** the project now knows that medical secretaries need early, honest engagement. That shapes the communication plan.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Stakeholder analysis",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-stakeholder-analysis.pdf",
+       "source": "NHS England and NHS Improvement QSIR tool, hosted by Aqua",
+       "section": "How to use it",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What is stakeholder engagement?",
+       "url": "https://www.apm.org.uk/resources/find-a-resource/stakeholder-engagement/",
+       "source": "APM",
+       "section": "Stakeholder",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Government Functional Standard GovS 002: Project delivery (HTML)",
+       "url": "https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/",
+       "source": "Government Project Delivery",
+       "section": "7.12 Stakeholder engagement",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Map your stakeholders",
+       "instructions": "1. Use your made-up project.\n2. List at least eight stakeholder groups using the 9 Cs.\n3. Draw a four sector grid of power and impact and place each group.\n4. Mark each as in favour, neutral or opposed.\n5. Start a stakeholder log with the columns from this lesson.",
+       "doneWhen": "Your grid shows eight or more groups, each with support marked, and your log has an entry for each.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does APM describe stakeholders?",
+       "kind": "choice",
+       "options": [
+        "Individuals or groups who have an interest or role in the project, or are impacted by it",
+        "Only people who pay for the project",
+        "Only the project team",
+        "Only patients"
+       ],
+       "answer": "Individuals or groups who have an interest or role in the project, or are impacted by it",
+       "explain": "This is APM's wording."
+      },
+      {
+       "question": "Why does QSIR suggest doing stakeholder analysis early?",
+       "kind": "choice",
+       "options": [
+        "To avoid conflict and delays from failing to involve key people",
+        "Because it is only allowed at the start",
+        "To replace the plan",
+        "To avoid writing reports"
+       ],
+       "answer": "To avoid conflict and delays from failing to involve key people",
+       "explain": "QSIR says it can help avoid conflict and delays caused by failing to involve key people."
+      },
+      {
+       "question": "In the QSIR 9 Cs, who are champions?",
+       "kind": "choice",
+       "options": [
+        "Those who believe in and will actively promote the project",
+        "Those who pay the organisation",
+        "Competitors",
+        "Commentators"
+       ],
+       "answer": "Those who believe in and will actively promote the project",
+       "explain": "This is QSIR's description of champions."
+      },
+      {
+       "question": "Which is one of the criteria APM lists for analysing stakeholders?",
+       "kind": "choice",
+       "options": [
+        "The relative power of the stakeholder to change how things are done",
+        "Their age",
+        "Their job title only",
+        "Their home address"
+       ],
+       "answer": "The relative power of the stakeholder to change how things are done",
+       "explain": "APM lists power, interest and likelihood to support."
+      },
+      {
+       "question": "In the QSIR four sector table, where does QSIR note patients often fall?",
+       "kind": "choice",
+       "options": [
+        "Inform",
+        "Monitor",
+        "Satisfy",
+        "Manage"
+       ],
+       "answer": "Inform",
+       "explain": "The QSIR table notes patients often fall into the Inform category."
+      },
+      {
+       "question": "What does GovS 002 say about stakeholder attitudes?",
+       "kind": "choice",
+       "options": [
+        "They should be assessed, updated and validated throughout the work",
+        "They are set once at the start",
+        "They should be ignored",
+        "Only the sponsor's attitude matters"
+       ],
+       "answer": "They should be assessed, updated and validated throughout the work",
+       "explain": "This is from 7.12 Stakeholder engagement."
+      },
+      {
+       "question": "Which stakeholder-log habit does the course suggest?",
+       "kind": "choice",
+       "options": [
+        "Store it where only the project team can see it",
+        "Post it on the public website",
+        "Include home addresses",
+        "Never update it"
+       ],
+       "answer": "Store it where only the project team can see it",
+       "explain": "Some notes on attitudes may be sensitive."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "Explain how you would identify and map the stakeholders for a new NHS project.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Communication plans",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can explain what good project communication is, using APM wording.",
+      "By the end you can describe what a communication plan covers.",
+      "By the end you can build a QSIR communications matrix.",
+      "By the end you can explain why feedback belongs in a communication plan."
+     ],
+     "details": "## What good communication means\n\nAPM's page [What is project communication?](https://www.apm.org.uk/resources/what-is-project-management/what-is-project-communication/) says: \"Good communication in projects is the process of exchanging information and confirming there is shared understanding.\"\n\nNote the second half: confirming shared understanding. Sending an email is not enough on its own.\n\n## The communication plan\n\nAPM says: \"All projects, programmes and portfolios have communication plans that build from stakeholder analysis and outline the who, what, when, why and how of two-way communication between the team and the wider stakeholder environment.\"\n\nThe [APM glossary of project management terms](https://www.apm.org.uk/resources/glossary/) defines a communication plan as \"A document that identifies what information is to be communicated to whom, why, when, where, how, through which medium and the desired impact.\"\n\nGovS 002 says: \"Communications should be planned to match the stakeholders' needs and include feedback mechanisms and effectiveness measures.\" ([Government Functional Standard GovS 002: Project delivery (HTML)](https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/), 7.13 Communications)\n\nAPM agrees on feedback: \"Effective communication plans include ways to receive feedback and measure effectiveness so that plans can be adjusted to have maximum impact.\"\n\n## A simple planning model\n\nAPM describes a planning model from its People Interest Network guide. Its questions include:\n\n- \"What do I want to achieve? What are my objectives?\"\n- \"Who do I want to talk to? Who are my stakeholders and publics?\"\n- \"How will I say it? What mechanisms shall I use to get my content or dialogue across?\"\n- \"How do I know if I've got it right? How will I evaluate my work?\"\n\n## The communications matrix\n\nThe NHS QSIR tool [Communications matrix](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-acommunications-matrix.pdf) says: \"A communications matrix will help you proactively plan communications on a project.\"\n\nIt says to use it \"After doing your stakeholder analysis\". The steps are:\n\n1. **Populate the matrix.** \"List all the groups and individuals you will need to communicate with (taken from the stakeholder analysis) along the top\". Down the side, list the topics. Fill in the cells.\n2. **Share the matrix.** \"Send the matrix to all participants (with any politically sensitive items removed) so that people know what to expect - and their contribution.\"\n\nThe tool's example covers topics such as the project aim, disruption, sharing the plan, progress reporting and training times.\n\n## A simple communication plan layout\n\nCourse suggestion: if your team does not have a template, a table like this works:\n\n| Audience | What they need | Why | How | When | Who sends | Feedback |\n|---|---|---|---|---|---|---|\n| Project board | Monthly report | Decisions | Email and meeting | Monthly | Project manager | Board discussion |\n| Clinic staff | Changes to their day | Readiness | Team briefing | Two weeks before go-live | Clinic lead | Questions at briefing |\n| Patients | What is changing | Know what to expect | Letter and website | One month before | Comms team | Patient panel |\n\n## Plain and accessible messages\n\nNHS admin module 6 lesson 1 covered plain English and accessible writing. The same rules apply to project messages, especially for patients.\n\n## The coordinator's part\n\nThe government [Project Support Officer EO](https://projectdelivery.gov.uk/government-projects-academy/project-delivery-capability-framework/project-delivery-roles-catalogue/project-support-officer/) profile says the role \"Serves as the contact point for project responses to external information requests.\"\n\nCourse suggestions:\n\n- Keep the communication plan with the stakeholder log, and update both together.\n- Keep a list of what was sent, to whom and when.\n- Check messages to patients with the communications team before sending.\n- Collect feedback and questions, and pass them to the right owner.\n- Follow your local process for approving messages.\n\n## Matching messages to the grid\n\nCourse description: use the stakeholder grid from lesson 2 to decide how much effort each group gets. Groups you manage closely might get regular meetings. Groups you keep informed might get a newsletter or briefing. GovS 002 says: \"The communication plan should be adjusted if needed, to achieve successful change.\"\n",
+     "keyTerms": [
+      {
+       "term": "Project communication",
+       "meaning": "APM: the process of exchanging information and confirming there is shared understanding."
+      },
+      {
+       "term": "Communication plan",
+       "meaning": "APM glossary: identifies what information is to be communicated to whom, why, when, where, how, through which medium and the desired impact."
+      },
+      {
+       "term": "Communications matrix",
+       "meaning": "QSIR: a grid of audiences and topics to plan communications on a project."
+      },
+      {
+       "term": "Feedback mechanism",
+       "meaning": "A way for stakeholders to reply or ask questions. GovS 002 says communications should include them."
+      },
+      {
+       "term": "Two-way communication",
+       "meaning": "APM: communication plans outline two-way communication between the team and stakeholders."
+      }
+     ],
+     "example": "**Situation (made up):** Brookvale NHS Trust's patient app project, from lesson 2. Sam drafts the communication plan.\n\n**What Sam does, step by step:**\n\n1. **Starts from the stakeholder log.** Medical secretaries are in Manage; patients are in Inform.\n2. **Builds a communications matrix** with groups along the top and topics down the side: project aim, go-live date, training, changes to letters, feedback.\n3. **Fills in each cell.** Medical secretaries: fortnightly drop-in session plus a named contact. Patients: letter and website update one month before, checked by the communications team.\n4. **Adds a feedback route** for each group: questions at drop-ins; a patient panel review of the letter.\n5. **Removes a sensitive note** about one team's staffing before sharing the matrix with participants.\n6. **Shares it** and asks for changes within a week.\n\n**Why this works:** each group gets the right message in the right way, and there is a route for their questions.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Communications matrix",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-acommunications-matrix.pdf",
+       "source": "NHS England and NHS Improvement QSIR tool, hosted by Aqua",
+       "section": "How to use it",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What is project communication?",
+       "url": "https://www.apm.org.uk/resources/what-is-project-management/what-is-project-communication/",
+       "source": "APM",
+       "section": "Stakeholder communication",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Government Functional Standard GovS 002: Project delivery (HTML)",
+       "url": "https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/",
+       "source": "Government Project Delivery",
+       "section": "7.13 Communications",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Build a communications matrix",
+       "instructions": "1. Use the stakeholder log from lesson 2.\n2. Put at least five groups along the top.\n3. Put at least five topics down the side.\n4. Fill in each cell with what, how and when.\n5. Add a feedback route for each group.\n6. Mark anything sensitive to remove before sharing.",
+       "doneWhen": "Your matrix has five or more groups and topics, every group has a feedback route, and sensitive items are marked.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does APM describe good communication in projects?",
+       "kind": "choice",
+       "options": [
+        "Exchanging information and confirming there is shared understanding",
+        "Sending as many emails as possible",
+        "Only talking to the sponsor",
+        "Writing long reports"
+       ],
+       "answer": "Exchanging information and confirming there is shared understanding",
+       "explain": "This is APM's definition."
+      },
+      {
+       "question": "What does APM say communication plans build from?",
+       "kind": "choice",
+       "options": [
+        "Stakeholder analysis",
+        "The budget",
+        "The Gantt chart",
+        "The risk score"
+       ],
+       "answer": "Stakeholder analysis",
+       "explain": "APM says communication plans build from stakeholder analysis."
+      },
+      {
+       "question": "What does GovS 002 say communications should include?",
+       "kind": "choice",
+       "options": [
+        "Feedback mechanisms",
+        "Only good news",
+        "No dates",
+        "Personal opinions"
+       ],
+       "answer": "Feedback mechanisms",
+       "explain": "7.13 says communications should be planned to match stakeholders' needs and include feedback mechanisms."
+      },
+      {
+       "question": "When does QSIR say to use the communications matrix?",
+       "kind": "choice",
+       "options": [
+        "After doing your stakeholder analysis",
+        "Before identifying any stakeholders",
+        "Only at closure",
+        "Never"
+       ],
+       "answer": "After doing your stakeholder analysis",
+       "explain": "QSIR says to use it after doing your stakeholder analysis."
+      },
+      {
+       "question": "What does QSIR say to remove before sharing the matrix?",
+       "kind": "choice",
+       "options": [
+        "Any politically sensitive items",
+        "All dates",
+        "All names of groups",
+        "The topics"
+       ],
+       "answer": "Any politically sensitive items",
+       "explain": "QSIR says to send it with any politically sensitive items removed."
+      },
+      {
+       "question": "Which question is part of APM's planning model?",
+       "kind": "choice",
+       "options": [
+        "How do I know if I've got it right? How will I evaluate my work?",
+        "How long is my lunch?",
+        "Who sits next to me?",
+        "What is my job title?"
+       ],
+       "answer": "How do I know if I've got it right? How will I evaluate my work?",
+       "explain": "This is one of the model's questions."
+      },
+      {
+       "question": "Who does the Project Support Officer profile say the role serves as the contact point for?",
+       "kind": "choice",
+       "options": [
+        "Project responses to external information requests",
+        "All patient complaints",
+        "Payroll queries",
+        "IT passwords"
+       ],
+       "answer": "Project responses to external information requests",
+       "explain": "This is listed under stakeholder in the profile."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "How would you make sure patients and staff hear about a change to clinic bookings in the right way and at the right time?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l4",
+     "title": "Common project tools",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can describe what spreadsheets, Planner, Project and Teams are each good for.",
+      "By the end you can add a task with a due date and an owner in Planner.",
+      "By the end you can name the four Planner views.",
+      "By the end you can set up a simple project space in Teams.",
+      "By the end you can follow good file and data habits in project tools."
+     ],
+     "details": "## Tools support the method\n\nThe tools in this lesson help you keep plans, logs and notes. They do not replace the method from modules 2 and 3. Your organisation decides which tools and licences you have (course description).\n\nThe government [Project Support Officer EO](https://projectdelivery.gov.uk/government-projects-academy/project-delivery-capability-framework/project-delivery-roles-catalogue/project-support-officer/) profile says the role \"Uses data analytics and digital tools to compile and present project information that aids in monitoring progress and identifying potential issues.\"\n\nNHS admin module 7 covered Microsoft 365 basics. This lesson describes the common project tools in general terms. Menus and features change, so follow Microsoft's pages for the current steps.\n\n## Spreadsheets\n\nSpreadsheets such as Excel are the most flexible tool. Module 2 lesson 4 showed a plan and a Gantt-style chart. Module 3 showed risk, issue, change and action logs.\n\nMicrosoft's page on Gantt charts in Excel says: \"Though Excel doesn't have a predefined Gantt chart type, you can simulate one by customizing a stacked bar chart to show the start and finish dates of tasks\". ([Present your data in a Gantt chart in Excel](https://support.microsoft.com/en-us/excel/present-your-data-in-a-gantt-chart-in-excel))\n\nCourse description: spreadsheets are good for logs and simple plans. They do not link tasks or move dates for you.\n\n## Microsoft Planner\n\nMicrosoft's page [Organize your team's tasks in Microsoft Planner](https://support.microsoft.com/en-us/planner/training/organize-your-team-s-tasks-in-microsoft-planner) says: \"With Microsoft Planner, you can collaborate on a project with a team, see progress reports, and track individual assignments.\"\n\nIt explains how plans link to groups: \"Planner works with Microsoft 365 groups. When you select +New plan to create a plan in Planner, a new group is created with the same name, unless you select Add to a group.\"\n\nPlanner organises tasks in buckets. To add a task, the page gives these steps: \"Select + Add task and give the task a name.\" Then set a due date and assign a team member.\n\nMicrosoft's page [Create a plan in Microsoft Planner](https://support.microsoft.com/en-us/planner/create-a-plan-in-microsoft-planner) describes several views of the same tasks:\n\n- \"Grid view shows tasks in a structured table.\"\n- \"Board view organizes tasks into columns.\"\n- \"Charts view turns your plan into visual insights.\"\n- \"Calendar view shows tasks by date.\"\n\nCourse description: Planner suits team task lists and action tracking. Check with your project manager before using it for the full project plan.\n\n## Microsoft Project\n\nMicrosoft Project is scheduling software. Microsoft's page [Work with the Gantt Chart view](https://support.microsoft.com/en-us/project/work-with-the-gantt-chart-view) says: \"The Gantt Chart view is the most commonly used view in Project.\"\n\nIt says you can \"organize them into a hierarchy of summary tasks and subtasks\" and \"link tasks together, to show task dependencies.\" Module 2 lesson 3 covered dependencies.\n\nAPM's [What is a Gantt chart?](https://www.apm.org.uk/resources/find-a-resource/gantt-chart/) page lists Microsoft Project among popular Gantt chart tools, with others such as ProjectLibre and Primavera P6.\n\nCourse description: Project suits larger plans with many linked tasks. It needs a licence, and not every organisation provides one.\n\n## Microsoft Teams\n\nTeams brings people, files and tools together. Microsoft's Planner page says you can \"Add a Planner tab in Teams to make it convenient to collaborate with your team on your plan, have conversations, and share files all in one place.\"\n\nLesson 1 covered meeting notes in Teams, including the limit for external attendees.\n\nCourse suggestions for a project team in Teams:\n\n- One team or channel per project, with clear file folders.\n- Pin the plan, RAID log and action log as tabs.\n- Keep decisions in the minutes, not only in chat.\n\n## Choosing and using tools\n\nCourse suggestions:\n\n- Use the tools and templates your organisation already provides.\n- Keep one master copy of each document. Share links, not attachments.\n- Name files clearly, with a version and date. The Project Support Officer profile says the role \"Manages project files using robust version control.\"\n- Never put patient-identifiable data in project tools unless your information governance team has approved it.\n- Check who can see each file, especially when people outside the organisation are invited.\n\n## Bringing the course together\n\nYou have now covered the coordinator role, planning, control, meetings, stakeholders and tools. The next course covers PRINCE2, which gives formal names to many of these ideas.\n",
+     "keyTerms": [
+      {
+       "term": "Microsoft Planner",
+       "meaning": "Microsoft: a tool to collaborate on a project, see progress reports and track individual assignments."
+      },
+      {
+       "term": "Bucket",
+       "meaning": "A Planner column or group for organising tasks."
+      },
+      {
+       "term": "Microsoft 365 group",
+       "meaning": "Planner works with these. A new plan creates a group with the same name unless you add it to a group."
+      },
+      {
+       "term": "Microsoft Project",
+       "meaning": "Scheduling software whose most commonly used view is the Gantt Chart view."
+      },
+      {
+       "term": "Summary task",
+       "meaning": "In Project, a task that groups subtasks into a hierarchy."
+      },
+      {
+       "term": "Planner tab",
+       "meaning": "A tab in Teams that shows a Planner plan, so the team can work on it in one place."
+      }
+     ],
+     "example": "**Situation (made up):** Riverside NHS Foundation Trust's text reminder project is starting. Jo, the coordinator, sets up the project's tools.\n\n**What Jo does, step by step:**\n\n1. **Asks the project manager** which tools the trust supports. The answer: Teams, Planner and Excel. No Project licence.\n2. **Creates a Teams channel** for the project with folders for plans, logs, reports and meeting notes.\n3. **Keeps the project plan and RAID log in Excel** in the channel's files, with version numbers in the file names.\n4. **Creates a Planner plan** for actions, with buckets for each workstream, and adds it as a tab in the channel.\n5. **Adds each meeting action** as a Planner task with one owner and a due date.\n6. **Uses the Charts view** before each meeting to see overdue tasks.\n7. **Emails a PDF of the notes** to the supplier, who is an external attendee.\n\n**Why this works:** everyone knows where to find the plan, logs and actions, and Jo uses only tools the trust supports.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Organize your team's tasks in Microsoft Planner",
+       "url": "https://support.microsoft.com/en-us/planner/training/organize-your-team-s-tasks-in-microsoft-planner",
+       "source": "Microsoft Support",
+       "section": "Add a task",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Create a plan in Microsoft Planner",
+       "url": "https://support.microsoft.com/en-us/planner/create-a-plan-in-microsoft-planner",
+       "source": "Microsoft Support",
+       "section": "Switch between views in a plan",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Work with the Gantt Chart view",
+       "url": "https://support.microsoft.com/en-us/project/work-with-the-gantt-chart-view",
+       "source": "Microsoft Support",
+       "section": "Use the task list",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Set up a project space",
+       "instructions": "1. If your organisation allows it, create a practice plan in Planner. Otherwise sketch one on paper.\n2. Add three buckets and five tasks, each with a due date and an owner.\n3. Look at the plan in Grid, Board and Calendar views.\n4. Write down how you would organise a Teams channel for the project: folders and tabs.",
+       "doneWhen": "You have a plan with three buckets and five tasks with dates and owners, and a written layout for the Teams channel.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to Microsoft, what can you do with Planner?",
+       "kind": "choice",
+       "options": [
+        "Collaborate on a project with a team, see progress reports, and track individual assignments",
+        "Pay staff",
+        "Store patient records",
+        "Write clinical letters"
+       ],
+       "answer": "Collaborate on a project with a team, see progress reports, and track individual assignments",
+       "explain": "This is Microsoft's description of Planner."
+      },
+      {
+       "question": "What happens when you create a new plan in Planner, unless you add it to a group?",
+       "kind": "choice",
+       "options": [
+        "A new Microsoft 365 group is created with the same name",
+        "Nothing",
+        "Teams is deleted",
+        "A Project file is created"
+       ],
+       "answer": "A new Microsoft 365 group is created with the same name",
+       "explain": "Microsoft says a new group is created with the same name, unless you select Add to a group."
+      },
+      {
+       "question": "Which Planner view organises tasks into columns?",
+       "kind": "choice",
+       "options": [
+        "Board view",
+        "Grid view",
+        "Calendar view",
+        "Charts view"
+       ],
+       "answer": "Board view",
+       "explain": "Microsoft says Board view organizes tasks into columns."
+      },
+      {
+       "question": "Which is the most commonly used view in Microsoft Project, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "The Gantt Chart view",
+        "The Board view",
+        "The Calendar view",
+        "The Charts view"
+       ],
+       "answer": "The Gantt Chart view",
+       "explain": "Microsoft says this on its Gantt Chart view page."
+      },
+      {
+       "question": "Why add a Planner tab in Teams, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "To collaborate on the plan, have conversations and share files all in one place",
+        "To hide the plan",
+        "To print the plan",
+        "To delete old tasks"
+       ],
+       "answer": "To collaborate on the plan, have conversations and share files all in one place",
+       "explain": "This is Microsoft's wording."
+      },
+      {
+       "question": "Which is a good file habit, following the course suggestions?",
+       "kind": "choice",
+       "options": [
+        "Keep one master copy and share links",
+        "Email attachments to everyone",
+        "Save copies on your desktop",
+        "Use no version numbers"
+       ],
+       "answer": "Keep one master copy and share links",
+       "explain": "The course suggests one master copy shared by link."
+      },
+      {
+       "question": "When may patient-identifiable data go into project tools, following the course suggestion?",
+       "kind": "choice",
+       "options": [
+        "Only if your information governance team has approved it",
+        "Always",
+        "Whenever it is quicker",
+        "If the supplier asks"
+       ],
+       "answer": "Only if your information governance team has approved it",
+       "explain": "The course suggests never doing it unless information governance has approved it."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d4",
+       "question": "Which tools would you use to run a small NHS project, and how would you keep the information organised and safe?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 25,
+     "details": "This test covers meetings and action tracking, stakeholder maps, communication plans and common project tools. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: run the people side of a made-up project",
+       "instructions": "Use the made-up project from modules 2 and 3.\n\n1. Write an agenda for the first project board meeting.\n2. Write short minutes with two decisions and four actions, and add the actions to your action log.\n3. Build a stakeholder grid and log for at least eight groups.\n4. Build a communications matrix with a feedback route for each group.\n5. Describe how you would set up the project's tools in Teams, Planner and Excel.",
+       "doneWhen": "Your agenda, minutes, action log, stakeholder grid and log, communications matrix and tool set-up are complete and consistent.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which item usually comes early on a project team agenda, following the course suggestion?",
+       "kind": "choice",
+       "options": [
+        "Notes and actions from the last meeting",
+        "Any other business",
+        "Date of the next meeting",
+        "Close"
+       ],
+       "answer": "Notes and actions from the last meeting",
+       "explain": "The suggested agenda reviews last meeting's actions near the start.",
+       "topic": "Agendas, minutes and action tracking"
+      },
+      {
+       "question": "According to Microsoft, what can you add with Teams meeting notes?",
+       "kind": "choice",
+       "options": [
+        "An agenda, notes, and tasks",
+        "Only a title",
+        "Only attachments",
+        "Payroll data"
+       ],
+       "answer": "An agenda, notes, and tasks",
+       "explain": "Microsoft says you can add an agenda, notes, and tasks.",
+       "topic": "Agendas, minutes and action tracking"
+      },
+      {
+       "question": "A supplier attends your Teams meeting as an external attendee. How do they get the notes?",
+       "kind": "choice",
+       "options": [
+        "Share them another way, because external attendees can't access meeting notes",
+        "They open them in Teams",
+        "They cannot have them at all",
+        "They ask the patient"
+       ],
+       "answer": "Share them another way, because external attendees can't access meeting notes",
+       "explain": "Microsoft says external attendees won't be able to access or edit meeting notes.",
+       "topic": "Agendas, minutes and action tracking"
+      },
+      {
+       "question": "What does QSIR say about reviewing action plans?",
+       "kind": "choice",
+       "options": [
+        "Review at agreed intervals to check actions are completed in the agreed timescales",
+        "Review only at closure",
+        "Never review them",
+        "Review once a year"
+       ],
+       "answer": "Review at agreed intervals to check actions are completed in the agreed timescales",
+       "explain": "This is QSIR's wording.",
+       "topic": "Agendas, minutes and action tracking"
+      },
+      {
+       "question": "Within what time does the course suggest adding meeting actions to the action log?",
+       "kind": "choice",
+       "options": [
+        "Within a day",
+        "Within a month",
+        "At project closure",
+        "Never"
+       ],
+       "answer": "Within a day",
+       "explain": "The course suggestion is within a day.",
+       "topic": "Agendas, minutes and action tracking"
+      },
+      {
+       "question": "What does a decision log record, following the course suggestion?",
+       "kind": "choice",
+       "options": [
+        "Each decision, who made it, when and why",
+        "Only risks",
+        "Staff holidays",
+        "Patient names"
+       ],
+       "answer": "Each decision, who made it, when and why",
+       "explain": "This is the course description of a decision log.",
+       "topic": "Agendas, minutes and action tracking"
+      },
+      {
+       "question": "According to APM, where do stakeholders typically exist?",
+       "kind": "choice",
+       "options": [
+        "Both within and outside the organisation",
+        "Only inside the organisation",
+        "Only outside",
+        "Only in the project team"
+       ],
+       "answer": "Both within and outside the organisation",
+       "explain": "APM says stakeholders typically exist both within and outside the organisation.",
+       "topic": "Stakeholder maps"
+      },
+      {
+       "question": "What does GovS 002 say about stakeholders' interests and expectations?",
+       "kind": "choice",
+       "options": [
+        "They should be understood and represented",
+        "They should be ignored",
+        "They are the supplier's job",
+        "They are fixed at the start"
+       ],
+       "answer": "They should be understood and represented",
+       "explain": "7.12 says stakeholders should be identified, and their interests and expectations understood and represented.",
+       "topic": "Stakeholder maps"
+      },
+      {
+       "question": "In the QSIR 9 Cs, who are commissioners?",
+       "kind": "choice",
+       "options": [
+        "Those who pay the organisation to do things",
+        "Those who promote the project",
+        "Competitors",
+        "Patients"
+       ],
+       "answer": "Those who pay the organisation to do things",
+       "explain": "This is QSIR's description.",
+       "topic": "Stakeholder maps"
+      },
+      {
+       "question": "In the QSIR four sector table, which group may be ignored if time and resources are stretched?",
+       "kind": "choice",
+       "options": [
+        "Monitor",
+        "Manage",
+        "Satisfy",
+        "Inform"
+       ],
+       "answer": "Monitor",
+       "explain": "QSIR says this about the Monitor group.",
+       "topic": "Stakeholder maps"
+      },
+      {
+       "question": "What does the QSIR readiness for change matrix show?",
+       "kind": "choice",
+       "options": [
+        "Who is in favour, neutral or opposed",
+        "The budget",
+        "The schedule",
+        "The risk scores"
+       ],
+       "answer": "Who is in favour, neutral or opposed",
+       "explain": "Its columns are in favour, neutral and opposed.",
+       "topic": "Stakeholder maps"
+      },
+      {
+       "question": "What does APM say supporters can be used for?",
+       "kind": "choice",
+       "options": [
+        "To influence stakeholders who do not support the project",
+        "To replace the sponsor",
+        "To write the plan",
+        "Nothing"
+       ],
+       "answer": "To influence stakeholders who do not support the project",
+       "explain": "APM says supporters can be used to influence those who do not support the project.",
+       "topic": "Stakeholder maps"
+      },
+      {
+       "question": "How does the APM glossary define a communication plan?",
+       "kind": "choice",
+       "options": [
+        "A document that identifies what information is to be communicated to whom, why, when, where, how, through which medium and the desired impact",
+        "A list of phone numbers",
+        "A risk log",
+        "A Gantt chart"
+       ],
+       "answer": "A document that identifies what information is to be communicated to whom, why, when, where, how, through which medium and the desired impact",
+       "explain": "This is the glossary definition.",
+       "topic": "Communication plans"
+      },
+      {
+       "question": "According to APM, what do effective communication plans include?",
+       "kind": "choice",
+       "options": [
+        "Ways to receive feedback and measure effectiveness",
+        "Only one-way messages",
+        "No dates",
+        "Only the sponsor's views"
+       ],
+       "answer": "Ways to receive feedback and measure effectiveness",
+       "explain": "This is APM's wording.",
+       "topic": "Communication plans"
+      },
+      {
+       "question": "In a QSIR communications matrix, what goes along the top?",
+       "kind": "choice",
+       "options": [
+        "The groups and individuals you will need to communicate with",
+        "The dates",
+        "The risks",
+        "The budget lines"
+       ],
+       "answer": "The groups and individuals you will need to communicate with",
+       "explain": "QSIR says to list all the groups and individuals along the top.",
+       "topic": "Communication plans"
+      },
+      {
+       "question": "What does GovS 002 say should happen to the communication plan if needed?",
+       "kind": "choice",
+       "options": [
+        "It should be adjusted to achieve successful change",
+        "It should be locked",
+        "It should be deleted",
+        "It should be sent to patients"
+       ],
+       "answer": "It should be adjusted to achieve successful change",
+       "explain": "7.13 says the communication plan should be adjusted if needed.",
+       "topic": "Communication plans"
+      },
+      {
+       "question": "Who should check messages to patients before they are sent, following the course suggestion?",
+       "kind": "choice",
+       "options": [
+        "The communications team",
+        "Nobody",
+        "The supplier",
+        "Any patient"
+       ],
+       "answer": "The communications team",
+       "explain": "The course suggests checking patient messages with the communications team.",
+       "topic": "Communication plans"
+      },
+      {
+       "question": "Which NHS admin module lesson covered plain English and accessible writing?",
+       "kind": "choice",
+       "options": [
+        "Module 6 lesson 1",
+        "Module 1 lesson 1",
+        "Module 10 lesson 4",
+        "Module 3 lesson 2"
+       ],
+       "answer": "Module 6 lesson 1",
+       "explain": "The lesson refers back to NHS admin module 6 lesson 1.",
+       "topic": "Communication plans"
+      },
+      {
+       "question": "Which Planner view shows tasks by date?",
+       "kind": "choice",
+       "options": [
+        "Calendar view",
+        "Board view",
+        "Grid view",
+        "Charts view"
+       ],
+       "answer": "Calendar view",
+       "explain": "Microsoft says Calendar view shows tasks by date.",
+       "topic": "Common project tools"
+      },
+      {
+       "question": "In Planner, what do you select to add a task?",
+       "kind": "choice",
+       "options": [
+        "+ Add task",
+        "New plan",
+        "Settings",
+        "Charts"
+       ],
+       "answer": "+ Add task",
+       "explain": "Microsoft's steps say select + Add task and give the task a name.",
+       "topic": "Common project tools"
+      },
+      {
+       "question": "Which tool does APM list among popular Gantt chart tools?",
+       "kind": "choice",
+       "options": [
+        "Microsoft Project",
+        "Microsoft Paint",
+        "Notepad",
+        "Calculator"
+       ],
+       "answer": "Microsoft Project",
+       "explain": "APM lists Microsoft Project.",
+       "topic": "Common project tools"
+      },
+      {
+       "question": "What does the Project Support Officer profile say about digital tools?",
+       "kind": "choice",
+       "options": [
+        "The role uses them to compile and present project information",
+        "The role must avoid them",
+        "Only managers use them",
+        "They replace the project manager"
+       ],
+       "answer": "The role uses them to compile and present project information",
+       "explain": "The profile's digital and data duties include using digital tools to compile and present project information.",
+       "topic": "Common project tools"
+      },
+      {
+       "question": "What should you check when people outside the organisation are invited to a project space, following the course suggestion?",
+       "kind": "choice",
+       "options": [
+        "Who can see each file",
+        "Their home address",
+        "Their date of birth",
+        "Nothing"
+       ],
+       "answer": "Who can see each file",
+       "explain": "The course suggests checking who can see each file.",
+       "topic": "Common project tools"
+      },
+      {
+       "question": "What does Excel lack, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "A predefined Gantt chart type",
+        "Bar charts",
+        "Dates",
+        "Formulas"
+       ],
+       "answer": "A predefined Gantt chart type",
+       "explain": "Microsoft says Excel doesn't have a predefined Gantt chart type.",
+       "topic": "Common project tools"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

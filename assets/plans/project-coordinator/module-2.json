@@ -1,0 +1,1094 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Project coordinator and administrator",
+  "goal": "Move into project support: understand the role, plan work, keep RAID and change logs, report status, run meetings and keep stakeholders informed.",
+  "overview": {
+   "job": "Project coordinator, project administrator or project support officer, in the NHS or elsewhere",
+   "personSpec": [
+    "Understands the project support role, project life cycle and who does what",
+    "Builds a scope, work breakdown and simple schedule with milestones and dependencies",
+    "Keeps RAID, change and action logs and writes status and highlight reports with RAG ratings",
+    "Runs agendas, minutes and action tracking, and keeps stakeholders informed"
+   ],
+   "entryLevel": "No project experience needed. Admin or digital work experience helps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask to shadow a project or programme office, and offer to keep a RAID log or minutes for a small project.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Planning",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module shows how a project plan is built, from agreeing the scope to a simple plan in a spreadsheet.\n\nYou will learn how to:\n\n- **agree scope**, including what is out of scope and the assumptions;\n- **break the work down** into numbered tasks with one owner each;\n- **build a schedule** with milestones, dependencies and a Gantt chart;\n- **keep a simple plan in a spreadsheet**, with a baseline to compare against.\n\nThe main sources are the Association for Project Management (APM), the government standard GovS 002, NHS QSIR tools and Microsoft Support. All people and organisations in the examples are made up.\n\n**Why it matters for the job:** keeping the plan up to date is one of the main tasks in the government Project Support Officer profile.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Scope: what is in and what is out",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can explain what scope means using APM wording.",
+      "By the end you can write simple in-scope and out-of-scope lists.",
+      "By the end you can explain what assumptions are and why they are recorded.",
+      "By the end you can name the main parts of a project charter.",
+      "By the end you can spot scope creep."
+     ],
+     "details": "## Why scope comes first\n\nBefore anyone plans dates, the team must agree what the project will deliver. That agreement is the scope.\n\nAPM's page [What is scope management?](https://www.apm.org.uk/resources/what-is-project-management/what-is-scope-management/) says: \"'Scope' is the term used in the management of projects to refer to the totality of the outputs, outcomes and benefits and the work required to produce them.\"\n\nIt defines scope management as \"the process whereby the outputs, outcomes and benefits are identified, defined and controlled.\"\n\n## In scope and out of scope\n\nAPM explains why boundaries matter: \"Clearly defining what is in and out of scope prevents the risk of misunderstanding at a later point in the project that may lead to emerging issues and change requests.\"\n\nIt also says: \"In defining project scope, it is important to be clear about the boundaries and interfaces with adjacent projects.\"\n\nA made-up NHS example. A project to add text reminders for outpatient clinics might say:\n\n- **In scope:** reminders for all outpatient clinics at one hospital site.\n- **Out of scope:** inpatient letters, GP practices and the other hospital site.\n\nWriting down what is out of scope is just as useful as writing what is in.\n\n## Assumptions\n\nAPM says: \"During the scoping process, assumptions are documented to clarify the work that is part of the scope.\"\n\nThe [APM glossary of project management terms](https://www.apm.org.uk/resources/glossary/) defines assumptions as \"Statements that will be taken for granted as fact and upon which the project business case will be justified.\"\n\nExample (made up): *we assume patient mobile numbers on the system are up to date.* If that turns out to be false, the project may need to change. Module 3 shows how to log assumptions.\n\n## The scope statement\n\nThe glossary defines a scope statement as \"A documented description of the project that identifies the project boundaries, its output, approach and content.\"\n\nIt adds that it is used \"to provide a documented basis to help make future project decisions and to confirm or develop a common understanding of the project's scope by stakeholders.\"\n\n## The project charter\n\nIn the NHS, scope is often written into a project charter. The NHS QSIR tool [Define your project charter](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-define-your-project-charter.pdf) says: \"Another name for a project charter is a project brief or mandate.\"\n\nIt says the charter \"can be as short as one or two pages and comprises the key elements of the project for the executive team/sponsor to sign up to.\"\n\nThe tool lists key parts of a charter. One is scope and assumptions: \"for each of the categories (What? When? Where? How?), the project team discusses and records the agreed definitions of what will be included and what will be excluded and any actions required are identified.\"\n\nOther parts include background, aims and objectives, constraints, an action plan, issues and risks, the project team, and costs and likely timescales.\n\nThe tool also explains the project initiation document (PID). It says: \"The PID is an extension of the project charter to include details of the project management team and risk analysis, plus a refinement of the business case for the project and the project plan.\" It adds that small projects may not need a PID.\n\nPRINCE2 also uses the terms project brief and PID. The next course covers how PRINCE2 uses them.\n\n## Scope creep\n\nThe glossary defines scope creep as \"The term sometimes given to the continual extension of the scope of some projects.\"\n\nCourse description: scope creep often starts with small requests. *Could we just add the other site too?* Each one seems small. Together they can delay the project.\n\nAPM's scope page links scope to change requests. Changes to the agreed scope go through change control. Module 3 lesson 3 covers change control.\n\n## Scope and the life cycle\n\nAPM says scope is managed differently in different life cycles. In a linear life cycle, \"the baseline scope of work is defined through a breakdown structure to define the activities which will be scheduled and resourced to meet all the requirements and benefits.\" Lesson 2 covers breakdown structures.\n\nIn an iterative life cycle, APM says \"the 'must-have' requirements are prioritised in user stories\". The team then aims for a target scope within a fixed time window.\n\n## What the coordinator does\n\nCourse suggestion, to adapt to your local process:\n\n- Keep the signed-off charter or scope statement in the project folder with a version number.\n- Note any request that might change scope, and pass it to the project manager.\n- Check new tasks in the plan against the scope. Ask if they seem to be outside it.\n",
+     "keyTerms": [
+      {
+       "term": "Scope",
+       "meaning": "APM: the totality of the outputs, outcomes and benefits and the work required to produce them."
+      },
+      {
+       "term": "Scope management",
+       "meaning": "APM: the process whereby outputs, outcomes and benefits are identified, defined and controlled."
+      },
+      {
+       "term": "Assumptions",
+       "meaning": "APM glossary: statements that will be taken for granted as fact and upon which the project business case will be justified."
+      },
+      {
+       "term": "Scope statement",
+       "meaning": "APM glossary: a documented description of the project that identifies the project boundaries, its output, approach and content."
+      },
+      {
+       "term": "Project charter",
+       "meaning": "QSIR: also called a project brief or mandate. A short document of the key elements of the project for the sponsor to sign up to."
+      },
+      {
+       "term": "Project initiation document (PID)",
+       "meaning": "QSIR: an extension of the project charter with more detail. Small projects may not need one."
+      },
+      {
+       "term": "Scope creep",
+       "meaning": "APM glossary: the continual extension of the scope of some projects."
+      }
+     ],
+     "example": "**Situation (made up):** Riverside NHS Foundation Trust wants to add text reminders for outpatient clinics. Jo is the project coordinator. The project manager asks Jo to draft the scope section of the charter.\n\n**What Jo does, step by step:**\n\n1. **Lists what is in scope:** text reminders for all outpatient clinics at the main hospital site.\n2. **Lists what is out of scope:** inpatient letters, the community site and GP practices.\n3. **Records assumptions:** patient mobile numbers on the system are up to date; the text supplier contract is already in place.\n4. **Uses the QSIR categories:** what, when, where and how, with what is included and excluded for each.\n5. **Sends the draft to the project manager** to check before the sponsor signs it.\n6. **Saves the signed version** as version 1.0 in the project folder.\n7. **Three weeks later, a clinic lead asks for reminders at the community site.** Jo notes it as a possible change and passes it to the project manager.\n\n**Why this works:** the clear out-of-scope list lets Jo spot a scope change at once. It goes through change control instead of quietly growing the project.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "What is scope management?",
+       "url": "https://www.apm.org.uk/resources/what-is-project-management/what-is-scope-management/",
+       "source": "APM",
+       "section": "Project scope",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Define your project charter",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-define-your-project-charter.pdf",
+       "source": "NHS England and NHS Improvement QSIR tool, hosted by Aqua",
+       "section": "How to use it",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Write a scope",
+       "instructions": "1. Pick a small made-up NHS project, such as moving a clinic to a new room.\n2. Write three things in scope and three out of scope.\n3. Write two assumptions.\n4. Write one request that would be scope creep.",
+       "doneWhen": "You have in-scope and out-of-scope lists, two assumptions and one example of scope creep.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to APM, what does scope refer to?",
+       "kind": "choice",
+       "options": [
+        "The totality of the outputs, outcomes and benefits and the work required to produce them",
+        "Only the budget",
+        "Only the project team",
+        "The list of meetings"
+       ],
+       "answer": "The totality of the outputs, outcomes and benefits and the work required to produce them",
+       "explain": "This is APM's wording on its scope management page."
+      },
+      {
+       "question": "Why does APM say it is important to define what is in and out of scope?",
+       "kind": "choice",
+       "options": [
+        "It prevents misunderstanding later that may lead to issues and change requests",
+        "It makes the project longer",
+        "It removes the need for a plan",
+        "It is only needed for agile projects"
+       ],
+       "answer": "It prevents misunderstanding later that may lead to issues and change requests",
+       "explain": "APM says clearly defining what is in and out of scope prevents the risk of misunderstanding at a later point."
+      },
+      {
+       "question": "What does the APM glossary call statements taken for granted as fact?",
+       "kind": "choice",
+       "options": [
+        "Assumptions",
+        "Issues",
+        "Milestones",
+        "Benefits"
+       ],
+       "answer": "Assumptions",
+       "explain": "The glossary defines assumptions this way."
+      },
+      {
+       "question": "According to QSIR, what is another name for a project charter?",
+       "kind": "choice",
+       "options": [
+        "A project brief or mandate",
+        "A Gantt chart",
+        "A risk log",
+        "A highlight report"
+       ],
+       "answer": "A project brief or mandate",
+       "explain": "The QSIR tool says another name for a project charter is a project brief or mandate."
+      },
+      {
+       "question": "How long can a project charter be, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "As short as one or two pages",
+        "At least 50 pages",
+        "Exactly 10 pages",
+        "It must be a spreadsheet"
+       ],
+       "answer": "As short as one or two pages",
+       "explain": "The tool says it can be as short as one or two pages."
+      },
+      {
+       "question": "What does the QSIR tool say about the PID on small projects?",
+       "kind": "choice",
+       "options": [
+        "Small projects may not need one",
+        "Every project must have three",
+        "It replaces the charter",
+        "It is written before the charter"
+       ],
+       "answer": "Small projects may not need one",
+       "explain": "The tool says small projects may not need a project initiation document."
+      },
+      {
+       "question": "A clinic lead asks to add another site after scope is signed off. What is this an example of?",
+       "kind": "choice",
+       "options": [
+        "Possible scope creep, to pass to change control",
+        "Business as usual",
+        "A benefit",
+        "A milestone"
+       ],
+       "answer": "Possible scope creep, to pass to change control",
+       "explain": "Scope creep is the continual extension of scope. Changes go through change control."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "A senior clinician asks you to add an extra clinic to the project. It is not in the signed-off scope. What do you say and do?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Breaking down the work",
+     "minutes": 30,
+     "outcomes": [
+      "By the end you can explain what a work breakdown structure is.",
+      "By the end you can define work packages and deliverables.",
+      "By the end you can break a small project into numbered tasks.",
+      "By the end you can follow the QSIR steps for an action plan.",
+      "By the end you can explain why each task needs one owner and an estimate."
+     ],
+     "details": "## From scope to tasks\n\nOnce scope is agreed, the work must be broken into pieces small enough to plan and assign.\n\n## The work breakdown structure\n\nThe [APM glossary of project management terms](https://www.apm.org.uk/resources/glossary/) says a work breakdown structure (WBS) \"Defines the total work to be undertaken and provides a structure for all control systems.\"\n\nIt adds: \"It allows a project or programme to be divided by level into discrete groups for programming, cost planning and control purposes.\"\n\nA WBS is usually drawn as a tree or written as a numbered list (course description). The top is the whole project. Each level below breaks it into smaller parts.\n\n## Work packages and deliverables\n\nThe glossary defines a work package as \"A discrete element of project scope at the lowest level of each branch of the work breakdown structure.\"\n\nIt defines a deliverable as \"A product, set of products or package of work that will be delivered to, and formally accepted by, a stakeholder.\"\n\nA made-up example for a project to set up a new phlebotomy booking line:\n\n1. **Phone system**\n   - 1.1 Choose the phone menu options\n   - 1.2 Set up the new number\n   - 1.3 Test the line\n2. **Staffing**\n   - 2.1 Agree the rota\n   - 2.2 Train call handlers\n3. **Communications**\n   - 3.1 Update the trust website\n   - 3.2 Write a letter for GP practices\n\nNumbers like 1.1 and 2.2 make it easy to refer to each piece in reports.\n\n## The action plan in NHS improvement work\n\nThe NHS QSIR tool [Develop your action plan](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-develop-your-action-plan.pdf) uses the term action plan. It says: \"When action planning, break down each of your objectives into detailed tasks and, if appropriate, sub-tasks.\"\n\nIt explains why: \"This ensures that all areas of required action have been taken into account and enables you to manage the process in stages.\"\n\nIt lists steps to produce an action plan, including:\n\n- \"Establishing your current position by asking where are we now?\"\n- \"Defining your objectives by asking where do we want to get to?\"\n- \"Deciding who is required to achieve the action and asking what is the target date?\"\n- \"Identifying the interdependencies and possible issues.\"\n- \"Determining a suitable contingency plan for unforeseen problems.\"\n\n## Planning together\n\nGovS 002 says: \"Planning should be a collaborative activity involving team members advising on the planning of their work.\" ([Government Functional Standard GovS 002: Project delivery (HTML)](https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/), 7.2 Planning)\n\nIt also says: \"There should be single point accountability for every component and activity.\" Each task in the breakdown needs one named owner.\n\nCourse suggestion: do not write the breakdown alone. Ask the people who will do the work what steps are needed. They often know steps you would miss.\n\n## Estimating\n\nEach task needs an estimate of how long it will take. APM's [What is project planning?](https://www.apm.org.uk/resources/what-is-project-management/what-is-planning/) page says: \"Estimation: is the approximation of time and cost required to complete the scope of work to the defined quality requirements.\"\n\nThe glossary defines an estimate as \"A forecast of the probable time or cost of completing work.\"\n\nCourse suggestion: ask the task owner for the estimate. Record who gave it and when. If the estimate is a guess, say so in the plan.\n\n## How far to break it down\n\nThere is no fixed rule in these sources for how small a task should be. Course suggestion: break it down until each task has one owner and a clear finish. If you cannot tell when a task is done, break it down further.\n\n## What the coordinator does\n\nCourse suggestion, to adapt to your local process:\n\n- Run or join a short planning session with the team.\n- Write up the breakdown with numbers.\n- Add an owner and an estimate to each task.\n- Ask the project manager to check it before it goes into the schedule (lesson 3).\n",
+     "keyTerms": [
+      {
+       "term": "Work breakdown structure (WBS)",
+       "meaning": "APM glossary: defines the total work to be undertaken and provides a structure for all control systems."
+      },
+      {
+       "term": "Work package",
+       "meaning": "APM glossary: a discrete element of project scope at the lowest level of each branch of the WBS."
+      },
+      {
+       "term": "Deliverable",
+       "meaning": "APM glossary: a product, set of products or package of work delivered to, and formally accepted by, a stakeholder."
+      },
+      {
+       "term": "Action plan",
+       "meaning": "QSIR: a plan made by breaking each objective into detailed tasks and sub-tasks, with owners and target dates."
+      },
+      {
+       "term": "Estimate",
+       "meaning": "APM glossary: a forecast of the probable time or cost of completing work."
+      },
+      {
+       "term": "Single point accountability",
+       "meaning": "GovS 002: there should be single point accountability for every component and activity."
+      }
+     ],
+     "example": "**Situation (made up):** Hillside GP Federation is setting up a shared phlebotomy booking line for four practices. Omar is the project coordinator.\n\n**What Omar does, step by step:**\n\n1. **Books a one-hour planning session** with the practice managers, the IT lead and the phone supplier contact.\n2. **Writes the three main parts on a whiteboard:** phone system, staffing, communications.\n3. **Asks each person to list the steps** in their part. The IT lead adds testing the line out of hours, which Omar had missed.\n4. **Numbers each task** (1.1, 1.2, 2.1 and so on).\n5. **Adds one owner per task.** Where two people volunteer, the project manager picks one.\n6. **Asks each owner for an estimate** in working days, and notes who gave it.\n7. **Sends the list to the project manager** to check before building the schedule.\n\n**Why this works:** GovS 002 says planning should be collaborative. The team spotted steps Omar would not have known about.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Develop your action plan",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-develop-your-action-plan.pdf",
+       "source": "NHS England and NHS Improvement QSIR tool, hosted by Aqua",
+       "section": "How to use it",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What is project planning?",
+       "url": "https://www.apm.org.uk/resources/what-is-project-management/what-is-planning/",
+       "source": "APM",
+       "section": "Linear life cycle",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Government Functional Standard GovS 002: Project delivery (HTML)",
+       "url": "https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/",
+       "source": "Government Project Delivery",
+       "section": "7.2 Planning",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Break down a project",
+       "instructions": "1. Use the made-up project from lesson 1, or a new one.\n2. Write three to four main parts.\n3. Under each, write two to four tasks, numbered 1.1, 1.2 and so on.\n4. Add one owner (a role, not a real name) and an estimate in days for each task.",
+       "doneWhen": "You have a numbered breakdown with at least eight tasks, each with one owner and an estimate.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the APM glossary say a work breakdown structure does?",
+       "kind": "choice",
+       "options": [
+        "Defines the total work to be undertaken and provides a structure for all control systems",
+        "Lists the project's risks",
+        "Records meeting minutes",
+        "Shows the budget only"
+       ],
+       "answer": "Defines the total work to be undertaken and provides a structure for all control systems",
+       "explain": "This is the glossary definition of a WBS."
+      },
+      {
+       "question": "Where is a work package found in a WBS?",
+       "kind": "choice",
+       "options": [
+        "At the lowest level of each branch",
+        "At the very top",
+        "Outside the WBS",
+        "Only in the risk log"
+       ],
+       "answer": "At the lowest level of each branch",
+       "explain": "The glossary says a work package is at the lowest level of each branch of the WBS."
+      },
+      {
+       "question": "What does the QSIR action plan tool say to break each objective into?",
+       "kind": "choice",
+       "options": [
+        "Detailed tasks and, if appropriate, sub-tasks",
+        "Risks only",
+        "Meetings only",
+        "Budgets"
+       ],
+       "answer": "Detailed tasks and, if appropriate, sub-tasks",
+       "explain": "The tool says to break down each objective into detailed tasks and sub-tasks."
+      },
+      {
+       "question": "Which is the first QSIR step for producing an action plan?",
+       "kind": "choice",
+       "options": [
+        "Establishing your current position",
+        "Determining a contingency plan",
+        "Identifying interdependencies",
+        "Deciding who does each action"
+       ],
+       "answer": "Establishing your current position",
+       "explain": "The list starts with establishing your current position by asking where are we now."
+      },
+      {
+       "question": "What does GovS 002 say about planning?",
+       "kind": "choice",
+       "options": [
+        "It should be a collaborative activity involving team members",
+        "It should be done by one person alone",
+        "It is only for the sponsor",
+        "It is not needed for small projects"
+       ],
+       "answer": "It should be a collaborative activity involving team members",
+       "explain": "7.2 says planning should be a collaborative activity involving team members advising on the planning of their work."
+      },
+      {
+       "question": "Who does the lesson suggest should give the estimate for a task?",
+       "kind": "choice",
+       "options": [
+        "The task owner (course suggestion)",
+        "Always the sponsor",
+        "Nobody; leave it blank",
+        "A random team member"
+       ],
+       "answer": "The task owner (course suggestion)",
+       "explain": "The course suggests asking the task owner and recording who gave it."
+      },
+      {
+       "question": "How does the APM glossary define an estimate?",
+       "kind": "choice",
+       "options": [
+        "A forecast of the probable time or cost of completing work",
+        "A fixed promise",
+        "The final cost",
+        "A type of risk"
+       ],
+       "answer": "A forecast of the probable time or cost of completing work",
+       "explain": "This is the glossary definition."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Walk us through how you would break down a small project into tasks, and how you would make sure nothing is missed.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Schedules, milestones, dependencies and Gantt charts",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can explain what a schedule and a milestone are.",
+      "By the end you can describe a finish-to-start dependency, with predecessor and successor.",
+      "By the end you can explain the critical path and float in plain words.",
+      "By the end you can read a Gantt chart and name its strengths and limits.",
+      "By the end you can explain what a baseline is and why it is kept."
+     ],
+     "details": "## What a schedule is\n\nAPM's page [What is scheduling in project management?](https://www.apm.org.uk/resources/what-is-project-management/what-is-scheduling-in-project-management/) says: \"A schedule is a timetable showing the forecast start and finish dates for activities or events within a project, programme or portfolio.\"\n\nIt adds that results are \"usually presented as activities or bars on a timeline, known as a Gantt chart.\"\n\n## Milestones\n\nThe [APM glossary of project management terms](https://www.apm.org.uk/resources/glossary/) defines a milestone as \"A key event selected for its importance in the schedule commonly associated with tangible acceptance of deliverables.\"\n\nA milestone marks a point in time, not a piece of work (course description). Examples (made up): *New phone line live* or *Board approves the plan*.\n\nThe NHS QSIR guide [Project management: an overview](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-project-management-an-overview.pdf) says the scheduled plan \"should clearly state key milestones for the project.\"\n\n## Dependencies\n\nSome tasks cannot start until others finish. The glossary defines a dependency as \"A relationship between activities in a network diagram.\"\n\nThe most common type is finish-to-start. The glossary says it \"indicates that one activity cannot start until another activity has finished.\"\n\nTwo more words:\n\n- **Predecessor:** \"An activity that must be completed (or partially completed) before a specified activity can begin.\"\n- **Successor:** \"A successor is an activity whose start or finish depends on the start or finish of a predecessor activity.\"\n\nExample (made up): you cannot train call handlers (successor) until the phone menu is set up (predecessor).\n\nGovS 002 says: \"Dependencies between activities and other work components (such as programmes and projects) should be defined.\" ([Government Functional Standard GovS 002: Project delivery (HTML)](https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/), 7.2.4 Plan characteristics)\n\n## The critical path\n\nThe glossary defines the critical path as \"A sequence of activities through a precedence network from start to finish, the sum of whose durations determines the overall duration.\"\n\nAPM's scheduling page explains why it matters. If all the activities on it \"complete on time, and if there is no slippage on other activities that exceeds the total float, the whole project will finish on time.\"\n\nIn plain words, float is spare time (course description). The glossary says total float is the \"Time by which an activity may be delayed or extended without affecting the overall duration or violating a target finish date.\"\n\nCourse description: a delay on the critical path delays the whole project. A delay elsewhere may not, if there is enough float.\n\n## Gantt charts\n\nAPM's page [What is a Gantt chart?](https://www.apm.org.uk/resources/find-a-resource/gantt-chart/) says: \"A Gantt chart is defined as a graphical representation of activity against time; it helps project professionals monitor progress.\"\n\nAPM says a Gantt chart lets you see at a glance:\n\n- \"a visual display of the whole project\"\n- \"timelines and deadlines of all tasks\"\n- \"relationships and dependencies between the various activities\"\n- \"project phases\"\n\nAPM also lists disadvantages. One is that \"on their own, they don't show dependencies\". Another is that they \"cannot easily cope with change as a result of progress or scope change\".\n\n## Linking tasks in scheduling software\n\nIn Microsoft Project, Microsoft's page [Link tasks in a project](https://support.microsoft.com/en-us/project/link-tasks-in-a-project) says: \"Project creates a simple finish-to-start task link by default, which means the first task (the predecessor) needs to finish before the second task (the successor) can start.\"\n\nThe page also says: \"Dependencies drive the project schedule — once you link the tasks, every change you make to the predecessor affects the successor, which affects the next one, and so on.\"\n\nMicrosoft's page [Work with the Gantt Chart view](https://support.microsoft.com/en-us/project/work-with-the-gantt-chart-view) says: \"The Gantt Chart view is the most commonly used view in Project.\" Lesson 4 shows a simpler way in a spreadsheet.\n\n## The baseline\n\nWhen the plan is approved, it is saved as the baseline. GovS 002 says: \"Once approved, plans shall be baselined and progress regularly monitored and analysed.\" (7.2.5 Baselining the plan)\n\nThe glossary defines a baseline schedule as \"The fixed project schedule. It is the standard by which project schedule performance is measured.\"\n\nCourse suggestion: keep a copy of the baseline dates in the plan. Then you can show how far each task has moved.\n",
+     "keyTerms": [
+      {
+       "term": "Schedule",
+       "meaning": "APM: a timetable showing the forecast start and finish dates for activities or events."
+      },
+      {
+       "term": "Milestone",
+       "meaning": "APM glossary: a key event selected for its importance in the schedule."
+      },
+      {
+       "term": "Dependency",
+       "meaning": "APM glossary: a relationship between activities in a network diagram."
+      },
+      {
+       "term": "Finish-to-start",
+       "meaning": "APM glossary: one activity cannot start until another activity has finished."
+      },
+      {
+       "term": "Predecessor",
+       "meaning": "APM glossary: an activity that must be completed (or partially completed) before a specified activity can begin."
+      },
+      {
+       "term": "Successor",
+       "meaning": "APM glossary: an activity whose start or finish depends on the start or finish of a predecessor."
+      },
+      {
+       "term": "Critical path",
+       "meaning": "APM glossary: the sequence of activities whose durations add up to the overall duration."
+      },
+      {
+       "term": "Total float",
+       "meaning": "APM glossary: time an activity may be delayed without affecting the overall duration or target finish date."
+      },
+      {
+       "term": "Gantt chart",
+       "meaning": "APM: a graphical representation of activity against time."
+      },
+      {
+       "term": "Baseline schedule",
+       "meaning": "APM glossary: the fixed project schedule, used to measure schedule performance."
+      }
+     ],
+     "example": "**Situation (made up):** Omar, from lesson 2, now has a numbered task list for the phlebotomy booking line. He builds the schedule.\n\n**What Omar does, step by step:**\n\n1. **Adds each task's estimate in days.**\n2. **Marks the dependencies.** 2.2 Train call handlers depends on 1.1 Choose the phone menu options (finish-to-start). 1.3 Test the line depends on 1.2 Set up the new number.\n3. **Adds two milestones:** Plan approved (week 1) and Line live (week 8). Milestones have no length.\n4. **Draws the Gantt chart,** with bars for tasks and diamonds for milestones.\n5. **Finds the longest chain** of linked tasks: 1.1, 1.2, 1.3, then go-live. Any delay here moves the go-live date.\n6. **Sends the draft to the project manager.** After approval, he saves the dates as the baseline.\n\n**Why this works:** Omar now knows which tasks to watch most closely. A two-day slip on the website update has float; a two-day slip on testing does not.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "What is a Gantt chart?",
+       "url": "https://www.apm.org.uk/resources/find-a-resource/gantt-chart/",
+       "source": "APM",
+       "section": "How to use a Gantt chart",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What is scheduling in project management?",
+       "url": "https://www.apm.org.uk/resources/what-is-project-management/what-is-scheduling-in-project-management/",
+       "source": "APM",
+       "section": "Critical path",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Link tasks in a project",
+       "url": "https://support.microsoft.com/en-us/project/link-tasks-in-a-project",
+       "source": "Microsoft Support",
+       "section": "Link tasks",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Link and draw",
+       "instructions": "1. Use your numbered task list from lesson 2.\n2. For each task, write its predecessor, if it has one.\n3. Add two milestones.\n4. Sketch a Gantt chart on paper or in a spreadsheet, week by week.\n5. Circle the longest chain of linked tasks.",
+       "doneWhen": "Your sketch shows every task as a bar, two milestones, the dependencies and the longest chain circled.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to APM, what is a schedule?",
+       "kind": "choice",
+       "options": [
+        "A timetable showing forecast start and finish dates for activities or events",
+        "A list of risks",
+        "The project budget",
+        "A meeting agenda"
+       ],
+       "answer": "A timetable showing forecast start and finish dates for activities or events",
+       "explain": "This is APM's definition."
+      },
+      {
+       "question": "Which is a milestone?",
+       "kind": "choice",
+       "options": [
+        "New phone line live",
+        "Train call handlers for five days",
+        "Write the risk log",
+        "Weekly team meeting"
+       ],
+       "answer": "New phone line live",
+       "explain": "A milestone is a key event in the schedule, not a piece of work with a length."
+      },
+      {
+       "question": "In a finish-to-start dependency, what happens?",
+       "kind": "choice",
+       "options": [
+        "One activity cannot start until another has finished",
+        "Both activities must start together",
+        "Both must finish together",
+        "There is no link"
+       ],
+       "answer": "One activity cannot start until another has finished",
+       "explain": "This is the APM glossary definition."
+      },
+      {
+       "question": "Training cannot start until the phone menu is set up. Which task is the predecessor?",
+       "kind": "choice",
+       "options": [
+        "Setting up the phone menu",
+        "Training",
+        "Both",
+        "Neither"
+       ],
+       "answer": "Setting up the phone menu",
+       "explain": "The predecessor must be completed before the specified activity can begin."
+      },
+      {
+       "question": "What does the critical path determine?",
+       "kind": "choice",
+       "options": [
+        "The overall duration of the project",
+        "The budget",
+        "Who sits on the board",
+        "The communication plan"
+       ],
+       "answer": "The overall duration of the project",
+       "explain": "The glossary says the sum of its durations determines the overall duration."
+      },
+      {
+       "question": "Which is a disadvantage of Gantt charts, according to APM?",
+       "kind": "choice",
+       "options": [
+        "They cannot easily cope with change",
+        "They are impossible to read",
+        "They cannot show time",
+        "They are not used in projects"
+       ],
+       "answer": "They cannot easily cope with change",
+       "explain": "APM lists that they cannot easily cope with change as a result of progress or scope change."
+      },
+      {
+       "question": "What link type does Microsoft Project create by default?",
+       "kind": "choice",
+       "options": [
+        "Finish-to-start",
+        "Start-to-start",
+        "Finish-to-finish",
+        "Start-to-finish"
+       ],
+       "answer": "Finish-to-start",
+       "explain": "Microsoft's page says Project creates a simple finish-to-start task link by default."
+      },
+      {
+       "question": "What does GovS 002 say happens to plans once approved?",
+       "kind": "choice",
+       "options": [
+        "They shall be baselined and progress regularly monitored and analysed",
+        "They are deleted",
+        "They are never changed or checked",
+        "They go to the supplier"
+       ],
+       "answer": "They shall be baselined and progress regularly monitored and analysed",
+       "explain": "This is from 7.2.5 Baselining the plan."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "A task on the critical path is running three days late. Explain to a non-project colleague why this matters.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l4",
+     "title": "A simple project plan in a spreadsheet",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can set up a project plan in a spreadsheet with sensible columns.",
+      "By the end you can turn a plan into a simple Gantt chart using a stacked bar chart.",
+      "By the end you can keep a baseline column and compare it with current dates.",
+      "By the end you can follow a weekly routine to keep the plan up to date."
+     ],
+     "details": "## Why a spreadsheet?\n\nCourse description: many small projects keep their plan in a spreadsheet. It is quick, most staff can open it, and it can be shared in Teams. Some projects use scheduling software such as Microsoft Project instead.\n\nThe NHS QSIR guide [Project management: an overview](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-project-management-an-overview.pdf) allows for both. It says the plan \"may be done in a MS Word document or, if you prefer, the plan can be captured in another electronic format - for example, in project management software.\"\n\nIt also warns: \"Using software like this may make the plan appear complicated so make sure you have a simple visual version for those who do not need to see the detail.\"\n\nNHS admin module 7 covered Excel basics. This lesson builds on that.\n\n## The QSIR action plan layout\n\nThe QSIR tool [Develop your action plan](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-develop-your-action-plan.pdf) shows an action plan with these columns: objective, actions, by whom, by when, and possible issues.\n\nIt says: \"Try to save the action plan in a place where the whole team can access it and see outstanding actions and report progress to the project lead.\"\n\nIt also says: \"It is important to agree an approach on updating the actions, ie whether this is the role of the project lead or those who are responsible for delivering each action.\"\n\n## A fuller plan layout\n\nCourse suggestion: for a project plan, add a few more columns to the QSIR layout:\n\n| Column | What goes in it |\n|---|---|\n| ID | 1.1, 1.2 and so on, from the breakdown |\n| Task | A short name starting with a verb |\n| Owner | One named person |\n| Depends on | The ID of the predecessor |\n| Start | Planned start date |\n| Days | Estimated length |\n| Finish | Planned finish date |\n| Baseline finish | The approved finish date, kept fixed |\n| Status | Not started, in progress, done |\n| Notes | Anything the reader needs to know |\n\nMark milestones in the Task column, for example by starting the name with *Milestone:*.\n\nCourse suggestion: Excel can add days to a date. If the start date is in E2 and the number of days is in F2, then =E2+F2-1 gives the finish date in calendar days, counting the start day as day 1. For working days only, =WORKDAY(E2,F2-1) skips weekends. Check with your project manager which your project uses.\n\n## Turning it into a Gantt chart\n\nAPM's page [What is a Gantt chart?](https://www.apm.org.uk/resources/find-a-resource/gantt-chart/) says: \"Microsoft Excel has a bar chart feature that can be formatted to make an Excel Gantt chart.\"\n\nIts first step is: \"List your project schedule in an Excel table. List each task as a separate row and structure your project plan by including the start date, end date and duration.\"\n\nMicrosoft's page [Present your data in a Gantt chart in Excel](https://support.microsoft.com/en-us/excel/present-your-data-in-a-gantt-chart-in-excel) says: \"Though Excel doesn't have a predefined Gantt chart type, you can simulate one by customizing a stacked bar chart to show the start and finish dates of tasks\". The page gives the steps. Menu names can differ between versions, so follow the page for your version.\n\n## Planner for team tasks\n\nMicrosoft Planner is a simpler task tool. Microsoft's page [Add task start and due dates](https://support.microsoft.com/en-us/planner/add-task-start-and-due-dates) says: \"Start and due dates help give your plan some structure, so that your team knows what needs to happen when.\"\n\nIt also says: \"Due dates are shown in red if the task is overdue.\" Module 4 lesson 4 looks at Planner, Project and Teams together.\n\n## Keeping the plan up to date\n\nGovS 002 says plans, once approved, shall be baselined \"and progress regularly monitored and analysed.\" ([Government Functional Standard GovS 002: Project delivery (HTML)](https://projectdelivery.gov.uk/library-products/government-functional-standard-govs-002-project-delivery/), 7.2.5 Baselining the plan)\n\nCourse suggestion for a weekly routine:\n\n1. Ask each owner for the status of their tasks.\n2. Update the Status and Finish columns. Leave Baseline finish alone.\n3. Compare Finish with Baseline finish. Highlight any task that has moved.\n4. Check whether a moved task is a predecessor for others.\n5. Tell the project manager about any milestone at risk.\n\n## Good habits\n\nCourse suggestions:\n\n- Keep one plan file. Do not email copies around. Share a link instead.\n- Put the version and date in the file name or a cover tab.\n- Freeze the header row so column names stay visible.\n- Do not put patient-identifiable data in a plan.\n- Save a copy of the plan at each gate or baseline.\n",
+     "keyTerms": [
+      {
+       "term": "Action plan",
+       "meaning": "QSIR: a table of objectives, actions, by whom, by when and possible issues."
+      },
+      {
+       "term": "Baseline finish",
+       "meaning": "Course description: the approved finish date, kept fixed so you can see how far a task has moved."
+      },
+      {
+       "term": "Status",
+       "meaning": "Course description: whether a task is not started, in progress or done."
+      },
+      {
+       "term": "Stacked bar chart",
+       "meaning": "The Excel chart type Microsoft says you can customise to simulate a Gantt chart."
+      },
+      {
+       "term": "Microsoft Planner",
+       "meaning": "A Microsoft task tool where tasks can have start and due dates."
+      },
+      {
+       "term": "Single source",
+       "meaning": "Course suggestion: keep one plan file and share a link, not copies."
+      }
+     ],
+     "example": "**Situation (made up):** Brookvale NHS Trust is moving its physiotherapy clinic to a new building. Grace is the project coordinator and has eight tasks and two milestones from the planning session.\n\n**What Grace does, step by step:**\n\n1. **Creates a spreadsheet** in the project's Teams channel, so there is one shared copy.\n2. **Adds the columns:** ID, Task, Owner, Depends on, Start, Days, Finish, Baseline finish, Status, Notes.\n3. **Enters each task,** with milestones named *Milestone: Move complete* and *Milestone: First clinic in new building*.\n4. **Uses a formula** to work out each finish date from start and days.\n5. **Copies the finish dates** into Baseline finish once the project manager approves the plan.\n6. **Builds a stacked bar chart** from Task, Start and Days, and formats the first series with no fill, following Microsoft's steps.\n7. **Each Monday,** asks owners for updates and highlights any task whose Finish is later than its Baseline finish.\n\n**Why this works:** the team has one plan, a simple picture and a clear record of what has moved since approval.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Present your data in a Gantt chart in Excel",
+       "url": "https://support.microsoft.com/en-us/excel/present-your-data-in-a-gantt-chart-in-excel",
+       "source": "Microsoft Support",
+       "section": "Present your data in a Gantt chart in Excel",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Develop your action plan",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-develop-your-action-plan.pdf",
+       "source": "NHS England and NHS Improvement QSIR tool, hosted by Aqua",
+       "section": "What next?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What is a Gantt chart?",
+       "url": "https://www.apm.org.uk/resources/find-a-resource/gantt-chart/",
+       "source": "APM",
+       "section": "How to make a Gantt chart for projects in Excel",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Build a spreadsheet plan",
+       "instructions": "1. Open Excel or another spreadsheet.\n2. Add the ten columns from this lesson.\n3. Enter at least eight tasks and two milestones from your made-up project.\n4. Use a formula for the finish date.\n5. Copy finish dates into Baseline finish.\n6. Make a Gantt-style stacked bar chart.\n7. Change one task's days and see which finish dates move.",
+       "doneWhen": "Your file has the ten columns, eight tasks, two milestones, a baseline column and a Gantt-style chart.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the QSIR guide warn about project management software?",
+       "kind": "choice",
+       "options": [
+        "It may make the plan appear complicated, so keep a simple visual version",
+        "It is not allowed in the NHS",
+        "It always costs money",
+        "It replaces the project manager"
+       ],
+       "answer": "It may make the plan appear complicated, so keep a simple visual version",
+       "explain": "The guide says software may make the plan appear complicated, so have a simple visual version."
+      },
+      {
+       "question": "Which columns does the QSIR action plan example show?",
+       "kind": "choice",
+       "options": [
+        "Objective, actions, by whom, by when, possible issues",
+        "Name, address, phone, email",
+        "Budget, invoice, payment",
+        "Agenda, minutes, apologies"
+       ],
+       "answer": "Objective, actions, by whom, by when, possible issues",
+       "explain": "These are the columns in the QSIR action plan figure."
+      },
+      {
+       "question": "Where does QSIR suggest saving the action plan?",
+       "kind": "choice",
+       "options": [
+        "Where the whole team can access it",
+        "On your own desktop only",
+        "In a locked drawer",
+        "Nowhere, it is verbal"
+       ],
+       "answer": "Where the whole team can access it",
+       "explain": "It says to save it in a place where the whole team can access it."
+      },
+      {
+       "question": "How does Microsoft say you can make a Gantt chart in Excel?",
+       "kind": "choice",
+       "options": [
+        "By customising a stacked bar chart",
+        "By using the built-in Gantt chart type",
+        "By using a pie chart",
+        "Excel cannot do it"
+       ],
+       "answer": "By customising a stacked bar chart",
+       "explain": "Microsoft says Excel doesn't have a predefined Gantt chart type, but you can simulate one with a stacked bar chart."
+      },
+      {
+       "question": "Why keep a Baseline finish column?",
+       "kind": "choice",
+       "options": [
+        "To compare current dates with the approved dates",
+        "To store patient details",
+        "To hide delays",
+        "To replace the Status column"
+       ],
+       "answer": "To compare current dates with the approved dates",
+       "explain": "The baseline is the approved plan, used to see how far tasks have moved."
+      },
+      {
+       "question": "In Planner, what colour are overdue due dates?",
+       "kind": "choice",
+       "options": [
+        "Red",
+        "Green",
+        "Blue",
+        "Grey"
+       ],
+       "answer": "Red",
+       "explain": "Microsoft says due dates are shown in red if the task is overdue."
+      },
+      {
+       "question": "Which is a good habit for a shared plan, according to the course suggestions?",
+       "kind": "choice",
+       "options": [
+        "Keep one file and share a link",
+        "Email a new copy each day",
+        "Include patient names",
+        "Let anyone change the baseline"
+       ],
+       "answer": "Keep one file and share a link",
+       "explain": "The course suggests one plan file shared by link."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d4",
+       "question": "Talk us through the columns you would put in a simple project plan spreadsheet and why.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers scope, breaking down the work, schedules and Gantt charts, and building a plan in a spreadsheet. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: plan a made-up NHS project",
+       "instructions": "Riverside NHS Foundation Trust (made up) wants to move its physiotherapy clinic bookings from phone to an online form. You are the project coordinator.\n\n1. Write the scope: three things in, three things out and two assumptions.\n2. Break the work into three to four parts with numbered tasks, owners (roles only) and estimates.\n3. Add dependencies and two milestones.\n4. Build the plan in a spreadsheet with a baseline column.\n5. Make a Gantt-style chart and mark the longest chain of linked tasks.",
+       "doneWhen": "Your plan has a clear scope, a numbered breakdown with owners and estimates, dependencies, two milestones, a baseline and a Gantt-style chart.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does APM say clearly defining in and out of scope prevents?",
+       "kind": "choice",
+       "options": [
+        "Misunderstanding later that may lead to issues and change requests",
+        "All risks",
+        "The need for a sponsor",
+        "Any meetings"
+       ],
+       "answer": "Misunderstanding later that may lead to issues and change requests",
+       "explain": "APM's scope page says this.",
+       "topic": "Scope: what is in and what is out"
+      },
+      {
+       "question": "Which of the QSIR charter parts covers what will be included and excluded?",
+       "kind": "choice",
+       "options": [
+        "Scope and assumptions",
+        "Background",
+        "Costs",
+        "Project team"
+       ],
+       "answer": "Scope and assumptions",
+       "explain": "Scope and assumptions records what will be included and excluded.",
+       "topic": "Scope: what is in and what is out"
+      },
+      {
+       "question": "What is scope creep, according to the APM glossary?",
+       "kind": "choice",
+       "options": [
+        "The continual extension of the scope of some projects",
+        "A drop in the budget",
+        "A delayed milestone",
+        "A new sponsor"
+       ],
+       "answer": "The continual extension of the scope of some projects",
+       "explain": "This is the glossary definition.",
+       "topic": "Scope: what is in and what is out"
+      },
+      {
+       "question": "Which is an assumption?",
+       "kind": "choice",
+       "options": [
+        "Patient mobile numbers on the system are up to date",
+        "The phone line is live",
+        "Training took five days",
+        "The board met on Monday"
+       ],
+       "answer": "Patient mobile numbers on the system are up to date",
+       "explain": "An assumption is taken for granted as fact.",
+       "topic": "Scope: what is in and what is out"
+      },
+      {
+       "question": "According to QSIR, which document extends the project charter with more detail?",
+       "kind": "choice",
+       "options": [
+        "The project initiation document (PID)",
+        "The highlight report",
+        "The action log",
+        "The agenda"
+       ],
+       "answer": "The project initiation document (PID)",
+       "explain": "The PID is an extension of the project charter.",
+       "topic": "Scope: what is in and what is out"
+      },
+      {
+       "question": "What is the lowest level of each branch of a WBS called?",
+       "kind": "choice",
+       "options": [
+        "A work package",
+        "A milestone",
+        "A portfolio",
+        "A gate"
+       ],
+       "answer": "A work package",
+       "explain": "This is the glossary definition of a work package.",
+       "topic": "Breaking down the work"
+      },
+      {
+       "question": "How does the APM glossary define a deliverable?",
+       "kind": "choice",
+       "options": [
+        "A product or package of work delivered to, and formally accepted by, a stakeholder",
+        "Any meeting",
+        "A risk that happened",
+        "A budget line"
+       ],
+       "answer": "A product or package of work delivered to, and formally accepted by, a stakeholder",
+       "explain": "This is the glossary definition.",
+       "topic": "Breaking down the work"
+      },
+      {
+       "question": "Which QSIR action plan step asks 'what is the target date?'",
+       "kind": "choice",
+       "options": [
+        "Deciding who is required to achieve the action",
+        "Establishing your current position",
+        "Defining your objectives",
+        "Determining a contingency plan"
+       ],
+       "answer": "Deciding who is required to achieve the action",
+       "explain": "The step reads: deciding who is required to achieve the action and asking what is the target date.",
+       "topic": "Breaking down the work"
+      },
+      {
+       "question": "Why number tasks like 1.1 and 2.2?",
+       "kind": "choice",
+       "options": [
+        "So each piece is easy to refer to in reports",
+        "Because software requires it",
+        "To hide the tasks",
+        "To show the budget"
+       ],
+       "answer": "So each piece is easy to refer to in reports",
+       "explain": "The lesson says numbers make it easy to refer to each piece.",
+       "topic": "Breaking down the work"
+      },
+      {
+       "question": "What does APM's planning page say estimation is?",
+       "kind": "choice",
+       "options": [
+        "The approximation of time and cost required to complete the scope of work",
+        "A promise of the exact cost",
+        "A type of milestone",
+        "The baseline"
+       ],
+       "answer": "The approximation of time and cost required to complete the scope of work",
+       "explain": "This is APM's wording.",
+       "topic": "Breaking down the work"
+      },
+      {
+       "question": "How many owners should each task have, following GovS 002?",
+       "kind": "choice",
+       "options": [
+        "One (single point accountability)",
+        "At least three",
+        "None",
+        "The whole team"
+       ],
+       "answer": "One (single point accountability)",
+       "explain": "GovS 002 says there should be single point accountability for every component and activity.",
+       "topic": "Breaking down the work"
+      },
+      {
+       "question": "What does the QSIR guide say a scheduled plan should clearly state?",
+       "kind": "choice",
+       "options": [
+        "Key milestones for the project",
+        "Every staff member's pay",
+        "Patient names",
+        "Nothing"
+       ],
+       "answer": "Key milestones for the project",
+       "explain": "The guide says it should clearly state key milestones.",
+       "topic": "Schedules, milestones, dependencies and Gantt charts"
+      },
+      {
+       "question": "What does a successor depend on?",
+       "kind": "choice",
+       "options": [
+        "The start or finish of a predecessor",
+        "The budget",
+        "The sponsor's approval only",
+        "Nothing"
+       ],
+       "answer": "The start or finish of a predecessor",
+       "explain": "This is the glossary definition.",
+       "topic": "Schedules, milestones, dependencies and Gantt charts"
+      },
+      {
+       "question": "What is total float?",
+       "kind": "choice",
+       "options": [
+        "Time an activity may be delayed without affecting the overall duration",
+        "Extra budget",
+        "A type of meeting",
+        "The first task"
+       ],
+       "answer": "Time an activity may be delayed without affecting the overall duration",
+       "explain": "This is the glossary definition.",
+       "topic": "Schedules, milestones, dependencies and Gantt charts"
+      },
+      {
+       "question": "A task with float slips by one day, within its float. What happens to the end date?",
+       "kind": "choice",
+       "options": [
+        "It should not move",
+        "It moves by a week",
+        "The project is cancelled",
+        "The baseline is deleted"
+       ],
+       "answer": "It should not move",
+       "explain": "Float is time an activity may be delayed without affecting the overall duration.",
+       "topic": "Schedules, milestones, dependencies and Gantt charts"
+      },
+      {
+       "question": "What does APM say a Gantt chart is?",
+       "kind": "choice",
+       "options": [
+        "A graphical representation of activity against time",
+        "A list of stakeholders",
+        "A risk register",
+        "A type of budget"
+       ],
+       "answer": "A graphical representation of activity against time",
+       "explain": "This is APM's definition.",
+       "topic": "Schedules, milestones, dependencies and Gantt charts"
+      },
+      {
+       "question": "According to Microsoft, which view is the most commonly used in Project?",
+       "kind": "choice",
+       "options": [
+        "The Gantt Chart view",
+        "The Calendar view",
+        "The Network Diagram",
+        "The Team Planner"
+       ],
+       "answer": "The Gantt Chart view",
+       "explain": "Microsoft says the Gantt Chart view is the most commonly used view in Project.",
+       "topic": "Schedules, milestones, dependencies and Gantt charts"
+      },
+      {
+       "question": "What does the APM glossary call the fixed project schedule used to measure performance?",
+       "kind": "choice",
+       "options": [
+        "The baseline schedule",
+        "The critical path",
+        "The milestone plan",
+        "The WBS"
+       ],
+       "answer": "The baseline schedule",
+       "explain": "This is the glossary definition.",
+       "topic": "Schedules, milestones, dependencies and Gantt charts"
+      },
+      {
+       "question": "What is APM's first step to make a Gantt chart in Excel?",
+       "kind": "choice",
+       "options": [
+        "List your project schedule in an Excel table",
+        "Insert a pie chart",
+        "Buy Microsoft Project",
+        "Delete the start dates"
+       ],
+       "answer": "List your project schedule in an Excel table",
+       "explain": "Step 1 is to list your project schedule in an Excel table.",
+       "topic": "A simple project plan in a spreadsheet"
+      },
+      {
+       "question": "Which formula gives a finish date if the start is in E2 and days are in F2?",
+       "kind": "choice",
+       "options": [
+        "=E2+F2",
+        "=E2-F2",
+        "=E2*F2",
+        "=SUM(E2)"
+       ],
+       "answer": "=E2+F2",
+       "explain": "Adding the number of days to the start date gives a calendar finish date.",
+       "topic": "A simple project plan in a spreadsheet"
+      },
+      {
+       "question": "In the weekly routine, which column should you leave alone?",
+       "kind": "choice",
+       "options": [
+        "Baseline finish",
+        "Status",
+        "Finish",
+        "Notes"
+       ],
+       "answer": "Baseline finish",
+       "explain": "The baseline stays fixed so you can see how far tasks have moved.",
+       "topic": "A simple project plan in a spreadsheet"
+      },
+      {
+       "question": "What does QSIR say you should agree about updating actions?",
+       "kind": "choice",
+       "options": [
+        "Whether the project lead or each action owner updates them",
+        "Which font to use",
+        "How many colours to use",
+        "Nothing"
+       ],
+       "answer": "Whether the project lead or each action owner updates them",
+       "explain": "It says to agree whether this is the role of the project lead or those responsible for each action.",
+       "topic": "A simple project plan in a spreadsheet"
+      },
+      {
+       "question": "Which should never go in a project plan, according to the course suggestions?",
+       "kind": "choice",
+       "options": [
+        "Patient-identifiable data",
+        "Task owners",
+        "Start dates",
+        "Milestones"
+       ],
+       "answer": "Patient-identifiable data",
+       "explain": "The course suggests not putting patient-identifiable data in a plan.",
+       "topic": "A simple project plan in a spreadsheet"
+      },
+      {
+       "question": "According to Microsoft, what do start and due dates in Planner help with?",
+       "kind": "choice",
+       "options": [
+        "Giving the plan structure so the team knows what needs to happen when",
+        "Paying invoices",
+        "Writing minutes",
+        "Booking rooms"
+       ],
+       "answer": "Giving the plan structure so the team knows what needs to happen when",
+       "explain": "This is Microsoft's wording.",
+       "topic": "A simple project plan in a spreadsheet"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
