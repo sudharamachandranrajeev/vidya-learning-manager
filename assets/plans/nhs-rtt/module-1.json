@@ -1,0 +1,1132 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS referral to treatment (RTT) in depth",
+  "goal": "Apply the national RTT rules to real cases, validate waiting lists, and help manage them against the national targets.",
+  "overview": {
+   "job": "RTT validator, waiting list coordinator, patient pathway coordinator or booking team member",
+   "personSpec": [
+    "Applies the national RTT clock rules correctly, case by case",
+    "Validates pathways and corrects common recording errors",
+    "Understands patient tracking lists, clinical priority codes, reporting and the national targets"
+   ],
+   "entryLevel": "Take the NHS administrator course's RTT module first, or have the basics from work.",
+   "hours": 18,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 6 hours\n- Module 2: about 6 hours\n- Module 3: about 6 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask for your trust's access policy and RTT validation procedure, and compare them with the national rules you learned here.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. The rules in detail",
+   "kind": "course",
+   "hours": 6,
+   "summary": "This module goes deep into the national RTT clock rules, building on the basics in the NHS admin course.\n\nYou will learn how to:\n\n- **start clocks correctly** under rules 1 to 3, including interface services, self-referrals and new clocks;\n- **stop clocks for treatment** under rule 4, including admissions, therapies and transplant lists;\n- **apply non-treatment stops** under rule 5, including active monitoring and reasonable offers;\n- **handle DNAs, cancellations, delays, transfers and planned lists** in line with national guidance.\n\nThe main source is the Referral to treatment consultant-led waiting times rules suite (October 2022) on GOV.UK, with NHS England's recording and reporting guidance. All patients in the examples are made up. Always follow your trust's local access policy.\n\n**Why it matters for the job:** every clock start and stop you record decides how long a patient's wait looks. Getting it right keeps patients safe and the figures honest.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "Clock starts in detail (rules 1 to 3)",
+     "minutes": 40,
+     "outcomes": [
+      "By the end you can explain the two parts of rule 1 and what makes a service consultant-led.",
+      "By the end you can tell a straight-to-test referral from a direct access referral.",
+      "By the end you can pick the correct clock start date for e-RS, ASI, paper and interface referrals.",
+      "By the end you can list the five situations in rule 3 where a new clock starts."
+     ],
+     "details": "## Building on the basics\n\nThe NHS admin course (module 5) covered the 18-week right and simple clock starts. This course goes deeper, with many worked cases.\n\nThe main source is the [Referral to treatment consultant-led waiting times: rules suite (October 2022)](https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022) on GOV.UK. NHS England's guidance page says: \"The October 2022 Referral to Treatment consultant-led waiting times Rules Suite is the current version of this document.\" ([Consultant-led Referral to Treatment Waiting Times Rules and Guidance](https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-guidance/)). This was the position as of 2026-12-16.\n\nDay-to-day detail comes from NHS England's [Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf) (version 5.2), and from its [National elective access policy](https://www.england.nhs.uk/long-read/national-elective-access-policy/). The guidance says trusts can adopt this policy or use it as a guide for their own local access policies.\n\n**Numbering note:** in the rules suite, clock starts are rules 1 to 3. Clock stops are rules 4 and 5.\n\n## Rule 1: referrals by care professionals or services\n\nRule 1 starts a clock when a permitted care professional or service refers a patient to:\n\n- **a)** a consultant-led service, regardless of setting; or\n- **b)** an interface or referral management or assessment service, which may refer the patient on to a consultant-led service.\n\nThe referrer does not have to be a GP. The rules suite lists nurse practitioners, GPs with a special interest, allied health professionals, A&E, consultants and dentists.\n\n**What counts as consultant-led?** The rules suite says a consultant-led service is one where \"a consultant retains overall clinical responsibility for the service, team or treatment\". It adds: \"The consultant will not necessarily be physically present for each patient’s appointment, but takes overall clinical responsibility for patient care.\" So a nurse-run clinic inside a consultant-led service still counts. The setting does not matter either. An outreach clinic in a GP practice counts.\n\n**Tests and therapies:**\n\n- A **straight-to-test** referral starts a clock. The patient goes straight for a test, and may then be treated by a consultant-led service.\n- A **direct access** test does not. The rules suite says: \"Direct access referrals to diagnostic services are excluded if the referral is not part of a ‘straight-to-test’ arrangement.\"\n- A GP referral **directly to physiotherapy** does not start a clock, even if the service is in a hospital.\n\n**Pregnancy:** a pregnancy referral starts a consultant-led clock only when there is a separate condition or complication that needs consultant-led care.\n\n**Interface services:** a service is classed as an interface service if both of these are true: it accepts referrals that would otherwise have gone to a consultant-led team, and it may refer patients on to a consultant-led service. Non-consultant-led mental health services and referrals to individual practitioners with a special interest are excluded.\n\n**A new condition found in clinic:** if a consultant refers the patient to another consultant for a separate condition, a new, separate clock starts. The rules suite says: \"The original waiting time clock is unaffected.\"\n\n## Which date starts the clock?\n\nThe recording and reporting guidance (section 3.2.1) sets the date:\n\n- **NHS e-Referral Service (e-RS):** the date the patient converts their unique booking reference number (UBRN).\n- **No slots available:** the date the UBRN appears on the provider's Appointment Slot Issue (ASI) work list. If there was earlier activity against the UBRN, such as a booking into a Clinical Assessment Service, the earlier date starts the clock.\n- **Paper or email referrals:** the date the provider organisation receives the referral.\n- **Via an interface service:** the date the interface service received the original GP referral, not the date the hospital received the onward referral.\n\nThe guidance also says: \"All pathways reported should have a known clock start.\" The national access policy adds that ASI referrals should be resolved or added to the patient administration system (PAS) within 48 hours.\n\n## Rule 2: self-referrals\n\nA self-referral starts a clock where the pathway has been agreed locally by commissioners and providers, and \"once the referral is ratified by a care professional permitted to do so\". Examples are a patient attending a consultant-led walk-in centre, or a patient who was told they could refer themselves back. The guidance says: \"The clock should start on the date that the self-referral is received by the provider.\"\n\n## Rule 3: when a new clock starts\n\nAfter a consultant-led RTT period ends, a new clock only starts:\n\n- **a) Bilateral procedures:** when the patient is fit and ready for the second side. The clock starts when it is clinically appropriate and the patient says they are available, \"not from the date that the provider has the capacity to admit or treat them\".\n- **b) Substantively new or different treatment:** a decision to start treatment that is not already part of the agreed care plan. A change to a medicine dose may not count. A decision to refer for therapy or surgery could. This is a clinical decision made locally.\n- **c) Re-referral:** the patient is referred back in as a new referral.\n- **d) After active monitoring:** a decision to treat is made after a period of active monitoring.\n- **e) After a first-appointment DNA:** the patient rebooks after a missed first appointment nullified the earlier clock. Lesson 4 covers this.\n\n## Worked scenarios (all made up)\n\n1. **Mr Wilk** converts his UBRN for ENT on 5 January 2026. There are no slots, so it goes onto the ASI work list the same day. **Clock start: 5 January.** On 11 May 2026 he will have waited exactly 18 weeks (126 days).\n2. **Mrs Bello**'s GP refers her to a musculoskeletal interface service, which receives the referral on 2 February. It refers her on to orthopaedics, which receives it on 20 February. **Clock start: 2 February.**\n3. **Mr Mensah**'s GP sends him straight to physiotherapy. **No clock.** Later the physiotherapist refers him to an orthopaedic consultant, and the trust receives the referral on 14 April. **Clock start: 14 April.**\n4. **Ms Price** is on a gynaecology pathway. A test shows an unrelated bowel problem, and she is referred to gastroenterology, received on 3 March. **A second clock starts on 3 March.** The gynaecology clock carries on.\n5. **Mr Qureshi** had his left knee replaced on 10 June (clock stop). On 1 September his surgeon confirms he is fit for the right knee, and he says he is available. The next theatre slot is in November. **New clock: 1 September**, not the November slot date.",
+     "keyTerms": [
+      {
+       "term": "Consultant-led",
+       "meaning": "A consultant keeps overall clinical responsibility for the service, team or treatment, even if not present at each appointment."
+      },
+      {
+       "term": "Interface service",
+       "meaning": "An arrangement for clinical triage, assessment and treatment between traditional primary and secondary care."
+      },
+      {
+       "term": "Straight to test",
+       "meaning": "A referral straight for a test, after which the patient may be treated by a consultant-led service. It starts a clock."
+      },
+      {
+       "term": "Direct access",
+       "meaning": "A GP referral for a test or therapy only, with care staying with the GP. It does not start a consultant-led clock."
+      },
+      {
+       "term": "ASI work list",
+       "meaning": "The Appointment Slot Issue list where e-RS referrals wait when no slots are available."
+      },
+      {
+       "term": "Ratified",
+       "meaning": "Confirmed by a permitted care professional. A self-referral starts a clock once ratified."
+      },
+      {
+       "term": "Bilateral procedure",
+       "meaning": "A procedure on both sides of the body at matching sites, such as both eyes."
+      },
+      {
+       "term": "Substantively new or different treatment",
+       "meaning": "Treatment not already part of the patient's agreed care plan. Deciding to start it begins a new clock."
+      }
+     ],
+     "example": "**Situation (made up):** Leah is a pathway coordinator at the fictional Fernhill Trust. Three new referrals need a clock start date on the PAS.\n\n**What Leah does, step by step:**\n\n1. **Referral A** came through e-RS. The patient converted the UBRN on 9 March. Leah records **9 March**.\n2. **Referral B** came from the community MSK interface service. The minimum data set says the interface service received the GP referral on 16 February. Leah records **16 February**, not the date the trust received it.\n3. **Referral C** is a GP letter asking for an echocardiogram only, with care staying with the GP. Leah checks the local list. It is **direct access**, so she does not start an RTT clock.\n4. **She checks the ASI work list** and finds one referral waiting since 2 March. She adds it to the PAS with **2 March** as the clock start.\n\n**Why this is right:** each date follows section 3.2 of the recording and reporting guidance. Using the wrong date would make the wait look shorter than the patient's real wait.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Referral to treatment consultant-led waiting times: rules suite (October 2022)",
+       "url": "https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022",
+       "source": "GOV.UK",
+       "section": "Clock starts",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 25,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf",
+       "source": "NHS England",
+       "section": "3. Recording RTT waiting times: Clock starts",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Clock start check",
+       "instructions": "1. Write down five made-up referrals: one via e-RS, one on the ASI list, one paper letter, one via an interface service and one direct access test.\n2. For each, write the clock start date and the rule or guidance section that sets it.\n3. Mark any that should not start a clock, and say why.",
+       "doneWhen": "Five referrals each have a correct clock start date (or no clock) with the rule or section named.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Mrs Patel converts her UBRN on 4 May, but no slots are available and the referral goes to the ASI work list that day. When does her clock start?",
+       "kind": "choice",
+       "options": [
+        "4 May",
+        "The date she is eventually booked",
+        "The date of her first appointment",
+        "The date the GP saw her"
+       ],
+       "answer": "4 May",
+       "explain": "Guidance section 3.2.1: the date the UBRN appears on the ASI work list starts the clock."
+      },
+      {
+       "question": "An interface service receives a GP referral on 2 February and the hospital receives the onward referral on 20 February. What is the clock start?",
+       "kind": "choice",
+       "options": [
+        "2 February",
+        "20 February",
+        "The first hospital appointment",
+        "No clock starts"
+       ],
+       "answer": "2 February",
+       "explain": "The clock starts when the interface service received the original GP referral."
+      },
+      {
+       "question": "A GP refers a patient for an echocardiogram only, keeping responsibility for their care. Does a consultant-led RTT clock start?",
+       "kind": "choice",
+       "options": [
+        "No, it is a direct access referral",
+        "Yes, always",
+        "Yes, after the test",
+        "Only if the patient asks"
+       ],
+       "answer": "No, it is a direct access referral",
+       "explain": "Direct access referrals to diagnostics are excluded unless part of a straight-to-test arrangement."
+      },
+      {
+       "question": "During a hip pathway, a consultant refers the patient to cardiology for a separate condition. What happens to the hip clock?",
+       "kind": "choice",
+       "options": [
+        "It is unaffected, and a separate new clock starts for cardiology",
+        "It stops",
+        "It is nullified",
+        "It is paused"
+       ],
+       "answer": "It is unaffected, and a separate new clock starts for cardiology",
+       "explain": "Rules suite case study 5: the original waiting time clock is unaffected."
+      },
+      {
+       "question": "When does a new clock start for the second side of a bilateral procedure?",
+       "kind": "choice",
+       "options": [
+        "When it is clinically appropriate and the patient says they are available",
+        "When the provider has theatre capacity",
+        "On the day of the second operation",
+        "Never, it uses the first clock"
+       ],
+       "answer": "When it is clinically appropriate and the patient says they are available",
+       "explain": "Rule 3a: not from the date the provider has capacity."
+      },
+      {
+       "question": "When does a self-referral start a clock?",
+       "kind": "choice",
+       "options": [
+        "Where the pathway is agreed locally and the referral is ratified by a permitted care professional",
+        "Whenever a patient phones",
+        "Only after a GP letter",
+        "Never"
+       ],
+       "answer": "Where the pathway is agreed locally and the referral is ratified by a permitted care professional",
+       "explain": "Rule 2."
+      },
+      {
+       "question": "Which of these may start a new clock under rule 3b?",
+       "kind": "choice",
+       "options": [
+        "A decision to refer for surgery after other treatment has failed",
+        "A small change to a medicine dose",
+        "A routine follow-up appointment",
+        "A change of address"
+       ],
+       "answer": "A decision to refer for surgery after other treatment has failed",
+       "explain": "Rules suite: a dose change may not count; a decision to refer for therapy or surgery could."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "Explain the difference between straight to test and direct access, and say which starts a clock.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Clock stops for treatment (rule 4)",
+     "minutes": 40,
+     "outcomes": [
+      "By the end you can define first definitive treatment using the rules suite wording.",
+      "By the end you can choose the correct clock stop date for outpatient, interface and admitted treatment.",
+      "By the end you can say which admissions do not stop the clock.",
+      "By the end you can apply rule 4 to therapies, appliances and transplant lists."
+     ],
+     "details": "## Rule 4 in short\n\nRule 4 says a clock stops when:\n\n- **a) first definitive treatment starts.** This could be treatment by an interface service, treatment by a consultant-led service, or therapy or a healthcare science intervention in secondary care or an interface service, if that is what the service decides is the best way to manage the condition; or\n- **b) a clinical decision is made to add the patient to a transplant list**, and this is communicated to the patient and then to their GP or other referrer without undue delay.\n\n## What is first definitive treatment?\n\nThe rules suite defines it as \"an intervention intended to manage a patient’s disease, condition or injury and avoid further intervention\". It is often a medical or surgical intervention. But it can be other care, for example \"the start of counselling\".\n\nDeciding what counts is a matter of clinical judgement, with the patient. If there is doubt, the rules suite gives two key questions:\n\n- What do the care professionals in charge of the patient's care consider the start of treatment to be?\n- When does the patient perceive their treatment as being started?\n\nIt says: \"It is vitally important that clinical decisions on what is first definitive treatment mirror patients’ perceptions of their care.\"\n\n## Which date stops the clock?\n\nThe recording and reporting guidance ([Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf), section 4.3) sets the dates:\n\n- **Outpatients:** the date of the appointment at which first definitive treatment started.\n- **Interface service:** the date first definitive treatment starts in the interface service.\n- **Inpatient or day case:** the date of admission. The guidance accepts that treatment may start the day after admission, but says \"for simplicity and pragmatism, the clock stop should be recorded as the admission date\".\n\n## Admissions that do not stop the clock\n\nNot every admission stops the clock. The guidance lists these exceptions:\n\n- admitted for a diagnostic test or procedure only;\n- admitted for pre-treatment before first definitive treatment;\n- admitted for a pre-op assessment only;\n- admitted for treatment, but the intended procedure is not carried out.\n\nIf the operation is cancelled after admission, the clock keeps ticking until the patient is admitted again and treated. This applies whether the reason is a lack of theatre time or a short-term illness. If, after admission, a clinical decision is made not to treat, the clock stops as a **non-admitted** clock stop on the date the decision is made and communicated.\n\n## Therapies and healthcare science\n\nRule 4 covers therapy (such as physiotherapy or counselling) and healthcare science (such as hearing aid fitting). Where to deliver it matters:\n\n- If the consultant-led or interface service decides therapy in secondary care or the interface service is the first definitive treatment, **the clock keeps ticking until the therapy starts**.\n- If the patient is referred back to primary or community care for therapy, the clock **stops on the date that decision is made and communicated** to the patient.\n\nThe national elective access policy gives more examples:\n\n- **Physiotherapy as first definitive treatment** on an orthopaedic pathway: the clock stops when physiotherapy begins.\n- **Physiotherapy as interim treatment**, because surgery will definitely be needed: the clock continues.\n- **A surgical appliance** with no other treatment agreed: the clock stops when it is fitted.\n- **Dietary advice** with no other treatment is a clock stop. But on a pathway such as bariatric surgery, the clock could continue.\n\n## Transplant lists\n\nThere is often a long wait for a suitable organ. So the rules suite says that where first definitive treatment needs the patient to be added to a transplant list, the clock stops on the date they are added and this is communicated to the patient. Where a donor is already identified, such as a family member, first definitive treatment is usually the start of the treatment itself. For unmatched transplants not on the national list, the guidance says the clock stops when the patient is admitted for surgery.\n\n## Worked scenarios (all made up)\n\n1. **Mrs Nwosu** is admitted for a hernia repair on 9 March. Her operation is cancelled because of an emergency case. She is given a new date of 16 March and is operated on then. **Clock stop: 16 March**, not 9 March.\n2. **Mr Grant** is admitted on 4 May for a knee operation that takes place on 5 May. **Clock stop: 4 May**, the admission date.\n3. **Ms Ali** is admitted on 12 June for a colonoscopy only. **No clock stop.** It is a diagnostic admission.\n4. **Mr Evans** is on an orthopaedic pathway. The consultant decides physiotherapy at the hospital is his first definitive treatment. The decision is made on 2 April and physiotherapy starts on 30 April. **Clock stop: 30 April.**\n5. **Mrs Doyle** sees a consultant on 7 July, who decides physiotherapy from her community service is best and tells her that day. **Clock stop: 7 July**, as she is referred back to community care.\n6. **Mr Osei** is on an orthopaedic pathway. He has physiotherapy while he waits, because surgery will definitely be needed. **The clock keeps ticking** until his operation.\n7. **Miss Rahman** is admitted for an operation on 1 October. On the ward, she is found unsuitable for surgery. After discussion, she agrees not to go ahead and is discharged to her GP. **Non-admitted clock stop** on the date the decision is made and communicated.\n\n## Recording it\n\nClinical outcome sheets help capture these stops. Lesson 3 covers how decisions are recorded.",
+     "keyTerms": [
+      {
+       "term": "First definitive treatment",
+       "meaning": "An intervention intended to manage a patient’s disease, condition or injury and avoid further intervention."
+      },
+      {
+       "term": "Admitted pathway",
+       "meaning": "A pathway that ends in a clock stop for admission, as a day case or inpatient."
+      },
+      {
+       "term": "Decision to admit",
+       "meaning": "A clinical decision to admit the patient for day case or inpatient treatment."
+      },
+      {
+       "term": "Therapy or healthcare science intervention",
+       "meaning": "For example physiotherapy, counselling or hearing aid fitting, when chosen as the best way to manage the condition."
+      },
+      {
+       "term": "Interim treatment",
+       "meaning": "Treatment given while the patient waits for the definitive treatment. It does not stop the clock."
+      },
+      {
+       "term": "Transplant list stop",
+       "meaning": "The clock stops when a clinical decision to add the patient to a transplant list is made and communicated."
+      },
+      {
+       "term": "To come in (TCI)",
+       "meaning": "The date of admission for an elective procedure or operation."
+      }
+     ],
+     "example": "**Situation (made up):** Marcus validates admitted clock stops each morning at the fictional Fernhill Trust.\n\n**What Marcus does, step by step:**\n\n1. **He lists yesterday's elective admissions** that closed an RTT pathway.\n2. **He checks each one was for first definitive treatment.** One patient was admitted for a diagnostic test only. He reopens that pathway.\n3. **He checks for cancellations.** One patient was admitted, but the operation was cancelled for lack of theatre time. He makes sure the clock is still open, with the new TCI date booked.\n4. **He checks dates.** One stop was recorded on the day of surgery, the day after admission. He corrects it to the admission date.\n5. **He raises a query** with the clinical team for one patient whose notes say \"physio\" but not whether it is first definitive or interim treatment.\n\n**Why this is right:** section 4.3 of the guidance says diagnostic admissions and cancelled operations do not stop the clock, and the stop date is the admission date.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Referral to treatment consultant-led waiting times: rules suite (October 2022)",
+       "url": "https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022",
+       "source": "GOV.UK",
+       "section": "Clock stops for treatment",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf",
+       "source": "NHS England",
+       "section": "4.3 RTT clock stops for treatment (rule 4)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "National elective access policy",
+       "url": "https://www.england.nhs.uk/long-read/national-elective-access-policy/",
+       "source": "NHS England",
+       "section": "3.2 Non-consultant led pathway and RTT clocks",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Admission audit",
+       "instructions": "1. Write six made-up admissions: one for treatment, one diagnostic only, one pre-op assessment, one cancelled for theatre time, one cancelled for a chest infection, and one where treatment started the day after admission.\n2. For each, say whether the clock stops and on what date.\n3. Name the guidance section that supports each answer.",
+       "doneWhen": "All six admissions have a correct stop or no-stop decision, a date where needed and the guidance section named.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the rules suite define first definitive treatment?",
+       "kind": "choice",
+       "options": [
+        "An intervention intended to manage a patient’s disease, condition or injury and avoid further intervention",
+        "The first appointment with a consultant",
+        "Any test",
+        "The date of referral"
+       ],
+       "answer": "An intervention intended to manage a patient’s disease, condition or injury and avoid further intervention",
+       "explain": "Rules suite definition."
+      },
+      {
+       "question": "A patient is admitted on 4 May and the operation happens on 5 May. What is the clock stop date?",
+       "kind": "choice",
+       "options": [
+        "4 May",
+        "5 May",
+        "The discharge date",
+        "The date of the follow-up"
+       ],
+       "answer": "4 May",
+       "explain": "Guidance 4.3.2.3: record the clock stop as the admission date."
+      },
+      {
+       "question": "A patient is admitted for surgery, but it is cancelled because there is no theatre time. What happens to the clock?",
+       "kind": "choice",
+       "options": [
+        "It keeps ticking until the patient is admitted and treated",
+        "It stops on the first admission date",
+        "It is nullified",
+        "It is paused"
+       ],
+       "answer": "It keeps ticking until the patient is admitted and treated",
+       "explain": "Guidance 4.3.2.3 example i."
+      },
+      {
+       "question": "Which admission does NOT stop the clock?",
+       "kind": "choice",
+       "options": [
+        "An admission for a diagnostic test only",
+        "An admission for first definitive treatment that goes ahead",
+        "A day case operation that goes ahead",
+        "An inpatient operation that goes ahead"
+       ],
+       "answer": "An admission for a diagnostic test only",
+       "explain": "Guidance 4.3.2.3 lists diagnostic-only admissions."
+      },
+      {
+       "question": "A consultant decides the patient should have physiotherapy from their community service and tells them that day. When does the clock stop?",
+       "kind": "choice",
+       "options": [
+        "On the date the decision is made and communicated",
+        "When physiotherapy starts",
+        "Never",
+        "18 weeks after referral"
+       ],
+       "answer": "On the date the decision is made and communicated",
+       "explain": "Rules suite rule 4 text on therapy in primary or community care."
+      },
+      {
+       "question": "Physiotherapy is given while the patient waits for surgery that will definitely be needed. What happens to the clock?",
+       "kind": "choice",
+       "options": [
+        "It continues",
+        "It stops when physiotherapy starts",
+        "It is nullified",
+        "A new clock starts"
+       ],
+       "answer": "It continues",
+       "explain": "National elective access policy, section 3.2: interim physiotherapy."
+      },
+      {
+       "question": "When does the clock stop for a patient added to a transplant list?",
+       "kind": "choice",
+       "options": [
+        "When the clinical decision is made and communicated to the patient",
+        "When the organ arrives",
+        "When the GP is told months later",
+        "It never stops"
+       ],
+       "answer": "When the clinical decision is made and communicated to the patient",
+       "explain": "Rule 4b."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "List the four kinds of admission that do not stop an RTT clock.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Non-treatment stops and active monitoring (rule 5)",
+     "minutes": 40,
+     "outcomes": [
+      "By the end you can list the six non-treatment stops in rule 5.",
+      "By the end you can choose the stop date for decisions made in and outside clinic.",
+      "By the end you can explain when hospital-initiated and patient-initiated active monitoring apply.",
+      "By the end you can apply the 2 reasonable offers test, including declared unavailability.",
+      "By the end you can tell a clinical exception from clinical complexity."
+     ],
+     "details": "## Rule 5: stops without treatment\n\nRule 5 says a clock stops when it is communicated to the patient, and then to their GP or other referrer without undue delay, that:\n\n- **a)** it is clinically appropriate to return the patient to primary care for non-consultant-led treatment;\n- **b)** a clinical decision is made to start a period of active monitoring;\n- **c)** the patient declines treatment having been offered it;\n- **d)** a clinical decision is made not to treat;\n- **e)** the patient did not attend (DNA) their first appointment; or\n- **f)** the patient DNAs another appointment and is discharged back to their GP under strict conditions.\n\nThis lesson covers a) to d). Lesson 4 covers DNAs.\n\n## The date of a non-treatment stop\n\nThe [Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf) (section 4.4.1) says decisions made in clinic should be captured on a clinical outcome sheet. The clock stop is the date of the outpatient attendance.\n\nSome decisions happen outside clinic. The guidance gives examples: normal test results told to the patient by phone or letter; a patient who calls to cancel surgery and declines any other treatment; and a patient who dies. The stop date is the date the decision is made, which should also be the date it is communicated to the patient.\n\nThe [National elective access policy](https://www.england.nhs.uk/long-read/national-elective-access-policy/) adds two more:\n\n- If a clinician reviews results in the office and decides not to treat, the clock stops on the day this is communicated in writing to the patient.\n- If a patient chooses private care, the clock stops on the date they tell the trust.\n\n## Declining versus delaying\n\nRule 5c only applies when a patient declines treatment. The rules suite says it \"does not include situations where a patient wants to delay the treatment\". A patient who wants to wait may instead be put on active monitoring, but only after a clinical conversation.\n\n## Decision not to treat or active monitoring?\n\nA decision not to treat usually means the patient is discharged to their GP. If the provider keeps clinical responsibility, for example with regular follow-ups, the rules suite says it may be better to record active monitoring. Both stop the clock.\n\n## Active monitoring\n\nActive monitoring stops the clock when it is clinically appropriate to monitor the patient in secondary care without clinical intervention or diagnostic procedures at that stage.\n\n**Hospital-initiated** active monitoring may be used:\n\n- when monitoring is the most clinically appropriate option;\n- when a patient wishes to delay and declines **2 reasonable offers** of dates; or\n- when a patient declines **2 reasonable offers** for earlier dates at an **alternative provider**.\n\n**Patient-initiated** active monitoring is when the patient chooses, for example, to see how they cope with their symptoms.\n\n**Reasonable offers:** the rules suite says patients should be given 3 weeks' notice for appointments. The guidance (section 8.3) suggests that a second date should be within 6 weeks of the first. Offers at an alternative provider must state the date, provider and team. The trust should first decide that the alternative provider is clinically and socially appropriate for the patient.\n\n**Declared unavailability:** if a patient says they cannot attend for a period, active monitoring should not be considered unless 2 reasonable dates could have been offered during that period.\n\n**Coming back:** when the patient wants to go ahead, a new clock starts. The provider should offer a date \"acting as if the patient is on the waiting list at the point that they previously left\". The patient does not go back to the end of the list.\n\n**Reviews:** for patients who want to delay, the guidance (section 8.3) says that where active monitoring is used, patients should be clinically reviewed every 12 weeks.\n\n**Tests during monitoring:** routine checks, such as a six-monthly check cystoscopy, do not start a new clock. If a check shows that treatment is now needed, a new clock starts on the date that decision is made and communicated.\n\n**Common sense:** stopping a clock when a test or intervention is expected in a few days makes no sense to a patient. Active monitoring fits better when a longer period is needed.\n\n## Thinking time\n\nIf a patient wants a few days to think about treatment, the clock keeps ticking. Providers are encouraged to talk to the patient if more than 14 days pass without next steps agreed. If a longer period is agreed, active monitoring may be more appropriate.\n\n## Clinical exceptions\n\nSome patients wait longer than 18 weeks because it is in their clinical interest. The rules suite says a necessary sequence of tests that could not be done faster is a clinical exception. A rearranged operation because of a cold is not. Clinical complexity is not an exception either.\n\n## Worked scenarios (all made up)\n\n1. **Mr Lewis** sees a consultant on 3 March. His aneurysm is too small for surgery, and he will have regular scans. **Active monitoring, clock stop: 3 March.**\n2. **Mrs Kaur** has a scan. On 10 April her consultant reviews the normal result and phones her to say no treatment is needed. **Clock stop: 10 April.**\n3. **Ms Dunn** is a student. She declines a date in May, then a second reasonable date within 6 weeks, because of exams. After a clinical conversation she agrees active monitoring. **Clock stops** on the date this is agreed. She later asks to go ahead, so **a new clock starts** and she is booked as if she had not left the list.\n4. **Mr Hale**, 91, declines an earlier date at a hospital two hours away. The trust decides that provider is not reasonable for him. **The clock keeps ticking.**\n5. **Mrs Shah** needs a heart specialist's opinion before her hip operation. **Active monitoring is not appropriate.** Her clock keeps ticking while the opinion is obtained.",
+     "keyTerms": [
+      {
+       "term": "Active monitoring",
+       "meaning": "A clinically agreed period of monitoring in secondary care without intervention or diagnostic procedures at that stage. It stops the clock."
+      },
+      {
+       "term": "Decision not to treat",
+       "meaning": "A clinical decision that no treatment is needed. Communicating it stops the clock."
+      },
+      {
+       "term": "Reasonable offer",
+       "meaning": "An offer of a date with at least 3 weeks' notice."
+      },
+      {
+       "term": "Alternative provider",
+       "meaning": "Another provider offering an earlier date, which must be clinically and socially appropriate for the patient."
+      },
+      {
+       "term": "Declared unavailability",
+       "meaning": "A period when the patient has said they cannot attend, such as exams or holidays."
+      },
+      {
+       "term": "Thinking time",
+       "meaning": "Time a patient takes to decide about treatment. A short period does not stop the clock."
+      },
+      {
+       "term": "Clinical outcome sheet",
+       "meaning": "A form, often electronic, used to record the RTT outcome after an appointment."
+      },
+      {
+       "term": "Clinical exception",
+       "meaning": "Where waiting longer than 18 weeks is in the patient's clinical interest."
+      }
+     ],
+     "example": "**Situation (made up):** Priya is a waiting list administrator at the fictional Fernhill Trust. Mr Carter, on the orthopaedic list, has declined two dates.\n\n**What Priya does, step by step:**\n\n1. **She checks both offers were reasonable.** The first gave 4 weeks' notice. The second was within 6 weeks of the first and gave 3 weeks' notice. Both were recorded on the PAS.\n2. **She does not stop the clock herself.** She asks the consultant to review Mr Carter, as the local access policy requires.\n3. **The consultant talks to Mr Carter.** He wants to wait until after his daughter's wedding in 3 months. They agree active monitoring with a review within 12 weeks.\n4. **Priya records the clock stop** with the date of that agreement, and writes to Mr Carter with contact details and how to come back.\n5. **When Mr Carter calls to go ahead,** a new clock starts. Priya books him as if he were still at his old place on the list.\n\n**Why this is right:** only a clinical decision, agreed with the patient, can start active monitoring. The rules suite says he should not go back to the start of the list.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Referral to treatment consultant-led waiting times: rules suite (October 2022)",
+       "url": "https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022",
+       "source": "GOV.UK",
+       "section": "Clock stops for ‘non-treatment’",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf",
+       "source": "NHS England",
+       "section": "4.4 RTT clock stops for ‘non-treatment’ (rule 5)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "National elective access policy",
+       "url": "https://www.england.nhs.uk/long-read/national-elective-access-policy/",
+       "source": "NHS England",
+       "section": "3.6. Active monitoring",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Active monitoring decision sheet",
+       "instructions": "1. Write three made-up patients who want to delay treatment, for different reasons.\n2. For each, write whether 2 reasonable offers were made, and whether any unavailability was declared.\n3. Say whether active monitoring could be considered, who must decide, and what review date to set.\n4. Note what to tell the patient about coming back.",
+       "doneWhen": "Three cases each have the offers checked, a clear decision route through a clinician, a review date and patient information.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "A consultant reviews normal test results in the office and writes to the patient that no treatment is needed. When does the clock stop?",
+       "kind": "choice",
+       "options": [
+        "On the day the decision is communicated in writing to the patient",
+        "On the day of the test",
+        "18 weeks after referral",
+        "It does not stop"
+       ],
+       "answer": "On the day the decision is communicated in writing to the patient",
+       "explain": "National elective access policy, section 2.10."
+      },
+      {
+       "question": "Does rule 5c (patient declines treatment) cover a patient who only wants to delay?",
+       "kind": "choice",
+       "options": [
+        "No, it does not include situations where a patient wants to delay",
+        "Yes, always",
+        "Only for surgery",
+        "Only after 6 weeks"
+       ],
+       "answer": "No, it does not include situations where a patient wants to delay",
+       "explain": "Rules suite rule 5c."
+      },
+      {
+       "question": "A patient wants to delay and declines 2 reasonable dates. What may happen?",
+       "kind": "choice",
+       "options": [
+        "After a clinical conversation and agreement, the clinician may start active monitoring",
+        "The administrator stops the clock straight away",
+        "The patient is removed from the list",
+        "The clock is paused"
+       ],
+       "answer": "After a clinical conversation and agreement, the clinician may start active monitoring",
+       "explain": "Rules suite and guidance: hospital-initiated active monitoring."
+      },
+      {
+       "question": "How much notice makes an offer reasonable?",
+       "kind": "choice",
+       "options": [
+        "3 weeks",
+        "1 week",
+        "48 hours",
+        "6 months"
+       ],
+       "answer": "3 weeks",
+       "explain": "Rules suite footnote: 3 weeks' notice."
+      },
+      {
+       "question": "A patient on active monitoring decides to go ahead. Where should they be placed?",
+       "kind": "choice",
+       "options": [
+        "As if on the waiting list at the point they previously left, with a new clock",
+        "At the end of the list",
+        "On a planned list",
+        "Back with their GP"
+       ],
+       "answer": "As if on the waiting list at the point they previously left, with a new clock",
+       "explain": "Rules suite rule 3d text."
+      },
+      {
+       "question": "A patient on active monitoring has a routine six-monthly check cystoscopy. Does it start a new clock?",
+       "kind": "choice",
+       "options": [
+        "No, routine checks do not; a decision that treatment is needed would",
+        "Yes, every check starts one",
+        "Only if it is normal",
+        "Only if the GP asks"
+       ],
+       "answer": "No, routine checks do not; a decision that treatment is needed would",
+       "explain": "Guidance 4.4.1.4."
+      },
+      {
+       "question": "Which is a clinical exception under the rules suite?",
+       "kind": "choice",
+       "options": [
+        "A necessary sequence of tests that could not be done faster for medical reasons",
+        "An operation rearranged because of a cold",
+        "A clinically complex patient who could start within 18 weeks",
+        "A patient who chooses to wait"
+       ],
+       "answer": "A necessary sequence of tests that could not be done faster for medical reasons",
+       "explain": "Rules suite: clinical exceptions."
+      },
+      {
+       "question": "For patients who want to delay and are placed on active monitoring, how often does the guidance say they should be clinically reviewed?",
+       "kind": "choice",
+       "options": [
+        "Every 12 weeks",
+        "Every week",
+        "Every 2 years",
+        "Never"
+       ],
+       "answer": "Every 12 weeks",
+       "explain": "Guidance section 8.3."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Explain when declared unavailability allows active monitoring, using a made-up example.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l4",
+     "title": "DNAs, cancellations, delays, transfers and planned lists",
+     "minutes": 45,
+     "outcomes": [
+      "By the end you can tell a DNA from a cancellation using the strict definition.",
+      "By the end you can apply rules 5e, 5f and 3e to missed appointments.",
+      "By the end you can explain how patient and hospital cancellations affect the clock.",
+      "By the end you can say which provider reports a transferred patient and which clock start they use.",
+      "By the end you can decide whether a patient belongs on a planned list."
+     ],
+     "details": "## DNAs: the strict definition\n\nA DNA (did not attend) is when a patient fails to attend an appointment or admission without prior notice. The rules suite says: \"Patients who give prior notice, however small, are not classed as DNAs and their clocks should not be stopped and nullified.\" The national access policy agrees: any notice, even on the day of clinic, is recorded as a cancellation.\n\n## First appointment DNA (rule 5e)\n\nIf a patient DNAs their first appointment after the referral that started the clock, the clock is stopped and **nullified**. It is removed from the RTT figures. The provider must be able to show the appointment was clearly communicated.\n\nTwo details matter:\n\n- It means the first appointment on the pathway. It is \"not the first appointment in a different provider for multi-provider pathways\".\n- If the patient is offered a new appointment, rule 3e starts a **new clock**.\n\n**Which date starts the new clock?** The sources word this slightly differently:\n\n- The [Referral to treatment consultant-led waiting times: rules suite (October 2022)](https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022): \"from the date that a new appointment date is agreed with or communicated to the patient\". It also says it is not the date of the rescheduled appointment itself.\n- The [recording and reporting guidance](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf) (section 3.4.5): \"The clock starts on the date that the patient contacts the trust to rebook their new appointment.\" If the clinician decides first that another appointment should be offered, the new clock starts on the date of that decision.\n\nFollow your local access policy, which should set out how your trust applies this.\n\n## Later DNAs (rule 5f)\n\nA DNA at any later point does not stop the clock by itself. The clock stops only if the patient is **discharged back to their GP**, and all four conditions are met: the appointment was clearly communicated; discharge is not against the patient's best clinical interests; it follows a published local DNA policy; and that policy protects vulnerable patients, such as children. The clock is stopped and reported, not nullified. If the patient is rebooked instead, the clock keeps ticking.\n\nThe guidance says a \"two strikes and out\" policy applied without meeting these criteria would not be acceptable.\n\n## Cancellations\n\nThe guidance (section 4.4.2) says a cancelled or rearranged appointment does not by itself stop a clock, whoever cancels.\n\n- **Patient cancels:** the clock keeps ticking, unless a clinician decides to discharge or start active monitoring. Patients should not be discharged simply because they cancelled.\n- **Hospital cancels:** the clock keeps ticking.\n\nThe national access policy suggests a clinical review where a patient cancels at short notice (under 48 hours) or has cancelled 2 appointments on the same pathway.\n\n## Patient-initiated delays\n\nPatients are entitled to wait longer if they wish. The guidance (section 8.1) says providers must not have blanket rules on the length of delays. For any patient asking to delay more than 6 weeks, there should be a clinical review.\n\n## Transfers between providers\n\nThe guidance (section 11) says RTT waits are reported by the provider with overall clinical responsibility. For multi-provider pathways, it says \"the RTT measurement and reporting baton passes with the clinical responsibility baton\".\n\n- If provider A transfers care to provider B, **B reports the wait**, keeping the **original clock start**.\n- If A sends the patient to B only for a test or opinion and keeps responsibility, **A keeps reporting**.\n- The **Inter-Provider Transfer Administrative Minimum Data Set (IPTAMDS)** carries the clock start with the patient. It is mandatory for these transfers.\n\n## Planned (surveillance) lists\n\nThe guidance (section 5) says planned care is part of an agreed programme that must happen at a specific time or frequency for clinical reasons. Patients on planned lists are outside RTT measurement.\n\n- Do not put RTT patients on a planned list because they are unfit. Their clock keeps running unless a clinician decides to discharge or start active monitoring.\n- When a planned patient reaches their due date and is clinically ready, they should be treated or moved to an active waiting list, **and an RTT clock starts**.\n- Overdue planned diagnostics, such as surveillance tests, do not start an RTT clock. They may start a diagnostic (DM01) clock.\n- Overdue follow-ups after a clock stop do not need an RTT clock. Providers should risk-stratify them and track the Latest Clinically Appropriate Date (LCAD).\n\n## Worked scenarios (all made up)\n\n1. **Mr Brooks** misses his first ENT appointment without notice. The letter was sent through e-RS. **Clock nullified.** On 8 June he calls to rebook. **A new clock starts**, dated by the trust's policy.\n2. **Ms Webb** rings at 8am to say she cannot come to her 9am clinic. **Not a DNA.** Her clock keeps ticking.\n3. **Mr Ford** misses his third appointment. The consultant reviews his notes and decides to rebook. **Clock keeps ticking.**\n4. **Mrs Young**'s GP referral reached Hillside Trust on 2 January. Hillside transfers her care to a specialist centre, which receives the referral on 28 January. **The centre records 2 January** and reports her wait.\n5. **Mr Patel** needs a repeat colonoscopy in 3 years. He goes on a **planned list**, outside RTT.",
+     "keyTerms": [
+      {
+       "term": "DNA (did not attend)",
+       "meaning": "A patient fails to attend an appointment or admission without prior notice."
+      },
+      {
+       "term": "Nullified",
+       "meaning": "The clock is removed from RTT reporting, as if the referral never existed."
+      },
+      {
+       "term": "Cancellation",
+       "meaning": "The patient or hospital gives notice that an appointment will not go ahead. It does not stop the clock by itself."
+      },
+      {
+       "term": "Patient-initiated delay",
+       "meaning": "The patient chooses to wait longer, for example by declining dates."
+      },
+      {
+       "term": "IPTAMDS",
+       "meaning": "Inter-Provider Transfer Administrative Minimum Data Set, which carries RTT details such as the clock start between providers."
+      },
+      {
+       "term": "Planned list",
+       "meaning": "Patients who need care at a specific time or frequency for clinical reasons. They are outside RTT measurement."
+      },
+      {
+       "term": "LCAD",
+       "meaning": "Latest Clinically Appropriate Date, tracked for follow-up appointments."
+      },
+      {
+       "term": "Local access policy",
+       "meaning": "A trust's published rules on how it applies the national waiting time rules."
+      }
+     ],
+     "example": "**Situation (made up):** Tom runs the booking team at the fictional Fernhill Trust. Yesterday's clinic had four non-attenders.\n\n**What Tom does, step by step:**\n\n1. **He checks for notice.** One patient left a voicemail an hour before clinic. Tom records a **cancellation**, not a DNA.\n2. **He finds the first appointments.** One missed patient was on their first appointment, booked through e-RS. He sends the case to the clinician to confirm the outcome under the local policy, and the clock is **nullified**.\n3. **He checks follow-ups.** Two missed follow-ups go to the consultant, who reviews them at the end of clinic. One is rebooked (**clock keeps ticking**). One, an adult, is discharged to the GP after review (**clock stops**, not nullified).\n4. **He checks safeguarding.** None of the missed patients is a child, but he notes where the policy says children's cases go.\n5. **He writes to the GP** and the patient for the discharge.\n\n**Why this is right:** the rules suite treats any notice as a cancellation, nullifies only first appointment DNAs, and stops later DNAs only on discharge that meets all four conditions.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf",
+       "source": "NHS England",
+       "section": "8. Patient-initiated delays and RTT pathways",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf",
+       "source": "NHS England",
+       "section": "11. Reporting waiting times for patients who transfer between organisations",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf",
+       "source": "NHS England",
+       "section": "5. Recording RTT waiting times: Planned patients",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "National elective access policy",
+       "url": "https://www.england.nhs.uk/long-read/national-elective-access-policy/",
+       "source": "NHS England",
+       "section": "3.3. Missed appointments",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Non-attendance triage",
+       "instructions": "1. Write six made-up non-attendances: a first appointment DNA, a call 10 minutes before clinic, a follow-up DNA by a child, a follow-up DNA by an adult, an admission DNA, and a hospital cancellation.\n2. For each, say whether it is a DNA, who must decide next steps, and what happens to the clock.\n3. Name the rule or guidance section you used.",
+       "doneWhen": "All six cases have a correct DNA or cancellation label, the decision-maker and the clock outcome, with a rule named.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "A patient rings 30 minutes before clinic to say they cannot come. What is it?",
+       "kind": "choice",
+       "options": [
+        "A cancellation, not a DNA",
+        "A DNA",
+        "A decision not to treat",
+        "A clock stop"
+       ],
+       "answer": "A cancellation, not a DNA",
+       "explain": "Patients who give prior notice, however small, are not DNAs."
+      },
+      {
+       "question": "What happens when a patient DNAs their first appointment that was clearly communicated?",
+       "kind": "choice",
+       "options": [
+        "The clock is stopped and nullified",
+        "The clock keeps ticking",
+        "The clock is paused",
+        "The patient is automatically treated"
+       ],
+       "answer": "The clock is stopped and nullified",
+       "explain": "Rule 5e."
+      },
+      {
+       "question": "A patient DNAs a follow-up and the consultant decides to rebook. What happens to the clock?",
+       "kind": "choice",
+       "options": [
+        "It keeps ticking",
+        "It is nullified",
+        "It stops",
+        "A new clock starts"
+       ],
+       "answer": "It keeps ticking",
+       "explain": "Guidance 4.4.1.3."
+      },
+      {
+       "question": "Is a 'two strikes and out' policy acceptable on its own?",
+       "kind": "choice",
+       "options": [
+        "No, not if applied without meeting the rule 5f criteria",
+        "Yes, always",
+        "Only for adults",
+        "Only for surgery"
+       ],
+       "answer": "No, not if applied without meeting the rule 5f criteria",
+       "explain": "Guidance 4.4.1.3."
+      },
+      {
+       "question": "Provider A transfers clinical responsibility to provider B. Who reports the RTT wait?",
+       "kind": "choice",
+       "options": [
+        "Provider B, using the original clock start",
+        "Provider A, forever",
+        "Provider B, with a new clock",
+        "Nobody"
+       ],
+       "answer": "Provider B, using the original clock start",
+       "explain": "Guidance section 11: the reporting baton passes with clinical responsibility."
+      },
+      {
+       "question": "A patient on the RTT list is temporarily unfit for surgery. Should they be moved to a planned list?",
+       "kind": "choice",
+       "options": [
+        "No, their clock should keep running unless a clinician decides to discharge or start active monitoring",
+        "Yes, always",
+        "Yes, to stop the clock",
+        "Only if they ask"
+       ],
+       "answer": "No, their clock should keep running unless a clinician decides to discharge or start active monitoring",
+       "explain": "Guidance section 5.1."
+      },
+      {
+       "question": "A patient asks to delay treatment for 10 weeks. What should happen?",
+       "kind": "choice",
+       "options": [
+        "A clinical review, as the delay is more than 6 weeks",
+        "Automatic discharge",
+        "Nothing at all",
+        "The clock is paused"
+       ],
+       "answer": "A clinical review, as the delay is more than 6 weeks",
+       "explain": "Guidance section 8.1."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d4",
+       "question": "Explain the difference between a first appointment DNA and a later DNA for the RTT clock.",
+       "criterion": ""
+      },
+      {
+       "id": "m1-d5",
+       "question": "Explain who reports the RTT wait when a patient is transferred to a specialist centre, and why.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers clock starts (rules 1 to 3), clock stops for treatment (rule 4), non-treatment stops and active monitoring (rule 5), and DNAs, cancellations, delays, transfers and planned lists. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: ten pathways, ten decisions",
+       "instructions": "Use made-up patients only.\n\n1. Write ten short pathways. Include at least one of each: interface referral, straight to test, bilateral procedure, admitted treatment, cancelled admission, decision not to treat, active monitoring after 2 declined offers, first appointment DNA, follow-up DNA with discharge, and a transfer to another provider.\n2. For each, write every clock start and stop date.\n3. Name the rule (1 to 5) or guidance section behind each decision.\n4. Note any decision that needs a clinician, not an administrator.",
+       "doneWhen": "Ten pathways have correct start and stop dates, each with a rule or section named, and clinical decisions are flagged.",
+       "minutes": 90,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "A paper referral letter dated 9 March reaches the trust on 12 March. What is the clock start?",
+       "kind": "choice",
+       "options": [
+        "12 March",
+        "9 March",
+        "The first appointment date",
+        "The date it is triaged"
+       ],
+       "answer": "12 March",
+       "explain": "Guidance 3.2.1: the date the referral is received by the provider.",
+       "topic": "Clock starts in detail (rules 1 to 3)"
+      },
+      {
+       "question": "Which referral does NOT start a consultant-led RTT clock?",
+       "kind": "choice",
+       "options": [
+        "A GP referral straight to physiotherapy",
+        "A GP referral to a consultant-led clinic",
+        "A straight-to-test colonoscopy referral",
+        "A referral to an interface service that may refer on"
+       ],
+       "answer": "A GP referral straight to physiotherapy",
+       "explain": "Direct access therapy does not start a clock.",
+       "topic": "Clock starts in detail (rules 1 to 3)"
+      },
+      {
+       "question": "A patient was booked into a Clinical Assessment Service before their UBRN reached the trust's ASI list. Which date starts the clock?",
+       "kind": "choice",
+       "options": [
+        "The earlier date",
+        "The ASI date",
+        "The first appointment",
+        "The date of triage"
+       ],
+       "answer": "The earlier date",
+       "explain": "Guidance 3.2.1: earlier activity against the UBRN starts the clock.",
+       "topic": "Clock starts in detail (rules 1 to 3)"
+      },
+      {
+       "question": "When does a pregnancy referral start a consultant-led clock?",
+       "kind": "choice",
+       "options": [
+        "When there is a separate condition or complication needing consultant-led care",
+        "Always",
+        "Never",
+        "Only after birth"
+       ],
+       "answer": "When there is a separate condition or complication needing consultant-led care",
+       "explain": "Rules suite rule 1a text.",
+       "topic": "Clock starts in detail (rules 1 to 3)"
+      },
+      {
+       "question": "A patient re-referred by their GP after earlier treatment gets what?",
+       "kind": "choice",
+       "options": [
+        "A new clock under rule 3c",
+        "Their old clock back",
+        "No clock",
+        "A paused clock"
+       ],
+       "answer": "A new clock under rule 3c",
+       "explain": "Rule 3c.",
+       "topic": "Clock starts in detail (rules 1 to 3)"
+      },
+      {
+       "question": "Within how many hours does the national access policy say ASI referrals should be resolved or added to the PAS?",
+       "kind": "choice",
+       "options": [
+        "48",
+        "6",
+        "24",
+        "168"
+       ],
+       "answer": "48",
+       "explain": "National elective access policy, section 4.4.",
+       "topic": "Clock starts in detail (rules 1 to 3)"
+      },
+      {
+       "question": "A patient is admitted for a pre-op assessment only. Does the clock stop?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only if they stay overnight",
+        "Only on weekends"
+       ],
+       "answer": "No",
+       "explain": "Guidance 4.3.2.3.",
+       "topic": "Clock stops for treatment (rule 4)"
+      },
+      {
+       "question": "Surgery is cancelled after admission because the patient has a chest infection, and a new date is set. What happens to the clock?",
+       "kind": "choice",
+       "options": [
+        "It keeps ticking until surgery happens",
+        "It stops on admission",
+        "It is nullified",
+        "Active monitoring starts automatically"
+       ],
+       "answer": "It keeps ticking until surgery happens",
+       "explain": "Guidance 4.3.2.3 example ii.",
+       "topic": "Clock stops for treatment (rule 4)"
+      },
+      {
+       "question": "What should decide first definitive treatment where there is doubt?",
+       "kind": "choice",
+       "options": [
+        "What care professionals consider the start of treatment and when the patient perceives it started",
+        "The cheapest option",
+        "What the PAS default says",
+        "The GP alone"
+       ],
+       "answer": "What care professionals consider the start of treatment and when the patient perceives it started",
+       "explain": "Rules suite rule 4.",
+       "topic": "Clock stops for treatment (rule 4)"
+      },
+      {
+       "question": "A surgical appliance is fitted with no other treatment agreed. What is the effect?",
+       "kind": "choice",
+       "options": [
+        "The clock stops when it is fitted",
+        "The clock continues",
+        "The clock is nullified",
+        "A new clock starts"
+       ],
+       "answer": "The clock stops when it is fitted",
+       "explain": "National elective access policy, section 3.2.",
+       "topic": "Clock stops for treatment (rule 4)"
+      },
+      {
+       "question": "For an unmatched transplant not on the national list, when does the clock stop?",
+       "kind": "choice",
+       "options": [
+        "When the patient is admitted for surgery",
+        "At referral",
+        "When the GP is told",
+        "Never"
+       ],
+       "answer": "When the patient is admitted for surgery",
+       "explain": "Guidance footnote in section 9.1.",
+       "topic": "Clock stops for treatment (rule 4)"
+      },
+      {
+       "question": "After admission, a patient is found unsuitable for surgery and it is agreed not to operate. What kind of stop is it?",
+       "kind": "choice",
+       "options": [
+        "A non-admitted clock stop when the decision is made and communicated",
+        "An admitted clock stop on admission",
+        "A nullified clock",
+        "No stop"
+       ],
+       "answer": "A non-admitted clock stop when the decision is made and communicated",
+       "explain": "Guidance 4.3.2.3 example iii.",
+       "topic": "Clock stops for treatment (rule 4)"
+      },
+      {
+       "question": "Where a decision is made outside clinic, what is the clock stop date?",
+       "kind": "choice",
+       "options": [
+        "The date the decision is made, which should also be when it is communicated to the patient",
+        "The next clinic date",
+        "The end of the month",
+        "The referral date"
+       ],
+       "answer": "The date the decision is made, which should also be when it is communicated to the patient",
+       "explain": "Guidance 4.4.1.2.",
+       "topic": "Non-treatment stops and active monitoring (rule 5)"
+      },
+      {
+       "question": "A patient decides to go private. When does the national access policy say the clock stops?",
+       "kind": "choice",
+       "options": [
+        "On the date the patient notifies the trust",
+        "On the date of private treatment",
+        "Never",
+        "On the referral date"
+       ],
+       "answer": "On the date the patient notifies the trust",
+       "explain": "National elective access policy, section 2.7.",
+       "topic": "Non-treatment stops and active monitoring (rule 5)"
+      },
+      {
+       "question": "A teacher can only have surgery in the summer holidays. When should active monitoring NOT be considered?",
+       "kind": "choice",
+       "options": [
+        "Unless 2 reasonable dates could have been offered during the declared unavailability",
+        "Ever",
+        "After one call",
+        "If the patient is a teacher"
+       ],
+       "answer": "Unless 2 reasonable dates could have been offered during the declared unavailability",
+       "explain": "Guidance 4.4.1.4.",
+       "topic": "Non-treatment stops and active monitoring (rule 5)"
+      },
+      {
+       "question": "What must offers at an alternative provider state?",
+       "kind": "choice",
+       "options": [
+        "The date, provider and team",
+        "Only the town",
+        "Only the price",
+        "Nothing"
+       ],
+       "answer": "The date, provider and team",
+       "explain": "Guidance 4.4.1.4.",
+       "topic": "Non-treatment stops and active monitoring (rule 5)"
+      },
+      {
+       "question": "A patient wants a few days to think about surgery. What happens to the clock?",
+       "kind": "choice",
+       "options": [
+        "It keeps ticking",
+        "It stops",
+        "It is nullified",
+        "Active monitoring starts"
+       ],
+       "answer": "It keeps ticking",
+       "explain": "Guidance: short thinking time.",
+       "topic": "Non-treatment stops and active monitoring (rule 5)"
+      },
+      {
+       "question": "A decision not to treat is made, but the provider keeps the patient for regular follow-ups. How may it be better recorded?",
+       "kind": "choice",
+       "options": [
+        "As active monitoring",
+        "As a DNA",
+        "As a cancellation",
+        "As a transfer"
+       ],
+       "answer": "As active monitoring",
+       "explain": "Rules suite rule 5d.",
+       "topic": "Non-treatment stops and active monitoring (rule 5)"
+      },
+      {
+       "question": "Is a rearranged operation because of a cold a clinical exception?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only in winter",
+        "Only for children"
+       ],
+       "answer": "No",
+       "explain": "Rules suite: clinical exceptions.",
+       "topic": "Non-treatment stops and active monitoring (rule 5)"
+      },
+      {
+       "question": "A patient DNAs their first appointment at a second provider on a multi-provider pathway. Is the clock nullified under rule 5e?",
+       "kind": "choice",
+       "options": [
+        "No, 5e does not apply to the first appointment in a different provider",
+        "Yes, always",
+        "Only if the GP agrees",
+        "Only for children"
+       ],
+       "answer": "No, 5e does not apply to the first appointment in a different provider",
+       "explain": "Rules suite rule 5e.",
+       "topic": "DNAs, cancellations, delays, transfers and planned lists"
+      },
+      {
+       "question": "A later DNA leads to discharge to the GP under all four conditions. What happens to the clock?",
+       "kind": "choice",
+       "options": [
+        "It stops and is reported, not nullified",
+        "It is nullified",
+        "It keeps ticking",
+        "It is paused"
+       ],
+       "answer": "It stops and is reported, not nullified",
+       "explain": "Rules suite rule 5f.",
+       "topic": "DNAs, cancellations, delays, transfers and planned lists"
+      },
+      {
+       "question": "A hospital cancels a clinic. What happens to patients' clocks?",
+       "kind": "choice",
+       "options": [
+        "They keep ticking",
+        "They stop",
+        "They are nullified",
+        "They restart at zero"
+       ],
+       "answer": "They keep ticking",
+       "explain": "Guidance 4.4.2.2.",
+       "topic": "DNAs, cancellations, delays, transfers and planned lists"
+      },
+      {
+       "question": "A provider refers a patient to another provider for a test only, keeping clinical responsibility. Who reports the RTT wait?",
+       "kind": "choice",
+       "options": [
+        "The first provider",
+        "The second provider",
+        "The GP",
+        "Nobody"
+       ],
+       "answer": "The first provider",
+       "explain": "Guidance 11.1.",
+       "topic": "DNAs, cancellations, delays, transfers and planned lists"
+      },
+      {
+       "question": "A planned patient reaches their due date, is clinically ready, but is not treated. What should happen?",
+       "kind": "choice",
+       "options": [
+        "Treat within clinical timescales or move to an active list and start an RTT clock",
+        "Leave them on the planned list",
+        "Discharge them",
+        "Pause their care"
+       ],
+       "answer": "Treat within clinical timescales or move to an active list and start an RTT clock",
+       "explain": "Guidance 5.2.",
+       "topic": "DNAs, cancellations, delays, transfers and planned lists"
+      },
+      {
+       "question": "Do overdue planned diagnostic surveillance tests start an RTT clock?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only after a year",
+        "Only for cancer"
+       ],
+       "answer": "No",
+       "explain": "Guidance 5.2.",
+       "topic": "DNAs, cancellations, delays, transfers and planned lists"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

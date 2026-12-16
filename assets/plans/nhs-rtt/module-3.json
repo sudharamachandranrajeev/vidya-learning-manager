@@ -1,0 +1,1086 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS referral to treatment (RTT) in depth",
+  "goal": "Apply the national RTT rules to real cases, validate waiting lists, and help manage them against the national targets.",
+  "overview": {
+   "job": "RTT validator, waiting list coordinator, patient pathway coordinator or booking team member",
+   "personSpec": [
+    "Applies the national RTT clock rules correctly, case by case",
+    "Validates pathways and corrects common recording errors",
+    "Understands patient tracking lists, clinical priority codes, reporting and the national targets"
+   ],
+   "entryLevel": "Take the NHS administrator course's RTT module first, or have the basics from work.",
+   "hours": 18,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 6 hours\n- Module 2: about 6 hours\n- Module 3: about 6 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask for your trust's access policy and RTT validation procedure, and compare them with the national rules you learned here.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Waiting-list management",
+   "kind": "course",
+   "hours": 6,
+   "summary": "This module covers how trusts manage RTT waiting lists day to day and how performance is measured.\n\nYou will learn:\n\n- **patient tracking lists and access meetings**, using NHS England's national elective access policy;\n- **clinical prioritisation (P1a to P4) and booking in order** of priority and waiting time;\n- **the monthly RTT return**, including incomplete pathways and weekly time bands;\n- **the national standard and current targets**, with their dates.\n\nAll examples are made up. Targets change with each planning round, so the course gives the position as of 2026-12-16. Always follow your trust's access policy.\n\n**Why it matters for the job:** a well-run waiting list means the patients who need care most are seen first, and nobody is lost.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "Patient tracking lists and access meetings",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can define a PTL using the national policy wording.",
+      "By the end you can name the main roles in managing a PTL.",
+      "By the end you can describe the example access meeting structure.",
+      "By the end you can plan a weekly PTL meeting agenda."
+     ],
+     "details": "## What a PTL is\n\nNHS England's [National elective access policy](https://www.england.nhs.uk/long-read/national-elective-access-policy/) defines a patient tracking list (PTL) as \"a tool used for monitoring, scheduling and reporting on patients on elective pathways (covering both RTT and cancer)\".\n\nThe policy is written as a model that trusts adapt. The [Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf) says it \"can be adopted by providers or used as a guide for the development or review of local Elective Access Policies\".\n\n## Who does what\n\nThe policy's list of roles (section 2.2) includes:\n\n- the **chief information officer**, responsible for the timely production of PTLs;\n- **waiting list administrators**, responsible for the day-to-day management of their waiting lists;\n- the **business intelligence team**, producing regular reports so divisions can manage pathways;\n- **clinicians**, who must understand RTT rules, \"with specific focus on clinic outcoming\";\n- **divisional directors**, accountable for compliance with the policy in their divisions.\n\nIt says all staff with access to elective care systems are accountable for keeping them accurate.\n\n## Booking from the PTL\n\nSection 2.12 of the policy says: \"Patients will be selected using the trust’s PTLs. They will not be selected from any paper-based systems.\" Lesson 2 covers the order in which patients are booked.\n\nThe PTL should show every patient who is waiting. The policy says:\n\n- The active inpatient or day case waiting lists or PTLs \"include all patients who are awaiting elective admission\". The only exceptions are planned patients.\n- Patients on active monitoring should stay visible on a relevant PTL or waiting list report.\n- Referrals on the e-RS ASI work list \"may not be visible on the trust’s PTL\", which is a clinical risk.\n\nWhen a patient transfers in, the recording and reporting guidance says the receiving provider reports the patient on its RTT return \"and PTL where relevant\".\n\n## Access meetings\n\nThe policy (section 2.4) gives an example governance structure:\n\n1. a **weekly specialty-based access meeting**, reporting to\n2. a **weekly divisional access meeting**, reporting to\n3. a **monthly access meeting**, reporting to\n4. a **monthly system-wide planned care board**.\n\nIt lists things to consider, including clinical leads attending \"to ensure risks of clinical harm to patients are being mitigated effectively\", and fixed agenda items with clear escalation criteria.\n\n[Reforming elective care for patients](https://www.england.nhs.uk/long-read/reforming-elective-care-for-patients/) lists, among its delivery standards: \"effective patient tracking list meetings to provide operational grip, including understanding the percentage of patients on the waiting list who have a booked appointment\".\n\n## A PTL meeting agenda\n\n**This is a course suggestion.** Follow your trust's own terms of reference. A weekly specialty PTL meeting might cover:\n\n1. **Actions from last week:** done or not, and why.\n2. **Longest waiters:** every patient over a set number of weeks, with a plan and date for each.\n3. **Patients who will pass a milestone soon,** such as 18 weeks, if not booked.\n4. **Unbooked patients:** the percentage of the list with a booked appointment, and the oldest unbooked.\n5. **Priority overdue:** patients past their clinical priority booking or review date (lesson 2).\n6. **Data quality:** unknown clock starts, possible duplicates, missing outcomes (module 2).\n7. **Capacity:** cancelled clinics or theatre lists, and spare slots.\n8. **Escalations:** issues for the divisional meeting.\n\n## Training\n\nThe guidance says NHS England's Elective Care Improvement Support Team has a suite of RTT rules e-learning modules and a waiting list management course that runs 3 times a year. The NHS Learning Hub also has an [Elective care](https://learninghub.nhs.uk/catalogue/elective-care) catalogue page, including e-learning such as \"Managing patients waiting to be admitted\". The page says you have to be signed in to use the resource.\n\n## Worked scenarios (all made up)\n\n1. **Orthopaedics at Fernhill Trust** has 3,200 patients on its PTL. The weekly meeting finds 40 patients over 40 weeks. Each gets a named owner and a target date. Two are escalated because they need a surgeon from another hospital.\n2. **A new ASI report** shows 25 referrals not yet on the PAS. They do not appear on the PTL. The meeting asks the booking team to add them to the PAS that day, with the correct clock starts.\n3. **Mr Ellis** was moved to active monitoring 14 weeks ago. He is not on the RTT PTL, but he is on the active monitoring report. The meeting notes his review is due and asks for a date.\n4. **The booking rate:** only 55% of patients waiting over 12 weeks have a booked date. The meeting looks at clinic templates and asks for a plan.",
+     "keyTerms": [
+      {
+       "term": "PTL (patient tracking list)",
+       "meaning": "A tool used for monitoring, scheduling and reporting on patients on elective pathways, covering RTT and cancer."
+      },
+      {
+       "term": "Access meeting",
+       "meaning": "A regular meeting that reviews waiting lists and actions, such as a weekly specialty meeting."
+      },
+      {
+       "term": "Active waiting list",
+       "meaning": "Elective patients who are fit, ready and able to be seen or treated at that point in time."
+      },
+      {
+       "term": "Elective access policy",
+       "meaning": "A trust's published rules for managing access to elective care, often based on the national policy."
+      },
+      {
+       "term": "Escalation",
+       "meaning": "Passing an unresolved issue to a more senior meeting or manager."
+      },
+      {
+       "term": "Booked rate",
+       "meaning": "The percentage of patients on the waiting list who have a booked appointment."
+      }
+     ],
+     "example": "**Situation (made up):** Sam chairs the weekly ENT access meeting at the fictional Fernhill Trust for the first time.\n\n**What Sam does, step by step:**\n\n1. **Sends the PTL and last week's actions** two days before the meeting.\n2. **Starts with the action log.** Three actions are done. One is late, so Sam asks why and sets a new date.\n3. **Reviews the longest waiters** one by one, with the clinical lead present. Each patient gets a plan.\n4. **Checks the booked rate** and the oldest unbooked patients.\n5. **Looks at data quality.** Four patients have unknown clock starts. Validation will check them this week.\n6. **Agrees escalations** for the divisional meeting: one theatre list keeps being cancelled.\n7. **Sends the action log** the same day, with owners and dates.\n\n**Why this is right:** the meeting follows the national policy's ideas of fixed agenda items, clinical leads present and clear escalation.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "National elective access policy",
+       "url": "https://www.england.nhs.uk/long-read/national-elective-access-policy/",
+       "source": "NHS England",
+       "section": "2.4. Governance",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "National elective access policy",
+       "url": "https://www.england.nhs.uk/long-read/national-elective-access-policy/",
+       "source": "NHS England",
+       "section": "2.2. Roles and responsibilities",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Reforming elective care for patients",
+       "url": "https://www.england.nhs.uk/long-read/reforming-elective-care-for-patients/",
+       "source": "NHS England",
+       "section": "Delivery standards",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Draft PTL meeting terms",
+       "instructions": "1. Write a one-page terms of reference for a made-up weekly specialty PTL meeting.\n2. Include who attends (including a clinical lead), the fixed agenda and the escalation route.\n3. Add three measures the meeting will track, such as the booked rate.",
+       "doneWhen": "The page has attendees with a clinical lead, a fixed agenda, an escalation route and three measures.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the national policy define a PTL?",
+       "kind": "choice",
+       "options": [
+        "A tool used for monitoring, scheduling and reporting on patients on elective pathways",
+        "A list of staff on shift",
+        "A patient's medical record",
+        "A cancer drug list"
+       ],
+       "answer": "A tool used for monitoring, scheduling and reporting on patients on elective pathways",
+       "explain": "National elective access policy, glossary."
+      },
+      {
+       "question": "Who does the policy say is responsible for the timely production of PTLs?",
+       "kind": "choice",
+       "options": [
+        "The chief information officer",
+        "The patient",
+        "The GP",
+        "Each consultant alone"
+       ],
+       "answer": "The chief information officer",
+       "explain": "National elective access policy, section 2.2."
+      },
+      {
+       "question": "Where should patients be selected for booking from?",
+       "kind": "choice",
+       "options": [
+        "The trust's PTLs, not paper-based systems",
+        "A paper diary",
+        "Any list a clerk keeps",
+        "Email inboxes"
+       ],
+       "answer": "The trust's PTLs, not paper-based systems",
+       "explain": "National elective access policy, section 2.12."
+      },
+      {
+       "question": "Why are referrals on the ASI work list a risk?",
+       "kind": "choice",
+       "options": [
+        "They may not be visible on the trust's PTL",
+        "They are always booked",
+        "They have no patients",
+        "They are planned patients"
+       ],
+       "answer": "They may not be visible on the trust's PTL",
+       "explain": "National elective access policy, section 4.4."
+      },
+      {
+       "question": "What is the first level in the policy's example governance structure?",
+       "kind": "choice",
+       "options": [
+        "A weekly specialty-based access meeting",
+        "A monthly system-wide planned care board",
+        "An annual review",
+        "A daily huddle"
+       ],
+       "answer": "A weekly specialty-based access meeting",
+       "explain": "National elective access policy, section 2.4."
+      },
+      {
+       "question": "What does the reform plan say effective PTL meetings should include understanding?",
+       "kind": "choice",
+       "options": [
+        "The percentage of patients on the waiting list who have a booked appointment",
+        "Staff holiday dates",
+        "The weather",
+        "Car park use"
+       ],
+       "answer": "The percentage of patients on the waiting list who have a booked appointment",
+       "explain": "Reforming elective care for patients, delivery standards."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Describe what a weekly specialty PTL meeting should cover and who should attend.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "Clinical prioritisation and booking in order",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can describe the P1a to P4 codes and their timescales.",
+      "By the end you can book patients in order of clinical priority, then waiting time.",
+      "By the end you can say how often patients must be reviewed.",
+      "By the end you can apply the rules for veterans, prisoners, short-notice offers and on-the-day cancellations."
+     ],
+     "details": "## Clinical priority first\n\nWhen a patient is added to the waiting list, the [National elective access policy](https://www.england.nhs.uk/long-read/national-elective-access-policy/) (section 4.17) says \"the clinician should assign them a clinical prioritisation code\". Criteria for each specialty should be agreed by clinical leads following guidance from the Royal Colleges.\n\nThe policy gives this standard format:\n\n| P code | Booking timescale | Review timescale |\n|---|---|---|\n| P1a | Emergency procedures within 24 hours. Would not usually apply to patients awaiting elective admission. | |\n| P1b | Procedures within 72 hours. Would not usually apply to patients awaiting elective admission. | |\n| P2 | Procedures within 1 month | 1 month |\n| P3 | Procedures within 3 months | 3 months |\n| P4 | Procedures in more than 3 months | 6 months |\n\n**Reviews:** the policy says all patients, including those who have chosen to delay, should be reviewed to make sure their condition or preference has not changed. \"The maximum time between reviews is 6 months.\" Reviews should be sooner if the patient's condition changes.\n\nOnly a clinician assigns or changes a priority code. Administrators make sure codes are recorded, and flag patients who pass their booking or review timescale.\n\n## Then waiting time order\n\nSection 2.12 of the policy says: \"Patients will be selected for booking appointments or admission dates according to clinical priority. Patients of the same clinical priority will be offered an appointment or treatment date in RTT chronological order; that is, patients who have been waiting longest will be seen first.\"\n\nThe [Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf) describes good waiting list management as \"treating patients according to their clinical priority and then in the order in which they were added to the list\". In this course we call this **booking in order** (some teams say treating in turn): clinical priority first, then longest wait first.\n\nAs of 2026-12-16, the [Medium Term Planning Framework – delivering change together 2026/27 to 2028/29](https://www.england.nhs.uk/long-read/medium-term-planning-framework-delivering-change-together-2026-27-to-2028-29/) also expects patients to be treated in order of clinical priority.\n\n## Other rules that affect order\n\n- **Military veterans:** the policy says that, in line with the Armed Forces Covenant, veterans and war pensioners should receive priority access to NHS care for conditions related to their service, \"subject to the clinical needs of all patients\".\n- **Prisoners:** all elective standards and rules apply. Delays because escorts are hard to arrange do not change the recorded wait.\n- **Short-notice offers:** dates offered at short notice count as reasonable only if the patient accepts. Declining them has no impact on the pathway.\n- **Patients who chose active monitoring to delay:** the [rules suite](https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022) says that once they want to go ahead, they are offered a date \"acting as if the patient is on the waiting list at the point that they previously left\".\n\n## On-the-day cancellations\n\nThe policy (section 4.18) says that where a patient is cancelled on the day of admission or surgery for non-clinical reasons, they will be rebooked within 28 days of the original admission date, with reasonable notice. If that is not possible, the trust will offer to fund treatment at the time and hospital the patient chooses, where appropriate. The patient may choose not to accept a date within 28 days.\n\n## Worked scenarios (all made up)\n\n1. **Three patients** need the same operation. Mrs Alder is P3, waiting 20 weeks. Mr Bain is P2, waiting 3 weeks. Ms Cole is P3, waiting 30 weeks. **Booking order:** Mr Bain (P2), then Ms Cole (P3, longest wait), then Mrs Alder.\n2. **Mr Dale** is P2 and has waited 6 weeks with no date. **He is past his 1-month booking timescale.** The administrator flags him at the PTL meeting today.\n3. **Ms Eze** is P4 and was last reviewed 7 months ago. **She is past the 6-month maximum.** The administrator asks the clinical team to review her.\n4. **Mr Ford** was cancelled on the day of surgery because of a bed shortage on 2 March. **He should be rebooked by 30 March**, within 28 days, with reasonable notice.\n5. **A slot opens tomorrow.** The clerk offers it to the next P3 patient in order. The patient says no. **No impact on her pathway**, so the clerk offers it to the next patient.",
+     "keyTerms": [
+      {
+       "term": "Clinical prioritisation code",
+       "meaning": "A P code (P1a to P4) assigned by the clinician when a patient is added to the waiting list."
+      },
+      {
+       "term": "Booking timescale",
+       "meaning": "The time within which a procedure should be performed for each P code."
+      },
+      {
+       "term": "Review timescale",
+       "meaning": "How often a patient's condition should be reviewed for each P code."
+      },
+      {
+       "term": "Chronological order",
+       "meaning": "Booking patients of the same priority with the longest waiting first."
+      },
+      {
+       "term": "Booking in order",
+       "meaning": "This course's name for booking by clinical priority first, then longest wait first."
+      },
+      {
+       "term": "On-the-day cancellation",
+       "meaning": "A cancellation on the day of admission or surgery for non-clinical reasons."
+      },
+      {
+       "term": "Armed Forces Covenant",
+       "meaning": "The basis for veterans' priority access for service-related conditions, subject to clinical need."
+      }
+     ],
+     "example": "**Situation (made up):** Hana books day case lists for general surgery at the fictional Fernhill Trust. A list in 4 weeks has 6 slots.\n\n**What Hana does, step by step:**\n\n1. **Filters the PTL** for patients who are fit and ready for this procedure.\n2. **Sorts by priority code,** then by days waited, longest first.\n3. **Offers the first slots to P2 patients,** then P3 patients in waiting order.\n4. **Checks review dates.** One P3 patient was last reviewed 7 months ago. She asks the clinical team to review him before booking.\n5. **Offers each date with at least 3 weeks' notice** and records each offer on the PAS.\n6. **Records why** if she skips a patient, such as a declared holiday.\n\n**Why this is right:** the national policy says to book by clinical priority, then in RTT chronological order, from the PTL.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "National elective access policy",
+       "url": "https://www.england.nhs.uk/long-read/national-elective-access-policy/",
+       "source": "NHS England",
+       "section": "4.17. Clinical prioritisation",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "National elective access policy",
+       "url": "https://www.england.nhs.uk/long-read/national-elective-access-policy/",
+       "source": "NHS England",
+       "section": "2.12. Chronological booking",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "National elective access policy",
+       "url": "https://www.england.nhs.uk/long-read/national-elective-access-policy/",
+       "source": "NHS England",
+       "section": "4.18. On-the-day cancellations",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Order a made-up list",
+       "instructions": "1. Write ten made-up patients with a P code, days waited and date of last review.\n2. Put them in booking order.\n3. Flag anyone past their booking timescale or the 6-month review maximum.\n4. Write one sentence for each flag saying who you would tell.",
+       "doneWhen": "The ten patients are in priority then waiting-time order, and every overdue patient is flagged with the right person to tell.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who assigns a clinical prioritisation code when a patient is added to the waiting list?",
+       "kind": "choice",
+       "options": [
+        "The clinician",
+        "The booking clerk",
+        "The patient",
+        "NHS England"
+       ],
+       "answer": "The clinician",
+       "explain": "National elective access policy, section 4.17."
+      },
+      {
+       "question": "What is the booking timescale for P2?",
+       "kind": "choice",
+       "options": [
+        "Within 1 month",
+        "Within 24 hours",
+        "Within 3 months",
+        "More than 3 months"
+       ],
+       "answer": "Within 1 month",
+       "explain": "National elective access policy, section 4.17."
+      },
+      {
+       "question": "What is the review timescale for P4?",
+       "kind": "choice",
+       "options": [
+        "6 months",
+        "1 month",
+        "1 week",
+        "2 years"
+       ],
+       "answer": "6 months",
+       "explain": "National elective access policy, section 4.17."
+      },
+      {
+       "question": "Two P3 patients need booking. One has waited 10 weeks, the other 25 weeks. Who goes first?",
+       "kind": "choice",
+       "options": [
+        "The patient who has waited 25 weeks",
+        "The patient who has waited 10 weeks",
+        "Whoever phones first",
+        "The younger patient"
+       ],
+       "answer": "The patient who has waited 25 weeks",
+       "explain": "National elective access policy, section 2.12."
+      },
+      {
+       "question": "A patient declines a date offered at short notice. What is the impact?",
+       "kind": "choice",
+       "options": [
+        "No impact on their pathway",
+        "Their clock stops",
+        "They are discharged",
+        "They become a DNA"
+       ],
+       "answer": "No impact on their pathway",
+       "explain": "National elective access policy, section 2.9."
+      },
+      {
+       "question": "Within how many days of the original admission date should a patient cancelled on the day for non-clinical reasons be rebooked?",
+       "kind": "choice",
+       "options": [
+        "28",
+        "7",
+        "90",
+        "365"
+       ],
+       "answer": "28",
+       "explain": "National elective access policy, section 4.18."
+      },
+      {
+       "question": "What is the maximum time between reviews in the national policy?",
+       "kind": "choice",
+       "options": [
+        "6 months",
+        "1 year",
+        "2 years",
+        "There is no maximum"
+       ],
+       "answer": "6 months",
+       "explain": "National elective access policy, section 4.17."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Explain how you would order a list of patients with different P codes and waiting times.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Reporting: the monthly RTT return",
+     "minutes": 40,
+     "outcomes": [
+      "By the end you can name the parts of the monthly RTT return.",
+      "By the end you can explain what an incomplete pathway is.",
+      "By the end you can put a wait into the correct weekly time band.",
+      "By the end you can state the provider and commissioner deadlines.",
+      "By the end you can explain unreported completed pathways and other removals."
+     ],
+     "details": "## The monthly RTT return\n\nThe [Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf) (section 10) explains how RTT data reaches NHS England:\n\n- **Monthly aggregate data** is submitted through the Strategic Data Collection Service (SDCS). Performance against the standard is monitored against this data.\n- Organisations must also submit RTT data through the **Secondary Uses Service (SUS)** and the weekly **Waiting List Minimum Dataset (WLMDS)**.\n\nAny organisation providing NHS services within the scope of RTT should complete a return. This includes acute, specialist and mental health trusts, independent sector providers of consultant-led services, and interface services. The guidance says the NHS Standard Contract requires providers to report monthly RTT data.\n\n## What the return contains\n\nData is in weeks, split by treatment function, and submitted by providers split by commissioner. The template has these parts:\n\n- **Part 1a, completed pathways, admitted:** patients who completed their pathway in the month with an inpatient or day case admission.\n- **Part 1b, completed pathways, non-admitted:** patients who completed their pathway in the month for any other reason.\n- **Part 2, incomplete pathways:** patients still waiting to start treatment at the end of the month. This is \"a ‘snapshot’ on the last day of the reporting period\".\n- **Part 2a, incomplete pathways with a decision to admit.**\n- **Part 3, new RTT periods:** the number of new clock starts in the month.\n\nThe national policy defines incomplete pathways as patients waiting for treatment on an open RTT pathway, at the non-admitted or admitted stage.\n\n## Deadlines\n\nThe guidance says the provider deadline is 13 working days after the end of the month. The commissioner assurance deadline is 18 working days after it. Commissioners use the days in between to check their data.\n\n## Weekly time bands\n\nWaits are counted in days and put into weekly bands. The guidance says:\n\n- 0 to 1 weeks includes waits of 0 to 7 days, so it has eight reporting days.\n- 1 to 2 weeks includes 8 to 14 days.\n- 17 to 18 weeks includes 120 to 126 days. \"A patient who has waited exactly 18 weeks (126 days) is included in the 17-18 weeks time band.\"\n- 104+ weeks includes 729 days and more.\n\nA clock that starts and stops on the same day has an RTT time of zero days. It is still reported, in the 0 to 1 week band.\n\n## Unknown clock starts and transfers\n\nPatients whose clock start cannot be found go in the \"unknown clock start\" column. Transferred patients are reported by the provider with overall clinical responsibility (module 1).\n\n## Who sees the data\n\nNHS England's [Referral to Treatment (RTT) Waiting Times](https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/) statistics page says: \"Monthly RTT waiting times data has been published since March 2007.\" Incomplete pathway data has also been published since August 2007. The page says an interactive dashboard was released for the first time on 20 November 2025.\n\n## Unreported completed pathways and other removals\n\nNHS England's [Waiting List Statistics: technical note on the reasons patients leave the elective waiting list](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/261208-Waiting-List-Statistics-Technical-Note.pdf) explains a figure you may see in published data. Some pathways are closed after the monthly deadline, so they are never reported as completed. The note says: \"Pathways closed after the deadline are not reported as a completed pathway.\"\n\nThe gap between the list at the start and end of the month, new pathways and reported completions is called **unreported completed pathways and other removals**. It also includes administrative removals, such as duplicate referrals. The note says an estimated 21 million patients left the list in 2025: 18 million (86%) as reported completed pathways, and 3 million (14%) as unreported completed pathways and other removals.\n\n**Lesson for your team:** record outcomes promptly, so completed pathways are reported in the right month.\n\n## Worked scenarios (all made up)\n\nThe reporting month ends on 31 May 2026.\n\n1. **Mrs Achebe**'s clock started on 25 January and she is still waiting. On 31 May she has waited **126 days**, so she is in the **17 to 18 weeks** band. She is still within 18 weeks.\n2. **Mr Banks**'s clock started on 5 January and he is still waiting. He has waited **146 days**, in the **20 to 21 weeks** band, over 18 weeks.\n3. **Ms Carter** walks into a consultant-led drop-in clinic on 12 May and starts treatment that day. **Zero days, Part 1b, 0 to 1 week band.**\n4. **Mr Doyle** was admitted for his operation on 20 May. He is in **Part 1a**.\n5. **Mrs Ennis** is waiting for surgery with a decision to admit. She counts in **Part 2 and Part 2a**.",
+     "keyTerms": [
+      {
+       "term": "SDCS",
+       "meaning": "Strategic Data Collection Service, used to submit monthly aggregate RTT data."
+      },
+      {
+       "term": "Completed pathway",
+       "meaning": "A pathway that ended in the month, either admitted (Part 1a) or non-admitted (Part 1b)."
+      },
+      {
+       "term": "Incomplete pathway",
+       "meaning": "A patient still waiting to start treatment at the end of the month (Part 2)."
+      },
+      {
+       "term": "New RTT period",
+       "meaning": "A new clock start in the month (Part 3)."
+      },
+      {
+       "term": "Time band",
+       "meaning": "A one-week range used to report waits, such as 17 to 18 weeks."
+      },
+      {
+       "term": "Treatment function",
+       "meaning": "The specialty grouping used to split RTT data."
+      },
+      {
+       "term": "Unreported completed pathways and other removals",
+       "meaning": "The calculated gap between list changes and reported pathways, including late-closed pathways and administrative removals."
+      },
+      {
+       "term": "WLMDS",
+       "meaning": "Waiting List Minimum Dataset, a weekly patient-level submission."
+      }
+     ],
+     "example": "**Situation (made up):** Ravi prepares the RTT return for the fictional Fernhill Trust. The month ended on 30 April.\n\n**What Ravi does, step by step:**\n\n1. **Checks the deadline:** 13 working days after 30 April.\n2. **Runs the extract** of completed pathways (admitted and non-admitted), incomplete pathways, incomplete with a decision to admit, and new periods.\n3. **Checks the bands.** A patient at 126 days sits in 17 to 18 weeks. A patient at 127 days sits in 18 to 19 weeks.\n4. **Chases late outcomes.** Thirty clinic outcomes from April are missing. He asks the clinics to record them before the deadline, so those pathways are reported this month.\n5. **Splits by commissioner** and treatment function, then runs the checks from module 2.\n6. **Gets sign-off** and uploads to SDCS.\n\n**Why this is right:** the guidance sets the parts, bands and deadline, and prompt outcomes reduce unreported completed pathways.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf",
+       "source": "NHS England",
+       "section": "10. Reporting Referral to Treatment statistics to NHS England",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Referral to Treatment (RTT) Waiting Times",
+       "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/",
+       "source": "NHS England",
+       "section": "Latest data",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Waiting List Statistics: technical note on the reasons patients leave the elective waiting list",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/261208-Waiting-List-Statistics-Technical-Note.pdf",
+       "source": "NHS England",
+       "section": "Unreported completed pathways and other removals",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Band the waits",
+       "instructions": "1. Pick a made-up month end date.\n2. Write eight made-up patients with clock start dates, some still waiting and some treated.\n3. Work out each wait in days and put it in the right weekly band and return part.\n4. Count how many incomplete pathways are within 18 weeks.",
+       "doneWhen": "All eight patients have the correct days, band and part, and the 18-week count is correct.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which part of the return shows patients still waiting at the end of the month?",
+       "kind": "choice",
+       "options": [
+        "Part 2, incomplete pathways",
+        "Part 1a",
+        "Part 1b",
+        "Part 3"
+       ],
+       "answer": "Part 2, incomplete pathways",
+       "explain": "Guidance section 10.1.1.2."
+      },
+      {
+       "question": "Which part counts new RTT periods?",
+       "kind": "choice",
+       "options": [
+        "Part 3",
+        "Part 1a",
+        "Part 2a",
+        "Part 1b"
+       ],
+       "answer": "Part 3",
+       "explain": "Guidance section 10.1.1.2."
+      },
+      {
+       "question": "A patient has waited exactly 126 days. Which band are they in?",
+       "kind": "choice",
+       "options": [
+        "17 to 18 weeks",
+        "18 to 19 weeks",
+        "0 to 1 week",
+        "104+ weeks"
+       ],
+       "answer": "17 to 18 weeks",
+       "explain": "Guidance section 10.1.7."
+      },
+      {
+       "question": "How many reporting days are in the 0 to 1 week band?",
+       "kind": "choice",
+       "options": [
+        "Eight",
+        "Seven",
+        "Six",
+        "Fourteen"
+       ],
+       "answer": "Eight",
+       "explain": "Guidance: it includes waits of 0 to 7 days."
+      },
+      {
+       "question": "What is the provider deadline for the monthly return?",
+       "kind": "choice",
+       "options": [
+        "13 working days after the end of the month",
+        "1 day",
+        "6 months",
+        "18 months"
+       ],
+       "answer": "13 working days after the end of the month",
+       "explain": "Guidance section 10.1.3."
+      },
+      {
+       "question": "A clock starts and stops on the same day. How is it reported?",
+       "kind": "choice",
+       "options": [
+        "As a completed pathway in the 0 to 1 week band",
+        "It is not reported",
+        "As an incomplete pathway",
+        "In the unknown column"
+       ],
+       "answer": "As a completed pathway in the 0 to 1 week band",
+       "explain": "Guidance section 10.1.7."
+      },
+      {
+       "question": "Why are some completed pathways never reported as completed?",
+       "kind": "choice",
+       "options": [
+        "They were closed after the monthly submission deadline",
+        "They were too short",
+        "Patients asked",
+        "They were cancer pathways"
+       ],
+       "answer": "They were closed after the monthly submission deadline",
+       "explain": "Technical note, section 2."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Explain what an incomplete pathway is and why it is a snapshot.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l4",
+     "title": "National standards and targets",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can state the RTT and diagnostic standards in the national policy.",
+      "By the end you can explain why the standard is below 100%.",
+      "By the end you can state the current national targets and their dates.",
+      "By the end you can work out a simple 18-week performance figure."
+     ],
+     "details": "## The standard\n\nThe [National elective access policy](https://www.england.nhs.uk/long-read/national-elective-access-policy/) (section 3) sets out the elective care standards:\n\n- **Referral to treatment:** \"92% of patients on an incomplete pathway (that is, still waiting for treatment) to be waiting no more than 18 weeks (or 126 days)\".\n- **Diagnostics:** 99% of patients to have their test within 5 weeks and 6 days (41 days) of the decision to refer.\n\nSeparate cancer standards also apply.\n\n## Why the standard is under 100%\n\nThe policy explains that the aim is to treat all elective patients within 18 weeks. The standard is set below 100% to allow for:\n\n- **clinical exceptions,** where waiting longer is in the patient's best clinical interest;\n- **choice,** where patients choose to wait longer, for example by declining reasonable offers;\n- **co-operation,** where patients miss agreed appointments and this prevents treatment within 18 weeks.\n\n## Patients' rights\n\nThe policy says that under the NHS Choice Framework, patients can ask to be referred to a different hospital if they have to wait, or have already waited, more than 18 weeks before starting treatment or assessment after a non-urgent referral to a consultant-led service. It says ICBs must take all reasonable steps to offer a suitable alternative provider in this case.\n\n## The national targets (as of 2026-12-16)\n\n**Reforming elective care for patients** ([published January 2025](https://www.england.nhs.uk/long-read/reforming-elective-care-for-patients/)) says:\n\n- \"We will meet the 18-week standard by March 2029.\"\n- Performance was 58% in December 2024. It expected 65% nationally by March 2026, with every trust delivering at least a 5 percentage point improvement by then.\n\nThe NHS admin course covered these. The newer **[Medium Term Planning Framework – delivering change together 2026/27 to 2028/29](https://www.england.nhs.uk/long-read/medium-term-planning-framework-delivering-change-together-2026-27-to-2028-29/)** (published October 2025) sets the next steps:\n\n| Success measure | 2026/27 target | 2028/29 target |\n|---|---|---|\n| Patients waiting no longer than 18 weeks | Every trust delivering a minimum 7% improvement in 18-week performance or a minimum of 65%, whichever is greater, to deliver national performance of 70% | At least 92% of patients waiting 18 weeks or less |\n| Diagnostics (DM01) | No more than 14% of patients waiting over 6 weeks nationally | No more than 1% waiting over 6 weeks |\n\nThe framework also says: \"Nationally, we expect to see the waiting list reduce during 2026/27 and while the local requirement will vary by provider, reductions in waiting list sizes will be expected at all trusts.\"\n\nTargets change with each planning round. Check NHS England's latest planning guidance for your year.\n\n## How performance is worked out\n\n18-week performance is the share of incomplete pathways waiting 18 weeks or less at the month-end snapshot. For example, if a made-up trust has 20,000 incomplete pathways and 14,000 have waited 126 days or less, its performance is 14,000 ÷ 20,000 = **70%**.\n\nBecause the measure uses incomplete pathways, treating long waiters and keeping new patients moving both matter. Good data matters too. Duplicates and pathways that should be closed distort the figure.\n\n## Where to find the latest figures\n\nNHS England publishes monthly figures on its [Referral to Treatment (RTT) Waiting Times](https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/) page. Look for the latest year's data and the dashboard.\n\n## Why patients leave the list\n\nNHS England's [Waiting List Statistics: technical note on the reasons patients leave the elective waiting list](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/261208-Waiting-List-Statistics-Technical-Note.pdf) gives context for the whole list. It says that:\n\n- over 91% of patients leave the list because they start treatment, or were assessed and treatment was not needed at that time;\n- under 5% leave because they declined treatment;\n- 3.4% leave for administrative or technical reasons;\n- sadly, 0.5% leave because they have died. The note says this does not mean the cause of death was related to the condition.\n\n## Worked scenarios (all made up)\n\n1. **Fernhill Trust, March:** 18,000 incomplete pathways, 11,700 within 126 days. **Performance: 65%.**\n2. **Fernhill Trust, next March:** the list falls to 17,000 and 12,580 are within 126 days. **Performance: 74%.** The list is smaller and more patients are within 18 weeks.\n3. **Hillside Trust** clears 500 duplicate pathways found in technical validation. Its figures change, but no patient was treated. **Lesson:** good validation makes figures true. It does not replace treatment.\n4. **Mr Gale** has waited 22 weeks and asks about going elsewhere. Under the Choice Framework he can ask to be referred to a different hospital. **The booking team explains how to raise this** with the ICB or GP, in line with local process.",
+     "keyTerms": [
+      {
+       "term": "18-week standard",
+       "meaning": "92% of patients on an incomplete pathway waiting no more than 18 weeks (126 days)."
+      },
+      {
+       "term": "18-week performance",
+       "meaning": "The share of incomplete pathways within 18 weeks at the month-end snapshot."
+      },
+      {
+       "term": "DM01",
+       "meaning": "The diagnostic waiting times measure, based on waits over 6 weeks."
+      },
+      {
+       "term": "Clinical exception",
+       "meaning": "Where waiting longer is in the patient's best clinical interest."
+      },
+      {
+       "term": "NHS Choice Framework",
+       "meaning": "Sets out patients' choices, including asking for a different hospital after long waits."
+      },
+      {
+       "term": "Planning framework",
+       "meaning": "NHS England's document that sets yearly targets for trusts and ICBs."
+      }
+     ],
+     "example": "**Situation (made up):** Lin presents RTT performance at the fictional Fernhill Trust's monthly access meeting.\n\n**What Lin does, step by step:**\n\n1. **States the standard:** 92% of incomplete pathways within 18 weeks.\n2. **States this year's target** from the planning framework, as set for the trust in its plan.\n3. **Shows this month's figure:** 13,300 of 19,000 incomplete pathways within 126 days, which is 70%.\n4. **Shows the trend** over 12 months, and the list size.\n5. **Splits by specialty** to show where the long waits are.\n6. **Notes data quality:** 120 duplicates were closed this month after review, so the list fell partly because of validation, not treatment.\n\n**Why this is right:** the figure is worked out the national way, compared with the right target, and honest about what changed it.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Medium Term Planning Framework – delivering change together 2026/27 to 2028/29",
+       "url": "https://www.england.nhs.uk/long-read/medium-term-planning-framework-delivering-change-together-2026-27-to-2028-29/",
+       "source": "NHS England",
+       "section": "3.1 Elective, cancer and diagnostics",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "National elective access policy",
+       "url": "https://www.england.nhs.uk/long-read/national-elective-access-policy/",
+       "source": "NHS England",
+       "section": "3. National referral to treatment and diagnostic standards and rules application",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Waiting List Statistics: technical note on the reasons patients leave the elective waiting list",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/261208-Waiting-List-Statistics-Technical-Note.pdf",
+       "source": "NHS England",
+       "section": "Total waiting list removals",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Find your trust's position",
+       "instructions": "1. Open NHS England's RTT statistics page and find the latest month's data.\n2. Find the national 18-week performance and total waiting list.\n3. If you can, find your trust's figure.\n4. Compare both with the 2026/27 target in the planning framework, and write two sentences on the gap.",
+       "doneWhen": "The latest national figure, list size and (if possible) trust figure are written down with the month, and compared with the 2026/27 target.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the RTT standard in the national policy?",
+       "kind": "choice",
+       "options": [
+        "92% of patients on an incomplete pathway waiting no more than 18 weeks",
+        "100% treated in 6 weeks",
+        "50% within 52 weeks",
+        "75% within 12 weeks"
+       ],
+       "answer": "92% of patients on an incomplete pathway waiting no more than 18 weeks",
+       "explain": "National elective access policy, section 3."
+      },
+      {
+       "question": "Which is NOT one of the reasons the policy gives for the standard being under 100%?",
+       "kind": "choice",
+       "options": [
+        "Staff preference",
+        "Clinical exceptions",
+        "Patient choice",
+        "Patient co-operation"
+       ],
+       "answer": "Staff preference",
+       "explain": "National elective access policy, section 3."
+      },
+      {
+       "question": "By when does Reforming elective care for patients say the 18-week standard will be met?",
+       "kind": "choice",
+       "options": [
+        "March 2029",
+        "March 2026",
+        "December 2024",
+        "2035"
+       ],
+       "answer": "March 2029",
+       "explain": "Reforming elective care for patients."
+      },
+      {
+       "question": "What national 18-week performance is the 2026/27 trust target meant to deliver?",
+       "kind": "choice",
+       "options": [
+        "70%",
+        "92%",
+        "58%",
+        "100%"
+       ],
+       "answer": "70%",
+       "explain": "Medium Term Planning Framework, section 3.1."
+      },
+      {
+       "question": "What is the minimum performance in the 2026/27 trust target, if greater than the improvement?",
+       "kind": "choice",
+       "options": [
+        "65%",
+        "50%",
+        "80%",
+        "92%"
+       ],
+       "answer": "65%",
+       "explain": "Medium Term Planning Framework, section 3.1."
+      },
+      {
+       "question": "A made-up trust has 20,000 incomplete pathways, 15,000 within 126 days. What is its 18-week performance?",
+       "kind": "choice",
+       "options": [
+        "75%",
+        "15%",
+        "133%",
+        "50%"
+       ],
+       "answer": "75%",
+       "explain": "15,000 divided by 20,000."
+      },
+      {
+       "question": "What does the planning framework expect of waiting list size in 2026/27?",
+       "kind": "choice",
+       "options": [
+        "It should reduce nationally, with reductions expected at all trusts",
+        "It should double",
+        "No change",
+        "It is not mentioned"
+       ],
+       "answer": "It should reduce nationally, with reductions expected at all trusts",
+       "explain": "Medium Term Planning Framework, section 3.1."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d4",
+       "question": "State the RTT standard and the 2026/27 and 2028/29 national targets, with their dates.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers patient tracking lists and access meetings, clinical prioritisation and booking in order, the monthly RTT return, and national standards and targets. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: run a made-up PTL week",
+       "instructions": "Use made-up patients and numbers.\n\n1. Build a PTL of 15 patients with clock starts, P codes, last review dates and booking status.\n2. Put them in booking order and flag anyone overdue for booking or review.\n3. Write the agenda and action log for that week's specialty access meeting.\n4. Work out the month-end time band for each waiting patient and the 18-week performance.\n5. Compare the performance with the 2026/27 national target and write two actions to improve it.",
+       "doneWhen": "The PTL is correctly ordered with overdue patients flagged, the meeting has a clear agenda and actions, bands and performance are correct, and two sensible actions are given.",
+       "minutes": 120,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which national document is written as a model elective access policy that trusts can adopt?",
+       "kind": "choice",
+       "options": [
+        "The National elective access policy",
+        "The NHS Constitution",
+        "The cancer plan",
+        "The NHS Standard Contract"
+       ],
+       "answer": "The National elective access policy",
+       "explain": "Guidance section 12.1.",
+       "topic": "Patient tracking lists and access meetings"
+      },
+      {
+       "question": "Who is responsible for day-to-day management of waiting lists in the national policy?",
+       "kind": "choice",
+       "options": [
+        "Waiting list administrators",
+        "Patients",
+        "GPs",
+        "NHS England"
+       ],
+       "answer": "Waiting list administrators",
+       "explain": "National elective access policy, section 2.2.",
+       "topic": "Patient tracking lists and access meetings"
+      },
+      {
+       "question": "What is the last level of the policy's example governance structure?",
+       "kind": "choice",
+       "options": [
+        "A monthly system-wide planned care board",
+        "A weekly specialty meeting",
+        "A daily huddle",
+        "An annual audit"
+       ],
+       "answer": "A monthly system-wide planned care board",
+       "explain": "National elective access policy, section 2.4.",
+       "topic": "Patient tracking lists and access meetings"
+      },
+      {
+       "question": "Why does the policy suggest clinical leads attend access meetings?",
+       "kind": "choice",
+       "options": [
+        "To ensure risks of clinical harm to patients are mitigated effectively",
+        "To book appointments",
+        "To check rotas",
+        "To approve budgets"
+       ],
+       "answer": "To ensure risks of clinical harm to patients are mitigated effectively",
+       "explain": "National elective access policy, section 2.4.",
+       "topic": "Patient tracking lists and access meetings"
+      },
+      {
+       "question": "Which patients are the only exception to the active waiting list for elective admission?",
+       "kind": "choice",
+       "options": [
+        "Planned patients awaiting admission at a specific clinically defined time",
+        "Patients over 65",
+        "Children",
+        "Patients from other trusts"
+       ],
+       "answer": "Planned patients awaiting admission at a specific clinically defined time",
+       "explain": "National elective access policy, section 4.14.",
+       "topic": "Patient tracking lists and access meetings"
+      },
+      {
+       "question": "Should patients on active monitoring disappear from all reports?",
+       "kind": "choice",
+       "options": [
+        "No, they should stay visible on a relevant PTL or waiting list report",
+        "Yes",
+        "Only after 1 week",
+        "Only if they ask"
+       ],
+       "answer": "No, they should stay visible on a relevant PTL or waiting list report",
+       "explain": "National elective access policy, section 3.6.",
+       "topic": "Patient tracking lists and access meetings"
+      },
+      {
+       "question": "What is the booking timescale for P3?",
+       "kind": "choice",
+       "options": [
+        "Within 3 months",
+        "Within 1 month",
+        "Within 72 hours",
+        "More than 3 months"
+       ],
+       "answer": "Within 3 months",
+       "explain": "National elective access policy, section 4.17.",
+       "topic": "Clinical prioritisation and booking in order"
+      },
+      {
+       "question": "Who should agree the clinical prioritisation criteria for each specialty?",
+       "kind": "choice",
+       "options": [
+        "Clinical leads, following Royal College guidance",
+        "Booking clerks",
+        "Patients",
+        "Commissioners alone"
+       ],
+       "answer": "Clinical leads, following Royal College guidance",
+       "explain": "National elective access policy, section 4.17.",
+       "topic": "Clinical prioritisation and booking in order"
+      },
+      {
+       "question": "Patients of the same clinical priority are booked in what order?",
+       "kind": "choice",
+       "options": [
+        "RTT chronological order, longest waiting first",
+        "Alphabetical order",
+        "Youngest first",
+        "Random order"
+       ],
+       "answer": "RTT chronological order, longest waiting first",
+       "explain": "National elective access policy, section 2.12.",
+       "topic": "Clinical prioritisation and booking in order"
+      },
+      {
+       "question": "What does the policy say about veterans' priority access?",
+       "kind": "choice",
+       "options": [
+        "For service-related conditions, subject to the clinical needs of all patients",
+        "For all conditions, always first",
+        "None",
+        "Only for dental care"
+       ],
+       "answer": "For service-related conditions, subject to the clinical needs of all patients",
+       "explain": "National elective access policy, section 2.5.",
+       "topic": "Clinical prioritisation and booking in order"
+      },
+      {
+       "question": "A prisoner's appointment is delayed because an escort is hard to arrange. What happens to their recorded wait?",
+       "kind": "choice",
+       "options": [
+        "It is not affected",
+        "It is paused",
+        "It is nullified",
+        "It restarts"
+       ],
+       "answer": "It is not affected",
+       "explain": "National elective access policy, section 2.5.",
+       "topic": "Clinical prioritisation and booking in order"
+      },
+      {
+       "question": "If a trust cannot rebook an on-the-day cancellation within 28 days, what does the policy say it will offer?",
+       "kind": "choice",
+       "options": [
+        "To fund treatment at the time and hospital the patient chooses, where appropriate",
+        "Nothing",
+        "A refund",
+        "A GP appointment"
+       ],
+       "answer": "To fund treatment at the time and hospital the patient chooses, where appropriate",
+       "explain": "National elective access policy, section 4.18.",
+       "topic": "Clinical prioritisation and booking in order"
+      },
+      {
+       "question": "Which part of the RTT return is completed pathways with an admission?",
+       "kind": "choice",
+       "options": [
+        "Part 1a",
+        "Part 1b",
+        "Part 2",
+        "Part 3"
+       ],
+       "answer": "Part 1a",
+       "explain": "Guidance section 10.1.1.2.",
+       "topic": "Reporting: the monthly RTT return"
+      },
+      {
+       "question": "Through which service is monthly aggregate RTT data submitted?",
+       "kind": "choice",
+       "options": [
+        "The Strategic Data Collection Service (SDCS)",
+        "Social media",
+        "Email to the GP",
+        "The NHS App"
+       ],
+       "answer": "The Strategic Data Collection Service (SDCS)",
+       "explain": "Guidance section 10.1.",
+       "topic": "Reporting: the monthly RTT return"
+      },
+      {
+       "question": "What is the commissioner assurance deadline?",
+       "kind": "choice",
+       "options": [
+        "18 working days after the end of the month",
+        "13 working days",
+        "1 day",
+        "1 year"
+       ],
+       "answer": "18 working days after the end of the month",
+       "explain": "Guidance section 10.1.3.",
+       "topic": "Reporting: the monthly RTT return"
+      },
+      {
+       "question": "Which band includes waits of 729 days and more?",
+       "kind": "choice",
+       "options": [
+        "104+ weeks",
+        "52 to 53 weeks",
+        "17 to 18 weeks",
+        "0 to 1 week"
+       ],
+       "answer": "104+ weeks",
+       "explain": "Guidance section 10.1.7.",
+       "topic": "Reporting: the monthly RTT return"
+      },
+      {
+       "question": "Since when has monthly RTT data been published?",
+       "kind": "choice",
+       "options": [
+        "March 2007",
+        "October 2015",
+        "March 2020",
+        "January 2025"
+       ],
+       "answer": "March 2007",
+       "explain": "NHS England RTT statistics page.",
+       "topic": "Reporting: the monthly RTT return"
+      },
+      {
+       "question": "In 2025, what share of patients leaving the list were unreported completed pathways and other removals?",
+       "kind": "choice",
+       "options": [
+        "14%",
+        "86%",
+        "50%",
+        "1%"
+       ],
+       "answer": "14%",
+       "explain": "Technical note, section 4.",
+       "topic": "Reporting: the monthly RTT return"
+      },
+      {
+       "question": "Besides the monthly return, which weekly dataset must organisations submit?",
+       "kind": "choice",
+       "options": [
+        "The Waiting List Minimum Dataset (WLMDS)",
+        "The staff rota",
+        "The GP list",
+        "The cancer plan"
+       ],
+       "answer": "The Waiting List Minimum Dataset (WLMDS)",
+       "explain": "Guidance section 10.1.",
+       "topic": "Reporting: the monthly RTT return"
+      },
+      {
+       "question": "What is the diagnostic standard in the national policy?",
+       "kind": "choice",
+       "options": [
+        "99% within 5 weeks and 6 days (41 days)",
+        "92% within 18 weeks",
+        "50% within 1 year",
+        "75% within 2 weeks"
+       ],
+       "answer": "99% within 5 weeks and 6 days (41 days)",
+       "explain": "National elective access policy, section 3.",
+       "topic": "National standards and targets"
+      },
+      {
+       "question": "What was national 18-week performance in December 2024, according to the reform plan?",
+       "kind": "choice",
+       "options": [
+        "58%",
+        "92%",
+        "65%",
+        "70%"
+       ],
+       "answer": "58%",
+       "explain": "Reforming elective care for patients, paragraph 63.",
+       "topic": "National standards and targets"
+      },
+      {
+       "question": "What is the 2028/29 RTT target in the planning framework?",
+       "kind": "choice",
+       "options": [
+        "At least 92% of patients waiting 18 weeks or less",
+        "65%",
+        "70%",
+        "50%"
+       ],
+       "answer": "At least 92% of patients waiting 18 weeks or less",
+       "explain": "Medium Term Planning Framework, section 3.1.",
+       "topic": "National standards and targets"
+      },
+      {
+       "question": "What is the 2028/29 DM01 target in the planning framework?",
+       "kind": "choice",
+       "options": [
+        "No more than 1% waiting over 6 weeks",
+        "No more than 14%",
+        "No more than 50%",
+        "No target"
+       ],
+       "answer": "No more than 1% waiting over 6 weeks",
+       "explain": "Medium Term Planning Framework, section 3.1.",
+       "topic": "National standards and targets"
+      },
+      {
+       "question": "According to the technical note, what share of patients leave the list because they declined treatment?",
+       "kind": "choice",
+       "options": [
+        "Under 5%",
+        "Over 91%",
+        "3.4%",
+        "50%"
+       ],
+       "answer": "Under 5%",
+       "explain": "Technical note.",
+       "topic": "National standards and targets"
+      },
+      {
+       "question": "A patient has waited over 18 weeks. What can they ask for under the NHS Choice Framework?",
+       "kind": "choice",
+       "options": [
+        "To be referred to a different hospital",
+        "Money",
+        "A new GP",
+        "Nothing"
+       ],
+       "answer": "To be referred to a different hospital",
+       "explain": "National elective access policy, section 2.5.",
+       "topic": "National standards and targets"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

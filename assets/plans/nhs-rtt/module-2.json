@@ -1,0 +1,1085 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS referral to treatment (RTT) in depth",
+  "goal": "Apply the national RTT rules to real cases, validate waiting lists, and help manage them against the national targets.",
+  "overview": {
+   "job": "RTT validator, waiting list coordinator, patient pathway coordinator or booking team member",
+   "personSpec": [
+    "Applies the national RTT clock rules correctly, case by case",
+    "Validates pathways and corrects common recording errors",
+    "Understands patient tracking lists, clinical priority codes, reporting and the national targets"
+   ],
+   "entryLevel": "Take the NHS administrator course's RTT module first, or have the basics from work.",
+   "hours": 18,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 6 hours\n- Module 2: about 6 hours\n- Module 3: about 6 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask for your trust's access policy and RTT validation procedure, and compare them with the national rules you learned here.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Validation",
+   "kind": "course",
+   "hours": 6,
+   "summary": "This module explains RTT waiting list validation: checking that every open pathway is real, correct and still needed.\n\nYou will learn:\n\n- **what validation is**, in NHS England's words, and who is responsible for it;\n- **technical validation**, using the national checklist and RTT status codes;\n- **administrative and clinical validation**, including contacting patients and recording outcomes;\n- **common errors** and the checks NHS England runs on monthly data.\n\nSources are NHS England's validation toolkit, its recording and reporting guidance and its technical note on why patients leave the waiting list. All examples are made up. Always follow your trust's validation process.\n\n**Why it matters for the job:** an accurate waiting list keeps patients safe and makes sure the people who need care get it in the right order.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "What RTT validation is and who owns it",
+     "minutes": 35,
+     "outcomes": [
+      "By the end you can define validation using NHS England's wording.",
+      "By the end you can name the three phases of validation.",
+      "By the end you can say who is responsible for RTT data quality in a trust.",
+      "By the end you can describe what current national plans say about validation."
+     ],
+     "details": "## Why validation matters\n\nModule 1 showed how many decisions go into one RTT pathway. Each decision is a chance for a recording error. Validation is how trusts find and fix those errors.\n\nNHS England's recording and reporting guidance explains why accurate data matters: \"Accurate recording and reporting of RTT data is central to meeting the RTT operational waiting times standards, delivering the maximum waiting times right to all eligible patients and informing patients' choices of where they want to be referred.\" ([Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf), section 9).\n\n## What validation is\n\nNHS England's [Waiting List Statistics: technical note on the reasons patients leave the elective waiting list](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/261208-Waiting-List-Statistics-Technical-Note.pdf) describes it like this:\n\n> \"Validation is a process for making sure waiting lists are as accurate as possible and covering activities including identifying patients who are on pathways where they do not need to be, so they can be removed from waiting lists where appropriate. This is a standard practice that hospitals use to ensure that their waiting lists are accurate, and that patients still need the appointments that have been proposed for them.\"\n\nThe same note makes two further points:\n\n- \"Validation is not the same as unreported completed pathways and other removals.\" (Module 3 explains unreported removals.)\n- \"No data is held centrally on the amount of validation that takes place.\"\n\n## The three phases\n\nNHS England's [Validation toolkit and guidance](https://www.england.nhs.uk/wp-content/uploads/2022/12/B2121ii-validation-toolkit-and-guidance-december-2022.pdf) (version 1, 1 December 2022) says: \"There are three phases to validating waiting lists that providers are required to undertake routinely\". The three phases are:\n\n1. **Technical validation:** finding data errors, such as duplicates (lesson 2).\n2. **Administrative validation:** finding patients who may no longer need care, usually by contacting them (lesson 3).\n3. **Clinical validation:** a clinician reviews patients' records (lesson 3).\n\nThe toolkit also says: \"Any change to a pathway will be a clinical decision that is communicated with the patient.\"\n\n## Who owns it?\n\nThe recording and reporting guidance is clear on responsibility:\n\n- **Providers:** \"Providers are responsible for the proper validation of any patient who may have an incomplete RTT pathway.\" (section 10.1.5).\n- **Chief executives:** primary responsibility for accurate waiting time data \"starts with the chief executive of each organisation\" (section 9).\n- **Sign-off:** provider data should be signed off by the provider and reviewed by commissioners before it goes to NHS England.\n- **Commissioners:** they are responsible for making sure the data submitted against them is accurate (section 10.2.1).\n\nThe guidance says provider annual governance statements from April 2015 must include how the provider will assure waiting time data quality.\n\n## National expectations now\n\nAs of 2026-12-16, two NHS England plans mention validation:\n\n- [Reforming elective care for patients](https://www.england.nhs.uk/long-read/reforming-elective-care-for-patients/) lists, under its delivery standards, \"fully understanding and consistently applying the referral to treatment and cancer waiting times rules, with regular and good quality validation of waiting lists\".\n- The [Medium Term Planning Framework – delivering change together 2026/27 to 2028/29](https://www.england.nhs.uk/long-read/medium-term-planning-framework-delivering-change-together-2026-27-to-2028-29/) says providers and ICBs should manage their waiting lists \"including through thorough validation and the application of referral to treatment guidance and local access policies to assure themselves of their data quality\". It adds that all providers will be expected to use the NHS Federated Data Platform or equivalent technology.\n\n## What the 2022 toolkit asked for\n\nThe toolkit set dates in 2023 for validating long waiters first. Those dates have passed, but two parts still show good practice:\n\n- **Re-validation points:** it said patients should be re-validated at 12, 26 and 52 weeks on the RTT pathway.\n- **Contact:** \"Validation must include contact with the patient or carer\". This can be by text, eForm or chatbot, with a letter or phone call where needed.\n- **Recording:** the date of last PAS validation should be completed in the Waiting List Minimum Data Set (WLMDS).\n\nFollow your trust's current validation plan, which may set different points.\n\n## A made-up picture\n\nThe fictional Fernhill Trust has 40,000 open pathways. In one month its team:\n\n1. **Runs technical checks** and finds 600 possible duplicates and 150 pathways with no known clock start.\n2. **Contacts patients** waiting over 12 weeks who have not been validated in the last 12 weeks. Some say they have moved away or no longer need care.\n3. **Passes those replies to clinicians**, who decide each case and write to the patient and GP.\n4. **Records** every outcome and the validation date on the PAS.\n\nThe point is not to make the list smaller. It is to make the list true.",
+     "keyTerms": [
+      {
+       "term": "Validation",
+       "meaning": "A process for making sure waiting lists are as accurate as possible, including finding patients who do not need to be on them."
+      },
+      {
+       "term": "Technical validation",
+       "meaning": "The first phase, focused on finding data errors such as duplicates."
+      },
+      {
+       "term": "Administrative validation",
+       "meaning": "The phase focused on finding patients who may no longer need care."
+      },
+      {
+       "term": "Clinical validation",
+       "meaning": "A clinician reviews patients' records to decide whether they still need treatment, or a different pathway."
+      },
+      {
+       "term": "Incomplete pathway",
+       "meaning": "A patient still waiting for treatment on an open RTT pathway."
+      },
+      {
+       "term": "WLMDS",
+       "meaning": "Waiting List Minimum Data Set, a weekly patient-level waiting list submission to NHS England."
+      },
+      {
+       "term": "Date of last PAS validation",
+       "meaning": "A WLMDS field showing when the patient was last validated through contact."
+      }
+     ],
+     "example": "**Situation (made up):** Aaron has just joined the validation team at the fictional Fernhill Trust. His manager asks him to explain the team's job to a new booking clerk.\n\n**What Aaron says, step by step:**\n\n1. **Why:** our data shows patients and NHS England how long people wait. Wrong data hides long waits.\n2. **What:** validation checks that each open pathway is real, correct and still needed.\n3. **How:** first technical checks, then contacting patients, then clinical review.\n4. **Who decides:** any change to a pathway is a clinical decision, communicated to the patient. We never just delete a pathway.\n5. **Who is responsible:** the trust, led by the chief executive, signs off the data. Everyone who records data plays a part.\n\n**Why this is right:** each point matches the NHS England toolkit or the recording and reporting guidance.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Waiting List Statistics: technical note on the reasons patients leave the elective waiting list",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/261208-Waiting-List-Statistics-Technical-Note.pdf",
+       "source": "NHS England",
+       "section": "Section 3: Validation",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Validation toolkit and guidance",
+       "url": "https://www.england.nhs.uk/wp-content/uploads/2022/12/B2121ii-validation-toolkit-and-guidance-december-2022.pdf",
+       "source": "NHS England",
+       "section": "Validation definitions",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf",
+       "source": "NHS England",
+       "section": "9. Local data assurance and governance",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Map your trust's validation process",
+       "instructions": "1. Find out who in your trust runs RTT validation, and how often.\n2. Write down which of the three phases they cover, and who makes clinical decisions.\n3. Find out where the date of last validation is recorded.\n4. If you cannot find out, write the questions you would ask your manager.",
+       "doneWhen": "A one-page note names the team, the phases covered, who makes clinical decisions and where validation dates are recorded.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to NHS England's technical note, what is validation?",
+       "kind": "choice",
+       "options": [
+        "A process for making sure waiting lists are as accurate as possible",
+        "A way to cut waiting times by removing patients",
+        "A national audit by inspectors",
+        "A type of treatment"
+       ],
+       "answer": "A process for making sure waiting lists are as accurate as possible",
+       "explain": "Technical note, section 3."
+      },
+      {
+       "question": "Is validation the same as unreported completed pathways and other removals?",
+       "kind": "choice",
+       "options": [
+        "No, the technical note says it is not the same",
+        "Yes, exactly the same",
+        "Only in March",
+        "Only for cancer"
+       ],
+       "answer": "No, the technical note says it is not the same",
+       "explain": "Technical note, paragraph 10."
+      },
+      {
+       "question": "What are the three phases of validation in the toolkit?",
+       "kind": "choice",
+       "options": [
+        "Technical, administrative and clinical",
+        "Financial, legal and clinical",
+        "Booking, treating and discharging",
+        "Daily, weekly and monthly"
+       ],
+       "answer": "Technical, administrative and clinical",
+       "explain": "Validation toolkit, Table 1."
+      },
+      {
+       "question": "Who does the guidance say is responsible for the proper validation of patients who may have an incomplete pathway?",
+       "kind": "choice",
+       "options": [
+        "Providers",
+        "Patients",
+        "GPs only",
+        "NHS England only"
+       ],
+       "answer": "Providers",
+       "explain": "Guidance section 10.1.5."
+      },
+      {
+       "question": "Where does primary responsibility for accurate waiting time data start, according to the guidance?",
+       "kind": "choice",
+       "options": [
+        "With the chief executive of each organisation",
+        "With the newest clerk",
+        "With the patient",
+        "With the GP"
+       ],
+       "answer": "With the chief executive of each organisation",
+       "explain": "Guidance section 9."
+      },
+      {
+       "question": "What does the toolkit say about changes to a pathway?",
+       "kind": "choice",
+       "options": [
+        "Any change will be a clinical decision that is communicated with the patient",
+        "Administrators can delete pathways freely",
+        "No one needs to tell the patient",
+        "Changes are made by NHS England"
+       ],
+       "answer": "Any change will be a clinical decision that is communicated with the patient",
+       "explain": "Validation toolkit summary."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Explain in two sentences what RTT validation is and why it is not just about making the list smaller.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Technical validation",
+     "minutes": 40,
+     "outcomes": [
+      "By the end you can describe what technical validation looks for.",
+      "By the end you can use the national RTT data quality checklist questions.",
+      "By the end you can read the main RTT status codes.",
+      "By the end you can spot common technical errors in made-up pathways."
+     ],
+     "details": "## What technical validation looks for\n\nThe [Validation toolkit and guidance](https://www.england.nhs.uk/wp-content/uploads/2022/12/B2121ii-validation-toolkit-and-guidance-december-2022.pdf) says: \"The first phase of any waiting list validation is a technical validation process, focused on identifying data inaccuracies (such as duplicate data entries or records of patients already on an active treatment pathway).\" The administrative team then removes the patient from the pathway, if appropriate, after an administrative validation review.\n\nTechnical validation is mostly about data, not about the patient's health. The toolkit says digital software can be used to find, for example, duplicate entries.\n\n## The national checklist\n\nThe [Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf) (section 9.1) has an RTT data quality assurance checklist. It says: \"Organisations that cannot answer yes to each question will need to address the issues raised.\" The questions include:\n\n- Have referral dates and other RTT clock starts been recorded for all your patients? This includes e-RS and RAS referrals not yet booked that may appear on Appointment Slot Issue worklists.\n- Do you know the original referral dates for all patients transferred to you from other hospitals or interface services?\n- Do your systems capture the end of all RTT pathways?\n- Do you know how many clock starts are due to planned patients not being seen in time?\n- Are any emergency admissions mistakenly being included in the RTT return?\n- Do you review waits over 18 weeks?\n- Is your total list size increasing, or are your clearance times increasing?\n\n## RTT status codes\n\nThe guidance (Annex D) says the RTT status should be recorded at each stage of the patient journey. It lists the national codes. Key codes are:\n\n- **10** first activity; **11** first activity after active monitoring ends; **12** consultant referral for a separate condition.\n- **20** subsequent activity, clock still running; **21** transfer to another provider.\n- **30** first treatment; **31** active monitoring started by the patient; **32** active monitoring started by the care professional; **33** did not attend the first activity after referral; **34** decision not to treat; **35** patient declined treatment; **36** patient died before treatment.\n- **90** to **99** cover activity that is not part of an RTT period, such as **98** not applicable.\n\nStatus codes make technical checks possible. For example, a pathway whose last event is code 30 should not still be open.\n\n## A technical validation checklist\n\n**This is a course suggestion**, based on the rules in module 1. Look for:\n\n1. **Duplicates:** the same patient, condition and specialty with two open pathways.\n2. **Already treated:** an open pathway with a later admission or a status 30 event.\n3. **Missing clock starts:** pathways with no known clock start, or a start date after the first appointment.\n4. **Wrong start after transfer:** a transferred patient whose start is the date the trust received the referral, not the original date.\n5. **Lost ASI referrals:** referrals on the ASI work list but not on the PAS.\n6. **Emergency patients:** patients from A&E counted on RTT before any elective referral.\n7. **Planned patients** on the active list, or **RTT patients** wrongly on a planned list.\n8. **Missing outcomes:** attendances with no outcome recorded.\n9. **First appointment DNAs** not nullified, or later DNAs wrongly nullified.\n\n## Unknown clock starts\n\nThe guidance says patients with no known clock start should still be reported. In the RTT return, they go in the \"unknown clock start\" column. The receiving provider must take action to find the correct start date, \"which may include discussion with the patient\". Receiving providers should make sure referring providers supply enough information, for example through the IPTAMDS.\n\n## Pathways found already closed\n\nSometimes validation finds a pathway that actually ended in an earlier month. The guidance (section 10.1.5) says these \"should not be added to the monthly reporting of completed RTT pathways for the current reporting period\".\n\n## Worked scenarios (all made up)\n\n1. **Two open pathways for Mrs Fowler**, both for her right hip, both from the same GP referral. One was entered by e-RS, one from a paper copy. **Duplicate.** After review, one is closed as a data error, keeping the earlier clock start.\n2. **Mr Ince** had his cataract operation as a day case on 3 March. His pathway is still open. **Already treated.** The team confirms the admission was for treatment and records the clock stop as 3 March.\n3. **Ms Joseph** was transferred from another trust. The PAS shows the date received, 28 April. The transfer data set shows the original referral was received on 5 February. **Wrong start.** The team corrects it to 5 February.\n4. **Mr Kaye** came in through A&E with a broken wrist and was treated as an emergency. He has an RTT pathway open. **Emergency patient.** It should not be in RTT reports unless a decision to refer for elective tests or treatment is made.\n5. **Mrs Lowe** has had a pathway for 70 weeks with no events. **Missing outcome?** The team checks for a clinic letter, then sends her for administrative validation.",
+     "keyTerms": [
+      {
+       "term": "Duplicate pathway",
+       "meaning": "Two open pathways for the same patient and condition, caused by entering one referral twice."
+      },
+      {
+       "term": "RTT status code",
+       "meaning": "A national code recorded for each event, showing whether it starts, continues or stops a clock."
+      },
+      {
+       "term": "Status 30",
+       "meaning": "First treatment: the start of the first treatment intended to manage the condition."
+      },
+      {
+       "term": "Unknown clock start",
+       "meaning": "A pathway whose start date cannot be found. It is still reported, in a separate column."
+      },
+      {
+       "term": "Clinical outcome sheet",
+       "meaning": "A form, often electronic, used to record what happened at an appointment and the next step."
+      },
+      {
+       "term": "Clearance time",
+       "meaning": "The number of weeks it would notionally take to treat everyone waiting, if no new clocks started."
+      },
+      {
+       "term": "Data quality",
+       "meaning": "How accurate and complete the recorded data is."
+      }
+     ],
+     "example": "**Situation (made up):** Zainab runs the weekly technical validation report for general surgery at the fictional Fernhill Trust.\n\n**What Zainab does, step by step:**\n\n1. **Runs the duplicate report.** It flags 14 patients with two open pathways in the same specialty.\n2. **Checks each pair.** Ten are true duplicates of one referral. Four are different conditions, such as a hernia and gallstones, so both stay open.\n3. **Runs the treated-but-open report.** Six pathways have a day case admission after the decision to admit. She checks the theatre record for each. Five had surgery. One was admitted for a test only, so it stays open.\n4. **Sends the true errors** to the administrative team to close in line with the local process.\n5. **Logs the causes.** Most duplicates came from paper copies of e-RS referrals. She reports this so the booking team can fix the cause.\n\n**Why this is right:** technical validation finds data errors, but each closure follows review, and the root cause is fixed too.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf",
+       "source": "NHS England",
+       "section": "9.1 RTT data quality assurance checklist",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf",
+       "source": "NHS England",
+       "section": "Annex D: RTT status codes and use of clinical outcome sheets",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Validation toolkit and guidance",
+       "url": "https://www.england.nhs.uk/wp-content/uploads/2022/12/B2121ii-validation-toolkit-and-guidance-december-2022.pdf",
+       "source": "NHS England",
+       "section": "Validation definitions",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Build a technical check list",
+       "instructions": "1. Using the course checklist, choose five checks your team could run from a PAS report.\n2. For each, write what the report should show and what a true error looks like.\n3. For each, write who should confirm the error before any change.",
+       "doneWhen": "Five checks are written, each with the report, the error pattern and who confirms it.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the toolkit say technical validation focuses on?",
+       "kind": "choice",
+       "options": [
+        "Identifying data inaccuracies, such as duplicate entries",
+        "Deciding treatment",
+        "Phoning every patient",
+        "Setting targets"
+       ],
+       "answer": "Identifying data inaccuracies, such as duplicate entries",
+       "explain": "Validation toolkit, Table 1."
+      },
+      {
+       "question": "What should organisations do if they cannot answer yes to each checklist question?",
+       "kind": "choice",
+       "options": [
+        "Address the issues raised",
+        "Ignore them",
+        "Stop reporting",
+        "Delete the pathways"
+       ],
+       "answer": "Address the issues raised",
+       "explain": "Guidance section 9.1."
+      },
+      {
+       "question": "What does RTT status code 30 mean?",
+       "kind": "choice",
+       "options": [
+        "First treatment",
+        "Patient died",
+        "Transfer to another provider",
+        "Not yet known"
+       ],
+       "answer": "First treatment",
+       "explain": "Guidance Annex D."
+      },
+      {
+       "question": "What does RTT status code 33 mean?",
+       "kind": "choice",
+       "options": [
+        "The patient failed to attend the first care activity after referral",
+        "Patient declined treatment",
+        "Active monitoring by the patient",
+        "First activity"
+       ],
+       "answer": "The patient failed to attend the first care activity after referral",
+       "explain": "Guidance Annex D."
+      },
+      {
+       "question": "A pathway with no known clock start is found. What should happen?",
+       "kind": "choice",
+       "options": [
+        "It is still reported, in the unknown clock start column, and the provider tries to find the correct date",
+        "It is deleted",
+        "It is hidden",
+        "It gets today's date"
+       ],
+       "answer": "It is still reported, in the unknown clock start column, and the provider tries to find the correct date",
+       "explain": "Guidance sections 3.2.1 and 10.1.5."
+      },
+      {
+       "question": "Validation finds a pathway that really ended two months ago. Should it be added to this month's completed pathways?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only if it is long",
+        "Only if the patient asks"
+       ],
+       "answer": "No",
+       "explain": "Guidance section 10.1.5."
+      },
+      {
+       "question": "An A&E patient treated as an emergency has an open RTT pathway, with no elective referral. What is wrong?",
+       "kind": "choice",
+       "options": [
+        "Emergency patients should not be in RTT reports unless a decision to refer for elective tests or treatment is made",
+        "Nothing",
+        "They should be nullified as a DNA",
+        "They should be on a planned list"
+       ],
+       "answer": "Emergency patients should not be in RTT reports unless a decision to refer for elective tests or treatment is made",
+       "explain": "Guidance sections 9.1 and 10.1.7."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Name five technical errors you would look for on an RTT waiting list, and how you would spot each one.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Administrative and clinical validation",
+     "minutes": 40,
+     "outcomes": [
+      "By the end you can explain the aim of administrative validation.",
+      "By the end you can describe acceptable ways to contact patients, and the uncontactable process.",
+      "By the end you can explain why only a clinician can decide to remove a patient for clinical reasons.",
+      "By the end you can record validation outcomes with the right rule and status code."
+     ],
+     "details": "## Administrative validation\n\nThe [Validation toolkit and guidance](https://www.england.nhs.uk/wp-content/uploads/2022/12/B2121ii-validation-toolkit-and-guidance-december-2022.pdf) says of this phase: \"This step in validation is focused on identifying patients who may no longer require care.\" It adds that this is more likely the longer patients have been waiting.\n\nAdministrative validation usually means **contacting the patient** to check:\n\n- they still want and need their appointment or treatment;\n- their contact details are right;\n- whether anything has changed, such as treatment elsewhere or a change in their condition.\n\n**How to contact patients:** the toolkit says validation \"must include contact with the patient or carer but can be via text, eForm, software application used to conduct an online conversation (chatbot)\". Where these are not available or the patient's needs indicate, a letter or phone call can be used.\n\nThe toolkit also says digital validation systems should, as a minimum:\n\n- contact the patient directly to confirm their wishes;\n- be accessible to the patient;\n- offer another way for patients who are not digitally enabled or need more help.\n\n[Reforming elective care for patients](https://www.england.nhs.uk/long-read/reforming-elective-care-for-patients/) says the NHS App can host patient questionnaires to help validate waiting lists.\n\n## When you cannot reach the patient\n\nThe [National elective access policy](https://www.england.nhs.uk/long-read/national-elective-access-policy/) (section 2.9) asks trusts to define \"uncontactable\". It gives a best practice example:\n\n1. If the first call fails, make **3 further attempts** on different days at different times, ideally one out of hours.\n2. Contact the original referrer, such as the GP, to check contact details.\n3. If still no contact, send a **letter** giving the patient **3 weeks** to get in touch.\n4. If there is no contact within those 3 weeks, the patient is returned to the referrer.\n\nFollow your own trust's definition.\n\n## Clinical validation\n\nThe toolkit says: \"Patients' records are reviewed by a clinician to identify those whose symptoms have resolved and who no longer require treatment; those whose symptoms have changed and require a different treatment pathway; and those who may be suitable to be treated at an alternative provider or may be suitable for a virtual appointment.\"\n\nOnly a clinician can make these decisions. An administrator should **never** close a pathway just because a patient said on a text message that they feel better. The answer goes to a clinician, who decides and communicates the decision.\n\n## Recording the outcome\n\nEvery outcome must follow the module 1 rules:\n\n- **Decision not to treat** (rule 5d): status 34. The clock stops when the decision is communicated to the patient, and then to the GP without undue delay.\n- **Patient declines treatment** (rule 5c): status 35. This is only when they decline, not when they want to delay.\n- **Patient died:** status 36.\n- **Patient already treated** here: record the real stop date. If the stop was in an earlier month, do not add it to this month's completed pathways.\n- **Patient wants to wait:** this is a patient-initiated delay, not a removal. Module 1 lesson 3 explains when active monitoring can be considered.\n- **Patient chose private care:** the national access policy says the clock stops on the date the patient tells the trust.\n\nThe toolkit says the **date of last PAS validation** field in the WLMDS should be completed for patients validated through contact.\n\n## Why removals matter\n\nNHS England's [Waiting List Statistics: technical note on the reasons patients leave the elective waiting list](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/261208-Waiting-List-Statistics-Technical-Note.pdf) shows why accurate outcomes matter. It says that \"3.4% of patients leave the waiting list for administrative or technical reasons\". It also says over 91% leave because they start treatment, or were assessed and the agreed outcome was that treatment was not needed at that time.\n\n## Worked scenarios (all made up)\n\n1. **Mr Abbott** replies to a validation text: \"I had it done privately in June.\" The team records the date he told the trust, in line with the local process, and informs his GP.\n2. **Mrs Bishop** replies: \"My pain has gone.\" The administrator does **not** close the pathway. A clinician reviews her notes and phones her. They agree no treatment is needed. **Status 34**, clock stop on the date of that call, and a letter to her GP.\n3. **Ms Carr** replies that she still wants surgery but has moved house. The team updates her address. **Clock keeps ticking.**\n4. **Mr Doherty** does not reply. After 3 further attempts and a check with his GP surgery, a letter gives him 3 weeks. He calls back in week 2 and still wants his appointment. **Clock keeps ticking.**\n5. **Mrs Evans**'s daughter replies that her mother has died. The team records **status 36**, sends condolences in line with trust practice, and makes sure no more letters are sent.",
+     "keyTerms": [
+      {
+       "term": "Administrative validation",
+       "meaning": "Validation focused on finding patients who may no longer need care, usually by contacting them."
+      },
+      {
+       "term": "Clinical validation",
+       "meaning": "A clinician reviews records to identify patients who no longer need treatment, need a different pathway, or could be treated elsewhere."
+      },
+      {
+       "term": "Uncontactable",
+       "meaning": "A patient who cannot be reached after the steps set in the trust's policy."
+      },
+      {
+       "term": "eForm",
+       "meaning": "An online form a patient fills in, often sent by text message."
+      },
+      {
+       "term": "Status 34",
+       "meaning": "Decision not to treat, or no further contact required."
+      },
+      {
+       "term": "Status 35",
+       "meaning": "The patient declined offered treatment."
+      },
+      {
+       "term": "Status 36",
+       "meaning": "The patient died before treatment."
+      }
+     ],
+     "example": "**Situation (made up):** Bola leads a validation calling project for ENT at the fictional Fernhill Trust. 500 patients have waited over 26 weeks.\n\n**What Bola does, step by step:**\n\n1. **Sends a text with an eForm link** asking three questions: do you still need to be seen, have you been treated elsewhere, and are your details right.\n2. **Sends letters** to patients without a mobile number, and offers a phone line.\n3. **Sorts the replies.** Patients who still need care stay on the list, and their validation date is recorded.\n4. **Sends every \"no longer needed\" reply to a clinician.** The clinician decides each case and the outcome is sent to the patient and GP.\n5. **Follows the uncontactable process** for patients who do not reply, including checking with the GP.\n6. **Reports** the number contacted, the outcomes and any themes, such as wrong phone numbers.\n\n**Why this is right:** contact is made in more than one way, clinical decisions stay with clinicians, and every outcome is recorded.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Validation toolkit and guidance",
+       "url": "https://www.england.nhs.uk/wp-content/uploads/2022/12/B2121ii-validation-toolkit-and-guidance-december-2022.pdf",
+       "source": "NHS England",
+       "section": "What is the ask?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "National elective access policy",
+       "url": "https://www.england.nhs.uk/long-read/national-elective-access-policy/",
+       "source": "NHS England",
+       "section": "2.9. Communication",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Waiting List Statistics: technical note on the reasons patients leave the elective waiting list",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/261208-Waiting-List-Statistics-Technical-Note.pdf",
+       "source": "NHS England",
+       "section": "Section 3: Validation",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Write a validation script",
+       "instructions": "1. Write a short, plain-English text or letter asking a made-up patient to confirm they still need care.\n2. Add how they can reply without a smartphone.\n3. Write what happens next for each possible reply, and who decides.\n4. Check the wording contains no clinical advice.",
+       "doneWhen": "The message is plain and polite, offers a non-digital route, and each reply has a next step with the right decision-maker.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the toolkit say administrative validation focuses on?",
+       "kind": "choice",
+       "options": [
+        "Identifying patients who may no longer require care",
+        "Fixing software bugs",
+        "Treating patients",
+        "Setting budgets"
+       ],
+       "answer": "Identifying patients who may no longer require care",
+       "explain": "Validation toolkit, Table 1."
+      },
+      {
+       "question": "Which contact methods does the toolkit allow for validation?",
+       "kind": "choice",
+       "options": [
+        "Text, eForm or chatbot, with a letter or phone call where needed",
+        "Only face to face",
+        "Only email",
+        "No contact is needed"
+       ],
+       "answer": "Text, eForm or chatbot, with a letter or phone call where needed",
+       "explain": "Validation toolkit, 'What is the ask?'."
+      },
+      {
+       "question": "In the access policy's best practice example, how many further attempts are made after the first failed call?",
+       "kind": "choice",
+       "options": [
+        "3, on different days at different times",
+        "None",
+        "1",
+        "10 on the same day"
+       ],
+       "answer": "3, on different days at different times",
+       "explain": "National elective access policy, section 2.9."
+      },
+      {
+       "question": "A patient texts that their symptoms have gone. What should the administrator do?",
+       "kind": "choice",
+       "options": [
+        "Pass it to a clinician to decide and communicate the outcome",
+        "Close the pathway straight away",
+        "Ignore it",
+        "Mark it as a DNA"
+       ],
+       "answer": "Pass it to a clinician to decide and communicate the outcome",
+       "explain": "Clinical validation and the toolkit: changes are clinical decisions."
+      },
+      {
+       "question": "Which status code records that the patient died before treatment?",
+       "kind": "choice",
+       "options": [
+        "36",
+        "30",
+        "21",
+        "10"
+       ],
+       "answer": "36",
+       "explain": "Guidance Annex D."
+      },
+      {
+       "question": "According to the technical note, what share of patients leave the list for administrative or technical reasons?",
+       "kind": "choice",
+       "options": [
+        "3.4%",
+        "50%",
+        "91%",
+        "0.5%"
+       ],
+       "answer": "3.4%",
+       "explain": "Technical note, section 1."
+      },
+      {
+       "question": "A patient says they want to wait until after their wedding. Is this a removal?",
+       "kind": "choice",
+       "options": [
+        "No, it is a patient-initiated delay; active monitoring may be considered after a clinical conversation",
+        "Yes, remove them",
+        "Yes, mark as declined",
+        "Yes, mark as DNA"
+       ],
+       "answer": "No, it is a patient-initiated delay; active monitoring may be considered after a clinical conversation",
+       "explain": "Module 1 rules on delays and active monitoring."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Explain the uncontactable process in the national access policy's best practice example.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l4",
+     "title": "Common errors and national data checks",
+     "minutes": 40,
+     "outcomes": [
+      "By the end you can name common RTT recording errors and the rule each one breaks.",
+      "By the end you can explain why clinic outcomes prevent errors.",
+      "By the end you can describe NHS England's monthly data checks.",
+      "By the end you can describe how errors in a submitted return are corrected."
+     ],
+     "details": "## Common errors\n\nThese errors often show up in validation. Each one breaks a rule from module 1. The list is **a course summary**, with the source for each rule.\n\n1. **Recording a cancellation as a DNA.** The [Referral to treatment consultant-led waiting times: rules suite (October 2022)](https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022) says patients who give any prior notice are not DNAs.\n2. **Stopping a clock because a patient cancelled.** The [Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf) (section 4.4.2) says a cancelled or rearranged appointment does not by itself stop a clock.\n3. **Nullifying a later DNA.** Only a first appointment DNA nullifies. A later DNA stops the clock only on discharge under rule 5f.\n4. **Using blanket rules,** such as \"two strikes and out\". The guidance says this would not be acceptable without meeting the rule 5f criteria.\n5. **Pausing a clock.** The rules suite says: \"From 1 October 2015, there is no provision to pause or suspend an RTT waiting time clock under any circumstances.\"\n6. **Putting unfit RTT patients on a planned list.** The guidance says their clock should keep running unless a clinical decision is made to discharge or start active monitoring.\n7. **Stopping a clock for a diagnostic admission.** Only admission for first definitive treatment stops the clock.\n8. **Restarting the clock on transfer.** The receiving provider keeps the original clock start.\n9. **Leaving referrals on the ASI work list** without adding them to the PAS.\n10. **Starting active monitoring for a few days** before a planned test. This does not match how the patient sees their wait.\n11. **Stopping a clock for short thinking time.** The clock should keep ticking.\n12. **Including emergency patients** in RTT before any elective referral.\n13. **Removing patients without a clinical decision** or without telling them.\n\n## Clinic outcomes prevent errors\n\nMany errors start when an outcome is not recorded. The guidance (Annex D) says it is \"essential that providers record the RTT status of each patient as they leave their outpatient attendance\". It also warns that decisions made without the patient present, such as after test results, are \"often missed\". The [National elective access policy](https://www.england.nhs.uk/long-read/national-elective-access-policy/) says every patient, whether they attend or not, will have an attendance status and outcome recorded at the end of the appointment.\n\n## National data checks\n\nAfter providers submit, NHS England checks the data too. The guidance (Annex B) says its Operational Insights team runs monthly checks between the provider deadline and the close of the collection. They include:\n\n- no negative or decimal numbers;\n- valid commissioner codes;\n- missing data, or totals that do not add up;\n- a provider reporting completed pathways should also have incomplete pathways;\n- large changes from last month, or a return identical to last month's;\n- incomplete pathways with a decision to admit should be a subset of all incomplete pathways;\n- the first four weekly bands of incomplete pathways should not exceed the number of new RTT periods;\n- a large share of very short (0 to 1 week) pathways, or of unknown clock starts.\n\n## Commissioner review and corrections\n\nThe guidance (section 10.1.2) says commissioners have **five days** after the provider deadline to download and review their data. If a provider finds an error before the deadline, it can upload an amended return. After the deadline, it should contact NHS England. Revisions to published data are normally published every six months.\n\n## When data cannot be trusted\n\nIn exceptional cases, a provider with no confidence in its RTT data may suspend reporting. The guidance says this must be a decision \"taken and owned by the board of a provider\". The trust is then named in national publications as unable to submit data.\n\n## Worked scenarios (all made up)\n\n1. **Ward clerk error:** Mr Fisher was admitted, but his operation was cancelled for lack of theatre time. The PAS shows a clock stop. **Error:** the intended procedure was not carried out, so the clock should not have stopped. Reopen it.\n2. **Clinic error:** Ms Gill phoned 10 minutes before clinic, but was marked DNA on her first appointment and nullified. **Error 1:** she gave notice. Reinstate her original clock.\n3. **Transfer error:** Mr Hart's pathway from another trust started on the day it arrived. **Error 8:** use the original start from the transfer data set.\n4. **Policy error:** a specialty discharges anyone who cancels twice. **Error 4:** raise it with the access policy lead. Cancellations need clinical review, not automatic discharge.\n5. **Return error:** this month's file is identical to last month's. NHS England's checks would flag it. Resubmit the right file before the deadline.",
+     "keyTerms": [
+      {
+       "term": "Blanket rule",
+       "meaning": "A rule applied to all patients without considering their circumstances, such as automatic discharge after two cancellations."
+      },
+      {
+       "term": "Clock pause",
+       "meaning": "Stopping time temporarily. Not allowed for RTT since 1 October 2015."
+      },
+      {
+       "term": "Operational Insights team",
+       "meaning": "The NHS England team that runs checks on submitted RTT data."
+      },
+      {
+       "term": "Collection",
+       "meaning": "The monthly submission of RTT data to NHS England through the Strategic Data Collection Service."
+      },
+      {
+       "term": "Revision",
+       "meaning": "A correction to data already published, normally released every six months."
+      },
+      {
+       "term": "Commissioner review",
+       "meaning": "The five days after the provider deadline when commissioners check their data."
+      }
+     ],
+     "example": "**Situation (made up):** Kemi checks the monthly RTT return at the fictional Fernhill Trust before it goes to NHS England.\n\n**What Kemi does, step by step:**\n\n1. **Compares totals with last month.** Incomplete pathways rose by 2%. She finds a reason: a new clinic opened.\n2. **Checks the subset rule.** Incomplete pathways with a decision to admit are fewer than all incomplete pathways. Good.\n3. **Checks new periods.** The 0 to 4 week incomplete bands are lower than the new RTT periods. Good.\n4. **Checks unknown clock starts.** There are 40, up from 12. She sends the list to the validation team.\n5. **Confirms the file is new.** She checks it is not last month's file by mistake.\n6. **Gets sign-off** in line with the trust's process before the deadline.\n\n**Why this is right:** Kemi runs the same checks NHS England will run, so problems are fixed before submission.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf",
+       "source": "NHS England",
+       "section": "Annex B: NHS England data validation checks",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Recording and reporting referral to treatment (RTT) waiting times for consultant-led elective care",
+       "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf",
+       "source": "NHS England",
+       "section": "4.4 RTT clock stops for ‘non-treatment’ (rule 5)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Referral to treatment consultant-led waiting times: rules suite (October 2022)",
+       "url": "https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022",
+       "source": "GOV.UK",
+       "section": "Clock stops for ‘non-treatment’",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Error hunt",
+       "instructions": "1. Write eight made-up pathway records, four with one error each and four correct.\n2. Swap with a colleague, or wait a day, and find the errors.\n3. For each error, name the rule it breaks and the fix.",
+       "doneWhen": "All four errors are found, each with the rule broken and a correct fix, and no correct record is flagged.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Since when has there been no provision to pause an RTT clock?",
+       "kind": "choice",
+       "options": [
+        "1 October 2015",
+        "1 April 2020",
+        "1 January 2010",
+        "There is still a pause"
+       ],
+       "answer": "1 October 2015",
+       "explain": "Rules suite."
+      },
+      {
+       "question": "Which error is it to nullify a clock after a patient's third missed appointment?",
+       "kind": "choice",
+       "options": [
+        "Only a first appointment DNA nullifies the clock",
+        "It is correct",
+        "It should be paused",
+        "It should be a cancellation"
+       ],
+       "answer": "Only a first appointment DNA nullifies the clock",
+       "explain": "Rules 5e and 5f."
+      },
+      {
+       "question": "What does the guidance say is essential as patients leave their outpatient attendance?",
+       "kind": "choice",
+       "options": [
+        "Recording their RTT status",
+        "Giving them a leaflet",
+        "Booking a GP visit",
+        "Closing the pathway"
+       ],
+       "answer": "Recording their RTT status",
+       "explain": "Guidance Annex D."
+      },
+      {
+       "question": "Which is one of NHS England's monthly checks?",
+       "kind": "choice",
+       "options": [
+        "Incomplete pathways with a decision to admit are a subset of all incomplete pathways",
+        "Patient names are spelled correctly",
+        "Every patient was treated",
+        "Staff rotas are full"
+       ],
+       "answer": "Incomplete pathways with a decision to admit are a subset of all incomplete pathways",
+       "explain": "Guidance Annex B."
+      },
+      {
+       "question": "How long do commissioners have after the provider deadline to review their data?",
+       "kind": "choice",
+       "options": [
+        "Five days",
+        "One hour",
+        "Six months",
+        "One year"
+       ],
+       "answer": "Five days",
+       "explain": "Guidance section 10.1.2."
+      },
+      {
+       "question": "Who must take and own a decision to suspend RTT reporting?",
+       "kind": "choice",
+       "options": [
+        "The provider's board",
+        "A booking clerk",
+        "The patient",
+        "The GP"
+       ],
+       "answer": "The provider's board",
+       "explain": "Guidance section 10.3."
+      },
+      {
+       "question": "A specialty discharges every patient who cancels twice. What is wrong?",
+       "kind": "choice",
+       "options": [
+        "It is a blanket rule; decisions must be clinical and individual",
+        "Nothing",
+        "It should be three times",
+        "It should nullify the clock"
+       ],
+       "answer": "It is a blanket rule; decisions must be clinical and individual",
+       "explain": "Guidance and access policy on cancellations."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d4",
+       "question": "Pick three common RTT errors and explain the rule each one breaks.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers what RTT validation is and who owns it, technical validation, administrative and clinical validation, and common errors and national data checks. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a validation plan for one specialty",
+       "instructions": "Use a made-up specialty and made-up numbers.\n\n1. Describe the three phases you would run and in what order.\n2. List five technical checks and what each finds.\n3. Write the patient contact plan, including a non-digital route and the uncontactable process.\n4. Say who makes clinical decisions and how outcomes are recorded and communicated.\n5. List three checks you would run on the monthly return before submission.",
+       "doneWhen": "The plan covers all three phases, five technical checks, an accessible contact plan, clear clinical decision-making and pre-submission checks.",
+       "minutes": 90,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which NHS England document says validation is a standard practice that hospitals use to ensure their waiting lists are accurate?",
+       "kind": "choice",
+       "options": [
+        "The technical note on the reasons patients leave the elective waiting list",
+        "The NHS Constitution",
+        "The cancer plan",
+        "A GP contract"
+       ],
+       "answer": "The technical note on the reasons patients leave the elective waiting list",
+       "explain": "Technical note, section 3.",
+       "topic": "What RTT validation is and who owns it"
+      },
+      {
+       "question": "Is any data held centrally on the amount of validation that takes place?",
+       "kind": "choice",
+       "options": [
+        "No, the technical note says no data is held centrally",
+        "Yes, daily",
+        "Yes, per patient",
+        "Only for cancer"
+       ],
+       "answer": "No, the technical note says no data is held centrally",
+       "explain": "Technical note, paragraph 12.",
+       "topic": "What RTT validation is and who owns it"
+      },
+      {
+       "question": "Before submission to NHS England, provider data should be what?",
+       "kind": "choice",
+       "options": [
+        "Signed off by the provider and reviewed by commissioners",
+        "Sent without checks",
+        "Checked by patients",
+        "Printed"
+       ],
+       "answer": "Signed off by the provider and reviewed by commissioners",
+       "explain": "Guidance section 9.",
+       "topic": "What RTT validation is and who owns it"
+      },
+      {
+       "question": "Which plan lists 'regular and good quality validation of waiting lists' among its delivery standards?",
+       "kind": "choice",
+       "options": [
+        "Reforming elective care for patients",
+        "The NHS Constitution",
+        "The GP contract",
+        "The cancer plan"
+       ],
+       "answer": "Reforming elective care for patients",
+       "explain": "Reforming elective care for patients, delivery standards.",
+       "topic": "What RTT validation is and who owns it"
+      },
+      {
+       "question": "At which points did the 2022 toolkit say patients should be re-validated?",
+       "kind": "choice",
+       "options": [
+        "12, 26 and 52 weeks",
+        "1, 2 and 3 weeks",
+        "Only at 104 weeks",
+        "Never"
+       ],
+       "answer": "12, 26 and 52 weeks",
+       "explain": "Validation toolkit, 'What is the ask?'.",
+       "topic": "What RTT validation is and who owns it"
+      },
+      {
+       "question": "Which national plan says providers should manage their waiting lists through thorough validation, for 2026/27 onwards?",
+       "kind": "choice",
+       "options": [
+        "The Medium Term Planning Framework",
+        "The NHS Choice Framework",
+        "The Equality Act",
+        "The rules suite"
+       ],
+       "answer": "The Medium Term Planning Framework",
+       "explain": "Medium Term Planning Framework, section 3.1.",
+       "topic": "What RTT validation is and who owns it"
+      },
+      {
+       "question": "Which checklist question checks clock starts for transferred patients?",
+       "kind": "choice",
+       "options": [
+        "Do you know the original referral dates/clock starts for all patients transferred to you?",
+        "Is your list getting longer?",
+        "Do you review waits over 18 weeks?",
+        "Are emergency admissions included?"
+       ],
+       "answer": "Do you know the original referral dates/clock starts for all patients transferred to you?",
+       "explain": "Guidance section 9.1.",
+       "topic": "Technical validation"
+      },
+      {
+       "question": "What does RTT status code 21 mean?",
+       "kind": "choice",
+       "options": [
+        "Transfer to another health care provider",
+        "First treatment",
+        "Patient died",
+        "Not yet known"
+       ],
+       "answer": "Transfer to another health care provider",
+       "explain": "Guidance Annex D.",
+       "topic": "Technical validation"
+      },
+      {
+       "question": "What does RTT status code 32 mean?",
+       "kind": "choice",
+       "options": [
+        "Start of active monitoring initiated by the care professional",
+        "Patient declined treatment",
+        "First activity",
+        "Decision not to treat"
+       ],
+       "answer": "Start of active monitoring initiated by the care professional",
+       "explain": "Guidance Annex D.",
+       "topic": "Technical validation"
+      },
+      {
+       "question": "Two open pathways exist for the same knee, from one referral. What is it?",
+       "kind": "choice",
+       "options": [
+        "A duplicate, a technical validation error",
+        "Two separate conditions",
+        "A planned pathway",
+        "A DNA"
+       ],
+       "answer": "A duplicate, a technical validation error",
+       "explain": "Lesson: technical checklist.",
+       "topic": "Technical validation"
+      },
+      {
+       "question": "What are clearance times?",
+       "kind": "choice",
+       "options": [
+        "The weeks it would notionally take to treat everyone waiting if no new clocks started",
+        "The time to clean a theatre",
+        "The length of a clinic",
+        "The time to discharge a patient"
+       ],
+       "answer": "The weeks it would notionally take to treat everyone waiting if no new clocks started",
+       "explain": "Guidance section 9.1.",
+       "topic": "Technical validation"
+      },
+      {
+       "question": "Whose job is it to find the correct clock start for a patient with none recorded?",
+       "kind": "choice",
+       "options": [
+        "The receiving provider",
+        "The patient",
+        "NHS England",
+        "Nobody"
+       ],
+       "answer": "The receiving provider",
+       "explain": "Guidance section 3.2.1.",
+       "topic": "Technical validation"
+      },
+      {
+       "question": "When can a letter or phone call be used for validation contact, according to the toolkit?",
+       "kind": "choice",
+       "options": [
+        "Where digital methods are not available or the patient's needs indicate",
+        "Never",
+        "Only for children",
+        "Only on weekends"
+       ],
+       "answer": "Where digital methods are not available or the patient's needs indicate",
+       "explain": "Validation toolkit.",
+       "topic": "Administrative and clinical validation"
+      },
+      {
+       "question": "In the best practice uncontactable process, how long does the letter give the patient to make contact?",
+       "kind": "choice",
+       "options": [
+        "3 weeks",
+        "3 days",
+        "3 months",
+        "1 year"
+       ],
+       "answer": "3 weeks",
+       "explain": "National elective access policy, section 2.9.",
+       "topic": "Administrative and clinical validation"
+      },
+      {
+       "question": "Who reviews records in clinical validation?",
+       "kind": "choice",
+       "options": [
+        "A clinician",
+        "A booking clerk",
+        "The patient",
+        "A software tool alone"
+       ],
+       "answer": "A clinician",
+       "explain": "Validation toolkit, Table 1.",
+       "topic": "Administrative and clinical validation"
+      },
+      {
+       "question": "Which status code records that a patient declined offered treatment?",
+       "kind": "choice",
+       "options": [
+        "35",
+        "34",
+        "20",
+        "12"
+       ],
+       "answer": "35",
+       "explain": "Guidance Annex D.",
+       "topic": "Administrative and clinical validation"
+      },
+      {
+       "question": "According to the technical note, why do over 91% of patients leave the waiting list?",
+       "kind": "choice",
+       "options": [
+        "They start treatment, or were assessed and treatment was not needed at that time",
+        "They are removed by validation",
+        "They move away",
+        "They die"
+       ],
+       "answer": "They start treatment, or were assessed and treatment was not needed at that time",
+       "explain": "Technical note.",
+       "topic": "Administrative and clinical validation"
+      },
+      {
+       "question": "Where does the toolkit say the date of last PAS validation should be completed?",
+       "kind": "choice",
+       "options": [
+        "In the Waiting List Minimum Data Set (WLMDS)",
+        "On the GP's calendar",
+        "In the patient's diary",
+        "Nowhere"
+       ],
+       "answer": "In the Waiting List Minimum Data Set (WLMDS)",
+       "explain": "Validation toolkit, Table 2.",
+       "topic": "Administrative and clinical validation"
+      },
+      {
+       "question": "Which national tool does the reform plan say can host questionnaires to help validate waiting lists?",
+       "kind": "choice",
+       "options": [
+        "The NHS App",
+        "A paper diary",
+        "Social media",
+        "A fax"
+       ],
+       "answer": "The NHS App",
+       "explain": "Reforming elective care for patients.",
+       "topic": "Administrative and clinical validation"
+      },
+      {
+       "question": "A patient gave notice on the day but was recorded as a DNA. What is the fix?",
+       "kind": "choice",
+       "options": [
+        "Record a cancellation and reinstate the clock",
+        "Leave it",
+        "Nullify the clock",
+        "Discharge the patient"
+       ],
+       "answer": "Record a cancellation and reinstate the clock",
+       "explain": "Rules suite: any prior notice is not a DNA.",
+       "topic": "Common errors and national data checks"
+      },
+      {
+       "question": "A clock was stopped for an admission where the operation did not happen. What is the fix?",
+       "kind": "choice",
+       "options": [
+        "Reopen the clock until treatment starts",
+        "Leave it stopped",
+        "Nullify it",
+        "Pause it"
+       ],
+       "answer": "Reopen the clock until treatment starts",
+       "explain": "Guidance 4.3.2.3.",
+       "topic": "Common errors and national data checks"
+      },
+      {
+       "question": "When does NHS England run its monthly RTT checks?",
+       "kind": "choice",
+       "options": [
+        "Between the provider submission deadline and the close of the collection",
+        "Only once a year",
+        "Before referrals arrive",
+        "Never"
+       ],
+       "answer": "Between the provider submission deadline and the close of the collection",
+       "explain": "Guidance Annex B.",
+       "topic": "Common errors and national data checks"
+      },
+      {
+       "question": "A provider finds an error before the submission deadline. What can it do?",
+       "kind": "choice",
+       "options": [
+        "Upload an amended return, which overwrites the previous one",
+        "Nothing",
+        "Wait a year",
+        "Delete the data"
+       ],
+       "answer": "Upload an amended return, which overwrites the previous one",
+       "explain": "Guidance section 10.1.6.",
+       "topic": "Common errors and national data checks"
+      },
+      {
+       "question": "How often are revisions to published RTT data normally published?",
+       "kind": "choice",
+       "options": [
+        "Every six months",
+        "Every day",
+        "Every ten years",
+        "Never"
+       ],
+       "answer": "Every six months",
+       "explain": "Guidance section 10.1.6.",
+       "topic": "Common errors and national data checks"
+      },
+      {
+       "question": "Why is starting active monitoring for a few days before a known test an error?",
+       "kind": "choice",
+       "options": [
+        "It does not match how the patient sees their wait",
+        "It is required by law",
+        "It saves money",
+        "It is always correct"
+       ],
+       "answer": "It does not match how the patient sees their wait",
+       "explain": "Rules suite and guidance on active monitoring.",
+       "topic": "Common errors and national data checks"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
