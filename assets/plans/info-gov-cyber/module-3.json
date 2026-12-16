@@ -1,0 +1,896 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Data protection, information governance and cyber awareness",
+  "goal": "Handle personal data lawfully and safely in the NHS or any office: UK GDPR, confidentiality, records and cyber awareness, with optional certificates.",
+  "overview": {
+   "job": "Any admin, digital, project or support role in the NHS or a company that handles personal or business data",
+   "personSpec": [
+    "Knows the UK GDPR principles, lawful bases and people's rights, and how to pass on a subject access request",
+    "Recognises a personal data breach and knows the 72-hour reporting rule",
+    "Applies the duty of confidentiality, the Caldicott Principles and the data security standards",
+    "Keeps, reviews and disposes of records to a retention schedule",
+    "Spots and reports phishing and keeps accounts and devices secure"
+   ],
+   "entryLevel": "No experience needed. Office or NHS admin experience helps.",
+   "hours": 14,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 3.5 hours\n- Module 3: about 3 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Complete your employer's annual data security training, read its information governance and records policies, and ask your IG lead who to contact about requests and breaches.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Records management",
+   "kind": "course",
+   "hours": 3,
+   "summary": "This module covers how to keep, find, review and safely dispose of records, in the NHS and in companies.\n\nYou will learn how to:\n\n- **use the NHS Records Management Code of Practice** and its records lifecycle;\n- **read retention schedules**, including procurement and finance rows, and the GOV.UK company rule;\n- **store, review and securely dispose of records**, with proof and with holds respected.\n\nEach lesson ends with why it matters for jobs and practical steps for both an NHS office and a corporate office. Facts come from NHS England Digital, the ICO and GOV.UK, as of 2026-12-16. All people and records in the examples are made up.\n\nContains public sector information licensed under the Open Government Licence v3.0. ICO, NCSC, GOV.UK and NHS England pages are used as sources; this course is not made or approved by them. All people, teams and organisations in examples are made up.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "The NHS Records Management Code of Practice",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain what the NHS Records Management Code of Practice is for.",
+      "By the end you can list types of records the Code covers, including SMS and metadata.",
+      "By the end you can name the laws behind NHS records management.",
+      "By the end you can describe the five stages of the records lifecycle.",
+      "By the end you can design a simple file plan and naming convention."
+     ],
+     "details": "## What the Code is\n\nNHS England Digital publishes the [Records Management Code of Practice](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice). Its main page says \"The Records Management Code of Practice provides guidance on how to keep records, including how long to keep different types of records.\" The page shows changes over time. One example is that the \"retention period for dental clinical care records reduced from 15 to 11 years\". Always check the page's update notes before you rely on a figure. Figures in this course are as of 2026-12-16.\n\n## What it covers\n\n[Section 1: Scope of the code](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/scope-of-the-code) lists the kinds of records covered. They are not only patient files. The list includes corporate records and also:\n\n- \"text messages (SMS) and social media (both outgoing from the NHS and incoming responses from the patient or service user) such as Twitter and Skype\";\n- \"metadata added to, or automatically created by, digital systems when in use - content can sometimes be of little value if it is not accompanied by relevant metadata\".\n\nIt also states one exclusion: \"The Code does not cover children's social care records. These are within the remit of the Department for Education.\"\n\n## Everyone is responsible\n\n[Section 2: Records management obligations](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/records-management-obligations) is clear: \"All health and care employees are responsible for managing records appropriately. Records must be managed in accordance with the law.\"\n\nIt names the main laws:\n\n- **Public Records Act 1958:** \"Records of NHS organisations are public records in accordance with Schedule 1 of the Act. This means that employees are responsible for any records that they create or use in the course of their duties.\"\n- **Freedom of Information Act 2000:** \"The Freedom of Information Act (FOIA) governs access to and management of non-personal public records.\"\n- **UK GDPR and the Data Protection Act 2018** (Module 1).\n- **Health and Social Care Act 2008, Regulation 17:** providers \"must securely maintain accurate, complete and detailed records for patients or service users, employment of staff and overall management.\"\n- **Limitation Act 1980:** \"The Limitation Act sets out the length of time you can bring a legal case after an event and sets it at six years. This forms the basis for some of the retention periods set out in Appendix II.\"\n\nEach organisation should have a records management policy. The Code says \"The policy statement should be reviewed at regular intervals (at least once every two years)\".\n\n## The records lifecycle\n\n[Section 3: Organising records](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/organising-records) explains that \"A records management system should cover each stage of the lifecycle\":\n\n1. \"creation: create and log quality information\"\n2. \"using: use or handle\"\n3. \"retention: keep or maintain in line with NHS recommended retention schedule\"\n4. \"appraisal: determine whether records are worthy of archival preservation\"\n5. \"disposal: dispose appropriately according to policy\"\n\n## File plans and naming\n\nThe Code says \"Record keeping systems must have a means of physically or digitally organising records. This is often referred to as a file plan or business classification scheme.\" It adds that the scheme \"can be anything from an arrangement of files and folders on a network to an EDRMS. The important element is that there is an organised naming convention, which is logical, and can be followed by all staff.\"\n\nThe Code also describes \"declaring a record\": fixing a record so it is kept in an accessible format until it is appraised or disposed of. It notes that laws such as the UK GDPR and FOIA apply \"to all recorded information of the types covered by these Acts, whether declared as a formal record or not.\" So an informal spreadsheet or an email can still be caught by a SAR or FOI request.\n\n## Why it matters for jobs\n\nRecords management is a named skill in NHS and corporate roles. The closed NHS Jobs advert for an [Information Governance Manager/Data Protection Officer](https://www.jobs.nhs.uk/candidate/jobadvert/C9158-26-0035) asked for knowledge that \"includes data protection, records management, confidentiality and freedom of information requirements.\" NHS Health Careers says on its [Information governance](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/information-governance) page: \"You could secure a post as an administrator in an IG or related department, allowing you to learn on the job.\" Filing and retention experience from a procurement or engineering office transfers well, because the same lifecycle ideas apply.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office (made up):**\n\n1. Save clinic letters, referral emails and tracker files in the team's agreed folder structure, not on your desktop.\n2. Follow the team's naming convention, for example `YYYY-MM-DD_Clinic_Topic_v1` (made up).\n3. Remember that text messages and system metadata can be records too.\n4. Ask who your records lead is, and read the team's records policy.\n\n**In a corporate office (made up):**\n\n1. Build a simple file plan for procurement: by year, then supplier, then contract, with sub-folders for tender, award, contract and invoices.\n2. Agree a naming rule everyone can follow.\n3. Mark final signed versions clearly so they are easy to find for audits.\n4. Store the file plan and naming rule in one shared place.",
+     "keyTerms": [
+      {
+       "term": "Records Management Code of Practice",
+       "meaning": "NHS England Digital's guidance on how to keep records, including how long to keep them."
+      },
+      {
+       "term": "Public record",
+       "meaning": "Under the Public Records Act 1958, records of NHS organisations are public records."
+      },
+      {
+       "term": "Records lifecycle",
+       "meaning": "Creation, using, retention, appraisal and disposal."
+      },
+      {
+       "term": "File plan (business classification scheme)",
+       "meaning": "A way of organising records, from network folders to an EDRMS."
+      },
+      {
+       "term": "EDRMS",
+       "meaning": "Electronic Document and Records Management System."
+      },
+      {
+       "term": "Declaring a record",
+       "meaning": "Fixing a record in an accessible format until it is appraised or disposed of."
+      },
+      {
+       "term": "Metadata",
+       "meaning": "'Data about data', such as dates, authors and system logs."
+      },
+      {
+       "term": "Limitation Act 1980",
+       "meaning": "Sets six years for bringing many legal cases; the basis for some retention periods."
+      }
+     ],
+     "example": "**Situation (made up):** A small outpatient admin team has a shared drive full of folders called 'New folder', 'Misc' and 'Sam's stuff'.\n\n**What the team leader does, step by step:**\n\n1. **Lists the team's main activities** (bookings, waiting-list validation, clinic templates, correspondence). Why: a file plan is a list of activities arranged by function.\n2. **Creates one top-level folder per activity, then by year.** Why: records can then be appraised by year and type, not one by one.\n3. **Agrees a naming convention with the team.** Why: the Code says it must be logical and followable by all staff.\n4. **Moves files into the new structure and deletes empty or duplicate folders** after checking nothing is lost. Why: teams should only hold the records they need.\n5. **Writes the rules on one page and saves it at the top of the drive.** Why: new starters can follow it.\n\n**Why this works:** Records become easy to find for SARs, FOI requests and audits, and easy to review when retention ends.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Records Management Code of Practice",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice",
+       "source": "NHS England Digital",
+       "section": "Introduction",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Section 1: Scope of the code",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/scope-of-the-code",
+       "source": "NHS England Digital",
+       "section": "Section 1: Scope of the code",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Section 2: Records management obligations",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/records-management-obligations",
+       "source": "NHS England Digital",
+       "section": "2.2 Legal obligations",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 12,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Section 3: Organising records",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/organising-records",
+       "source": "NHS England Digital",
+       "section": "3.5 Organising records",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 12,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Design a file plan",
+       "instructions": "1. Pick a made-up team: an NHS booking team or a corporate procurement office.\n2. List 5-8 activities it records.\n3. Draw the folder tree (activity, then year, then case or supplier).\n4. Write a naming convention with three made-up example file names.\n5. Note one place where text messages or system metadata might be records.",
+       "doneWhen": "A folder tree, a naming rule with examples, and one note on SMS or metadata.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the Records Management Code of Practice provide?",
+       "kind": "choice",
+       "options": [
+        "Guidance on how to keep records, including how long to keep them",
+        "A list of NHS job vacancies",
+        "Password rules",
+        "Clinical treatment guidelines"
+       ],
+       "answer": "Guidance on how to keep records, including how long to keep them",
+       "explain": "The Code's main page says this."
+      },
+      {
+       "question": "Which records does the Code NOT cover?",
+       "kind": "choice",
+       "options": [
+        "Children's social care records",
+        "Corporate records",
+        "Text messages",
+        "Metadata"
+       ],
+       "answer": "Children's social care records",
+       "explain": "Children's social care records are within the remit of the Department for Education."
+      },
+      {
+       "question": "Who is responsible for managing NHS records appropriately?",
+       "kind": "choice",
+       "options": [
+        "All health and care employees",
+        "Only the records manager",
+        "Only doctors",
+        "Only IT"
+       ],
+       "answer": "All health and care employees",
+       "explain": "The Code says all health and care employees."
+      },
+      {
+       "question": "Under which Act are NHS records public records?",
+       "kind": "choice",
+       "options": [
+        "Public Records Act 1958",
+        "Limitation Act 1980",
+        "Consumer Protection Act 1987",
+        "Companies Act 2006"
+       ],
+       "answer": "Public Records Act 1958",
+       "explain": "Schedule 1 of the Public Records Act 1958."
+      },
+      {
+       "question": "How long does the Limitation Act set for bringing a legal case, per the Code?",
+       "kind": "choice",
+       "options": [
+        "Six years",
+        "Three years",
+        "Ten years",
+        "One year"
+       ],
+       "answer": "Six years",
+       "explain": "The Code says six years."
+      },
+      {
+       "question": "What is the fourth stage of the records lifecycle?",
+       "kind": "choice",
+       "options": [
+        "Appraisal",
+        "Creation",
+        "Disposal",
+        "Using"
+       ],
+       "answer": "Appraisal",
+       "explain": "Creation, using, retention, appraisal, disposal."
+      },
+      {
+       "question": "How often should the records management policy statement be reviewed?",
+       "kind": "choice",
+       "options": [
+        "At least once every two years",
+        "Every ten years",
+        "Never",
+        "Every month"
+       ],
+       "answer": "At least once every two years",
+       "explain": "The Code says at least once every two years."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Explain the five stages of the records lifecycle using one made-up clinic letter as the example.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "Retention schedules in the NHS and in companies",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain what a retention schedule is and why the UK GDPR needs one.",
+      "By the end you can read rows from the NHS retention schedule.",
+      "By the end you can state that NHS retention periods are minimums, extendable with justification.",
+      "By the end you can explain when an NHS retention period starts and when it resets.",
+      "By the end you can apply the GOV.UK 6-year company records rule."
+     ],
+     "details": "## What a retention schedule is\n\nThe ICO's page [Principle (e): Storage limitation](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/storage-limitation/) says \"You must not keep personal data for longer than you need it.\" It also says \"The UK GDPR does not set specific time limits for different types of data.\" Instead: \"You need to think about – and be able to justify – how long you keep personal data.\" and \"You need a policy setting standard retention periods wherever possible, to comply with documentation requirements.\"\n\nThe ICO explains: \"Retention policies or retention schedules list the types of record or information you hold, what you use it for, and how long you intend to keep it.\"\n\n## The NHS retention schedule\n\nThe NHS Code's [Appendix II: Retention schedule](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/appendix-ii) gives retention periods for many types of record. Three rules from that page matter most:\n\n- \"The retention periods listed in this retention schedule must always be considered the minimum period.\"\n- \"With justification, a retention period can be extended for the majority of cases, up to 20 years (refer to section five of the Code).\"\n- \"Retention periods begin when the record ceases to be operational.\"\n\nIt also says: \"If a record comes back into use during its retention period, then the retention period will reset and begin again from the end of the second period of use.\"\n\n**Sample periods** (from the schedule pages, as of 2026-12-16):\n\n| Record type (exact name) | Retention period | Source page |\n|---|---|---|\n| Contracts sealed or unsealed | Retain for 6 years after the end of the contract | [Appendix II: Retention schedule: Procurement](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/appendix-ii/procurement) |\n| Contracts - financial approval files | Retain for 15 years after the end of the contract | Procurement |\n| Contracts - financial approved suppliers documentation | Retain for 11 years after the end of the contract | Procurement |\n| Tenders (successful) and Tenders (unsuccessful) | Retain for 6 years after the end of the contract | Procurement |\n| Accounts | 3 years | [Appendix II: Retention schedule: Finance](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/appendix-ii/finance) |\n| Expenses | 6 years | Finance |\n| Petty cash | 2 years | Finance |\n| Financial transaction records | 6 years | Finance |\n| Risk registers | 6 years | [Appendix II: Retention schedule: Corporate governance](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/appendix-ii/corporate-governance) |\n| Data Protection Impact Assessments (DPIAs) | 6 years | Corporate governance |\n| Incidents: not serious | 10 years | Corporate governance |\n| Freedom of Information (FOI) requests, responses to the request and associated correspondence | 3 years | [Appendix II: Retention schedule: Legal, complaints and information rights](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/appendix-ii/legal-complaints-and-information-rights) |\n| Complaints, case files | 10 years | Legal, complaints and information rights |\n| Referrals: NOT ACCEPTED | 2 years | [Appendix II: Retention schedule: Event and transaction record](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/appendix-ii/retention-schedule-event-and-transaction-record) |\n| Patient information leaflets | 6 years | [Appendix II: Retention schedule: Communication](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/appendix-ii/communications) |\n\nEach row also has a disposal action. The schedule explains them. For example, \"Destroy refers to the confidential and secure destruction of the record with proof of destruction.\" Dispose of refers to \"the secure destruction of a record OR the transferral to the appointed PoD for permanent preservation.\" A PoD is a Place of Deposit, an approved archive.\n\nFor patient care records, see [Appendix II: Retention schedule: Care records](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/appendix-ii/retention-schedule-care-records). Care record periods vary by type and age, so always look up the exact row.\n\n## Companies: the GOV.UK rule\n\nIn a private limited company, GOV.UK's page [Running a limited company: your responsibilities: Company and accounting records](https://www.gov.uk/running-a-limited-company/company-and-accounting-records) says: \"You must keep records for 6 years from the end of the last company financial year they relate to, or longer if:\" (for example, a transaction covers more than one accounting period, or HMRC has started a compliance check). It also warns: \"You can be fined £3,000 by HMRC or disqualified as a company director if you do not keep accounting records.\"\n\nSo a corporate procurement office has to balance two rules: keep finance records long enough for tax and company law, but not keep personal data longer than needed under the UK GDPR.\n\n## Why it matters for jobs\n\nRetention is a practical skill employers can test. The NHS Code says each organisation should have \"A designated member of staff of appropriate seniority, ideally with suitable records management qualifications\" leading records management. Admin and procurement staff who can read a retention schedule and apply it to real folders help that lead. In companies, finance and procurement teams need people who know the 6-year GOV.UK rule.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office (made up):**\n\n1. For each folder in your team's file plan, find the matching row in the NHS retention schedule.\n2. Add a \"review date\" column to your folder list: end date plus the retention period.\n3. Never destroy anything early, because the periods are minimums.\n4. Ask your records lead before applying a period you are unsure of.\n\n**In a corporate office (made up: procurement and eProcurement records):**\n\n1. List record types: purchase orders, quotes, tender files, contracts, invoices, supplier bank details.\n2. Map each to the company retention policy. Use the GOV.UK 6-year rule for accounting records as a floor.\n3. For supplier contact personal data, set a review point when the supplier relationship ends.\n4. Record the start event for each period (for example, end of contract, end of financial year).",
+     "keyTerms": [
+      {
+       "term": "Retention schedule",
+       "meaning": "A list of record types, what they are used for and how long they are kept (ICO)."
+      },
+      {
+       "term": "Storage limitation",
+       "meaning": "UK GDPR principle (e): do not keep personal data longer than needed."
+      },
+      {
+       "term": "Minimum retention period",
+       "meaning": "In the NHS schedule, the shortest time a record must be kept."
+      },
+      {
+       "term": "Ceases to be operational",
+       "meaning": "The point when NHS retention periods begin, often discharge from care or end of business need."
+      },
+      {
+       "term": "Disposal action",
+       "meaning": "What to do after review, such as destroy or transfer to a Place of Deposit."
+      },
+      {
+       "term": "Place of Deposit (PoD)",
+       "meaning": "An approved archive that can accept public records for permanent preservation."
+      },
+      {
+       "term": "6-year rule (companies)",
+       "meaning": "GOV.UK: keep company records for 6 years from the end of the last financial year they relate to, or longer in some cases."
+      }
+     ],
+     "example": "**Situation (made up):** An NHS procurement assistant is asked to tidy a shared drive of old contract folders. One folder is for a cleaning contract that ended on 31 March 2020.\n\n**What the assistant does, step by step:**\n\n1. **Finds the record type in the procurement schedule:** \"Contracts sealed or unsealed\" is 6 years after the end of the contract. Why: the period must come from the schedule, not memory.\n2. **Works out the review date:** 31 March 2026. Why: the period runs from the end of the contract.\n3. **Checks whether any part is still in use**, such as an open dispute or a current FOI request. Why: records needed for legal proceedings or access requests must not be destroyed.\n4. **Checks for financial approval files inside the folder:** these have a 15-year period. Why: one folder can hold record types with different periods.\n5. **Lists the folder for review by the records lead** rather than deleting it. Why: the Code says records must never be destroyed automatically.\n\n**Why this works:** Each record type gets its own period, and the decision is reviewed and documented.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Principle (e): Storage limitation",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/storage-limitation/",
+       "source": "ICO (Information Commissioner's Office)",
+       "section": "Do we need a retention policy?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Appendix II: Retention schedule",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/appendix-ii",
+       "source": "NHS England Digital",
+       "section": "About the retention schedule",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Appendix II: Retention schedule: Procurement",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/appendix-ii/procurement",
+       "source": "NHS England Digital",
+       "section": "Contracts sealed or unsealed",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Appendix II: Retention schedule: Finance",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/appendix-ii/finance",
+       "source": "NHS England Digital",
+       "section": "Accounts",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Appendix II: Retention schedule: Legal, complaints and information rights",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/appendix-ii/legal-complaints-and-information-rights",
+       "source": "NHS England Digital",
+       "section": "Complaints, case files",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Running a limited company: your responsibilities: Company and accounting records",
+       "url": "https://www.gov.uk/running-a-limited-company/company-and-accounting-records",
+       "source": "GOV.UK",
+       "section": "How long to keep records",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Build a retention table",
+       "instructions": "1. List 8 made-up record types from a procurement or booking office.\n2. For each, find the matching row in the NHS retention schedule (or write 'company policy: 6 years' for company accounting records).\n3. Write the start event (end of contract, end of financial year, record ceases to be operational).\n4. Work out a review date for one made-up example of each.",
+       "doneWhen": "Eight rows, each with a sourced period, a start event and a review date.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Does the UK GDPR set fixed time limits for different types of data?",
+       "kind": "choice",
+       "options": [
+        "No, you must justify your own periods",
+        "Yes, 6 years for everything",
+        "Yes, 1 year",
+        "Only for health data"
+       ],
+       "answer": "No, you must justify your own periods",
+       "explain": "The ICO says the UK GDPR does not set specific time limits."
+      },
+      {
+       "question": "How should NHS retention periods be treated?",
+       "kind": "choice",
+       "options": [
+        "As the minimum period",
+        "As the maximum period",
+        "As optional",
+        "As guidance for paper only"
+       ],
+       "answer": "As the minimum period",
+       "explain": "The schedule says they must always be considered the minimum."
+      },
+      {
+       "question": "Up to how long can most NHS retention periods be extended with justification?",
+       "kind": "choice",
+       "options": [
+        "Up to 20 years",
+        "Up to 100 years",
+        "Up to 6 months",
+        "They cannot be extended"
+       ],
+       "answer": "Up to 20 years",
+       "explain": "The schedule says up to 20 years for the majority of cases."
+      },
+      {
+       "question": "When do NHS retention periods usually begin?",
+       "kind": "choice",
+       "options": [
+        "When the record ceases to be operational",
+        "When the record is created",
+        "On 1 January each year",
+        "When the ICO says so"
+       ],
+       "answer": "When the record ceases to be operational",
+       "explain": "The schedule says when the record ceases to be operational."
+      },
+      {
+       "question": "How long does the NHS schedule keep 'Contracts sealed or unsealed'?",
+       "kind": "choice",
+       "options": [
+        "6 years after the end of the contract",
+        "15 years",
+        "2 years",
+        "Permanently"
+       ],
+       "answer": "6 years after the end of the contract",
+       "explain": "The procurement schedule gives 6 years after the end of the contract."
+      },
+      {
+       "question": "How long does GOV.UK say a limited company must keep records, as a rule?",
+       "kind": "choice",
+       "options": [
+        "6 years from the end of the last financial year they relate to",
+        "1 year",
+        "3 years from creation",
+        "Forever"
+       ],
+       "answer": "6 years from the end of the last financial year they relate to",
+       "explain": "The GOV.UK page gives 6 years, or longer in some cases."
+      },
+      {
+       "question": "What happens if a record comes back into use during its NHS retention period?",
+       "kind": "choice",
+       "options": [
+        "The period resets",
+        "It is destroyed at once",
+        "Nothing changes",
+        "It moves to the ICO"
+       ],
+       "answer": "The period resets",
+       "explain": "The schedule says the retention period will reset."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Explain why a folder for one contract may hold records with different retention periods. Use the procurement schedule.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Storage, review and secure disposal",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain why the Code favours digital records.",
+      "By the end you can list the three outcomes of appraisal.",
+      "By the end you can name four situations where records must not be destroyed.",
+      "By the end you can describe secure disposal for paper and digital records.",
+      "By the end you can keep a destruction log as evidence."
+     ],
+     "details": "## Storing records while they are in use\n\n[Section 4: Records storage for operational use](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/records-storage-for-operational-use) says \"Wherever possible, organisations should be moving to digital records.\" It notes that paper \"can make it hard to audit access to the record, depending on where this is stored, because paper records do not have automatic audit logs.\"\n\nFor digital records, the Code says \"Digital information must be stored in such a way that, throughout its lifecycle, it can be recovered in an accessible format in addition to providing information about those who have accessed the record.\"\n\n## Appraisal: deciding what happens at the end\n\n[Section 5: Management of records when the minimum retention period is reached](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/management-of-records-when-the-minimum-retention-period-is-reached) explains: \"Appraisal is the process of deciding what to do with records once their business need has ceased and the minimum retention period has been reached.\"\n\nThe key rule: \"In no circumstances should a record or series be automatically destroyed or deleted.\"\n\nThe Code says \"There will be one of three outcomes from appraisal\":\n\n1. \"destroy or delete\"\n2. \"continued retention – this will require justification and documented reasons\"\n3. \"permanent preservation\"\n\n\"All appraisal decisions need to be justified, follow policy or guidance, and be documented and approved by the relevant board, committee or group of the organisation.\"\n\n## When you must NOT destroy\n\nThe Code lists examples of \"when information cannot be destroyed or disposed of\":\n\n- \"If it is subject to a form of access request, for example, subject access request (SAR), FOIA request.\"\n- \"If it is required for notified legal proceedings, for example, a court order, or where there is reasonable prospect of legal proceedings commencing (an impending court case).\"\n- \"If it is required for a coroner’s inquest.\"\n- If it is of interest to a public inquiry.\n\n## Destroying paper records\n\nThe Code says paper records can be destroyed in-house or by an approved offsite company. If an offsite company is used, the organisation, as the controller, \"is responsible for ensuring the provider chosen to carry out offsite destruction meets the necessary requirements and can evidence this.\" It warns: \"If in doubt, material should be treated as confidential and evidentially destroyed.\" It also says \"Do not use the domestic waste or put records on a rubbish tip to destroy identifiable, confidential material, because they remain accessible to anyone who finds them.\" For the environment, Section 4 gives \"the shredding of paper records and the end product used for recycling purposes instead of burning records in industrial furnaces\" as an example.\n\n## Deleting digital records\n\nDigital deletion is harder. The Code says that for digital records, deletion \"may not meet the ISO 27001 standard as the information can or may be able to be recovered or reversed.\" It adds: \"any destruction of hardware, hard drives or storage media must be auditable in respect of the information they hold.\"\n\nIf a system cannot permanently delete, \"then all reasonable efforts must be made to remove the record from normal daily use. It should be marked in such a way that anyone accessing the record can recognise it as a dormant or archived record.\"\n\n## Keep proof\n\nThe Code says: \"If as a result of appraisal, a decision is made to destroy or delete a record, there must be evidence of the decision.\" The retention schedule says \"Destroy refers to the confidential and secure destruction of the record with proof of destruction.\" Course suggestion: keep a simple destruction log (what, how many, date, method, who authorised), using your organisation's own form where it has one.\n\n## Why it matters for jobs\n\nPaper left in ordinary bins, or old laptops sold without wiping, are classic risks. Data Security Standard 1 in the National Data Guardian's [Review of Data Security, Consent and Opt-Outs (PDF)](https://assets.publishing.service.gov.uk/media/5a7502feed915d3c7d529b39/data-security-review.PDF) says personal confidential data must be \"handled, stored and transmitted securely, whether in electronic or paper form.\" Employers value staff who keep a clean destruction log and know when a hold (such as a SAR or a court case) stops disposal. These skills apply in hospitals, councils, engineering firms and IT suppliers alike.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office (made up):**\n\n1. Put printed clinic lists in the confidential waste bin or shredder, never the normal bin.\n2. Before a records review, ask IG whether any record is subject to a SAR, FOI request, complaint or legal case.\n3. Do not delete records from the patient administration system yourself; follow the system's archive process.\n4. Fill in the destruction log for each batch, and keep the contractor's certificate of destruction.\n\n**In a corporate office (made up: engineering firm procurement):**\n\n1. At year end, list contract and tender folders that have passed their retention date.\n2. Check with legal that none are linked to a dispute or warranty claim.\n3. Get sign-off from the records owner before deleting.\n4. Use the company's approved shredding company for paper, and ask IT to wipe or destroy old drives with a certificate.\n5. Keep a deletion log.",
+     "keyTerms": [
+      {
+       "term": "Appraisal",
+       "meaning": "Deciding what to do with records once the business need has ceased and the minimum retention period is reached."
+      },
+      {
+       "term": "Continued retention",
+       "meaning": "Keeping a record longer than the minimum, with justification and documented reasons."
+      },
+      {
+       "term": "Permanent preservation",
+       "meaning": "Keeping a record for good, usually by transfer to a Place of Deposit."
+      },
+      {
+       "term": "Proof of destruction",
+       "meaning": "Evidence that a record was securely destroyed, such as a certificate."
+      },
+      {
+       "term": "Dormant or archived record",
+       "meaning": "A record removed from daily use and clearly marked when a system cannot delete it."
+      },
+      {
+       "term": "Audit log",
+       "meaning": "An automatic record of who accessed a digital record; paper has none."
+      },
+      {
+       "term": "Hold",
+       "meaning": "Course description: a stop on disposal because of a SAR, FOI request, legal case, inquest or inquiry."
+      }
+     ],
+     "example": "**Situation (made up):** In January, a booking team's records review lists 12 boxes of paper referral forms marked 'Referrals: NOT ACCEPTED', each over 2 years old.\n\n**What the team does, step by step:**\n\n1. **Checks the schedule row:** 2 years, 'Review and destroy if no longer required'. Why: the period and action come from the schedule.\n2. **Asks IG whether any patient in the boxes has an open SAR, complaint or legal case.** Why: records subject to access requests or legal proceedings cannot be destroyed.\n3. **Removes one box linked to an open complaint and keeps it.** Why: that record is still needed.\n4. **Gets written approval from the records lead for the other 11.** Why: decisions must be documented and approved.\n5. **Uses the approved shredding contractor and files the certificate with the destruction log.** Why: destroy means secure destruction with proof.\n\n**Why this works:** Nothing is destroyed automatically, the exception is caught, and there is evidence for every box.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Section 4: Records storage for operational use",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/records-storage-for-operational-use",
+       "source": "NHS England Digital",
+       "section": "4.2 Management and storage of paper records",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Section 5: Management of records when the minimum retention period is reached",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/management-of-records-when-the-minimum-retention-period-is-reached",
+       "source": "NHS England Digital",
+       "section": "5.3 Destroying and deleting records",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Run a mock disposal review",
+       "instructions": "1. Write a made-up list of 6 record batches with type, end date and format (paper or digital).\n2. For each, find the retention period and work out if it is due.\n3. Mark one batch as on hold (made-up SAR or dispute) and say why.\n4. Write a destruction log for the batches that can go: what, quantity, date, method, authorised by (role only), certificate reference.",
+       "doneWhen": "Six batches assessed, one hold explained, and a complete destruction log.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the Code say about automatic destruction?",
+       "kind": "choice",
+       "options": [
+        "In no circumstances should a record or series be automatically destroyed or deleted",
+        "It is recommended",
+        "It is fine for paper",
+        "It is fine after 20 years"
+       ],
+       "answer": "In no circumstances should a record or series be automatically destroyed or deleted",
+       "explain": "The Code forbids automatic destruction."
+      },
+      {
+       "question": "Which is one of the three outcomes of appraisal?",
+       "kind": "choice",
+       "options": [
+        "Permanent preservation",
+        "Selling the records",
+        "Sending them to the patient",
+        "Moving them to a desktop"
+       ],
+       "answer": "Permanent preservation",
+       "explain": "The three are destroy or delete, continued retention, and permanent preservation."
+      },
+      {
+       "question": "A record is subject to an open SAR. Can it be destroyed?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, if past its retention date",
+        "Yes, if it is paper",
+        "Only with the patient's permission"
+       ],
+       "answer": "No",
+       "explain": "The Code says information subject to an access request cannot be destroyed."
+      },
+      {
+       "question": "What does the Code say about domestic waste?",
+       "kind": "choice",
+       "options": [
+        "Do not use it for records",
+        "Use it for low-risk records",
+        "Use it for digital records",
+        "Use it only at weekends"
+       ],
+       "answer": "Do not use it for records",
+       "explain": "The Code says do not use the domestic waste."
+      },
+      {
+       "question": "Why can digital deletion be a problem?",
+       "kind": "choice",
+       "options": [
+        "Deleted information may be recoverable",
+        "Digital records cannot be stored",
+        "Deletion is illegal",
+        "It is always permanent"
+       ],
+       "answer": "Deleted information may be recoverable",
+       "explain": "The Code says deletion may not meet the ISO 27001 standard as data may be recoverable."
+      },
+      {
+       "question": "If a system cannot permanently delete a record, what should happen?",
+       "kind": "choice",
+       "options": [
+        "Remove it from normal daily use and mark it as dormant or archived",
+        "Leave it as it is",
+        "Print it",
+        "Email it to IT"
+       ],
+       "answer": "Remove it from normal daily use and mark it as dormant or archived",
+       "explain": "The Code describes this approach."
+      },
+      {
+       "question": "Why does the Code favour digital records over paper?",
+       "kind": "choice",
+       "options": [
+        "Paper records do not have automatic audit logs",
+        "Paper is illegal",
+        "Digital records never need retention",
+        "Paper cannot be shredded"
+       ],
+       "answer": "Paper records do not have automatic audit logs",
+       "explain": "The Code says paper can make it hard to audit access."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "List the situations in which a record must not be destroyed even after its retention period ends.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers the NHS Records Management Code of Practice, retention schedules in the NHS and companies, and storage and secure disposal. Facts are as of 2026-12-16. You need 70% to pass. You can retake it after 2 days.\n\nContains public sector information licensed under the Open Government Licence v3.0. ICO, NCSC, GOV.UK and NHS England pages are used as sources; this course is not made or approved by them. All people, teams and organisations in examples are made up.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a records plan for a made-up procurement office",
+       "instructions": "1. Write a file plan for a made-up NHS or company procurement office (activities, years, suppliers).\n2. Add a naming convention.\n3. Map 6 record types to retention periods from the NHS schedule or the GOV.UK 6-year rule.\n4. Write the disposal steps, including holds, approval, method and a destruction log.\n5. Note one difference between the NHS rules and the company rules.",
+       "doneWhen": "A complete plan with file plan, naming, six sourced periods, disposal steps and one difference.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which change to dental records does the Code's page note?",
+       "kind": "choice",
+       "options": [
+        "Reduced from 15 to 11 years",
+        "Increased from 11 to 15 years",
+        "Removed from the Code",
+        "Now kept forever"
+       ],
+       "answer": "Reduced from 15 to 11 years",
+       "explain": "The update notes say reduced from 15 to 11 years.",
+       "topic": "The NHS Records Management Code of Practice"
+      },
+      {
+       "question": "Are text messages covered by the Code?",
+       "kind": "choice",
+       "options": [
+        "Yes, SMS and social media are listed",
+        "No",
+        "Only if printed",
+        "Only incoming ones"
+       ],
+       "answer": "Yes, SMS and social media are listed",
+       "explain": "Section 1 lists SMS and social media.",
+       "topic": "The NHS Records Management Code of Practice"
+      },
+      {
+       "question": "Which law governs access to non-personal public records?",
+       "kind": "choice",
+       "options": [
+        "Freedom of Information Act",
+        "Limitation Act",
+        "Public Records Act only",
+        "Consumer Protection Act"
+       ],
+       "answer": "Freedom of Information Act",
+       "explain": "The Code says FOIA.",
+       "topic": "The NHS Records Management Code of Practice"
+      },
+      {
+       "question": "What does the Code call the system for organising records?",
+       "kind": "choice",
+       "options": [
+        "File plan or business classification scheme",
+        "Retention schedule",
+        "Audit log",
+        "Place of Deposit"
+       ],
+       "answer": "File plan or business classification scheme",
+       "explain": "Section 3 uses these names.",
+       "topic": "The NHS Records Management Code of Practice"
+      },
+      {
+       "question": "What does the Code say is the important element of a classification scheme?",
+       "kind": "choice",
+       "options": [
+        "An organised naming convention, logical and followable by all staff",
+        "Colour-coded folders",
+        "Expensive software",
+        "Paper copies"
+       ],
+       "answer": "An organised naming convention, logical and followable by all staff",
+       "explain": "Section 3 says this.",
+       "topic": "The NHS Records Management Code of Practice"
+      },
+      {
+       "question": "Do laws like UK GDPR and FOIA apply to information not declared as a formal record?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No",
+        "Only on paper",
+        "Only for patients"
+       ],
+       "answer": "Yes",
+       "explain": "The Code says they apply whether declared as a formal record or not.",
+       "topic": "The NHS Records Management Code of Practice"
+      },
+      {
+       "question": "What is the first stage of the records lifecycle?",
+       "kind": "choice",
+       "options": [
+        "Creation",
+        "Using",
+        "Retention",
+        "Disposal"
+       ],
+       "answer": "Creation",
+       "explain": "Creation comes first.",
+       "topic": "The NHS Records Management Code of Practice"
+      },
+      {
+       "question": "What does the ICO say a retention schedule lists?",
+       "kind": "choice",
+       "options": [
+        "Types of record, what you use them for and how long you keep them",
+        "Staff holidays",
+        "Passwords",
+        "Supplier prices"
+       ],
+       "answer": "Types of record, what you use them for and how long you keep them",
+       "explain": "The ICO storage limitation page says this.",
+       "topic": "Retention schedules in the NHS and in companies"
+      },
+      {
+       "question": "How long does the NHS schedule keep 'Contracts - financial approval files'?",
+       "kind": "choice",
+       "options": [
+        "15 years after the end of the contract",
+        "6 years",
+        "2 years",
+        "3 years"
+       ],
+       "answer": "15 years after the end of the contract",
+       "explain": "The procurement schedule gives 15 years.",
+       "topic": "Retention schedules in the NHS and in companies"
+      },
+      {
+       "question": "How long does the NHS schedule keep petty cash records?",
+       "kind": "choice",
+       "options": [
+        "2 years",
+        "6 years",
+        "10 years",
+        "20 years"
+       ],
+       "answer": "2 years",
+       "explain": "The finance schedule gives 2 years.",
+       "topic": "Retention schedules in the NHS and in companies"
+      },
+      {
+       "question": "How long does the NHS schedule keep 'Complaints, case files'?",
+       "kind": "choice",
+       "options": [
+        "10 years",
+        "3 years",
+        "1 year",
+        "Permanently"
+       ],
+       "answer": "10 years",
+       "explain": "The legal, complaints and information rights schedule gives 10 years.",
+       "topic": "Retention schedules in the NHS and in companies"
+      },
+      {
+       "question": "What fine does GOV.UK mention for not keeping company accounting records?",
+       "kind": "choice",
+       "options": [
+        "£3,000 by HMRC (or director disqualification)",
+        "£17.5 million",
+        "£50",
+        "No fine"
+       ],
+       "answer": "£3,000 by HMRC (or director disqualification)",
+       "explain": "The GOV.UK page says this.",
+       "topic": "Retention schedules in the NHS and in companies"
+      },
+      {
+       "question": "What does 'Destroy' mean in the NHS schedule?",
+       "kind": "choice",
+       "options": [
+        "Confidential and secure destruction with proof of destruction",
+        "Putting files in any bin",
+        "Moving files to a laptop",
+        "Emailing files to the patient"
+       ],
+       "answer": "Confidential and secure destruction with proof of destruction",
+       "explain": "The schedule defines it this way.",
+       "topic": "Retention schedules in the NHS and in companies"
+      },
+      {
+       "question": "What is a PoD?",
+       "kind": "choice",
+       "options": [
+        "A Place of Deposit, an approved archive",
+        "A paper-only drive",
+        "A type of password",
+        "A procurement order"
+       ],
+       "answer": "A Place of Deposit, an approved archive",
+       "explain": "Records may be transferred to the PoD for permanent preservation.",
+       "topic": "Retention schedules in the NHS and in companies"
+      },
+      {
+       "question": "What is appraisal?",
+       "kind": "choice",
+       "options": [
+        "Deciding what to do with records once the business need has ceased and the minimum retention period is reached",
+        "A staff review",
+        "A supplier bid score",
+        "A retention period"
+       ],
+       "answer": "Deciding what to do with records once the business need has ceased and the minimum retention period is reached",
+       "explain": "Section 5 defines appraisal.",
+       "topic": "Storage, review and secure disposal"
+      },
+      {
+       "question": "Who must approve appraisal decisions?",
+       "kind": "choice",
+       "options": [
+        "The relevant board, committee or group",
+        "Any staff member",
+        "The patient",
+        "The supplier"
+       ],
+       "answer": "The relevant board, committee or group",
+       "explain": "Section 5 says decisions are approved by the relevant board, committee or group.",
+       "topic": "Storage, review and secure disposal"
+      },
+      {
+       "question": "Which of these stops disposal?",
+       "kind": "choice",
+       "options": [
+        "A coroner's inquest needing the record",
+        "The record being old",
+        "Low shelf space",
+        "A new filing cabinet"
+       ],
+       "answer": "A coroner's inquest needing the record",
+       "explain": "Records required for a coroner's inquest cannot be destroyed.",
+       "topic": "Storage, review and secure disposal"
+      },
+      {
+       "question": "If in doubt about paper records, how should they be treated?",
+       "kind": "choice",
+       "options": [
+        "As confidential and evidentially destroyed",
+        "As domestic waste",
+        "As recycling without shredding",
+        "Kept forever"
+       ],
+       "answer": "As confidential and evidentially destroyed",
+       "explain": "The Code says treat as confidential.",
+       "topic": "Storage, review and secure disposal"
+      },
+      {
+       "question": "What must happen to the destruction of hard drives?",
+       "kind": "choice",
+       "options": [
+        "It must be auditable for the information they hold",
+        "Nothing special",
+        "They can be sold",
+        "They go in domestic waste"
+       ],
+       "answer": "It must be auditable for the information they hold",
+       "explain": "Section 5 says it must be auditable.",
+       "topic": "Storage, review and secure disposal"
+      },
+      {
+       "question": "What does Section 4 give as an environmentally friendly example?",
+       "kind": "choice",
+       "options": [
+        "Shredding paper and recycling it instead of burning",
+        "Burying records",
+        "Keeping all paper forever",
+        "Printing more copies"
+       ],
+       "answer": "Shredding paper and recycling it instead of burning",
+       "explain": "Section 4 gives shredding and recycling.",
+       "topic": "Storage, review and secure disposal"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

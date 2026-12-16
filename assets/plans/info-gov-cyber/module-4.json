@@ -1,0 +1,950 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Data protection, information governance and cyber awareness",
+  "goal": "Handle personal data lawfully and safely in the NHS or any office: UK GDPR, confidentiality, records and cyber awareness, with optional certificates.",
+  "overview": {
+   "job": "Any admin, digital, project or support role in the NHS or a company that handles personal or business data",
+   "personSpec": [
+    "Knows the UK GDPR principles, lawful bases and people's rights, and how to pass on a subject access request",
+    "Recognises a personal data breach and knows the 72-hour reporting rule",
+    "Applies the duty of confidentiality, the Caldicott Principles and the data security standards",
+    "Keeps, reviews and disposes of records to a retention schedule",
+    "Spots and reports phishing and keeps accounts and devices secure"
+   ],
+   "entryLevel": "No experience needed. Office or NHS admin experience helps.",
+   "hours": 14,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 3.5 hours\n- Module 3: about 3 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Complete your employer's annual data security training, read its information governance and records policies, and ask your IG lead who to contact about requests and breaches.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. Cyber awareness and certificates",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module covers everyday cyber security and the training that proves you know it.\n\nYou will learn how to:\n\n- **spot and report phishing**, including fake supplier bank-detail requests;\n- **protect accounts and devices** with three random words, 2-step verification and updates;\n- **plan free-first training**, and understand two optional paid certificates and their prices.\n\nEach lesson ends with why it matters for jobs and practical steps for both an NHS office and a corporate office. Facts come from the NCSC, the DSPT site, NHS Health Careers, GOV.UK, ISC2 and BCS, as of 2026-12-16. Paid certificates are optional and never required. All people in the examples are made up.\n\nContains public sector information licensed under the Open Government Licence v3.0. ICO, NCSC, GOV.UK and NHS England pages are used as sources; this course is not made or approved by them. All people, teams and organisations in examples are made up.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "Spotting and reporting phishing",
+     "minutes": 45,
+     "outcomes": [
+      "By the end you can explain what phishing is in the NCSC's words.",
+      "By the end you can name the five tell-tale signs of a scam.",
+      "By the end you can say how to report a scam email, a scam text and a work message.",
+      "By the end you can check an unusual payment or bank-detail request safely.",
+      "By the end you can explain why a no-blame reporting culture matters."
+     ],
+     "details": "## What phishing is\n\nThe NCSC's [Phishing scams: how to spot and report them](https://www.ncsc.gov.uk/collection/phishing-scams) page explains: \"'Phishing' is when criminals use scam emails, text messages or phone calls to trick their victims. The aim is often to make you visit a website, which may download a virus onto your computer, or steal bank details or other personal information.\"\n\nThe NCSC page [How to spot a scam email, text message or call](https://www.ncsc.gov.uk/collection/phishing-scams/spot-scams) warns that scams are harder to spot than they used to be: \"But scams are getting smarter and some even fool the experts.\" It adds: \"Criminals are increasingly using QR codes within phishing emails to trick users into visiting scam websites.\"\n\n## The five tell-tale signs\n\nThe same NCSC page says \"Scams often feature one or more of these tell-tale signs.\" They are:\n\n| Sign | NCSC question to ask |\n|---|---|\n| Authority | \"Is the message claiming to be from someone official?\" |\n| Urgency | \"Are you told you have a limited time to respond (such as 'within 24 hours' or 'immediately')?\" |\n| Emotion | \"Does the message make you panic, fearful, hopeful or curious?\" |\n| Scarcity | \"Is the message offering something in short supply, like concert tickets, money or a cure for medical conditions?\" |\n| Current events | \"Are you expecting to see a message like this?\" |\n\n**How to check.** \"If you have any doubts about a message, contact the organisation directly. Don’t use the numbers or address in the message – use the details from their official website.\"\n\n## How to report\n\nFrom the NCSC's phishing pages:\n\n- **Scam email (personal):** the [Report a scam email](https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email) page asks you to forward it to report@phishing.gov.uk. It says \"It's free to report a suspicious email to us and it only takes a minute.\" and \"Don't click on any links in a suspicious email.\"\n- **Scam text:** the [Report a scam text](https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-text-message) page says most phone providers let customers report suspicious texts \"for free by forwarding it to 7726.\"\n- **At work:** the [Phishing scams: If you've shared sensitive information](https://www.ncsc.gov.uk/collection/phishing-scams/what-to-do) page says that if \"You received the message on a work laptop or phone\", you should \"Contact your IT department and let them know.\" Use your employer's own reporting button or route.\n\nIf you clicked or shared something, the same page lists actions. For example, if \"You've given out your password\", \"You should change the passwords on any of your accounts which use the same password.\"\n\n## Fake payment and bank-detail requests\n\nPhishing often targets finance and procurement work. The NCSC's guidance for organisations, [Phishing attacks: defending your organisation](https://www.ncsc.gov.uk/guidance/phishing), says: \"Ensure staff are familiar with the normal ways of working for key tasks (such as how payments are made), so they're better equipped to recognise unusual requests.\" It also advises \"ensuring that all important email requests are verified using a second type of communication (such as SMS message, a phone call, logging into an account, or confirmation by post or in-person).\" It suggests telling suppliers things like \"our bank details will not change at any point\".\n\n## A no-blame reporting culture\n\nThe NCSC says: \"Don’t reprimand users who are struggling to recognise phishing emails. Users who fear reprisals will not report mistakes promptly, if at all.\" Reporting a mistake fast is what matters.\n\n## Why it matters for jobs\n\nCyber awareness is now part of everyday office work. The NCSC page [Small organisations guide to cyber security](https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security) says \"1 in 2 small businesses suffer a cyber incident every year.\" Data Security Standard 6 in the NHS expects incidents and near misses to be reported quickly (Module 2). A calm habit of stopping, checking and reporting is a strong point to mention in interviews.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office (made up):**\n\n1. An email says 'Urgent: your NHSmail will close in 24 hours, log in here'. Spot the urgency and authority signs.\n2. Do not click. Use your organisation's reporting route or tell the IT service desk.\n3. If you clicked, tell IT at once. Do not wait to see what happens.\n4. As a superuser, remind colleagues at team huddles that reporting is welcomed, not blamed.\n\n**In a corporate office (made up: eProcurement and supplier payments):**\n\n1. Someone claiming to be a supplier emails new bank details before a payment run. Treat this as a high-risk request.\n2. Call the supplier on the number already held in the supplier master file, not the number in the email.\n3. Follow the company's change-of-bank-details process, with a second person checking.\n4. Report the email to IT even if it turns out to be genuine.",
+     "keyTerms": [
+      {
+       "term": "Phishing",
+       "meaning": "Criminals using scam emails, texts or calls to trick victims (NCSC)."
+      },
+      {
+       "term": "Spear phishing",
+       "meaning": "A targeted phishing attack, which the NCSC says is even harder to detect."
+      },
+      {
+       "term": "7726",
+       "meaning": "The number most UK phone providers use for forwarding scam texts for free."
+      },
+      {
+       "term": "Second type of communication",
+       "meaning": "Checking an important email request by phone, SMS, account login, post or in person (NCSC)."
+      },
+      {
+       "term": "Authority, urgency, emotion, scarcity, current events",
+       "meaning": "The NCSC's five tell-tale signs of a scam."
+      },
+      {
+       "term": "QR code phishing",
+       "meaning": "Using QR codes in emails to send people to scam websites."
+      }
+     ],
+     "example": "**Situation (made up):** Ravi works in a made-up engineering firm's purchasing team. On Friday at 4pm he gets an email from a known supplier's name: 'We've changed banks. Please pay today's invoice to the new account below. Very urgent, our director is waiting.'\n\n**What Ravi does, step by step:**\n\n1. **Spots the signs:** urgency ('today', 'very urgent') and authority ('our director'). Why: these are two of the NCSC's tell-tale signs.\n2. **Does not reply or click anything in the email.** Why: replies go to the attacker.\n3. **Phones the supplier on the number in the supplier master file.** Why: the NCSC advises using details you already trust, not those in the message.\n4. **The supplier says they have not changed banks.** Ravi reports the email to IT. Why: IT can block it and warn others.\n5. **Tells his manager and the accounts team.** Why: the same email may have reached them.\n\n**Why this works:** A two-minute call stops a payment to a criminal, and the report protects the whole team.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "How to spot a scam email, text message or call",
+       "url": "https://www.ncsc.gov.uk/collection/phishing-scams/spot-scams",
+       "source": "National Cyber Security Centre (NCSC)",
+       "section": "How to spot scam messages or calls",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Report a scam email",
+       "url": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email",
+       "source": "National Cyber Security Centre (NCSC)",
+       "section": "Report an email you think is a scam",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Report a scam text",
+       "url": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-text-message",
+       "source": "National Cyber Security Centre (NCSC)",
+       "section": "Report a text message you think is a scam",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 3
+      },
+      {
+       "type": "article",
+       "title": "Phishing scams: If you've shared sensitive information",
+       "url": "https://www.ncsc.gov.uk/collection/phishing-scams/what-to-do",
+       "source": "National Cyber Security Centre (NCSC)",
+       "section": "Phishing scams: If you've shared sensitive information",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Phishing attacks: defending your organisation",
+       "url": "https://www.ncsc.gov.uk/guidance/phishing",
+       "source": "National Cyber Security Centre (NCSC)",
+       "section": "Layer 2: Help users identify and report suspected phishing emails",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15
+      },
+      {
+       "type": "practice task",
+       "title": "Spot the signs",
+       "instructions": "1. Write three made-up suspicious messages: one email to a clinic booking team, one text to your phone, one supplier email about bank details.\n2. For each, mark which of the five NCSC signs it uses.\n3. Write how you would check it and where you would report it.\n4. Write what you would do if you had already clicked the link.",
+       "doneWhen": "Three messages, each with signs marked, a safe check, a reporting route and an 'if clicked' action.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which is one of the NCSC's five tell-tale signs of a scam?",
+       "kind": "choice",
+       "options": [
+        "Urgency",
+        "Good spelling",
+        "A long email",
+        "A logo"
+       ],
+       "answer": "Urgency",
+       "explain": "The five are authority, urgency, emotion, scarcity and current events."
+      },
+      {
+       "question": "How should you check a message you are unsure about?",
+       "kind": "choice",
+       "options": [
+        "Contact the organisation using details from their official website",
+        "Reply to the message",
+        "Call the number in the message",
+        "Click the link to see"
+       ],
+       "answer": "Contact the organisation using details from their official website",
+       "explain": "The NCSC says don't use the numbers or address in the message."
+      },
+      {
+       "question": "Where can you forward a scam text for free?",
+       "kind": "choice",
+       "options": [
+        "7726",
+        "999",
+        "101",
+        "111"
+       ],
+       "answer": "7726",
+       "explain": "Most phone providers accept scam texts forwarded to 7726."
+      },
+      {
+       "question": "You get a suspicious message on a work laptop. What does the NCSC say to do?",
+       "kind": "choice",
+       "options": [
+        "Contact your IT department and let them know",
+        "Delete it and say nothing",
+        "Forward it to colleagues",
+        "Reply asking who sent it"
+       ],
+       "answer": "Contact your IT department and let them know",
+       "explain": "The NCSC's 'If you've shared sensitive information' page says this."
+      },
+      {
+       "question": "Do you need to report suspicious emails in your spam folder to the NCSC?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, all of them",
+        "Only on Mondays",
+        "Only if they have attachments"
+       ],
+       "answer": "No",
+       "explain": "The NCSC says you don't need to forward emails in your spam/junk folder."
+      },
+      {
+       "question": "How does the NCSC suggest verifying important email requests?",
+       "kind": "choice",
+       "options": [
+        "Using a second type of communication, such as a phone call",
+        "Replying to the same email",
+        "Waiting a week",
+        "Asking the sender to confirm by email"
+       ],
+       "answer": "Using a second type of communication, such as a phone call",
+       "explain": "The NCSC advises a second type of communication."
+      },
+      {
+       "question": "Why does the NCSC say not to reprimand people who fall for phishing?",
+       "kind": "choice",
+       "options": [
+        "People who fear reprisals will not report mistakes promptly",
+        "It is against the law",
+        "Phishing is harmless",
+        "Training is never needed"
+       ],
+       "answer": "People who fear reprisals will not report mistakes promptly",
+       "explain": "The NCSC says users who fear reprisals will not report mistakes promptly, if at all."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "Name the five tell-tale signs of a scam and give a one-line made-up example of each from an office inbox.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Passwords, 2-step verification and devices",
+     "minutes": 45,
+     "outcomes": [
+      "By the end you can list the NCSC's five essential actions.",
+      "By the end you can create a strong password using three random words.",
+      "By the end you can explain 2SV and MFA in plain words.",
+      "By the end you can explain why updates and supported software matter.",
+      "By the end you can describe Cyber Essentials and why suppliers may need it."
+     ],
+     "details": "## Five essential actions\n\nThe NCSC's [Top tips for staying secure online](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online) gives \"5 essential actions to take today\". They are written for personal accounts, but the habits carry into work:\n\n1. \"Secure your email account using the strongest sign-in method available.\"\n2. \"Secure your other online accounts in the same way.\"\n3. \"Keep your devices and software up to date.\"\n4. \"Back up your important data regularly to help you recover if your device is lost, stolen or hacked.\"\n5. \"Make sure you can recover your accounts if you're locked out.\"\n\nUnder action 1, the page says: \"Use a passkey where available.\" It also says: \"If the account still has a password, make sure it is strong and unique and turn on 2SV.\" 2SV is short for 2-step verification. Course description: it adds a second check, such as a code or an app prompt, as well as your password.\n\n## Three random words\n\nThe NCSC blog [Three random words or #thinkrandom](https://www.ncsc.gov.uk/blog-post/three-random-words-or-thinkrandom-0) says: \"For home users we are working with Cyber Aware, advising that you create passwords using three random words.\" It explains: \"Three well-chosen random words can be quite memorable but not easy to guess.\" You should avoid words \"closely related to you personally, such as the names of family members or pets.\"\n\n**Why not reuse passwords?** The same blog says: \"If you are reusing the same password across multiple sites and cyber-criminals crack one site, they might try the recovered passwords on the other sites you use.\"\n\n**Password managers.** The NCSC's top tips page says \"A password manager can help you create and store strong, unique passwords.\" At work, only use a password manager your employer has approved.\n\n## Multi-factor authentication at work\n\nFor organisations, the NCSC uses the term multi-factor authentication (MFA), and its guidance points personal users to \"Setting up 2-Step Verification (2SV)\". The NCSC's [Multi-factor authentication for your corporate online services](https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services) is written for administrators. It \"describes how administrators responsible for managing access to online digital services for their organisation can apply the strongest types of multi-factor authentication (MFA).\" As a user, your part is to accept MFA, never share codes, and report MFA prompts you did not ask for to IT. That last point is a course suggestion based on the NCSC's advice to report suspicious activity.\n\n## Devices\n\nThe NCSC's free staff training, [Free online cyber security training for small orgs](https://www.ncsc.gov.uk/information/top-tips-for-staff), covers four areas: \"Using strong passwords\", \"Securing your devices\", \"Defending yourself against phishing\" and \"Reporting incidents\". Updates matter: the NCSC top tips say \"Install updates for your devices and apps as soon as they’re available.\" and \"Turn on automatic updates where possible.\"\n\nIn the NHS, Data Security Standard 8 says \"No unsupported operating systems, software or internet browsers are used within the IT estate.\" (from the National Data Guardian's [Review of Data Security, Consent and Opt-Outs (PDF)](https://assets.publishing.service.gov.uk/media/5a7502feed915d3c7d529b39/data-security-review.PDF)).\n\n## Cyber Essentials for organisations\n\nThe NCSC's [Cyber Essentials](https://www.ncsc.gov.uk/cyberessentials/overview) page says \"Cyber Essentials is the minimum standard of cyber security recommended by the Government for organisations of all sizes.\" It is \"aligned to five technical controls\". The page also says \"A growing number of organisations require suppliers to be certified to bid for work\". It gives the cost of certification as \"starting at £320 +VAT\", priced by organisation size (as of 2026-12-16). This matters if you work for, or buy from, a supplier.\n\n## Why it matters for jobs\n\nSuperusers and support staff are often the first people colleagues ask about logins. Knowing the NCSC advice lets you give safe answers. In procurement, knowing that \"A growing number of organisations require suppliers to be certified to bid for work\" helps you check supplier security during tenders. Ex-ERP support consultants will recognise these themes from access and patching work.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office (made up):**\n\n1. Never share your smartcard, login or MFA codes, even with a colleague covering your shift.\n2. Lock your screen every time you leave your desk.\n3. Restart your PC when IT asks, so updates can install.\n4. As an Epic or other system superuser, never ask users for their passwords when helping them. Use the approved support tools.\n5. Report any MFA prompt you did not start.\n\n**In a corporate office (made up):**\n\n1. Use the company password manager, if one is approved, with a unique password for each system.\n2. Turn on MFA for email, ERP and eProcurement portals where offered.\n3. Keep work data on work devices and approved storage.\n4. In tenders, check whether suppliers hold Cyber Essentials where the contract needs it.",
+     "keyTerms": [
+      {
+       "term": "2SV (2-step verification)",
+       "meaning": "A second check as well as your password, such as a code or app prompt."
+      },
+      {
+       "term": "MFA (multi-factor authentication)",
+       "meaning": "The workplace term for using more than one way to prove who you are."
+      },
+      {
+       "term": "Passkey",
+       "meaning": "A sign-in method the NCSC recommends where available, instead of a password."
+      },
+      {
+       "term": "Three random words",
+       "meaning": "The NCSC and Cyber Aware method for memorable but hard-to-guess passwords."
+      },
+      {
+       "term": "Password manager",
+       "meaning": "A tool that helps create and store strong, unique passwords."
+      },
+      {
+       "term": "Cyber Essentials",
+       "meaning": "The government-recommended minimum standard of cyber security for organisations, with five technical controls."
+      },
+      {
+       "term": "Unsupported software",
+       "meaning": "Software that no longer gets security updates."
+      }
+     ],
+     "example": "**Situation (made up):** Mia, a new admin officer, keeps forgetting her passwords and has written them on a sticky note under her keyboard.\n\n**What her team leader suggests, step by step:**\n\n1. **Remove the note and change the passwords it showed.** Why: anyone at the desk could read them.\n2. **Use three random words for the main login**, avoiding family or pet names. Why: the NCSC says this is memorable but not easy to guess.\n3. **Use the organisation's approved password manager, if there is one, for other systems.** Why: unique passwords for each system stop one leak spreading.\n4. **Check MFA is set up on her email.** Why: the NCSC top tips say to turn on 2SV if the account still has a password.\n5. **Set her PC to restart for updates as IT requests.** Why: updates fix weaknesses.\n\n**Why this works:** Mia stops relying on memory or paper, and each account is protected on its own.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Top tips for staying secure online",
+       "url": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online",
+       "source": "National Cyber Security Centre (NCSC)",
+       "section": "Start here: 5 essential actions to take today",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Three random words or #thinkrandom",
+       "url": "https://www.ncsc.gov.uk/blog-post/three-random-words-or-thinkrandom-0",
+       "source": "National Cyber Security Centre (NCSC)",
+       "section": "Three random words",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Multi-factor authentication for your corporate online services",
+       "url": "https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services",
+       "source": "National Cyber Security Centre (NCSC)",
+       "section": "In this guidance",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "article",
+       "title": "Cyber Essentials",
+       "url": "https://www.ncsc.gov.uk/cyberessentials/overview",
+       "source": "National Cyber Security Centre (NCSC)",
+       "section": "The 5 Cyber Essentials Technical Controls",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8
+      },
+      {
+       "type": "practice task",
+       "title": "Make a personal security checklist",
+       "instructions": "1. List five of your own (or made-up) accounts: work email, a work system, personal email, online banking, a shopping site.\n2. For each, note whether 2SV or MFA is on, and whether the password is unique.\n3. Write one three-random-words example that is NOT a real password you use.\n4. Note one device update you need to do.",
+       "doneWhen": "Five accounts checked, one example password that is not real, one update action.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the first of the NCSC's five essential actions?",
+       "kind": "choice",
+       "options": [
+        "Secure your email account using the strongest sign-in method available",
+        "Buy antivirus",
+        "Change all passwords monthly",
+        "Delete social media"
+       ],
+       "answer": "Secure your email account using the strongest sign-in method available",
+       "explain": "The NCSC lists securing your email account first."
+      },
+      {
+       "question": "What does the NCSC and Cyber Aware advise for passwords?",
+       "kind": "choice",
+       "options": [
+        "Three random words",
+        "Your pet's name",
+        "The same password everywhere",
+        "Eight digits only"
+       ],
+       "answer": "Three random words",
+       "explain": "The NCSC blog advises three random words."
+      },
+      {
+       "question": "Why is reusing a password risky?",
+       "kind": "choice",
+       "options": [
+        "Criminals may try a cracked password on your other accounts",
+        "It makes typing slower",
+        "It is illegal",
+        "It breaks the computer"
+       ],
+       "answer": "Criminals may try a cracked password on your other accounts",
+       "explain": "The NCSC blog explains this."
+      },
+      {
+       "question": "What does 2SV add to your password?",
+       "kind": "choice",
+       "options": [
+        "A second check, such as a code or app prompt",
+        "A longer password",
+        "A security question only",
+        "Nothing"
+       ],
+       "answer": "A second check, such as a code or app prompt",
+       "explain": "2-step verification adds a second step."
+      },
+      {
+       "question": "What does the NCSC say about updates?",
+       "kind": "choice",
+       "options": [
+        "Install them as soon as they're available and turn on automatic updates where possible",
+        "Avoid them",
+        "Install once a year",
+        "Only update phones"
+       ],
+       "answer": "Install them as soon as they're available and turn on automatic updates where possible",
+       "explain": "The NCSC top tips say this."
+      },
+      {
+       "question": "What is Cyber Essentials?",
+       "kind": "choice",
+       "options": [
+        "The minimum standard of cyber security recommended by the Government for organisations",
+        "A university degree",
+        "A password manager",
+        "An NHS job title"
+       ],
+       "answer": "The minimum standard of cyber security recommended by the Government for organisations",
+       "explain": "The NCSC page says this."
+      },
+      {
+       "question": "A colleague covering your shift asks for your MFA code. What should you do?",
+       "kind": "choice",
+       "options": [
+        "Refuse; never share login details or codes",
+        "Share it once",
+        "Write it on a note",
+        "Email it to them"
+       ],
+       "answer": "Refuse; never share login details or codes",
+       "explain": "The lesson's NHS steps say never share logins or MFA codes."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "Explain to a colleague why three random words plus 2SV is safer than a complex password reused everywhere.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Free and paid training and certificates",
+     "minutes": 45,
+     "outcomes": [
+      "By the end you can describe the NHS Data Security Awareness e-learning and its pass mark.",
+      "By the end you can name two free NCSC training options.",
+      "By the end you can state the status and UK price of ISC2 CC, as checked.",
+      "By the end you can describe the BCS Foundation Certificate in Data Protection exam and price.",
+      "By the end you can plan a free-first training path for an admin career."
+     ],
+     "details": "## Free training first\n\n**1. NHS Data Security Awareness (e-LfH).** NHS staff complete this every year. The DSPT's [8.1 e-Learning – data security awareness – frequently asked questions](https://www.dsptoolkit.nhs.uk/Help/30) says the learning is split into four modules plus a welcome module. It says \"Each module takes around 20 minutes to complete, can be completed in any order and concludes with an assessment.\" The modules are: Introduction to data security awareness; Introduction to the law; Data security - protecting information; Breaches and incidents. \"The pass mark is 80% for each of the four modules.\" A certificate is issued after all five modules. The FAQ asks \"Is there a cost to access the learning?\" and its answer is no. You can self-register on e-learning for healthcare (e-LfH), or your organisation may give access through the Electronic Staff Record (ESR).\n\n**2. Caldicott e-learning.** The same FAQ says the UK Caldicott Guardian Council has \"developed a free E-learning programme\", with a module for all staff.\n\n**3. NCSC Top Tips for Staff.** The NCSC's [Free online cyber security training for small orgs](https://www.ncsc.gov.uk/information/top-tips-for-staff) page says \"It is completely free, easy to use, and takes less than 30 minutes to complete.\" It also says \"No login is required - just click on the link and start learning.\" It is aimed at small organisations \"but can be applied to any organisation, regardless of size or sector.\"\n\n**4. NCSC video for school staff.** The NCSC's [Cyber security training for school staff](https://www.ncsc.gov.uk/information/cyber-security-training-schools) page says it \"has produced free cyber security training\" and offers \"a self-learn video\" on YouTube, with a certificate. It is made for schools, but the content on phishing and passwords applies to any office. The video ([NCSC Cyber security training for school staff](https://www.youtube.com/watch?v=pP2VKWSagE0)) is about 37 minutes long, published by NCSC_HMG on 26 April 2021 (checked 2026-12-16).\n\nNo official free video from the ICO or e-LfH was found for this course when checked on 2026-12-16.\n\n## Paid certificates (optional, never required)\n\n**ISC2 Certified in Cybersecurity (CC).** The [CC Certified in Cybersecurity Certification](https://www.isc2.org/certifications/cc) page describes it as \"No Experience Required\". ISC2's [One Million Certified in Cybersecurity](https://www.isc2.org/landing/1mcc) page says the free programme \"has Concluded\": \"ISC2 is concluding new enrollments effective May 20, 2026.\" People already holding a valid exam code \"may schedule and sit for the exam by December 31, 2026.\" ISC2's [ISC2 Exam Costs & Certification Pricing](https://www.isc2.org/register-for-exam/isc2-exam-pricing) page lists the UK standard registration exam price for CC as GBP 161.19 (as of 2026-12-16). There is also a yearly fee: \"For members who only hold our CC certification, the AMF is U.S. $50.\" ([ISC2 Annual Maintenance Fees (AMF): Cost & FAQs](https://www.isc2.org/policies-procedures/amfs-overview)).\n\n**BCS Foundation Certificate in Data Protection.** The [BCS Foundation Certificate in Data Protection](https://www.bcs.org/qualifications-and-certifications/certifications-for-professionals/information-security-and-data-protection-certifications/bcs-foundation-certificate-in-data-protection/) page says it is for \"Anyone who needs to understand data protection and GDPR in particular.\" The exam is a \"One hour ‘closed book’ examination with 40 multiple choice questions\" and the \"Pass mark is 26/40 (65%)\". BCS suggests \"around 30 hours of study\" and says \"The syllabus and specimen papers are free from BCS.\" The BCS [BCS Professional Certifications Price List 2026 (PDF)](https://www.bcs.org/media/yqhm4px0/professional-certifications-pricelist.pdf) (v1.1, April 2026) lists the exam cost as £165.00 excluding VAT, with optional remote proctor fees. The BCS page also says \"This qualification is not regulated by the following United Kingdom Regulators - Ofqual, Qualifications Wales, CCEA Regulation or SQA.\"\n\n**Course suggestion:** complete the free options first. They meet the NHS annual training need and give you the vocabulary for interviews. Consider a paid certificate only if a job you want asks for it.\n\n## Why it matters for jobs\n\nNHS Health Careers ([Information governance](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/information-governance)) lists typical pay bands, including \"IG administrators - bands 3 - 4\" and \"IG officers (including senior IG officers) - bands 4 - 6\". It says \"You could secure a post as an administrator in an IG or related department, allowing you to learn on the job.\" and \"IG qualifications, or other relevant professional qualifications, are usually required for senior positions.\"\n\nThe government report [Cyber security skills in the UK labour market 2025](https://www.gov.uk/government/publications/cyber-security-skills-in-the-uk-labour-market-2025) says \"Approximately 143,000 individuals were employed in cyber security roles across the UK economy, representing a 5% increase from the previous year.\" and \"Around half of UK businesses (49%) reported a basic technical cyber security skills gap\". It also says \"There were 32,370 core cyber job postings across the UK, representing a 33% decrease from the previous year.\" So skills are in demand inside ordinary jobs, even though specialist postings fell.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office (made up):**\n\n1. Check the expiry date of your Data Security Awareness certificate and book time to renew it.\n2. Save the certificate where you can show it at appraisal.\n3. Ask your IG team if they accept work shadowing, such as helping log SARs or breaches.\n4. Add the training and any certificate to your NHS Jobs profile.\n\n**In a corporate office (made up):**\n\n1. Complete the NCSC Top Tips for Staff and keep a note of the date.\n2. Offer to share the NCSC infographic at a team meeting.\n3. If the company wants a data protection lead, discuss the BCS certificate with your manager, and ask whether the company will pay.\n4. Link your past ERP support and access-control work to data protection on your CV.",
+     "keyTerms": [
+      {
+       "term": "e-LfH",
+       "meaning": "e-learning for healthcare, where NHS staff can self-register for the data security awareness course."
+      },
+      {
+       "term": "ESR",
+       "meaning": "Electronic Staff Record; some organisations give e-learning access through it."
+      },
+      {
+       "term": "Top Tips for Staff",
+       "meaning": "The NCSC's free cyber security training, under 30 minutes, no login."
+      },
+      {
+       "term": "ISC2 CC",
+       "meaning": "Certified in Cybersecurity: an entry-level paid certificate from ISC2."
+      },
+      {
+       "term": "AMF",
+       "meaning": "Annual Maintenance Fee charged by ISC2 to certificate holders."
+      },
+      {
+       "term": "BCS Foundation Certificate in Data Protection",
+       "meaning": "A paid data protection exam from BCS: 40 questions, one hour, pass mark 26/40."
+      },
+      {
+       "term": "Ofqual",
+       "meaning": "England's qualifications regulator; the BCS certificate says it is not regulated by Ofqual."
+      }
+     ],
+     "example": "**Situation (made up):** Sam is a Band 3 Higher Clerical Officer who wants to move into an IG administrator role within a year, with little budget.\n\n**What Sam plans, step by step:**\n\n1. **Renews the NHS Data Security Awareness training now** and saves the certificate. Why: it is free and needed every year.\n2. **Completes the NCSC Top Tips for Staff and the Caldicott e-learning.** Why: both are free and add to the evidence.\n3. **Downloads the free BCS syllabus** and studies the topics using this course and the ICO guides. Why: the syllabus is free, even though the exam costs money.\n4. **Asks the IG team about shadowing SAR logging for a month.** Why: NHS Health Careers says an IG administrator post lets you learn on the job.\n5. **Decides on a paid exam only if a target advert asks for it.** Why: paid certificates are optional.\n\n**Why this works:** Sam builds real evidence for free and spends money only when a job needs it.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Support",
+       "url": "https://www.dsptoolkit.nhs.uk/Help/30",
+       "source": "Data Security and Protection Toolkit (NHS England)",
+       "section": "8.1 e-Learning – data security awareness – frequently asked questions",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Free online cyber security training for small orgs",
+       "url": "https://www.ncsc.gov.uk/information/top-tips-for-staff",
+       "source": "National Cyber Security Centre (NCSC)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 30,
+       "section": "How to use the 'Top Tips for Staff' training",
+       "required": true
+      },
+      {
+       "type": "video",
+       "title": "NCSC Cyber security training for school staff",
+       "url": "https://www.youtube.com/watch?v=pP2VKWSagE0",
+       "source": "National Cyber Security Centre (NCSC)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 37,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "article",
+       "title": "Information governance",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/information-governance",
+       "source": "NHS Health Careers",
+       "section": "How to become an IG professional in the NHS",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Cyber security skills in the UK labour market 2025",
+       "url": "https://www.gov.uk/government/publications/cyber-security-skills-in-the-uk-labour-market-2025",
+       "source": "GOV.UK",
+       "section": "Cyber security skills in the UK labour market 2025",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "course",
+       "title": "CC Certified in Cybersecurity Certification",
+       "url": "https://www.isc2.org/certifications/cc",
+       "source": "ISC2",
+       "cost": "£161.19",
+       "checked": "2026-12-16",
+       "minutes": 60
+      },
+      {
+       "type": "course",
+       "title": "BCS Foundation Certificate in Data Protection",
+       "url": "https://www.bcs.org/qualifications-and-certifications/certifications-for-professionals/information-security-and-data-protection-certifications/bcs-foundation-certificate-in-data-protection/",
+       "source": "BCS, The Chartered Institute for IT",
+       "cost": "£165 + VAT",
+       "checked": "2026-12-16",
+       "minutes": 1800
+      },
+      {
+       "type": "practice task",
+       "title": "Plan your training path",
+       "instructions": "1. List the free training in this lesson and mark which you have done, with dates.\n2. Pick one made-up target job (for example IG administrator Band 4, or data protection assistant in a company).\n3. Write which free training supports it and why.\n4. Write whether a paid certificate is needed, and the price as checked.\n5. Set dates for the next three steps.",
+       "doneWhen": "A dated plan that starts with free training and only adds a paid exam if the target job needs it.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the pass mark for each module of the NHS data security awareness e-learning?",
+       "kind": "choice",
+       "options": [
+        "80%",
+        "50%",
+        "65%",
+        "100%"
+       ],
+       "answer": "80%",
+       "explain": "The DSPT FAQ says 80% for each of the four modules."
+      },
+      {
+       "question": "Is there a cost to access the NHS data security awareness e-learning?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, £20",
+        "Yes, £165",
+        "Only for managers"
+       ],
+       "answer": "No",
+       "explain": "The DSPT FAQ answers 'No.'"
+      },
+      {
+       "question": "How long does the NCSC Top Tips for Staff take?",
+       "kind": "choice",
+       "options": [
+        "Less than 30 minutes",
+        "About 3 days",
+        "About 30 hours",
+        "One year"
+       ],
+       "answer": "Less than 30 minutes",
+       "explain": "The NCSC says less than 30 minutes."
+      },
+      {
+       "question": "What is the status of ISC2's free One Million CC programme, as checked?",
+       "kind": "choice",
+       "options": [
+        "Concluded: new enrolments closed on May 20, 2026",
+        "Open to everyone",
+        "Never existed",
+        "Only for NHS staff"
+       ],
+       "answer": "Concluded: new enrolments closed on May 20, 2026",
+       "explain": "ISC2's page says the programme has concluded."
+      },
+      {
+       "question": "What was ISC2's UK standard exam price for CC, as checked on 2026-12-16?",
+       "kind": "choice",
+       "options": [
+        "GBP 161.19",
+        "GBP 606.69",
+        "Free",
+        "GBP 50"
+       ],
+       "answer": "GBP 161.19",
+       "explain": "The ISC2 pricing page lists GBP 161.19 for the CC exam in the UK."
+      },
+      {
+       "question": "What is the BCS Foundation Certificate in Data Protection pass mark?",
+       "kind": "choice",
+       "options": [
+        "26/40 (65%)",
+        "30/40",
+        "80%",
+        "50%"
+       ],
+       "answer": "26/40 (65%)",
+       "explain": "The BCS page says 26/40 (65%)."
+      },
+      {
+       "question": "What does BCS give for free?",
+       "kind": "choice",
+       "options": [
+        "The syllabus and specimen papers",
+        "The exam",
+        "A classroom course",
+        "The remote proctor"
+       ],
+       "answer": "The syllabus and specimen papers",
+       "explain": "BCS says the syllabus and specimen papers are free."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "Explain a free-first training plan for moving from clinic admin into an IG administrator role.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 25,
+     "details": "This test covers spotting and reporting phishing, passwords, 2-step verification and devices, and free and paid training and certificates. Facts and prices are as of 2026-12-16. You need 70% to pass. You can retake it after 2 days.\n\nContains public sector information licensed under the Open Government Licence v3.0. ICO, NCSC, GOV.UK and NHS England pages are used as sources; this course is not made or approved by them. All people, teams and organisations in examples are made up.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a cyber awareness briefing for a made-up team",
+       "instructions": "1. Write a one-page briefing for a made-up booking or procurement team.\n2. Include the five NCSC tell-tale signs and how to report at work.\n3. Include the five essential actions and the three-random-words tip.\n4. Include a payment or bank-detail check that uses a second type of communication.\n5. End with a free training list (with time each takes) and one optional paid certificate with its checked price.",
+       "doneWhen": "A one-page briefing with all five parts, sourced facts and prices marked 'as of 2026-12-16'.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the NCSC say phishing often aims to do?",
+       "kind": "choice",
+       "options": [
+        "Make you visit a website, or steal bank details or other personal information",
+        "Fix your computer",
+        "Give you a refund",
+        "Update your software"
+       ],
+       "answer": "Make you visit a website, or steal bank details or other personal information",
+       "explain": "The NCSC phishing page says this.",
+       "topic": "Spotting and reporting phishing"
+      },
+      {
+       "question": "Which NCSC tell-tale sign is about offers in short supply?",
+       "kind": "choice",
+       "options": [
+        "Scarcity",
+        "Authority",
+        "Emotion",
+        "Current events"
+       ],
+       "answer": "Scarcity",
+       "explain": "Scarcity covers things like tickets or money in short supply.",
+       "topic": "Spotting and reporting phishing"
+      },
+      {
+       "question": "What does the NCSC say about QR codes in emails?",
+       "kind": "choice",
+       "options": [
+        "Be wary: criminals increasingly use them in phishing emails",
+        "Always scan them",
+        "They are never used in scams",
+        "Only scan them at work"
+       ],
+       "answer": "Be wary: criminals increasingly use them in phishing emails",
+       "explain": "The NCSC warns about QR codes in phishing emails.",
+       "topic": "Spotting and reporting phishing"
+      },
+      {
+       "question": "How much does it cost to report a suspicious email to the NCSC?",
+       "kind": "choice",
+       "options": [
+        "It is free",
+        "£5",
+        "£10",
+        "It depends on the email"
+       ],
+       "answer": "It is free",
+       "explain": "The NCSC says it's free and only takes a minute.",
+       "topic": "Spotting and reporting phishing"
+      },
+      {
+       "question": "A supplier emails new bank details. Which check fits NCSC advice?",
+       "kind": "choice",
+       "options": [
+        "Phone them on the number you already hold",
+        "Reply to the email to confirm",
+        "Pay at once",
+        "Call the number in the email"
+       ],
+       "answer": "Phone them on the number you already hold",
+       "explain": "Use a second type of communication and trusted details.",
+       "topic": "Spotting and reporting phishing"
+      },
+      {
+       "question": "You gave out a password by mistake. What does the NCSC say to do?",
+       "kind": "choice",
+       "options": [
+        "Change the passwords on any accounts that use the same password",
+        "Nothing",
+        "Wait for a week",
+        "Post about it online"
+       ],
+       "answer": "Change the passwords on any accounts that use the same password",
+       "explain": "The NCSC 'If you've shared sensitive information' page says this.",
+       "topic": "Spotting and reporting phishing"
+      },
+      {
+       "question": "What tip does the NCSC suggest giving suppliers and customers?",
+       "kind": "choice",
+       "options": [
+        "Our bank details will not change at any point",
+        "Send us your password",
+        "Pay by gift card",
+        "Ignore our emails"
+       ],
+       "answer": "Our bank details will not change at any point",
+       "explain": "The NCSC phishing guidance gives this example.",
+       "topic": "Spotting and reporting phishing"
+      },
+      {
+       "question": "What does the NCSC recommend where available, for signing in to email?",
+       "kind": "choice",
+       "options": [
+        "A passkey",
+        "A shared password",
+        "No password",
+        "A pet's name"
+       ],
+       "answer": "A passkey",
+       "explain": "The top tips say use a passkey where available.",
+       "topic": "Passwords, 2-step verification and devices"
+      },
+      {
+       "question": "Which of the five essential actions helps you recover if your device is lost?",
+       "kind": "choice",
+       "options": [
+        "Back up your important data regularly",
+        "Use the same password",
+        "Turn off updates",
+        "Share your login"
+       ],
+       "answer": "Back up your important data regularly",
+       "explain": "Action 4 is about backups.",
+       "topic": "Passwords, 2-step verification and devices"
+      },
+      {
+       "question": "Which words should you avoid in a three-random-words password?",
+       "kind": "choice",
+       "options": [
+        "Words closely related to you, like family or pet names",
+        "Any nouns",
+        "Words longer than 5 letters",
+        "Words in English"
+       ],
+       "answer": "Words closely related to you, like family or pet names",
+       "explain": "The NCSC blog says avoid personal words.",
+       "topic": "Passwords, 2-step verification and devices"
+      },
+      {
+       "question": "Who is the NCSC's MFA guidance for corporate services written for?",
+       "kind": "choice",
+       "options": [
+        "Administrators managing access to online services",
+        "Children",
+        "Patients",
+        "Suppliers only"
+       ],
+       "answer": "Administrators managing access to online services",
+       "explain": "The guidance is for administrators.",
+       "topic": "Passwords, 2-step verification and devices"
+      },
+      {
+       "question": "Which four areas does the NCSC Top Tips for Staff cover?",
+       "kind": "choice",
+       "options": [
+        "Passwords, devices, phishing and reporting incidents",
+        "Law, finance, HR and sales",
+        "Coding, networks, servers and cloud",
+        "Retention, disposal, archive and FOI"
+       ],
+       "answer": "Passwords, devices, phishing and reporting incidents",
+       "explain": "The NCSC page lists those four areas.",
+       "topic": "Passwords, 2-step verification and devices"
+      },
+      {
+       "question": "How many technical controls is Cyber Essentials aligned to?",
+       "kind": "choice",
+       "options": [
+        "Five",
+        "Ten",
+        "Three",
+        "Eight"
+       ],
+       "answer": "Five",
+       "explain": "The NCSC says five technical controls.",
+       "topic": "Passwords, 2-step verification and devices"
+      },
+      {
+       "question": "What does NHS Data Security Standard 8 say?",
+       "kind": "choice",
+       "options": [
+        "No unsupported operating systems, software or internet browsers are used",
+        "All staff must buy laptops",
+        "Use any browser",
+        "Updates are optional"
+       ],
+       "answer": "No unsupported operating systems, software or internet browsers are used",
+       "explain": "Standard 8 bans unsupported software.",
+       "topic": "Passwords, 2-step verification and devices"
+      },
+      {
+       "question": "How many modules, including welcome, are needed for the e-LfH data security certificate?",
+       "kind": "choice",
+       "options": [
+        "Five",
+        "Four",
+        "Ten",
+        "One"
+       ],
+       "answer": "Five",
+       "explain": "The certificate is issued on completion of the five modules.",
+       "topic": "Free and paid training and certificates"
+      },
+      {
+       "question": "How long does each data security awareness module take?",
+       "kind": "choice",
+       "options": [
+        "Around 20 minutes",
+        "Around 3 hours",
+        "Around 1 day",
+        "Around 5 minutes"
+       ],
+       "answer": "Around 20 minutes",
+       "explain": "The DSPT FAQ says around 20 minutes.",
+       "topic": "Free and paid training and certificates"
+      },
+      {
+       "question": "Is a login needed for the NCSC Top Tips for Staff?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, an NHS login",
+        "Yes, a paid account",
+        "Yes, a smartcard"
+       ],
+       "answer": "No",
+       "explain": "The NCSC says no login is required.",
+       "topic": "Free and paid training and certificates"
+      },
+      {
+       "question": "What is the ISC2 AMF for people who hold only the CC?",
+       "kind": "choice",
+       "options": [
+        "U.S. $50",
+        "U.S. $135",
+        "Free",
+        "GBP 161.19"
+       ],
+       "answer": "U.S. $50",
+       "explain": "ISC2 says the AMF is U.S. $50 for CC-only holders.",
+       "topic": "Free and paid training and certificates"
+      },
+      {
+       "question": "How long is the BCS Foundation Certificate in Data Protection exam?",
+       "kind": "choice",
+       "options": [
+        "One hour, closed book, 40 multiple choice questions",
+        "Three hours, open book",
+        "30 minutes, 10 questions",
+        "A three-day practical"
+       ],
+       "answer": "One hour, closed book, 40 multiple choice questions",
+       "explain": "The BCS page describes this exam.",
+       "topic": "Free and paid training and certificates"
+      },
+      {
+       "question": "Which NHS Health Careers pay band range is given for IG administrators?",
+       "kind": "choice",
+       "options": [
+        "Bands 3 - 4",
+        "Bands 8 - 9",
+        "Bands 6 - 8",
+        "Band 1"
+       ],
+       "answer": "Bands 3 - 4",
+       "explain": "The Health Careers page lists bands 3 - 4.",
+       "topic": "Free and paid training and certificates"
+      },
+      {
+       "question": "What did the government report say about core cyber job postings?",
+       "kind": "choice",
+       "options": [
+        "They decreased by 33% from the previous year",
+        "They doubled",
+        "They stayed the same",
+        "They were not measured"
+       ],
+       "answer": "They decreased by 33% from the previous year",
+       "explain": "The report gives 32,370 postings, a 33% decrease.",
+       "topic": "Free and paid training and certificates"
+      },
+      {
+       "question": "Is the BCS Foundation Certificate in Data Protection regulated by Ofqual?",
+       "kind": "choice",
+       "options": [
+        "No, the BCS page says it is not",
+        "Yes",
+        "Only in Wales",
+        "Only in Scotland"
+       ],
+       "answer": "No, the BCS page says it is not",
+       "explain": "The BCS page says it is not regulated by Ofqual, Qualifications Wales, CCEA Regulation or SQA.",
+       "topic": "Free and paid training and certificates"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

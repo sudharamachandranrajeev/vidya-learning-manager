@@ -1,0 +1,1066 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Data protection, information governance and cyber awareness",
+  "goal": "Handle personal data lawfully and safely in the NHS or any office: UK GDPR, confidentiality, records and cyber awareness, with optional certificates.",
+  "overview": {
+   "job": "Any admin, digital, project or support role in the NHS or a company that handles personal or business data",
+   "personSpec": [
+    "Knows the UK GDPR principles, lawful bases and people's rights, and how to pass on a subject access request",
+    "Recognises a personal data breach and knows the 72-hour reporting rule",
+    "Applies the duty of confidentiality, the Caldicott Principles and the data security standards",
+    "Keeps, reviews and disposes of records to a retention schedule",
+    "Spots and reports phishing and keeps accounts and devices secure"
+   ],
+   "entryLevel": "No experience needed. Office or NHS admin experience helps.",
+   "hours": 14,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 3.5 hours\n- Module 3: about 3 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Complete your employer's annual data security training, read its information governance and records policies, and ask your IG lead who to contact about requests and breaches.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. UK GDPR and the Data Protection Act 2018",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers the core of UK data protection law that every NHS and office worker needs.\n\nYou will learn how to:\n\n- **spot personal data and special category data**, and apply the seven principles;\n- **name the seven lawful bases and the individual rights**, including the 2025 changes;\n- **recognise and route a subject access request** within the one-month limit;\n- **act fast on a personal data breach**, knowing the 72-hour and NHS 12-hour rules.\n\nEach lesson ends with why it matters for jobs and practical steps for both an NHS office and a corporate office. All facts come from the ICO, legislation.gov.uk, NHS England and GOV.UK, as of 2026-12-16. All people in the examples are made up.\n\nContains public sector information licensed under the Open Government Licence v3.0. ICO, NCSC, GOV.UK and NHS England pages are used as sources; this course is not made or approved by them. All people, teams and organisations in examples are made up.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "Personal data and the seven principles",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain what personal data is, using the ICO's test.",
+      "By the end you can name the special categories of personal data.",
+      "By the end you can list the seven data protection principles.",
+      "By the end you can say how pseudonymised, anonymous and deceased people's data are treated.",
+      "By the end you can apply data minimisation to a work spreadsheet."
+     ],
+     "details": "## What counts as personal data\n\nThe UK data protection rules only apply to personal data, so this is the first thing to check. The ICO's page [What is personal information: a guide](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/personal-information-what-is-it/what-is-personal-information-a-guide/) gives the core test: \"Personal data is information that relates to an identified or identifiable individual.\"\n\nThe ICO adds that \"What identifies an individual could be as simple as a name or a number or could include other identifiers such as an IP address or a cookie identifier, or other factors.\" So an NHS number, a hospital number, an employee number or a supplier contact's email address can all be personal data.\n\nThree points from the same ICO page often surprise people:\n\n- **Pseudonymised data is still personal data.** \"Information which has had identifiers removed or replaced in order to pseudonymise the data is still personal data for the purposes of UK GDPR.\" A tracker that swaps names for codes is still covered if someone can link the codes back.\n- **Truly anonymous data is not covered.** \"Information which is truly anonymous is not covered by the UK GDPR.\"\n- **Company data is not personal data,** but people inside companies can be. The ICO says \"Information about companies or public authorities is not personal data.\" It also says information about sole traders, employees, partners and directors may be personal data where they are individually identifiable.\n\n**People who have died.** The ICO says \"Information about a deceased person does not constitute personal data and therefore is not subject to the UK GDPR.\" In the NHS this is not the end of the story. NHS England's page [Information governance and data protection](https://www.england.nhs.uk/long-read/information-governance-and-data-protection/) says \"Data protection laws do not apply to deceased people, but the common law duty of confidentiality does apply.\" Module 2 covers that duty.\n\n## Special category data\n\nSome personal data needs extra care. The ICO page [What is special category data?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/special-category-data/what-is-special-category-data/) lists the special categories: data revealing racial or ethnic origin, political opinions, religious or philosophical beliefs or trade union membership; genetic data; biometric data (where used for identification); data concerning health; and data concerning a person's sex life or sexual orientation.\n\nHealth data is the big one in NHS admin work. A clinic list that shows who is booked into which specialty can reveal health information. The ICO also notes that financial details can feel sensitive but are not special category data: \"While other information may also be considered sensitive, such as a person's financial information, this doesn't raise the same fundamental issues.\"\n\n## The seven principles\n\nThe ICO's [A guide to the data protection principles](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/) says \"Article 5 of the UK GDPR sets out seven key principles which lie at the heart of the general data protection regime.\" You can read the law itself in [UK GDPR Article 5 (legislation.gov.uk)](https://www.legislation.gov.uk/eur/2016/679/article/5).\n\n| Principle | What it means in plain words (course summary) |\n|---|---|\n| (a) Lawfulness, fairness and transparency | Have a legal reason, treat people fairly and tell them what you do. |\n| (b) Purpose limitation | Collect data for a clear purpose and do not reuse it for something unrelated. |\n| (c) Data minimisation | Collect only what you need. |\n| (d) Accuracy | Keep data correct and fix errors. |\n| (e) Storage limitation | Do not keep data longer than needed. |\n| (f) Integrity and confidentiality (security) | Keep data safe from loss, damage and wrong access. |\n| Accountability | Be able to show you follow the principles. |\n\nThe plain-words column is this course's summary. The ICO's wording for accountability is: \"The controller shall be responsible for, and be able to demonstrate compliance with, paragraph 1 (‘accountability’).\"\n\nBreaking the principles is serious. The ICO says: \"This could mean a fine of up to £17.5 million, or 4% of your total worldwide annual turnover, whichever is higher.\"\n\n## Where the law sits\n\nThe UK GDPR works alongside the [Data Protection Act 2018](https://www.legislation.gov.uk/ukpga/2018/12/contents). The Act's contents page shows a part called \"General processing\" with a chapter on \"The UK GDPR\". The law changed again in 2025. The ICO page [Data (Use and Access) Act 2025](https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/) says \"On 19 June 2025 the Data (Use and Access) Act (DUAA) became law in the UK.\" Several ICO pages now carry a note that guidance is under review because of that Act, so always check the date on a page before you rely on it. Facts in this course are as of 2026-12-16.\n\n## Why it matters for jobs\n\nData protection is part of almost every admin job, not only specialist ones. NHS Health Careers lists \"an understanding of technology, security and how data is accessed and used in the NHS\" as a must-have skill on its [Information governance](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/information-governance) role page. A closed NHS Jobs advert, posted by an NHS foundation trust, for an [Information Governance Manager/Data Protection Officer](https://www.jobs.nhs.uk/candidate/jobadvert/C9158-26-0035) (Band 8a, posted 11 February 2026) asked for knowledge that \"includes data protection, records management, confidentiality and freedom of information requirements.\" BCS says its [BCS Foundation Certificate in Data Protection](https://www.bcs.org/qualifications-and-certifications/certifications-for-professionals/information-security-and-data-protection-certifications/bcs-foundation-certificate-in-data-protection/) is for \"Anyone who needs to understand data protection and GDPR in particular.\" Being able to spot personal data and name the principles helps you answer interview questions on confidentiality in both NHS and corporate roles.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office (made-up example: an outpatient booking team):**\n\n1. Before you build or share a waiting-list tracker, list the columns and mark which ones are personal data and which are health data.\n2. Remove columns you do not need for the task (data minimisation).\n3. If you replace names with codes, remember the tracker is still personal data while the key exists.\n4. Store the tracker only in the shared location your team has approved, not on a desktop or personal drive.\n5. Ask your information governance (IG) team if you are unsure.\n\n**In a corporate office (made-up example: an ERP support desk at a manufacturing firm):**\n\n1. When you log a support ticket, describe the fault without pasting customer or staff personal data unless it is needed.\n2. Treat supplier contacts' names, emails and phone numbers as personal data. Supplier company details alone are not.\n3. Check your company privacy notice so you know what purposes staff data is used for.\n4. Report any doubt to your data protection lead before sharing data with a vendor.",
+     "keyTerms": [
+      {
+       "term": "Personal data",
+       "meaning": "Information that relates to an identified or identifiable individual (ICO)."
+      },
+      {
+       "term": "Special category data",
+       "meaning": "Types of personal data the UK GDPR treats as more sensitive, such as health data."
+      },
+      {
+       "term": "Pseudonymised data",
+       "meaning": "Data where identifiers are removed or replaced; still personal data under the UK GDPR."
+      },
+      {
+       "term": "Anonymous data",
+       "meaning": "Data that truly cannot identify anyone; not covered by the UK GDPR."
+      },
+      {
+       "term": "Data minimisation",
+       "meaning": "Principle (c): only collect and use what you need for the purpose."
+      },
+      {
+       "term": "Accountability",
+       "meaning": "The controller is responsible for, and must be able to show, compliance with the principles."
+      },
+      {
+       "term": "UK GDPR",
+       "meaning": "The UK's main data protection law, read alongside the Data Protection Act 2018."
+      }
+     ],
+     "example": "**Situation (made up):** Priya is a Higher Clerical Officer in a made-up outpatient team. Her manager asks her to email a weekly list of patients waiting more than 18 weeks to a planning colleague.\n\n**What Priya does, step by step:**\n\n1. **Checks what the colleague needs.** They only need counts by specialty and week. Why: purpose limitation and data minimisation.\n2. **Builds a summary tab with counts only.** Why: counts by specialty with no names or numbers are far less risky than a patient list.\n3. **Checks the summary cannot identify anyone.** A specialty with one patient could still point to a person, so she groups very small numbers. Why: data is only outside the UK GDPR if it is truly anonymous.\n4. **Saves it in the team's approved shared folder** and sends a link, not an attachment. Why: integrity and confidentiality.\n5. **Keeps a note of what she shared and why.** Why: accountability.\n\n**Why this works:** Priya meets the need with the least personal data, and she can show what she did.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "What is personal information: a guide",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/personal-information-what-is-it/what-is-personal-information-a-guide/",
+       "source": "ICO (Information Commissioner's Office)",
+       "section": "What is personal information: a guide",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 12,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What is special category data?",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/special-category-data/what-is-special-category-data/",
+       "source": "ICO (Information Commissioner's Office)",
+       "section": "What are the 'special categories of personal data'?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "A guide to the data protection principles",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/",
+       "source": "ICO (Information Commissioner's Office)",
+       "section": "A guide to the data protection principles",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Mark up a made-up tracker",
+       "instructions": "1. Draw a made-up waiting-list tracker with 10 columns (for example name, NHS number, date of birth, specialty, referral date, clinic date, priority, postcode, consultant, notes).\n2. Mark each column: personal data, special category (health) data, or neither.\n3. For a weekly report to a planning team, cross out every column you do not need.\n4. Write which principle each change supports.",
+       "doneWhen": "Every column is marked, unneeded columns are removed, and each change names a principle.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the ICO's core test for personal data?",
+       "kind": "choice",
+       "options": [
+        "Information that relates to an identified or identifiable individual",
+        "Any information stored on a computer",
+        "Only names and addresses",
+        "Information about companies"
+       ],
+       "answer": "Information that relates to an identified or identifiable individual",
+       "explain": "The ICO says personal data is information that relates to an identified or identifiable individual."
+      },
+      {
+       "question": "Is pseudonymised data still personal data under the UK GDPR?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No, never",
+        "Only if it is printed",
+        "Only in the NHS"
+       ],
+       "answer": "Yes",
+       "explain": "The ICO says pseudonymised data is still personal data."
+      },
+      {
+       "question": "Which of these is special category data?",
+       "kind": "choice",
+       "options": [
+        "Data concerning health",
+        "A person's bank details",
+        "A company's address",
+        "A supplier's invoice total"
+       ],
+       "answer": "Data concerning health",
+       "explain": "Health data is a special category. The ICO says financial information is not."
+      },
+      {
+       "question": "Does the UK GDPR cover information about people who have died?",
+       "kind": "choice",
+       "options": [
+        "No, but in the NHS the common law duty of confidentiality still applies",
+        "Yes, in full",
+        "Only for 10 years",
+        "Only for health records"
+       ],
+       "answer": "No, but in the NHS the common law duty of confidentiality still applies",
+       "explain": "The ICO says it is not personal data; NHS England says the duty of confidentiality still applies."
+      },
+      {
+       "question": "How many key principles does Article 5 of the UK GDPR set out, per the ICO?",
+       "kind": "choice",
+       "options": [
+        "Seven",
+        "Five",
+        "Eight",
+        "Ten"
+       ],
+       "answer": "Seven",
+       "explain": "The ICO says Article 5 sets out seven key principles."
+      },
+      {
+       "question": "Which principle says collect only what you need?",
+       "kind": "choice",
+       "options": [
+        "Data minimisation",
+        "Accuracy",
+        "Accountability",
+        "Storage limitation"
+       ],
+       "answer": "Data minimisation",
+       "explain": "Principle (c) is data minimisation."
+      },
+      {
+       "question": "What is the highest fine level the ICO mentions for breaking the principles?",
+       "kind": "choice",
+       "options": [
+        "Up to £17.5 million or 4% of worldwide annual turnover, whichever is higher",
+        "Up to £500",
+        "Up to £1 million only",
+        "There are no fines"
+       ],
+       "answer": "Up to £17.5 million or 4% of worldwide annual turnover, whichever is higher",
+       "explain": "The ICO gives £17.5 million or 4% of turnover, whichever is higher."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "In your own words, explain the difference between pseudonymised and anonymous data, with one made-up work example of each.",
+       "criterion": ""
+      },
+      {
+       "id": "m1-d2",
+       "question": "Name the seven data protection principles and give one action for a spreadsheet tracker under each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Lawful basis and people's rights",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can list the seven lawful bases in the ICO's guide.",
+      "By the end you can explain why a lawful basis must be chosen and documented before use.",
+      "By the end you can name the eight individual rights in the ICO's guide.",
+      "By the end you can say which right is absolute for direct marketing.",
+      "By the end you can route a rights request to the right team at work."
+     ],
+     "details": "## Every use of personal data needs a lawful basis\n\nThe ICO's [A guide to lawful basis](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/a-guide-to-lawful-basis/) starts simply: \"You must have a valid lawful basis to handle personal information.\" It also says \"There are seven lawful bases available for you to use.\" The law is in [UK GDPR Article 6 (legislation.gov.uk)](https://www.legislation.gov.uk/eur/2016/679/article/6).\n\nThe ICO lists them as:\n\n| Basis | ICO summary |\n|---|---|\n| (a) Consent | The person has clearly given consent for a specific purpose. |\n| (b) Contract | Needed for a contract with the person, or steps they asked for before one. |\n| (c) Legal obligation | Needed to comply with the law (not contracts). |\n| (d) Vital interests | Needed to protect someone's life. |\n| (e) Public task | Needed for a task in the public interest or official functions with a clear basis in law. |\n| (ea) Recognised legitimate interest | Needed for one of the pre-approved purposes. |\n| (f) Legitimate interests | Needed for your or a third party's legitimate interests, unless the person's interests override them. |\n\nThe table wording is a short summary of the ICO page. Basis (ea) is new. It came from the Data (Use and Access) Act 2025, and the ICO updated this guidance on 2 April 2026 to reflect it. The ICO lists its pre-approved purposes as safeguarding vulnerable people, responding to emergencies, preventing or investigating crime, national security, public security and defence, and sharing information with an organisation that needs it for its public task at its request.\n\n**Public bodies.** For basis (ea) the ICO says \"This basis can’t apply if you’re a public authority processing personal information to perform your official tasks\". It makes the same point for basis (f). NHS bodies doing their official work will usually look at other bases, such as public task. Your IG team decides this, not you.\n\nThree rules from the ICO page are worth remembering:\n\n- \"You must determine your lawful basis before you start using the personal information and you must document it.\"\n- \"In particular, you can’t usually swap from consent to a different basis.\"\n- \"If you want to use special category data, you must identify both a lawful basis and an additional condition for using this type of information.\"\n\n**What necessary means.** The ICO says that necessary \"doesn’t mean that using the personal information has to be absolutely essential. However, it must be more than just useful and more than standard practice.\"\n\n## People's rights\n\nThe ICO's [A guide to individual rights](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/) lists the rights. In order they are:\n\n1. The right to be informed.\n2. The right of access.\n3. The right to rectification.\n4. The right to erasure.\n5. The right to restrict processing.\n6. The right to data portability.\n7. The right to object.\n8. Rights related to automated decision making including profiling.\n\nThe ICO describes the first two like this: \"Individuals have the right to be informed about the collection and use of their personal data.\" and \"Individuals have the right to access and receive a copy of their personal data, and other supplementary information.\"\n\nNot every right applies every time. The ICO says the lawful basis \"can also affect which rights are available to people.\" The ICO's [Right to erasure](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-erasure/) page explains when erasure applies. The ICO's lawful basis guide adds: \"However, people have the absolute right to object to the use of their information for the purposes of direct marketing, whatever lawful basis applies.\"\n\nLesson 3 covers the right of access (subject access requests) in detail.\n\n## Why it matters for jobs\n\nLawful basis and rights questions come up in IG, data, HR and customer service roles. NHS Health Careers says information governance staff spend time \"supporting and advising colleagues and external stakeholders on data protection, data sharing and confidentiality\" on its [Information governance](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/information-governance) page. The BCS page for the [BCS Foundation Certificate in Data Protection](https://www.bcs.org/qualifications-and-certifications/certifications-for-professionals/information-security-and-data-protection-certifications/bcs-foundation-certificate-in-data-protection/) says candidates gain \"an understanding of the new rights available to data subjects\". Knowing that the law changed in 2025, and checking the date on guidance, shows an employer that your knowledge is current.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office (made up):**\n\n1. If someone asks you to use patient data for something new, such as a survey list, do not just reuse the clinic list. Ask your manager or IG team what lawful basis applies.\n2. If a patient says 'please correct my address', log it and follow your team's process. That is the right to rectification.\n3. If a patient asks you to delete their record, do not delete anything yourself. Pass it to the IG team, because the right to erasure does not always apply.\n4. Point patients to the trust's privacy notice when they ask how their data is used.\n\n**In a corporate office (made up):**\n\n1. Before adding staff emails to a newsletter tool, ask whether the company has a lawful basis and a privacy notice that covers it.\n2. Honour any 'stop sending me marketing' request quickly: the right to object to direct marketing is absolute.\n3. If a customer asks to move their data to another provider, send it to the data protection lead as a possible portability request.\n4. Keep a short record of what you were asked and what you did.",
+     "keyTerms": [
+      {
+       "term": "Lawful basis",
+       "meaning": "One of the legal reasons in Article 6 of the UK GDPR that allows you to use personal data."
+      },
+      {
+       "term": "Public task",
+       "meaning": "Basis (e): processing needed for a task in the public interest or official functions with a clear basis in law."
+      },
+      {
+       "term": "Recognised legitimate interest",
+       "meaning": "Basis (ea), added by the Data (Use and Access) Act 2025, for pre-approved purposes."
+      },
+      {
+       "term": "Legitimate interests",
+       "meaning": "Basis (f); not available to public authorities doing their official tasks."
+      },
+      {
+       "term": "Right to rectification",
+       "meaning": "The right to have inaccurate personal data corrected, or completed if incomplete."
+      },
+      {
+       "term": "Right to erasure",
+       "meaning": "The right to have personal data erased in some circumstances."
+      },
+      {
+       "term": "Right to object",
+       "meaning": "The right to object to processing in some cases; absolute for direct marketing."
+      }
+     ],
+     "example": "**Situation (made up):** Tom works on an ERP support desk at a made-up engineering firm. A sales manager asks him to export all customer contacts from the system so marketing can email them about a new product.\n\n**What Tom does, step by step:**\n\n1. **Pauses before exporting.** Why: a new purpose needs a lawful basis decided before use.\n2. **Asks the data protection lead which basis covers marketing emails** and whether the privacy notice mentions it. Why: the basis must be documented, and people have the right to be informed.\n3. **Checks the system for contacts who said 'no marketing'.** Why: the right to object to direct marketing is absolute.\n4. **Exports only the fields marketing needs** (name, company, email). Why: data minimisation from Lesson 1.\n5. **Logs the request and the answer in the ticket.** Why: accountability.\n\n**Why this works:** Tom does not decide the legal question himself, but he makes sure it is asked and recorded before data moves.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "A guide to lawful basis",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/a-guide-to-lawful-basis/",
+       "source": "ICO (Information Commissioner's Office)",
+       "section": "What are the lawful bases?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "A guide to individual rights",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/",
+       "source": "ICO (Information Commissioner's Office)",
+       "section": "A guide to individual rights",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Right to erasure",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-erasure/",
+       "source": "ICO (Information Commissioner's Office)",
+       "section": "Right to erasure",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Match requests to rights",
+       "instructions": "1. Write five made-up requests from patients or customers (for example 'fix my date of birth', 'stop emailing me offers', 'what do you hold about me?').\n2. Name the right each one uses.\n3. Write who in your (made-up) organisation should handle it.\n4. Write one thing you must not do yourself for each.",
+       "doneWhen": "Five requests each matched to a right, a handler and a 'do not' action.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many lawful bases does the ICO's guide list?",
+       "kind": "choice",
+       "options": [
+        "Seven",
+        "Six",
+        "Four",
+        "Ten"
+       ],
+       "answer": "Seven",
+       "explain": "The ICO says there are seven lawful bases, including the new recognised legitimate interest."
+      },
+      {
+       "question": "Which lawful basis was added by the Data (Use and Access) Act 2025?",
+       "kind": "choice",
+       "options": [
+        "Recognised legitimate interest",
+        "Consent",
+        "Contract",
+        "Vital interests"
+       ],
+       "answer": "Recognised legitimate interest",
+       "explain": "Basis (ea), recognised legitimate interest, is the new one."
+      },
+      {
+       "question": "When must you decide your lawful basis?",
+       "kind": "choice",
+       "options": [
+        "Before you start using the personal information",
+        "After a complaint",
+        "Once a year",
+        "Only if the ICO asks"
+       ],
+       "answer": "Before you start using the personal information",
+       "explain": "The ICO says determine it before you start and document it."
+      },
+      {
+       "question": "Can a public authority rely on legitimate interests for its official tasks?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, always",
+        "Only for health data",
+        "Only with consent"
+       ],
+       "answer": "No",
+       "explain": "The ICO says this basis can't apply to public authorities performing official tasks."
+      },
+      {
+       "question": "What extra do you need to use special category data?",
+       "kind": "choice",
+       "options": [
+        "A lawful basis and an additional condition",
+        "Nothing extra",
+        "Only consent",
+        "A court order"
+       ],
+       "answer": "A lawful basis and an additional condition",
+       "explain": "The ICO says you need both a lawful basis and an additional condition."
+      },
+      {
+       "question": "Which right is absolute?",
+       "kind": "choice",
+       "options": [
+        "The right to object to direct marketing",
+        "The right of access",
+        "The right to portability",
+        "The right to restrict processing"
+       ],
+       "answer": "The right to object to direct marketing",
+       "explain": "The ICO says people have the absolute right to object to direct marketing."
+      },
+      {
+       "question": "A patient asks you to delete their record. What should an admin officer do?",
+       "kind": "choice",
+       "options": [
+        "Pass it to the IG team, as erasure does not always apply",
+        "Delete it at once",
+        "Ignore it",
+        "Tell them it is impossible"
+       ],
+       "answer": "Pass it to the IG team, as erasure does not always apply",
+       "explain": "The lesson's NHS steps say pass it on; the ICO explains erasure applies only in some cases."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Explain in plain words why an NHS trust doing its official work would not usually rely on legitimate interests.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Subject access requests (SARs)",
+     "minutes": 45,
+     "outcomes": [
+      "By the end you can recognise a SAR, including a verbal one.",
+      "By the end you can state the one-month time limit and when it can be extended.",
+      "By the end you can explain 'stopping the clock'.",
+      "By the end you can tell a SAR apart from an FOI request.",
+      "By the end you can follow safe first steps when a SAR arrives at work."
+     ],
+     "details": "## What a SAR is\n\nA subject access request (SAR) is how people use their right of access. The ICO's [A guide to subject access](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/subject-access-requests/a-guide-to-subject-access/) says: \"People have the right to access and obtain a copy of their personal information and other supplementary information.\" It adds: \"This is commonly referred to as a subject access request (SAR).\" The law is in [UK GDPR Article 15 (legislation.gov.uk)](https://www.legislation.gov.uk/eur/2016/679/article/15). The ICO updated this guidance on 16 July 2026 to reflect the Data (Use and Access) Act 2025.\n\n**How a SAR can arrive.** \"People can make SARs verbally or in writing, including via social media.\" The ICO also says \"A person does not need to use a specific form of words, refer to legislation or direct the request to a specific contact.\" So a patient who says at the front desk 'can I have a copy of everything you hold about me?' may have made a valid SAR. A third party, such as a solicitor or relative, can ask on someone's behalf, but they must show their authority.\n\n## The key rules\n\nFrom the ICO's guide:\n\n- **Fee:** \"In most circumstances, you cannot charge a fee to deal with a request.\"\n- **Time limit:** \"You must respond without undue delay, and within one month of receipt of the request.\"\n- **Extension:** \"You may extend the time limit by up to a further two months where necessary, if the request is complex or you receive a number of requests from the person.\" If you extend, you must tell the person and explain why within one month.\n- **Search:** \"You must make a reasonable and proportionate search for the requested information.\"\n- **Security:** \"You must take all reasonable steps to make sure you provide the information securely.\"\n- **Refusal:** \"You can only refuse to provide the information if an exemption or restriction applies (eg if the request is manifestly unfounded or excessive).\"\n\n**Identity.** The ICO's checklist includes understanding \"the steps we need to take to check the identity of the requester, if necessary.\" It also says \"you should only request formal identification if necessary.\" The ICO says \"The timescale for responding to a SAR does not start until you receive the information you requested.\" So ask early.\n\n**Stopping the clock.** If you genuinely need the person to clarify what they want, the ICO says \"the one-month time limit pauses on the day you request it and resumes the day after you receive it.\" It adds: \"This is known as ‘stopping the clock’.\" The ICO adds: \"You cannot force someone to narrow the scope of their request.\"\n\n**If you refuse.** The ICO says you must tell the person the reasons why, their right to complain to you, their right to complain to the ICO, and \"their ability to ask to enforce this right through the courts.\"\n\n## The public view\n\nThe ICO's page for the public, [Getting copies of your information (SAR)](https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/), explains the same right from the requester's side. Reading it helps you see what the person expects to happen.\n\n## SAR or FOI?\n\nA SAR is for a person's own personal data. A Freedom of Information (FOI) request is for other information held by a public body. The NHS Records Management Code's [Section 2: Records management obligations](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/records-management-obligations) page says: \"The Freedom of Information Act (FOIA) governs access to and management of non-personal public records.\" If someone asks for their own records, treat it as a SAR, not an FOI request.\n\n## How long SAR files are kept\n\nThe NHS retention schedule page [Appendix II: Retention schedule: Legal, complaints and information rights](https://digital.nhs.uk/data-and-information/information-governance/guidance/records-management-code-of-practice/appendix-ii/legal-complaints-and-information-rights) lists subject access requests, the response and subsequent correspondence at 3 years, and 6 years where there has been an appeal. Module 3 covers retention.\n\n## Why it matters for jobs\n\nSAR handling is named in NHS adverts. The closed [Information Governance Manager/Data Protection Officer](https://www.jobs.nhs.uk/candidate/jobadvert/C9158-26-0035) advert listed \"Subject Access Requests\" among its main duties. The National Data Guardian's report [Confidentiality Matters: Understanding inappropriate access to health and social records by staff](https://www.gov.uk/government/publications/understanding-inappropriate-access-to-health-and-care-records-by-staff/confidentiality-matters-understanding-inappropriate-access-to-health-and-social-records-by-staff) lists Subject Access Requests (SARs) among \"The most cited routes to detection\" of inappropriate access to records. Admin staff who can recognise a SAR and log it on time protect their organisation from complaints.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office (made up):**\n\n1. If a patient asks for 'everything you hold about me', log the date it was received. That date starts the one-month clock.\n2. Do not ask them to fill in a form before you accept it. A verbal request can be valid.\n3. Pass it the same day to your trust's subject access or IG team, using their process.\n4. If you are asked to search a system (for example, appointment history in the patient administration system), search fully and record where you looked.\n5. Never email records to a personal address without checking the team's secure method.\n\n**In a corporate office (made up):**\n\n1. A former employee emails HR asking for copies of their emails and appraisal notes. Log the date and pass it to the data protection lead.\n2. Help with the search across mailboxes and shared drives. Record the search terms used.\n3. Flag other people's personal data in the results so the lead can decide on redaction.\n4. Keep the request file in line with the company retention policy.",
+     "keyTerms": [
+      {
+       "term": "Subject access request (SAR)",
+       "meaning": "A request by a person for a copy of their own personal information."
+      },
+      {
+       "term": "Right of access",
+       "meaning": "The right to access and obtain a copy of your personal information and supplementary information."
+      },
+      {
+       "term": "One month",
+       "meaning": "The normal time limit to respond to a SAR, from receipt."
+      },
+      {
+       "term": "Stopping the clock",
+       "meaning": "The time limit pauses while you wait for a genuine clarification."
+      },
+      {
+       "term": "Manifestly unfounded or excessive",
+       "meaning": "A ground on which a SAR may be refused or a reasonable fee charged."
+      },
+      {
+       "term": "Freedom of Information (FOI)",
+       "meaning": "A route to non-personal information held by public bodies; not for your own data."
+      }
+     ],
+     "example": "**Situation (made up):** On Monday 2 March, a patient phones the outpatient booking line and says: 'I want copies of all my letters and appointment records.'\n\n**What the booking clerk does, step by step:**\n\n1. **Recognises it as a SAR.** Why: it is a request for the caller's own information, and it can be verbal.\n2. **Notes the date, time, caller's details and exactly what they asked for.** Why: the one-month limit runs from receipt.\n3. **Tells the patient the request will go to the trust's access team, who may contact them to confirm identity.** Why: identity checks should be reasonable and only formal if necessary.\n4. **Sends the note to the access team the same day using the approved route.** Why: delay eats into the month.\n5. **Does not post or email any records herself.** Why: the information must be provided securely and checked for other people's data.\n\n**Why this works:** The request is captured on day one and handled by the people trained to handle it.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "A guide to subject access",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/subject-access-requests/a-guide-to-subject-access/",
+       "source": "ICO (Information Commissioner's Office)",
+       "section": "What should we consider when responding to a request?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Getting copies of your information (SAR)",
+       "url": "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/",
+       "source": "ICO (Information Commissioner's Office)",
+       "section": "Getting copies of your information (SAR)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 8
+      },
+      {
+       "type": "practice task",
+       "title": "Build a SAR log",
+       "instructions": "1. Make a made-up SAR log in a spreadsheet with columns: received date, how received, requester type, ID needed (Y/N), clarification asked date, clarification received date, due date, extended (Y/N), sent date.\n2. Add three made-up requests, one of which needs clarification.\n3. Work out each due date by hand using the one-month rule and the clock-stop.\n4. Write one line on how the file will be kept and for how long (use the NHS retention schedule).",
+       "doneWhen": "The log has three rows with correct due dates, one clock-stop, and a retention note.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Can a SAR be made verbally?",
+       "kind": "choice",
+       "options": [
+        "Yes, verbally or in writing, including via social media",
+        "No, only on a form",
+        "Only by letter",
+        "Only by email"
+       ],
+       "answer": "Yes, verbally or in writing, including via social media",
+       "explain": "The ICO says SARs can be verbal or in writing, including via social media."
+      },
+      {
+       "question": "What is the normal time limit for a SAR?",
+       "kind": "choice",
+       "options": [
+        "One month from receipt",
+        "40 days",
+        "3 months",
+        "1 year"
+       ],
+       "answer": "One month from receipt",
+       "explain": "The ICO says within one month of receipt."
+      },
+      {
+       "question": "By how much can the time limit be extended?",
+       "kind": "choice",
+       "options": [
+        "Up to a further two months, where necessary",
+        "Up to a year",
+        "Not at all",
+        "By one week"
+       ],
+       "answer": "Up to a further two months, where necessary",
+       "explain": "The ICO allows up to two more months for complex or multiple requests."
+      },
+      {
+       "question": "Can you usually charge a fee for a SAR?",
+       "kind": "choice",
+       "options": [
+        "No, in most circumstances you cannot",
+        "Yes, always £10",
+        "Yes, £50",
+        "Only for paper copies"
+       ],
+       "answer": "No, in most circumstances you cannot",
+       "explain": "The ICO says in most circumstances you cannot charge a fee."
+      },
+      {
+       "question": "What happens to the time limit when you ask for a genuine clarification?",
+       "kind": "choice",
+       "options": [
+        "It pauses until the answer arrives",
+        "It restarts at one year",
+        "Nothing",
+        "The request is cancelled"
+       ],
+       "answer": "It pauses until the answer arrives",
+       "explain": "This is 'stopping the clock'."
+      },
+      {
+       "question": "A patient asks for copies of their own appointment letters. Which route applies?",
+       "kind": "choice",
+       "options": [
+        "Subject access request",
+        "Freedom of Information request",
+        "No route",
+        "A complaint"
+       ],
+       "answer": "Subject access request",
+       "explain": "Requests for your own personal data are SARs; FOI is for non-personal public records."
+      },
+      {
+       "question": "How long does the NHS retention schedule say to keep a SAR file with no appeal?",
+       "kind": "choice",
+       "options": [
+        "3 years",
+        "6 months",
+        "20 years",
+        "Forever"
+       ],
+       "answer": "3 years",
+       "explain": "The legal, complaints and information rights schedule gives 3 years."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d4",
+       "question": "A caller says 'I want everything you've got on me'. Talk through your first five actions in order.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l4",
+     "title": "Personal data breaches and the 72-hour rule",
+     "minutes": 45,
+     "outcomes": [
+      "By the end you can define a personal data breach in the ICO's words.",
+      "By the end you can state the 72-hour reporting rule and when it applies.",
+      "By the end you can explain when affected people must be told.",
+      "By the end you can describe the NHS 12-hour internal reporting expectation.",
+      "By the end you can take the right first steps after a mistake at work."
+     ],
+     "details": "## What a personal data breach is\n\nMany people think a breach means hacking. The ICO's [Personal data breaches: a guide](https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/) gives a wider definition: \"A personal data breach means a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data.\" It also says \"This includes breaches that are the result of both accidental and deliberate causes.\"\n\nThe ICO's examples include:\n\n- sending personal data to an incorrect recipient;\n- computing devices containing personal data being lost or stolen;\n- alteration of personal data without permission.\n\nIn short, the ICO says there is a breach \"whenever any personal data is accidentally lost, destroyed, corrupted or disclosed\". A clinic letter posted to the wrong address, or a spreadsheet emailed to the wrong person with the same first name, is a breach.\n\n## The 72-hour rule\n\nThe ICO says organisations must report certain breaches to the regulator: \"You must do this within 72 hours of becoming aware of the breach, where feasible.\" The law is [UK GDPR Article 33 (legislation.gov.uk)](https://www.legislation.gov.uk/eur/2016/679/article/33). The ICO also says \"You must report a notifiable breach to the ICO without undue delay, but not later than 72 hours after becoming aware of it. If you take longer than this, you must give reasons for the delay.\"\n\nNot every breach must be reported. The ICO says \"If a risk is likely, you must notify the ICO; if a risk is unlikely, you don’t have to report it.\" But: \"You must also keep a record of any personal data breaches, regardless of whether you are required to notify.\"\n\nIf you do not have all the facts yet, you can report in phases. The ICO says you \"must still notify us of the breach when you become aware of it, and submit further information as soon as possible.\"\n\n## Telling the people affected\n\n\"If the breach is likely to result in a high risk of adversely affecting individuals’ rights and freedoms, you must also inform those individuals without undue delay.\" The law is [UK GDPR Article 34 (legislation.gov.uk)](https://www.legislation.gov.uk/eur/2016/679/article/34). The ICO gives a hospital example: accidental disclosure of patient records \"is likely to result in a high risk to their rights and freedoms, so they would need to be informed about the breach.\"\n\n## Your part: report it fast, inside\n\nYou are rarely the person who reports to the ICO. Your job is to tell the right person in your organisation quickly. The ICO's checklist includes: \"Our staff know how to escalate a security incident to the appropriate person or team in our organisation to determine whether a breach has occurred.\"\n\nIn the NHS there is an extra, stricter internal timescale. Data Security Standard 6 in the National Data Guardian's [Review of Data Security, Consent and Opt-Outs (PDF)](https://assets.publishing.service.gov.uk/media/5a7502feed915d3c7d529b39/data-security-review.PDF) says \"Action is taken immediately following a data breach or a near miss, with a report made to senior management within 12 hours of detection.\" Module 2 covers the 10 standards.\n\nThe 72 hours count from when the organisation becomes aware, so a delay by one member of staff eats into everyone's time.\n\n## A note on PECR\n\nPECR (the Privacy and Electronic Communications Regulations) covers electronic marketing and some communications services. The ICO's breach page notes: \"the Data Use and Access Act changes the reporting timescales for breach reports under PECR from 24 hours to 72 hours after becoming aware of the breach.\" Most admin staff will not deal with PECR breaches directly.\n\n## Why it matters for jobs\n\nThe NHS Health Careers [Information governance](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/information-governance) page says: \"Vital to your role is supporting your organisation’s response to data breaches.\" Data Security Standard 2 expects all staff to understand \"their personal accountability for deliberate or avoidable breaches\". Employers in every sector want staff who own up to mistakes quickly.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office (made up):**\n\n1. You notice you attached the wrong patient's letter to an email. Stop and do not send anything else.\n2. Try to recall the email if your system allows it, and ask the recipient to delete it and confirm. Do not try to cover it up.\n3. Report it straight away through your trust's incident reporting system and tell your manager. The NHS standard expects a report to senior management within 12 hours.\n4. Write down the facts: what, when, who received it, what data was in it.\n5. Let the IG team decide whether the ICO must be told within 72 hours.\n\n**In a corporate office (made up):**\n\n1. A laptop with an unencrypted supplier price file and staff contact list is left on a train. Tell IT and your manager at once.\n2. IT may be able to lock or wipe the device remotely.\n3. Record the facts for the data protection lead.\n4. The lead decides whether the risk means the ICO and the people affected must be told.",
+     "keyTerms": [
+      {
+       "term": "Personal data breach",
+       "meaning": "A breach of security leading to accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data."
+      },
+      {
+       "term": "72 hours",
+       "meaning": "The latest time to report a notifiable breach to the ICO after becoming aware of it, where feasible."
+      },
+      {
+       "term": "Notifiable breach",
+       "meaning": "A breach likely to result in a risk to people's rights and freedoms."
+      },
+      {
+       "term": "High risk",
+       "meaning": "A higher threshold: when reached, the people affected must also be told without undue delay."
+      },
+      {
+       "term": "Near miss",
+       "meaning": "An event that could have caused a breach but did not; the NHS standards treat it like a breach for reporting to senior management."
+      },
+      {
+       "term": "PECR",
+       "meaning": "The Privacy and Electronic Communications Regulations; breach reports under PECR now also have 72 hours."
+      }
+     ],
+     "example": "**Situation (made up):** At 4.30pm on a Friday, Alex, an admin officer in a made-up community clinic, realises he emailed a clinic list with 40 patients' names and appointment types to an outside supplier instead of the clinic manager.\n\n**What Alex does, step by step:**\n\n1. **Stops and tries to recall the email.** Why: containing the breach comes first.\n2. **Phones the supplier, asks them to delete it and confirm by email.** Why: this reduces risk to patients and gives evidence.\n3. **Reports it on the trust's incident system before going home and tells his manager.** Why: the NHS standard expects a report to senior management within 12 hours.\n4. **Writes down the facts: time, recipient, number of patients, types of data.** Why: the IG team needs these to assess risk.\n5. **Leaves the ICO decision to the IG team.** Why: they judge whether the breach is notifiable within 72 hours of the trust becoming aware.\n\n**Why this works:** The breach is contained and reported the same day, so the trust has as much of the 72 hours as possible to decide.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Personal data breaches: a guide",
+       "url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/",
+       "source": "ICO (Information Commissioner's Office)",
+       "section": "How much time do we have to report a breach?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Review of data security, consent and opt-outs",
+       "url": "https://www.gov.uk/government/publications/review-of-data-security-consent-and-opt-outs",
+       "source": "National Data Guardian (GOV.UK)",
+       "section": "Documents",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Write a breach report",
+       "instructions": "1. Choose one made-up breach (wrong email recipient, lost paper list, or a shared spreadsheet with the wrong access).\n2. Write a short internal report: what happened, when, when you noticed, data involved, number of people, what you did to contain it.\n3. Write whether you think the risk is unlikely, likely or high, and why, using the ICO examples.\n4. Note the deadlines: 12 hours to senior management (NHS standard) and 72 hours to the ICO if notifiable.",
+       "doneWhen": "A complete report with facts, containment steps, a risk view and both deadlines.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which of these is a personal data breach, per the ICO?",
+       "kind": "choice",
+       "options": [
+        "Sending personal data to an incorrect recipient",
+        "Sending a letter to the right patient",
+        "Saving a file in the approved folder",
+        "Shredding old forms under policy"
+       ],
+       "answer": "Sending personal data to an incorrect recipient",
+       "explain": "The ICO lists sending personal data to an incorrect recipient."
+      },
+      {
+       "question": "What is the latest time to report a notifiable breach to the ICO?",
+       "kind": "choice",
+       "options": [
+        "72 hours after becoming aware, where feasible",
+        "24 hours after it happened",
+        "One month",
+        "Only when the investigation ends"
+       ],
+       "answer": "72 hours after becoming aware, where feasible",
+       "explain": "The ICO says without undue delay and not later than 72 hours after becoming aware."
+      },
+      {
+       "question": "Must every breach be reported to the ICO?",
+       "kind": "choice",
+       "options": [
+        "No, only where a risk is likely, but all breaches must be recorded",
+        "Yes, every one",
+        "No, and none need recording",
+        "Only paper breaches"
+       ],
+       "answer": "No, only where a risk is likely, but all breaches must be recorded",
+       "explain": "The ICO says report if a risk is likely, and keep a record of all breaches."
+      },
+      {
+       "question": "When must the people affected be told?",
+       "kind": "choice",
+       "options": [
+        "When the breach is likely to result in a high risk to them",
+        "Never",
+        "Always, for every breach",
+        "Only after a court case"
+       ],
+       "answer": "When the breach is likely to result in a high risk to them",
+       "explain": "The ICO and Article 34 say inform them without undue delay if there is a high risk."
+      },
+      {
+       "question": "What internal reporting time does NHS Data Security Standard 6 set?",
+       "kind": "choice",
+       "options": [
+        "A report to senior management within 12 hours of detection",
+        "Within 72 hours",
+        "Within one month",
+        "At the next team meeting"
+       ],
+       "answer": "A report to senior management within 12 hours of detection",
+       "explain": "Standard 6 says a report to senior management within 12 hours of detection."
+      },
+      {
+       "question": "You emailed the wrong patient's letter. Which response follows the lesson's steps?",
+       "kind": "choice",
+       "options": [
+        "Stop and try to recall it, then report it",
+        "Delete your sent copy and say nothing",
+        "Wait to see if anyone complains",
+        "Email it again to the right person only"
+       ],
+       "answer": "Stop and try to recall it, then report it",
+       "explain": "Contain it, then report it at once."
+      },
+      {
+       "question": "Can you report a breach to the ICO before you have all the facts?",
+       "kind": "choice",
+       "options": [
+        "Yes, information can be given in phases",
+        "No, you must wait until you know everything",
+        "Only by post",
+        "Only after 72 hours"
+       ],
+       "answer": "Yes, information can be given in phases",
+       "explain": "The ICO says Article 33(4) allows information in phases."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d5",
+       "question": "Explain to a new colleague why a 'small' misdirected email still needs reporting the same day.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers personal data and the seven principles, lawful basis and rights, subject access requests, and personal data breaches. Facts are as of 2026-12-16. You need 70% to pass. You can retake it after 2 days.\n\nContains public sector information licensed under the Open Government Licence v3.0. ICO, NCSC, GOV.UK and NHS England pages are used as sources; this course is not made or approved by them. All people, teams and organisations in examples are made up.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a one-page data protection card for your desk",
+       "instructions": "1. Write the ICO definition of personal data and list the special categories.\n2. List the seven principles with one action each for a spreadsheet tracker.\n3. Write the SAR rules: verbal is valid, one month, up to two more months, no fee in most cases, stop-the-clock.\n4. Write the breach rules: report inside at once (NHS: 12 hours to senior management), ICO within 72 hours if notifiable, tell people if high risk.\n5. Add your (made-up) organisation's IG or data protection contact.",
+       "doneWhen": "One page with all five parts, correct numbers and a named (made-up) contact.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the ICO say about truly anonymous information?",
+       "kind": "choice",
+       "options": [
+        "It is not covered by the UK GDPR",
+        "It is special category data",
+        "It must be deleted",
+        "It is always personal data"
+       ],
+       "answer": "It is not covered by the UK GDPR",
+       "explain": "Truly anonymous information is not covered.",
+       "topic": "Personal data and the seven principles"
+      },
+      {
+       "question": "Which of these is NOT special category data?",
+       "kind": "choice",
+       "options": [
+        "Financial information",
+        "Health data",
+        "Genetic data",
+        "Trade union membership"
+       ],
+       "answer": "Financial information",
+       "explain": "The ICO says financial information is not special category data.",
+       "topic": "Personal data and the seven principles"
+      },
+      {
+       "question": "Which principle is about keeping data no longer than needed?",
+       "kind": "choice",
+       "options": [
+        "Storage limitation",
+        "Accuracy",
+        "Purpose limitation",
+        "Lawfulness"
+       ],
+       "answer": "Storage limitation",
+       "explain": "Principle (e) is storage limitation.",
+       "topic": "Personal data and the seven principles"
+      },
+      {
+       "question": "Is information about a company, such as its registered address, personal data?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only if it is in the NHS",
+        "Only on paper"
+       ],
+       "answer": "No",
+       "explain": "The ICO says information about companies is not personal data.",
+       "topic": "Personal data and the seven principles"
+      },
+      {
+       "question": "Which principle requires you to show you comply?",
+       "kind": "choice",
+       "options": [
+        "Accountability",
+        "Accuracy",
+        "Data minimisation",
+        "Transparency"
+       ],
+       "answer": "Accountability",
+       "explain": "Accountability means being able to demonstrate compliance.",
+       "topic": "Personal data and the seven principles"
+      },
+      {
+       "question": "When did the Data (Use and Access) Act become law?",
+       "kind": "choice",
+       "options": [
+        "19 June 2025",
+        "25 May 2018",
+        "1 January 2021",
+        "16 July 2026"
+       ],
+       "answer": "19 June 2025",
+       "explain": "The ICO says 19 June 2025.",
+       "topic": "Personal data and the seven principles"
+      },
+      {
+       "question": "What does the ICO say 'necessary' means for a lawful basis?",
+       "kind": "choice",
+       "options": [
+        "More than just useful and more than standard practice",
+        "Absolutely essential",
+        "Convenient",
+        "Cheaper"
+       ],
+       "answer": "More than just useful and more than standard practice",
+       "explain": "The ICO says it must be more than just useful.",
+       "topic": "Lawful basis and people's rights"
+      },
+      {
+       "question": "Which lawful basis covers needing data to protect someone's life?",
+       "kind": "choice",
+       "options": [
+        "Vital interests",
+        "Contract",
+        "Consent",
+        "Public task"
+       ],
+       "answer": "Vital interests",
+       "explain": "Basis (d) is vital interests.",
+       "topic": "Lawful basis and people's rights"
+      },
+      {
+       "question": "Can you usually swap from consent to a different lawful basis later?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, any time",
+        "Only once a year",
+        "Only with ICO approval"
+       ],
+       "answer": "No",
+       "explain": "The ICO says you can't usually swap from consent.",
+       "topic": "Lawful basis and people's rights"
+      },
+      {
+       "question": "Which right lets a person get inaccurate data corrected?",
+       "kind": "choice",
+       "options": [
+        "Right to rectification",
+        "Right to portability",
+        "Right to object",
+        "Right to be informed"
+       ],
+       "answer": "Right to rectification",
+       "explain": "Rectification covers inaccurate or incomplete data.",
+       "topic": "Lawful basis and people's rights"
+      },
+      {
+       "question": "Which right lets people reuse their data across different services?",
+       "kind": "choice",
+       "options": [
+        "Right to data portability",
+        "Right of access",
+        "Right to erasure",
+        "Right to restrict processing"
+       ],
+       "answer": "Right to data portability",
+       "explain": "The ICO describes portability this way.",
+       "topic": "Lawful basis and people's rights"
+      },
+      {
+       "question": "A customer says 'stop sending me offers'. Which right is that?",
+       "kind": "choice",
+       "options": [
+        "Right to object to direct marketing",
+        "Right of access",
+        "Right to rectification",
+        "Right to portability"
+       ],
+       "answer": "Right to object to direct marketing",
+       "explain": "This right is absolute.",
+       "topic": "Lawful basis and people's rights"
+      },
+      {
+       "question": "Does a SAR need specific words or a reference to the law?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only if written",
+        "Only if from a solicitor"
+       ],
+       "answer": "No",
+       "explain": "The ICO says no specific form of words is needed.",
+       "topic": "Subject access requests (SARs)"
+      },
+      {
+       "question": "Who can make a SAR on someone else's behalf?",
+       "kind": "choice",
+       "options": [
+        "A third party with the appropriate authority",
+        "Anyone who asks",
+        "Only the police",
+        "No one"
+       ],
+       "answer": "A third party with the appropriate authority",
+       "explain": "The ICO says a third party with authority can.",
+       "topic": "Subject access requests (SARs)"
+      },
+      {
+       "question": "If you extend a SAR deadline, when must you tell the person?",
+       "kind": "choice",
+       "options": [
+        "Within one month of receiving the request",
+        "At the end of the extension",
+        "Never",
+        "After three months"
+       ],
+       "answer": "Within one month of receiving the request",
+       "explain": "The ICO says tell them and explain why within one month.",
+       "topic": "Subject access requests (SARs)"
+      },
+      {
+       "question": "What kind of search must you make for a SAR?",
+       "kind": "choice",
+       "options": [
+        "Reasonable and proportionate",
+        "Every possible place, however costly",
+        "Only the main system",
+        "None"
+       ],
+       "answer": "Reasonable and proportionate",
+       "explain": "The ICO says a reasonable and proportionate search.",
+       "topic": "Subject access requests (SARs)"
+      },
+      {
+       "question": "If you refuse a SAR, what must you tell the person?",
+       "kind": "choice",
+       "options": [
+        "The reasons why, their rights to complain to you and the ICO, and their ability to go to court",
+        "Nothing",
+        "Only to try again next year",
+        "To make an FOI request"
+       ],
+       "answer": "The reasons why, their rights to complain to you and the ICO, and their ability to go to court",
+       "explain": "The ICO lists the reasons, both complaint routes and the courts.",
+       "topic": "Subject access requests (SARs)"
+      },
+      {
+       "question": "Which law governs access to non-personal public records?",
+       "kind": "choice",
+       "options": [
+        "The Freedom of Information Act",
+        "The UK GDPR Article 15",
+        "The Limitation Act",
+        "PECR"
+       ],
+       "answer": "The Freedom of Information Act",
+       "explain": "The Records Management Code says the FOIA covers non-personal public records.",
+       "topic": "Subject access requests (SARs)"
+      },
+      {
+       "question": "Does a breach include accidental causes?",
+       "kind": "choice",
+       "options": [
+        "Yes, both accidental and deliberate",
+        "No, only hacking",
+        "Only deliberate",
+        "Only lost paper"
+       ],
+       "answer": "Yes, both accidental and deliberate",
+       "explain": "The ICO says both accidental and deliberate causes.",
+       "topic": "Personal data breaches and the 72-hour rule"
+      },
+      {
+       "question": "Must you keep a record of breaches you do not report?",
+       "kind": "choice",
+       "options": [
+        "Yes, all breaches must be recorded",
+        "No",
+        "Only for one week",
+        "Only if over 100 people"
+       ],
+       "answer": "Yes, all breaches must be recorded",
+       "explain": "The ICO says record all breaches.",
+       "topic": "Personal data breaches and the 72-hour rule"
+      },
+      {
+       "question": "If you report a breach after 72 hours, what must you include?",
+       "kind": "choice",
+       "options": [
+        "Reasons for the delay",
+        "Nothing extra",
+        "A fee",
+        "A court order"
+       ],
+       "answer": "Reasons for the delay",
+       "explain": "The ICO says give reasons for the delay.",
+       "topic": "Personal data breaches and the 72-hour rule"
+      },
+      {
+       "question": "What did the Data (Use and Access) Act change for PECR breach reports?",
+       "kind": "choice",
+       "options": [
+        "From 24 hours to 72 hours",
+        "From 72 hours to 24 hours",
+        "It abolished them",
+        "From one month to one week"
+       ],
+       "answer": "From 24 hours to 72 hours",
+       "explain": "The ICO breach page notes the change.",
+       "topic": "Personal data breaches and the 72-hour rule"
+      },
+      {
+       "question": "Who usually decides whether to notify the ICO in an NHS trust?",
+       "kind": "choice",
+       "options": [
+        "The IG team, after staff report it internally",
+        "The person who made the mistake",
+        "The patient",
+        "The supplier"
+       ],
+       "answer": "The IG team, after staff report it internally",
+       "explain": "The lesson's NHS steps say report internally and let IG decide.",
+       "topic": "Personal data breaches and the 72-hour rule"
+      },
+      {
+       "question": "Which ICO example of a breach needed the patients to be told?",
+       "kind": "choice",
+       "options": [
+        "A hospital's accidental disclosure of patient records",
+        "Deleted alumni details restored from backup",
+        "A misdirected record deleted at once by a professional",
+        "A staff phone list change"
+       ],
+       "answer": "A hospital's accidental disclosure of patient records",
+       "explain": "The ICO says the hospital example is likely to be high risk.",
+       "topic": "Personal data breaches and the 72-hour rule"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

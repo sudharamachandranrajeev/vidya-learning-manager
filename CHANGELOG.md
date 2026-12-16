@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Built-in course: Data protection, information governance and cyber awareness.** UK GDPR and the Data Protection Act 2018 (lawful bases, rights, subject access requests, the 72-hour breach rule), the duty of confidentiality, the Caldicott Principles and the data security standards, the NHS Records Management Code and secure disposal, and phishing, passwords and 2-step verification. Each lesson says why it matters for jobs and how to use it in an NHS or company office. Optional paid certificates are listed with prices. Four modules, checked by a second reviewer.
+
 ## 0.8.0 (2026-12-16)
 
 - **Practice game: RTT clock.** On the **NHS referral to treatment (RTT) in depth** and **NHS administrator (Band 2 to 4)** program pages. Made-up patients come with dated events; you start, keep, stop or nullify the 18-week clock, and see the weeks each one waited and whether it went over 18 weeks. Before you play, the goal and the deciding rules are shown, each linked to the October 2022 GOV.UK rules suite. After each choice you see what it changed, what the rules say and why. Every run is a new variant. A short starting check, with no hints, comes first; a new check, on patients you have not seen, opens after three practice runs and shows your change. After a run, a reflection question; **Save to notes** adds your answer to a "Practice journal" note. The last five results are kept, and a run left open can be continued or restarted after Vidya is closed. Works offline, with no AI. Database schema 14: a new table for runs; nothing else changes.
