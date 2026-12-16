@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.2 (2026-12-16)
+
+- **Signed updates.** Each release's checksum list is now signed with Vidya's own publisher key. The in-app updater checks the signature, and that it names Vidya and this version, before it downloads the installer; an unsigned or mismatched release is refused with the reason. Updating from 0.6.1 works inside the app; 0.6.0 and older must be updated by hand once.
+
 ## 0.6.1 (2026-12-16)
 
 - Updates install inside Vidya (Android, Windows and Linux), with no browser. At start, a newer version is offered: Update downloads it with progress, checks it against the release's checksums, then runs the installer (on Android, the system asks you to confirm). Settings, About has **Check for updates**. This starts with the next version: 0.6.0 must be updated by hand once.
