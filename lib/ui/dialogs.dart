@@ -40,35 +40,42 @@ Future<void> templateDialog(BuildContext context, WidgetRef ref) async {
     // Transparent material, for the list tiles' ink.
     builder: (context) => Material(
       type: MaterialType.transparency,
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          if (builtInCourses.isNotEmpty)
-            Text('Detailed courses', style: Theme.of(context).textTheme.titleSmall),
-          for (final b in builtInCourses)
-            ListTile(
-              contentPadding: EdgeInsets.zero,
-              leading: const Icon(Icons.school_outlined),
-              title: Text(b.title),
-              subtitle: Text('${b.modules.length} modules · ${b.about}'),
-              onTap: () => Navigator.pop(context, b),
-            ),
-          if (builtInCourses.isNotEmpty) ...[
-            const SizedBox(height: 8),
-            Text('Starter outlines', style: Theme.of(context).textTheme.titleSmall),
-          ],
-          for (final t in programTemplates)
-            ListTile(
-              contentPadding: EdgeInsets.zero,
-              leading: const Icon(Icons.auto_stories_outlined),
-              title: Text(t.title),
-              subtitle: Text(
-                '${t.courses.length} courses · ${t.courses.fold(0, (a, c) => a + c.topics.length)} topics · ${t.goal}',
-              ),
-              onTap: () => Navigator.pop(context, t),
-            ),
-        ],
+      // Scrolls once the courses outgrow a short window (the kit's sheet
+      // fits its content, so the height cap is set here).
+      child: ConstrainedBox(
+        constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(context).height * 0.75),
+        child: SingleChildScrollView(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              if (builtInCourses.isNotEmpty)
+                Text('Detailed courses', style: Theme.of(context).textTheme.titleSmall),
+              for (final b in builtInCourses)
+                ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  leading: const Icon(Icons.school_outlined),
+                  title: Text(b.title),
+                  subtitle: Text('${b.modules.length} modules · ${b.about}'),
+                  onTap: () => Navigator.pop(context, b),
+                ),
+              if (builtInCourses.isNotEmpty) ...[
+                const SizedBox(height: 8),
+                Text('Starter outlines', style: Theme.of(context).textTheme.titleSmall),
+              ],
+              for (final t in programTemplates)
+                ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  leading: const Icon(Icons.auto_stories_outlined),
+                  title: Text(t.title),
+                  subtitle: Text(
+                    '${t.courses.length} courses · ${t.courses.fold(0, (a, c) => a + c.topics.length)} topics · ${t.goal}',
+                  ),
+                  onTap: () => Navigator.pop(context, t),
+                ),
+            ],
+          ),
+        ),
       ),
     ),
   );
