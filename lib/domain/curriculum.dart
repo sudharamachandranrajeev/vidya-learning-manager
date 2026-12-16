@@ -688,6 +688,8 @@ ABOUT ME (I have filled these in):
 - Time I can study each week: [hours]
 - Deadline or exam date: [yyyy-mm-dd, or "none"]
 - Anything else: [preferred resources, weak areas, language]
+- How I learn best: [reading, videos, doing practice tasks, or a mix]
+- What I already hold: [qualifications, certificates, typing speed, or "nothing yet"]
 
 WHAT TO MAKE:
 1. A roadmap. Split the goal into courses (modules) in the order I should study them. Give each a startWeek and dueWeek, counted in whole weeks from today (week 0), so the whole plan fits my weekly hours before the deadline and leaves the last weeks for revision and practice tests.
@@ -810,12 +812,14 @@ typedef PlanRequest = ({
   String hours,
   String deadline,
   String other,
+  String learnStyle,
+  String holds,
 });
 
 /// [curriculumPrompt] with the learner's answers in place of the brackets.
 /// Blank answers become "not given" (the deadline: "none").
 String filledCurriculumPrompt(PlanRequest r) {
-  final answers = [r.goal, r.source, r.level, r.hours, r.deadline, r.other];
+  final answers = [r.goal, r.source, r.level, r.hours, r.deadline, r.other, r.learnStyle, r.holds];
   var i = 0;
   return curriculumPrompt.replaceAllMapped(RegExp(r'^(- [^:\n]+: )\[[^\]\n]*\]$', multiLine: true), (m) {
     final k = i++;

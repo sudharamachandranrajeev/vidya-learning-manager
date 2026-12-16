@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../app/providers.dart';
 import '../db/database.dart';
 import '../domain/book.dart';
+import '../domain/job_course.dart';
 import '../domain/lesson.dart';
 import '../domain/stats.dart';
 import 'charts.dart';
@@ -332,6 +333,7 @@ class ProgramPage extends ConsumerWidget {
                         _OverviewCard(id),
                         ReadyByCard(programId: id),
                         _ReadinessTile(id),
+                        _JobCourseTile(id),
                         JourneyTile(id),
                         FrameworkTile(id),
                         SectionCard(
@@ -471,6 +473,31 @@ class LinkCheckProgress extends ConsumerWidget {
             LinearProgressIndicator(value: s.total == 0 ? null : s.done / s.total),
           ],
         ),
+      ),
+    );
+  }
+}
+
+/// For a job with criteria: a detailed course aimed at the gaps, written
+/// by the learner's AI from the job's person specification and readiness.
+class _JobCourseTile extends ConsumerWidget {
+  const _JobCourseTile(this.programId);
+  final String programId;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final v = ref.watch(readinessProvider(programId)).value;
+    if (v == null || v.readiness.rows.isEmpty) return const SizedBox.shrink();
+    return Card(
+      clipBehavior: Clip.antiAlias,
+      child: ListTile(
+        leading: const Icon(Icons.school_outlined),
+        title: const Text('Detailed course for this job'),
+        subtitle: const Text(
+          'A few questions, then your AI writes lessons aimed at the criteria you have not covered yet.',
+        ),
+        trailing: const Icon(Icons.chevron_right),
+        onTap: () => importPlanDialog(context, ref, start: jobCourseRequest(v.program.title, v.readiness)),
       ),
     );
   }
