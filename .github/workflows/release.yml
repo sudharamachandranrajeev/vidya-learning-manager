@@ -87,12 +87,15 @@ jobs:
           VIDYA_KEYSTORE_PASSWORD: ${{ secrets.VIDYA_KEYSTORE_PASSWORD }}
           VIDYA_KEY_ALIAS: ${{ secrets.VIDYA_KEY_ALIAS }}
           VIDYA_KEY_PASSWORD: ${{ secrets.VIDYA_KEY_PASSWORD }}
+          BUILD_NAME: ${{ needs.version.outputs.name }}
+          BUILD_NUMBER: ${{ needs.version.outputs.build }}
+          VERSION: ${{ needs.version.outputs.version }}
         run: |
           flutter build apk --release \
-            --build-name=${{ needs.version.outputs.name }} --build-number=${{ needs.version.outputs.build }} \
-            --dart-define=VIDYA_VERSION=${{ needs.version.outputs.version }}
+            --build-name="$BUILD_NAME" --build-number="$BUILD_NUMBER" \
+            --dart-define=VIDYA_VERSION="$VERSION"
           mkdir -p dist
-          cp build/app/outputs/flutter-apk/app-release.apk dist/Vidya-${{ needs.version.outputs.version }}-android.apk
+          cp build/app/outputs/flutter-apk/app-release.apk dist/Vidya-${VERSION}-android.apk
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: android
@@ -116,10 +119,14 @@ jobs:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           cache: true
       - name: Build
+        env:
+          BUILD_NAME: ${{ needs.version.outputs.name }}
+          BUILD_NUMBER: ${{ needs.version.outputs.build }}
+          VERSION: ${{ needs.version.outputs.version }}
         run: |
           flutter build windows --release \
-            --build-name=${{ needs.version.outputs.name }} --build-number=${{ needs.version.outputs.build }} \
-            --dart-define=VIDYA_VERSION=${{ needs.version.outputs.version }}
+            --build-name="$BUILD_NAME" --build-number="$BUILD_NUMBER" \
+            --dart-define=VIDYA_VERSION="$VERSION"
       - name: Bundle the Visual C++ runtime
         run: |
           # So the app runs on a fresh Windows without the VC++ redistributable.
@@ -130,18 +137,22 @@ jobs:
           ls "$release"
       - name: Portable zip
         shell: pwsh
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
         run: |
           New-Item -ItemType Directory -Force dist | Out-Null
           Compress-Archive -Path build\windows\x64\runner\Release\* `
-            -DestinationPath dist\Vidya-${{ needs.version.outputs.version }}-windows-x64-portable.zip
+            -DestinationPath "dist\Vidya-$($env:VERSION)-windows-x64-portable.zip"
       - name: Installer
         shell: pwsh
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
         run: |
           if (-not (Get-Command iscc -ErrorAction SilentlyContinue)) {
             if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) { choco install innosetup -y --no-progress }
             $env:PATH += ";${env:ProgramFiles(x86)}\Inno Setup 6"
           }
-          iscc /Qp /DAppVersion=${{ needs.version.outputs.version }} windows\installer\vidya.iss
+          iscc /Qp "/DAppVersion=$($env:VERSION)" windows\installer\vidya.iss
           Copy-Item build\installer\*.exe dist\
       - name: Install, start and uninstall
         shell: pwsh
@@ -194,13 +205,19 @@ jobs:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           cache: true
       - name: Build
+        env:
+          BUILD_NAME: ${{ needs.version.outputs.name }}
+          BUILD_NUMBER: ${{ needs.version.outputs.build }}
+          VERSION: ${{ needs.version.outputs.version }}
         run: |
           flutter build linux --release \
-            --build-name=${{ needs.version.outputs.name }} --build-number=${{ needs.version.outputs.build }} \
-            --dart-define=VIDYA_VERSION=${{ needs.version.outputs.version }}
+            --build-name="$BUILD_NAME" --build-number="$BUILD_NUMBER" \
+            --dart-define=VIDYA_VERSION="$VERSION"
       - name: Tarball
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
         run: |
-          version=${{ needs.version.outputs.version }}
+          version="$VERSION"
           dir="vidya-$version-linux-x64"
           mkdir -p dist "$dir"
           cp -r build/linux/x64/release/bundle/. "$dir/"
@@ -350,6 +367,19 @@ jobs:
             exit 1
           fi
           echo "ref=$ref" >> "$GITHUB_OUTPUT"
+      - name: The pinned commit is on brahma-life-suite main
+        # A commit pushed to a fork can be fetched through the parent's name
+        # ("imposter commit"), so the signer is built only from a commit that
+        # main already holds.
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REF: ${{ steps.core.outputs.ref }}
+        run: |
+          status=$(gh api "repos/sudharamachandranrajeev/brahma-life-suite/compare/main...$REF" --jq .status)
+          if [[ $status != behind && $status != identical ]]; then
+            echo "::error::brahma_core $REF is not on brahma-life-suite main (compare: $status)"
+            exit 1
+          fi
       # The signer from that commit: a standalone package that needs
       # cryptography only, every package pinned by hash in its pubspec.lock.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -430,8 +460,10 @@ jobs:
           name: signed-release
           path: dist
       - name: Release notes
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
         run: |
-          version=${{ needs.version.outputs.version }}
+          version="$VERSION"
           # The CHANGELOG section for this version.
           awk -v v="$version" '$0 ~ "^## " {p = index($0, v) > 0; next} p' CHANGELOG.md > notes.md
           [[ -s notes.md ]] || echo "Vidya $version" > notes.md
