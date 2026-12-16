@@ -1,0 +1,1027 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS and HSC digital roles",
+  "goal": "Move from NHS admin into a digital or data job in the NHS in England or HSC in Northern Ireland.",
+  "overview": {
+   "job": "NHS or HSC digital and data roles, such as data officer, information analyst or digital support (Band 3 to 5)",
+   "personSpec": [
+    "Knows the national digital services and systems used in the NHS and HSC",
+    "Applies data security, data quality and the national data opt-out in daily work",
+    "Builds tables, PivotTables and Power BI reports from health data",
+    "Logs and handles incidents and requests on a service desk",
+    "Spots phishing and follows cyber security good practice",
+    "Understands SNOMED CT, ICD-10 and OPCS-4 and the clinical coder role",
+    "Understands digital clinical safety (DCB0129 and DCB0160) and the clinical safety officer role",
+    "Uses project, improvement (PDSA) and agile basics",
+    "Writes a supporting statement and builds evidence for a digital role"
+   ],
+   "entryLevel": "For people who already work in NHS or HSC admin, or have done the NHS administrator course. Basic Excel helps.",
+   "hours": 57,
+   "schedule": "At 8 to 10 hours a week, about 7 weeks. Take the modules in order:\n\n- Module 1: about 6 hours\n- Module 2: about 6 hours\n- Module 3: about 9 hours\n- Module 4: about 6 hours\n- Module 5: about 6 hours\n- Module 6: about 6 hours\n- Module 7: about 6 hours\n- Module 8: about 6 hours\n- Module 9: about 6 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Digital and data roles keep learning on the job. Ask your manager which training your team expects, such as Microsoft certification or the NHS Digital Academy's programmes.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "7. Digital clinical safety",
+   "kind": "course",
+   "hours": 6,
+   "summary": "This module introduces **digital clinical safety**: making sure health IT does not harm patients.\n\nYou will learn:\n\n- what **digital clinical safety assurance** and **clinical risk management** mean, and what a **hazard** is;\n- who the two standards, **DCB0129** and **DCB0160**, apply to, and when;\n- who can be a **clinical safety officer**, and how non-clinical staff can support one;\n- what a **hazard log** and a **clinical safety case** are, as NHS England's guidance describes them.\n\n**Why it matters for the job:** almost every NHS digital project touches clinical safety. Knowing the standards and the language helps you work well with clinical safety officers, and the NHS England Essentials e-learning was free for NHS staff (as of 2026-12-16).",
+   "topics": [
+    {
+     "id": "m7-l1",
+     "title": "What digital clinical safety is",
+     "minutes": 45,
+     "outcomes": [
+      "By the end you can explain what digital clinical safety assurance is.",
+      "By the end you can describe a clinical risk assessment and what a hazard is.",
+      "By the end you can explain why clinical risks change through a product's lifecycle.",
+      "By the end you can describe NHS England's role in the clinical risk management standards."
+     ],
+     "details": "## Software can harm patients too\n\nMost people think of patient safety in terms of medicines, operations or falls. But health IT can also affect safety. A system that shows the wrong result, loses a referral or confuses two patients could lead to harm.\n\nThat is why the NHS has a field called **digital clinical safety**.\n\n## What digital clinical safety assurance is\n\nNHS England's guidance says: \"Digital clinical safety assurance is the process by which health IT used by care professionals is assured as safe\" (from a longer sentence). It adds: \"Clinical safety assurance is, in essence, a clinical risk management activity\" ([NHS England: Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/)).\n\n**Clinical risk management** means finding what could go wrong with a system that affects patient care, judging how serious it is, and reducing the risk.\n\n## Thinking about \"what if\"\n\nThe same page explains how a clinical risk assessment works:\n\n- \"A clinical risk assessment is a process by which each of a particular product's functions is analysed.\"\n- \"This can be from various perspectives and use cases.\"\n- \"It considers 'what if' scenarios and how they may have a clinical impact and present a clinical risk to a patient.\"\n- \"These potential sources of harm are described as hazards.\"\n\nIt also says: \"These risks also need to be evaluated in a systematic way to determine what is considered acceptable\" ([Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/)).\n\n## Made-up \"what if\" questions\n\nHere are some \"what if\" questions a team might ask about a fictional appointment system:\n\n- What if a clinic is cancelled but the patient is not told?\n- What if two patients with the same name are mixed up?\n- What if the system is down and staff cannot see today's list?\n- What if a referral is marked \"urgent\" but appears in the routine list?\n\nEach of these could be a **hazard**: a potential source of harm. Admin staff are often the first to notice problems like these, because they use the systems every day.\n\n## When risks change\n\nThe guidance says: \"The clinical risks that need to be considered depend on the phase in the product lifecycle.\" It adds: \"Implementing a new product will have different risks to the decommissioning or maintenance of a…\" product ([Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/)).\n\nSo clinical safety is not a one-off check. It goes on while a system is used, changed and finally switched off.\n\nThe page also mentions \"the need to maintain a safety incident log\" (from a longer sentence) through the product lifecycle.\n\n## Not every product needs formal assurance\n\nThe guidance is careful: \"Not all digital solutions are subject to formal clinical safety assurance.\" It says: \"In some cases it's suggested/advised, whilst in others it's mandated\" ([Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/)). Lesson 2 explains how to tell.\n\n## The national picture\n\nNHS England has a **Digital clinical safety strategy**. Its page says: \"Digital clinical safety is a key component of the National Patient Safety Strategy\". It says the strategy \"was published in September 2021\" ([NHS England: Digital clinical safety strategy](https://www.england.nhs.uk/patient-safety/patient-safety-systems/digital-clinical-safety-strategy/)).\n\nAmong its upcoming priorities, the page lists \"Training 200+ new Clinical Safety Officers (CSOs)\" (as of 2026-12-16). You will learn about that role in lesson 3.\n\n## Who looks after the standards\n\nNHS England Digital has a digital clinical safety service. Its page says the service's role includes \"managing the publication and maintenance of the two Clinical Risk Management Standards\" and \"provision of Clinical Risk Management training to manufacturers\" ([NHS England Digital: Digital clinical safety](https://digital.nhs.uk/services/clinical-safety)).\n\nThe two standards are **DCB0129** and **DCB0160**. They are the subject of the next lesson.\n\n## Why this matters for you\n\nYou may not become a clinical safety officer. Lesson 3 explains that the role has clinical requirements. But many digital roles touch clinical safety:\n\n- a **service desk analyst** may log an incident that turns out to be a safety issue;\n- a **trainer** may spot that staff misunderstand a screen;\n- a **project officer** may keep project documents up to date.\n\nKnowing the words (hazard, risk, hazard log, safety case) helps you work with the people who lead this work.",
+     "keyTerms": [
+      {
+       "term": "Digital clinical safety assurance",
+       "meaning": "The process by which health IT used by care professionals is assured as safe."
+      },
+      {
+       "term": "Clinical risk management",
+       "meaning": "Finding what could go wrong with a system that affects patient care, judging how serious it is, and reducing the risk."
+      },
+      {
+       "term": "Clinical risk assessment",
+       "meaning": "A process by which each of a product's functions is analysed, including 'what if' scenarios."
+      },
+      {
+       "term": "Hazard",
+       "meaning": "A potential source of harm to a patient."
+      },
+      {
+       "term": "Product lifecycle",
+       "meaning": "The stages of a product's life, from implementation to maintenance and decommissioning. Clinical risks depend on the phase."
+      },
+      {
+       "term": "Safety incident log",
+       "meaning": "A log the guidance says needs to be maintained through the product lifecycle."
+      },
+      {
+       "term": "Digital clinical safety strategy",
+       "meaning": "NHS England's strategy, published in September 2021. Digital clinical safety is a key component of the National Patient Safety Strategy."
+      }
+     ],
+     "example": "**Situation (made up):** Leah is a Band 4 systems support officer at the fictional Brookside Trust. The trust is about to switch on a new outpatient booking system.\n\n**What Leah does, step by step:**\n\n1. **Joins a workshop** run by the trust's clinical safety officer.\n2. **Suggests 'what if' questions** from her admin experience, such as \"what if a cancelled clinic is not cleared from the letters queue?\"\n3. **Explains the possible impact:** a patient could travel to a clinic that is not running, or miss being rebooked.\n4. **Leaves the risk judgement** to the clinical safety officer and the team.\n5. **Writes up her points clearly** so they can be considered in the safety work.\n\n**Why this is right:** Leah uses her everyday knowledge to help find hazards, and leaves clinical risk decisions to the people responsible for them.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Digital clinical safety assurance",
+       "url": "https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/",
+       "source": "NHS England",
+       "section": "What is digital clinical safety assurance?; Clinical risk management activities; When should digital clinical risk management activities occur?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Digital clinical safety strategy",
+       "url": "https://www.england.nhs.uk/patient-safety/patient-safety-systems/digital-clinical-safety-strategy/",
+       "source": "NHS England",
+       "section": "Upcoming priorities in digital clinical safety; Involvement",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Write 'what if' questions",
+       "instructions": "1. Pick a fictional NHS system you know well from admin work (for example, a booking system or a letters system). Use no real patient data.\n2. Write eight 'what if' questions about things that could go wrong.\n3. For each, write one sentence on how a patient could be affected.\n4. Mark which ones you think staff would notice first.",
+       "doneWhen": "You have eight realistic 'what if' questions, each with a clear possible patient impact.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is digital clinical safety assurance?",
+       "kind": "choice",
+       "options": [
+        "The process by which health IT used by care professionals is assured as safe",
+        "A way to make software cheaper",
+        "A cyber security certificate",
+        "A staff rota"
+       ],
+       "answer": "The process by which health IT used by care professionals is assured as safe",
+       "explain": "NHS England: Digital clinical safety assurance."
+      },
+      {
+       "question": "What does NHS England say clinical safety assurance is, in essence?",
+       "kind": "choice",
+       "options": [
+        "A clinical risk management activity",
+        "A finance activity",
+        "A marketing activity",
+        "A recruitment activity"
+       ],
+       "answer": "A clinical risk management activity",
+       "explain": "NHS England: Digital clinical safety assurance."
+      },
+      {
+       "question": "What are potential sources of harm called?",
+       "kind": "choice",
+       "options": [
+        "Hazards",
+        "Tickets",
+        "Sprints",
+        "Codes"
+       ],
+       "answer": "Hazards",
+       "explain": "NHS England: \"These potential sources of harm are described as hazards.\""
+      },
+      {
+       "question": "Do the clinical risks to consider stay the same through a product's life?",
+       "kind": "choice",
+       "options": [
+        "No, they depend on the phase in the product lifecycle",
+        "Yes, always",
+        "Only for medical devices",
+        "Only after decommissioning"
+       ],
+       "answer": "No, they depend on the phase in the product lifecycle",
+       "explain": "NHS England: Digital clinical safety assurance."
+      },
+      {
+       "question": "Are all digital solutions subject to formal clinical safety assurance?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, every one",
+        "Only websites",
+        "Only spreadsheets"
+       ],
+       "answer": "No",
+       "explain": "NHS England: \"Not all digital solutions are subject to formal clinical safety assurance.\""
+      },
+      {
+       "question": "When was NHS England's Digital clinical safety strategy published?",
+       "kind": "choice",
+       "options": [
+        "September 2021",
+        "January 2010",
+        "June 2026",
+        "It has not been published"
+       ],
+       "answer": "September 2021",
+       "explain": "Digital clinical safety strategy page."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m7-d1",
+       "question": "Explain to a new colleague what a hazard is, using a made-up example from an NHS admin system.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m7-l2",
+     "title": "DCB0129 and DCB0160",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain who DCB0129 and DCB0160 apply to.",
+      "By the end you can state the legal basis for both standards.",
+      "By the end you can describe the first questions in NHS England Digital's step-by-step guidance.",
+      "By the end you can explain how supplier and NHS organisation safety work fit together."
+     ],
+     "details": "## Two standards, two audiences\n\nThe NHS has two clinical risk management standards for health IT. Their full titles tell you who each one is for.\n\n**DCB0129: Clinical Risk Management: its Application in the Manufacture of Health IT Systems.** This is for the makers of systems. The standard page says it applies to \"those organisations that are responsible for the development and maintenance of Health IT Systems\" ([NHS England Digital: DCB0129](https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0129-clinical-risk-management-its-application-in-the-manufacture-of-health-it-systems)).\n\nNHS England's guidance puts it simply: \"This standard is designed to help manufacturers of health IT software evidence the clinical safety of their products\" ([NHS England: Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/)).\n\n**DCB0160: Clinical Risk Management: its Application in the Deployment and Use of Health IT Systems.** This is for the organisations that use systems. The standard page says it applies to \"those health organisations that are responsible for the deployment, use, maintenance or decommissioning…\" of Health IT Systems ([NHS England Digital: DCB0160](https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems)).\n\nThe guidance says: \"This standard is designed to help health and care organisations assure the clinical safety of their health IT software\" ([Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/)).\n\nSo, in plain words:\n\n- **DCB0129** = the **supplier** (manufacturer) side;\n- **DCB0160** = the **NHS organisation** (deployment and use) side.\n\n## The legal basis\n\nBoth standard pages say: \"This information standard is published under section 250 of the Health and Social Care Act 2012\" ([DCB0129](https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0129-clinical-risk-management-its-application-in-the-manufacture-of-health-it-systems); [DCB0160](https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems)).\n\nNHS England Digital's step-by-step guidance says the two standards \"are 'Information standards', as defined in section 250(2) of the Health and Social Care Act 2012\" ([NHS England Digital: Step by step guidance](https://digital.nhs.uk/services/clinical-safety/applicability-of-dcb-0129-and-dcb-0160/step-by-step-guidance)).\n\n## Current releases\n\nAs of 2026-12-16, the standard pages show:\n\n- **DCB0129:** current release dated 07/06/2018, release number Amd 24/2018, \"2018 Update\" ([DCB0129](https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0129-clinical-risk-management-its-application-in-the-manufacture-of-health-it-systems)).\n- **DCB0160:** current release dated 07/06/2018, release number Amd 25/2018, \"2018 Update\" ([DCB0160](https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems)).\n\nThe DCB0129 page has a section headed \"Review of digital clinical safety standards: DCB0129 and DCB0160\". The DCB0160 page says: \"NHS England has started a review of digital clinical standards DCB0129 and DCB0160…\" ([DCB0160](https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems)). So check the pages for updates before you rely on details.\n\n## When do the standards apply?\n\nNHS England Digital's step-by-step guidance asks a series of questions. The first three are ([Step by step guidance](https://digital.nhs.uk/services/clinical-safety/applicability-of-dcb-0129-and-dcb-0160/step-by-step-guidance)):\n\n1. \"Is any of the development / deployment of the 'Digital product' 'Publicly funded' for use in England?\"\n2. \"Does the 'Digital product' support health and/or adult social care services in England?\"\n3. \"Is the 'Digital product' used to influence, support, manage the real-time or near-real-time direct care of patients/service users?\"\n\nLater steps ask about medical devices.\n\nOn private funding, the guidance says: \"'Digital products' that are totally privately funded (developed and deployed) fall outside of the section 250 (6)…\". It strongly recommends adopting both standards anyway.\n\nThe guidance also says DCB 0129 and DCB 0160 \"represent best practice in 'Clinical risk management'\" (from a longer sentence).\n\n## Medical devices\n\nSome software is regulated as a **medical device**. The step-by-step guidance says that if a digital product is placed on the market as a medical device, the Medical Device Regulations for its classification must be followed ([Step by step guidance](https://digital.nhs.uk/services/clinical-safety/applicability-of-dcb-0129-and-dcb-0160/step-by-step-guidance)). Working out medical device status is a specialist job, so ask your clinical safety officer.\n\n## How the two standards work together\n\nThe supplier does its DCB0129 work and produces safety documents. NHS England's guidance says: \"Any health organisation looking to implement a solution can request, and should be provided with, this documentation\" ([Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/)).\n\nThe NHS organisation then does its own DCB0160 work for how it will use the system locally. The guidance says practices must re-evaluate the manufacturer's assessment under DCB0160.\n\n## Made-up example\n\nA fictional supplier sells an online form for GP practices.\n\n1. The supplier follows **DCB0129** and keeps safety documents for the product.\n2. A practice that wants to use the form asks the supplier for those documents.\n3. The practice follows **DCB0160**. It looks at how it will use the form locally: who reads the forms, how fast, and what happens if the system is down.\n4. Both sides keep their work up to date as the product changes.\n\n## Where you fit\n\nIn a digital or project role, you might:\n\n- request a supplier's DCB0129 documents for your clinical safety officer;\n- keep track of which systems have DCB0160 work done;\n- make sure safety work is in the project plan before go-live.\n\nAlways work with your organisation's clinical safety officer. Do not make clinical safety judgements yourself.",
+     "keyTerms": [
+      {
+       "term": "DCB0129",
+       "meaning": "Clinical Risk Management: its Application in the Manufacture of Health IT Systems. For organisations that develop and maintain health IT systems."
+      },
+      {
+       "term": "DCB0160",
+       "meaning": "Clinical Risk Management: its Application in the Deployment and Use of Health IT Systems. For health organisations that deploy, use, maintain or decommission them."
+      },
+      {
+       "term": "Information standard",
+       "meaning": "A standard as defined in section 250(2) of the Health and Social Care Act 2012."
+      },
+      {
+       "term": "Section 250",
+       "meaning": "The section of the Health and Social Care Act 2012 under which both standards are published."
+      },
+      {
+       "term": "Manufacturer",
+       "meaning": "An organisation that develops and maintains a health IT system."
+      },
+      {
+       "term": "Deployment",
+       "meaning": "Putting a health IT system into use in an organisation."
+      },
+      {
+       "term": "Medical device",
+       "meaning": "A regulated product. If a digital product is placed on the market as one, the Medical Device Regulations must be followed."
+      }
+     ],
+     "example": "**Situation (made up):** Tariq is a project officer at the fictional Hilltop ICB. A team wants to start using a new online triage form from a supplier.\n\n**What Tariq does, step by step:**\n\n1. **Asks the supplier** for its DCB0129 clinical safety documents, as NHS England guidance says organisations can request them.\n2. **Passes them to the ICB's clinical safety officer.**\n3. **Adds DCB0160 work** to the project plan, before the go-live date.\n4. **Books time with the team** who will use the form, so the clinical safety officer can review local use.\n5. **Records in the project log** that go-live depends on the safety work being signed off by the right people.\n\n**Why this is right:** Tariq makes sure both standards are covered, and leaves clinical judgements to the clinical safety officer.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "DCB0129: Clinical Risk Management: its Application in the Manufacture of Health IT Systems",
+       "url": "https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0129-clinical-risk-management-its-application-in-the-manufacture-of-health-it-systems",
+       "source": "NHS England Digital",
+       "section": "About this information standard; Current release",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "DCB0160: Clinical Risk Management: its Application in the Deployment and Use of Health IT Systems",
+       "url": "https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems",
+       "source": "NHS England Digital",
+       "section": "About this information standard; Current release",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Step by step guidance",
+       "url": "https://digital.nhs.uk/services/clinical-safety/applicability-of-dcb-0129-and-dcb-0160/step-by-step-guidance",
+       "source": "NHS England Digital",
+       "section": "Step 1; Step 2; Step 3",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Which standard applies?",
+       "instructions": "1. Write down three made-up situations: a supplier building a new app, a trust switching on a new system, and a trust switching off an old system.\n2. For each, say whether DCB0129, DCB0160 or both are relevant, and why.\n3. Answer the first three step-by-step questions for one of them.",
+       "doneWhen": "Each situation is matched to the right standard with a reason, and the three questions are answered sensibly.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which standard applies to organisations that develop and maintain health IT systems?",
+       "kind": "choice",
+       "options": [
+        "DCB0129",
+        "DCB0160",
+        "ICD-10",
+        "ITIL"
+       ],
+       "answer": "DCB0129",
+       "explain": "DCB0129 page."
+      },
+      {
+       "question": "Which standard applies to health organisations that deploy and use health IT systems?",
+       "kind": "choice",
+       "options": [
+        "DCB0160",
+        "DCB0129",
+        "OPCS-4",
+        "Cyber Essentials"
+       ],
+       "answer": "DCB0160",
+       "explain": "DCB0160 page."
+      },
+      {
+       "question": "Under which law are both standards published?",
+       "kind": "choice",
+       "options": [
+        "Section 250 of the Health and Social Care Act 2012",
+        "The Data Protection Act 2018 only",
+        "The Road Traffic Act",
+        "No law"
+       ],
+       "answer": "Section 250 of the Health and Social Care Act 2012",
+       "explain": "Both standard pages."
+      },
+      {
+       "question": "What is the first question in NHS England Digital's step-by-step guidance?",
+       "kind": "choice",
+       "options": [
+        "Is any of the development / deployment of the product publicly funded for use in England?",
+        "Is the product blue?",
+        "Does the product cost over £1 million?",
+        "Is the supplier in London?"
+       ],
+       "answer": "Is any of the development / deployment of the product publicly funded for use in England?",
+       "explain": "Step by step guidance, Step 1."
+      },
+      {
+       "question": "What does NHS England say a health organisation can do with a supplier's DCB0129 documentation?",
+       "kind": "choice",
+       "options": [
+        "Request it, and it should be provided",
+        "Never see it",
+        "Only buy it",
+        "Publish it online"
+       ],
+       "answer": "Request it, and it should be provided",
+       "explain": "Digital clinical safety assurance."
+      },
+      {
+       "question": "What has NHS England started for both standards?",
+       "kind": "choice",
+       "options": [
+        "A review",
+        "A ban",
+        "A price rise",
+        "A merger with ITIL"
+       ],
+       "answer": "A review",
+       "explain": "DCB0160 page."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m7-d2",
+       "question": "Explain the difference between DCB0129 and DCB0160 to a project team, with a made-up example.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m7-l3",
+     "title": "The clinical safety officer",
+     "minutes": 45,
+     "outcomes": [
+      "By the end you can explain who can be a clinical safety officer.",
+      "By the end you can list the activities a CSO may undertake or oversee.",
+      "By the end you can describe NHS England Digital's clinical safety training options and costs.",
+      "By the end you can describe how a non-clinical role can support a CSO."
+     ],
+     "details": "## Who leads clinical safety work\n\nNHS England's guidance says: \"Both standards, regardless of whether you are a manufacturer or a healthcare organisation, require you…\" to nominate a **Clinical Safety Officer (CSO)** ([NHS England: Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/)).\n\n## Who can be a CSO\n\nThe guidance is clear about who can do this role: \"The CSO must be a senior clinician and have a current registration with a professional body such as the General Medical Council (GMC) or Nursing and Midwifery Council (NMC)\" ([Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/)).\n\nIt adds: \"They must also have sufficient training in clinical safety and clinical risk management.\"\n\nSo the CSO is a **registered clinician**. If you work in admin or a non-clinical digital role, you would not be the CSO. But you may well work alongside one.\n\n## What the CSO does\n\nThe guidance says: \"The CSO will be responsible for the process as defined in the standard.\" This \"may include undertaking or overseeing the clinical risk management activities, which may include:\" ([Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/))\n\n- \"hazard workshops\";\n- \"evaluating the evidence that clinical risks have been mitigated or accepted\";\n- \"ensuring that the risk management processes are documented and recorded appropriately\";\n- \"reviewing or developing key documents such as the clinical safety case report, hazard log and…\" clinical risk management plan.\n\nIt notes: \"These processes are beyond the scope of this document but are defined in both standards DCB0129 and DCB0160.\"\n\n## Smaller organisations\n\nThe guidance recognises that \"An individual general practice may not have the expertise within their organisation…\". It says practices may seek advice from their commissioning organisation or primary care network ([Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/)).\n\n## Training\n\nThe guidance says: \"NHS England offers training in clinical risk management\" ([Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/)). NHS England Digital's training page lists these options (as of 2026-12-16) ([NHS England Digital: Digital Clinical Safety training](https://digital.nhs.uk/services/clinical-safety/clinical-risk-management-training)):\n\n| Course | What it is | Cost |\n|---|---|---|\n| Essentials | \"This offers a basic introduction to digital clinical safety\". E-learning. | Free for NHS staff and those with a gov.uk or hscni.net email address. Non-NHS: £35 plus VAT. |\n| Intermediate | \"introduces the process activities and documents associated with DCB0129 and DCB0160\". E-learning. | Free for NHS staff and those with a gov.uk or hscni.net email address. Non-NHS: £50 plus VAT. |\n| Practitioner | See the page for details. | The page says: \"All Practitioner courses are now fully booked.\" |\n| Digital Safety in Practice | A one-day event. \"The day focusses on best practice, lessons learnt and networking.\" | £95 (no VAT) for all attendees. |\n| Refresher | \"It supports staff in remaining knowledgeable in the application of clinical risk management\". E-learning. | Free for NHS staff. Non-NHS: £54 inclusive of VAT. |\n\nThe Intermediate course is \"suitable for those working in a digital clinical safety related role or supporting those in a safety role.\" That includes support roles, not only CSOs.\n\nThe Refresher is \"suitable for Clinical Safety Officers and those working in supporting roles.\"\n\n## A change to watch\n\nThe training page says: \"NHS England will no longer be delivering Digital Clinical Safety training from April 2027.\" On choosing another provider, it says: \"it is the responsibility of the procurer to ensure the selected provider meets desired outcomes\" ([Digital Clinical Safety training](https://digital.nhs.uk/services/clinical-safety/clinical-risk-management-training)).\n\nSo check the page for the latest position before you book anything. This course does not require any paid training.\n\n## Supporting a CSO\n\nIf you are not a clinician, you can still support clinical safety work. Ideas for a support role:\n\n- book and organise hazard workshops;\n- take clear notes of what is said;\n- keep documents in the right place, with version numbers;\n- chase actions and dates;\n- make sure new issues from users reach the CSO.\n\nAlways check with your CSO what they want you to do. Never sign off safety documents yourself.\n\n## Made-up example of good support\n\nA fictional ICB is rolling out a new referral form. The CSO asks the project officer to:\n\n1. find a date for a hazard workshop with clinicians, admin staff and the supplier;\n2. send out the agenda and the supplier's documents;\n3. take notes on each hazard raised;\n4. type the notes up for the CSO to review.\n\nThe CSO then decides how each hazard is recorded and managed.",
+     "keyTerms": [
+      {
+       "term": "Clinical Safety Officer (CSO)",
+       "meaning": "A senior clinician with current professional registration who is responsible for the clinical risk management process defined in the standards."
+      },
+      {
+       "term": "Professional registration",
+       "meaning": "Current registration with a professional body such as the GMC or NMC. NHS England says a CSO must have this."
+      },
+      {
+       "term": "Hazard workshop",
+       "meaning": "A meeting to identify hazards. NHS England lists it as an activity a CSO may undertake or oversee."
+      },
+      {
+       "term": "Mitigated",
+       "meaning": "Reduced. The CSO evaluates evidence that clinical risks have been mitigated or accepted."
+      },
+      {
+       "term": "Essentials training",
+       "meaning": "NHS England Digital's basic introduction to digital clinical safety, free for NHS staff (as of 2026-12-16)."
+      },
+      {
+       "term": "Intermediate training",
+       "meaning": "E-learning that introduces the activities and documents associated with DCB0129 and DCB0160."
+      }
+     ],
+     "example": "**Situation (made up):** Hannah is a Band 5 project officer at the fictional Riverside Trust. She has never worked on clinical safety before.\n\n**What Hannah does, step by step:**\n\n1. **Completes the free Essentials e-learning,** using her NHS email address.\n2. **Asks the trust's CSO** how she can help on the new e-prescribing project.\n3. **Organises a hazard workshop** with pharmacists, nurses, admin staff and the supplier.\n4. **Takes clear notes** of every hazard raised, without judging how serious each is.\n5. **Gives the notes to the CSO** for review and keeps the document versions tidy.\n6. **Plans the Intermediate e-learning** next, because it suits people supporting a safety role.\n\n**Why this is right:** Hannah builds her knowledge for free, supports the CSO's process, and leaves clinical decisions to the CSO.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Digital clinical safety assurance",
+       "url": "https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/",
+       "source": "NHS England",
+       "section": "Who needs to be involved?",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Digital Clinical Safety training",
+       "url": "https://digital.nhs.uk/services/clinical-safety/clinical-risk-management-training",
+       "source": "NHS England Digital",
+       "section": "Essentials training; Intermediate training; Refresher training",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Plan your clinical safety learning",
+       "instructions": "1. Read NHS England Digital's Digital Clinical Safety training page.\n2. Note which courses are free for you, and their current status.\n3. If you are an NHS employee, complete the Essentials e-learning (free for NHS staff as of 2026-12-16) and note three things you learned.\n4. Write a short list of five ways you could support a CSO in your current or next role.",
+       "doneWhen": "You have a correct list of free options, three learning points (or a plan to complete Essentials), and five realistic support tasks.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who must the CSO be, according to NHS England?",
+       "kind": "choice",
+       "options": [
+        "A senior clinician with current registration with a professional body",
+        "Any member of staff",
+        "The supplier's sales manager",
+        "A patient representative"
+       ],
+       "answer": "A senior clinician with current registration with a professional body",
+       "explain": "Digital clinical safety assurance."
+      },
+      {
+       "question": "Which is an activity NHS England says a CSO may undertake or oversee?",
+       "kind": "choice",
+       "options": [
+        "Hazard workshops",
+        "Payroll",
+        "Car park management",
+        "Catering"
+       ],
+       "answer": "Hazard workshops",
+       "explain": "Digital clinical safety assurance."
+      },
+      {
+       "question": "What does the Essentials training offer?",
+       "kind": "choice",
+       "options": [
+        "A basic introduction to digital clinical safety",
+        "A medical degree",
+        "A PRINCE2 certificate",
+        "A coding qualification"
+       ],
+       "answer": "A basic introduction to digital clinical safety",
+       "explain": "Digital Clinical Safety training page."
+      },
+      {
+       "question": "Who is the Intermediate training suitable for?",
+       "kind": "choice",
+       "options": [
+        "Those in a digital clinical safety related role or supporting those in a safety role",
+        "Only surgeons",
+        "Only patients",
+        "Only suppliers outside the UK"
+       ],
+       "answer": "Those in a digital clinical safety related role or supporting those in a safety role",
+       "explain": "Digital Clinical Safety training page."
+      },
+      {
+       "question": "What did the training page say about NHS England delivering training from April 2027?",
+       "kind": "choice",
+       "options": [
+        "NHS England will no longer be delivering it",
+        "It will double the courses",
+        "It will become compulsory for all staff",
+        "Nothing"
+       ],
+       "answer": "NHS England will no longer be delivering it",
+       "explain": "Digital Clinical Safety training page."
+      },
+      {
+       "question": "What can an individual GP practice without CSO expertise do, according to NHS England?",
+       "kind": "choice",
+       "options": [
+        "Seek advice from its commissioning organisation or primary care network",
+        "Skip clinical safety",
+        "Ask a patient to be CSO",
+        "Use a non-clinical CSO"
+       ],
+       "answer": "Seek advice from its commissioning organisation or primary care network",
+       "explain": "Digital clinical safety assurance."
+      },
+      {
+       "question": "Should a project officer sign off clinical safety documents?",
+       "kind": "choice",
+       "options": [
+        "No, leave that to the clinical safety officer",
+        "Yes, always",
+        "Only on Fridays",
+        "Only if the supplier agrees"
+       ],
+       "answer": "No, leave that to the clinical safety officer",
+       "explain": "Lesson: supporting a CSO."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m7-d3",
+       "question": "Explain who can be a clinical safety officer and how you could support one in a non-clinical role.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m7-l4",
+     "title": "Hazard logs and clinical safety cases",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can name the key clinical safety documents NHS England lists.",
+      "By the end you can describe what a hazard log contains.",
+      "By the end you can explain what a clinical safety case is.",
+      "By the end you can describe how admin and digital staff help keep safety documents live."
+     ],
+     "details": "## The key clinical safety documents\n\nNHS England's guidance names key documents a CSO may review or develop: the **clinical safety case report**, the **hazard log** and the **clinical risk management plan** ([NHS England: Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/)).\n\nThis lesson covers the hazard log and the clinical safety case, as NHS England's guidance describes them. The full requirements are in the standards themselves.\n\n## The hazard log\n\nThe guidance says: \"This is a formal document specified in DCB 0129 and DCB 0160 which describes all the hazards that…\" are considered for the product ([Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/)).\n\nIt says the hazard log: \"describes the hazards, potential clinical impact of those hazards, mitigations and controls and final assessment of risk.\"\n\nSo a hazard log records, for each hazard:\n\n1. **the hazard** — what could go wrong;\n2. **the potential clinical impact** — how a patient could be harmed;\n3. **mitigations and controls** — what reduces the risk;\n4. **the final assessment of risk** — how much risk remains.\n\n## A made-up hazard log entry\n\nThis is a simplified, fictional example to show the idea. Real hazard logs follow the standards and your organisation's template.\n\n| Part | Made-up entry |\n|---|---|\n| Hazard | A cancelled clinic is not removed from the letters queue. |\n| Potential clinical impact | A patient attends a clinic that is not running and is not rebooked, so their care is delayed. |\n| Mitigations and controls | The system blocks letters for cancelled clinics. Admin staff run a daily check of cancelled clinics. |\n| Final assessment of risk | Decided by the CSO, using the organisation's process. |\n\nNotice that the last row is left to the CSO. Judging risk is part of the CSO's role (lesson 3).\n\n## The clinical safety case\n\nThe guidance says: \"Once this analysis has been completed, it is presented more formally as the clinical safety case.\" It describes the clinical safety case as \"a structured argument which is supported by a body of relevant evidence…\", with the aim of showing that a system is safe for release ([Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/)).\n\nIn plain words:\n\n- the **hazard log** lists the hazards and how they are controlled;\n- the **clinical safety case** is the argument, with evidence, that the system is safe enough to use.\n\nThe guidance names the **clinical safety case report** as a key document, but it does not define it further. Look at the standards and your organisation's templates for the detail.\n\n## Keeping documents live\n\nClinical safety is not finished at go-live. The guidance says risks must be reassessed through the product lifecycle, including \"processes to reassess risks as they are identified during the use of a product\" (from a longer sentence) ([Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/)).\n\nIt also says: \"When safety incidents occur they can often have importance beyond an individual practice and should be…\" raised. It names raising them with the manufacturer, the commissioner, and nationally through LFPSE.\n\n## Where admin and digital staff help\n\nYou can help keep safety documents useful:\n\n- **Report problems.** If users report something that could harm patients, make sure it reaches the CSO through your local process.\n- **Keep versions.** Make sure everyone uses the latest hazard log, with a clear version number and date.\n- **Track actions.** If a mitigation needs a task, such as a daily check, make sure someone owns it.\n- **Link to tickets.** If a service desk incident (module 4) relates to a hazard, note the ticket number where your process allows.\n\n## Learning more\n\nThe free Intermediate e-learning \"introduces the process activities and documents associated with DCB0129 and DCB0160\" ([NHS England Digital: Digital Clinical Safety training](https://digital.nhs.uk/services/clinical-safety/clinical-risk-management-training)). It is free for NHS staff (as of 2026-12-16).\n\n## Pulling the module together\n\n1. Health IT can cause harm, so it needs clinical risk management (lesson 1).\n2. DCB0129 covers manufacturers and DCB0160 covers deploying organisations (lesson 2).\n3. A registered senior clinician acts as CSO (lesson 3).\n4. The hazard log and clinical safety case record the work and the argument for safety (this lesson).",
+     "keyTerms": [
+      {
+       "term": "Hazard log",
+       "meaning": "A formal document specified in DCB 0129 and DCB 0160 describing hazards, their potential clinical impact, mitigations and controls, and final assessment of risk."
+      },
+      {
+       "term": "Clinical safety case",
+       "meaning": "A structured argument supported by a body of relevant evidence, aiming to show a system is safe for release."
+      },
+      {
+       "term": "Clinical safety case report",
+       "meaning": "A key document NHS England says a CSO may review or develop."
+      },
+      {
+       "term": "Clinical risk management plan",
+       "meaning": "A key document NHS England says a CSO may review or develop."
+      },
+      {
+       "term": "Mitigations and controls",
+       "meaning": "Measures that reduce a clinical risk, recorded in the hazard log."
+      },
+      {
+       "term": "LFPSE",
+       "meaning": "The national route NHS England names for raising safety incidents, alongside the manufacturer and the commissioner."
+      }
+     ],
+     "example": "**Situation (made up):** Omar works on the service desk at the fictional Lakeside Trust. Three wards report that a results screen sometimes shows an old result first.\n\n**What Omar does, step by step:**\n\n1. **Logs the incidents** and links them together (module 4).\n2. **Notes the possible patient impact:** a clinician could act on an out-of-date result.\n3. **Escalates to the trust's CSO** through the local process, as well as to the system team.\n4. **Shares the ticket numbers** so the CSO can link them to the hazard log, if that is the trust's process.\n5. **Tracks the workaround** the team agrees, and makes sure wards are told.\n\n**Why this is right:** Omar spots a possible safety issue, gets it to the CSO, and helps keep the hazard log linked to real events.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Digital clinical safety assurance",
+       "url": "https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/",
+       "source": "NHS England",
+       "section": "Hazard log; Clinical safety case (as defined in the DCB 0129 and DCB 0160)",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Digital Clinical Safety training",
+       "url": "https://digital.nhs.uk/services/clinical-safety/clinical-risk-management-training",
+       "source": "NHS England Digital",
+       "section": "Intermediate training",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Draft a practice hazard log",
+       "instructions": "1. Use the 'what if' questions from lesson 1, or write five new ones for a fictional system.\n2. For each, fill in a simple table: hazard, potential clinical impact, mitigations and controls.\n3. Leave the 'final assessment of risk' column for a CSO, and write a note explaining why.\n4. Write two sentences on what a clinical safety case would need to show.",
+       "doneWhen": "Five hazards are complete with impact and controls, the risk column is left for a CSO, and the safety case note is accurate.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which documents does NHS England name as key documents a CSO may review or develop?",
+       "kind": "choice",
+       "options": [
+        "Clinical safety case report, hazard log and clinical risk management plan",
+        "Payslips, rotas and timesheets",
+        "Tickets, sprints and backlogs",
+        "Invoices and receipts"
+       ],
+       "answer": "Clinical safety case report, hazard log and clinical risk management plan",
+       "explain": "Digital clinical safety assurance."
+      },
+      {
+       "question": "Which standards specify the hazard log?",
+       "kind": "choice",
+       "options": [
+        "DCB 0129 and DCB 0160",
+        "ICD-10 and OPCS-4",
+        "ITIL and PRINCE2",
+        "Cyber Essentials only"
+       ],
+       "answer": "DCB 0129 and DCB 0160",
+       "explain": "Digital clinical safety assurance."
+      },
+      {
+       "question": "Which of these does a hazard log describe?",
+       "kind": "choice",
+       "options": [
+        "Potential clinical impact of hazards",
+        "Staff holiday dates",
+        "Supplier share prices",
+        "Car park charges"
+       ],
+       "answer": "Potential clinical impact of hazards",
+       "explain": "Digital clinical safety assurance."
+      },
+      {
+       "question": "What is the clinical safety case?",
+       "kind": "choice",
+       "options": [
+        "A structured argument supported by a body of relevant evidence",
+        "A list of passwords",
+        "A box for storing laptops",
+        "A job advert"
+       ],
+       "answer": "A structured argument supported by a body of relevant evidence",
+       "explain": "Digital clinical safety assurance."
+      },
+      {
+       "question": "When is the analysis presented more formally as the clinical safety case?",
+       "kind": "choice",
+       "options": [
+        "Once the hazard analysis has been completed",
+        "Before any hazards are found",
+        "Never",
+        "Only after the system is switched off"
+       ],
+       "answer": "Once the hazard analysis has been completed",
+       "explain": "Digital clinical safety assurance."
+      },
+      {
+       "question": "Which national route does NHS England name for raising safety incidents?",
+       "kind": "choice",
+       "options": [
+        "LFPSE",
+        "NHS Jobs",
+        "TRUD",
+        "ESR"
+       ],
+       "answer": "LFPSE",
+       "explain": "Digital clinical safety assurance."
+      },
+      {
+       "question": "In a hazard log, who decides the final assessment of risk in the lesson's example?",
+       "kind": "choice",
+       "options": [
+        "The CSO, using the organisation's process",
+        "Any admin officer",
+        "The patient",
+        "The supplier's sales team"
+       ],
+       "answer": "The CSO, using the organisation's process",
+       "explain": "Lesson example."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m7-d4",
+       "question": "Explain the difference between a hazard log and a clinical safety case.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m7-test",
+     "title": "Module 7 test",
+     "minutes": 25,
+     "details": "This test covers what digital clinical safety is, DCB0129 and DCB0160, the clinical safety officer, and hazard logs and clinical safety cases. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: a clinical safety pack for a made-up project",
+       "instructions": "Use only made-up systems and no real patient data.\n\n1. Describe a fictional new system an NHS organisation wants to use.\n2. Say whether DCB0129, DCB0160 or both apply, and answer the first three step-by-step questions.\n3. Write a list of who you would invite to a hazard workshop, and who would act as CSO.\n4. Draft a hazard log with five hazards: hazard, potential clinical impact, mitigations and controls, with the risk column left for the CSO.\n5. Write a short paragraph on what the clinical safety case would need to show.\n6. List three support tasks you would do as a non-clinical project officer.",
+       "doneWhen": "The pack uses the right standards, names a registered clinician as CSO, has a sensible five-hazard log, and keeps clinical judgements with the CSO.",
+       "minutes": 90,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does NHS England describe clinical safety assurance, in essence?",
+       "kind": "choice",
+       "options": [
+        "A clinical risk management activity",
+        "A marketing activity",
+        "A recruitment activity",
+        "A cyber certificate"
+       ],
+       "answer": "A clinical risk management activity",
+       "explain": "Digital clinical safety assurance.",
+       "topic": "What digital clinical safety is"
+      },
+      {
+       "question": "What does a clinical risk assessment consider?",
+       "kind": "choice",
+       "options": [
+        "'What if' scenarios and how they may present a clinical risk to a patient",
+        "Staff pay",
+        "Office furniture",
+        "Website colours"
+       ],
+       "answer": "'What if' scenarios and how they may present a clinical risk to a patient",
+       "explain": "Digital clinical safety assurance.",
+       "topic": "What digital clinical safety is"
+      },
+      {
+       "question": "What does the guidance say needs to be maintained through the product lifecycle?",
+       "kind": "choice",
+       "options": [
+        "A safety incident log",
+        "A staff canteen menu",
+        "A parking rota",
+        "A supplier price list"
+       ],
+       "answer": "A safety incident log",
+       "explain": "Digital clinical safety assurance.",
+       "topic": "What digital clinical safety is"
+      },
+      {
+       "question": "What is digital clinical safety a key component of, according to the strategy page?",
+       "kind": "choice",
+       "options": [
+        "The National Patient Safety Strategy",
+        "The ITIL framework",
+        "The NHS pension scheme",
+        "The Cyber Essentials scheme"
+       ],
+       "answer": "The National Patient Safety Strategy",
+       "explain": "Digital clinical safety strategy.",
+       "topic": "What digital clinical safety is"
+      },
+      {
+       "question": "How many new CSOs does the strategy page list as a training priority?",
+       "kind": "choice",
+       "options": [
+        "200+",
+        "2",
+        "20,000",
+        "None"
+       ],
+       "answer": "200+",
+       "explain": "Digital clinical safety strategy.",
+       "topic": "What digital clinical safety is"
+      },
+      {
+       "question": "Who manages the publication and maintenance of the two Clinical Risk Management Standards?",
+       "kind": "choice",
+       "options": [
+        "NHS England Digital's digital clinical safety service",
+        "The NCSC",
+        "PeopleCert",
+        "The World Health Organization"
+       ],
+       "answer": "NHS England Digital's digital clinical safety service",
+       "explain": "Digital clinical safety page.",
+       "topic": "What digital clinical safety is"
+      },
+      {
+       "question": "What is the full title of DCB0160?",
+       "kind": "choice",
+       "options": [
+        "Clinical Risk Management: its Application in the Deployment and Use of Health IT Systems",
+        "Clinical Risk Management: its Application in the Manufacture of Health IT Systems",
+        "Cyber Essentials Plus",
+        "Data Security and Protection Toolkit"
+       ],
+       "answer": "Clinical Risk Management: its Application in the Deployment and Use of Health IT Systems",
+       "explain": "DCB0160 page.",
+       "topic": "DCB0129 and DCB0160"
+      },
+      {
+       "question": "What is the release number of the current DCB0129 release (as of 2026-12-16)?",
+       "kind": "choice",
+       "options": [
+        "Amd 24/2018",
+        "Amd 25/2018",
+        "Version 1",
+        "Amd 1/2026"
+       ],
+       "answer": "Amd 24/2018",
+       "explain": "DCB0129 page.",
+       "topic": "DCB0129 and DCB0160"
+      },
+      {
+       "question": "What does the step-by-step guidance say about totally privately funded digital products?",
+       "kind": "choice",
+       "options": [
+        "They fall outside section 250(6), but adopting the standards is strongly recommended",
+        "They are banned",
+        "They must use ICD-10",
+        "They need no safety thinking at all"
+       ],
+       "answer": "They fall outside section 250(6), but adopting the standards is strongly recommended",
+       "explain": "Step by step guidance.",
+       "topic": "DCB0129 and DCB0160"
+      },
+      {
+       "question": "What must be followed if a digital product is placed on the market as a medical device?",
+       "kind": "choice",
+       "options": [
+        "The Medical Device Regulations for its classification",
+        "Only ITIL",
+        "Only PRINCE2",
+        "Nothing extra"
+       ],
+       "answer": "The Medical Device Regulations for its classification",
+       "explain": "Step by step guidance.",
+       "topic": "DCB0129 and DCB0160"
+      },
+      {
+       "question": "What do DCB 0129 and DCB 0160 represent, according to the step-by-step guidance?",
+       "kind": "choice",
+       "options": [
+        "Best practice in clinical risk management",
+        "A pay scale",
+        "A coding system",
+        "A cyber alert"
+       ],
+       "answer": "Best practice in clinical risk management",
+       "explain": "Step by step guidance.",
+       "topic": "DCB0129 and DCB0160"
+      },
+      {
+       "question": "Under DCB0160, what must practices do with the manufacturer's assessment?",
+       "kind": "choice",
+       "options": [
+        "Re-evaluate it",
+        "Ignore it",
+        "Sell it",
+        "Delete it"
+       ],
+       "answer": "Re-evaluate it",
+       "explain": "Digital clinical safety assurance.",
+       "topic": "DCB0129 and DCB0160"
+      },
+      {
+       "question": "Which professional bodies does NHS England give as examples for CSO registration?",
+       "kind": "choice",
+       "options": [
+        "GMC or NMC",
+        "PeopleCert or APMG",
+        "NCSC or IASME",
+        "WHO or HES"
+       ],
+       "answer": "GMC or NMC",
+       "explain": "Digital clinical safety assurance.",
+       "topic": "The clinical safety officer"
+      },
+      {
+       "question": "What training must a CSO have?",
+       "kind": "choice",
+       "options": [
+        "Sufficient training in clinical safety and clinical risk management",
+        "None",
+        "Only a driving licence",
+        "Only ITIL Foundation"
+       ],
+       "answer": "Sufficient training in clinical safety and clinical risk management",
+       "explain": "Digital clinical safety assurance.",
+       "topic": "The clinical safety officer"
+      },
+      {
+       "question": "How much did the Essentials training cost NHS staff (as of 2026-12-16)?",
+       "kind": "choice",
+       "options": [
+        "Nothing",
+        "£35 plus VAT",
+        "£95",
+        "£541"
+       ],
+       "answer": "Nothing",
+       "explain": "Digital Clinical Safety training.",
+       "topic": "The clinical safety officer"
+      },
+      {
+       "question": "What was the status of Practitioner courses on the training page (as of 2026-12-16)?",
+       "kind": "choice",
+       "options": [
+        "All fully booked",
+        "Free and open to all",
+        "Cancelled forever",
+        "Only for patients"
+       ],
+       "answer": "All fully booked",
+       "explain": "Digital Clinical Safety training.",
+       "topic": "The clinical safety officer"
+      },
+      {
+       "question": "What does the Digital Safety in Practice day focus on?",
+       "kind": "choice",
+       "options": [
+        "Best practice, lessons learnt and networking",
+        "Payroll",
+        "Coding with ICD-10",
+        "Cyber Essentials certification"
+       ],
+       "answer": "Best practice, lessons learnt and networking",
+       "explain": "Digital Clinical Safety training.",
+       "topic": "The clinical safety officer"
+      },
+      {
+       "question": "Who is the Refresher training suitable for?",
+       "kind": "choice",
+       "options": [
+        "Clinical Safety Officers and those working in supporting roles",
+        "Only patients",
+        "Only students under 16",
+        "Only suppliers outside the UK"
+       ],
+       "answer": "Clinical Safety Officers and those working in supporting roles",
+       "explain": "Digital Clinical Safety training.",
+       "topic": "The clinical safety officer"
+      },
+      {
+       "question": "What does the hazard log describe as the last element for each hazard?",
+       "kind": "choice",
+       "options": [
+        "Final assessment of risk",
+        "Supplier logo",
+        "Staff rota",
+        "Ticket colour"
+       ],
+       "answer": "Final assessment of risk",
+       "explain": "Digital clinical safety assurance.",
+       "topic": "Hazard logs and clinical safety cases"
+      },
+      {
+       "question": "What does the clinical safety case aim to show?",
+       "kind": "choice",
+       "options": [
+        "That a system is safe for release",
+        "That a system is cheap",
+        "That staff are trained in Excel",
+        "That a project is on time"
+       ],
+       "answer": "That a system is safe for release",
+       "explain": "Digital clinical safety assurance.",
+       "topic": "Hazard logs and clinical safety cases"
+      },
+      {
+       "question": "Which document is presented more formally once hazard analysis is complete?",
+       "kind": "choice",
+       "options": [
+        "The clinical safety case",
+        "The staff handbook",
+        "The ITIL glossary",
+        "The pay slip"
+       ],
+       "answer": "The clinical safety case",
+       "explain": "Digital clinical safety assurance.",
+       "topic": "Hazard logs and clinical safety cases"
+      },
+      {
+       "question": "Besides LFPSE, who does NHS England say safety incidents should be raised with?",
+       "kind": "choice",
+       "options": [
+        "The manufacturer and the commissioner",
+        "Only social media",
+        "No one",
+        "Only the patient's family"
+       ],
+       "answer": "The manufacturer and the commissioner",
+       "explain": "Digital clinical safety assurance.",
+       "topic": "Hazard logs and clinical safety cases"
+      },
+      {
+       "question": "What is a good support task for keeping a hazard log useful?",
+       "kind": "choice",
+       "options": [
+        "Keeping a clear version number and date",
+        "Deleting old hazards without asking",
+        "Changing risk scores yourself",
+        "Hiding the log"
+       ],
+       "answer": "Keeping a clear version number and date",
+       "explain": "Lesson: where admin and digital staff help.",
+       "topic": "Hazard logs and clinical safety cases"
+      },
+      {
+       "question": "Which free course introduces the documents associated with DCB0129 and DCB0160?",
+       "kind": "choice",
+       "options": [
+        "Intermediate e-learning",
+        "PRINCE2 Foundation",
+        "ITIL 4 Foundation",
+        "AgilePM Practitioner"
+       ],
+       "answer": "Intermediate e-learning",
+       "explain": "Digital Clinical Safety training.",
+       "topic": "Hazard logs and clinical safety cases"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1039 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "NHS and HSC digital roles",
+  "goal": "Move from NHS admin into a digital or data job in the NHS in England or HSC in Northern Ireland.",
+  "overview": {
+   "job": "NHS or HSC digital and data roles, such as data officer, information analyst or digital support (Band 3 to 5)",
+   "personSpec": [
+    "Knows the national digital services and systems used in the NHS and HSC",
+    "Applies data security, data quality and the national data opt-out in daily work",
+    "Builds tables, PivotTables and Power BI reports from health data",
+    "Logs and handles incidents and requests on a service desk",
+    "Spots phishing and follows cyber security good practice",
+    "Understands SNOMED CT, ICD-10 and OPCS-4 and the clinical coder role",
+    "Understands digital clinical safety (DCB0129 and DCB0160) and the clinical safety officer role",
+    "Uses project, improvement (PDSA) and agile basics",
+    "Writes a supporting statement and builds evidence for a digital role"
+   ],
+   "entryLevel": "For people who already work in NHS or HSC admin, or have done the NHS administrator course. Basic Excel helps.",
+   "hours": 57,
+   "schedule": "At 8 to 10 hours a week, about 7 weeks. Take the modules in order:\n\n- Module 1: about 6 hours\n- Module 2: about 6 hours\n- Module 3: about 9 hours\n- Module 4: about 6 hours\n- Module 5: about 6 hours\n- Module 6: about 6 hours\n- Module 7: about 6 hours\n- Module 8: about 6 hours\n- Module 9: about 6 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Digital and data roles keep learning on the job. Ask your manager which training your team expects, such as Microsoft certification or the NHS Digital Academy's programmes.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "9. Moving from admin to digital",
+   "kind": "course",
+   "hours": 6,
+   "summary": "This module helps you **plan a move from NHS admin into a digital role**.\n\nYou will learn:\n\n- the **digital, data and informatics role areas** Health Careers lists, with a closer look at products and delivery;\n- **free learning**, including the NHS Digital Academy Campus, the Digital Skills Assessment Tool and apprenticeships;\n- how to write **applications and supporting information** that match the person specification;\n- how to **build evidence at work** and keep an evidence log.\n\n**Why it matters for the job:** Health Careers says applications are likely to be scored on how closely you meet the selection criteria. Specific examples from your own work are the best way to show that.",
+   "topics": [
+    {
+     "id": "m9-l1",
+     "title": "Digital job families in the NHS",
+     "minutes": 40,
+     "outcomes": [
+      "By the end you can name the ten digital, data and informatics role areas Health Careers lists.",
+      "By the end you can describe the four products and delivery roles.",
+      "By the end you can state the delivery officer pay band and entry requirement Health Careers gives.",
+      "By the end you can match your own admin skills to digital role areas."
+     ],
+     "details": "## A growing area\n\nOn digital work, the Health Careers website says: \"Digital, data and informatics is one of the fastest growing areas in the NHS.\" It adds: \"It involves the intelligent use of information and technology to provide better care for patients\" ([Health Careers: Digital, data and informatics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics)).\n\nIt also says: \"Whatever your situation or strengths, digital, data and technology has a role for you.\"\n\n## The role areas\n\nHealth Careers lists ten role areas, with a short line for each ([Health Careers: Roles in digital, data and informatics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics)):\n\n| Role area | What Health Careers says (quoted) |\n|---|---|\n| Architecture | \"You'll play a vital role in the planning and designing of digital and data systems\" |\n| Clinical informatics | \"You'll capture, communicate and use data and clinical knowledge to support health professionals.\" |\n| Cyber security | \"You will be improving the cyber resilience of the NHS by problem-solving and protecting critical systems.\" |\n| Digital education, training and development | \"You'll be responsible for making sure that NHS staff are able to use the latest technology\" |\n| Information governance | \"You'll help NHS organisations safely and securely manage and share information.\" |\n| Knowledge and library services | \"You'll make sure crucial evidence and information is available and accessible when and where NHS staff need to use it.\" |\n| NHS IT operations | \"You'll develop, manage and support the IT and communications infrastructure in the NHS\" |\n| Patient record and coding services | \"You'll provide timely access to information vital for patient care.\" |\n| Products and delivery | \"You'll play a vital role in transforming healthcare by creating and managing digital, data, and technology products\" |\n| User centred design | \"You'll design and deliver digital NHS services such as apps and websites to meet the needs of patients.\" |\n\nEarlier modules in this course link to several of these areas: IT operations and the service desk (module 4), cyber security (module 5), patient records and coding (module 6), and project and delivery basics (module 8).\n\n## A closer look: products and delivery\n\nThe Health Careers page on products and delivery describes four roles ([Health Careers: Products and delivery](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/products-and-delivery)):\n\n- **Delivery officer:** \"keeping track of progress and reporting on the delivery of digital and technology products and services.\"\n- **Delivery manager:** \"make sure that your team is delivering digital and technology products that meet user needs and offer good value.\"\n- **Product manager:** \"understand what users need and have a clear understanding of the product's purpose and intended outcomes.\"\n- **Service owner:** \"accountable for the quality and long-term success of one or more services.\"\n\nAs of 2026-12-16, the page gives Agenda for Change pay bands. It lists delivery officer roles at Band 4 or 5, with Band 6 for those with more experience. It lists delivery manager roles at Band 7 or 8a.\n\nOn entry, it says: \"No specific degree is required for some entry-level roles but qualifications are needed for more senior roles.\" For delivery officers it lists \"A foundation degree, higher national certificate/diploma, or equivalent experience.\"\n\nIt also says delivery officers can \"gain experience and progress into delivery manager roles.\"\n\n## Qualifications and transferable skills\n\nThe digital hub page says: \"Some posts require few academic qualifications\". Other posts may need postgraduate qualifications or professional membership ([Health Careers: Digital, data and informatics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics)).\n\nIt also says that many skills gained outside the health sector, \"for example website or app development and data management\", can transfer. It advises reading the person specification for any vacancy you are thinking about.\n\n## Real-life stories\n\nHealth Careers has real-life stories from digital staff ([Health Careers: Real-life stories - digital, data and informatics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/real-life-stories)). Two are useful if you work in admin now:\n\n- **Claire**, a digital workforce development manager, says: \"I worked for a number of years as an admissions manager in medical records\". She adds: \"I jumped at the chance when an IT trainer role was advertised\" ([Real-life story - Claire Garner](https://www.healthcareers.nhs.uk/explore-roles/health-informatics/roles-health-informatics/education-and-training-roles/real-life-story-claire-garner)).\n- **Sam**, an information quality clerical officer, says: \"I decided to go down the apprenticeship route as they allow you to earn, learn and gain practical experience\" (from a longer sentence) ([Real-life story - Sam Hodge](https://www.healthcareers.nhs.uk/explore-roles/health-informatics/roles-health-informatics/health-records-and-patient-administration/real-life-story-sam-hodge)).\n\nThese are individual stories, not set routes. They show that admin and records experience can be a starting point.\n\n## Matching your admin skills\n\nThink about the skills you already use. A made-up example for a medical secretary:\n\n- **Information governance:** handles confidential letters every day.\n- **Patient records:** keeps records accurate and up to date.\n- **Digital training:** shows new staff how to use the dictation system.\n- **Delivery officer:** tracks tasks and reports progress to a manager.\n\nUse the role pages to check what each role really needs. Always read the person specification for a real job.",
+     "keyTerms": [
+      {
+       "term": "Digital, data and informatics",
+       "meaning": "The intelligent use of information and technology to provide better care for patients."
+      },
+      {
+       "term": "Role area",
+       "meaning": "A group of related jobs, such as cyber security or products and delivery."
+      },
+      {
+       "term": "Delivery officer",
+       "meaning": "A role keeping track of progress and reporting on the delivery of digital and technology products and services."
+      },
+      {
+       "term": "Delivery manager",
+       "meaning": "A role making sure the team delivers products that meet user needs and offer good value."
+      },
+      {
+       "term": "Product manager",
+       "meaning": "A role understanding what users need and the product's purpose and intended outcomes."
+      },
+      {
+       "term": "Service owner",
+       "meaning": "A role accountable for the quality and long-term success of one or more services."
+      },
+      {
+       "term": "Person specification",
+       "meaning": "The part of a job advert that sets out what the employer is looking for."
+      }
+     ],
+     "example": "**Situation (made up):** Joy is a Band 3 ward clerk at the fictional Elmfield Trust. She wants to move into digital work but does not know where to start.\n\n**What Joy does, step by step:**\n\n1. **Reads the Health Careers role areas** and picks three that interest her: patient record and coding services, digital education and training, and products and delivery.\n2. **Reads the products and delivery page** and notes the delivery officer entry requirement.\n3. **Lists her own skills** next to each role area, such as keeping records accurate and showing new staff how to use systems.\n4. **Reads the real-life stories** to see how others moved across.\n5. **Picks one target role** to focus on first: delivery officer.\n\n**Why this is right:** Joy uses official role information and matches it to real skills, rather than guessing what roles need.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Roles in digital, data and informatics",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics",
+       "source": "Health Careers",
+       "section": "Roles in digital, data and informatics",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Products and delivery",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/products-and-delivery",
+       "source": "Health Careers",
+       "section": "Roles in NHS products and delivery; Entry requirements; How to start your career in products and delivery",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Real-life story - Claire Garner",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/health-informatics/roles-health-informatics/education-and-training-roles/real-life-story-claire-garner",
+       "source": "Health Careers",
+       "section": "How I got into the role",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Match your skills to role areas",
+       "instructions": "1. Read the Health Careers list of digital role areas.\n2. Pick three that interest you.\n3. For each, write three skills from your current job that could help.\n4. Write one gap for each, something you would need to learn.",
+       "doneWhen": "Three role areas are chosen, each with three matched skills and one honest gap.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does Health Careers describe digital, data and informatics?",
+       "kind": "choice",
+       "options": [
+        "The intelligent use of information and technology to provide better care for patients",
+        "Only fixing printers",
+        "Only writing code",
+        "Only answering phones"
+       ],
+       "answer": "The intelligent use of information and technology to provide better care for patients",
+       "explain": "Health Careers: Digital, data and informatics."
+      },
+      {
+       "question": "Which of these is a role area Health Careers lists?",
+       "kind": "choice",
+       "options": [
+        "User centred design",
+        "Catering",
+        "Portering",
+        "Estates"
+       ],
+       "answer": "User centred design",
+       "explain": "Health Careers: Roles in digital, data and informatics."
+      },
+      {
+       "question": "Which role keeps track of progress and reports on delivery of digital products?",
+       "kind": "choice",
+       "options": [
+        "Delivery officer",
+        "Service owner",
+        "Product manager",
+        "Architect"
+       ],
+       "answer": "Delivery officer",
+       "explain": "Health Careers: Products and delivery."
+      },
+      {
+       "question": "What pay bands does Health Careers give for delivery officers (as of 2026-12-16)?",
+       "kind": "choice",
+       "options": [
+        "Band 4 or 5, with Band 6 for those with more experience",
+        "Band 9 only",
+        "Band 1",
+        "No band given"
+       ],
+       "answer": "Band 4 or 5, with Band 6 for those with more experience",
+       "explain": "Health Careers: Products and delivery."
+      },
+      {
+       "question": "What does the digital hub page say about academic qualifications for some posts?",
+       "kind": "choice",
+       "options": [
+        "Some posts require few academic qualifications",
+        "Every post needs a PhD",
+        "No posts need any skills",
+        "Only doctors can apply"
+       ],
+       "answer": "Some posts require few academic qualifications",
+       "explain": "Health Careers: Digital, data and informatics."
+      },
+      {
+       "question": "What job did Claire do before her IT trainer role?",
+       "kind": "choice",
+       "options": [
+        "Admissions manager in medical records",
+        "Surgeon",
+        "Software developer",
+        "Pharmacist"
+       ],
+       "answer": "Admissions manager in medical records",
+       "explain": "Real-life story - Claire Garner."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m9-d1",
+       "question": "Name three digital role areas and say which of your admin skills fits each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m9-l2",
+     "title": "Free learning: NHS Digital Academy and more",
+     "minutes": 40,
+     "outcomes": [
+      "By the end you can explain what the NHS Digital Academy Campus is and who can use it.",
+      "By the end you can name courses available on the Campus.",
+      "By the end you can describe what the Digital Skills Assessment Tool does.",
+      "By the end you can describe NHS apprenticeship levels and the informatics apprenticeship.",
+      "By the end you can draft a simple free learning plan."
+     ],
+     "details": "## The NHS Digital Academy Campus\n\nThe NHS Digital Academy Campus is a learning site with free courses. Its home page says: \"The campus is our central hub for learning, skills development, and professional growth across digital health and care.\" It also says: \"The Digital Academy Campus is our home for free courses, designed to fit around your busy lives\" ([NHS Digital Academy Campus: Home](https://campus.digitalacademy.nhs.uk/)).\n\n**Who can use it.** The page says: \"The campus is open to all existing NHS staff\". It also names \"those whose work helps to deliver NHS services\" and people \"considering a career in the NHS\".\n\n**Signing up.** The page says \"you will need to register an account\" (from a longer sentence). It says this takes 2 to 3 minutes.\n\n## Courses on the Campus\n\nAs of 2026-12-16, the home page lists these courses under \"Available courses\":\n\n1. Digital and data foundations: practical skills for UK AHPs\n2. Agile working: foundations for delivery teams\n3. Continuous improvement: using practical methods to improve services and processes\n4. Team health: improving communication and psychological safety\n5. Team charters: creating shared ways of working for effective teams\n6. Digital multidisciplinary teams: working well across roles\n\nA news story on the Digital Transformation website describes this set of courses. It says there are \"6 awareness level courses available now\" and that \"All courses are open to everyone in health and social care\". It says they are \"free to enrol\", with \"courses ranging from 40 minutes to more in-depth learning\" ([New self guided agile and product learning on NHS Digital Academy Campus](https://digital-transformation.hee.nhs.uk/news/new-self-guided-agile-and-product-learning-on-nhs-digital-academy-campus)). The story was published on 1 April 2026.\n\nThe agile and continuous improvement courses link well with module 8.\n\n## Checking your digital skills\n\nThe **Digital Skills Assessment Tool (DSAT)** helps you check your digital skills. Its page describes it as \"an online tool for NHS and social care workers\". It helps people assess their digital skills by answering a set of questions, and it \"signposts to learning resources which will help improve their existing skills\" ([Digital Skills Assessment Tool](https://digital-transformation.hee.nhs.uk/support-for-organisations/digital-skills-assessment-tool)).\n\nThe page says the assessment is delivered through a network of Digital Learning centres, and tells you to find your registered centre. It also says the tool \"Gives managers data on staff's digital skills and training needs.\" So ask your manager or training team how your organisation uses it.\n\n## Apprenticeships\n\nApprenticeships are another route. Health Careers says: \"Earn, learn and make a difference with an NHS apprenticeship\" ([Health Careers: NHS apprenticeships](https://www.healthcareers.nhs.uk/career-planning/study-and-training/apprenticeships-traineeships-and-cadet-schemes)).\n\nThe page lists apprenticeship levels:\n\n- \"level 2 - equivalent to GCSEs\"\n- \"level 3 - equivalent to A-levels\"\n- \"levels 4 and 5 - equivalent to a foundation degree and above\"\n- levels 6 and 7, equivalent to a full bachelor's or master's degree.\n\nIt names **Informatics** apprenticeships at levels 2 to 7. It also says \"anyone over the age of 16 can do one\". Ask your training or education team what your employer offers, and follow your local process.\n\n## Free learning from earlier modules\n\nThis course has already pointed you to free learning. For example:\n\n- NHS England Digital's **Essentials** digital clinical safety e-learning, free for NHS staff (module 7, as of 2026-12-16);\n- the QSIR tools on project and change (module 8);\n- the GOV.UK Service Manual on agile (module 8).\n\n## Making a simple learning plan\n\nA learning plan does not need to be complicated. A made-up example:\n\n| Month | Learning | Why |\n|---|---|---|\n| 1 | Register on the Digital Academy Campus | Free courses for NHS staff |\n| 1 | Agile working: foundations for delivery teams | Fits a delivery officer goal |\n| 2 | Continuous improvement course | Links to PDSA and QSIR |\n| 2 | Ask about the DSAT | Find skills gaps |\n| 3 | Digital clinical safety Essentials | Basic safety knowledge |\n\nKeep notes as you go. Lesson 4 shows how to turn what you learn into evidence.",
+     "keyTerms": [
+      {
+       "term": "NHS Digital Academy Campus",
+       "meaning": "A central hub for learning, skills development and professional growth across digital health and care, with free courses."
+      },
+      {
+       "term": "Awareness level",
+       "meaning": "The level of the six Campus courses described in the April 2026 news story."
+      },
+      {
+       "term": "Digital Skills Assessment Tool (DSAT)",
+       "meaning": "An online tool for NHS and social care workers to assess their digital skills and find learning resources."
+      },
+      {
+       "term": "Digital Learning centre",
+       "meaning": "A registered centre through which the DSAT assessment is delivered."
+      },
+      {
+       "term": "Apprenticeship",
+       "meaning": "A way to earn and learn in the NHS, at levels 2 to 7."
+      },
+      {
+       "term": "Informatics apprenticeship",
+       "meaning": "An apprenticeship Health Careers names at levels 2 to 7."
+      },
+      {
+       "term": "Learning plan",
+       "meaning": "A short plan of what you will learn, when and why."
+      }
+     ],
+     "example": "**Situation (made up):** Femi is a Band 3 outpatient booking clerk at the fictional Ashbrook Trust. He wants to become a delivery officer within two years.\n\n**What Femi does, step by step:**\n\n1. **Registers on the NHS Digital Academy Campus** using his work details.\n2. **Starts the agile working course,** because it fits his goal.\n3. **Asks his training team** how to take the Digital Skills Assessment Tool.\n4. **Asks about apprenticeships** through his trust's local process.\n5. **Writes a three-month learning plan** and shares it with his manager.\n6. **Keeps notes** on what he learns and how he uses it at work.\n\n**Why this is right:** Femi uses free official learning that matches his goal, and follows his trust's process for anything his employer offers.",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "Home",
+       "url": "https://campus.digitalacademy.nhs.uk/",
+       "source": "NHS Digital Academy Campus",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 60,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "New self guided agile and product learning on NHS Digital Academy Campus",
+       "url": "https://digital-transformation.hee.nhs.uk/news/new-self-guided-agile-and-product-learning-on-nhs-digital-academy-campus",
+       "source": "Digital Transformation",
+       "section": "6 awareness level courses available now",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Digital Skills Assessment Tool",
+       "url": "https://digital-transformation.hee.nhs.uk/support-for-organisations/digital-skills-assessment-tool",
+       "source": "Digital Transformation",
+       "section": "Benefits of the tool",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "NHS apprenticeships",
+       "url": "https://www.healthcareers.nhs.uk/career-planning/study-and-training/apprenticeships-traineeships-and-cadet-schemes",
+       "source": "Health Careers",
+       "section": "Apprenticeship levels; Types of apprenticeships",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Write a three-month learning plan",
+       "instructions": "1. Pick one target role from lesson 1.\n2. Choose three to five free learning items from this lesson and earlier modules.\n3. Put them in a table: month, learning, why.\n4. Add one question to ask your manager or training team, such as about the DSAT or apprenticeships.",
+       "doneWhen": "The plan has a clear target role, three to five free items with reasons, and one question for your manager.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who does the Campus home page say the campus is open to?",
+       "kind": "choice",
+       "options": [
+        "All existing NHS staff, and others named on the page",
+        "Only doctors",
+        "Only managers",
+        "Only people outside the NHS"
+       ],
+       "answer": "All existing NHS staff, and others named on the page",
+       "explain": "NHS Digital Academy Campus."
+      },
+      {
+       "question": "What does the Campus page say you need to do to use it?",
+       "kind": "choice",
+       "options": [
+        "Register an account",
+        "Pay a fee",
+        "Pass an exam first",
+        "Post a letter"
+       ],
+       "answer": "Register an account",
+       "explain": "NHS Digital Academy Campus."
+      },
+      {
+       "question": "What did the April 2026 news story say about enrolling on the six courses?",
+       "kind": "choice",
+       "options": [
+        "They are free to enrol",
+        "They cost £543",
+        "They need a degree",
+        "They are closed"
+       ],
+       "answer": "They are free to enrol",
+       "explain": "New self guided agile and product learning on NHS Digital Academy Campus."
+      },
+      {
+       "question": "What does the DSAT do?",
+       "kind": "choice",
+       "options": [
+        "Helps people assess their digital skills and signposts to learning resources",
+        "Pays staff",
+        "Books appointments",
+        "Codes diagnoses"
+       ],
+       "answer": "Helps people assess their digital skills and signposts to learning resources",
+       "explain": "Digital Skills Assessment Tool."
+      },
+      {
+       "question": "What does Health Careers say level 3 apprenticeships are equivalent to?",
+       "kind": "choice",
+       "options": [
+        "A-levels",
+        "GCSEs",
+        "A master's degree",
+        "Nothing"
+       ],
+       "answer": "A-levels",
+       "explain": "Health Careers: NHS apprenticeships."
+      },
+      {
+       "question": "Which digital apprenticeship does the Health Careers apprenticeships page name?",
+       "kind": "choice",
+       "options": [
+        "Informatics (levels 2 to 7)",
+        "Cyber Essentials",
+        "PRINCE2",
+        "ITIL"
+       ],
+       "answer": "Informatics (levels 2 to 7)",
+       "explain": "Health Careers: NHS apprenticeships."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m9-d2",
+       "question": "Explain to a colleague what the NHS Digital Academy Campus offers and how to start.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m9-l3",
+     "title": "Applications and supporting statements",
+     "minutes": 45,
+     "outcomes": [
+      "By the end you can explain where most NHS jobs are advertised.",
+      "By the end you can match your application to the person specification.",
+      "By the end you can write a specific example for a selection criterion.",
+      "By the end you can describe Health Careers' interview tips."
+     ],
+     "details": "## Where NHS jobs are advertised\n\nHealth Careers says: \"NHS Jobs is the online recruitment service for the NHS in England and Wales\". It goes on to say most NHS organisations advertise their jobs there ([Health Careers: Find and apply for jobs in the NHS](https://www.healthcareers.nhs.uk/not-currently-working-or-training/find-and-apply-jobs-nhs)).\n\nYou can search and apply for vacancies, or register and be told by email when suitable jobs appear.\n\n## Read the job information first\n\nHealth Careers gives clear advice on applications ([Health Careers: Looking for a job](https://www.healthcareers.nhs.uk/career-planning/looking-job)):\n\n- \"read the information about the job very carefully\"\n- \"make sure that you match what they are looking for in the person specification for the job\"\n- \"mention any experience you have that will show your commitment and understanding of the work\"\n- \"make sure that you emphasise what makes you suitable for the work\"\n- \"take your time to complete the form\"\n- \"check your details and ask someone else to read it through\"\n\nIt also says: \"…you'll be asked to show how you think the NHS values apply in your everyday work.\"\n\n## Writing your application\n\nThe Health Careers page on applications and interviews adds more detail ([Health Careers: Applications and interviews](https://www.healthcareers.nhs.uk/career-planning/planning-your-career/applications-and-interviews)):\n\n- \"give specific examples of things you have done, particularly if you are asked to show how you meet the selection criteria;\"\n- \"your application is likely to be scored according to how closely you meet the selection criteria.\"\n- \"take the opportunity to show your understanding of the NHS values or the values of the organisation…\"\n- \"work within any white space available for each section and don't miss any sections out\"\n- \"make a practice copy first that you're happy with before you complete the actual application form…\"\n\nThe key message: your application is scored against the selection criteria. So show, with real examples, how you meet each one.\n\n## A simple way to plan your supporting information\n\nThis is a course suggestion, not an official template. It follows the Health Careers advice above.\n\n1. **Copy the person specification** into a table, one criterion per row.\n2. **For each criterion, write one specific example** of something you have done.\n3. **Say what you did and what happened.** Keep it short and clear.\n4. **Use the same words** as the person specification, so the reader can find the match.\n5. **Add the NHS values** where they fit naturally.\n6. **Make a practice copy first,** then check it and ask someone to read it.\n\n## Made-up example: one criterion\n\n**Criterion (made up):** \"Experience of keeping accurate records.\"\n\n**Weak answer:** \"I am very organised and good with records.\"\n\n**Stronger answer:** \"In my role as a ward clerk, I update patient details on the trust's system every day. I noticed that some addresses were being entered in different formats. I raised this with my manager, and we agreed a simple checklist. I now use it every day and have shown two new starters how to use it.\"\n\nThe stronger answer gives a **specific example of something done**, as Health Careers advises. It shows the skill, not just a claim.\n\n## Interviews\n\nHealth Careers gives interview tips ([Health Careers: Applications and interviews](https://www.healthcareers.nhs.uk/career-planning/planning-your-career/applications-and-interviews)):\n\n- \"listen carefully to the questions they ask, and answer them as clearly as you can\"\n- \"don't rush.\"\n- \"Think about your answers.\"\n- \"If there's something in the question you don't understand, ask for clarification\"\n- \"think in advance about any questions you might have for the panel and take the opportunity to ask them at the end.\"\n\n## Other ways to gain experience\n\nThe Find and apply page says: \"You can gain valuable experience by taking a temporary contract or considering temporary 'bank' work\" ([Find and apply for jobs in the NHS](https://www.healthcareers.nhs.uk/not-currently-working-or-training/find-and-apply-jobs-nhs)).\n\n## Moving within your own organisation\n\nIf you already work in the NHS, look at internal vacancies too. Talk to your manager about your goals, and follow your local process for secondments, shadowing or development.",
+     "keyTerms": [
+      {
+       "term": "NHS Jobs",
+       "meaning": "The online recruitment service for the NHS in England and Wales."
+      },
+      {
+       "term": "Person specification",
+       "meaning": "What the employer is looking for. Your application should match it."
+      },
+      {
+       "term": "Selection criteria",
+       "meaning": "The points your application is likely to be scored against."
+      },
+      {
+       "term": "Supporting information",
+       "meaning": "The part of an application where you show how you meet the criteria."
+      },
+      {
+       "term": "NHS values",
+       "meaning": "Values you may be asked to show how you apply in your everyday work."
+      },
+      {
+       "term": "Bank work",
+       "meaning": "Temporary work that Health Careers says can help you gain valuable experience."
+      }
+     ],
+     "example": "**Situation (made up):** Priya is a medical secretary at the fictional Fernhill Trust. She is applying for a Band 4 delivery officer job.\n\n**What Priya does, step by step:**\n\n1. **Reads the job information carefully,** as Health Careers advises.\n2. **Copies the person specification into a table,** one criterion per row.\n3. **Writes a specific example for each criterion,** such as how she tracked a backlog of letters and reported progress weekly.\n4. **Shows the NHS values** in her examples where they fit.\n5. **Makes a practice copy first,** then checks her details.\n6. **Asks a colleague to read it through** before she submits.\n\n**Why this is right:** Priya follows Health Careers' advice. Her application is easy to score because each criterion has a clear, specific example.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Looking for a job",
+       "url": "https://www.healthcareers.nhs.uk/career-planning/looking-job",
+       "source": "Health Careers",
+       "section": "Job applications; Interviews",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Applications and interviews",
+       "url": "https://www.healthcareers.nhs.uk/career-planning/planning-your-career/applications-and-interviews",
+       "source": "Health Careers",
+       "section": "Application forms; Interviews",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Find and apply for jobs in the NHS",
+       "url": "https://www.healthcareers.nhs.uk/not-currently-working-or-training/find-and-apply-jobs-nhs",
+       "source": "Health Careers",
+       "section": "Applying for jobs in the NHS; Flexible work",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Draft supporting information for one job",
+       "instructions": "1. Find a real or made-up digital job advert, such as a delivery officer.\n2. Copy the person specification into a table.\n3. Write one specific example for each of five criteria.\n4. Make it a practice copy, then check it against the Health Careers tips.\n5. Ask someone you trust to read it through.",
+       "doneWhen": "Five criteria each have a specific, honest example, written as a practice copy and checked against the tips.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is NHS Jobs, according to Health Careers?",
+       "kind": "choice",
+       "options": [
+        "The online recruitment service for the NHS in England and Wales",
+        "A training course",
+        "A pay scale",
+        "A coding system"
+       ],
+       "answer": "The online recruitment service for the NHS in England and Wales",
+       "explain": "Find and apply for jobs in the NHS."
+      },
+      {
+       "question": "What should your application match, according to Health Careers?",
+       "kind": "choice",
+       "options": [
+        "The person specification for the job",
+        "Your friend's application",
+        "The job title only",
+        "Nothing in particular"
+       ],
+       "answer": "The person specification for the job",
+       "explain": "Looking for a job."
+      },
+      {
+       "question": "How is your application likely to be scored?",
+       "kind": "choice",
+       "options": [
+        "According to how closely you meet the selection criteria",
+        "By length only",
+        "By handwriting",
+        "At random"
+       ],
+       "answer": "According to how closely you meet the selection criteria",
+       "explain": "Applications and interviews."
+      },
+      {
+       "question": "What does Health Careers advise you to give in your application?",
+       "kind": "choice",
+       "options": [
+        "Specific examples of things you have done",
+        "Only general claims",
+        "Your bank details",
+        "Jokes"
+       ],
+       "answer": "Specific examples of things you have done",
+       "explain": "Applications and interviews."
+      },
+      {
+       "question": "What does Health Careers suggest before completing the actual form?",
+       "kind": "choice",
+       "options": [
+        "Make a practice copy first",
+        "Submit it quickly",
+        "Leave sections blank",
+        "Copy someone else's"
+       ],
+       "answer": "Make a practice copy first",
+       "explain": "Applications and interviews."
+      },
+      {
+       "question": "In an interview, what should you do if you do not understand a question?",
+       "kind": "choice",
+       "options": [
+        "Ask for clarification",
+        "Guess",
+        "Stay silent",
+        "Leave"
+       ],
+       "answer": "Ask for clarification",
+       "explain": "Applications and interviews."
+      },
+      {
+       "question": "What does Health Careers say temporary contracts or bank work can give you?",
+       "kind": "choice",
+       "options": [
+        "Valuable experience",
+        "A guaranteed promotion",
+        "A degree",
+        "Nothing"
+       ],
+       "answer": "Valuable experience",
+       "explain": "Find and apply for jobs in the NHS."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m9-d3",
+       "question": "Give a specific example from your work that shows you keep accurate records, as you would in an application.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m9-l4",
+     "title": "Building evidence at work",
+     "minutes": 40,
+     "outcomes": [
+      "By the end you can explain why specific examples matter in NHS applications.",
+      "By the end you can keep a simple evidence log without confidential details.",
+      "By the end you can name small ways to build digital evidence in your current job.",
+      "By the end you can turn a course you completed into a specific example."
+     ],
+     "details": "## Why evidence matters\n\nLesson 3 showed that Health Careers advises you to \"give specific examples of things you have done\" (from a longer sentence) ([Health Careers: Applications and interviews](https://www.healthcareers.nhs.uk/career-planning/planning-your-career/applications-and-interviews)). Your application is scored on how closely you meet the selection criteria.\n\nSo the best preparation is to **build real examples at work now**, and keep a note of them. This lesson gives practical ideas. They are course suggestions, not official rules. Always follow your local process and talk to your manager.\n\n## Keep a simple evidence log\n\nAn evidence log is your own record of things you have done. It helps you remember specific examples when you apply for jobs.\n\nA simple format:\n\n| Date | What I did | What happened | Skill it shows |\n|---|---|---|---|\n| (made up) March | Spotted address entries in mixed formats and suggested a checklist | Fewer errors; two new starters trained | Records, improvement, training |\n| (made up) April | Logged a recurring printer fault and tracked it to a fix | Ward could print labels again | IT support, follow-up |\n| (made up) May | Took notes at a project meeting | Actions sent the same day | Project support |\n\nKeep it free of patient details and other confidential information.\n\n## Ideas for building digital evidence at work\n\nTalk to your manager first. Then look for small chances to use digital skills in your current job. Some ideas, linked to earlier modules:\n\n- **Service desk and IT (module 4):** log faults clearly and follow them up.\n- **Cyber security (module 5):** complete your training and report suspicious emails as your organisation asks.\n- **Records and coding (module 6):** help keep records accurate and raise data quality issues.\n- **Clinical safety (module 7):** if users report a problem that could harm patients, make sure it reaches the right people through your local process.\n- **Projects and change (module 8):** offer to take notes, keep a log, or help with a small PDSA test.\n\n## Learning from others' routes\n\nHealth Careers' real-life stories show different starting points ([Health Careers: Real-life stories - digital, data and informatics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/real-life-stories)).\n\n**Claire** worked in medical records before moving into IT training. She says: \"I worked for a number of years as an admissions manager in medical records\". She says that when an IT trainer role was advertised, \"I jumped at the chance\" (from a longer sentence). She also says she \"recently gained a level 5 coaching and mentoring qualification\" ([Real-life story - Claire Garner](https://www.healthcareers.nhs.uk/explore-roles/health-informatics/roles-health-informatics/education-and-training-roles/real-life-story-claire-garner)).\n\n**Sam** took the apprenticeship route. Sam says: \"I found the Business Administration Course, which I applied for.\" Sam's work includes \"monitoring patient information on the trust's administrative systems\" and \"amending any errors in a timely manner to ensure patient care is not compromised\" ([Real-life story - Sam Hodge](https://www.healthcareers.nhs.uk/explore-roles/health-informatics/roles-health-informatics/health-records-and-patient-administration/real-life-story-sam-hodge)).\n\nThe products and delivery page also describes progression. It says delivery officers can \"gain experience and progress into delivery manager roles\" ([Health Careers: Products and delivery](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/products-and-delivery)).\n\n## Using your learning as evidence\n\nWhen you finish a course from lesson 2, write down:\n\n1. the course name and date;\n2. one thing you learned;\n3. one way you used it at work.\n\nPoint 3 is the most useful in an application. It turns learning into a specific example.\n\n## Showing the NHS values\n\nHealth Careers says you may be asked \"to show how you think the NHS values apply in your everyday work\" (from a longer sentence) ([Health Careers: Looking for a job](https://www.healthcareers.nhs.uk/career-planning/looking-job)). When you add an example to your evidence log, note which value it shows, if one fits.\n\n## Talking to your manager\n\nYour manager can help you find chances to build evidence. Ideas for the conversation:\n\n- say which role area interests you (lesson 1);\n- share your learning plan (lesson 2);\n- ask if you can help on a project or shadow a digital team;\n- ask what your organisation offers, such as apprenticeships.\n\nFollow your organisation's process for development conversations.\n\n## Putting it all together\n\n1. Pick a target role area (lesson 1).\n2. Make a free learning plan (lesson 2).\n3. Build specific examples at work and keep an evidence log (this lesson).\n4. Use your examples to match the person specification when you apply (lesson 3).\n\nThis is the last module of the course. Good luck with your next step into NHS digital work.",
+     "keyTerms": [
+      {
+       "term": "Evidence log",
+       "meaning": "Your own record of things you have done, used to find specific examples for applications."
+      },
+      {
+       "term": "Specific example",
+       "meaning": "A real thing you did, with what happened. Health Careers advises giving these."
+      },
+      {
+       "term": "Selection criteria",
+       "meaning": "The points your application is likely to be scored against."
+      },
+      {
+       "term": "Progression",
+       "meaning": "Moving to a more senior role, such as from delivery officer to delivery manager."
+      },
+      {
+       "term": "Confidential information",
+       "meaning": "Information such as patient details, which must never go in your evidence log."
+      }
+     ],
+     "example": "**Situation (made up):** Leo is a Band 3 GP practice administrator. He wants to apply for a delivery officer job next year.\n\n**What Leo does, step by step:**\n\n1. **Talks to his practice manager** about his goal.\n2. **Offers to help** with the practice's move to a new online form, taking notes and keeping the issue log.\n3. **Keeps an evidence log** each month, with no patient details.\n4. **Completes a free Campus course** and writes down one way he used it.\n5. **Reviews his log** against a real delivery officer person specification.\n6. **Finds gaps** and asks his manager for chances to fill them.\n\n**Why this is right:** Leo builds real, specific examples before he applies, so his application can show how he meets each criterion.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Real-life stories - digital, data and informatics",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/real-life-stories",
+       "source": "Health Careers",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Real-life story - Sam Hodge",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/health-informatics/roles-health-informatics/health-records-and-patient-administration/real-life-story-sam-hodge",
+       "source": "Health Careers",
+       "section": "How I got into the role; What I do",
+       "cost": "free",
+       "checked": "2026-12-16",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Start your evidence log",
+       "instructions": "1. Make a table with four columns: date, what I did, what happened, skill it shows.\n2. Add three real examples from the last six months. Use no patient or confidential details.\n3. Add one row for a course you completed, with how you used it.\n4. Mark which NHS value each example shows, if one fits.",
+       "doneWhen": "The log has at least four rows with specific examples, no confidential details, and a skill for each.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Why keep an evidence log?",
+       "kind": "choice",
+       "options": [
+        "To remember specific examples for applications",
+        "To store patient details",
+        "To replace your appraisal",
+        "To share passwords"
+       ],
+       "answer": "To remember specific examples for applications",
+       "explain": "Lesson: keep a simple evidence log."
+      },
+      {
+       "question": "What must never go in your evidence log?",
+       "kind": "choice",
+       "options": [
+        "Patient details and other confidential information",
+        "Dates",
+        "Skills",
+        "What happened"
+       ],
+       "answer": "Patient details and other confidential information",
+       "explain": "Lesson: keep a simple evidence log."
+      },
+      {
+       "question": "What did Claire do before moving into IT training?",
+       "kind": "choice",
+       "options": [
+        "She was an admissions manager in medical records",
+        "She was a surgeon",
+        "She was a software developer",
+        "She was a pharmacist"
+       ],
+       "answer": "She was an admissions manager in medical records",
+       "explain": "Real-life story - Claire Garner."
+      },
+      {
+       "question": "Which route did Sam take?",
+       "kind": "choice",
+       "options": [
+        "An apprenticeship",
+        "A medical degree",
+        "A PRINCE2 course",
+        "No training"
+       ],
+       "answer": "An apprenticeship",
+       "explain": "Real-life story - Sam Hodge."
+      },
+      {
+       "question": "When you finish a course, which note is most useful in an application?",
+       "kind": "choice",
+       "options": [
+        "One way you used it at work",
+        "The course colour",
+        "How long the video was",
+        "The trainer's name"
+       ],
+       "answer": "One way you used it at work",
+       "explain": "Lesson: using your learning as evidence."
+      },
+      {
+       "question": "What should you do first before looking for chances to build digital evidence at work?",
+       "kind": "choice",
+       "options": [
+        "Talk to your manager",
+        "Change systems without asking",
+        "Apply for every job",
+        "Delete old records"
+       ],
+       "answer": "Talk to your manager",
+       "explain": "Lesson: ideas for building digital evidence at work."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m9-d4",
+       "question": "Describe one thing you did at work recently as a specific example: what you did, what happened, and the skill it shows.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m9-test",
+     "title": "Module 9 test",
+     "minutes": 25,
+     "details": "This test covers digital job families in the NHS, free learning, applications and supporting statements, and building evidence at work. You need 70% to pass. You can retake it after 2 days.",
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Capstone: your move-to-digital plan",
+       "instructions": "Use your own goals, but no confidential or patient details.\n\n1. Pick one target role area from the Health Careers list, and one role within it.\n2. Write three skills you already have that fit it, and two gaps.\n3. Make a three-month free learning plan.\n4. Start an evidence log with at least four specific examples.\n5. Draft supporting information for five criteria from a real or made-up person specification for that role.\n6. Write three questions to ask your manager about development.",
+       "doneWhen": "The plan names a real role area, uses free official learning, includes specific examples, and matches the person specification criterion by criterion.",
+       "minutes": 120,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many role areas does the Health Careers roles page list?",
+       "kind": "choice",
+       "options": [
+        "Ten",
+        "Two",
+        "Fifty",
+        "One"
+       ],
+       "answer": "Ten",
+       "explain": "Roles in digital, data and informatics.",
+       "topic": "Digital job families in the NHS"
+      },
+      {
+       "question": "Which role area helps NHS organisations safely and securely manage and share information?",
+       "kind": "choice",
+       "options": [
+        "Information governance",
+        "Architecture",
+        "User centred design",
+        "Cyber security"
+       ],
+       "answer": "Information governance",
+       "explain": "Roles in digital, data and informatics.",
+       "topic": "Digital job families in the NHS"
+      },
+      {
+       "question": "Which role is accountable for the quality and long-term success of one or more services?",
+       "kind": "choice",
+       "options": [
+        "Service owner",
+        "Delivery officer",
+        "Product manager",
+        "Architect"
+       ],
+       "answer": "Service owner",
+       "explain": "Products and delivery.",
+       "topic": "Digital job families in the NHS"
+      },
+      {
+       "question": "What entry requirement does Health Careers list for delivery officers?",
+       "kind": "choice",
+       "options": [
+        "A foundation degree, higher national certificate/diploma, or equivalent experience",
+        "A medical degree",
+        "A PhD",
+        "Nothing at all"
+       ],
+       "answer": "A foundation degree, higher national certificate/diploma, or equivalent experience",
+       "explain": "Products and delivery.",
+       "topic": "Digital job families in the NHS"
+      },
+      {
+       "question": "What does Health Careers say about a specific degree for some entry-level products and delivery roles?",
+       "kind": "choice",
+       "options": [
+        "No specific degree is required",
+        "A PhD is required",
+        "A medical degree is required",
+        "A law degree is required"
+       ],
+       "answer": "No specific degree is required",
+       "explain": "Products and delivery.",
+       "topic": "Digital job families in the NHS"
+      },
+      {
+       "question": "Which skills does the hub page give as examples that can transfer from outside the health sector?",
+       "kind": "choice",
+       "options": [
+        "Website or app development and data management",
+        "Surgery and anaesthetics",
+        "Driving and cooking",
+        "None"
+       ],
+       "answer": "Website or app development and data management",
+       "explain": "Digital, data and informatics.",
+       "topic": "Digital job families in the NHS"
+      },
+      {
+       "question": "What is the NHS Digital Academy Campus home for, according to its page?",
+       "kind": "choice",
+       "options": [
+        "Free courses, designed to fit around your busy lives",
+        "Paid exams",
+        "Job adverts only",
+        "Patient records"
+       ],
+       "answer": "Free courses, designed to fit around your busy lives",
+       "explain": "NHS Digital Academy Campus.",
+       "topic": "Free learning: NHS Digital Academy and more"
+      },
+      {
+       "question": "Which of these is a Campus course?",
+       "kind": "choice",
+       "options": [
+        "Agile working: foundations for delivery teams",
+        "PRINCE2 Practitioner",
+        "ITIL 4 Foundation",
+        "Cyber Essentials Plus"
+       ],
+       "answer": "Agile working: foundations for delivery teams",
+       "explain": "NHS Digital Academy Campus.",
+       "topic": "Free learning: NHS Digital Academy and more"
+      },
+      {
+       "question": "What range of course lengths did the April 2026 news story describe?",
+       "kind": "choice",
+       "options": [
+        "From 40 minutes to more in-depth learning",
+        "Exactly 5 years",
+        "Only 1 minute",
+        "No courses"
+       ],
+       "answer": "From 40 minutes to more in-depth learning",
+       "explain": "New self guided agile and product learning.",
+       "topic": "Free learning: NHS Digital Academy and more"
+      },
+      {
+       "question": "How is the DSAT assessment delivered, according to its page?",
+       "kind": "choice",
+       "options": [
+        "Through a network of Digital Learning centres",
+        "By post",
+        "By phone only",
+        "At job interviews"
+       ],
+       "answer": "Through a network of Digital Learning centres",
+       "explain": "Digital Skills Assessment Tool.",
+       "topic": "Free learning: NHS Digital Academy and more"
+      },
+      {
+       "question": "What does the DSAT give managers, according to its page?",
+       "kind": "choice",
+       "options": [
+        "Data on staff's digital skills and training needs",
+        "Staff passwords",
+        "Patient records",
+        "Pay slips"
+       ],
+       "answer": "Data on staff's digital skills and training needs",
+       "explain": "Digital Skills Assessment Tool.",
+       "topic": "Free learning: NHS Digital Academy and more"
+      },
+      {
+       "question": "Who can do an NHS apprenticeship, according to Health Careers?",
+       "kind": "choice",
+       "options": [
+        "Anyone over the age of 16",
+        "Only graduates",
+        "Only doctors",
+        "Only people over 50"
+       ],
+       "answer": "Anyone over the age of 16",
+       "explain": "Health Careers: NHS apprenticeships.",
+       "topic": "Free learning: NHS Digital Academy and more"
+      },
+      {
+       "question": "What does Health Careers advise you to read very carefully?",
+       "kind": "choice",
+       "options": [
+        "The information about the job",
+        "Your old payslips",
+        "The staff canteen menu",
+        "Other applicants' forms"
+       ],
+       "answer": "The information about the job",
+       "explain": "Looking for a job.",
+       "topic": "Applications and supporting statements"
+      },
+      {
+       "question": "What may you be asked to show in an NHS application?",
+       "kind": "choice",
+       "options": [
+        "How you think the NHS values apply in your everyday work",
+        "Your bank balance",
+        "Your social media passwords",
+        "Your home photos"
+       ],
+       "answer": "How you think the NHS values apply in your everyday work",
+       "explain": "Looking for a job.",
+       "topic": "Applications and supporting statements"
+      },
+      {
+       "question": "What does Health Careers say about white space on the form?",
+       "kind": "choice",
+       "options": [
+        "Work within any white space available and don't miss any sections out",
+        "Leave it all blank",
+        "Ignore the sections",
+        "Write outside the boxes"
+       ],
+       "answer": "Work within any white space available and don't miss any sections out",
+       "explain": "Applications and interviews.",
+       "topic": "Applications and supporting statements"
+      },
+      {
+       "question": "What does Health Careers suggest you do at the end of an interview?",
+       "kind": "choice",
+       "options": [
+        "Ask the questions you thought of in advance",
+        "Leave without speaking",
+        "Ask about holidays only",
+        "Hand in your CV again"
+       ],
+       "answer": "Ask the questions you thought of in advance",
+       "explain": "Applications and interviews.",
+       "topic": "Applications and supporting statements"
+      },
+      {
+       "question": "Who should read your form through, according to Health Careers?",
+       "kind": "choice",
+       "options": [
+        "Someone else",
+        "Nobody",
+        "Only the interviewer",
+        "A patient"
+       ],
+       "answer": "Someone else",
+       "explain": "Looking for a job.",
+       "topic": "Applications and supporting statements"
+      },
+      {
+       "question": "In the lesson's made-up example, why is the stronger answer better?",
+       "kind": "choice",
+       "options": [
+        "It gives a specific example of something done",
+        "It is shorter",
+        "It uses more adjectives",
+        "It avoids the criterion"
+       ],
+       "answer": "It gives a specific example of something done",
+       "explain": "Lesson: made-up example.",
+       "topic": "Applications and supporting statements"
+      },
+      {
+       "question": "Where can most NHS organisations' jobs be found, according to Health Careers?",
+       "kind": "choice",
+       "options": [
+        "NHS Jobs",
+        "A newspaper only",
+        "Social media only",
+        "Nowhere online"
+       ],
+       "answer": "NHS Jobs",
+       "explain": "Find and apply for jobs in the NHS.",
+       "topic": "Applications and supporting statements"
+      },
+      {
+       "question": "What qualification did Claire say she recently gained?",
+       "kind": "choice",
+       "options": [
+        "A level 5 coaching and mentoring qualification",
+        "A medical degree",
+        "PRINCE2 Practitioner",
+        "A driving licence"
+       ],
+       "answer": "A level 5 coaching and mentoring qualification",
+       "explain": "Real-life story - Claire Garner.",
+       "topic": "Building evidence at work"
+      },
+      {
+       "question": "What does Sam's work include?",
+       "kind": "choice",
+       "options": [
+        "Monitoring patient information on the trust's administrative systems",
+        "Performing surgery",
+        "Writing software",
+        "Selling equipment"
+       ],
+       "answer": "Monitoring patient information on the trust's administrative systems",
+       "explain": "Real-life story - Sam Hodge.",
+       "topic": "Building evidence at work"
+      },
+      {
+       "question": "What can delivery officers progress into, according to Health Careers?",
+       "kind": "choice",
+       "options": [
+        "Delivery manager roles",
+        "Surgeon roles",
+        "Pharmacist roles",
+        "Nothing"
+       ],
+       "answer": "Delivery manager roles",
+       "explain": "Products and delivery.",
+       "topic": "Building evidence at work"
+      },
+      {
+       "question": "Which column is in the lesson's simple evidence log?",
+       "kind": "choice",
+       "options": [
+        "Skill it shows",
+        "Patient NHS number",
+        "Password",
+        "Home address"
+       ],
+       "answer": "Skill it shows",
+       "explain": "Lesson: evidence log.",
+       "topic": "Building evidence at work"
+      },
+      {
+       "question": "What is the last step in the lesson's 'putting it all together' list?",
+       "kind": "choice",
+       "options": [
+        "Use your examples to match the person specification when you apply",
+        "Delete your log",
+        "Stop learning",
+        "Pick a target role"
+       ],
+       "answer": "Use your examples to match the person specification when you apply",
+       "explain": "Lesson: putting it all together.",
+       "topic": "Building evidence at work"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
