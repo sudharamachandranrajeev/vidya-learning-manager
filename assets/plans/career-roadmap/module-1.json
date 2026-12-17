@@ -1,0 +1,839 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Future-proof career roadmap",
+  "goal": "Choose a career path from an admin base, see which Vidya courses to take in which order, and turn it into a 12-month plan with evidence, funding and regular reviews.",
+  "overview": {
+   "job": "Admin and support staff planning a move into digital, data, project, improvement, procurement or team leader roles, in the NHS or elsewhere",
+   "personSpec": [
+    "Explains which skills national evidence and NHS plans say are growing, including digital and AI",
+    "Reads NHS pay bands and job profiles and compares career paths",
+    "Builds a 12-month learning plan with the right built-in courses in order",
+    "Knows funded routes, overseas degree recognition and professional bodies",
+    "Keeps an evidence portfolio and reviews progress every quarter"
+   ],
+   "entryLevel": "No experience needed. Start here, then follow the path you choose.",
+   "hours": 10.5,
+   "schedule": "At 8 to 10 hours a week, about one to two weeks. Take the modules in order:\n\n- Module 1: about 2.5 hours\n- Module 2: about 3 hours\n- Module 3: about 3 hours\n- Module 4: about 2 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Share your 12-month plan with your line manager at your appraisal, ask about study leave and funded training, and review the plan every quarter.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. Skills the labour market says are growing",
+   "kind": "course",
+   "hours": 2.5,
+   "summary": "This module reads the official evidence on growing skills: the Skills England annual skills report 2026 and its health sector report, the AI foundation skills for work benchmark, and the NHS 10 Year Health Plan and Long Term Workforce Plan. It shows which skills and roles are growing, what AI means for everyday work, and why digital skills matter in the NHS. Sources are Skills England, DSIT and DHSC on GOV.UK, NHS England and Health Careers, checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "What the national skills evidence says",
+     "minutes": 55,
+     "outcomes": [
+      "Describe what the Skills England annual skills report 2026 says about skills shortages.",
+      "Name the occupation groups that Skills England expects to grow most.",
+      "Explain the missing middle at Levels 4 and 5 and why reskilling matters.",
+      "List the core skills that the health sector needs at higher levels than the UK average."
+     ],
+     "details": "## Where the evidence comes from\n\nThis course uses official labour market evidence, not opinion pieces. The main source here is the [Skills England annual skills report 2026](https://www.gov.uk/government/publications/skills-england-annual-skills-report-and-sectoral-skills-needs-assessments-2026/skills-england-annual-skills-report-2026), published on GOV.UK. Skills England describes itself as \"the government’s national agency for skills\". It also published sector reports, including the [Sector Skills Needs Assessment – Health and adult social care](https://www.gov.uk/government/publications/skills-england-annual-skills-report-and-sectoral-skills-needs-assessments-2026/sector-skills-needs-assessment-health-and-adult-social-care).\n\nCourse note: these reports cover the whole economy. They describe trends and priorities. They do not promise that any single job will be open near you.\n\n## Skills shortages are still real\n\nThe annual report says: \"Employers report more than a quarter of job vacancies are hard to fill due to skills shortages.\"\n\nIt also notes some easing since the pandemic. It says the 2024 Employer Skills Survey shows that \"fewer vacancies are constrained by skills shortages, falling from 36% in 2022 to 27% in 2024\". But it adds: \"Nevertheless, skills shortages remain stubborn over the long term.\"\n\n## Where growth is expected\n\nSkills England looked at priority occupations in the Industrial Strategy sectors plus health and social care and construction. Its Box 1 says: \"Digital, engineering and construction occupations appear most commonly.\"\n\nKey points from the report:\n\n- \"There will be particularly strong cross-sectoral growth in digital and engineering professions as they are identified as priorities across several sectors.\"\n- Employment across these roles \"is projected to increase by around 1.8 million by 2035, representing 24% growth from 2025\".\n- \"In particular, care workers and specific digital occupations are projected to see the largest increases in employment.\"\n- Its Occupations in Demand report shows \"high demand in the information and communication, property, and finance sectors\".\n\n## The level of skill employers want\n\nThe report says: \"Most of these occupations require qualifications at Level 4 and above (above A Levels or T Levels), including higher technical qualifications and degrees.\"\n\nIt names a gap it calls the missing middle: \"A key challenge from our SNAs is how to address the ‘missing middle’: people qualified at level 4 and 5 who can fill occupations in growth sectors.\"\n\nIt also says new entrants alone will not be enough: \"The scale of projected demand suggests the education pipeline alone will be insufficient to meet employers’ needs. Therefore, significant reskilling of the existing workforce will be essential.\"\n\nCourse note: reskilling means people already in work learning new skills. That is the route this course plans for you.\n\n## What the health sector report says\n\nThe health and adult social care report is careful about forecasts. It says: \"At the time of preparing the Skills Needs Assessments, due to ongoing workforce modelling for the upcoming 10 Year Health Workforce Plan, the Department of Health and Social Care (DHSC) were not able to provide projected demand estimates for health priority occupations.\"\n\nIt also warns: \"To note that, in the health sector, demand is largely a function of public funding.\" So strong demand signals \"may not equate to a similar number of available roles\".\n\nThe report lists the top 3 technical skill areas across health priority occupations:\n\n1. conducting scientific surveys and research\n2. conducting commercial and legal research\n3. compiling, validating and preparing data\n\n## Core skills that travel with you\n\nThe UK Standard Skills Classification sets out 13 core skills. The health report says they are \"foundational, transferable abilities required across occupations\". They include planning and organising, adapting, working with others, problem-solving and decision-making, numeracy, writing and \"digital literacy – using digital tools and technologies effectively (including AI)\".\n\nFor health, it says: \"Health requires notably higher proficiency in the core skills: listening (4.3 versus 3.7) and problem-solving and decision-making (4.3 versus 3.7).\"\n\n## Why it matters for jobs\n\n- Skills England says digital and engineering professions will see \"particularly strong cross-sectoral growth\", and most of these occupations need Level 4 or above.\n- It says reskilling the existing workforce \"will be essential\", which is the route open to people already in admin, support or operations roles.\n- Course suggestion: if your degree is in engineering, the report's focus on engineering and digital professions may be worth noting. If your degree was awarded outside the UK, Module 3 explains how to show how it compares.\n- Course suggestion: if you already prepare, check or report data, the health report's skill area of compiling, validating and preparing data is a strength to name in applications.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Write down the tasks you do each week that use data, systems or problem solving.\n2. Match each task to one of the 13 core skills.\n3. Ask your line manager which of these skills your team most needs next year.\n4. Note the answer for your 12-month plan in Module 3.\n\n**In a corporate office:**\n\n1. List the tasks in your role that use digital tools or data.\n2. Match each to one of the 13 core skills.\n3. Check your company's own skills or learning framework, if it has one.\n4. Note one skill to build at Level 4 or above over the next year.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "Skills needs assessment (SNA)",
+       "definition": "A Skills England assessment that gives a view of skills demand and supply in priority sectors and occupations (Skills England annual skills report 2026)."
+      },
+      {
+       "term": "Missing middle",
+       "definition": "People qualified at level 4 and 5 who can fill occupations in growth sectors (Skills England annual skills report 2026)."
+      },
+      {
+       "term": "Level 4 and above",
+       "definition": "Qualifications above A Levels or T Levels, including higher technical qualifications and degrees (Skills England annual skills report 2026)."
+      },
+      {
+       "term": "Core skills",
+       "definition": "13 foundational, transferable abilities required across occupations, set out in the UK Standard Skills Classification (Sector Skills Needs Assessment – Health and adult social care)."
+      },
+      {
+       "term": "Digital literacy",
+       "definition": "Using digital tools and technologies effectively, including AI; one of the 13 core skills (Sector Skills Needs Assessment – Health and adult social care)."
+      },
+      {
+       "term": "Reskilling",
+       "definition": "In this course: people already in work learning new skills so they can move into a different or growing role."
+      }
+     ],
+     "example": "A made-up admin officer reads the evidence and turns it into three notes.\n\n1. **Note the trend.** Digital and engineering professions are named for strong growth. Why: the Skills England annual report says so in its Challenge 1 summary.\n2. **Note the level.** Most growing roles need Level 4 or above. Why: the report says most of these occupations require qualifications at Level 4 and above.\n3. **Note the route.** Reskilling people already in work is needed. Why: the report says the education pipeline alone will be insufficient.\n4. **Note a strength.** The officer already checks and prepares weekly data. Why: compiling, validating and preparing data is a top technical skill area for health priority occupations.\n5. **Note a caution.** Health demand depends on public funding. Why: the health report says demand signals may not equal the number of roles available.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Skills England annual skills report 2026",
+       "url": "https://www.gov.uk/government/publications/skills-england-annual-skills-report-and-sectoral-skills-needs-assessments-2026/skills-england-annual-skills-report-2026",
+       "source": "Skills England (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20,
+       "section": "2.1 Challenge 1: addressing skills shortages",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Sector Skills Needs Assessment – Health and adult social care",
+       "url": "https://www.gov.uk/government/publications/skills-england-annual-skills-report-and-sectoral-skills-needs-assessments-2026/sector-skills-needs-assessment-health-and-adult-social-care",
+       "source": "Skills England (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "4.3 Demand for skills",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Write your three-line skills trend summary",
+       "instructions": "Read section 2.1 of the Skills England annual skills report 2026 and section 4.3 of the health sector report. Write three lines: one trend in growing occupations, one point about the level of skill needed, and one core skill you already use at work.",
+       "doneWhen": "Each line names its source section and your core skill is one of the 13 in the health sector report.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to Skills England, what share of job vacancies do employers report are hard to fill due to skills shortages?",
+       "kind": "choice",
+       "options": [
+        "More than a quarter",
+        "About one in ten",
+        "More than three quarters",
+        "None"
+       ],
+       "answer": "More than a quarter",
+       "explain": "The annual report's Challenge 1 summary says employers report more than a quarter of job vacancies are hard to fill due to skills shortages."
+      },
+      {
+       "question": "Which professions does Skills England say will see particularly strong cross-sectoral growth?",
+       "kind": "choice",
+       "options": [
+        "Digital and engineering professions",
+        "Retail and hospitality",
+        "Farming and fishing",
+        "Printing and publishing"
+       ],
+       "answer": "Digital and engineering professions",
+       "explain": "The report names digital and engineering professions."
+      },
+      {
+       "question": "What does Skills England call the gap of people qualified at level 4 and 5?",
+       "kind": "choice",
+       "options": [
+        "The missing middle",
+        "The skills cliff",
+        "The graduate gap",
+        "The entry barrier"
+       ],
+       "answer": "The missing middle",
+       "explain": "The report calls it the missing middle."
+      },
+      {
+       "question": "Why does the health sector report give no future demand estimates for health?",
+       "kind": "choice",
+       "options": [
+        "DHSC could not provide them because of ongoing workforce modelling for the 10 Year Health Workforce Plan",
+        "Health has no skills shortages",
+        "The NHS refused to share any data",
+        "Health is not a priority sector"
+       ],
+       "answer": "DHSC could not provide them because of ongoing workforce modelling for the 10 Year Health Workforce Plan",
+       "explain": "The report says DHSC were not able to provide projected demand estimates due to ongoing workforce modelling."
+      },
+      {
+       "question": "Which is one of the top 3 technical skill areas across health priority occupations?",
+       "kind": "choice",
+       "options": [
+        "Compiling, validating and preparing data",
+        "Driving heavy goods vehicles",
+        "Cooking and catering",
+        "Retail sales"
+       ],
+       "answer": "Compiling, validating and preparing data",
+       "explain": "The health report lists compiling, validating and preparing data among the top 3."
+      },
+      {
+       "question": "Which two core skills does the health report say health needs at notably higher proficiency than the UK?",
+       "kind": "choice",
+       "options": [
+        "Listening, and problem-solving and decision-making",
+        "Creating, and leadership",
+        "Reading, and numeracy",
+        "Speaking, and adapting"
+       ],
+       "answer": "Listening, and problem-solving and decision-making",
+       "explain": "The report gives listening (4.3 versus 3.7) and problem-solving and decision-making (4.3 versus 3.7)."
+      },
+      {
+       "question": "What does the report say about the education pipeline alone?",
+       "kind": "choice",
+       "options": [
+        "It will be insufficient to meet employers' needs, so reskilling the existing workforce will be essential",
+        "It will fully meet demand by 2030",
+        "It is no longer needed",
+        "It only matters for construction"
+       ],
+       "answer": "It will be insufficient to meet employers' needs, so reskilling the existing workforce will be essential",
+       "explain": "The report says the education pipeline alone will be insufficient and significant reskilling of the existing workforce will be essential."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "In your own words, explain the missing middle and say how a person already in work could help fill it.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "AI and the changing shape of work",
+     "minutes": 50,
+     "outcomes": [
+      "Summarise what Skills England says about AI's effect on jobs and skills.",
+      "Explain what is still uncertain about AI and jobs.",
+      "List the six AI foundation skills for work in their three domains.",
+      "Identify free and funded routes for building AI skills."
+     ],
+     "details": "## What Skills England says about AI\n\nChapter 3 of the [Skills England annual skills report 2026](https://www.gov.uk/government/publications/skills-england-annual-skills-report-and-sectoral-skills-needs-assessments-2026/skills-england-annual-skills-report-2026) is about AI. Its summary opens: \"Artificial intelligence is reshaping the skills required across many jobs, sectors and regions of the economy.\"\n\nIt continues: \"The challenge facing the UK is not only to increase the number of AI specialists, but to ensure the entire workforce can adapt to rapid, uneven and uncertain technological change.\"\n\n## How many jobs are affected\n\nThe report cites research estimating that \"70% of UK workers are in occupations containing tasks that AI could potentially perform or enhance\". It says AI is \"likely to automate or augment aspects of many occupations, changing task composition and processes\".\n\nIt also says: \"AI exposure is highest among workers in professional, analytical and higher paid occupations, where tasks align closely with what today’s AI systems can augment or perform - cognitive, clerical and data driven activities.\"\n\n## What is still uncertain\n\nThe report does not claim to know how AI will change every job. On graduate jobs it says: \"At this stage, it is too early to say whether and to what impact AI will have or is having on graduate jobs.\"\n\nOn digital roles it says digital occupations are \"the largest growth area in our skills needs assessment\". At the same time, these occupations are seeing some of the fastest change in work practices. It adds: \"The nature of digital roles may also change.\"\n\nCourse note: this uncertainty is why this course plans in 12-month steps and reviews each quarter (Module 4).\n\n## The skills most workers will need\n\nThe report cites research saying \"most workers will require practical AI literacy - the ability to use, verify and safely integrate AI tools - while a smaller share will need specialist technical skills\".\n\nSkills England's response has three parts. The first is: \"First, all workers need to develop the cross-cutting skills to enable them to access AI - including communication skills, critical thinking and analytical skills.\"\n\nIt also prioritises what it calls \"‘no regret’ skills, capabilities that are valuable now and likely to remain essential as AI adoption grows\".\n\n## The AI foundation skills benchmark\n\nSkills England's [AI foundation skills for work benchmark](https://www.gov.uk/government/publications/ai-foundation-skills-for-work/ai-foundation-skills-for-work-benchmark) sets out \"6 AI foundation skills for work, grouped by domain\":\n\n| Domain | Foundation skills |\n|---|---|\n| Technical | writing clear instructions for AI tools; using AI tools to support routine processes and tasks |\n| Non-technical | using simple software that automates work tasks; adjusting how an AI tool works to get better results |\n| Responsible and ethical | understanding the risks and consequences associated with AI use; analysing information using AI tools |\n\nIt says the responsible and ethical skills \"support safe and secure AI use\".\n\n## Free AI training and new routes\n\nThe government press release [Free AI training for all, as government and industry programme expands to provide 10 million workers with key AI skills by 2030](https://www.gov.uk/government/news/free-ai-training-for-all-as-government-and-industry-programme-expands-to-provide-10-million-workers-with-key-ai-skills-by-2030) says: \"Every adult in the UK is eligible to take free, newly benchmarked courses to gain practical AI skills for work.\"\n\nCourse note: the press release says those courses are on the government's AI Skills Hub. That site was not checked for this course. The courses are optional and not part of this course.\n\nFor deeper study, Skills England says it launched \"a new Level 4 AI and Automation practitioner apprenticeship\" in 2025. It says the apprenticeship \"equips apprentices to identify where AI and automation can save time, reduce costs and improve organisational performance\".\n\nThe built-in course *AI at work, safely* (16 h) teaches safe, practical AI use at work. Module 4 of this course covers learning with AI responsibly.\n\n## Why it matters for jobs\n\n- Skills England says most workers will need practical AI literacy: the ability to use, verify and safely integrate AI tools.\n- It names communication, critical thinking and analytical skills as the cross-cutting skills all workers need to access AI.\n- Course suggestion: if you have supported a large business system such as Oracle EBS, or trained colleagues as an EPR superuser, you already have experience of introducing technology to users. Describe that experience using the benchmark's six skills when you apply for roles.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Read your trust's or practice's AI policy before you use any AI tool.\n2. Check which tools are approved for staff use.\n3. Rate yourself 1 to 5 on each of the six foundation skills.\n4. Pick the two lowest scores as learning goals for the next quarter.\n\n**In a corporate office:**\n\n1. Find your company's acceptable use or AI policy.\n2. Use only approved tools, and never enter personal or confidential data unless the policy allows it.\n3. Rate yourself 1 to 5 on each of the six foundation skills.\n4. Add the two lowest scores to your development plan.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "AI literacy",
+       "definition": "The ability to use, verify and safely integrate AI tools, which most workers will need (research cited in the Skills England annual skills report 2026)."
+      },
+      {
+       "term": "Cross-cutting skills",
+       "definition": "Skills all workers need to access AI, including communication, critical thinking and analytical skills (Skills England annual skills report 2026)."
+      },
+      {
+       "term": "No regret skills",
+       "definition": "Capabilities that are valuable now and likely to remain essential as AI adoption grows (Skills England annual skills report 2026)."
+      },
+      {
+       "term": "AI foundation skills for work",
+       "definition": "Six skills in technical, non-technical and responsible and ethical domains, set as a benchmark by Skills England (AI foundation skills for work benchmark)."
+      },
+      {
+       "term": "AI exposure",
+       "definition": "In this course: how far AI could automate or support the tasks in a job, as described in the Skills England annual skills report 2026."
+      }
+     ],
+     "example": "A made-up systems support officer uses the benchmark to plan learning.\n\n1. **Read the six skills.** Why: the AI foundation skills for work benchmark sets these as the basic skills to use simple AI tools confidently and responsibly.\n2. **Score each skill 1 to 5.** The officer scores 'writing clear instructions for AI tools' as 2. Why: scoring shows the gaps.\n3. **Check the policy.** The officer reads the employer's AI policy first. Why: this course puts employer policy first in every task.\n4. **Pick a free course.** Why: the government says every adult in the UK is eligible for free, benchmarked AI courses.\n5. **Plan the next step.** The officer adds the built-in course AI at work, safely to the plan. Why: Skills England says most workers need practical AI literacy.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Skills England annual skills report 2026",
+       "url": "https://www.gov.uk/government/publications/skills-england-annual-skills-report-and-sectoral-skills-needs-assessments-2026/skills-england-annual-skills-report-2026",
+       "source": "Skills England (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20,
+       "section": "6.1 The Challenge",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "AI foundation skills for work benchmark",
+       "url": "https://www.gov.uk/government/publications/ai-foundation-skills-for-work/ai-foundation-skills-for-work-benchmark",
+       "source": "Skills England (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Benchmark skills",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Free AI training for all, as government and industry programme expands to provide 10 million workers with key AI skills by 2030",
+       "url": "https://www.gov.uk/government/news/free-ai-training-for-all-as-government-and-industry-programme-expands-to-provide-10-million-workers-with-key-ai-skills-by-2030",
+       "source": "Department for Science, Innovation and Technology (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 8,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Score yourself on the six AI foundation skills",
+       "instructions": "Copy the six skills from the AI foundation skills for work benchmark into a table. Score yourself 1 to 5 on each, with one made-up or real work example for each score that contains no personal data. Circle your two lowest scores.",
+       "doneWhen": "Your table lists all six skills in their three domains, with a score and an example for each.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What share of UK workers does the Skills England report say, citing research, are in occupations with tasks AI could perform or enhance?",
+       "kind": "choice",
+       "options": [
+        "70%",
+        "7%",
+        "30%",
+        "100%"
+       ],
+       "answer": "70%",
+       "explain": "The report cites research estimating 70% of UK workers are in such occupations."
+      },
+      {
+       "question": "What does Skills England say about AI and graduate jobs?",
+       "kind": "choice",
+       "options": [
+        "It is too early to say whether and to what impact AI will have or is having on graduate jobs",
+        "AI has removed all graduate jobs",
+        "AI has no effect on any jobs",
+        "Graduate jobs have doubled because of AI"
+       ],
+       "answer": "It is too early to say whether and to what impact AI will have or is having on graduate jobs",
+       "explain": "The report says it is too early to say."
+      },
+      {
+       "question": "Which cross-cutting skills does Skills England say all workers need to access AI?",
+       "kind": "choice",
+       "options": [
+        "Communication skills, critical thinking and analytical skills",
+        "Coding, hardware repair and networking",
+        "Sales, marketing and negotiation",
+        "Driving, lifting and first aid"
+       ],
+       "answer": "Communication skills, critical thinking and analytical skills",
+       "explain": "The report's first priority names communication skills, critical thinking and analytical skills."
+      },
+      {
+       "question": "How many AI foundation skills for work are in the Skills England benchmark?",
+       "kind": "choice",
+       "options": [
+        "6",
+        "3",
+        "10",
+        "12"
+       ],
+       "answer": "6",
+       "explain": "The benchmark says there are 6 AI foundation skills for work, grouped by domain."
+      },
+      {
+       "question": "Which skill is in the responsible and ethical domain of the benchmark?",
+       "kind": "choice",
+       "options": [
+        "Understanding the risks and consequences associated with AI use",
+        "Writing clear instructions for AI tools",
+        "Using simple software that automates work tasks",
+        "Adjusting how an AI tool works to get better results"
+       ],
+       "answer": "Understanding the risks and consequences associated with AI use",
+       "explain": "The benchmark lists understanding risks and consequences, and analysing information using AI tools, in that domain."
+      },
+      {
+       "question": "According to the government press release, who is eligible for the free, newly benchmarked AI courses?",
+       "kind": "choice",
+       "options": [
+        "Every adult in the UK",
+        "Only NHS staff",
+        "Only civil servants",
+        "Only people with a degree"
+       ],
+       "answer": "Every adult in the UK",
+       "explain": "The press release says every adult in the UK is eligible."
+      },
+      {
+       "question": "Which apprenticeship did Skills England launch in 2025?",
+       "kind": "choice",
+       "options": [
+        "A Level 4 AI and Automation practitioner apprenticeship",
+        "A Level 2 AI driving apprenticeship",
+        "A Level 7 AI law apprenticeship",
+        "A Level 3 robot repair apprenticeship"
+       ],
+       "answer": "A Level 4 AI and Automation practitioner apprenticeship",
+       "explain": "The report names a new Level 4 AI and Automation practitioner apprenticeship."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Explain AI literacy in plain words and give one work example of using, verifying and safely integrating an AI tool, with made-up details only.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "What NHS plans say about digital and AI skills",
+     "minutes": 50,
+     "outcomes": [
+      "Summarise what the 10 Year Health Plan says about staff digital and AI skills.",
+      "Explain what the plans say about admin and clerical work.",
+      "Quote the Long Term Workforce Plan on upskilling the workforce.",
+      "Link these plans to growing digital and data roles in the NHS."
+     ],
+     "details": "## Two national plans\n\nTwo plans shape NHS workforce skills in England:\n\n- the [NHS Long Term Workforce Plan](https://www.england.nhs.uk/wp-content/uploads/2023/06/nhs-long-term-workforce-plan-v1.21.pdf), published by NHS England in June 2023\n- the [Fit for the future: 10 Year Health Plan for England (accessible version)](https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future/fit-for-the-future-10-year-health-plan-for-england-accessible-version), published by the Department of Health and Social Care\n\nCourse note: the plans apply to England. If you work in Wales, Scotland or Northern Ireland, check your own health service's plans.\n\n## What the 10 Year Health Plan says about staff skills\n\nThe plan has a section titled 'We will ensure staff have the skills they need in a digitally enabled NHS'. It says: \"As part of our objective to give the NHS the most AI-enabled workforce in the world, staff will be AI trained, digitally confident and have skills in modern leadership, transformation and innovation.\"\n\nIt also commits to \"ensure every single member of NHS staff has their own personalised career coaching and development plan, to help them acquire new skills and practice at the top of their professional capability\".\n\nOn numbers, it says: \"While, by 2035, there will be fewer staff than projected in the 2023 Long Term Workforce Plan, those staff will be better treated, more motivated, have better training and more scope to develop their careers.\"\n\n## What it says about admin work\n\nThe plan expects technology to change admin and clerical tasks. It says: \"We will use digital technology and automation to free up clinical time to care, by reducing time spent on administration and clerical work.\"\n\nOther points:\n\n- Hospitals will \"harness automation in staff rostering and procurement\".\n- \"We estimate that 1 million administrative staff requests could be automated through AI-support for patient navigation alone\".\n- AI scribes, digital triage and the single patient record \"will end the need for tasks like clinical note taking, letter drafting and manual data entry\".\n\nCourse note: the plan does not say what this means for each admin job. It does show that skills in systems, data, improvement and AI will matter more.\n\n## What the Long Term Workforce Plan says\n\nThe 2023 plan has a section called Upskilling the workforce. It says: \"We will need to upskill our workforce to maximise the opportunities from technological and digital innovations, and embed new and different ways of working.\"\n\nIt continues: \"Successfully harnessing technological advances will require staff to work in fundamentally different ways, and will necessitate the growth of specialist digital, technology and genomics roles.\"\n\nIt reports that the most popular digital courses on the Digital Learning Solutions platform provide \"training in triage software for 111 services, as well as Microsoft Teams, telephony and local electronic patient records\".\n\nOn admin staff it says: \"There are considerable opportunities for better deployment of the administrative workforce to free up clinicians’ time and support patient flow, alongside using technology to reduce administrative burden.\"\n\n## What Health Careers says about digital roles\n\nHealth Careers, the NHS careers site, says on its [Digital, data and informatics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics) page: \"Digital, data and informatics is one of the fastest growing areas in the NHS.\"\n\nOn its [Data and analytics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/data-and-analytics) page it says: \"The data profession is growing in health and care.\"\n\nModule 2 looks at these roles, their pay bands and the built-in courses that lead to them.\n\n## Why it matters for jobs\n\n- The 10 Year Health Plan says staff \"will be AI trained, digitally confident and have skills in modern leadership, transformation and innovation\".\n- The Long Term Workforce Plan says harnessing technology \"will necessitate the growth of specialist digital, technology and genomics roles\".\n- Health Careers says digital, data and informatics is one of the fastest growing areas in the NHS.\n- Course suggestion: if you have been an Epic superuser or EPR champion, you have already helped colleagues learn an electronic patient record. The Long Term Workforce Plan names local electronic patient records among the most popular digital training topics. That makes your experience relevant evidence for digital trainer roles in Module 2.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask your manager whether your organisation offers personal development plans or career conversations, and book one.\n2. Find out which digital systems your team will adopt or change in the next year.\n3. Offer to test, train or champion one of them if your role allows it.\n4. Record what you did as evidence for your portfolio (Module 3).\n\n**In a corporate office:**\n\n1. Find out which systems or automation projects are planned for your department.\n2. Ask whether you can join as a tester, super user or trainer.\n3. Learn how the change affects admin tasks in your team.\n4. Record what you did as evidence for your portfolio (Module 3).\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "10 Year Health Plan",
+       "definition": "Fit for the future: 10 Year Health Plan for England, a government plan for the NHS published by the Department of Health and Social Care."
+      },
+      {
+       "term": "NHS Long Term Workforce Plan",
+       "definition": "A workforce plan for the NHS in England, published by NHS England in June 2023 (NHS England)."
+      },
+      {
+       "term": "Digital Learning Solutions",
+       "definition": "A platform that gives health and social care organisations access to online digital skills training content (NHS Long Term Workforce Plan)."
+      },
+      {
+       "term": "Personalised career coaching and development plan",
+       "definition": "A plan the 10 Year Health Plan commits every NHS staff member will have, to help them acquire new skills (Fit for the future: 10 Year Health Plan for England)."
+      },
+      {
+       "term": "Digitally enabled NHS",
+       "definition": "In this course: an NHS where staff and patients use digital tools by default, as described in the 10 Year Health Plan."
+      }
+     ],
+     "example": "A made-up outpatient booking clerk reads both plans and acts.\n\n1. **Spot the theme.** Both plans expect technology to reduce admin burden. Why: the 10 Year Health Plan says digital technology and automation will reduce time spent on administration and clerical work.\n2. **Spot the opportunity.** Digital roles are growing. Why: Health Careers says digital, data and informatics is one of the fastest growing areas in the NHS.\n3. **Ask for a plan.** The clerk books a development conversation with their manager. Why: the 10 Year Health Plan commits to a personalised career coaching and development plan for every staff member.\n4. **Volunteer for a system change.** The clerk offers to test a new booking screen. Why: the Long Term Workforce Plan says staff will need to work in fundamentally different ways.\n5. **Record the evidence.** The clerk notes the date, the task and the result. Why: Module 3 uses this evidence in applications.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Fit for the future: 10 Year Health Plan for England (accessible version)",
+       "url": "https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future/fit-for-the-future-10-year-health-plan-for-england-accessible-version",
+       "source": "Department of Health and Social Care (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20,
+       "section": "We will ensure staff have the skills they need in a digitally enabled NHS",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NHS Long Term Workforce Plan",
+       "url": "https://www.england.nhs.uk/wp-content/uploads/2023/06/nhs-long-term-workforce-plan-v1.21.pdf",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Upskilling the workforce",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Digital, data and informatics",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics",
+       "source": "Health Careers (NHS England)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Map one plan commitment to your next year",
+       "instructions": "Choose one quoted commitment from this lesson. Write two sentences on how it could change your team's work, and one action you could take in the next three months.",
+       "doneWhen": "You name the plan and section, and your action is specific, dated and uses no personal data.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the 10 Year Health Plan say staff will be, as part of the most AI-enabled workforce objective?",
+       "kind": "choice",
+       "options": [
+        "AI trained, digitally confident and skilled in modern leadership, transformation and innovation",
+        "Replaced by AI by 2030",
+        "Exempt from digital training",
+        "Trained only in clinical skills"
+       ],
+       "answer": "AI trained, digitally confident and skilled in modern leadership, transformation and innovation",
+       "explain": "This is the plan's wording in its staff skills section."
+      },
+      {
+       "question": "What does the 10 Year Health Plan commit every NHS staff member will have?",
+       "kind": "choice",
+       "options": [
+        "A personalised career coaching and development plan",
+        "A free laptop",
+        "A guaranteed promotion",
+        "A pay rise every year"
+       ],
+       "answer": "A personalised career coaching and development plan",
+       "explain": "The plan commits to a personalised career coaching and development plan for every member of NHS staff."
+      },
+      {
+       "question": "Which two tasks does the 10 Year Health Plan say hospitals will harness automation in?",
+       "kind": "choice",
+       "options": [
+        "Staff rostering and procurement",
+        "Surgery and prescribing",
+        "Cleaning and catering",
+        "Parking and security"
+       ],
+       "answer": "Staff rostering and procurement",
+       "explain": "The plan says hospitals will harness automation in staff rostering and procurement."
+      },
+      {
+       "question": "What does the Long Term Workforce Plan say harnessing technological advances will necessitate?",
+       "kind": "choice",
+       "options": [
+        "The growth of specialist digital, technology and genomics roles",
+        "Closing all admin offices",
+        "Ending apprenticeships",
+        "Fewer training places"
+       ],
+       "answer": "The growth of specialist digital, technology and genomics roles",
+       "explain": "This is the plan's wording in its upskilling section."
+      },
+      {
+       "question": "Which topics were among the most popular Digital Learning Solutions courses?",
+       "kind": "choice",
+       "options": [
+        "Triage software for 111 services, Microsoft Teams, telephony and local electronic patient records",
+        "Car maintenance and driving",
+        "Cooking and food hygiene",
+        "Foreign languages"
+       ],
+       "answer": "Triage software for 111 services, Microsoft Teams, telephony and local electronic patient records",
+       "explain": "The Long Term Workforce Plan lists these topics."
+      },
+      {
+       "question": "What does Health Careers say about digital, data and informatics?",
+       "kind": "choice",
+       "options": [
+        "It is one of the fastest growing areas in the NHS",
+        "It is closing down",
+        "It only employs doctors",
+        "It is outsourced"
+       ],
+       "answer": "It is one of the fastest growing areas in the NHS",
+       "explain": "This is the opening line of the Health Careers digital page."
+      },
+      {
+       "question": "What does the 10 Year Health Plan say about staff numbers by 2035?",
+       "kind": "choice",
+       "options": [
+        "There will be fewer staff than projected in the 2023 Long Term Workforce Plan",
+        "There will be twice as many staff",
+        "Staff numbers will not change",
+        "All admin staff will leave"
+       ],
+       "answer": "There will be fewer staff than projected in the 2023 Long Term Workforce Plan",
+       "explain": "The plan says there will be fewer staff than projected in the 2023 plan, but better trained."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Explain, using one quote from each plan, why digital skills matter for NHS admin staff over the next ten years.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers the national skills evidence, AI and the changing shape of work, and what NHS plans say about digital and AI skills. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 1 capstone: one-page skills outlook",
+       "instructions": "Using this module's sources, write one page with three headings: growing skills, AI skills, and NHS digital skills. Under each, give two sourced facts and one sentence on what it means for you. Use conditional wording if you are not sure, for example 'If I move into data work, then...'.",
+       "doneWhen": "Each heading has two facts with their source named and one personal action, and no personal data about anyone else.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which agency describes itself as the government's national agency for skills?",
+       "kind": "choice",
+       "options": [
+        "Skills England",
+        "Ofsted",
+        "UCAS",
+        "The Office for Students"
+       ],
+       "answer": "Skills England",
+       "explain": "The annual skills report says this about Skills England.",
+       "topic": "What the national skills evidence says"
+      },
+      {
+       "question": "According to the 2024 Employer Skills Survey cited by Skills England, what share of vacancies were constrained by skills shortages in 2024?",
+       "kind": "choice",
+       "options": [
+        "27%",
+        "36%",
+        "50%",
+        "10%"
+       ],
+       "answer": "27%",
+       "explain": "The report says it fell from 36% in 2022 to 27% in 2024.",
+       "topic": "What the national skills evidence says"
+      },
+      {
+       "question": "By how much is employment across priority occupations projected to grow by 2035?",
+       "kind": "choice",
+       "options": [
+        "Around 1.8 million, or 24% from 2025",
+        "Around 100, or 1%",
+        "Around 10 million, or 90%",
+        "It is projected to fall"
+       ],
+       "answer": "Around 1.8 million, or 24% from 2025",
+       "explain": "Box 1 of the report gives around 1.8 million, representing 24% growth.",
+       "topic": "What the national skills evidence says"
+      },
+      {
+       "question": "What qualification level do most growing digital and engineering occupations require?",
+       "kind": "choice",
+       "options": [
+        "Level 4 and above",
+        "No qualifications",
+        "Level 1 only",
+        "A doctorate"
+       ],
+       "answer": "Level 4 and above",
+       "explain": "The report says most require Level 4 and above.",
+       "topic": "What the national skills evidence says"
+      },
+      {
+       "question": "Which core skill in the UK Standard Skills Classification includes using AI?",
+       "kind": "choice",
+       "options": [
+        "Digital literacy",
+        "Speaking",
+        "Creating",
+        "Leadership"
+       ],
+       "answer": "Digital literacy",
+       "explain": "The health report defines digital literacy as using digital tools and technologies effectively (including AI).",
+       "topic": "What the national skills evidence says"
+      },
+      {
+       "question": "Why might strong demand signals in health not equal the number of available roles?",
+       "kind": "choice",
+       "options": [
+        "Demand in the health sector is largely a function of public funding",
+        "Health has no vacancies",
+        "Health roles are all part time",
+        "Health data is not collected"
+       ],
+       "answer": "Demand in the health sector is largely a function of public funding",
+       "explain": "The health report says this.",
+       "topic": "What the national skills evidence says"
+      },
+      {
+       "question": "How many core skills does the UK Standard Skills Classification set out?",
+       "kind": "choice",
+       "options": [
+        "13",
+        "6",
+        "20",
+        "3"
+       ],
+       "answer": "13",
+       "explain": "The health report lists 13 core skills.",
+       "topic": "What the national skills evidence says"
+      },
+      {
+       "question": "Which occupations does Box 1 say are projected to see the largest increases in employment?",
+       "kind": "choice",
+       "options": [
+        "Care workers and specific digital occupations",
+        "Bank clerks and cashiers",
+        "Miners and quarry workers",
+        "Typists and printers"
+       ],
+       "answer": "Care workers and specific digital occupations",
+       "explain": "Box 1 names care workers and specific digital occupations.",
+       "topic": "What the national skills evidence says"
+      },
+      {
+       "question": "What does Skills England say the UK challenge with AI is not only about?",
+       "kind": "choice",
+       "options": [
+        "Increasing the number of AI specialists",
+        "Banning AI",
+        "Buying more computers",
+        "Reducing training"
+       ],
+       "answer": "Increasing the number of AI specialists",
+       "explain": "It says the challenge is not only to increase AI specialists but to help the entire workforce adapt.",
+       "topic": "AI and the changing shape of work"
+      },
+      {
+       "question": "Where does Skills England say AI exposure is highest?",
+       "kind": "choice",
+       "options": [
+        "Among workers in professional, analytical and higher paid occupations",
+        "Among outdoor manual workers",
+        "Among retired people",
+        "Among school pupils"
+       ],
+       "answer": "Among workers in professional, analytical and higher paid occupations",
+       "explain": "The report says exposure is highest in these occupations.",
+       "topic": "AI and the changing shape of work"
+      },
+      {
+       "question": "What does practical AI literacy mean in the research cited by Skills England?",
+       "kind": "choice",
+       "options": [
+        "The ability to use, verify and safely integrate AI tools",
+        "The ability to build AI models from scratch",
+        "The ability to avoid AI entirely",
+        "The ability to sell AI products"
+       ],
+       "answer": "The ability to use, verify and safely integrate AI tools",
+       "explain": "The report cites this definition.",
+       "topic": "AI and the changing shape of work"
+      },
+      {
+       "question": "Which domain of the AI foundation skills benchmark includes writing clear instructions for AI tools?",
+       "kind": "choice",
+       "options": [
+        "Technical",
+        "Non-technical",
+        "Responsible and ethical",
+        "Leadership"
+       ],
+       "answer": "Technical",
+       "explain": "The benchmark puts this skill in the technical domain.",
+       "topic": "AI and the changing shape of work"
+      },
+      {
+       "question": "Which domain includes adjusting how an AI tool works to get better results?",
+       "kind": "choice",
+       "options": [
+        "Non-technical",
+        "Technical",
+        "Responsible and ethical",
+        "Clinical"
+       ],
+       "answer": "Non-technical",
+       "explain": "The benchmark puts this skill in the non-technical domain.",
+       "topic": "AI and the changing shape of work"
+      },
+      {
+       "question": "What does Skills England mean by no regret skills?",
+       "kind": "choice",
+       "options": [
+        "Capabilities that are valuable now and likely to remain essential as AI adoption grows",
+        "Skills that are no longer needed",
+        "Skills only for managers",
+        "Skills that cannot be taught"
+       ],
+       "answer": "Capabilities that are valuable now and likely to remain essential as AI adoption grows",
+       "explain": "This is the report's description.",
+       "topic": "AI and the changing shape of work"
+      },
+      {
+       "question": "At what level is the AI and Automation practitioner apprenticeship that Skills England launched in 2025?",
+       "kind": "choice",
+       "options": [
+        "Level 4",
+        "Level 2",
+        "Level 7",
+        "Level 1"
+       ],
+       "answer": "Level 4",
+       "explain": "The report names a Level 4 AI and Automation practitioner apprenticeship.",
+       "topic": "AI and the changing shape of work"
+      },
+      {
+       "question": "Which plan was published by NHS England in June 2023?",
+       "kind": "choice",
+       "options": [
+        "The NHS Long Term Workforce Plan",
+        "The 10 Year Health Plan",
+        "The Skills England annual skills report",
+        "The AI Playbook"
+       ],
+       "answer": "The NHS Long Term Workforce Plan",
+       "explain": "NHS England published the Long Term Workforce Plan in June 2023.",
+       "topic": "What NHS plans say about digital and AI skills"
+      },
+      {
+       "question": "What does the 10 Year Health Plan say digital technology and automation will reduce?",
+       "kind": "choice",
+       "options": [
+        "Time spent on administration and clerical work",
+        "The number of hospitals",
+        "Patient choice",
+        "Staff training"
+       ],
+       "answer": "Time spent on administration and clerical work",
+       "explain": "The plan says this in its workforce chapter.",
+       "topic": "What NHS plans say about digital and AI skills"
+      },
+      {
+       "question": "How many administrative staff requests does the 10 Year Health Plan estimate could be automated through AI support for patient navigation alone?",
+       "kind": "choice",
+       "options": [
+        "1 million",
+        "1,000",
+        "100 million",
+        "None"
+       ],
+       "answer": "1 million",
+       "explain": "The plan gives an estimate of 1 million.",
+       "topic": "What NHS plans say about digital and AI skills"
+      },
+      {
+       "question": "What does the Long Term Workforce Plan say about the administrative workforce?",
+       "kind": "choice",
+       "options": [
+        "There are considerable opportunities for better deployment of it to free up clinicians' time",
+        "It should be abolished",
+        "It is too small to matter",
+        "It will move overseas"
+       ],
+       "answer": "There are considerable opportunities for better deployment of it to free up clinicians' time",
+       "explain": "The plan says there are considerable opportunities for better deployment.",
+       "topic": "What NHS plans say about digital and AI skills"
+      },
+      {
+       "question": "What does Health Careers say about the data profession?",
+       "kind": "choice",
+       "options": [
+        "It is growing in health and care",
+        "It is shrinking",
+        "It is only for doctors",
+        "It needs a PhD"
+       ],
+       "answer": "It is growing in health and care",
+       "explain": "The Health Careers data and analytics page says the data profession is growing in health and care.",
+       "topic": "What NHS plans say about digital and AI skills"
+      },
+      {
+       "question": "Which section of the 10 Year Health Plan covers staff digital skills?",
+       "kind": "choice",
+       "options": [
+        "We will ensure staff have the skills they need in a digitally enabled NHS",
+        "Our NHS People Promise",
+        "Business as usual",
+        "The Five Case Model"
+       ],
+       "answer": "We will ensure staff have the skills they need in a digitally enabled NHS",
+       "explain": "This is the plan's section heading.",
+       "topic": "What NHS plans say about digital and AI skills"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
