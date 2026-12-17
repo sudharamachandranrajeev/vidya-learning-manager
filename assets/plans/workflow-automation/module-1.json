@@ -1,0 +1,902 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Workflow automation with Power Automate",
+  "goal": "Decide what is worth automating, build cloud flows, desktop flows and Office Scripts for admin work with made-up data, and run them safely with error handling, handover and data protection rules.",
+  "overview": {
+   "job": "Admin, operations or business support staff who want to automate trackers, forms, reminders and approvals, in the NHS or any office",
+   "personSpec": [
+    "Maps a process and picks automation candidates by value, cost and risk",
+    "Builds cloud flows with triggers, conditions and approvals",
+    "Connects Forms, Excel, SharePoint, Outlook and Teams",
+    "Writes simple Office Scripts and runs them from flows",
+    "Handles errors, run history, ownership and handover",
+    "Follows data policies and never automates patient data without IG approval"
+   ],
+   "entryLevel": "Comfortable with Excel and Outlook. No coding needed.",
+   "hours": 16.5,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4 hours\n- Module 4: about 4.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask your IT or digital team whether Power Automate is available to you and what the data policies are, then automate one small, low-risk task with their agreement.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. Deciding what to automate",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module covers mapping a process before you automate it, choosing automation candidates by value, cost and risk, and what Power Automate is and how it is licensed. It uses the NHS QSIR process mapping guides, Microsoft's Power Platform and Power Automate guidance, the ICO page on when a DPIA is needed, and Microsoft's licence and UK pricing pages. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "Mapping a process before you automate",
+     "minutes": 70,
+     "outcomes": [
+      "Explain why a process should be mapped before it is automated.",
+      "Draw a high-level process map using boxes, diamonds and arrows.",
+      "Use the QSIR questions to find hand-offs, duplication and rework.",
+      "Decide which steps to remove or redesign before automating."
+     ],
+     "keyTerms": [
+      {
+       "term": "Process mapping",
+       "definition": "Creating a visual picture of how a pathway currently works, capturing the reality of the process (QSIR conventional process mapping guide)."
+      },
+      {
+       "term": "Current state",
+       "definition": "What actually happens in the process now, rather than what should be happening (QSIR conventional process mapping guide)."
+      },
+      {
+       "term": "Hand-off",
+       "definition": "In this course: a point where work passes from one person or team to another. The QSIR guide asks how many hand offs a process has."
+      },
+      {
+       "term": "Value stream mapping",
+       "definition": "A more detailed form of process mapping with a specific emphasis on which steps add value for the patient (QSIR value stream mapping guide)."
+      },
+      {
+       "term": "Decision point",
+       "definition": "In this course: a step where the process branches. The QSIR guide draws it as a diamond."
+      }
+     ],
+     "details": "## Why map first\n\nCourse note: automation copies a process and runs it faster. If the process has extra steps or errors, a flow can repeat them faster too. So this course starts with a map, not with Power Automate.\n\nThe NHS Quality, Service Improvement and Redesign (QSIR) tools explain process mapping in [Conventional process mapping](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-conventional-process-mapping.pdf). The guide says: \"Process mapping enables you to create a visual picture of how the pathway currently works, capturing the reality of the process, exposing areas of duplication, waste, unhelpful variation and unnecessary steps.\"\n\nIt also warns about changing things too early: \"If changes are made without understanding the current processes sufficiently well, unintended consequences such as creating problems at another point in the journey may result.\"\n\nThe QSIR guides talk about patient pathways. Course note: the same method works for an admin process, such as a leave request, an invoice query or a room booking.\n\n## Who should be in the room\n\nThe companion guide [Mapping the process](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-mapping-the-process.pdf) says: \"Mapping processes is a very empowering tool when it is undertaken by the staff who work the processes – the people who really know how things work.\"\n\nIt adds a warning that fits automation projects well: \"Changes are often made based on assumptions and gut reaction rather than fact.\"\n\nThe conventional mapping guide is blunt about who to invite: \"The process map will only be as good as the list of people who attend - there will be gaps if some staff are not invited.\"\n\n## How to draw the map\n\n### Start simple\n\nThe guide says: \"The best map is the simplest map that provides that insight.\"\n\nIt suggests a short first pass: \"It can be very useful to start with a high level process map of say, five to 10 steps, which you set a time limit to achieve (eg 20 minutes).\"\n\nThen fix the edges: \"Define the start and end of the process you are looking at as this helps to establish scope, to identify significant issues and to frame the more detailed map.\"\n\n### Use three shapes\n\nYou do not need special software. The guide's example uses only \"a box (representing the task or activities of the process), a diamond to indicate a question or decision point and an arrow to represent the direction of flow\".\n\nCourse note: these shapes match how Power Automate works later in this course. A box becomes an action. A diamond becomes a condition. The arrow is the order in which the flow runs.\n\n### Map what really happens\n\nThe guide gives a clear rule: \"Always map what actually happens in the current process (current state) rather than what you would like to be happening or what should be happening.\"\n\n## Questions to ask about the map\n\nThe conventional mapping guide lists questions to analyse a map. They include:\n\n- \"How many hand offs are there?\"\n- \"Is there any duplication of work?\"\n- \"How much error correction/rework is being carried out?\"\n- \"How long does each step take?\"\n\nThe mapping guide says that all approaches will reveal \"Unnecessary steps, handovers and delays\" and \"Waste, such as duplication of effort\", as well as \"Bottlenecks and constraints\".\n\nOnce the map exists, the guide sets the next step: \"Once the process map has been drawn, the next step is to identify where the process can be improved by redesigning or removing elements of it.\"\n\nCourse suggestion: remove or redesign first. Automate only the steps that are left and still worth doing.\n\n## Other mapping methods\n\nThe QSIR guide on [Value stream mapping](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-value-stream-mapping.pdf) describes a more detailed method. It says: \"The purpose of value stream mapping is very similar to conventional process mapping, but it usually goes into more detail and also has a specific emphasis on which steps within the process add value for the patient.\"\n\nIt repeats the same rule as the other guides: \"It is important to map the current state first before making any changes to the process or service.\"\n\n## Why it matters for jobs\n\n- The QSIR guide says process mapping exposes \"duplication, waste, unhelpful variation and unnecessary steps\". See [Conventional process mapping](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-conventional-process-mapping.pdf).\n- Course description: Module 1 gives you a method for deciding what to automate. Later modules use the map you draw here.\n- Course suggestion: a clear before-and-after process map is a simple way to show a manager what an automation will change.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Pick one admin process with a clear start and end, such as a made-up annual leave request.\n2. Invite the people who do each step, including admin staff from other teams.\n3. Draw a high-level map of five to 10 steps in 20 minutes, using boxes, diamonds and arrows.\n4. Ask the QSIR questions: hand-offs, duplication, rework and time per step.\n5. Mark the steps to remove or redesign before you mark any step to automate.\n\n**In a corporate office:**\n\n1. Choose a process that annoys the team, such as a made-up purchase order request.\n2. Agree the start and end point with the process owner.\n3. Map the current state on a whiteboard or in a drawing tool, with the people who do the work.\n4. Count the hand-offs and the steps where data is typed twice.\n5. Share the map and agree the problem before anyone builds a flow.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "example": "A made-up admin team, Team Willow, handles room bookings for a training centre.\n\n1. **Set the edges.** The team agrees the process starts when a request email arrives and ends when the booking is confirmed. Why: the QSIR guide says defining the start and end \"helps to establish scope\".\n2. **Invite the right people.** The team invites the receptionist, the booking officer and a trainer. Why: the guide warns \"there will be gaps if some staff are not invited\".\n3. **Draw a quick map.** They draw eight boxes and two diamonds in 20 minutes. Why: the guide suggests a high-level map of five to 10 steps with a time limit.\n4. **Ask the questions.** They find the room details are typed into a spreadsheet and then again into a calendar. Why: the guide asks \"Is there any duplication of work?\"\n5. **Redesign first.** They drop a paper sign-off nobody reads, then list the double typing as a step to automate. Why: the guide says the next step is to improve the process \"by redesigning or removing elements of it\".",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Conventional process mapping",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-conventional-process-mapping.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by AQuA)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 25,
+       "section": "How to use it",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Mapping the process",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-mapping-the-process.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by AQuA)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "How to use it",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Value stream mapping",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-value-stream-mapping.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by AQuA)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "What is it?"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the QSIR guide say process mapping exposes?",
+       "kind": "choice",
+       "options": [
+        "Duplication, waste, unhelpful variation and unnecessary steps",
+        "Only the cost of software licences",
+        "Which staff should lose their jobs",
+        "Nothing until a flow is built"
+       ],
+       "answer": "Duplication, waste, unhelpful variation and unnecessary steps",
+       "explain": "The guide says process mapping exposes areas of duplication, waste, unhelpful variation and unnecessary steps."
+      },
+      {
+       "question": "According to the QSIR guide, what should you map?",
+       "kind": "choice",
+       "options": [
+        "What actually happens in the current process",
+        "What the policy says should happen",
+        "What you would like to happen",
+        "Only the steps a computer could do"
+       ],
+       "answer": "What actually happens in the current process",
+       "explain": "The guide says always map what actually happens in the current process rather than what should be happening."
+      },
+      {
+       "question": "How long and how detailed does the QSIR guide suggest the first high-level map could be?",
+       "kind": "choice",
+       "options": [
+        "Five to 10 steps, with a time limit such as 20 minutes",
+        "At least 100 steps over a full day",
+        "One step only",
+        "As many steps as the software allows"
+       ],
+       "answer": "Five to 10 steps, with a time limit such as 20 minutes",
+       "explain": "The guide suggests a high-level map of five to 10 steps with a time limit, for example 20 minutes."
+      },
+      {
+       "question": "In the QSIR example, what shape shows a question or decision point?",
+       "kind": "choice",
+       "options": [
+        "A diamond",
+        "A circle",
+        "A star",
+        "A triangle"
+       ],
+       "answer": "A diamond",
+       "explain": "The guide's example uses a diamond to indicate a question or decision point."
+      },
+      {
+       "question": "Why does the QSIR guide warn against making changes before you understand the current process?",
+       "kind": "choice",
+       "options": [
+        "Unintended consequences may result, such as problems at another point in the journey",
+        "Changes are always illegal without a map",
+        "The map will be lost",
+        "Staff will refuse to attend"
+       ],
+       "answer": "Unintended consequences may result, such as problems at another point in the journey",
+       "explain": "The guide says unintended consequences, such as creating problems at another point in the journey, may result."
+      },
+      {
+       "question": "According to the QSIR guide, what is the next step once the process map has been drawn?",
+       "kind": "choice",
+       "options": [
+        "Identify where the process can be improved by redesigning or removing elements of it",
+        "Buy an automation licence",
+        "File the map and keep the process the same",
+        "Automate every step on the map"
+       ],
+       "answer": "Identify where the process can be improved by redesigning or removing elements of it",
+       "explain": "The guide says the next step is to identify where the process can be improved by redesigning or removing elements of it."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "Pick a made-up admin process. Write its start point, its end point and five to 10 steps, then mark one hand-off and one place where data is typed twice.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Choosing what to automate: value, cost and risk",
+     "minutes": 75,
+     "outcomes": [
+      "Explain why not every process should be automated.",
+      "Calculate a simple time saving for an automation idea.",
+      "Separate tangible and intangible value.",
+      "Name the people who should approve an automation idea, including data protection owners."
+     ],
+     "keyTerms": [
+      {
+       "term": "Return on investment (ROI)",
+       "definition": "In this course: the benefit of an automation compared with what it costs to build and run. Microsoft's guidance says CoEs pick automations based on ROI."
+      },
+      {
+       "term": "Tangible value",
+       "definition": "Measurable outcomes such as cost savings, increased productivity, and faster time-to-market (Microsoft Learn, business value guidance)."
+      },
+      {
+       "term": "Intangible value",
+       "definition": "Benefits that are not easily measured but are equally important, such as improved employee satisfaction and enhanced collaboration (Microsoft Learn, business value guidance)."
+      },
+      {
+       "term": "Center of Excellence (CoE)",
+       "definition": "In this course: a central team that guides and governs automation. Microsoft's guidance describes an Automation CoE."
+      },
+      {
+       "term": "DPIA",
+       "definition": "Data protection impact assessment: a process designed to help you systematically analyse, identify and minimise the data protection risks of a project or plan (ICO)."
+      },
+      {
+       "term": "Process mining",
+       "definition": "In this course: a Power Automate capability that analyses how a process runs. Microsoft says its automation recommendation feature helps you identify automation opportunities."
+      }
+     ],
+     "details": "## Not every process should be automated\n\nMicrosoft's guide [Holistic enterprise automation techniques (HEAT)](https://learn.microsoft.com/en-us/power-automate/guidance/automation-coe/heat) admits the hard part: \"While automation enables organizations to become more efficient, deciding which processes to automate is still often a challenge.\"\n\nIt goes on: \"It is impossible to automate every process, so CoEs can use the Automation Project app to manage the backlog and pick an automation based on ROI.\"\n\nCourse note: ROI means return on investment. CoE stands for Center of Excellence; in this course, that means a central team that guides automation. You do not need a CoE or a special app to use the same idea. A simple list of ideas, scored in a spreadsheet, does the same job in a small team.\n\n## What value looks like\n\nMicrosoft's guide [Measure and communicate the business value of Power Platform solutions](https://learn.microsoft.com/en-us/power-platform/guidance/adoption/business-value) says: \"Measuring business value in Power Platform is an important aspect of ensuring success and return on investment.\"\n\nIt lists value drivers. Two of them are:\n\n- \"Direct or indirect cost savings: Solutions that help organizations reduce their operational costs by automating manual processes, reducing errors, and improving resource utilization.\"\n- \"Risk mitigation: Solutions that help organizations mitigate risks by improving data security, ensuring compliance with regulatory requirements, and reducing errors such as process outages and data breaches.\"\n\nIt also separates two kinds of value. \"Tangible value refers to measurable outcomes such as cost savings, increased productivity, and faster time-to-market for solutions.\"\n\nAnd: \"Intangible value encompasses benefits that aren't easily measured but are equally important, such as improved employee satisfaction, enhanced collaboration, and a culture of innovation.\"\n\n### A simple time-saving sum\n\nThe same guide explains how to measure. \"Compare the time taken to complete a task before and after automation, as well as the associated costs such as labor, materials, and equipment.\"\n\nIt adds: \"Calculate savings based on hours saved per week or month, reduction in errors, and costs savings per task.\"\n\nCourse suggestion: write the sum down for each idea. Here is a made-up example.\n\n- A task takes 6 minutes by hand and happens 50 times a week. That is 300 minutes, or 5 hours a week.\n- After automation, a person spends 1 minute checking each one. That is 50 minutes a week.\n- The saving is about 4 hours a week, before you count the time to build, test and look after the flow.\n\nCourse suggestion: always subtract the build and support time. A flow that saves 10 minutes a month but takes two days to build may never pay back.\n\n## What a good idea looks like\n\nMicrosoft's guide [Envision and uncover high-value Power Platform use cases](https://learn.microsoft.com/en-us/power-platform/guidance/adoption/solution-envisioning) says: \"High-value use cases often involve automating repetitive tasks, providing real-time data insights, and streamlining processes, which collectively boost employee productivity and job satisfaction.\"\n\nIts example pitch describes a manual expense process that is \"time-consuming and error-prone\".\n\nCourse suggestion: score each step from your map on four questions.\n\n1. How often does it happen?\n2. Does it follow the same rules every time?\n3. How much time or error does it cause now?\n4. What could go wrong if a flow did it wrongly, or stopped?\n\n## Who should approve an idea\n\nThe guide [Automation Center of Excellence strategy with the Automation Kit](https://learn.microsoft.com/en-us/power-automate/guidance/automation-kit/overview/automation-coe-strategy) describes roles in an automation programme. It notes that the Automation Kit it describes \"is no longer actively maintained\". Course note: the role list can still help you plan who does what. The guide lists a \"Reviewer / Approver\" who \"Validates idea to approve that the idea should be implemented and is justifiable from an effort, maintenance, and compliance perspective\".\n\nIt also says that \"the corporate rules, regulations, cyber-security, data privacy, and auditing requirements owners must be consulted and involved in the process\".\n\n## Personal data raises the stakes\n\nIf a flow handles personal data, the risk side of the decision gets heavier. The ICO page [When do we need to do a DPIA?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/when-do-we-need-to-do-a-dpia/) says: \"In most cases, a combination of two of these factors indicates the need for a DPIA.\"\n\nA DPIA is a data protection impact assessment. One factor on the ICO list is \"Data matching: combining, comparing or matching personal data obtained from multiple sources.\" Course note: check whether your flow combines personal data from more than one source. Module 4 covers data protection in more detail.\n\nThe ICO page carries a notice: \"Due to changes made by the Data (Use and Access) Act, this guidance is under review and may be subject to change.\"\n\n## Tools that find candidates for you\n\nPower Automate has process mining. The page [Identify automation opportunities](https://learn.microsoft.com/en-us/power-automate/process-advisor-automation) says: \"The automation recommendation feature in the process mining capability helps you identify automation opportunities and guides you through automating your processes using Microsoft Power Automate.\"\n\nCourse note: process mining is an advanced feature. For a small admin team, a paper map and a scored list is enough to start.\n\n## Why it matters for jobs\n\n- Microsoft's guidance says deciding which processes to automate \"is still often a challenge\". See [Holistic enterprise automation techniques (HEAT)](https://learn.microsoft.com/en-us/power-automate/guidance/automation-coe/heat).\n- Course suggestion: when you propose an automation, show the hours saved, the risks and who must approve it. Managers can then decide quickly.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Take the steps marked on your process map and list them in a spreadsheet.\n2. Score each step on frequency, rules, time cost and risk.\n3. Mark any step that touches patient or staff data, and stop there until information governance has been asked.\n4. Do the time-saving sum, and subtract build and support time.\n5. Take the top one or two ideas to your manager with the map.\n\n**In a corporate office:**\n\n1. Collect ideas from the team in one list.\n2. Score each idea the same way, and write the time-saving sum.\n3. Ask who owns the process and who would approve the change.\n4. Check with IT which automation tools and connectors are allowed.\n5. Start with one small, low-risk idea.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "example": "A made-up finance team, Team Cedar, scores three ideas from its process map.\n\n1. **List the ideas.** The ideas are: copy approved invoices into a tracker, send a weekly reminder about late timesheets, and match supplier records across two systems. Why: Microsoft says \"It is impossible to automate every process\".\n2. **Do the sums.** The tracker copy takes 5 minutes, 40 times a week, so about 3 hours. The reminder takes 30 minutes a week. Why: Microsoft suggests calculating savings \"based on hours saved per week or month\".\n3. **Score the risk.** Matching supplier records combines personal data from two sources. Why: the ICO lists \"combining, comparing or matching personal data obtained from multiple sources\" as a factor.\n4. **Ask the approver.** The team takes the tracker idea to the process owner first. Why: Microsoft's guide describes a reviewer who checks effort, maintenance and compliance.\n5. **Park the risky one.** The matching idea waits for a data protection check. Why: course suggestion, so the riskiest idea gets the most checks.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Holistic enterprise automation techniques (HEAT)",
+       "url": "https://learn.microsoft.com/en-us/power-automate/guidance/automation-coe/heat",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Discover & plan",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Measure and communicate the business value of Power Platform solutions",
+       "url": "https://learn.microsoft.com/en-us/power-platform/guidance/adoption/business-value",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20,
+       "section": "Tangible and intangible value",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Envision and uncover high-value Power Platform use cases",
+       "url": "https://learn.microsoft.com/en-us/power-platform/guidance/adoption/solution-envisioning",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Identify high-value use cases",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Automation Center of Excellence strategy with the Automation Kit",
+       "url": "https://learn.microsoft.com/en-us/power-automate/guidance/automation-kit/overview/automation-coe-strategy",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Automation lifecycle"
+      },
+      {
+       "type": "article",
+       "title": "When do we need to do a DPIA?",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/when-do-we-need-to-do-a-dpia/",
+       "source": "Information Commissioner's Office (ICO)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "What other factors might indicate likely high risk?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Identify automation opportunities",
+       "url": "https://learn.microsoft.com/en-us/power-automate/process-advisor-automation",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "course",
+       "title": "Introduction to Power Automate process mining",
+       "url": "https://learn.microsoft.com/en-us/training/modules/intro-process-mining/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 40
+      },
+      {
+       "type": "practice task",
+       "title": "Map an admin process and pick automation candidates",
+       "instructions": "Choose a made-up admin process, such as a leave request or a room booking. Draw a high-level map of five to 10 steps with boxes, diamonds and arrows. Mark hand-offs, duplication and rework. Then list every step you might automate in a table with columns for frequency, same rules every time, time per week, and risk if it goes wrong. Do the time-saving sum for your top two, subtract build and support time, and say which one you would start with and who must approve it.",
+       "doneWhen": "The map has a clear start and end, at least one hand-off and one duplication marked, a scored table, two time-saving sums, and a named approver. All data is made up.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does Microsoft's HEAT guidance say about automating every process?",
+       "kind": "choice",
+       "options": [
+        "It is impossible to automate every process",
+        "Every process should be automated in year one",
+        "Only finance processes can be automated",
+        "Automation needs no prioritising"
+       ],
+       "answer": "It is impossible to automate every process",
+       "explain": "The guidance says it is impossible to automate every process, so CoEs pick automations based on ROI."
+      },
+      {
+       "question": "How does Microsoft's business value guidance suggest calculating savings?",
+       "kind": "choice",
+       "options": [
+        "Based on hours saved per week or month, reduction in errors, and cost savings per task",
+        "Based on the number of flows built",
+        "Based on how new the software is",
+        "Based on staff opinions only"
+       ],
+       "answer": "Based on hours saved per week or month, reduction in errors, and cost savings per task",
+       "explain": "The guidance says to calculate savings based on hours saved per week or month, reduction in errors, and costs savings per task."
+      },
+      {
+       "question": "Which of these is an example of intangible value in Microsoft's guidance?",
+       "kind": "choice",
+       "options": [
+        "Improved employee satisfaction",
+        "Cost savings",
+        "Faster time-to-market",
+        "Increased productivity"
+       ],
+       "answer": "Improved employee satisfaction",
+       "explain": "The guidance lists improved employee satisfaction as intangible value. The others are listed as tangible value."
+      },
+      {
+       "question": "A task takes 6 minutes, happens 50 times a week, and after automation needs 1 minute of checking each time. Roughly how much time is saved each week before build and support time?",
+       "kind": "choice",
+       "options": [
+        "About 4 hours",
+        "About 50 minutes",
+        "About 40 hours",
+        "No time at all"
+       ],
+       "answer": "About 4 hours",
+       "explain": "300 minutes before minus 50 minutes after is 250 minutes, which is about 4 hours."
+      },
+      {
+       "question": "Which factor on the ICO list is most likely to apply to a flow that combines and matches personal data from two systems?",
+       "kind": "choice",
+       "options": [
+        "Data matching",
+        "Genetic data",
+        "Risk of physical harm",
+        "Denial of service"
+       ],
+       "answer": "Data matching",
+       "explain": "The ICO lists data matching as combining, comparing or matching personal data obtained from multiple sources."
+      },
+      {
+       "question": "What does the ICO say a combination of two of its high-risk factors usually indicates?",
+       "kind": "choice",
+       "options": [
+        "The need for a DPIA",
+        "That processing is banned",
+        "That no further checks are needed",
+        "That consent is not needed"
+       ],
+       "answer": "The need for a DPIA",
+       "explain": "The ICO says in most cases a combination of two of these factors indicates the need for a DPIA."
+      },
+      {
+       "question": "In Microsoft's automation roles, what does the Reviewer / Approver check?",
+       "kind": "choice",
+       "options": [
+        "That the idea is justifiable from an effort, maintenance, and compliance perspective",
+        "Only the colour scheme of the flow",
+        "The flow builder's job title",
+        "Nothing; ideas go straight to build"
+       ],
+       "answer": "That the idea is justifiable from an effort, maintenance, and compliance perspective",
+       "explain": "Microsoft's guide says the Reviewer / Approver validates that the idea is justifiable from an effort, maintenance, and compliance perspective."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Score two made-up automation ideas on frequency, same rules every time, time cost and risk. Do the time-saving sum for each and say which you would start with and why.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "What Power Automate is and how it is licensed",
+     "minutes": 65,
+     "outcomes": [
+      "Describe what Power Automate is and the difference between cloud flows and desktop flows.",
+      "Name the three types of cloud flow and when to use each.",
+      "Explain what the Power Automate Free license includes and the limit on connectors.",
+      "Read Microsoft's UK price list correctly, including its VAT status."
+     ],
+     "keyTerms": [
+      {
+       "term": "Power Automate",
+       "definition": "A cloud-based service for building workflows that automate time-consuming business tasks and processes across applications and services (Microsoft Learn, Power Automate FAQ)."
+      },
+      {
+       "term": "Cloud flow",
+       "definition": "An automated workflow that connects your apps and services to help you automate tasks and processes (Microsoft Learn)."
+      },
+      {
+       "term": "Automated cloud flow",
+       "definition": "An automation that is triggered by an event, such as the arrival of an email from a specific person (Microsoft Learn)."
+      },
+      {
+       "term": "Instant cloud flow",
+       "definition": "An automation started with the selection of a button (Microsoft Learn)."
+      },
+      {
+       "term": "Scheduled cloud flow",
+       "definition": "A scheduled automation, such as a daily data upload to SharePoint or a database (Microsoft Learn)."
+      },
+      {
+       "term": "Connector",
+       "definition": "In this course: the part of Power Automate that links a flow to a service such as Outlook or SharePoint. Microsoft's licence pages separate standard and premium connectors."
+      },
+      {
+       "term": "Power Automate Free license",
+       "definition": "Basic Power Automate use included at no cost for work or school accounts in a Microsoft Entra tenant, limited to standard connectors (Microsoft Learn)."
+      }
+     ],
+     "details": "## What Power Automate is\n\nMicrosoft's [Power Automate FAQ](https://learn.microsoft.com/en-us/power-automate/frequently-asked-questions) answers the question \"What is Power Automate?\" It says: \"Power Automate is a cloud-based service that makes it practical and simple for you to build workflows that automate time-consuming business tasks and processes across applications and services.\"\n\n## Two kinds of flow\n\nThis course covers two main kinds of automation.\n\n- **Cloud flows** connect apps and services. Modules 2 and 4 cover them.\n- **Desktop flows** automate steps on a Windows computer. Module 3 covers them.\n\nThe page [Overview of cloud flows](https://learn.microsoft.com/en-us/power-automate/overview-cloud) says: \"Cloud flows are automated workflows that connect your apps and services to help you automate tasks and processes.\"\n\nIt continues: \"They can be triggered by events, such as the arrival of an email, or a specific time of day, and can perform actions across multiple services.\"\n\n### Three types of cloud flow\n\nThe same page lists three types:\n\n- \"Automated cloud flow: Create an automation that is triggered by an event such as the arrival of an email from a specific person, or a mention of your company in social media.\"\n- \"Instant cloud flow: Start an automation with the selection of a button.\"\n- \"Scheduled cloud flow: Start a scheduled automation such as daily data upload to SharePoint or a database.\"\n\nCourse note: match the type to your map. If the process starts when something arrives, think automated. If a person starts it, think instant. If it happens every week, think scheduled.\n\n## Licensing basics\n\nMicrosoft explains licences on [Types of Power Automate licenses](https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/types). Course note: at work, your employer manages licences. You do not need to buy one to follow this course.\n\n### Free use with a work or school account\n\nThe page says: \"Using basic Power Automate capabilities is included at no cost for work or school accounts in a Microsoft Entra tenant.\"\n\nIt goes on: \"The Power Automate Free license includes creating and running cloud flows (without sharing), as well as authoring and running desktop flows locally (attended). Connector usage is limited to standard connectors only.\"\n\nCourse note: a connector links a flow to a service, such as Outlook or SharePoint. Microsoft's licence pages separate standard and premium connectors.\n\n### Microsoft 365 licences\n\nThe [Power Automate licensing FAQ](https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/faqs) says: \"Users with the free plan or one of the Microsoft 365 license plans can only access standard connectors, but most of the other license plans and trials provide access to premium connectors.\"\n\nIt also says: \"If the flow doesn't use a premium connector, you don't need a Premium license. You can use a Microsoft 365 license.\"\n\n### Paid licences\n\nThe licence page says: \"We recommend the Power Automate Premium license for all users, as it gives them the full set of capabilities to create both API based and desktop automations.\"\n\nIt also describes capacity licences. It says: \"Each Process license includes up to 250,000 actions per day (shown as Power Platform Requests in admin center reports).\"\n\n### Prices and trials\n\nThe UK page [Power Automate Pricing](https://www.microsoft.com/en-gb/power-platform/products/power-automate/pricing) showed these prices when checked on 2026-12-17:\n\n- Power Automate Premium: £11.50 \"user/month, paid yearly\". The page says \"Price does not include VAT.\"\n- Power Automate Process: £115.30 \"bot/month, paid yearly\". The page says \"Price does not include VAT.\"\n- Power Automate Hosted Process: £165.30 \"bot/month, paid yearly\". The page says \"Price does not include VAT.\"\n\nThe pricing page also says: \"Prices shown are for marketing purposes only and may not be reflective of actual list price due to currency, country, regional, and organisational variant factors.\"\n\nOn trials, the two pages differ. The pricing page says: \"Start automating for free with a 30-day trial.\" The licence page lists the Power Automate trial as a \"User license (90 days trial)\". Course note: check the current offer on Microsoft's page before you start a trial, and ask IT first at work.\n\n## Why it matters for jobs\n\n- Microsoft's licence page says basic Power Automate use \"is included at no cost for work or school accounts in a Microsoft Entra tenant\". See [Types of Power Automate licenses](https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/types).\n- Course suggestion: knowing the difference between standard and premium connectors helps you avoid building a flow your team is not licensed to run.\n- Course note: the built-in course *Data skills at work: Excel, Power BI and SQL* covers Excel skills that many flows depend on.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask IT or your digital team whether Power Automate is enabled for staff, and in which environment.\n2. Ask which licence you have and whether premium connectors are allowed.\n3. Read your organisation's rules on automation tools before you build anything.\n4. Use the three flow types to label each idea from your scored list.\n5. Never start a trial on a work account without IT approval.\n\n**In a corporate office:**\n\n1. Check the Microsoft 365 licence your company gives you, through IT or the company portal.\n2. Ask whether the team uses standard connectors only.\n3. If a flow needs premium connectors, write down why before asking for a licence.\n4. Ask procurement how licence costs and VAT are handled.\n5. Keep a list of which flows run under which licence.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "example": "A made-up office manager, Alex, plans the first flow for Team Willow's room bookings.\n\n1. **Pick the flow type.** The booking request arrives by form, so Alex picks an automated cloud flow. Why: Microsoft says an automated cloud flow is \"triggered by an event\".\n2. **Check the connectors.** The flow needs Forms, Outlook and Excel. Alex asks IT whether these are standard connectors. Why: the Free license says \"Connector usage is limited to standard connectors only.\"\n3. **Check the licence.** IT confirms staff have Microsoft 365 licences. Why: the FAQ says if a flow does not use a premium connector, \"You can use a Microsoft 365 license.\"\n4. **Note the costs.** Alex notes that premium prices on Microsoft's page exclude VAT. Why: the pricing page says \"Price does not include VAT.\"\n5. **Ask before trying.** Alex asks IT before starting any trial. Why: course suggestion, because the employer manages work accounts and licences.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Power Automate FAQ",
+       "url": "https://learn.microsoft.com/en-us/power-automate/frequently-asked-questions",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "What is Power Automate?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Overview of cloud flows",
+       "url": "https://learn.microsoft.com/en-us/power-automate/overview-cloud",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Types of cloud flows",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Types of Power Automate licenses",
+       "url": "https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/types",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "User licenses",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Power Automate licensing FAQ",
+       "url": "https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/faqs",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Who needs to purchase a Premium license?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Power Automate Pricing",
+       "url": "https://www.microsoft.com/en-gb/power-platform/products/power-automate/pricing",
+       "source": "Microsoft (Power Platform pricing page)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Explore Power Automate plans",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Describe the Business Value of Microsoft Power Platform",
+       "url": "https://learn.microsoft.com/en-us/training/modules/describe-business-value-microsoft-power-platform/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 45
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does Microsoft describe Power Automate in its FAQ?",
+       "kind": "choice",
+       "options": [
+        "A cloud-based service for building workflows that automate time-consuming business tasks and processes",
+        "A spreadsheet program",
+        "A video calling app",
+        "A database server you install on paper"
+       ],
+       "answer": "A cloud-based service for building workflows that automate time-consuming business tasks and processes",
+       "explain": "The FAQ says Power Automate is a cloud-based service that makes it practical and simple to build workflows that automate time-consuming business tasks and processes."
+      },
+      {
+       "question": "Which type of cloud flow starts with the selection of a button?",
+       "kind": "choice",
+       "options": [
+        "Instant cloud flow",
+        "Automated cloud flow",
+        "Scheduled cloud flow",
+        "Desktop flow"
+       ],
+       "answer": "Instant cloud flow",
+       "explain": "Microsoft says an instant cloud flow starts an automation with the selection of a button."
+      },
+      {
+       "question": "A flow must run every Monday at 9am. Which cloud flow type fits best?",
+       "kind": "choice",
+       "options": [
+        "Scheduled cloud flow",
+        "Instant cloud flow",
+        "Automated cloud flow",
+        "Approval flow"
+       ],
+       "answer": "Scheduled cloud flow",
+       "explain": "Microsoft describes a scheduled cloud flow as one that starts a scheduled automation."
+      },
+      {
+       "question": "What does the Power Automate Free license limit connector usage to?",
+       "kind": "choice",
+       "options": [
+        "Standard connectors only",
+        "Premium connectors only",
+        "Custom connectors only",
+        "No connectors at all"
+       ],
+       "answer": "Standard connectors only",
+       "explain": "The licence page says connector usage is limited to standard connectors only."
+      },
+      {
+       "question": "According to the licensing FAQ, which licence can you use if a flow does not use a premium connector?",
+       "kind": "choice",
+       "options": [
+        "A Microsoft 365 license",
+        "Only a Process license",
+        "Only a Hosted Process license",
+        "No licence of any kind"
+       ],
+       "answer": "A Microsoft 365 license",
+       "explain": "The FAQ says if the flow doesn't use a premium connector, you don't need a Premium license and can use a Microsoft 365 license."
+      },
+      {
+       "question": "What does Microsoft's UK pricing page say about VAT on the Power Automate Premium price?",
+       "kind": "choice",
+       "options": [
+        "Price does not include VAT",
+        "Price includes VAT",
+        "VAT does not apply in the UK",
+        "The page does not mention VAT"
+       ],
+       "answer": "Price does not include VAT",
+       "explain": "The pricing page shows £11.50 user/month, paid yearly, and says the price does not include VAT."
+      },
+      {
+       "question": "How many actions per day does each Process license include, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "Up to 250,000",
+        "Up to 100",
+        "Up to 1,000",
+        "Unlimited"
+       ],
+       "answer": "Up to 250,000",
+       "explain": "The licence page says each Process license includes up to 250,000 actions per day."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "For your top automation idea, name the cloud flow type, list the services it connects to, and write the question you would ask IT about connectors and licences.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers mapping a process before you automate, choosing what to automate by value, cost and risk, and what Power Automate is and how it is licensed. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 1 capstone: an automation proposal",
+       "instructions": "Write a one-page proposal for one made-up admin automation. Include: a high-level process map of five to 10 steps; the steps you would remove or redesign first; the step you would automate and the cloud flow type; a time-saving sum that subtracts build and support time; the connectors it needs and whether they are standard or premium, to be checked with IT; and any personal data it touches, with who you would ask before building. Use made-up names and data only.",
+       "doneWhen": "The proposal covers all six parts, cites the QSIR or Microsoft source for each, and uses no real names or data.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the QSIR guide say process mapping creates?",
+       "kind": "choice",
+       "options": [
+        "A visual picture of how the pathway currently works",
+        "A software licence",
+        "A budget forecast",
+        "A staff rota"
+       ],
+       "answer": "A visual picture of how the pathway currently works",
+       "explain": "The guide says process mapping enables you to create a visual picture of how the pathway currently works.",
+       "topic": "Mapping a process before you automate"
+      },
+      {
+       "question": "Who does the QSIR mapping guide say mapping is most empowering for?",
+       "kind": "choice",
+       "options": [
+        "The staff who work the processes",
+        "External consultants only",
+        "Software vendors",
+        "Senior executives only"
+       ],
+       "answer": "The staff who work the processes",
+       "explain": "The guide says mapping is very empowering when it is undertaken by the staff who work the processes.",
+       "topic": "Mapping a process before you automate"
+      },
+      {
+       "question": "What does the QSIR guide say a process map will only be as good as?",
+       "kind": "choice",
+       "options": [
+        "The list of people who attend",
+        "The software used to draw it",
+        "The size of the paper",
+        "The number of colours used"
+       ],
+       "answer": "The list of people who attend",
+       "explain": "The guide says the process map will only be as good as the list of people who attend.",
+       "topic": "Mapping a process before you automate"
+      },
+      {
+       "question": "Which of these is one of the QSIR questions for analysing a map?",
+       "kind": "choice",
+       "options": [
+        "Is there any duplication of work?",
+        "Which app has the best logo?",
+        "How much did the room cost?",
+        "Who arrived first?"
+       ],
+       "answer": "Is there any duplication of work?",
+       "explain": "The guide's analysis questions include whether there is any duplication of work.",
+       "topic": "Mapping a process before you automate"
+      },
+      {
+       "question": "What does the QSIR guide say the best map is?",
+       "kind": "choice",
+       "options": [
+        "The simplest map that provides that insight",
+        "The longest map possible",
+        "A map drawn only by managers",
+        "A map with every symbol available"
+       ],
+       "answer": "The simplest map that provides that insight",
+       "explain": "The guide says the best map is the simplest map that provides that insight.",
+       "topic": "Mapping a process before you automate"
+      },
+      {
+       "question": "What extra emphasis does value stream mapping have, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "Which steps within the process add value for the patient",
+        "Which steps cost the least software",
+        "Which staff are fastest",
+        "Which forms are longest"
+       ],
+       "answer": "Which steps within the process add value for the patient",
+       "explain": "The guide says value stream mapping has a specific emphasis on which steps add value for the patient.",
+       "topic": "Mapping a process before you automate"
+      },
+      {
+       "question": "In this course, a box on a process map later becomes which part of a flow?",
+       "kind": "choice",
+       "options": [
+        "An action",
+        "A licence",
+        "A trigger only",
+        "A connector licence key"
+       ],
+       "answer": "An action",
+       "explain": "The lesson's course note links a box to an action and a diamond to a condition.",
+       "topic": "Mapping a process before you automate"
+      },
+      {
+       "question": "What does Microsoft say CoEs can use to pick an automation?",
+       "kind": "choice",
+       "options": [
+        "ROI, using the Automation Project app to manage the backlog",
+        "A random draw",
+        "Whichever idea is newest",
+        "The longest process first"
+       ],
+       "answer": "ROI, using the Automation Project app to manage the backlog",
+       "explain": "The HEAT guidance says CoEs can use the Automation Project app to manage the backlog and pick an automation based on ROI.",
+       "topic": "Choosing what to automate: value, cost and risk"
+      },
+      {
+       "question": "Which value driver in Microsoft's guidance includes reducing errors such as process outages and data breaches?",
+       "kind": "choice",
+       "options": [
+        "Risk mitigation",
+        "Business transformation",
+        "Revenue growth",
+        "Brand awareness"
+       ],
+       "answer": "Risk mitigation",
+       "explain": "The guidance describes risk mitigation as reducing errors such as process outages and data breaches.",
+       "topic": "Choosing what to automate: value, cost and risk"
+      },
+      {
+       "question": "Which of these does Microsoft's guidance list as tangible value?",
+       "kind": "choice",
+       "options": [
+        "Cost savings",
+        "A culture of innovation",
+        "Enhanced collaboration",
+        "Improved employee satisfaction"
+       ],
+       "answer": "Cost savings",
+       "explain": "Microsoft lists cost savings as tangible value; the others are intangible.",
+       "topic": "Choosing what to automate: value, cost and risk"
+      },
+      {
+       "question": "What should you compare to measure operational efficiency, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "The time taken to complete a task before and after automation",
+        "The number of emails in your inbox",
+        "The cost of the office building",
+        "The number of team meetings"
+       ],
+       "answer": "The time taken to complete a task before and after automation",
+       "explain": "The guidance says compare the time taken to complete a task before and after automation.",
+       "topic": "Choosing what to automate: value, cost and risk"
+      },
+      {
+       "question": "Which ICO factor describes combining personal data from multiple sources?",
+       "kind": "choice",
+       "options": [
+        "Data matching",
+        "Invisible processing",
+        "Genetic data",
+        "Tracking"
+       ],
+       "answer": "Data matching",
+       "explain": "The ICO lists data matching as combining, comparing or matching personal data obtained from multiple sources.",
+       "topic": "Choosing what to automate: value, cost and risk"
+      },
+      {
+       "question": "What notice does the ICO DPIA page carry?",
+       "kind": "choice",
+       "options": [
+        "The guidance is under review due to the Data (Use and Access) Act",
+        "The guidance has been withdrawn",
+        "DPIAs are no longer required",
+        "The page applies only to Scotland"
+       ],
+       "answer": "The guidance is under review due to the Data (Use and Access) Act",
+       "explain": "The page says that due to changes made by the Data (Use and Access) Act, the guidance is under review and may be subject to change.",
+       "topic": "Choosing what to automate: value, cost and risk"
+      },
+      {
+       "question": "Which Power Platform feature does Microsoft say helps identify automation opportunities?",
+       "kind": "choice",
+       "options": [
+        "The automation recommendation feature in process mining",
+        "The Teams chat search",
+        "The Excel spell checker",
+        "The Outlook calendar"
+       ],
+       "answer": "The automation recommendation feature in process mining",
+       "explain": "Microsoft says the automation recommendation feature in the process mining capability helps you identify automation opportunities.",
+       "topic": "Choosing what to automate: value, cost and risk"
+      },
+      {
+       "question": "Which cloud flow type does Microsoft say is triggered by an event such as the arrival of an email?",
+       "kind": "choice",
+       "options": [
+        "Automated cloud flow",
+        "Instant cloud flow",
+        "Scheduled cloud flow",
+        "Desktop flow"
+       ],
+       "answer": "Automated cloud flow",
+       "explain": "Microsoft describes an automated cloud flow as triggered by an event such as the arrival of an email.",
+       "topic": "What Power Automate is and how it is licensed"
+      },
+      {
+       "question": "What does the Power Automate Free license include, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "Creating and running cloud flows without sharing, and running desktop flows locally (attended)",
+        "Unlimited premium connectors",
+        "Unattended robots on virtual machines",
+        "A free Process license"
+       ],
+       "answer": "Creating and running cloud flows without sharing, and running desktop flows locally (attended)",
+       "explain": "The licence page says the Free license includes creating and running cloud flows (without sharing) and authoring and running desktop flows locally (attended).",
+       "topic": "What Power Automate is and how it is licensed"
+      },
+      {
+       "question": "Which licence does Microsoft recommend for all users?",
+       "kind": "choice",
+       "options": [
+        "Power Automate Premium",
+        "Power Automate Process",
+        "Power Automate Hosted Process",
+        "No licence"
+       ],
+       "answer": "Power Automate Premium",
+       "explain": "The licence page says Microsoft recommends the Power Automate Premium license for all users.",
+       "topic": "What Power Automate is and how it is licensed"
+      },
+      {
+       "question": "What price did Microsoft's UK pricing page show for Power Automate Premium when checked for this course?",
+       "kind": "choice",
+       "options": [
+        "£11.50 user/month, paid yearly, excluding VAT",
+        "£11.50 user/month including VAT",
+        "Free for all users",
+        "£115.30 user/month"
+       ],
+       "answer": "£11.50 user/month, paid yearly, excluding VAT",
+       "explain": "The page showed £11.50 user/month, paid yearly, and said the price does not include VAT.",
+       "topic": "What Power Automate is and how it is licensed"
+      },
+      {
+       "question": "How long is the trial on Microsoft's UK pricing page?",
+       "kind": "choice",
+       "options": [
+        "30 days",
+        "7 days",
+        "One year",
+        "There is no trial"
+       ],
+       "answer": "30 days",
+       "explain": "The pricing page says start automating for free with a 30-day trial. The licence page lists a 90 days trial, so check the current offer.",
+       "topic": "What Power Automate is and how it is licensed"
+      },
+      {
+       "question": "Who can access premium connectors, according to the licensing FAQ?",
+       "kind": "choice",
+       "options": [
+        "Users on most of the other license plans and trials, not the free plan or Microsoft 365 plans",
+        "Everyone with a Microsoft 365 licence",
+        "Only guest users",
+        "Nobody"
+       ],
+       "answer": "Users on most of the other license plans and trials, not the free plan or Microsoft 365 plans",
+       "explain": "The FAQ says users with the free plan or Microsoft 365 plans can only access standard connectors, but most other plans and trials provide premium connectors.",
+       "topic": "What Power Automate is and how it is licensed"
+      },
+      {
+       "question": "What does Microsoft say about the prices on its pricing page?",
+       "kind": "choice",
+       "options": [
+        "They are for marketing purposes only and may not reflect the actual list price",
+        "They are fixed for five years",
+        "They include all taxes",
+        "They are the same in every country"
+       ],
+       "answer": "They are for marketing purposes only and may not reflect the actual list price",
+       "explain": "The page says prices shown are for marketing purposes only and may not be reflective of actual list price.",
+       "topic": "What Power Automate is and how it is licensed"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
