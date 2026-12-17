@@ -1,0 +1,1146 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "AI at work, safely",
+  "goal": "Use generative AI and Copilot for everyday office tasks, check what it produces, and follow UK and NHS rules on data, records and transparency.",
+  "overview": {
+   "job": "Any admin, digital, project or office role where AI tools such as Copilot Chat are used or being introduced, in the NHS or elsewhere",
+   "personSpec": [
+    "Explains what generative AI is and its limits, including made-up answers and bias",
+    "Writes clear prompts for drafting, summarising and making tables, and checks every output",
+    "Keeps personal and patient data out of public AI tools and follows ICO, GOV.UK and NHS guidance",
+    "Knows what workflow automation is and which training and credentials fit their role"
+   ],
+   "entryLevel": "No technical knowledge needed. Everyday Microsoft 365 use helps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Read your employer's AI policy, use only approved tools on your work account, and keep a short list of tasks where AI saved time and how you checked the result.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. UK rules: data protection, records and transparency",
+   "kind": "course",
+   "hours": 4.5,
+   "summary": "This module covers the UK rules and guidance for using AI at work: keeping personal and patient data out of public tools, the ICO's guidance on AI and data protection, the UK Government's AI Playbook and the Algorithmic Transparency Recording Standard, and NHS England guidance on Copilot, AI and ambient scribes. Sources are GOV.UK, the ICO, the NCSC, NHS England, the MHRA and Microsoft, checked on 2026-12-17. All practice uses made-up text.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "Keep personal and patient data out of public tools",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain why personal and official information must stay out of public AI tools.",
+      "By the end you can state the NCSC's two recommendations for public LLMs.",
+      "By the end you can apply Microsoft's four checks before giving information to Copilot Chat.",
+      "By the end you can replace personal details in made-up text with placeholders."
+     ],
+     "details": "## Public tools and approved work tools are different\n\nThe UK Government's [Artificial Intelligence Playbook for the UK Government (HTML)](https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html) describes public AI applications as \"publicly available commercial applications – such as Google Gemini or ChatGPT in the case of generative AI\". It says that with these tools \"you cannot easily control the data input to the models: you must rely on educating users on what data they can and cannot enter into these services.\" It also says: \"When using public AI applications, you must not enter official information unless it has been published or is cleared for publication.\"\n\nThe National Cyber Security Centre's blog post [ChatGPT and LLMs: what's the risk](https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk) (14 March 2023) explains why. It says that a query \"will be visible to the organisation providing the LLM\". It adds: \"Those queries are stored and will almost certainly be used for developing the LLM service or model at some point.\" It also warns that stored queries \"may be hacked, leaked, or more likely accidentally made publicly accessible.\"\n\nThe NCSC recommends:\n\n- \"not to include sensitive information in queries to public LLMs\"\n- \"not to submit queries to public LLMs that would lead to issues were they made public\"\n\n## Meeting transcription tools\n\nThe Playbook warns about AI tools that join online meetings: \"These present a serious risk of data leakage as they silently upload meeting recordings to an AI service for transcription and analysis.\" It says organisers \"should verify the identity of all attendees and state up front that the use of third-party meeting transcription tools is not allowed.\"\n\n## Approved work tools still need care\n\nMicrosoft's work version of Copilot Chat has enterprise data protection. Microsoft Learn's unit [Keep your data safe while using Copilot Chat](https://learn.microsoft.com/en-us/training/modules/get-started-microsoft-365-copilot-business-chat/5-keep-your-data-safe-while-use-copilot-chat) says that with it, \"Your prompts, responses, and organizational data accessed through Microsoft Graph aren't used to train foundation models.\" But it also says: \"EDP describes how information is protected. It doesn't automatically authorize you to use every document or piece of information in a prompt.\"\n\nBefore you provide information, the unit asks you to consider:\n\n- \"Purpose: Does Chat need this information to help with the task?\"\n- \"Policy: Does your organization permit you to use this information in the selected experience?\"\n- \"Sensitivity: Can you complete the task without unnecessary personal, confidential, or restricted details?\"\n- \"Audience: Who is permitted to receive the resulting content?\"\n\nMicrosoft Support's page [Data protection when using Microsoft Copilot Chat for work or school](https://support.microsoft.com/en-us/privacy/data-protection-when-using-microsoft-365-copilot-chat-for-work-or-school) adds that your prompts and responses \"are logged. Your IT admin can use search and audit tools from Microsoft to view this logged information.\"\n\n## Habits that protect data\n\nMicrosoft Learn's unit [Understand responsible AI](https://learn.microsoft.com/en-us/training/modules/what-generative-ai/3-understand-responsible-ai) says: \"You decide what to share with Copilot.\" It lists sensitive data \"such as customer records, financial details, health information, credentials, or trade secrets.\" Its habits include:\n\n- \"Use approved tools\"\n- \"Share only what the task needs: Paste a summary or excerpt instead of an entire document or dataset when you can.\"\n- \"Respect sensitivity labels\"\n- \"Review responses before you share them externally\"\n- \"Report unexpected access\"\n\n## Placeholders instead of real details\n\nCourse suggestion: when you need AI help with text about a person, replace every detail that could identify them before you start. For example, a made-up note 'Mrs A Patel, NHS no. 000 000 0000, missed her 3 March cardiology appointment' becomes '[Patient] missed their [Date] [Clinic] appointment'. You then add the real details yourself, in the approved system, after checking the AI draft.\n\nAll text and data in this lesson is made up for practice. Never put real patient, staff or supplier details into an AI tool for practice.\n\n## Why it matters for jobs\n\nNHS England's [Microsoft 365 Copilot information governance guidance](https://digital.nhs.uk/data-and-information/information-governance/guidance/microsoft-365-copilot) says: \"You should always ensure any personal data is appropriately restricted to only those who require access.\" It also says that if you are part of NHS.net Connect, \"your use must comply with the Acceptable Use Policy.\" Course suggestion: in interviews and at work, be ready to explain how you keep personal data out of AI tools.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Never type patient names, NHS numbers, dates of birth or clinical details into a public AI tool.\n2. Use only the AI tools your organisation has approved, and follow its Acceptable Use Policy.\n3. Replace personal details with placeholders before asking for help with wording.\n4. Do not let third-party transcription tools join meetings unless your organisation has approved them.\n\n**In a corporate office:**\n\n1. Keep customer records, salaries, contracts and passwords out of public AI tools.\n2. Run the four checks (purpose, policy, sensitivity, audience) before pasting anything into an approved tool.\n3. Share an excerpt rather than a whole file where you can.\n4. Tell IT or security if an AI tool shows you content you should not see.\n",
+     "keyTerms": [
+      {
+       "term": "Public AI application",
+       "definition": "A publicly available commercial AI application; the Playbook says you cannot easily control the data put into it."
+      },
+      {
+       "term": "Official information",
+       "definition": "Government information; the Playbook says do not enter it into public AI tools unless published or cleared for publication."
+      },
+      {
+       "term": "Enterprise data protection (EDP)",
+       "definition": "Microsoft's controls and commitments that protect prompts and responses with an eligible work account."
+      },
+      {
+       "term": "Sensitivity label",
+       "definition": "A label on a file, such as confidential or highly confidential, whose restrictions you must follow (Microsoft Learn)."
+      },
+      {
+       "term": "Placeholder",
+       "definition": "In this course: a marker such as [Patient] used instead of a real detail."
+      },
+      {
+       "term": "Acceptable Use Policy",
+       "definition": "The policy NHS England says NHS.net Connect users must comply with; other organisations should have their own."
+      }
+     ],
+     "example": "A made-up receptionist wants help wording a message about a missed appointment.\n\n1. **Stops before pasting the real note into a public chatbot.** Why: the NCSC recommends not to include sensitive information in queries to public LLMs.\n2. **Opens the organisation's approved tool with a work account.** Why: Microsoft Learn says use approved tools.\n3. **Replaces the name, NHS number and clinic with placeholders.** Why: the sensitivity check asks if the task can be done without personal details.\n4. **Adds the real details in the patient administration system after checking the draft.** Why: the AI tool never needs the personal data for a wording task.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "ChatGPT and LLMs: what's the risk",
+       "url": "https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk",
+       "source": "National Cyber Security Centre (NCSC)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 6,
+       "section": "Will LLMs reveal my information?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Artificial Intelligence Playbook for the UK Government (HTML)",
+       "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+       "source": "GOV.UK (Government Digital Service)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 8,
+       "section": "How to deploy AI securely",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Keep your data safe while using Copilot Chat",
+       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-microsoft-365-copilot-business-chat/5-keep-your-data-safe-while-use-copilot-chat",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 6,
+       "section": "Choose information that is appropriate to provide",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Understand responsible AI",
+       "url": "https://learn.microsoft.com/en-us/training/modules/what-generative-ai/3-understand-responsible-ai",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 4,
+       "section": "Recognize and protect sensitive data",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Data protection when using Microsoft Copilot Chat for work or school",
+       "url": "https://support.microsoft.com/en-us/privacy/data-protection-when-using-microsoft-365-copilot-chat-for-work-or-school",
+       "source": "Microsoft Support",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 4
+      },
+      {
+       "type": "practice task",
+       "title": "Replace personal details with placeholders",
+       "instructions": "Made-up note: 'Mr J Okafor, DOB 02/05/1961, NHS no. 999 000 1234, 14 Elm Road, missed the 9 March physiotherapy appointment at Riverside Clinic. Daughter rang on 07700 900123.' Rewrite it with placeholders so it could be used to ask an approved AI tool for a polite rebooking letter. Then list every detail you removed and say why each one could identify a person.",
+       "doneWhen": "Your rewritten note contains no name, date of birth, NHS number, address, phone number or relative, and your list explains each removal.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the AI Playbook say you must not enter into public AI applications?",
+       "kind": "choice",
+       "options": [
+        "Official information unless it has been published or is cleared for publication",
+        "Any question at all",
+        "Published GOV.UK text",
+        "Your job title"
+       ],
+       "answer": "Official information unless it has been published or is cleared for publication",
+       "explain": "The Playbook says you must not enter official information unless published or cleared for publication."
+      },
+      {
+       "question": "Which is one of the NCSC's two recommendations for public LLMs?",
+       "kind": "choice",
+       "options": [
+        "Not to include sensitive information in queries to public LLMs",
+        "Always share your password",
+        "Only use them at night",
+        "Paste whole databases"
+       ],
+       "answer": "Not to include sensitive information in queries to public LLMs",
+       "explain": "This is the first NCSC recommendation."
+      },
+      {
+       "question": "Who can see a query sent to a public LLM, according to the NCSC?",
+       "kind": "choice",
+       "options": [
+        "The organisation providing the LLM",
+        "Nobody",
+        "Only you",
+        "Only your manager"
+       ],
+       "answer": "The organisation providing the LLM",
+       "explain": "The NCSC says the query will be visible to the organisation providing the LLM."
+      },
+      {
+       "question": "Why does the Playbook say AI meeting transcription tools are a serious risk of data leakage?",
+       "kind": "choice",
+       "options": [
+        "They silently upload meeting recordings to an AI service",
+        "They make meetings longer",
+        "They switch off cameras",
+        "They delete the meeting"
+       ],
+       "answer": "They silently upload meeting recordings to an AI service",
+       "explain": "The Playbook says they silently upload recordings for transcription and analysis."
+      },
+      {
+       "question": "Does enterprise data protection automatically authorise you to use every document in a prompt?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only PDFs",
+        "Only spreadsheets"
+       ],
+       "answer": "No",
+       "explain": "Microsoft Learn says EDP doesn't automatically authorize you to use every document."
+      },
+      {
+       "question": "Which is NOT one of Microsoft Learn's four checks before you provide information?",
+       "kind": "choice",
+       "options": [
+        "Speed",
+        "Purpose",
+        "Policy",
+        "Audience"
+       ],
+       "answer": "Speed",
+       "explain": "The four checks are purpose, policy, sensitivity and audience."
+      },
+      {
+       "question": "What does Microsoft Learn suggest instead of pasting an entire document?",
+       "kind": "choice",
+       "options": [
+        "A summary or excerpt",
+        "A photo of the screen",
+        "The file password",
+        "Nothing; paste everything"
+       ],
+       "answer": "A summary or excerpt",
+       "explain": "The habit is to share only what the task needs."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Explain to a new colleague in one minute why you never put patient or customer details into a public AI tool, using the NCSC's advice.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "ICO guidance on AI and data protection",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain what the ICO's guidance on AI and data protection is and who it is for.",
+      "By the end you can explain why most uses of AI need a DPIA.",
+      "By the end you can list the three things privacy information must include at a high level.",
+      "By the end you can explain the difference between accuracy and statistical accuracy."
+     ],
+     "details": "## What the ICO guidance is\n\nThe Information Commissioner's Office (ICO) says it will use this guidance \"as a basis to inform our audit functions under the data protection legislation\". Its [About this guidance](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/about-this-guidance/) page says the guidance \"covers what we think is best practice for data protection-compliant AI, as well as how we interpret data protection law as it applies to AI systems that process personal data.\" It adds: \"The guidance is not a statutory code.\"\n\nThe ICO pages carry this notice: \"Due to changes made by the Data (Use and Access) Act, this guidance is under review and may be subject to change.\" Check the live page before you rely on any detail.\n\nThe ICO names two broad audiences. The first is \"those with a compliance focus\", including \"data protection officers (DPOs)\", \"risk managers\" and \"senior management\". The second is \"technology specialists\". So much of the detail is for specialists. This lesson picks out the parts an office worker most needs.\n\n## Data protection law still applies\n\nThe UK Government's [Artificial Intelligence Playbook for the UK Government (HTML)](https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html) says: \"The UK data protection law applies irrespective of the type of technology used, so its basic principles of compliance will also apply to any AI system.\" It lists the principles most relevant to AI, including:\n\n- \"data minimisation: you develop systems that process only the data that is needed for the task at hand\"\n- \"human oversight: you build in human oversight to automated decision making\"\n- \"accuracy: you have steps in place to ensure the accuracy of AI-generated responses and data related to individuals\"\n- \"security: you implement appropriate technical and organisational mitigations to protect sensitive and personal data\"\n\n## Accountability and DPIAs\n\nThe ICO's chapter [What are the accountability and governance implications of AI?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/) says: \"A data protection impact assessment (DPIA) is an ideal way to demonstrate your compliance.\" It also says: \"In the vast majority of cases, the use of AI will involve a type of processing likely to result in a high risk to individuals’ rights and freedoms, and will therefore trigger the legal requirement for you to undertake a DPIA.\"\n\nCourse suggestion: ask whether a DPIA covers the AI tool you use, and use it only in the way your organisation's policy allows.\n\n## Transparency\n\nThe ICO's chapter [How do we ensure transparency in AI?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-transparency-in-ai/) says: \"You need to be transparent about how you process personal data in an AI system, to comply with the principle of transparency.\" At a high level, privacy information must include:\n\n- \"your purposes for processing their personal data;\"\n- \"your retention periods for that personal data; and\"\n- \"who you will share it with.\"\n\nThe ICO's separate guidance [Explaining decisions made with AI](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/explaining-decisions-made-with-artificial-intelligence/) covers how to explain AI-assisted decisions to people. It says: \"Increasingly, organisations are using artificial intelligence (AI) to support, or to make decisions about individuals. If this is something you do, or something you are thinking about, this guidance is for you.\"\n\n## Accuracy and records\n\nThe ICO's chapter [What do we need to know about accuracy and statistical accuracy?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-do-we-need-to-know-about-accuracy-and-statistical-accuracy/) separates two ideas. It says: \"Statistical accuracy refers to the proportion of answers that an AI system gets correct or incorrect.\" Accuracy in data protection law is different: it requires \"you to ensure that personal data is accurate and, where necessary, kept up to date.\" Where AI outputs about people are guesses, the ICO says \"you should ensure that your records indicate that they are statistically informed guesses rather than facts.\"\n\n## Fairness\n\nThe ICO's chapter [How do we ensure fairness in AI?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-fairness-in-ai/) reminds you: \"Fairness and discrimination are also concepts that exist in other legislation and regulatory frameworks that are relevant when using AI systems, in particular, the Equality Act 2010.\"\n\nAll text and data in this lesson is made up for practice. Never put real patient, staff or supplier details into an AI tool for practice.\n\n## Why it matters for jobs\n\nThe ICO says its guidance gives it \"a clear methodology to audit AI applications and ensure they process personal data fairly, lawfully and transparently\". Course suggestion: knowing the basic terms (DPIA, transparency, accuracy, fairness) helps you ask the right questions before using a new AI tool at work.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask your IG team or Data Protection Officer whether a DPIA covers the AI tool you want to use.\n2. Use the tool only for the purposes the DPIA and policy allow.\n3. Never record an AI guess about a patient as a fact in a record.\n4. Point patients who ask how AI is used to the organisation's privacy notice.\n\n**In a corporate office:**\n\n1. Check with your data protection lead before using AI on customer or staff data.\n2. Keep to the purpose the data was collected for.\n3. Mark AI-generated conclusions about people as unverified until a person checks them.\n4. Raise any output that seems unfair to a group of people.\n",
+     "keyTerms": [
+      {
+       "term": "ICO",
+       "definition": "The Information Commissioner's Office, which publishes the guidance on AI and data protection."
+      },
+      {
+       "term": "DPIA",
+       "definition": "Data protection impact assessment; the ICO calls it an ideal way to demonstrate your compliance."
+      },
+      {
+       "term": "Statutory code",
+       "definition": "Guidance with a legal status; the ICO says its AI guidance is not one."
+      },
+      {
+       "term": "Transparency",
+       "definition": "Being open about how you process personal data (ICO)."
+      },
+      {
+       "term": "Statistical accuracy",
+       "definition": "The proportion of answers that an AI system gets correct or incorrect (ICO)."
+      },
+      {
+       "term": "Data minimisation",
+       "definition": "Processing only the data needed for the task at hand."
+      },
+      {
+       "term": "Privacy information",
+       "definition": "What you tell people about purposes, retention periods and who you share their data with."
+      }
+     ],
+     "example": "A made-up team leader wants to use an approved AI tool to summarise staff survey comments.\n\n1. **Asks the data protection lead whether a DPIA covers this use.** Why: the ICO says most uses of AI will trigger the legal requirement for a DPIA.\n2. **Removes names and job titles before summarising.** Why: data minimisation means processing only the data needed.\n3. **Checks the staff privacy notice covers this purpose.** Why: privacy information must include your purposes for processing.\n4. **Reads the comments behind any summary point about a group of staff.** Why: fairness, and the Equality Act 2010, apply when using AI.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "About this guidance",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/about-this-guidance/",
+       "source": "Information Commissioner's Office (ICO)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 3,
+       "section": "At a glance",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What are the accountability and governance implications of AI?",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/",
+       "source": "Information Commissioner's Office (ICO)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 4,
+       "section": "Why are DPIAs required under the data protection law?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "How do we ensure transparency in AI?",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-transparency-in-ai/",
+       "source": "Information Commissioner's Office (ICO)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 4,
+       "section": "What are our transparency obligations towards people?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What do we need to know about accuracy and statistical accuracy?",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-do-we-need-to-know-about-accuracy-and-statistical-accuracy/",
+       "source": "Information Commissioner's Office (ICO)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 8,
+       "section": "What is the difference between accuracy in data protection law and ‘statistical accuracy’ in AI?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Artificial Intelligence Playbook for the UK Government (HTML)",
+       "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+       "source": "GOV.UK (Government Digital Service)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 6,
+       "section": "Data protection and privacy"
+      },
+      {
+       "type": "course",
+       "title": "Explaining decisions made with AI",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/explaining-decisions-made-with-artificial-intelligence/",
+       "source": "Information Commissioner's Office (ICO)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 30,
+       "section": "At a glance"
+      },
+      {
+       "type": "practice task",
+       "title": "Prepare questions for your IG team",
+       "instructions": "Imagine your team wants to use an approved AI tool to summarise made-up customer feedback forms. Write five short questions to ask your data protection lead, using this lesson's terms: DPIA, purpose, transparency, accuracy and fairness.",
+       "doneWhen": "You have five questions, one for each of the five terms, written in plain English.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the ICO say about the legal status of its AI guidance?",
+       "kind": "choice",
+       "options": [
+        "It is not a statutory code",
+        "It is an Act of Parliament",
+        "It is a statutory code",
+        "It is a criminal law"
+       ],
+       "answer": "It is not a statutory code",
+       "explain": "The ICO says the guidance is not a statutory code."
+      },
+      {
+       "question": "Why is the ICO's AI guidance under review?",
+       "kind": "choice",
+       "options": [
+        "Changes made by the Data (Use and Access) Act",
+        "A new Highway Code",
+        "A court ruling on parking",
+        "It has expired"
+       ],
+       "answer": "Changes made by the Data (Use and Access) Act",
+       "explain": "The notice names the Data (Use and Access) Act."
+      },
+      {
+       "question": "According to the ICO, what will the use of AI trigger in the vast majority of cases?",
+       "kind": "choice",
+       "options": [
+        "The legal requirement to undertake a DPIA",
+        "A tax return",
+        "A public vote",
+        "Nothing"
+       ],
+       "answer": "The legal requirement to undertake a DPIA",
+       "explain": "The ICO says most uses of AI will trigger the legal requirement for a DPIA."
+      },
+      {
+       "question": "Which is one of the three things privacy information must include at a high level?",
+       "kind": "choice",
+       "options": [
+        "Your retention periods for that personal data",
+        "Your staff's home addresses",
+        "The AI tool's price",
+        "Your password"
+       ],
+       "answer": "Your retention periods for that personal data",
+       "explain": "The ICO lists purposes, retention periods and who you share with."
+      },
+      {
+       "question": "How should records show AI outputs about people that are guesses?",
+       "kind": "choice",
+       "options": [
+        "As statistically informed guesses rather than facts",
+        "As facts",
+        "As deleted",
+        "As secret"
+       ],
+       "answer": "As statistically informed guesses rather than facts",
+       "explain": "The ICO says records should indicate they are statistically informed guesses."
+      },
+      {
+       "question": "Which Act does the ICO name as relevant to fairness in AI?",
+       "kind": "choice",
+       "options": [
+        "Equality Act 2010",
+        "Data Protection Act 1984",
+        "Health Act 2009",
+        "Finance Act 2020"
+       ],
+       "answer": "Equality Act 2010",
+       "explain": "The ICO's fairness chapter names the Equality Act 2010."
+      },
+      {
+       "question": "What does the Playbook say about UK data protection law and AI?",
+       "kind": "choice",
+       "options": [
+        "It applies irrespective of the type of technology used",
+        "It does not apply to AI",
+        "It applies only to paper",
+        "It applies only to the NHS"
+       ],
+       "answer": "It applies irrespective of the type of technology used",
+       "explain": "The Playbook says the law applies irrespective of the technology used."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Explain in one minute what a DPIA is and why the ICO says most uses of AI need one.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Government guidance: the AI Playbook and transparency",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain what the AI Playbook for the UK Government is and what it replaced.",
+      "By the end you can name and explain Principles 1, 4 and 10.",
+      "By the end you can explain what the Playbook says about decisions based solely on automated processing.",
+      "By the end you can explain what the ATRS is and who must use it."
+     ],
+     "details": "## The AI Playbook for the UK Government\n\nThe [Artificial Intelligence Playbook for the UK Government (HTML)](https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html) was published by the Government Digital Service on 10 February 2025. It replaced the earlier framework. The [[Withdrawn] Generative AI Framework for HMG](https://www.gov.uk/government/publications/generative-ai-framework-for-hmg) page says: \"This publication was withdrawn on 10 February 2025\". It adds: \"This guidance document has been superseded by the new AI Playbook for the UK Government\".\n\n## The ten principles\n\nThe Playbook sets out ten principles. Three are most useful for everyday office use:\n\n- **Principle 1: \"You know what AI is and what its limitations are\".** The Playbook says AI systems \"are also not guaranteed to be accurate.\"\n- **Principle 4: \"You have meaningful human control at the right stages\".** This includes \"ensuring that humans validate any high-risk decisions influenced by AI\".\n- **Principle 10: \"You use these principles alongside your organisation’s policies and have the right assurance in place\".** The Playbook says: \"You should follow any organisation-specific policies, especially ones about security and data handling.\"\n\n## Human oversight\n\nThe Playbook's section on human oversight says: \"Article 22 currently prohibits decision(s) based solely on automated processing that have legal or similarly significant consequences for individuals.\" It adds: \"Services using AI that affect a person’s legal status or their legal rights must only use AI to support decisions that must be made by a human decision maker.\"\n\nThe law has changed since the Playbook was published. From 5 February 2026, [section 80 of the Data (Use and Access) Act 2025](https://www.legislation.gov.uk/ukpga/2025/18/section/80) replaced Article 22 with Articles 22A to 22D ([commencement regulations](https://www.legislation.gov.uk/uksi/2026/82/made)). Article 22B restricts solely automated significant decisions that use special category data. Article 22C requires safeguards for solely automated significant decisions. Check the ICO's current guidance.\n\nIt also says \"the human input needs to be ‘meaningful’\". The right amount depends on \"the complexity of the output, its potential impact, and the amount of specialist human knowledge (for example, legal and medical) required.\"\n\nAmong use cases to avoid, it lists \"fully automated decision making: be cautious about any use case involving significant decisions, such as those involving someone’s health or safety.\"\n\n## Records: say where an answer came from\n\nThe Playbook's accuracy section gives these practical recommendations:\n\n- \"Be transparent that outputs are statistically informed guesses rather than facts.\"\n- \"Document the source of the data and the AI system used to generate the conclusion.\"\n- \"Implement processes to consider individuals’ feedback, views and corrections of factual errors.\"\n\nCourse suggestion: for your own AI-assisted work, a short note of which tool you used, what source you gave it and who checked the result is a simple way to apply this.\n\n## Transparency: the ATRS\n\nPrinciple 7 says: \"You should be open with the public about where and how algorithms and AI systems are being used in official duties.\" It also says: \"You should also clearly identify any automated response to the public.\"\n\nThe [Algorithmic Transparency Recording Standard Hub](https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub) explains: \"The Algorithmic Transparency Recording Standard (ATRS) establishes a standardised way for public sector organisations to publish information about how and why they are using algorithmic tools.\" It says: \"The ATRS is mandatory for all government departments, and for arm’s-length bodies (ALBs) which deliver public or frontline services, or directly interact with the general public.\" It adds: \"The ATRS remains recommended by the Data Standards Authority for use in the broader public sector.\"\n\nThe hub includes \"A repository of published ATRS records\" that anyone can read.\n\n## Training in the civil service\n\nThe Playbook says: \"AI courses are freely available within Civil Service Learning, as well as a series of AI courses from the Government Campus which can be accessed through the learning frameworks.\"\n\nAll text and data in this lesson is made up for practice. Never put real patient, staff or supplier details into an AI tool for practice.\n\n## Why it matters for jobs\n\nPrinciple 9 is \"You have the skills and expertise needed to implement and use AI solutions\". It says: \"You should take the free AI courses on Civil Service Learning and proactively keep track of developments in the field.\" Course suggestion: if you apply for public sector roles, read the ten principles once and be ready to name two.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Follow your organisation's own AI policy first, as Principle 10 says.\n2. Keep a person in charge of any decision about a patient, and use AI only to support it.\n3. Note the tool, source and checker for any AI-assisted document you file.\n4. Ask whether your organisation publishes ATRS records for its algorithmic tools.\n\n**In a corporate office:**\n\n1. Read your company's AI policy alongside public guidance such as the Playbook.\n2. Make sure decisions about customers or staff are made by a person.\n3. Keep a short record of AI use on important documents.\n4. Tell customers when a response is automated, where your policy requires it.\n",
+     "keyTerms": [
+      {
+       "term": "AI Playbook",
+       "definition": "The Artificial Intelligence Playbook for the UK Government, published by GDS on 10 February 2025."
+      },
+      {
+       "term": "Generative AI Framework for HMG",
+       "definition": "Earlier government guidance, withdrawn on 10 February 2025 and superseded by the AI Playbook."
+      },
+      {
+       "term": "Meaningful human control",
+       "definition": "Principle 4 of the Playbook, which includes ensuring that humans validate any high-risk decisions influenced by AI."
+      },
+      {
+       "term": "Article 22",
+       "definition": "The UK GDPR article on decisions based solely on automated processing. From 5 February 2026 it was replaced by Articles 22A to 22D."
+      },
+      {
+       "term": "ATRS",
+       "definition": "Algorithmic Transparency Recording Standard: a standard way for public sector bodies to publish how they use algorithmic tools."
+      },
+      {
+       "term": "ALB",
+       "definition": "Arm's-length body; the ATRS is mandatory for ALBs which deliver public or frontline services or directly interact with the public."
+      }
+     ],
+     "example": "A made-up officer in a public body is asked to use an AI tool to sort grant applications.\n\n1. **Checks the organisation's AI policy first.** Why: Principle 10 says follow organisation-specific policies.\n2. **Proposes that the tool only tags applications, and a person decides.** Why: the Playbook says services affecting legal rights must only use AI to support human decisions.\n3. **Asks whether the tool needs an ATRS record.** Why: the ATRS is mandatory for government departments and some ALBs.\n4. **Records the tool, the data source and the reviewer.** Why: the Playbook recommends documenting the source of the data and the AI system used.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Artificial Intelligence Playbook for the UK Government (HTML)",
+       "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+       "source": "GOV.UK (Government Digital Service)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Principles",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Artificial Intelligence Playbook for the UK Government (HTML)",
+       "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+       "source": "GOV.UK (Government Digital Service)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 4,
+       "section": "Human oversight",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Algorithmic Transparency Recording Standard Hub",
+       "url": "https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub",
+       "source": "GOV.UK (Government Digital Service)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 4,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "[Withdrawn] Generative AI Framework for HMG",
+       "url": "https://www.gov.uk/government/publications/generative-ai-framework-for-hmg",
+       "source": "GOV.UK (Government Digital Service)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 1
+      },
+      {
+       "type": "practice task",
+       "title": "Write an AI use record",
+       "instructions": "For a made-up task (an AI-drafted staff newsletter paragraph checked by you), write a three-line record: which tool was used, what source text it was given, and who checked the result and when. Then write one sentence on which Playbook principle this supports.",
+       "doneWhen": "Your record has all three lines with made-up details only, and your sentence names an accuracy or human oversight point from the Playbook.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "When was the AI Playbook for the UK Government published?",
+       "kind": "choice",
+       "options": [
+        "10 February 2025",
+        "1 January 2020",
+        "31 December 2026",
+        "4 July 2019"
+       ],
+       "answer": "10 February 2025",
+       "explain": "The Playbook page says Published 10 February 2025."
+      },
+      {
+       "question": "What happened to the Generative AI Framework for HMG?",
+       "kind": "choice",
+       "options": [
+        "It was withdrawn and superseded by the AI Playbook",
+        "It became law",
+        "It was renamed the ATRS",
+        "Nothing; it is still current"
+       ],
+       "answer": "It was withdrawn and superseded by the AI Playbook",
+       "explain": "The page says it was withdrawn on 10 February 2025 and superseded by the AI Playbook."
+      },
+      {
+       "question": "What is Principle 4 of the Playbook?",
+       "kind": "choice",
+       "options": [
+        "You have meaningful human control at the right stages",
+        "You use AI for every decision",
+        "You never use AI",
+        "You buy AI only from one supplier"
+       ],
+       "answer": "You have meaningful human control at the right stages",
+       "explain": "Principle 4 is about meaningful human control."
+      },
+      {
+       "question": "What does Principle 10 say you should follow?",
+       "kind": "choice",
+       "options": [
+        "Any organisation-specific policies, especially ones about security and data handling",
+        "Only supplier advice",
+        "Social media trends",
+        "Nothing else"
+       ],
+       "answer": "Any organisation-specific policies, especially ones about security and data handling",
+       "explain": "Principle 10 says follow organisation-specific policies."
+      },
+      {
+       "question": "What did the Playbook (February 2025) say Article 22 prohibited?",
+       "kind": "choice",
+       "options": [
+        "Decisions based solely on automated processing that have legal or similarly significant consequences",
+        "All use of AI",
+        "Writing emails",
+        "Using spreadsheets"
+       ],
+       "answer": "Decisions based solely on automated processing that have legal or similarly significant consequences",
+       "explain": "This is the Playbook's description of Article 22. From 5 February 2026, Article 22 was replaced by Articles 22A to 22D."
+      },
+      {
+       "question": "Who must use the ATRS, according to the ATRS hub?",
+       "kind": "choice",
+       "options": [
+        "All government departments, and ALBs which deliver public or frontline services or directly interact with the public",
+        "Every private company",
+        "Only schools",
+        "Nobody; it is optional for all"
+       ],
+       "answer": "All government departments, and ALBs which deliver public or frontline services or directly interact with the public",
+       "explain": "The hub says the ATRS is mandatory for these bodies."
+      },
+      {
+       "question": "What does the Playbook recommend you document?",
+       "kind": "choice",
+       "options": [
+        "The source of the data and the AI system used to generate the conclusion",
+        "Your lunch order",
+        "Nothing",
+        "Only the date"
+       ],
+       "answer": "The source of the data and the AI system used to generate the conclusion",
+       "explain": "This is one of the accuracy recommendations."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Name Principles 1, 4 and 10 of the AI Playbook and give a one-line office example of each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l4",
+     "title": "NHS guidance: Copilot, AI and ambient scribes",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can state what NHS England's guidance says Copilot must not be used for.",
+      "By the end you can explain who is responsible for the accuracy of ambient scribe notes.",
+      "By the end you can describe what professionals must tell patients about ambient scribes.",
+      "By the end you can explain which AI scribe products the MHRA says are and are not regulated as medical devices."
+     ],
+     "details": "## NHS England's information governance guidance\n\nNHS England publishes information governance (IG) guidance on AI. Its [Artificial intelligence](https://digital.nhs.uk/data-and-information/information-governance/guidance/artificial-intelligence) page links to guidance for patients and service users, for health and care professionals, and for IG professionals.\n\n## Copilot in health and care\n\nNHS England's [Microsoft 365 Copilot information governance guidance](https://digital.nhs.uk/data-and-information/information-governance/guidance/microsoft-365-copilot) says that Microsoft 365 Copilot, including Copilot Chat, \"is a tool that uses Artificial Intelligence (AI).\" For staff, it says:\n\n- \"Microsoft 365 is not deployed as a clinical system.\"\n- \"Copilot comes trained and does not use any organisational data to train it further.\"\n- \"Users must use their judgement when reviewing the output before sending them to others or using them in official documentation.\"\n- \"Copilot must not be used for clinical decision-making, diagnostics, or as a substitute for a healthcare professional’s expertise.\"\n\nIf staff use Copilot for specialist advice, the guidance says they \"should always check the guidance they receive from Copilot with an expert with sufficient expertise to confirm the accuracy of the advice.\"\n\nFor help, it says: \"You should speak to your information governance (IG) team or your Data Protection Officer (DPO) if you need support relating to the use of information by Copilot.\" You can also speak to your Caldicott Guardian.\n\n## AI guidance for health and care professionals\n\nNHS England's [Artificial intelligence guidance for health and care professionals](https://digital.nhs.uk/data-and-information/information-governance/guidance/artificial-intelligence/guidance-for-health-and-care-professionals) says that if you see \"false outputs or inconsistent results\", you should raise concerns in your organisation. \"Your concerns should usually be raised via your clinical management route.\" It adds that \"the final decision about the care that people receive should be made in consultation with the patient or service user, using your professional judgement.\"\n\n## Ambient scribes\n\nNHS England's [Using AI-enabled ambient scribing products in health and care settings](https://digital.nhs.uk/data-and-information/information-governance/guidance/using-ai-enabled-ambient-scribing-products-in-health-and-care-settings) defines them: ambient scribes \"are a type of AI tool that listen in the background to capture speech or conversations and produce a task-specific output, such as a summary of the conversation or a letter.\"\n\nThe guidance for professionals, [Using AI-enabled ambient scribing products in health and care settings guidance for health and care professionals](https://digital.nhs.uk/data-and-information/information-governance/guidance/using-ai-enabled-ambient-scribing-products-in-health-and-care-settings/guidance-for-health-and-care-professionals), says:\n\n- Check approval first: \"whether the AI product you want to use has been approved by your organisation\".\n- Tell people: \"If you are using ambient scribes for individual care, you must inform patients and service users at the start of any session.\"\n- Respect objections: \"people can dissent, in which case you should respect their wishes.\"\n- Check accuracy: \"The user of the ambient scribe is responsible and accountable for the accuracy of information which is added to patient or service user records.\" Also: \"Any inaccuracies must be corrected before the information is included in records.\"\n\n## Adopting ambient scribes safely\n\nNHS England's [Guidance on the use of AI-enabled ambient scribing products in health and care settings](https://www.england.nhs.uk/long-read/guidance-on-the-use-of-ai-enabled-ambient-scribing-products-in-health-and-care-settings/) (Version 3, \"For England only\") is for those adopting ambient scribing products. Its scope names Chief Information Officers (CIOs) and Chief Clinical Information Officers (CCIOs). It says it \"is not meant for individuals seeking to use tools outside the supervision of their setting, such as through unauthorised applications.\" Its quick guide includes: \"Assign a Clinical Safety Officer and identify key risks\" and \"Complete the DCB0160 documentation and a Data Protection Impact Assessment (DPIA)\". Among controls, it says to \"ensure users review and approve any product outputs prior to further actions\".\n\n## Are AI scribes medical devices?\n\nThe MHRA's press release [MHRA clarifies regulatory status of ambient voice technologies used in the NHS](https://www.gov.uk/government/news/mhra-clarifies-regulatory-status-of-ambient-voice-technologies-used-in-the-nhs) (29 July 2026) says AVT products \"that are intended solely for transcription, summarising of clinical conversations, drafting letters, or suggesting clinical codes for a clinician to review are not regulated as medical devices under the current framework.\" Products \"intended to support diagnosis, treatment or prevention, or that take automated action such as placing orders without clinician review, are regulated as medical devices\". It also says: \"Clinicians remain responsible for reviewing and verifying AI generated transcripts, summaries and other outputs before they are used in patient care.\"\n\nAll text and data in this lesson is made up for practice. Never put real patient, staff or supplier details into an AI tool for practice.\n\n## Why it matters for jobs\n\nThe MHRA says AVT products \"are increasingly used across the NHS to record and summarise conversations between clinicians and patients, reducing time spent on administrative tasks and supporting clinical documentation.\" Course suggestion: admin and clinical support staff who know these IG basics can help teams use approved tools safely.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Use only AI tools and ambient scribes your organisation has approved.\n2. Never use Copilot for clinical decisions, diagnosis or treatment advice.\n3. Check AI-drafted notes and letters before anything goes into a record, and correct errors first.\n4. Raise false or inconsistent outputs through your clinical management route or IG team.\n\n**In a corporate office:**\n\n1. If your company supplies health or care organisations, learn which of these rules your customers follow.\n2. Keep AI tools away from health information unless your policy allows it.\n3. Have an expert check any AI answer on legal or compliance questions.\n4. Know who your DPO is and how to contact them.\n",
+     "keyTerms": [
+      {
+       "term": "Information governance (IG)",
+       "definition": "In this course: the rules and practices your organisation uses to handle information lawfully and safely. Ask your IG team."
+      },
+      {
+       "term": "Caldicott Guardian",
+       "definition": "A person NHS England says you can speak to about ethical, lawful and appropriate uses of information."
+      },
+      {
+       "term": "Ambient scribe",
+       "definition": "An AI tool that listens in the background and produces an output such as a summary or a letter (NHS England)."
+      },
+      {
+       "term": "AVT",
+       "definition": "Ambient voice technology; the MHRA says AVT products are often referred to as AI scribes."
+      },
+      {
+       "term": "Clinical Safety Officer",
+       "definition": "A role NHS England says to assign, with identifying key risks, when adopting an ambient scribe."
+      },
+      {
+       "term": "DCB0160",
+       "definition": "A standard whose documentation, including a safety case and hazard log, NHS England says to complete."
+      },
+      {
+       "term": "MHRA",
+       "definition": "Medicines and Healthcare products Regulatory Agency; it applies existing medical device regulations."
+      }
+     ],
+     "example": "A made-up clinic administrator supports a clinic that has started using an approved ambient scribe.\n\n1. **Checks the patient leaflet and privacy notice mention the scribe.** Why: information must be made available through the privacy notice.\n2. **Reminds clinicians to tell each patient at the start.** Why: professionals must inform patients at the start of any session.\n3. **Notes a patient's objection on the booking system as local procedure says.** Why: people can dissent and their wishes should be respected.\n4. **Does not file any letter until the clinician has reviewed it.** Why: inaccuracies must be corrected before information goes into records.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Microsoft 365 Copilot information governance guidance",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/microsoft-365-copilot",
+       "source": "NHS England Digital (information governance guidance)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 4,
+       "section": "What Copilot should not be used for",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Using AI-enabled ambient scribing products in health and care settings guidance for health and care professionals",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/using-ai-enabled-ambient-scribing-products-in-health-and-care-settings/guidance-for-health-and-care-professionals",
+       "source": "NHS England Digital (information governance guidance)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 8,
+       "section": "Checking for accuracy",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Artificial intelligence guidance for health and care professionals",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/artificial-intelligence/guidance-for-health-and-care-professionals",
+       "source": "NHS England Digital (information governance guidance)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 4,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Guidance on the use of AI-enabled ambient scribing products in health and care settings",
+       "url": "https://www.england.nhs.uk/long-read/guidance-on-the-use-of-ai-enabled-ambient-scribing-products-in-health-and-care-settings/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 8,
+       "section": "1. Quick implementation guide"
+      },
+      {
+       "type": "article",
+       "title": "MHRA clarifies regulatory status of ambient voice technologies used in the NHS",
+       "url": "https://www.gov.uk/government/news/mhra-clarifies-regulatory-status-of-ambient-voice-technologies-used-in-the-nhs",
+       "source": "MHRA (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 4
+      },
+      {
+       "type": "practice task",
+       "title": "Check made-up scribe notes before filing",
+       "instructions": "Made-up conversation summary: 'Patient said pain started 2 weeks ago in the left knee. Agreed to try physio. Follow-up in 6 weeks.' Made-up ambient scribe draft letter: 'Pain started 2 months ago in the right knee. Patient refused physio. Follow-up in 6 weeks.' List each difference, and write what must happen before the letter is added to a record, using the NHS England guidance.",
+       "doneWhen": "You found the three errors (2 months, right knee, refused physio) and said the inaccuracies must be corrected by the responsible user before the information goes into records.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does NHS England say Copilot must not be used for?",
+       "kind": "choice",
+       "options": [
+        "Clinical decision-making, diagnostics, or as a substitute for a healthcare professional's expertise",
+        "Drafting a meeting room notice",
+        "Summarising a work meeting",
+        "Searching documents"
+       ],
+       "answer": "Clinical decision-making, diagnostics, or as a substitute for a healthcare professional's expertise",
+       "explain": "The guidance lists clinical decision-making, diagnostics and substitution for expertise."
+      },
+      {
+       "question": "Does Copilot use organisational data to train it further, according to NHS England?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only on weekends",
+        "Only patient data"
+       ],
+       "answer": "No",
+       "explain": "The guidance says Copilot comes trained and does not use organisational data to train it further."
+      },
+      {
+       "question": "Who should you speak to for support on the use of information by Copilot?",
+       "kind": "choice",
+       "options": [
+        "Your IG team or Data Protection Officer",
+        "A public chatbot",
+        "A supplier's sales team",
+        "Nobody"
+       ],
+       "answer": "Your IG team or Data Protection Officer",
+       "explain": "The guidance names the IG team or DPO."
+      },
+      {
+       "question": "When must professionals inform patients that an ambient scribe is being used for individual care?",
+       "kind": "choice",
+       "options": [
+        "At the start of any session",
+        "Only if asked",
+        "After the letter is sent",
+        "Never"
+       ],
+       "answer": "At the start of any session",
+       "explain": "The guidance says at the start of any session."
+      },
+      {
+       "question": "Who is responsible and accountable for the accuracy of ambient scribe information added to records?",
+       "kind": "choice",
+       "options": [
+        "The user of the ambient scribe",
+        "The supplier",
+        "The patient",
+        "The MHRA"
+       ],
+       "answer": "The user of the ambient scribe",
+       "explain": "The guidance says the user is responsible and accountable."
+      },
+      {
+       "question": "Which AVT products does the MHRA say are regulated as medical devices?",
+       "kind": "choice",
+       "options": [
+        "Those intended to support diagnosis, treatment or prevention, or that take automated action without clinician review",
+        "All note-taking tools",
+        "Word processors",
+        "None"
+       ],
+       "answer": "Those intended to support diagnosis, treatment or prevention, or that take automated action without clinician review",
+       "explain": "The MHRA press release says these are regulated as medical devices."
+      },
+      {
+       "question": "Which route does NHS England say concerns about false AI outputs should usually be raised through?",
+       "kind": "choice",
+       "options": [
+        "Your clinical management route",
+        "Social media",
+        "The supplier's website",
+        "A patient survey"
+       ],
+       "answer": "Your clinical management route",
+       "explain": "The guidance says via your clinical management route."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d4",
+       "question": "Explain in one minute what a professional must do before, during and after using an approved ambient scribe, using NHS England's guidance.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers keeping personal data out of public tools, ICO guidance, the UK Government's AI Playbook and transparency, and NHS guidance on Copilot, AI and ambient scribes. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Write a one-page safe AI checklist",
+       "instructions": "Write a one-page checklist for your team (NHS or corporate) on using AI safely. Include: what never goes into public tools, the four checks before giving information to an approved tool, who to ask (IG team, DPO or Caldicott Guardian), how to check outputs, and what to record. Use only made-up examples.",
+       "doneWhen": "The checklist covers all five areas, uses made-up examples only, and each point matches a source in this module.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the NCSC say about stored queries to LLMs?",
+       "kind": "choice",
+       "options": [
+        "They may be hacked, leaked, or accidentally made publicly accessible",
+        "They are always deleted at once",
+        "Nobody can ever read them",
+        "They become law"
+       ],
+       "answer": "They may be hacked, leaked, or accidentally made publicly accessible",
+       "explain": "The NCSC warns stored queries may be hacked, leaked or made publicly accessible.",
+       "topic": "Keep personal and patient data out of public tools"
+      },
+      {
+       "question": "What is the second NCSC recommendation for public LLMs?",
+       "kind": "choice",
+       "options": [
+        "Not to submit queries that would lead to issues were they made public",
+        "Share all queries online",
+        "Use only long queries",
+        "Never log in"
+       ],
+       "answer": "Not to submit queries that would lead to issues were they made public",
+       "explain": "This is the NCSC's second recommendation.",
+       "topic": "Keep personal and patient data out of public tools"
+      },
+      {
+       "question": "What does the Playbook say organisers should state up front about meeting transcription tools?",
+       "kind": "choice",
+       "options": [
+        "That the use of third-party meeting transcription tools is not allowed",
+        "That everyone must use one",
+        "Nothing",
+        "That recordings are public"
+       ],
+       "answer": "That the use of third-party meeting transcription tools is not allowed",
+       "explain": "The Playbook says organisers should state this up front.",
+       "topic": "Keep personal and patient data out of public tools"
+      },
+      {
+       "question": "Which Microsoft Learn check asks who is permitted to receive the resulting content?",
+       "kind": "choice",
+       "options": [
+        "Audience",
+        "Purpose",
+        "Policy",
+        "Sensitivity"
+       ],
+       "answer": "Audience",
+       "explain": "The audience check asks who is permitted to receive the content.",
+       "topic": "Keep personal and patient data out of public tools"
+      },
+      {
+       "question": "What does Microsoft Support say your IT admin can do with logged Copilot Chat prompts and responses?",
+       "kind": "choice",
+       "options": [
+        "Use search and audit tools to view the logged information",
+        "Nothing",
+        "Sell them",
+        "Publish them"
+       ],
+       "answer": "Use search and audit tools to view the logged information",
+       "explain": "The support page says IT admins can use search and audit tools.",
+       "topic": "Keep personal and patient data out of public tools"
+      },
+      {
+       "question": "What does Microsoft Learn say to do if Copilot surfaces content you don't have permission to see?",
+       "kind": "choice",
+       "options": [
+        "Tell your IT or security team",
+        "Share it widely",
+        "Ignore it",
+        "Delete your account"
+       ],
+       "answer": "Tell your IT or security team",
+       "explain": "The habit is to report unexpected access.",
+       "topic": "Keep personal and patient data out of public tools"
+      },
+      {
+       "question": "Who are the ICO's two broad audiences for its AI guidance?",
+       "kind": "choice",
+       "options": [
+        "Those with a compliance focus, and technology specialists",
+        "Children and parents",
+        "Drivers and cyclists",
+        "Patients only"
+       ],
+       "answer": "Those with a compliance focus, and technology specialists",
+       "explain": "The ICO names these two audiences.",
+       "topic": "ICO guidance on AI and data protection"
+      },
+      {
+       "question": "What does the ICO call an ideal way to demonstrate compliance?",
+       "kind": "choice",
+       "options": [
+        "A data protection impact assessment (DPIA)",
+        "A press release",
+        "A staff party",
+        "A survey"
+       ],
+       "answer": "A data protection impact assessment (DPIA)",
+       "explain": "The ICO says a DPIA is an ideal way to demonstrate compliance.",
+       "topic": "ICO guidance on AI and data protection"
+      },
+      {
+       "question": "When must privacy information be given if you collect data directly from people?",
+       "kind": "choice",
+       "options": [
+        "At the time you collect it",
+        "Ten years later",
+        "Never",
+        "Only if they ask twice"
+       ],
+       "answer": "At the time you collect it",
+       "explain": "The ICO says at the time you collect it.",
+       "topic": "ICO guidance on AI and data protection"
+      },
+      {
+       "question": "Which ICO guidance covers explaining AI-assisted decisions to people?",
+       "kind": "choice",
+       "options": [
+        "Explaining decisions made with AI",
+        "The Highway Code",
+        "AI Playbook",
+        "ATRS template"
+       ],
+       "answer": "Explaining decisions made with AI",
+       "explain": "The ICO's separate guidance is Explaining decisions made with AI.",
+       "topic": "ICO guidance on AI and data protection"
+      },
+      {
+       "question": "Which Playbook data protection principle means processing only the data needed for the task?",
+       "kind": "choice",
+       "options": [
+        "Data minimisation",
+        "Storage limitation",
+        "Accuracy",
+        "Security"
+       ],
+       "answer": "Data minimisation",
+       "explain": "Data minimisation is defined this way.",
+       "topic": "ICO guidance on AI and data protection"
+      },
+      {
+       "question": "Who published the AI Playbook for the UK Government?",
+       "kind": "choice",
+       "options": [
+        "The Government Digital Service",
+        "The ICO",
+        "NHS England",
+        "The MHRA"
+       ],
+       "answer": "The Government Digital Service",
+       "explain": "The Playbook was published by GDS.",
+       "topic": "Government guidance: the AI Playbook and transparency"
+      },
+      {
+       "question": "What is Principle 1 of the AI Playbook?",
+       "kind": "choice",
+       "options": [
+        "You know what AI is and what its limitations are",
+        "You are open and collaborative",
+        "You use the right tool for the job",
+        "You work with commercial colleagues from the start"
+       ],
+       "answer": "You know what AI is and what its limitations are",
+       "explain": "Principle 1 is about knowing AI and its limitations.",
+       "topic": "Government guidance: the AI Playbook and transparency"
+      },
+      {
+       "question": "What does the Playbook say the human input in AI systems needs to be?",
+       "kind": "choice",
+       "options": [
+        "Meaningful",
+        "Optional",
+        "Hidden",
+        "Automatic"
+       ],
+       "answer": "Meaningful",
+       "explain": "The Playbook says the human input needs to be meaningful.",
+       "topic": "Government guidance: the AI Playbook and transparency"
+      },
+      {
+       "question": "What does the Playbook say about fully automated decision making?",
+       "kind": "choice",
+       "options": [
+        "Be cautious about use cases involving significant decisions, such as health or safety",
+        "Use it for all decisions",
+        "It is always required",
+        "It is never risky"
+       ],
+       "answer": "Be cautious about use cases involving significant decisions, such as health or safety",
+       "explain": "The Playbook lists it among use cases to avoid.",
+       "topic": "Government guidance: the AI Playbook and transparency"
+      },
+      {
+       "question": "Which body recommends the ATRS for the broader public sector?",
+       "kind": "choice",
+       "options": [
+        "The Data Standards Authority",
+        "The MHRA",
+        "The NCSC",
+        "Microsoft"
+       ],
+       "answer": "The Data Standards Authority",
+       "explain": "The ATRS hub names the Data Standards Authority.",
+       "topic": "Government guidance: the AI Playbook and transparency"
+      },
+      {
+       "question": "Where does the Playbook say AI courses are freely available for civil servants?",
+       "kind": "choice",
+       "options": [
+        "Civil Service Learning",
+        "A private app store",
+        "Nowhere",
+        "Only abroad"
+       ],
+       "answer": "Civil Service Learning",
+       "explain": "The Playbook says AI courses are freely available within Civil Service Learning.",
+       "topic": "Government guidance: the AI Playbook and transparency"
+      },
+      {
+       "question": "What does NHS England say about Microsoft 365 as a system?",
+       "kind": "choice",
+       "options": [
+        "It is not deployed as a clinical system",
+        "It is the main clinical record",
+        "It replaces GP systems",
+        "It decides care"
+       ],
+       "answer": "It is not deployed as a clinical system",
+       "explain": "The guidance says Microsoft 365 is not deployed as a clinical system.",
+       "topic": "NHS guidance: Copilot, AI and ambient scribes"
+      },
+      {
+       "question": "If staff use Copilot for legal or compliance advice, what does NHS England say they should do?",
+       "kind": "choice",
+       "options": [
+        "Check it with an expert with sufficient expertise",
+        "Use it without checking",
+        "Post it online",
+        "Send it to patients"
+       ],
+       "answer": "Check it with an expert with sufficient expertise",
+       "explain": "The guidance says check with an expert.",
+       "topic": "NHS guidance: Copilot, AI and ambient scribes"
+      },
+      {
+       "question": "What does NHS England say users must do when reviewing Copilot output before using it in official documentation?",
+       "kind": "choice",
+       "options": [
+        "Use their judgement",
+        "Skip the review",
+        "Ask Copilot to check itself",
+        "Print it twice"
+       ],
+       "answer": "Use their judgement",
+       "explain": "The guidance says users must use their judgement when reviewing the output.",
+       "topic": "NHS guidance: Copilot, AI and ambient scribes"
+      },
+      {
+       "question": "According to the MHRA, are AVT products intended solely for transcription and drafting letters for clinician review regulated as medical devices?",
+       "kind": "choice",
+       "options": [
+        "No, not under the current framework",
+        "Yes, always",
+        "Only in Wales",
+        "Only on paper"
+       ],
+       "answer": "No, not under the current framework",
+       "explain": "The MHRA says they are not regulated as medical devices under the current framework.",
+       "topic": "NHS guidance: Copilot, AI and ambient scribes"
+      },
+      {
+       "question": "Who is NHS England's ambient scribe adoption guidance NOT meant for?",
+       "kind": "choice",
+       "options": [
+        "Individuals seeking to use tools outside the supervision of their setting",
+        "CIOs",
+        "CCIOs",
+        "Organisations adopting a product"
+       ],
+       "answer": "Individuals seeking to use tools outside the supervision of their setting",
+       "explain": "The guidance says it is not meant for individuals using unauthorised applications.",
+       "topic": "NHS guidance: Copilot, AI and ambient scribes"
+      },
+      {
+       "question": "When must inaccuracies in ambient scribe outputs be corrected?",
+       "kind": "choice",
+       "options": [
+        "Before the information is included in records",
+        "After a year",
+        "Only if the patient complains",
+        "Never"
+       ],
+       "answer": "Before the information is included in records",
+       "explain": "The guidance says inaccuracies must be corrected before inclusion in records.",
+       "topic": "NHS guidance: Copilot, AI and ambient scribes"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

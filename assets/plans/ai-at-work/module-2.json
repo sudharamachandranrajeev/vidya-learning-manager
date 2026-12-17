@@ -1,0 +1,1071 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "AI at work, safely",
+  "goal": "Use generative AI and Copilot for everyday office tasks, check what it produces, and follow UK and NHS rules on data, records and transparency.",
+  "overview": {
+   "job": "Any admin, digital, project or office role where AI tools such as Copilot Chat are used or being introduced, in the NHS or elsewhere",
+   "personSpec": [
+    "Explains what generative AI is and its limits, including made-up answers and bias",
+    "Writes clear prompts for drafting, summarising and making tables, and checks every output",
+    "Keeps personal and patient data out of public AI tools and follows ICO, GOV.UK and NHS guidance",
+    "Knows what workflow automation is and which training and credentials fit their role"
+   ],
+   "entryLevel": "No technical knowledge needed. Everyday Microsoft 365 use helps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Read your employer's AI policy, use only approved tools on your work account, and keep a short list of tasks where AI saved time and how you checked the result.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Copilot Chat and prompting for office tasks",
+   "kind": "course",
+   "hours": 4.5,
+   "summary": "This module shows how to use Microsoft Copilot Chat and similar approved tools for everyday office tasks. You will learn the four parts of a prompt, draft letter and email templates with placeholders, turn made-up meeting notes into actions, and turn a messy list into a table, checking every result. Sources are Microsoft Learn, Microsoft Support and NHS England, checked on 2026-12-17. All practice uses made-up text.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Copilot Chat basics",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can explain what Microsoft Copilot Chat is and what it is powered by.",
+      "By the end you can name the three kinds of information source that can ground a Chat response.",
+      "By the end you can open Chat with a work account and find the enterprise data protection shield.",
+      "By the end you can explain why the shield does not make an answer correct."
+     ],
+     "details": "## What Copilot Chat is\n\nMicrosoft Learn's unit [Understand Microsoft Copilot Chat](https://learn.microsoft.com/en-us/training/modules/get-started-microsoft-365-copilot-business-chat/2-understand-microsoft-365-copilot-chat) says: \"Chat is the conversational experience in Microsoft Copilot for asking questions, exploring ideas, taking actions, and creating drafts.\" It adds: \"Chat is powered by large language models (LLMs), AI models that interpret your prompts and generate responses using learned language patterns and available context.\"\n\nYou can keep going in the same conversation. The unit says: \"You can continue the conversation with follow-up questions, ask for clarification, or request changes to the result.\"\n\n## Which version you have\n\nMicrosoft's admin page [What is Microsoft Copilot?](https://learn.microsoft.com/en-us/copilot/plan/copilot-overview) says: \"Copilot Chat (Basic) is the standalone baseline experience included with eligible Microsoft 365 licenses.\" It \"primarily uses web data and has limited use of organizational content.\" It also says: \"Copilot Chat can use organizational content, but you must explicitly provide that content with your prompt.\"\n\nMicrosoft Learn's training notes say your experience \"may differ\" by licence and settings: \"Eligible Microsoft 365 subscriptions provide access to Copilot Chat but available features and access to organizational information vary by license, organizational settings, and feature rollout.\"\n\n## Where Chat gets its information\n\nThe unit calls this grounding: \"Grounding means using information sources to inform a response.\" It names three kinds of source:\n\n- **Public web information.** Useful for public topics, but \"it doesn't provide your organization's internal project facts.\"\n- **Content you provide.** \"Text you paste or supported files you attach give Chat specific material to work with.\"\n- **Work information available to Chat.** This depends on your organisation's licensing and set-up.\n\nIt warns: \"Providing one document isn't the same as giving Chat access to all related information.\"\n\n## Opening Chat with your work account\n\nMicrosoft Learn's unit [Access Microsoft Copilot Chat](https://learn.microsoft.com/en-us/training/modules/get-started-microsoft-365-copilot-business-chat/3-access-microsoft-365-copilot-chat) gives these steps for the web:\n\n1. \"Open a supported web browser and go to\" copilot.cloud.microsoft.\n2. \"Sign in with the work account your organization provides.\"\n3. \"From Home, choose Chat where a choice of experiences is available.\"\n4. \"Confirm that you're using your work account before you enter work information.\"\n\nThen look for the shield. The unit says: \"When you use Copilot Chat with an eligible work account, enterprise data protection applies to your prompts and responses. Look for the enterprise data protection shield indicator in the Chat interface.\"\n\nThe protections do not make answers right. The unit says they \"don't determine whether a response is correct or whether particular information is appropriate to share.\"\n\n## What Chat can help with\n\nThe Microsoft Learn table lists tasks such as \"Understand information\", \"Research a topic\", \"Develop ideas\", \"Draft and revise content\" and \"Analyze supplied files\". It also lists \"Work with code and formulas\", for example to \"Understand a spreadsheet formula before you use it.\"\n\n## Watch the short videos\n\nMicrosoft Support's tutorial [Copilot tutorial: Meet Microsoft Copilot](https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-meet-microsoft-365-copilot) lasts 2 minutes 8 seconds. [Copilot tutorial: What you can do with Microsoft Copilot](https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-what-you-can-do-with-microsoft-365-copilot) lasts 2 minutes 12 seconds. Its page says you can \"draft emails, catch up on meetings, and organize your week with intuitive prompts\". What you see may differ from the videos, depending on your licence.\n\nAll text and data in this lesson is made up for practice. Never put real patient, staff or supplier details into an AI tool for practice.\n\n## Why it matters for jobs\n\nNHS England's [Microsoft 365 Copilot information governance guidance](https://digital.nhs.uk/data-and-information/information-governance/guidance/microsoft-365-copilot) says: \"Health and care organisations may use Copilot to help with day-to-day tasks.\" Its examples include \"answering questions about the contents of documents, making summaries of work meetings, or making some simple tasks run automatically.\" Course suggestion: learn the basics on a work account only after your organisation has approved Copilot Chat.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask your IT or IG team whether Copilot Chat is approved, and which licence you have.\n2. Sign in with your NHS work account, not a personal account.\n3. Check for the enterprise data protection shield before you type work content.\n4. Follow your organisation's acceptable use policy for what you can paste in.\n\n**In a corporate office:**\n\n1. Check your company's approved AI tools list and how to get access.\n2. Confirm you are on your work account each time you start.\n3. Keep public web questions separate from work content.\n4. Ask IT which work sources, if any, Chat can see with your licence.\n",
+     "keyTerms": [
+      {
+       "term": "Microsoft Copilot Chat",
+       "definition": "The conversational experience in Microsoft Copilot for asking questions, exploring ideas, taking actions and creating drafts."
+      },
+      {
+       "term": "Copilot Chat (Basic)",
+       "definition": "The baseline Chat experience included with eligible Microsoft 365 licences; it primarily uses web data."
+      },
+      {
+       "term": "Grounding",
+       "definition": "Using information sources to inform a response (Microsoft Learn)."
+      },
+      {
+       "term": "Enterprise data protection (EDP)",
+       "definition": "Microsoft's security, privacy and contractual protections for prompts and responses with an eligible work account."
+      },
+      {
+       "term": "Work account",
+       "definition": "The account your organisation provides; Microsoft Learn says sign in with it for Chat."
+      },
+      {
+       "term": "Licence",
+       "definition": "In this course: your organisation's Microsoft 365 subscription; Microsoft says features vary by license."
+      }
+     ],
+     "example": "A made-up office coordinator tries Copilot Chat for the first time.\n\n1. **Asks IT which tools are approved.** Copilot Chat is approved with the basic licence. Why: features vary by licence and organisational settings.\n2. **Signs in with the work account and sees the shield.** Why: Microsoft Learn says to confirm the work account and look for the shield.\n3. **Pastes a made-up public guidance paragraph and asks for three key points.** Why: content you provide gives Chat specific material.\n4. **Does not assume Chat has seen related emails.** Why: providing one document is not the same as giving access to all related information.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Understand Microsoft Copilot Chat",
+       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-microsoft-365-copilot-business-chat/2-understand-microsoft-365-copilot-chat",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 7,
+       "section": "Understand how Chat uses information",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Access Microsoft Copilot Chat",
+       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-microsoft-365-copilot-business-chat/3-access-microsoft-365-copilot-chat",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 4,
+       "section": "Open Chat with your work account",
+       "required": true
+      },
+      {
+       "type": "video",
+       "title": "Copilot tutorial: Meet Microsoft Copilot",
+       "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-meet-microsoft-365-copilot",
+       "source": "Microsoft Support",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 3
+      },
+      {
+       "type": "video",
+       "title": "Copilot tutorial: What you can do with Microsoft Copilot",
+       "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-what-you-can-do-with-microsoft-365-copilot",
+       "source": "Microsoft Support",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 3
+      },
+      {
+       "type": "article",
+       "title": "What is Microsoft Copilot?",
+       "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Compare Microsoft 365 Copilot licenses"
+      },
+      {
+       "type": "course",
+       "title": "Explore how Microsoft Copilot Chat works",
+       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-microsoft-365-copilot-business-chat/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 35
+      },
+      {
+       "type": "practice task",
+       "title": "Set up a safe first conversation",
+       "instructions": "If your organisation has approved Copilot Chat, open it with your work account and find the shield. If not, read the unit Access Microsoft Copilot Chat instead. Then write down: which account you used (or would use), where the shield is, which of the three information sources you would use for a made-up task, and one thing the shield does not do.",
+       "doneWhen": "You have written all four answers, and the last one says the shield does not make answers correct or decide what is appropriate to share.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What powers Copilot Chat, according to Microsoft Learn?",
+       "kind": "choice",
+       "options": [
+        "Large language models (LLMs)",
+        "A fixed list of answers",
+        "A human operator",
+        "A spreadsheet macro"
+       ],
+       "answer": "Large language models (LLMs)",
+       "explain": "The unit says Chat is powered by large language models."
+      },
+      {
+       "question": "What does Copilot Chat (Basic) primarily use?",
+       "kind": "choice",
+       "options": [
+        "Web data",
+        "Your whole mailbox",
+        "Patient records",
+        "Your phone contacts"
+       ],
+       "answer": "Web data",
+       "explain": "Microsoft's page says it primarily uses web data."
+      },
+      {
+       "question": "What does Microsoft Learn call using information sources to inform a response?",
+       "kind": "choice",
+       "options": [
+        "Grounding",
+        "Encryption",
+        "Filtering",
+        "Formatting"
+       ],
+       "answer": "Grounding",
+       "explain": "The unit says grounding means using information sources to inform a response."
+      },
+      {
+       "question": "What should you confirm before you enter work information?",
+       "kind": "choice",
+       "options": [
+        "That you're using your work account",
+        "That the screen is bright",
+        "That the AI agrees with you",
+        "That your phone is charged"
+       ],
+       "answer": "That you're using your work account",
+       "explain": "Step 4 is to confirm you're using your work account."
+      },
+      {
+       "question": "What indicator should you look for in the Chat interface?",
+       "kind": "choice",
+       "options": [
+        "The enterprise data protection shield",
+        "A green tick on the taskbar",
+        "A padlock on the keyboard",
+        "A red banner"
+       ],
+       "answer": "The enterprise data protection shield",
+       "explain": "The unit says look for the enterprise data protection shield indicator."
+      },
+      {
+       "question": "Does enterprise data protection decide whether a response is correct?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only for long answers",
+        "Only on Fridays"
+       ],
+       "answer": "No",
+       "explain": "The unit says the protections don't determine whether a response is correct."
+      },
+      {
+       "question": "Does providing one document give Chat access to all related information?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only with emails",
+        "Only in Teams"
+       ],
+       "answer": "No",
+       "explain": "The unit says providing one document isn't the same as giving access to all related information."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Explain to a colleague in one minute the three kinds of information Copilot Chat can use, and which one you would use for a made-up task.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Writing good prompts",
+     "minutes": 55,
+     "outcomes": [
+      "By the end you can name the four parts of a Copilot prompt.",
+      "By the end you can turn a goal-only prompt into a detailed prompt.",
+      "By the end you can use follow-up prompts to refine an answer.",
+      "By the end you can apply Microsoft's prompting do's and don'ts."
+     ],
+     "details": "## The four parts of a prompt\n\nMicrosoft Support's page [Get started writing prompts in Microsoft Copilot](https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot) says: \"Copilot prompts are instructions or questions you use to tell Copilot what you want.\" It says prompts can include four parts:\n\n- \"Goal: What do you want Copilot to do?\"\n- \"Context: Why do you need it, and who is involved?\"\n- \"Source: What information or samples should Copilot use?\"\n- \"Expectations: How should Copilot respond?\"\n\nOnly the goal is essential. The page says: \"You can put a little or a lot into a prompt, but all that's required is a clear goal.\" But it adds: \"You'll often need to include more than a goal to get the results you want.\"\n\nMicrosoft Learn's unit [Write an effective prompt](https://learn.microsoft.com/en-us/training/modules/write-effective-prompts-do-more-prompting/2-write-effective-prompt) explains each part. For context, it says: \"Unlike traditional search, Chat responds best to detailed prompts.\" For the goal, it says: \"Generative AI excels at imitation, so provide examples to guide its response.\" For expectations, it asks: \"What audience is it aimed at? What kind of tone are you thinking for this assignment?\"\n\n## A made-up prompt, built up\n\nStart with a goal only:\n\n> 'Write a reminder about the new room booking rules.'\n\nAdd context, source and expectations:\n\n> 'Write a reminder about the new room booking rules for staff in a busy outpatient office (context). Use only the rules I paste below (source). Keep it under 120 words, friendly, with three bullet points and the date the rules start (expectations).'\n\nBoth prompts are made up for this lesson.\n\n## Prompt and iterate\n\nThe unit says: \"Effective prompting often requires iteration and conversation.\" Review the first answer, then \"use follow-up prompts to clarify details or refine the output.\"\n\nIt also gives a tip about sources: \"AI-generated content may be incorrect, so sources are provided for your review when possible.\"\n\n## Do's and don'ts\n\nMicrosoft Learn's unit [Review prompting best practices](https://learn.microsoft.com/en-us/training/modules/write-effective-prompts-do-more-prompting/3-review-prompting-best-practices) gives a table. Some of its do's:\n\n- \"Be clear and specific\"\n- \"Provide instructions on topic, purpose, tone, and required length\"\n- \"Give examples\"\n- \"Check for accuracy\"\n- \"Iterate and refine\"\n\nSome of its don'ts:\n\n- \"Be vague\"\n- \"Give conflicting instructions\"\n- \"Don't include multiple or conflicting pieces of information in one prompt\"\n- \"Interrupt or change topics abruptly\"\n\n## Your own content versus work data\n\nThe unit compares two prompts with the same goal. One uses \"the attached project brief and status report\". The other uses \"the latest emails, meetings, chats, and files\", which needs a Microsoft 365 Copilot licence. Microsoft Learn's prompt unit notes: \"Access to organizational data, such as emails, meetings, chats, and files, requires a Microsoft 365 Copilot license.\"\n\n## Watch the short videos\n\nMicrosoft Support's [Copilot tutorial: What is a prompt?](https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-what-is-a-prompt) lasts 1 minute 29 seconds. Its page says that whatever you want to do, \"it all begins with a clear goal.\" [Copilot tutorial: Quick tips for better prompts](https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-quick-tips-for-better-prompts) lasts 1 minute 8 seconds.\n\nAll text and data in this lesson is made up for practice. Never put real patient, staff or supplier details into an AI tool for practice.\n\n## Why it matters for jobs\n\nThe Skills measured for Microsoft's AB-730 exam include \"Manage prompts and chats by using Microsoft 365 Copilot\", as listed on the [Microsoft Certified: AI Business Professional](https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/) page. Course suggestion: keep a small file of prompts that worked well for you, with no personal data in them.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Write the goal first, then add context, source and expectations.\n2. Paste only approved, non-patient text as the source, such as a published policy paragraph.\n3. Ask for a set length and a plain-English tone for patient-facing drafts.\n4. Iterate with short follow-up prompts rather than starting again.\n\n**In a corporate office:**\n\n1. Use the four parts for every prompt you plan to reuse.\n2. Give an example of the format you want, such as a past (non-confidential) email.\n3. Avoid conflicting instructions in one prompt.\n4. Save good prompts in a shared team file with no confidential details.\n",
+     "keyTerms": [
+      {
+       "term": "Goal",
+       "definition": "What you want Copilot to do; the only part a prompt must have (Microsoft Support)."
+      },
+      {
+       "term": "Context",
+       "definition": "Why you need the output and who is involved."
+      },
+      {
+       "term": "Source",
+       "definition": "The information or samples Copilot should use."
+      },
+      {
+       "term": "Expectations",
+       "definition": "How Copilot should respond, such as format, audience, tone and length."
+      },
+      {
+       "term": "Iteration",
+       "definition": "Microsoft Learn says effective prompting often requires iteration and conversation."
+      },
+      {
+       "term": "Follow-up prompt",
+       "definition": "Microsoft Learn says use follow-up prompts to clarify details or refine the output."
+      }
+     ],
+     "example": "A made-up admin officer improves a prompt for a staff notice.\n\n1. **First prompt: 'Write a notice about the fire drill.'** The answer is long and vague. Why: only a goal was given.\n2. **Adds context: 'for staff in a two-floor outpatient building'.** Why: Chat responds best to detailed prompts.\n3. **Adds a source: the made-up drill time and assembly point pasted in.** Why: the source tells Copilot what information to use.\n4. **Adds expectations: 'under 80 words, three bullet points, calm tone'.** Why: expectations set format, length and tone.\n5. **Follow-up: 'Make the first line say the date and time.'** Why: effective prompting often requires iteration.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Get started writing prompts in Microsoft Copilot",
+       "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot",
+       "source": "Microsoft Support",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 8,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Write an effective prompt",
+       "url": "https://learn.microsoft.com/en-us/training/modules/write-effective-prompts-do-more-prompting/2-write-effective-prompt",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 4,
+       "section": "Include the right prompt ingredients",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Review prompting best practices",
+       "url": "https://learn.microsoft.com/en-us/training/modules/write-effective-prompts-do-more-prompting/3-review-prompting-best-practices",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Prompting do's and don'ts",
+       "required": true
+      },
+      {
+       "type": "video",
+       "title": "Copilot tutorial: What is a prompt?",
+       "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-what-is-a-prompt",
+       "source": "Microsoft Support",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 2
+      },
+      {
+       "type": "video",
+       "title": "Copilot tutorial: Quick tips for better prompts",
+       "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-quick-tips-for-better-prompts",
+       "source": "Microsoft Support",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 2
+      },
+      {
+       "type": "course",
+       "title": "Write Effective Prompts to Achieve Optimal Results",
+       "url": "https://learn.microsoft.com/en-us/training/modules/write-effective-prompts-do-more-prompting/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 35
+      },
+      {
+       "type": "practice task",
+       "title": "Build up a made-up prompt",
+       "instructions": "Take this goal-only prompt: 'Write an email about the office move.' Rewrite it three times, adding context, then source, then expectations. Use only made-up details, such as a made-up move date and floor. If you have an approved AI tool, try the first and last versions and compare the answers. If not, write what you expect to change.",
+       "doneWhen": "You have four versions of the prompt, the last one has all four parts, and your note names at least two differences in the answers.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which part of a prompt does Microsoft Support say is all that's required?",
+       "kind": "choice",
+       "options": [
+        "A clear goal",
+        "A source file",
+        "A tone",
+        "A word count"
+       ],
+       "answer": "A clear goal",
+       "explain": "The page says all that's required is a clear goal."
+      },
+      {
+       "question": "Which prompt part answers 'Why do you need it, and who is involved?'",
+       "kind": "choice",
+       "options": [
+        "Context",
+        "Goal",
+        "Source",
+        "Expectations"
+       ],
+       "answer": "Context",
+       "explain": "This is the context part."
+      },
+      {
+       "question": "Which prompt part answers 'How should Copilot respond?'",
+       "kind": "choice",
+       "options": [
+        "Expectations",
+        "Goal",
+        "Context",
+        "Source"
+       ],
+       "answer": "Expectations",
+       "explain": "This is the expectations part."
+      },
+      {
+       "question": "According to Microsoft Learn, how does Chat respond compared with traditional search?",
+       "kind": "choice",
+       "options": [
+        "Best to detailed prompts",
+        "Best to one word",
+        "Only to questions",
+        "Only to file names"
+       ],
+       "answer": "Best to detailed prompts",
+       "explain": "The unit says Chat responds best to detailed prompts."
+      },
+      {
+       "question": "What does Microsoft Learn say effective prompting often requires?",
+       "kind": "choice",
+       "options": [
+        "Iteration and conversation",
+        "A paid licence",
+        "A long password",
+        "Starting a new chat each time"
+       ],
+       "answer": "Iteration and conversation",
+       "explain": "The unit says effective prompting often requires iteration and conversation."
+      },
+      {
+       "question": "Which is on Microsoft Learn's list of prompting don'ts?",
+       "kind": "choice",
+       "options": [
+        "Give conflicting instructions",
+        "Give examples",
+        "Check for accuracy",
+        "Be clear and specific"
+       ],
+       "answer": "Give conflicting instructions",
+       "explain": "Give conflicting instructions is in the don't column."
+      },
+      {
+       "question": "What does access to organisational data such as emails and meetings require?",
+       "kind": "choice",
+       "options": [
+        "A Microsoft 365 Copilot license",
+        "Nothing extra",
+        "A personal account",
+        "A printer"
+       ],
+       "answer": "A Microsoft 365 Copilot license",
+       "explain": "The unit says it requires a Microsoft 365 Copilot license."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Say the four parts of a prompt aloud and make up one example sentence for each, for a staff email.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Drafting letters and emails",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can write a four-part prompt for a letter or email template.",
+      "By the end you can use placeholders so no personal data goes into an AI tool.",
+      "By the end you can check a drafted letter for missing placeholders and added facts.",
+      "By the end you can explain NHS England's guidance on marking ambient scribe letters."
+     ],
+     "details": "## Drafting is a good fit for AI\n\nMicrosoft Learn's unit [What is generative AI?](https://learn.microsoft.com/en-us/training/modules/what-generative-ai/2-what-is-generative-ai) gives this example: \"You might also describe the audience, purpose, and tone for an email, then use the generated draft as a starting point.\" The draft is a starting point, not the finished letter.\n\n## Build a template, not a patient letter\n\nA safe way to use AI for letters is to draft a **template** with placeholders. You then fill the placeholders yourself, in your approved system, after checking the text. No real names, dates of birth, NHS numbers or clinical details go into the AI tool.\n\nHere is a made-up prompt for a clinic appointment letter template:\n\n> 'Draft a template for an outpatient appointment letter. Audience: adult patients. Tone: plain, friendly English at a reading level most adults find easy. Use these placeholders exactly: [Patient name], [Clinic name], [Date], [Time], [Location], [Contact number]. Include: what to bring, how to change the appointment, and a line about interpreters. Under 200 words. No medical advice.'\n\nThis uses all four prompt parts from Lesson 2: goal, context (audience), source (the placeholders and points to include) and expectations (tone and length).\n\n## Check the draft\n\nUse the four checking steps from Module 1. For letters, check:\n\n- Every placeholder is there and spelled the same way.\n- No facts were added that you did not give, such as parking charges or opening hours.\n- The tone suits the reader.\n- The text matches your organisation's approved letter wording, where it has one.\n\nMicrosoft Learn's unit [Understand responsible AI](https://learn.microsoft.com/en-us/training/modules/what-generative-ai/3-understand-responsible-ai) reminds you to \"Remove confidential, personal, or restricted information that shouldn't be shared\" before you use or share an output.\n\nNHS England's [Microsoft 365 Copilot information governance guidance](https://digital.nhs.uk/data-and-information/information-governance/guidance/microsoft-365-copilot) says users must review output \"before sending them to others or using them in official documentation.\"\n\n## Saying AI helped\n\nNHS England's [Using AI-enabled ambient scribing products in health and care settings guidance for health and care professionals](https://digital.nhs.uk/data-and-information/information-governance/guidance/using-ai-enabled-ambient-scribing-products-in-health-and-care-settings/guidance-for-health-and-care-professionals) covers notes and letters drafted by ambient scribes. It says: \"it is good practice to indicate within the output that it has been produced with the help of an ambient scribe.\" Its example line is: \"This letter has been written with the assistance of an ambient scribe and has been reviewed by the health or care professional who takes responsibility for the content.\"\n\nThat guidance is about ambient scribes, not general AI tools. Course suggestion: ask your IG team whether your organisation wants a similar line on documents drafted with other AI tools.\n\n## Emails\n\nMicrosoft Support's page [Get started writing prompts in Microsoft Copilot](https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot) gives this work example of a prompt with goal, context and expectations: \"Draft an outline of a training manual about time management. Our audience is professionals who work in a hybrid environment and constantly need to attend virtual meetings and meet deadlines. The tone of the document will be friendly and suggestive.\"\n\nMicrosoft Learn's do's include \"Provide instructions on topic, purpose, tone, and required length\". For a made-up supplier email, that could be: 'Polite reminder to a supplier that a made-up invoice is 30 days overdue. Firm but courteous. Under 100 words.'\n\nAll text and data in this lesson is made up for practice. Never put real patient, staff or supplier details into an AI tool for practice.\n\n## Why it matters for jobs\n\nNHS England's Copilot guidance says: \"Copilot can provide useful drafts and summaries to help users achieve more.\" The [Microsoft Certified: AI Business Professional](https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/) page lists \"drafting emails, creating presentations, generating images, and managing documents\" among the business processes candidates should know. Course suggestion: build a small set of checked, approved templates rather than drafting from scratch each time.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Draft templates with placeholders only. Never paste patient details into the prompt.\n2. Compare the draft with your trust's approved letter wording and accessible information rules.\n3. Fill the placeholders in the approved system, not in the AI tool.\n4. Ask your IG team whether to mark documents drafted with AI help.\n\n**In a corporate office:**\n\n1. Use AI for first drafts of routine emails and letters, with no confidential details.\n2. Check facts, figures and promises against the source before sending.\n3. Keep the tone consistent with your company's style guide.\n4. Store approved templates in a shared folder so the team reuses checked text.\n",
+     "keyTerms": [
+      {
+       "term": "Template",
+       "definition": "In this course: a reusable letter or email with placeholders instead of personal details."
+      },
+      {
+       "term": "Placeholder",
+       "definition": "In this course: a marker such as [Date] that you fill in later in the approved system."
+      },
+      {
+       "term": "Starting point",
+       "definition": "Microsoft Learn says to use the generated draft as a starting point."
+      },
+      {
+       "term": "Ambient scribe",
+       "definition": "An AI tool that listens in the background and produces a task-specific output, such as a summary or a letter (NHS England)."
+      },
+      {
+       "term": "Official documentation",
+       "definition": "NHS England says users must review Copilot output before using it in official documentation."
+      }
+     ],
+     "example": "A made-up outpatient administrator drafts a new appointment letter template.\n\n1. **Writes a four-part prompt with six placeholders and no patient details.** Why: the safe approach is a template with placeholders.\n2. **Finds the draft added 'Free parking is available'.** She deletes it, because she did not give that fact. Why: check for facts the AI added.\n3. **Compares the wording with the trust's approved letter.** She keeps the trust's standard contact paragraph. Why: the course suggests matching approved wording.\n4. **Sends the template to her manager for approval before use.** Why: users must review output before using it in official documentation.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "What is generative AI?",
+       "url": "https://learn.microsoft.com/en-us/training/modules/what-generative-ai/2-what-is-generative-ai",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 3,
+       "section": "Recognize what generative AI creates",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Using AI-enabled ambient scribing products in health and care settings guidance for health and care professionals",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/using-ai-enabled-ambient-scribing-products-in-health-and-care-settings/guidance-for-health-and-care-professionals",
+       "source": "NHS England Digital (information governance guidance)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Checking for accuracy",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Get started writing prompts in Microsoft Copilot",
+       "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot",
+       "source": "Microsoft Support",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Draft a made-up clinic letter template",
+       "instructions": "Write a four-part prompt for an outpatient appointment letter template using the placeholders [Patient name], [Clinic name], [Date], [Time], [Location] and [Contact number]. If you have an approved AI tool, run it. If not, write the template yourself. Then check the draft: are all six placeholders present and spelled the same? Did it add any facts you did not give? Is it under 200 words?",
+       "doneWhen": "You have a prompt with goal, context, source and expectations, and a template that passes all three checks, with any added facts removed.",
+       "minutes": 30,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Write a made-up supplier reminder",
+       "instructions": "Write a prompt for a polite reminder to a made-up supplier that made-up invoice INV-0042 is 30 days overdue. Include topic, purpose, tone and length. Check the result for any promise or figure you did not give.",
+       "doneWhen": "The prompt covers topic, purpose, tone and length, and the email contains no invented facts.",
+       "minutes": 10,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does Microsoft Learn describe the generated draft of an email?",
+       "kind": "choice",
+       "options": [
+        "A starting point",
+        "A final answer",
+        "A legal record",
+        "A signed letter"
+       ],
+       "answer": "A starting point",
+       "explain": "The unit says to use the generated draft as a starting point."
+      },
+      {
+       "question": "What is the safe way, in this lesson, to use AI for patient letters?",
+       "kind": "choice",
+       "options": [
+        "Draft a template with placeholders and fill them in the approved system",
+        "Paste the patient's details into the prompt",
+        "Ask AI to choose the appointment date",
+        "Send the AI draft straight to the patient"
+       ],
+       "answer": "Draft a template with placeholders and fill them in the approved system",
+       "explain": "The lesson uses placeholders so no personal data goes into the AI tool."
+      },
+      {
+       "question": "What should you do if an AI draft adds a fact you did not give?",
+       "kind": "choice",
+       "options": [
+        "Check it, and remove it if you cannot confirm it",
+        "Keep it because AI knows best",
+        "Add more facts",
+        "Ignore it"
+       ],
+       "answer": "Check it, and remove it if you cannot confirm it",
+       "explain": "Module 1's steps say keep what the source supports and fix or remove the rest."
+      },
+      {
+       "question": "What does Microsoft Learn say to remove before using or sharing an output?",
+       "kind": "choice",
+       "options": [
+        "Confidential, personal or restricted information that shouldn't be shared",
+        "All bullet points",
+        "The greeting",
+        "Every date"
+       ],
+       "answer": "Confidential, personal or restricted information that shouldn't be shared",
+       "explain": "Step 4 says remove information that shouldn't be shared."
+      },
+      {
+       "question": "What does NHS England say is good practice for ambient scribe outputs?",
+       "kind": "choice",
+       "options": [
+        "Indicate within the output that it was produced with the help of an ambient scribe",
+        "Hide that a scribe was used",
+        "Delete the output",
+        "Send it without review"
+       ],
+       "answer": "Indicate within the output that it was produced with the help of an ambient scribe",
+       "explain": "The professionals' guidance says this is good practice."
+      },
+      {
+       "question": "Which Microsoft Learn 'do' helps when drafting an email?",
+       "kind": "choice",
+       "options": [
+        "Provide instructions on topic, purpose, tone, and required length",
+        "Be vague",
+        "Give conflicting instructions",
+        "Change topics abruptly"
+       ],
+       "answer": "Provide instructions on topic, purpose, tone, and required length",
+       "explain": "This is one of the do's in the table."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Explain to a new colleague in one minute why you draft letter templates with placeholders instead of real patient details.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l4",
+     "title": "Summaries, actions and tables",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can write a prompt that turns notes into decisions, actions and open items.",
+      "By the end you can check an AI meeting summary for invented decisions, owners and dates.",
+      "By the end you can write a prompt that turns a messy list into a table.",
+      "By the end you can check an AI table by counting rows and checking values."
+     ],
+     "details": "## Summarising notes into actions\n\nMicrosoft Learn's unit [What is generative AI?](https://learn.microsoft.com/en-us/training/modules/what-generative-ai/2-what-is-generative-ai) gives this use: \"you might provide meeting notes and ask a tool to identify decisions and action items.\" Its unit [Understand Microsoft Copilot Chat](https://learn.microsoft.com/en-us/training/modules/get-started-microsoft-365-copilot-business-chat/2-understand-microsoft-365-copilot-chat) gives a similar example: \"Give Chat the update and ask it to summarize those points for your colleagues.\"\n\nHere are made-up meeting notes. They contain no personal data.\n\n> 'Team meeting, made-up procurement team, 4 March. Agreed: new chair supplier to be chosen by 20 March. Priya will collect two more quotes. The printer contract renewal is still being discussed, no decision. Next meeting 18 March. Somebody mentioned training on the new ordering system, but no date was agreed.'\n\nA made-up prompt: 'From the notes below, list decisions, actions (owner and due date) and open items in a table. Only use what the notes say. If an owner or date is missing, write \"not stated\".'\n\n(The names in the notes are made up.)\n\nA correct result has:\n\n- **Decision:** choose a new chair supplier by 20 March.\n- **Action:** collect two more quotes, owner Priya, due date not stated.\n- **Open items:** printer contract renewal; training date.\n- **Next meeting:** 18 March.\n\nCheck the AI's version against the notes with the four steps from Module 1. Microsoft Learn's [Understand responsible AI](https://learn.microsoft.com/en-us/training/modules/what-generative-ai/3-understand-responsible-ai) warns: \"AI can present a proposal as a decision.\" A common slip would be listing the printer renewal as agreed, or inventing a training date.\n\n## Turning a messy list into a table\n\nAI tools can also restructure text. Microsoft Support's page [Get started writing prompts in Microsoft Copilot](https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot) shows a prompt with a table as the expected output: \"Give me a day-by-day itinerary in a table.\"\n\nHere is a made-up messy supplier list:\n\n> 'Acme Paper - A4 reams, £3.20, 5 day delivery; Brightline Office Ltd: toner £45.00 (next day); acme paper ltd — envelopes 50p each, 5 days; Cleanco, hand towels, £12.50/box, delivery 3 days'\n\nA made-up prompt: 'Turn this list into a table with columns Supplier, Item, Unit price (£), Delivery (days). Use one row per item. Do not change any prices. Do not merge suppliers.'\n\nThen check:\n\n1. Count the rows. The list has four items, so the table should have four rows.\n2. Check every price against the list: £3.20, £45.00, £0.50 and £12.50.\n3. Check delivery: 5, 1 (next day), 5 and 3 days.\n4. Decide yourself whether 'Acme Paper' and 'acme paper ltd' are the same supplier. The list does not say, so the AI should not decide it for you.\n\n## Files and spreadsheets\n\nThe Microsoft Learn Chat unit lists \"Analyze supplied files\" among its tasks. Its example is to \"Explore trends in a spreadsheet you attach.\" It also says: \"If you ask for a project summary based on attached notes, check the result against those notes.\"\n\nFor large or repeated cleaning jobs, Excel's own tools may suit better. Course suggestion: the built-in Vidya course \"Data skills at work: Excel, Power BI and SQL\" covers cleaning data in Excel and Power Query.\n\nAll text and data in this lesson is made up for practice. Never put real patient, staff or supplier details into an AI tool for practice.\n\n## Why it matters for jobs\n\nNHS England's Copilot guidance gives \"making summaries of work meetings\" as one example of how Copilot can be used. The [Microsoft Certified: AI Business Professional](https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/) page says candidates should be \"adept at using generative AI productivity tools and core Microsoft 365 apps to enhance business outcomes and decision-making, without requiring coding or app development skills.\" Course suggestion: practise turning notes into a clear action table, because it is quick to check.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Only summarise notes that contain no patient details, or that your organisation has approved for the tool.\n2. Ask for decisions, actions, owners and dates as separate columns.\n3. Check every owner and date against the agreed action log before sending.\n4. Keep the original notes as the record, not the AI summary.\n\n**In a corporate office:**\n\n1. Ask for 'not stated' where an owner or date is missing, so gaps are visible.\n2. Count rows and check totals after any AI table conversion.\n3. Never let the AI merge or rename suppliers without your check.\n4. Paste checked tables into Excel and keep the original list alongside.\n",
+     "keyTerms": [
+      {
+       "term": "Action item",
+       "definition": "In this course: a task agreed in a meeting, ideally with an owner and a due date."
+      },
+      {
+       "term": "Open item",
+       "definition": "In this course: a topic discussed but not decided."
+      },
+      {
+       "term": "Action log",
+       "definition": "Microsoft Learn lists the accepted action log as a source to check meeting summaries against."
+      },
+      {
+       "term": "Row count check",
+       "definition": "In this course: counting rows after a conversion to confirm nothing was lost or added."
+      },
+      {
+       "term": "Supplied content",
+       "definition": "Text you paste or supported files you attach, which give Chat specific material to work with (Microsoft Learn)."
+      }
+     ],
+     "example": "A made-up team assistant turns made-up notes into an action table.\n\n1. **Asks for decisions, actions, owners, dates and open items, with 'not stated' for gaps.** Why: this makes missing details visible.\n2. **Finds the AI listed 'printer contract renewed'.** The notes say no decision. She moves it to open items. Why: AI can present a proposal as a decision.\n3. **Counts four items in the notes (one decision, one action, two open items) and four rows in the table.** Why: a row count is a quick check.\n4. **Sends the corrected table and keeps the original notes as the record.** Why: the course suggests the notes stay the record.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Understand responsible AI",
+       "url": "https://learn.microsoft.com/en-us/training/modules/what-generative-ai/3-understand-responsible-ai",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 8,
+       "section": "Exercise 1: Apply the steps to a meeting summary",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Understand Microsoft Copilot Chat",
+       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-microsoft-365-copilot-business-chat/2-understand-microsoft-365-copilot-chat",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Explore what Chat helps you do",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Summarise made-up meeting notes into actions",
+       "instructions": "Use the made-up procurement meeting notes in this lesson. Write a prompt asking for decisions, actions (owner and due date) and open items in a table, with 'not stated' for gaps. If you have an approved AI tool, run it; if not, make the table yourself. Check the result against the notes using the four steps.",
+       "doneWhen": "Your table has one decision, one action with owner Priya and due date 'not stated', two open items and the next meeting date, and nothing invented.",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Turn a made-up messy list into a table",
+       "instructions": "Use the made-up supplier list in this lesson. Write a prompt asking for a table with columns Supplier, Item, Unit price (£) and Delivery (days). Run it in an approved tool or build the table by hand. Check: four rows, four prices unchanged, delivery days right, and suppliers not merged.",
+       "doneWhen": "The table has four rows with £3.20, £45.00, £0.50 and £12.50, delivery 5, 1, 5 and 3 days, and the two Acme names are left for you to decide.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which use of generative AI does Microsoft Learn give for meeting notes?",
+       "kind": "choice",
+       "options": [
+        "Identify decisions and action items",
+        "Delete the notes",
+        "Choose who to promote",
+        "Send the notes to the public"
+       ],
+       "answer": "Identify decisions and action items",
+       "explain": "The unit says you might ask a tool to identify decisions and action items."
+      },
+      {
+       "question": "In the made-up notes, what is the status of the printer contract renewal?",
+       "kind": "choice",
+       "options": [
+        "Open item, no decision",
+        "Decided",
+        "Cancelled",
+        "Renewed"
+       ],
+       "answer": "Open item, no decision",
+       "explain": "The notes say it is still being discussed, no decision."
+      },
+      {
+       "question": "Why does the lesson ask for 'not stated' when an owner or date is missing?",
+       "kind": "choice",
+       "options": [
+        "So gaps are visible rather than invented",
+        "To make the table longer",
+        "Because AI needs it to work",
+        "To hide missing data"
+       ],
+       "answer": "So gaps are visible rather than invented",
+       "explain": "Asking for 'not stated' makes gaps visible."
+      },
+      {
+       "question": "How many rows should the made-up supplier table have?",
+       "kind": "choice",
+       "options": [
+        "Four",
+        "Three",
+        "Five",
+        "Two"
+       ],
+       "answer": "Four",
+       "explain": "The list has four items."
+      },
+      {
+       "question": "Who should decide whether 'Acme Paper' and 'acme paper ltd' are the same supplier?",
+       "kind": "choice",
+       "options": [
+        "You, after checking",
+        "The AI tool",
+        "The supplier's website",
+        "Nobody"
+       ],
+       "answer": "You, after checking",
+       "explain": "The list does not say, so the AI should not decide for you."
+      },
+      {
+       "question": "What does Microsoft Learn say to do with a project summary based on attached notes?",
+       "kind": "choice",
+       "options": [
+        "Check the result against those notes",
+        "Publish it straight away",
+        "Delete the notes",
+        "Ask the AI if it is right"
+       ],
+       "answer": "Check the result against those notes",
+       "explain": "The unit says check the result against those notes."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d4",
+       "question": "Describe in one minute how you would check an AI table made from a messy list, naming at least three checks.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers Copilot Chat basics, writing prompts, drafting letters and emails, and turning notes and lists into summaries and tables. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Make a checked prompt pack",
+       "instructions": "Using made-up content only, write four prompts with all four parts: a letter template, a supplier email, a meeting-notes action table and a messy-list-to-table conversion. Under each, write the three checks you would make on the result.",
+       "doneWhen": "All four prompts have goal, context, source and expectations, and each has three checks that match this module.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is Copilot Chat, according to Microsoft Learn?",
+       "kind": "choice",
+       "options": [
+        "The conversational experience in Microsoft Copilot for asking questions, exploring ideas, taking actions and creating drafts",
+        "A spreadsheet add-in",
+        "A video player",
+        "A phone app for calls"
+       ],
+       "answer": "The conversational experience in Microsoft Copilot for asking questions, exploring ideas, taking actions and creating drafts",
+       "explain": "This is the unit's description.",
+       "topic": "Copilot Chat basics"
+      },
+      {
+       "question": "What is Copilot Chat (Basic) included with?",
+       "kind": "choice",
+       "options": [
+        "Eligible Microsoft 365 licenses",
+        "Every phone",
+        "Every printer",
+        "Nothing; it is never available"
+       ],
+       "answer": "Eligible Microsoft 365 licenses",
+       "explain": "Microsoft's page says it is included with eligible Microsoft 365 licenses.",
+       "topic": "Copilot Chat basics"
+      },
+      {
+       "question": "How must you give Copilot Chat (Basic) organisational content?",
+       "kind": "choice",
+       "options": [
+        "Explicitly provide it with your prompt",
+        "It reads all files automatically",
+        "Email it to Microsoft",
+        "Print it"
+       ],
+       "answer": "Explicitly provide it with your prompt",
+       "explain": "The page says you must explicitly provide that content with your prompt.",
+       "topic": "Copilot Chat basics"
+      },
+      {
+       "question": "Which source does Microsoft Learn say does NOT provide your organisation's internal project facts?",
+       "kind": "choice",
+       "options": [
+        "Public web information",
+        "Content you provide",
+        "Notes you paste",
+        "Files you attach"
+       ],
+       "answer": "Public web information",
+       "explain": "The unit says public web information doesn't provide internal project facts.",
+       "topic": "Copilot Chat basics"
+      },
+      {
+       "question": "What does the enterprise data protection shield show?",
+       "kind": "choice",
+       "options": [
+        "That enterprise data protection applies to your prompts and responses",
+        "That the answer is correct",
+        "That anything is fine to share",
+        "That you are offline"
+       ],
+       "answer": "That enterprise data protection applies to your prompts and responses",
+       "explain": "The unit says EDP applies with an eligible work account and to look for the shield.",
+       "topic": "Copilot Chat basics"
+      },
+      {
+       "question": "How long is the Microsoft Support tutorial 'Meet Microsoft Copilot'?",
+       "kind": "choice",
+       "options": [
+        "2 minutes 8 seconds",
+        "20 minutes",
+        "1 hour",
+        "30 seconds"
+       ],
+       "answer": "2 minutes 8 seconds",
+       "explain": "The tutorial page gives 2 minutes 8 seconds.",
+       "topic": "Copilot Chat basics"
+      },
+      {
+       "question": "Which are the four parts of a prompt on Microsoft Support's page?",
+       "kind": "choice",
+       "options": [
+        "Goal, context, source and expectations",
+        "Title, body, footer and signature",
+        "Who, what, where and when",
+        "Start, middle, end and summary"
+       ],
+       "answer": "Goal, context, source and expectations",
+       "explain": "Microsoft Support lists goal, context, source and expectations.",
+       "topic": "Writing good prompts"
+      },
+      {
+       "question": "What does Microsoft Learn say generative AI excels at, so you should provide examples?",
+       "kind": "choice",
+       "options": [
+        "Imitation",
+        "Arithmetic",
+        "Spelling only",
+        "Memory"
+       ],
+       "answer": "Imitation",
+       "explain": "The unit says generative AI excels at imitation.",
+       "topic": "Writing good prompts"
+      },
+      {
+       "question": "Which part of a prompt states audience and tone?",
+       "kind": "choice",
+       "options": [
+        "Expectations",
+        "Source",
+        "Goal",
+        "Context only"
+       ],
+       "answer": "Expectations",
+       "explain": "The unit asks about audience and tone under expectations.",
+       "topic": "Writing good prompts"
+      },
+      {
+       "question": "What should you do after Chat's first response?",
+       "kind": "choice",
+       "options": [
+        "Review it and use follow-up prompts to refine it",
+        "Accept it without reading",
+        "Close the app",
+        "Start a new account"
+       ],
+       "answer": "Review it and use follow-up prompts to refine it",
+       "explain": "The unit says review and use follow-up prompts.",
+       "topic": "Writing good prompts"
+      },
+      {
+       "question": "Which is a prompting 'do' in Microsoft Learn's table?",
+       "kind": "choice",
+       "options": [
+        "Iterate and refine",
+        "Be vague",
+        "Use slang or jargon",
+        "Request inappropriate content"
+       ],
+       "answer": "Iterate and refine",
+       "explain": "Iterate and refine is in the do column.",
+       "topic": "Writing good prompts"
+      },
+      {
+       "question": "What does Microsoft Support's tutorial page say everything begins with?",
+       "kind": "choice",
+       "options": [
+        "A clear goal",
+        "A long prompt",
+        "A paid licence",
+        "A file upload"
+       ],
+       "answer": "A clear goal",
+       "explain": "The page says it all begins with a clear goal.",
+       "topic": "Writing good prompts"
+      },
+      {
+       "question": "In this course, what goes into an AI prompt for a patient letter template?",
+       "kind": "choice",
+       "options": [
+        "Placeholders such as [Patient name], not real details",
+        "The patient's NHS number",
+        "The patient's date of birth",
+        "Clinical notes"
+       ],
+       "answer": "Placeholders such as [Patient name], not real details",
+       "explain": "The lesson uses placeholders so no personal data goes into the tool.",
+       "topic": "Drafting letters and emails"
+      },
+      {
+       "question": "Which NHS England guidance gives example wording for letters written with an ambient scribe?",
+       "kind": "choice",
+       "options": [
+        "Using AI-enabled ambient scribing products in health and care settings guidance for health and care professionals",
+        "The NHS Constitution",
+        "The Highway Code",
+        "The AI Playbook"
+       ],
+       "answer": "Using AI-enabled ambient scribing products in health and care settings guidance for health and care professionals",
+       "explain": "The professionals' ambient scribe guidance gives the example line.",
+       "topic": "Drafting letters and emails"
+      },
+      {
+       "question": "What does NHS England's Copilot guidance say Copilot can provide?",
+       "kind": "choice",
+       "options": [
+        "Useful drafts and summaries",
+        "Clinical diagnoses",
+        "Treatment decisions",
+        "Legal judgments"
+       ],
+       "answer": "Useful drafts and summaries",
+       "explain": "The guidance says Copilot can provide useful drafts and summaries.",
+       "topic": "Drafting letters and emails"
+      },
+      {
+       "question": "Before you share an AI draft, what does Microsoft Learn say to remove?",
+       "kind": "choice",
+       "options": [
+        "Confidential, personal or restricted information that shouldn't be shared",
+        "Paragraph breaks",
+        "The subject line",
+        "Your own edits"
+       ],
+       "answer": "Confidential, personal or restricted information that shouldn't be shared",
+       "explain": "Step 4 of the checks says to remove it.",
+       "topic": "Drafting letters and emails"
+      },
+      {
+       "question": "Which business processes does the AB-730 certification page list?",
+       "kind": "choice",
+       "options": [
+        "Drafting emails, creating presentations, generating images and managing documents",
+        "Writing code and building apps",
+        "Repairing printers",
+        "Driving vehicles"
+       ],
+       "answer": "Drafting emails, creating presentations, generating images and managing documents",
+       "explain": "The page lists these business processes.",
+       "topic": "Drafting letters and emails"
+      },
+      {
+       "question": "In the made-up meeting notes, who owns the action to collect two more quotes?",
+       "kind": "choice",
+       "options": [
+        "Priya",
+        "Nobody",
+        "The supplier",
+        "The AI tool"
+       ],
+       "answer": "Priya",
+       "explain": "The made-up notes say Priya will collect two more quotes.",
+       "topic": "Summaries, actions and tables"
+      },
+      {
+       "question": "What warning from Microsoft Learn applies to AI meeting summaries?",
+       "kind": "choice",
+       "options": [
+        "AI can present a proposal as a decision",
+        "AI never summarises meetings",
+        "Summaries are always correct",
+        "Summaries must be printed"
+       ],
+       "answer": "AI can present a proposal as a decision",
+       "explain": "The unit warns AI can present a proposal as a decision.",
+       "topic": "Summaries, actions and tables"
+      },
+      {
+       "question": "What is the first check in this lesson after turning a messy list into a table?",
+       "kind": "choice",
+       "options": [
+        "Count the rows",
+        "Change the prices",
+        "Merge the suppliers",
+        "Delete the list"
+       ],
+       "answer": "Count the rows",
+       "explain": "Step 1 is to count the rows.",
+       "topic": "Summaries, actions and tables"
+      },
+      {
+       "question": "Which Microsoft Support example prompt asks for a table as the output?",
+       "kind": "choice",
+       "options": [
+        "Give me a day-by-day itinerary in a table",
+        "Write a warm thank-you note",
+        "Add an image of a target",
+        "What's the latest from Sam?"
+       ],
+       "answer": "Give me a day-by-day itinerary in a table",
+       "explain": "This example sets a table as the expectation.",
+       "topic": "Summaries, actions and tables"
+      },
+      {
+       "question": "Which built-in Vidya course covers cleaning data in Excel and Power Query?",
+       "kind": "choice",
+       "options": [
+        "Data skills at work: Excel, Power BI and SQL",
+        "UK driving test",
+        "PRINCE2",
+        "NHS interviews"
+       ],
+       "answer": "Data skills at work: Excel, Power BI and SQL",
+       "explain": "The lesson points to this built-in course for larger cleaning jobs.",
+       "topic": "Summaries, actions and tables"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
