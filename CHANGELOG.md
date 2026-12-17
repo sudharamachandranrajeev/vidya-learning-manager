@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Built-in course: Data skills at work: Excel, Power BI and SQL.** Excel tables, validation, XLOOKUP, PivotTables and simple forecasts; data quality and Power Query; Power BI along the PL-300 path; SQL SELECT, GROUP BY and JOIN in a free browser tool; honest charts and SPC charts (NHS Making Data Count); and routes such as exams and apprenticeships. Practical tasks use made-up clinic and procurement data. Five modules, checked by a second reviewer.
 - **Built-in course: Data protection, information governance and cyber awareness.** UK GDPR and the Data Protection Act 2018 (lawful bases, rights, subject access requests, the 72-hour breach rule), the duty of confidentiality, the Caldicott Principles and the data security standards, the NHS Records Management Code and secure disposal, and phishing, passwords and 2-step verification. Each lesson says why it matters for jobs and how to use it in an NHS or company office. Optional paid certificates are listed with prices. Four modules, checked by a second reviewer.
 
 ## 0.8.0 (2026-12-16)
