@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.9.0 (2026-12-17)
 
 - **Built-in course: Future-proof career roadmap.** Ties every built-in course into one order. Which skills UK and NHS evidence says are growing, six career paths from an admin base (digital and EPR, data, project support, improvement, procurement and ERP, team leader) with the courses to take and their hours, Agenda for Change pay as a guide, a 12-month plan at 8 to 10 hours a week, funded routes by nation, UK ENIC, professional bodies, an evidence portfolio and quarterly reviews. Four modules, checked by a second reviewer.
 - **Built-in course: Corporate essentials and workplace awareness.** The Equality Act 2010 and reasonable adjustments, contracts, flexible working and grievances (with the Employment Rights Act 2025 changes and their dates), risk assessment, screen work, stress and mental health awareness, plain English and accessible documents, sustainability and net zero, emails, meetings, presenting and feedback, the Five Case Model, budget tracking, and Agile and Scrum. Practical tasks use made-up data. Five modules, checked by a second reviewer.
