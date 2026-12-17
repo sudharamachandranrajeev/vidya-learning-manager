@@ -1,0 +1,870 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Medical terminology and clinical coding",
+  "goal": "Read medical words, abbreviations and clinic letters with confidence, understand how clinical coding with ICD-10, OPCS-4 and SNOMED CT works, and know the route into clinical coder jobs.",
+  "overview": {
+   "job": "Clinical coder trainee, medical secretary, ward clerk, outpatient or records admin, or anyone who handles clinical letters",
+   "personSpec": [
+    "Breaks medical words into prefix, root and suffix and explains their meaning",
+    "Expands common abbreviations and flags unsafe ones in letters",
+    "Matches referrals and clinics to the right specialty",
+    "Looks up ICD-10, OPCS-4 and SNOMED CT codes in the free NHS browsers",
+    "Explains the coding process, audit and how coding links to payment and data",
+    "Knows the clinical coder career route and the national exam"
+   ],
+   "entryLevel": "No medical or coding experience needed.",
+   "hours": 15,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 3.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n\nTake each module's test and exam at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask your coding or records team about shadowing, and look for trainee clinical coder posts on NHS Jobs or HSC Jobs.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. Building medical words",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module teaches how medical words are built from prefixes, roots and suffixes, the ten body systems and basic anatomy words, and the medical terms admin staff meet in letters and referrals. It uses free training from SEER Training (US National Cancer Institute) and MedlinePlus (US National Library of Medicine), NHS website pages for UK spelling and plain-English meanings, the Academy of Medical Royal Colleges guidance on writing to patients, and the NHS England ICD-10 coding standards book. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "How medical words are built",
+     "minutes": 70,
+     "outcomes": [
+      "Name the three basic word elements of medical terms.",
+      "Split a medical word into its prefix, root and suffix.",
+      "Recall common beginnings and endings for size, speed, place, tests and problems.",
+      "Explain why US training sites and NHS pages spell some terms differently."
+     ],
+     "details": "## Why medical words look hard\n\nMedical words often look long and strange. Most of them are built from small parts that repeat. Once you know the parts, you can work out the meaning of many words you have never seen.\n\nThis lesson uses two free training sites from the US government: [Prefixes, Word Roots, & Suffixes](https://training.seer.cancer.gov/terminology/words.html) and [Formation of Medical Terms](https://training.seer.cancer.gov/terminology/formation.html) from SEER Training (US National Cancer Institute), and the [MedlinePlus: Understanding Medical Words Tutorial](https://medlineplus.gov/medwords/) from MedlinePlus (US National Library of Medicine).\n\nSEER Training says: \"English medical terminology is often a derivative of the Greek or Latin language. For example, the word arthritis is based on the Greek word arthron (joint) + the Greek ending itis (inflammation of).\"\n\n## The three word elements\n\nSEER Training says: \"Medical terms can be divided into three basic word elements.\" Its table describes them like this:\n\n| Element | SEER Training description |\n|---|---|\n| Prefix | one or two syllables placed before a word in order to modify the meaning of the word |\n| Root (stem) | the basic meaning of the term |\n| Suffix | a syllable or a group of syllables attached to the end of a word root (or stem) |\n\nThe printable PDF of the tutorial, [MedlinePlus: Understanding Medical Words Tutorial](https://medlineplus.gov/medwords/Tutorial_Understanding_Medical_Words.pdf), uses plainer names: beginning (prefix), middle (root) and ending (suffix). It says the middle is \"often a part of the body\". It also warns: \"Not all medical words have a beginning or ending.\"\n\n## How the parts join\n\nSEER Training's Formation of Medical Terms page shows four common patterns:\n\n- **Root + suffix:** carcinoma is carcin(o) + oma.\n- **Prefix + root:** neoplasm is neo + plasm.\n- **Prefix + root + suffix:** pericarditis is peri + card + itis.\n- **Two roots:** erythroblast is erythr(o) + blast.\n\nSEER Training adds that a vowel, usually o, may be added to make a word easier to say. That is why you see cardio, gastro and osteo. It also says: \"However, suffixes alone cannot combine to form a word.\"\n\n## Common beginnings\n\nThe MedlinePlus tutorial groups beginnings by what they describe:\n\n- **Size:** macro- is very large, megalo- is large, micro- is small.\n- **Level or speed:** hyper- is above normal, hypo- is below normal, tachy- is fast, brady- is slow.\n- **Where:** peri- is around, trans- is across, endo- is within or inside, inter- is between.\n- **Tests:** echo- means using ultrasonic waves, electro- means using electricity.\n- **Problems:** dys- is not working correctly, mal- is bad.\n\n## Common endings\n\nThe tutorial lists these endings:\n\n- **Tests and procedures:** -ectomy (removal of), -gram (a picture), -graphy (the process of making a picture), -otomy (making a cut in), -scopy (use of instrument for viewing), -stomy (create an opening).\n- **Problems:** -emia (blood condition), -itis (inflammation), -osis (condition or disease), -pathy (disease).\n- **Specialties:** -ology (the study of a part of the body), -ologist (a person working with a specific part of the body or a specific disease), -iatry (a medical treatment).\n\n## A worked example\n\nThe tutorial breaks down transesophageal echocardiogram. Trans means across. Esophag means the oesophagus (food pipe). Eal means pertaining to. Echo means using ultrasonic waves, cardio means heart and gram means recording. It says: \"During a transesophageal echocardiogram, you swallow a tube that does a heart test using ultrasonic waves.\"\n\n## A note on spelling\n\nCourse note: MedlinePlus and SEER Training are US sites, so they use US spelling. NHS pages use UK spelling. For example, the NHS page title is [Gastroscopy](https://www.nhs.uk/tests-and-treatments/gastroscopy/) and it describes the food pipe as the oesophagus, where the US tutorial writes esophagus. The NHS page [High blood sugar (hyperglycaemia)](https://www.nhs.uk/conditions/high-blood-sugar-hyperglycaemia/) uses hyperglycaemia, where the US tutorial writes hyperglycemia. In UK letters, expect the UK spelling. The word parts are the same.\n\n## Why it matters for jobs\n\n- The Skills England clinical coder apprenticeship standard lists this knowledge: \"How to deconstruct and understand a medical term\". See [Clinical coder](https://skillsengland.education.gov.uk/apprenticeship-standards/st0535-v1-0).\n- Course description: the next lessons use these word parts to read body systems, letters, referrals and abbreviations.\n- Course suggestion: if you book clinics, type letters or manage referrals, knowing word parts can help you spell terms correctly and spot when a word looks wrong. It does not make you able to give clinical advice.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Keep a short list of the word parts you meet most often in your clinic or department.\n2. When you meet a new word, split it into beginning, middle and ending.\n3. Check each part in MedlinePlus Appendix A, then check the UK spelling on an NHS page.\n4. If a word in a letter still makes no sense, ask the author or your supervisor. Do not guess or change clinical wording.\n\n**In a corporate office:**\n\n1. If your company handles medical reports, for example an insurer or an occupational health provider, build a team glossary of common word parts.\n2. Split new terms the same way and check them against a trusted source.\n3. Record UK and US spellings side by side if you work with both.\n4. Send clinical questions to the qualified clinician your company names. Do not interpret clinical meaning yourself.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "Prefix",
+       "definition": "One or two syllables placed before a word in order to modify the meaning of the word (SEER Training)."
+      },
+      {
+       "term": "Root (stem)",
+       "definition": "The part that gives the basic meaning of the term (SEER Training)."
+      },
+      {
+       "term": "Suffix",
+       "definition": "A syllable or a group of syllables attached to the end of a word root or stem (SEER Training)."
+      },
+      {
+       "term": "-itis",
+       "definition": "An ending meaning inflammation (MedlinePlus: Understanding Medical Words Tutorial)."
+      },
+      {
+       "term": "-ectomy",
+       "definition": "An ending meaning removal of (MedlinePlus: Understanding Medical Words Tutorial)."
+      },
+      {
+       "term": "-scopy",
+       "definition": "An ending meaning use of instrument for viewing (MedlinePlus: Understanding Medical Words Tutorial)."
+      },
+      {
+       "term": "Hyper- and hypo-",
+       "definition": "Beginnings meaning above normal and below normal (MedlinePlus: Understanding Medical Words Tutorial)."
+      },
+      {
+       "term": "Combining vowel",
+       "definition": "In this course: the vowel, usually o, that SEER Training says may be added to word elements for ease of pronunciation, as in cardio or gastro."
+      }
+     ],
+     "example": "A made-up outpatient secretary meets the word pericarditis in a typed letter.\n\n1. **Find the ending.** The word ends in -itis. Why: the MedlinePlus tutorial says -itis is inflammation.\n2. **Find the beginning.** It starts with peri-. Why: the tutorial says peri- is around.\n3. **Find the root.** The middle is card. Why: the tutorial says cardi or cardio means heart.\n4. **Join the meaning.** Inflammation around the heart. Why: SEER Training gives pericarditis as peri + card + itis.\n5. **Check, do not interpret.** The secretary only checks the spelling against the dictated text. Why: course suggestion, because clinical meaning is for the clinician.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Prefixes, Word Roots, & Suffixes",
+       "url": "https://training.seer.cancer.gov/terminology/words.html",
+       "source": "SEER Training (US National Cancer Institute)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Formation of Medical Terms",
+       "url": "https://training.seer.cancer.gov/terminology/formation.html",
+       "source": "SEER Training (US National Cancer Institute)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "MedlinePlus: Understanding Medical Words Tutorial",
+       "url": "https://medlineplus.gov/medwords/",
+       "source": "MedlinePlus (US National Library of Medicine)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 25,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Break down 20 medical words",
+       "instructions": "Split each of these 20 words into beginning (prefix), middle (root) and ending (suffix), then write the meaning: pericarditis, neuropathy, pharyngitis, encephalitis, rhinitis, bradycardia, hepatitis, gastritis, gastrectomy, nephrectomy, tonsillectomy, appendectomy, colonoscopy, colostomy, colitis, echocardiogram, electrocardiogram, cardiomyopathy, dermatitis, hypercholesterolemia. Check each answer against the MedlinePlus Understanding Medical Words Tutorial or MedlinePlus Appendix A. Then write the UK spelling of any word that uses US spelling, checking it on an NHS page where you can.",
+       "doneWhen": "All 20 words are split into parts with a meaning for each part, each answer is checked against MedlinePlus, and at least one UK spelling is noted.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many basic word elements does SEER Training say medical terms can be divided into?",
+       "kind": "choice",
+       "options": [
+        "Three",
+        "Two",
+        "Five",
+        "Ten"
+       ],
+       "answer": "Three",
+       "explain": "SEER Training says medical terms can be divided into three basic word elements."
+      },
+      {
+       "question": "Which word element does SEER Training describe as the basic meaning of the term?",
+       "kind": "choice",
+       "options": [
+        "The root (stem)",
+        "The prefix",
+        "The suffix",
+        "The combining vowel"
+       ],
+       "answer": "The root (stem)",
+       "explain": "SEER Training describes the root or stem as the basic meaning of the term."
+      },
+      {
+       "question": "What does the ending -ectomy mean?",
+       "kind": "choice",
+       "options": [
+        "Removal of",
+        "A picture",
+        "Inflammation",
+        "Making an opening"
+       ],
+       "answer": "Removal of",
+       "explain": "The MedlinePlus tutorial says -ectomy means removal of."
+      },
+      {
+       "question": "What does the beginning brady- mean?",
+       "kind": "choice",
+       "options": [
+        "Slow",
+        "Fast",
+        "Around",
+        "Across"
+       ],
+       "answer": "Slow",
+       "explain": "The MedlinePlus tutorial says brady- is slow and tachy- is fast."
+      },
+      {
+       "question": "How does SEER Training split pericarditis?",
+       "kind": "choice",
+       "options": [
+        "peri + card + itis",
+        "per + icard + itis",
+        "pericard + itis only",
+        "peri + carditis only"
+       ],
+       "answer": "peri + card + itis",
+       "explain": "SEER Training shows pericarditis as prefix peri, root card and suffix itis."
+      },
+      {
+       "question": "What does SEER Training say about suffixes on their own?",
+       "kind": "choice",
+       "options": [
+        "Suffixes alone cannot combine to form a word",
+        "Suffixes always come first",
+        "Suffixes are always Latin",
+        "Suffixes are never used in medicine"
+       ],
+       "answer": "Suffixes alone cannot combine to form a word",
+       "explain": "The Formation of Medical Terms page says suffixes alone cannot combine to form a word."
+      },
+      {
+       "question": "Why does the MedlinePlus tutorial write esophagus while an NHS page writes oesophagus?",
+       "kind": "choice",
+       "options": [
+        "MedlinePlus is a US site using US spelling",
+        "One of them is a spelling mistake",
+        "They are different body parts",
+        "NHS pages use Latin"
+       ],
+       "answer": "MedlinePlus is a US site using US spelling",
+       "explain": "MedlinePlus is from the US National Library of Medicine; the NHS Gastroscopy page uses the UK spelling oesophagus."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "Pick three medical words you have seen in made-up or public examples. For each, name the prefix, root and suffix and give the meaning of each part.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Body systems and anatomy basics",
+     "minutes": 65,
+     "outcomes": [
+      "Describe the four levels of body structure: cells, tissues, organs and systems.",
+      "Name the ten major body systems listed by SEER Training.",
+      "Match common word roots to body systems.",
+      "Use basic direction words such as anterior, posterior, medial and lateral.",
+      "Explain how ICD-10 chapters relate to body systems."
+     ],
+     "details": "## Four levels of structure\n\nSEER Training's [Introduction to the Human Body](https://training.seer.cancer.gov/anatomy/body/) explains how the body is organised. It says the body \"is a single structure but it is made up of billions of smaller structures of four major kinds\". These are cells, tissues, organs and systems.\n\n- **Cells:** SEER Training says cells \"have long been recognized as the simplest units of living matter that can maintain life and reproduce themselves.\"\n- **Tissues:** \"a tissue is an organization of a great many similar cells with varying amounts and kinds of nonliving, intercellular substance between them.\"\n- **Organs:** \"An organ is an organization of several different kinds of tissues so arranged that together they can perform a special function.\" Its example is the stomach.\n- **Systems:** \"Systems are the most complex of the component units of the human body.\"\n\n## The ten major systems\n\nSEER Training says: \"Ten major systems compose the human body\". It lists them as skeletal, muscular, nervous, endocrine, cardiovascular, lymphatic, respiratory, digestive, urinary and reproductive.\n\nThe MedlinePlus tutorial gives roots that match many of these systems. This table puts them together. The system names are from SEER Training and the roots are from the MedlinePlus tutorial.\n\n| System | Roots in the MedlinePlus tutorial |\n|---|---|\n| Skeletal | oste or osteo (bones), cost or costo (rib), carp or carpo (wrist) |\n| Muscular | myo (muscles) |\n| Nervous | neur (nerves), enceph (brain) |\n| Cardiovascular | cardi or cardio (heart), vas or vasc (veins and arteries), hem or hemo (blood), angi or angio (blood vessels) |\n| Respiratory | pneumo (lung), thorac or thoraco (chest) |\n| Digestive | gastr or gastro (stomach), hepat or hepato (liver), colo (large intestine), cholecyst (gallbladder) |\n| Urinary | neph (kidney) |\n\nCourse note: the tutorial is a US source, so blood roots are spelt hem or hemo. In UK spelling you will see haem, as in haemoglobin on the NHS App abbreviations list.\n\n## Words for position and direction\n\nSEER Training's [Anatomical Terminology](https://training.seer.cancer.gov/anatomy/body/terminology.html) page gives words that describe where things are. Some examples:\n\n- **Superior or cranial:** \"toward the head end of the body; upper\".\n- **Inferior or caudal:** \"away from the head; lower\".\n- **Anterior or ventral:** front. **Posterior or dorsal:** back.\n- **Medial:** \"toward the midline of the body\". **Lateral:** \"away from the midline of the body\".\n- **Proximal and distal:** nearer to or farther from the trunk or the point of origin of a part.\n\nThe same page names the body cavities. It says the two main cavities are the ventral and dorsal cavities. The thoracic (chest) cavity \"contains the heart, lungs, trachea, esophagus, large blood vessels, and nerves.\"\n\n## How this links to clinical coding\n\nThe [National Clinical Coding Standards ICD-10 5th Edition for Morbidity Coding (2026)](https://classbrowser.nhs.uk/ref_books/ICD-10_2026_5th_Ed_NCCS.pdf) is arranged in chapters. Many chapter names follow body systems, for example Chapter IX Diseases of the Circulatory System, Chapter X Diseases of the Respiratory System and Chapter XI Diseases of the Digestive System.\n\nThe same book says its content \"is primarily aimed at a clinical coding professional\" and presumes the user \"Possesses knowledge of anatomy and physiology\".\n\n## Why it matters for jobs\n\n- The NHS England coding standards book presumes its users have knowledge of anatomy and physiology, so this is a base skill for coding work.\n- The Skills England clinical coder apprenticeship standard lists \"Foundation knowledge of human anatomy, physiology and medical terminology\". See [Clinical coder](https://skillsengland.education.gov.uk/apprenticeship-standards/st0535-v1-0).\n- Course suggestion: if you are an engineer by training, you may find it helpful to think of systems as linked parts with their own inputs and outputs. Treat this only as a memory aid.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Note which body systems your department deals with most, for example digestive for an endoscopy unit.\n2. Learn the roots for those systems first.\n3. When you file or scan a letter, check that the body area in the letter matches the clinic it is going to.\n4. Report a mismatch to your supervisor. Do not move or reroute a clinical document yourself unless your procedure says so.\n\n**In a corporate office:**\n\n1. If you handle medical reports, for example claims or occupational health files, list the body systems that come up most.\n2. Learn the roots for those systems.\n3. Use direction words such as left, right, upper and lower exactly as written. Never change them when you copy or summarise a report.\n4. Ask the report author to clarify anything unclear.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "Tissue",
+       "definition": "An organization of a great many similar cells with varying amounts and kinds of nonliving, intercellular substance between them (SEER Training)."
+      },
+      {
+       "term": "Organ",
+       "definition": "An organization of several different kinds of tissues arranged to perform a special function (SEER Training)."
+      },
+      {
+       "term": "System",
+       "definition": "An organization of varying numbers and kinds of organs arranged to perform complex functions for the body (SEER Training)."
+      },
+      {
+       "term": "Anterior (ventral)",
+       "definition": "Front (SEER Training, Anatomical Terminology)."
+      },
+      {
+       "term": "Posterior (dorsal)",
+       "definition": "Back (SEER Training, Anatomical Terminology)."
+      },
+      {
+       "term": "Medial",
+       "definition": "Toward the midline of the body (SEER Training, Anatomical Terminology)."
+      },
+      {
+       "term": "Lateral",
+       "definition": "Away from the midline of the body (SEER Training, Anatomical Terminology)."
+      },
+      {
+       "term": "Proximal and distal",
+       "definition": "Toward or nearest the trunk or point of origin of a part, and away from or farthest from it (SEER Training, Anatomical Terminology)."
+      }
+     ],
+     "example": "A made-up booking clerk sorts five made-up referral topics by body system.\n\n1. **Bone thinning.** Skeletal system. Why: the tutorial says oste or osteo means bones.\n2. **Liver test result.** Digestive system. Why: the tutorial says hepat or hepato means liver.\n3. **Kidney problem.** Urinary system. Why: the tutorial gives neph as the kidney root.\n4. **Heart rhythm.** Cardiovascular system. Why: the tutorial says cardi or cardio means heart.\n5. **Check with the team.** The clerk asks a senior colleague before booking anything unclear. Why: course suggestion, as clinical triage is not an admin task.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Introduction to the Human Body",
+       "url": "https://training.seer.cancer.gov/anatomy/body/",
+       "source": "SEER Training (US National Cancer Institute)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Systems",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Anatomical Terminology",
+       "url": "https://training.seer.cancer.gov/anatomy/body/terminology.html",
+       "source": "SEER Training (US National Cancer Institute)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Directional Terms",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "MedlinePlus: Understanding Medical Words Tutorial",
+       "url": "https://medlineplus.gov/medwords/Tutorial_Understanding_Medical_Words.pdf",
+       "source": "MedlinePlus (US National Library of Medicine, PDF)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Map word roots to body systems",
+       "instructions": "Make a table with the ten body systems from SEER Training's Introduction to the Human Body. For each system, add at least one word root from the MedlinePlus tutorial or MedlinePlus Appendix A, one example word, and, where one exists, the matching ICD-10 chapter name from the contents page of the National Clinical Coding Standards ICD-10 book.",
+       "doneWhen": "The table has all ten systems, at least one root and one example word for each, and chapter names copied exactly where a chapter matches.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What are the four major kinds of structure in the body according to SEER Training?",
+       "kind": "choice",
+       "options": [
+        "Cells, tissues, organs and systems",
+        "Bones, muscles, skin and blood",
+        "Head, trunk, arms and legs",
+        "Atoms, molecules, cells and organs"
+       ],
+       "answer": "Cells, tissues, organs and systems",
+       "explain": "SEER Training's Introduction to the Human Body names cells, tissues, organs and systems."
+      },
+      {
+       "question": "How many major systems does SEER Training say compose the human body?",
+       "kind": "choice",
+       "options": [
+        "Ten",
+        "Four",
+        "Seven",
+        "Twelve"
+       ],
+       "answer": "Ten",
+       "explain": "SEER Training says ten major systems compose the human body."
+      },
+      {
+       "question": "Which root does the MedlinePlus tutorial give for liver?",
+       "kind": "choice",
+       "options": [
+        "hepat or hepato",
+        "neph",
+        "oste",
+        "cardi"
+       ],
+       "answer": "hepat or hepato",
+       "explain": "The tutorial says liver is hepat or hepato."
+      },
+      {
+       "question": "What does medial mean?",
+       "kind": "choice",
+       "options": [
+        "Toward the midline of the body",
+        "Away from the midline of the body",
+        "Toward the head",
+        "At the back"
+       ],
+       "answer": "Toward the midline of the body",
+       "explain": "SEER Training's Anatomical Terminology page defines medial this way."
+      },
+      {
+       "question": "Which body cavity contains the heart and lungs?",
+       "kind": "choice",
+       "options": [
+        "The thoracic cavity",
+        "The cranial cavity",
+        "The pelvic cavity",
+        "The vertebral canal"
+       ],
+       "answer": "The thoracic cavity",
+       "explain": "SEER Training says the thoracic or chest cavity contains the heart, lungs, trachea, esophagus, large blood vessels and nerves."
+      },
+      {
+       "question": "What does the NHS England ICD-10 coding standards book presume its users have?",
+       "kind": "choice",
+       "options": [
+        "Knowledge of anatomy and physiology",
+        "A medical degree",
+        "A nursing registration",
+        "No prior knowledge"
+       ],
+       "answer": "Knowledge of anatomy and physiology",
+       "explain": "The book presumes the user possesses knowledge of anatomy and physiology."
+      },
+      {
+       "question": "Which ICD-10 chapter covers the circulatory system?",
+       "kind": "choice",
+       "options": [
+        "Chapter IX",
+        "Chapter X",
+        "Chapter XI",
+        "Chapter II"
+       ],
+       "answer": "Chapter IX",
+       "explain": "The contents of the NHS England ICD-10 standards book list Chapter IX Diseases of the Circulatory System."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Name the ten body systems from SEER Training and give one word root for any five of them.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Medical terms in letters and referrals",
+     "minutes": 60,
+     "outcomes": [
+      "Tell apart look-alike terms such as hyperglycaemia and hypoglycaemia.",
+      "Explain why some words mean different things to patients and clinicians.",
+      "Describe common tests named in letters, using NHS plain-English wording.",
+      "Apply the Academy of Medical Royal Colleges advice on plain English when checking letters."
+     ],
+     "details": "## Words that look alike\n\nThe MedlinePlus tutorial, [MedlinePlus: Understanding Medical Words Tutorial](https://medlineplus.gov/medwords/Tutorial_Understanding_Medical_Words.pdf) (PDF), warns that some words sound alike and look alike. It gives two pairs:\n\n- Hyperglycemia and hypoglycemia: \"one is high blood sugar and one is low blood sugar.\"\n- Osteoarthritis and osteoporosis: \"one is a painful problem with your joints and the other is a disease that makes your bones weak.\"\n\nIn UK letters you will see the UK spelling. The NHS page [High blood sugar (hyperglycaemia)](https://www.nhs.uk/conditions/high-blood-sugar-hyperglycaemia/) says high blood sugar (hyperglycaemia) \"is where the level of sugar in your blood is too high.\" The NHS page [Low blood sugar (hypoglycaemia)](https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/) says low blood sugar (hypoglycaemia or a hypo) \"is usually where your blood sugar (glucose) is below 4mmol/L.\"\n\nCourse note: a small spelling change, hyper or hypo, turns high into low. When you type or check a letter, read these words slowly.\n\n## Same word, different meaning\n\nThe MedlinePlus tutorial shows that patients and doctors can use the same words differently. In its example, a family member thinks a man had a heart attack. The doctor says: \"He didn't have a heart attack. He had a cardiac arrest; but no muscle damage.\" The tutorial explains: \"To the doctor, a heart attack means there is damage to the heart muscle.\"\n\nThe Academy of Medical Royal Colleges guidance [Please write to me: Guidance for writing directly to patients](https://www.aomrc.org.uk/wp-content/uploads/2026/06/Please_write_to_me_update_130426.pdf) makes the same point for UK letters. It says: \"Recognise and be mindful of terms that have different meanings in lay and professional use.\" It gives the example that acute means severe in lay use.\n\n## Tests and procedures you will see\n\nClinic letters and referrals often name tests. The NHS website explains them in plain English:\n\n- **Gastroscopy:** \"A gastroscopy is a test to check inside your food pipe (oesophagus), stomach and the top of your intestine using a thin tube with a camera inside it.\" Source: [Gastroscopy](https://www.nhs.uk/tests-and-treatments/gastroscopy/).\n- **Colonoscopy:** \"A colonoscopy is a test to check inside your bowels using a thin tube with a small camera inside it.\" Source: [Colonoscopy](https://www.nhs.uk/tests-and-treatments/colonoscopy/).\n- **ECG:** \"An ECG (electrocardiogram) is a test that records the electrical activity of your heart, including the rate and rhythm.\" Source: [Electrocardiogram (ECG)](https://www.nhs.uk/tests-and-treatments/electrocardiogram/).\n\nEach name follows the word-part rules from Lesson 1. Gastro means stomach and -scopy means viewing with an instrument. Electro means using electricity, cardio means heart and -gram means a picture or recording.\n\n## Plain English in letters\n\nThe Academy guidance asks clinicians to write in plain English. It says: \"Use plain English whenever possible, for example, 'kidney' instead of 'renal'.\" It also says: \"Patients accept the need for medical terms to be used in written correspondence.\" Its advice is to explain any medical terms used.\n\nCourse note: admin staff do not usually write the clinical content of a letter. But you may type, format or send letters. Knowing these rules helps you notice when a template or a standard paragraph is full of unexplained terms. Raise it with the author. Do not rewrite clinical wording yourself.\n\n## Why it matters for jobs\n\n- The Skills England clinical coder standard says a clinical coder \"will spend time reading medical notes / records and analysing the contents\". See [Clinical coder](https://skillsengland.education.gov.uk/apprenticeship-standards/st0535-v1-0).\n- The Academy guidance says it is \"aimed primarily at clinicians\" but \"is relevant to all members of the multidisciplinary team\".\n- Course suggestion: if you have worked as a superuser on an electronic patient record, you may already see these terms in test orders and results screens. Use this lesson to name them correctly.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. When you type a letter, check each look-alike word, such as hyper and hypo, against the dictation or draft.\n2. Use UK spelling, as on the NHS website.\n3. If a term looks wrong, flag it to the author. Never change a clinical word on your own.\n4. If a patient asks what a term means, follow your local procedure. Usually that means passing the question to the clinical team.\n\n**In a corporate office:**\n\n1. If you handle medical reports, for example for insurance, occupational health or a health technology product, keep a glossary of test names with plain-English meanings from the NHS website.\n2. Check look-alike terms twice before you copy them into a case file.\n3. Keep the original wording in quotes in your notes, so nothing is lost.\n4. Send clinical questions to the qualified clinician your company names.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "Hyperglycaemia",
+       "definition": "High blood sugar: where the level of sugar in your blood is too high (NHS website)."
+      },
+      {
+       "term": "Hypoglycaemia",
+       "definition": "Low blood sugar, usually where blood sugar is below 4mmol/L (NHS website)."
+      },
+      {
+       "term": "Gastroscopy",
+       "definition": "A test to check inside the food pipe (oesophagus), stomach and the top of the intestine using a thin tube with a camera inside it (NHS website)."
+      },
+      {
+       "term": "Colonoscopy",
+       "definition": "A test to check inside the bowels using a thin tube with a small camera inside it (NHS website)."
+      },
+      {
+       "term": "ECG (electrocardiogram)",
+       "definition": "A test that records the electrical activity of the heart, including the rate and rhythm (NHS website)."
+      },
+      {
+       "term": "Lay use",
+       "definition": "In this course: the everyday meaning a word has for patients and the public, as opposed to its professional meaning."
+      }
+     ],
+     "example": "A made-up medical secretary checks a typed clinic letter against a made-up draft.\n\n1. **Spot the look-alike.** The typed letter says hypoglycaemia but the draft says hyperglycaemia. Why: the MedlinePlus tutorial warns that these words sound alike but mean opposite things.\n2. **Do not fix it alone.** The secretary flags the line to the author. Why: course suggestion, as clinical wording belongs to the clinician.\n3. **Check the test names.** The letter says gastroscopy, matching the request. Why: the NHS website defines gastroscopy as a camera test of the oesophagus, stomach and top of the intestine.\n4. **Check the spelling.** The secretary uses oesophagus, not esophagus. Why: NHS pages use UK spelling.\n5. **Note the plain English.** The secretary sees an unexplained term and mentions it to the author. Why: the Academy guidance says to explain any medical terms used.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "High blood sugar (hyperglycaemia)",
+       "url": "https://www.nhs.uk/conditions/high-blood-sugar-hyperglycaemia/",
+       "source": "NHS website (nhs.uk)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Gastroscopy",
+       "url": "https://www.nhs.uk/tests-and-treatments/gastroscopy/",
+       "source": "NHS website (nhs.uk)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Electrocardiogram (ECG)",
+       "url": "https://www.nhs.uk/tests-and-treatments/electrocardiogram/",
+       "source": "NHS website (nhs.uk)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Please write to me: Guidance for writing directly to patients",
+       "url": "https://www.aomrc.org.uk/wp-content/uploads/2026/06/Please_write_to_me_update_130426.pdf",
+       "source": "Academy of Medical Royal Colleges (PDF)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Making your writing easier to read and understand",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Read a made-up referral",
+       "instructions": "Read this made-up referral: 'Thank you for seeing this patient with dyspepsia. Gastroscopy requested. Background of osteoarthritis and hypercholesterolaemia. Recent ECG normal.' List every medical term. Split each one into word parts and write a plain-English meaning using the MedlinePlus tutorial, MedlinePlus Appendix A or the NHS website. Mark any look-alike word that could be misread.",
+       "doneWhen": "Every medical term is listed with its parts and a plain-English meaning, at least one look-alike risk is marked, and each meaning names its source.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which pair of words does the MedlinePlus tutorial give as sounding alike but meaning high and low blood sugar?",
+       "kind": "choice",
+       "options": [
+        "Hyperglycemia and hypoglycemia",
+        "Osteoarthritis and osteoporosis",
+        "Colitis and colectomy",
+        "Gastritis and gastrectomy"
+       ],
+       "answer": "Hyperglycemia and hypoglycemia",
+       "explain": "The tutorial says one is high blood sugar and one is low blood sugar."
+      },
+      {
+       "question": "According to the NHS website, low blood sugar is usually where blood sugar is below what level?",
+       "kind": "choice",
+       "options": [
+        "4mmol/L",
+        "10mmol/L",
+        "1mmol/L",
+        "7mmol/L"
+       ],
+       "answer": "4mmol/L",
+       "explain": "The NHS page says low blood sugar is usually where your blood sugar is below 4mmol/L."
+      },
+      {
+       "question": "What does the NHS website say a colonoscopy checks inside?",
+       "kind": "choice",
+       "options": [
+        "Your bowels",
+        "Your heart",
+        "Your lungs",
+        "Your kidneys"
+       ],
+       "answer": "Your bowels",
+       "explain": "The NHS page says a colonoscopy is a test to check inside your bowels."
+      },
+      {
+       "question": "In the MedlinePlus example, what does a heart attack mean to the doctor?",
+       "kind": "choice",
+       "options": [
+        "There is damage to the heart muscle",
+        "The heart has stopped beating",
+        "The patient fainted",
+        "The patient has a fever"
+       ],
+       "answer": "There is damage to the heart muscle",
+       "explain": "The tutorial says to the doctor, a heart attack means there is damage to the heart muscle."
+      },
+      {
+       "question": "Which plain-English example does the Academy of Medical Royal Colleges guidance give?",
+       "kind": "choice",
+       "options": [
+        "'kidney' instead of 'renal'",
+        "'renal' instead of 'kidney'",
+        "'cardiac' instead of 'heart'",
+        "'hepatic' instead of 'liver'"
+       ],
+       "answer": "'kidney' instead of 'renal'",
+       "explain": "The guidance says to use plain English whenever possible, for example kidney instead of renal."
+      },
+      {
+       "question": "What does the Academy guidance say acute means in lay use?",
+       "kind": "choice",
+       "options": [
+        "Severe",
+        "Short-lived",
+        "Mild",
+        "Long-term"
+       ],
+       "answer": "Severe",
+       "explain": "The guidance says acute means severe in lay use."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Explain in plain words why an admin worker should flag, not correct, a look-alike clinical word in a letter.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers how medical words are built, body systems and anatomy basics, and medical terms in letters and referrals. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 1 capstone: your personal word-part glossary",
+       "instructions": "Build a one-page glossary of at least 25 word parts: 8 beginnings, 9 roots and 8 endings. For each, give the meaning, one example word and the source (SEER Training, MedlinePlus or an NHS page). Add a column for UK spelling where it differs from US spelling. Use only public example words, never real patient details.",
+       "doneWhen": "The glossary has at least 25 parts with meaning, example and source for each, and at least three UK spellings are shown.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Where does SEER Training say English medical terminology often comes from?",
+       "kind": "choice",
+       "options": [
+        "Greek or Latin",
+        "French or German",
+        "Arabic or Hindi",
+        "Old English only"
+       ],
+       "answer": "Greek or Latin",
+       "explain": "SEER Training says it is often a derivative of the Greek or Latin language.",
+       "topic": "How medical words are built"
+      },
+      {
+       "question": "Which word element does SEER Training describe as placed before a word to modify its meaning?",
+       "kind": "choice",
+       "options": [
+        "Prefix",
+        "Root",
+        "Suffix",
+        "Stem"
+       ],
+       "answer": "Prefix",
+       "explain": "SEER Training describes the prefix this way.",
+       "topic": "How medical words are built"
+      },
+      {
+       "question": "What does the ending -itis mean?",
+       "kind": "choice",
+       "options": [
+        "Inflammation",
+        "Removal of",
+        "A picture",
+        "Study of"
+       ],
+       "answer": "Inflammation",
+       "explain": "The MedlinePlus tutorial says -itis is inflammation.",
+       "topic": "How medical words are built"
+      },
+      {
+       "question": "What does -stomy mean in the MedlinePlus tutorial?",
+       "kind": "choice",
+       "options": [
+        "Create an opening",
+        "Making a cut in",
+        "Removal of",
+        "A picture"
+       ],
+       "answer": "Create an opening",
+       "explain": "The tutorial says -stomy means create an opening.",
+       "topic": "How medical words are built"
+      },
+      {
+       "question": "Which beginning means across?",
+       "kind": "choice",
+       "options": [
+        "trans-",
+        "peri-",
+        "endo-",
+        "inter-"
+       ],
+       "answer": "trans-",
+       "explain": "The tutorial says trans- is across.",
+       "topic": "How medical words are built"
+      },
+      {
+       "question": "What does the MedlinePlus tutorial say the middle (root) of a word often is?",
+       "kind": "choice",
+       "options": [
+        "A part of the body",
+        "A number",
+        "A colour only",
+        "A drug name"
+       ],
+       "answer": "A part of the body",
+       "explain": "The tutorial says the middle is often a part of the body.",
+       "topic": "How medical words are built"
+      },
+      {
+       "question": "How does SEER Training split erythroblast?",
+       "kind": "choice",
+       "options": [
+        "Two roots: erythr(o) + blast",
+        "Prefix + suffix only",
+        "Root + suffix: erythro + last",
+        "It cannot be split"
+       ],
+       "answer": "Two roots: erythr(o) + blast",
+       "explain": "SEER Training gives erythroblast as an example of two roots.",
+       "topic": "How medical words are built"
+      },
+      {
+       "question": "Which is the most complex unit of the body according to SEER Training?",
+       "kind": "choice",
+       "options": [
+        "Systems",
+        "Cells",
+        "Tissues",
+        "Organs"
+       ],
+       "answer": "Systems",
+       "explain": "SEER Training says systems are the most complex of the component units.",
+       "topic": "Body systems and anatomy basics"
+      },
+      {
+       "question": "Which of these is one of the ten major systems listed by SEER Training?",
+       "kind": "choice",
+       "options": [
+        "Lymphatic",
+        "Electrical",
+        "Hormonal",
+        "Visual"
+       ],
+       "answer": "Lymphatic",
+       "explain": "SEER Training lists the lymphatic system among the ten.",
+       "topic": "Body systems and anatomy basics"
+      },
+      {
+       "question": "Which root does the MedlinePlus tutorial give for bones?",
+       "kind": "choice",
+       "options": [
+        "oste or osteo",
+        "myo",
+        "neur",
+        "derm"
+       ],
+       "answer": "oste or osteo",
+       "explain": "The tutorial says bones are oste or osteo.",
+       "topic": "Body systems and anatomy basics"
+      },
+      {
+       "question": "What does lateral mean?",
+       "kind": "choice",
+       "options": [
+        "Away from the midline of the body",
+        "Toward the midline of the body",
+        "Toward the head",
+        "At the front"
+       ],
+       "answer": "Away from the midline of the body",
+       "explain": "SEER Training defines lateral this way.",
+       "topic": "Body systems and anatomy basics"
+      },
+      {
+       "question": "Which word is another name for posterior?",
+       "kind": "choice",
+       "options": [
+        "Dorsal",
+        "Ventral",
+        "Cranial",
+        "Medial"
+       ],
+       "answer": "Dorsal",
+       "explain": "SEER Training gives posterior or dorsal as back.",
+       "topic": "Body systems and anatomy basics"
+      },
+      {
+       "question": "Which root does the MedlinePlus tutorial give for kidney?",
+       "kind": "choice",
+       "options": [
+        "neph",
+        "hepat",
+        "gastr",
+        "cardi"
+       ],
+       "answer": "neph",
+       "explain": "The tutorial says kidney is neph.",
+       "topic": "Body systems and anatomy basics"
+      },
+      {
+       "question": "Which ICD-10 chapter covers the respiratory system?",
+       "kind": "choice",
+       "options": [
+        "Chapter X",
+        "Chapter IX",
+        "Chapter XIV",
+        "Chapter I"
+       ],
+       "answer": "Chapter X",
+       "explain": "The ICD-10 standards book lists Chapter X Diseases of the Respiratory System.",
+       "topic": "Body systems and anatomy basics"
+      },
+      {
+       "question": "Which pair does the MedlinePlus tutorial say are a joint problem and a bone disease?",
+       "kind": "choice",
+       "options": [
+        "Osteoarthritis and osteoporosis",
+        "Hyperglycemia and hypoglycemia",
+        "Colitis and colostomy",
+        "Rhinitis and otitis"
+       ],
+       "answer": "Osteoarthritis and osteoporosis",
+       "explain": "The tutorial gives osteoarthritis and osteoporosis as this look-alike pair.",
+       "topic": "Medical terms in letters and referrals"
+      },
+      {
+       "question": "What does the NHS website say an ECG records?",
+       "kind": "choice",
+       "options": [
+        "The electrical activity of your heart, including the rate and rhythm",
+        "The pressure inside your eye",
+        "The sugar level in your blood",
+        "The size of your kidneys"
+       ],
+       "answer": "The electrical activity of your heart, including the rate and rhythm",
+       "explain": "The NHS ECG page says this.",
+       "topic": "Medical terms in letters and referrals"
+      },
+      {
+       "question": "What does the NHS website say a gastroscopy uses?",
+       "kind": "choice",
+       "options": [
+        "A thin tube with a camera inside it",
+        "A blood sample only",
+        "A magnetic scanner",
+        "Sound waves only"
+       ],
+       "answer": "A thin tube with a camera inside it",
+       "explain": "The NHS Gastroscopy page says it uses a thin tube with a camera inside it.",
+       "topic": "Medical terms in letters and referrals"
+      },
+      {
+       "question": "What does the Academy guidance say about patients and medical terms in letters?",
+       "kind": "choice",
+       "options": [
+        "Patients accept the need for medical terms to be used in written correspondence",
+        "Medical terms must never be used",
+        "Only Latin terms may be used",
+        "Patients should not receive letters"
+       ],
+       "answer": "Patients accept the need for medical terms to be used in written correspondence",
+       "explain": "The guidance says this and advises explaining any medical terms used.",
+       "topic": "Medical terms in letters and referrals"
+      },
+      {
+       "question": "Which spelling would you expect in an NHS letter?",
+       "kind": "choice",
+       "options": [
+        "Hyperglycaemia",
+        "Hyperglycemia",
+        "Hyperglicemia",
+        "Hyperglycaemea"
+       ],
+       "answer": "Hyperglycaemia",
+       "explain": "The NHS page title uses High blood sugar (hyperglycaemia).",
+       "topic": "Medical terms in letters and referrals"
+      },
+      {
+       "question": "Who does the Academy guidance say it is relevant to, besides clinicians?",
+       "kind": "choice",
+       "options": [
+        "All members of the multidisciplinary team",
+        "Only GPs",
+        "Only patients",
+        "Only managers"
+       ],
+       "answer": "All members of the multidisciplinary team",
+       "explain": "The guidance says it is relevant to all members of the multidisciplinary team.",
+       "topic": "Medical terms in letters and referrals"
+      },
+      {
+       "question": "What does the Academy guidance ask writers to recognise about some terms?",
+       "kind": "choice",
+       "options": [
+        "They have different meanings in lay and professional use",
+        "They are always wrong",
+        "They must be in capitals",
+        "They must be in Latin"
+       ],
+       "answer": "They have different meanings in lay and professional use",
+       "explain": "The guidance says to recognise and be mindful of terms that have different meanings in lay and professional use.",
+       "topic": "Medical terms in letters and referrals"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

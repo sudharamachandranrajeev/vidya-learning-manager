@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Built-in course: Medical terminology and clinical coding.** Medical word building, body systems, abbreviations and their risks, specialties and reading clinic letters safely; clinical coding with ICD-10, OPCS-4 and SNOMED CT in the free NHS browsers, the coding process, standards and audit, HRGs and the NHS Payment Scheme, coder careers, the NCCQ exam and four-nation differences. Four modules, checked by a second reviewer.
+
 ## 0.9.0 (2026-12-17)
 
 - **Built-in course: Future-proof career roadmap.** Ties every built-in course into one order. Which skills UK and NHS evidence says are growing, six career paths from an admin base (digital and EPR, data, project support, improvement, procurement and ERP, team leader) with the courses to take and their hours, Agenda for Change pay as a guide, a 12-month plan at 8 to 10 hours a week, funded routes by nation, UK ENIC, professional bodies, an evidence portfolio and quarterly reviews. Four modules, checked by a second reviewer.
