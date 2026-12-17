@@ -1,0 +1,1020 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "EPR systems and becoming a digital trainer",
+  "goal": "Understand electronic patient records and NHS digitisation, work safely with EPRs, support go-live as a superuser, and design, deliver and evaluate EPR training on the way to trainer, analyst or clinical systems roles.",
+  "overview": {
+   "job": "EPR superuser, digital or EPR trainer, clinical systems or applications analyst, or admin staff moving into digital roles",
+   "personSpec": [
+    "Explains what an EPR is and NHS frontline digitisation targets",
+    "Describes interoperability (NHS number, Spine, FHIR, NHS App) in plain words",
+    "Applies clinical safety, data quality, smartcard access and downtime procedures",
+    "Supports go-live and cutover as a superuser and floorwalker",
+    "Designs training with ADDIE, writes quick reference guides and evaluates with Kirkpatrick",
+    "Knows EPR career routes and digital professional bodies"
+   ],
+   "entryLevel": "No IT background needed. Helpful if you use a patient or business system at work.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Volunteer as a superuser for your team's system, offer to write a quick reference guide, and ask your digital or EPR team about trainer or analyst roles.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Working safely with EPRs",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers clinical safety basics under the DCB0129 and DCB0160 standards, data quality in patient records, smartcards and access through the Registration Authority, and downtime procedures, including a downtime checklist. It uses NHS England, NHS England Digital and GOV.UK pages. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Clinical safety basics: DCB0129 and DCB0160",
+     "minutes": 60,
+     "outcomes": [
+      "Explain what digital clinical safety assurance is.",
+      "Describe who DCB0129 and DCB0160 apply to.",
+      "Describe the role of the Clinical Safety Officer.",
+      "Explain what a hazard log is and how training can be a control."
+     ],
+     "keyTerms": [
+      {
+       "term": "Digital clinical safety assurance",
+       "definition": "The process by which health IT used by care professionals is assured as safe and meets the required national standards (NHS England)."
+      },
+      {
+       "term": "DCB0129",
+       "definition": "The standard that defines clinical risk management requirements for manufacturers of health IT systems (NHS England Digital)."
+      },
+      {
+       "term": "DCB0160",
+       "definition": "The standard that defines clinical risk management requirements for organisations that use health IT systems (NHS England Digital)."
+      },
+      {
+       "term": "Clinical Safety Officer (CSO)",
+       "definition": "The individual both standards require you to nominate. NHS England says the CSO must be a senior clinician with a current registration with a professional body."
+      },
+      {
+       "term": "Hazard log",
+       "definition": "A key document that describes the hazards, potential clinical impact of those hazards, mitigations and controls and final assessment of risk (NHS England)."
+      },
+      {
+       "term": "Clinical safety case",
+       "definition": "A structured argument, supported by a body of relevant evidence, that a system is safe for release (NHS England)."
+      }
+     ],
+     "details": "## What clinical safety assurance is\n\nNHS England's guidance [Digital clinical safety assurance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/) is part of its good practice guidelines for GP electronic patient records. It says: \"Digital clinical safety assurance is the process by which health IT used by care professionals is assured as safe and meets the required national standards.\"\n\nNHS England Digital's developer guide [Clinical safety](https://digital.nhs.uk/developer/guides-and-documentation/introduction-to-healthcare-technology/clinical-safety) puts it simply: \"Clinical safety is about keeping patients safe.\"\n\n## The two standards\n\nNHS England Digital's review page [Review of digital clinical safety standards: DCB0129 and DCB0160](https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/review-of-digital-clinical-safety-standards-dcb0129-and-dcb0160) says: \"Compliance with these standards is required under the Health and Social Care Act 2012.\"\n\nIt summarises them:\n\n- \"DCB0129: Defines clinical risk management requirements for manufacturers of health IT systems\"\n- \"DCB0160: Defines clinical risk management requirements for organisations that use health IT systems\"\n\nThe standard page [DCB0160: Clinical Risk Management: its Application in the Deployment and Use of Health IT Systems](https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems) says DCB0160 applies to \"those health organisations that are responsible for the deployment, use, maintenance or decommissioning of Health IT Systems within the health and care environment\".\n\nThe standard page [DCB0129: Clinical Risk Management: its Application in the Manufacture of Health IT Systems](https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0129-clinical-risk-management-its-application-in-the-manufacture-of-health-it-systems) says DCB0129 \"is designed to help manufacturers of health IT software evidence the clinical safety of their products\".\n\nNHS England Digital's developer guide puts the split simply: \"DCB0129 is for organisations building software\", while DCB0160 \"is for care organisations that are deploying and using software\".\n\n## The Clinical Safety Officer\n\nNHS England's guidance says both standards \"require you nominate an individual to be the Clinical Safety Officer (CSO)\".\n\nIt adds: \"The CSO must be a senior clinician and have a current registration with a professional body such as the General Medical Council (GMC)\". The page's list of examples continues after that.\n\nIt says the CSO's activities may include \"hazard workshops\" and \"reviewing or developing key documents such as the clinical safety case report, hazard log and clinical risk management plan\".\n\n## Hazards and the hazard log\n\nThe guidance explains: \"A clinical risk assessment is a process by which each of a particular product's functions is analysed.\"\n\nIt says: \"Hazards are documented in the form of a 'hazard log'. The hazard log is a key document as it underpins the work carried out to evaluate the clinical safety of a product.\"\n\nIt describes the hazard log as a document that \"describes the hazards, potential clinical impact of those hazards, mitigations and controls and final assessment of risk\".\n\nIt then describes the clinical safety case as \"a structured argument which is supported by a body of relevant evidence that provides a compelling, comprehensible, and valid case that a system is safe for release\".\n\n## Where training fits\n\nNHS England's guidance says: \"The CSO will be responsible for the process as defined in the standard.\"\n\nCourse suggestion: training can be one of the controls against a hazard. For example, a hazard might be that staff choose the wrong patient from a search list. A control might be training that shows how to check two identifiers. If your training is a control, make sure it covers that point every time, and tell the CSO if it cannot.\n\n## The standards are being reviewed\n\nNHS England Digital's review page says NHS England has started a review of DCB0129 and DCB0160. It gives reasons including \"Greater digitisation\" and says: \"As the NHS accelerates its digital transformation, including the rollout of Electronic Patient Record (EPR) systems, healthcare IT has become central to service delivery.\"\n\nWhen the page was checked, it said the public consultation \"launched on 29 June 2026, and is open until 11 September 2026\". That date has passed. Check the page for the latest position before you quote it.\n\n## Why it matters for jobs\n\n- NHS England's guidance says DCB0160 \"is designed to help health and care organisations assure the clinical safety of their health IT software\". Course suggestion: EPR trainers who understand this can work well with the CSO.\n- Course suggestion: if you understand hazard logs, you can explain why some training points are mandatory.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find out who your organisation's CSO is and how to contact them.\n2. Ask whether any of your training is listed as a control in a hazard log.\n3. Make sure those training points appear in every session and every guide.\n4. Report anything that looks unsafe in the system through your local incident process.\n5. Keep a record of which version of training each learner attended.\n\n**In a corporate office:**\n\n1. If you work for a supplier, learn how your company meets DCB0129.\n2. Find out who your company's CSO is.\n3. Make sure your customer training reflects the safety advice in the supplier's documents.\n4. Pass any safety issue raised by customers to the CSO.\n5. Keep training materials under version control.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff or service user details for practice.\n",
+     "example": "At made-up Larkfield General, the hazard log for a new EPR says one hazard is selecting the wrong patient from a search list. Training is listed as a control.\n\n1. **Find the owner.** You contact the CSO. Why: NHS England says both standards \"require you nominate an individual to be the Clinical Safety Officer (CSO)\".\n2. **Read the hazard.** You ask to see the hazard entry. Why: NHS England says the hazard log \"describes the hazards, potential clinical impact of those hazards, mitigations and controls and final assessment of risk\".\n3. **Build the control.** You add a step to every session on checking two identifiers before opening a record. Why: course suggestion, so the control works in every session.\n4. **Record it.** You keep a list of who attended which version. Why: course suggestion, so the CSO can see the control was delivered.\n5. **Report gaps.** You tell the CSO if a team cannot attend before go-live. Why: course suggestion, because the CSO is responsible for the risk process under the standard.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Digital clinical safety assurance",
+       "url": "https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "What are DCB0129 and DCB0160?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "DCB0160: Clinical Risk Management: its Application in the Deployment and Use of Health IT Systems",
+       "url": "https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "About this information standard",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Review of digital clinical safety standards: DCB0129 and DCB0160",
+       "url": "https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/review-of-digital-clinical-safety-standards-dcb0129-and-dcb0160",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Why this review is happening"
+      },
+      {
+       "type": "article",
+       "title": "Clinical safety",
+       "url": "https://digital.nhs.uk/developer/guides-and-documentation/introduction-to-healthcare-technology/clinical-safety",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Clinical risk management standards"
+      },
+      {
+       "type": "practice task",
+       "title": "Map training to a hazard",
+       "instructions": "Write a made-up hazard log entry for an EPR booking screen. Include the hazard, the possible clinical impact, two controls (one of them training) and who owns the entry. Then write the exact training point that delivers the training control.",
+       "doneWhen": "The entry has a hazard, impact, two controls and an owner, and the training point is specific enough to check in a session. All details are made up.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under which Act does NHS England Digital say compliance with DCB0129 and DCB0160 is required?",
+       "kind": "choice",
+       "options": [
+        "Health and Social Care Act 2012",
+        "Freedom of Information Act 2000",
+        "Employment Rights Act 1996",
+        "Companies Act 2006"
+       ],
+       "answer": "Health and Social Care Act 2012",
+       "explain": "NHS England Digital says compliance with these standards is required under the Health and Social Care Act 2012."
+      },
+      {
+       "question": "Which standard is for manufacturers of health IT systems?",
+       "kind": "choice",
+       "options": [
+        "DCB0129",
+        "DCB0160",
+        "ISB 0149",
+        "ADDIE"
+       ],
+       "answer": "DCB0129",
+       "explain": "NHS England Digital says DCB0129 defines clinical risk management requirements for manufacturers of health IT systems."
+      },
+      {
+       "question": "Which standard is for organisations that use health IT systems?",
+       "kind": "choice",
+       "options": [
+        "DCB0160",
+        "DCB0129",
+        "FHIR R4",
+        "Kirkpatrick Level 1"
+       ],
+       "answer": "DCB0160",
+       "explain": "NHS England Digital says DCB0160 defines clinical risk management requirements for organisations that use health IT systems."
+      },
+      {
+       "question": "What does NHS England say the CSO must be?",
+       "kind": "choice",
+       "options": [
+        "A senior clinician with a current registration with a professional body",
+        "Any member of the IT team",
+        "The EPR supplier's sales lead",
+        "A patient representative"
+       ],
+       "answer": "A senior clinician with a current registration with a professional body",
+       "explain": "NHS England says the CSO must be a senior clinician and have a current registration with a professional body."
+      },
+      {
+       "question": "What does NHS England say about the hazard log?",
+       "kind": "choice",
+       "options": [
+        "It is a key document that underpins the work to evaluate clinical safety",
+        "It is optional and rarely used",
+        "It lists staff passwords",
+        "It is the training timetable"
+       ],
+       "answer": "It is a key document that underpins the work to evaluate clinical safety",
+       "explain": "NHS England says the hazard log is a key document as it underpins the work carried out to evaluate the clinical safety of a product."
+      },
+      {
+       "question": "Who does NHS England say will be responsible for the process as defined in the standard?",
+       "kind": "choice",
+       "options": [
+        "The Clinical Safety Officer (CSO)",
+        "The patient",
+        "The newest member of staff",
+        "The EPR trainer"
+       ],
+       "answer": "The Clinical Safety Officer (CSO)",
+       "explain": "NHS England says the CSO will be responsible for the process as defined in the standard."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Explain in three sentences how the EPR supplier and the trust share clinical safety duties under DCB0129 and DCB0160.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Data quality in patient records",
+     "minutes": 55,
+     "outcomes": [
+      "Use CARAT to describe a high-quality record.",
+      "Name the six core data quality dimensions.",
+      "Teach habits that improve record quality.",
+      "Explain how incorrect record content should be corrected."
+     ],
+     "keyTerms": [
+      {
+       "term": "CARAT",
+       "definition": "Complete, accurate, relevant, accessible, and timely: what NHS England's GP guidance says a high-quality record needs to be."
+      },
+      {
+       "term": "Completeness",
+       "definition": "The degree to which records are present (Government Data Quality Framework)."
+      },
+      {
+       "term": "Uniqueness",
+       "definition": "The degree to which there is no duplication in records (Government Data Quality Framework)."
+      },
+      {
+       "term": "Validity",
+       "definition": "The degree to which the data is in the range and format expected (Government Data Quality Framework)."
+      },
+      {
+       "term": "Accuracy",
+       "definition": "The degree to which data matches reality (Government Data Quality Framework)."
+      },
+      {
+       "term": "Audit trail",
+       "definition": "In this course: the record a system keeps of what was changed. NHS England's guidance says modern systems allow amendment while keeping a clear audit trail of what has been amended."
+      },
+      {
+       "term": "DQMI",
+       "definition": "The Data Quality Maturity Index: a monthly publication about data quality in the NHS (NHS England Digital)."
+      }
+     ],
+     "details": "## Why data quality matters\n\nNHS England's GP guidance [High quality patient records](https://www.england.nhs.uk/long-read/high-quality-patient-records/) says: \"High-quality patient records are the foundation of good clinical care delivery.\"\n\nIt adds: \"Delivering safe and efficient patient care depends on having high quality patient records and, therefore, the right information available when clinical decisions are made.\"\n\n## CARAT: a simple test for a record\n\nThe same guidance says a high-quality record needs to \"be complete, accurate, relevant, accessible, and timely (CARAT)\".\n\nCourse suggestion: use CARAT as a five-word checklist in training:\n\n- **Complete.** Is everything needed there?\n- **Accurate.** Is it right, and in the right patient's record?\n- **Relevant.** Does it belong in the record?\n- **Accessible.** Can the next person find and read it?\n- **Timely.** Was it entered at the right time?\n\n## Six dimensions of data quality\n\nThe government's [The Government Data Quality Framework](https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework) was published on 3 December 2020. It says: \"There are six core data quality dimensions, as defined by DAMA UK.\"\n\nIt describes them:\n\n- \"Completeness describes the degree to which records are present.\"\n- \"Uniqueness describes the degree to which there is no duplication in records.\"\n- \"Consistency describes the degree to which values in a data set do not contradict other values representing the same entity.\"\n- \"Timeliness describes the degree to which the data is an accurate reflection of the period that they represent, and that the data and its values are up to date.\"\n- \"Validity describes the degree to which the data is in the range and format expected.\"\n- \"Accuracy describes the degree to which data matches reality.\"\n\nCourse suggestion: when you train registration staff, link uniqueness to searching carefully before creating a new patient record.\n\n## Good habits to teach\n\nNHS England's GP guidance lists practical ways to ensure record quality. They include:\n\n- \"always checking you are entering information into the correct patient record\"\n- entering information \"as soon as possible after the interaction has taken place, which improves accuracy and timeliness and reflects professional guidance\"\n- \"understanding the capabilities of the GP system and becoming more familiar with the local templates for data entry and service delivery\"\n\nIt also warns against \"acronyms that are not expanded, which is especially important when patients are increasingly having access to their health records\".\n\n## Coded data and free text\n\nThe guidance says: \"High quality records are often a mixture of free text (which contain complex narrative and easily human readable) and coded data.\"\n\nFor more on clinical codes, see the built-in course *Medical terminology and clinical coding*.\n\n## Correcting mistakes\n\nThe guidance says: \"If record content is incorrect then it should be corrected.\"\n\nIt explains: \"Modern health record systems allow deletion or amendment of the content whilst keeping a clear audit trail of what has been amended.\"\n\nIt adds that most GP IT systems allow a free text note of the reasons for the amendment or deletion, with the date and time of the change.\n\n## How the NHS measures it\n\nNHS England Digital's page [Data quality](https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/data-quality) says: \"The DQMI is a monthly publication about data quality in the NHS, which provides data submitters with timely and transparent information.\"\n\n## Why it matters for jobs\n\n- NHS England's guidance lists \"always checking you are entering information into the correct patient record\" as one way to ensure record quality. Course suggestion: build this habit into every session.\n- Course suggestion: the six dimensions give you shared words to use with data quality and information teams.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Add a CARAT slide to every EPR session.\n2. Show learners how to check they are in the correct patient record before typing.\n3. Teach your local process for correcting a record, including the reason note.\n4. Ask your data quality team for the most common errors, and train on those.\n5. Spell out abbreviations in guides, or link to a local list.\n\n**In a corporate office:**\n\n1. Use the six dimensions to describe data problems in customer reports.\n2. Show customers how the system handles amendments and audit trails.\n3. Check duplicate-record warnings work in the training environment.\n4. Add one data quality tip to each quick reference guide.\n5. Share anonymised error patterns with the product team.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff or service user details for practice.\n",
+     "example": "At made-up Larkfield General, the data quality team reports that some outpatient clinic notes are being saved in the wrong patient record. You add a short data quality segment to the outpatient EPR course.\n\n1. **Set the standard.** You show the CARAT checklist. Why: NHS England's guidance says a high-quality record needs to \"be complete, accurate, relevant, accessible, and timely (CARAT)\".\n2. **Teach the check.** You have learners confirm the patient banner before typing. Why: the guidance lists \"always checking you are entering information into the correct patient record\".\n3. **Explain the dimension.** You link the problem to accuracy. Why: the Government Data Quality Framework says \"Accuracy describes the degree to which data matches reality.\"\n4. **Show the fix.** You demonstrate the local amendment process in the training environment. Why: the guidance says \"If record content is incorrect then it should be corrected.\"\n5. **Show the trail.** You point out the reason note and audit trail. Why: the guidance says systems keep \"a clear audit trail of what has been amended\".",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "High quality patient records",
+       "url": "https://www.england.nhs.uk/long-read/high-quality-patient-records/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Defining record quality",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "High quality patient records",
+       "url": "https://www.england.nhs.uk/long-read/high-quality-patient-records/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Assessing and ensuring record quality",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Government Data Quality Framework",
+       "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+       "source": "GOV.UK (Government Data Quality Hub)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Core data quality dimensions",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Data quality",
+       "url": "https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/data-quality",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Write a data quality checklist",
+       "instructions": "Write a one-page data quality checklist for made-up outpatient clerks. Use CARAT as the headings. Under each heading, write one check a clerk can do in under 10 seconds. Add one line on how to correct a mistake under your made-up local process.",
+       "doneWhen": "The checklist uses all five CARAT headings, each has a quick, specific check, and the correction line mentions recording a reason. No real data appears.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does CARAT stand for in NHS England's GP guidance?",
+       "kind": "choice",
+       "options": [
+        "Complete, accurate, relevant, accessible, and timely",
+        "Coded, approved, reviewed, audited, tested",
+        "Clinical, administrative, regional, annual, total",
+        "Care, access, risk, action, training"
+       ],
+       "answer": "Complete, accurate, relevant, accessible, and timely",
+       "explain": "The guidance says a high-quality record needs to be complete, accurate, relevant, accessible, and timely (CARAT)."
+      },
+      {
+       "question": "How many core data quality dimensions does the Government Data Quality Framework describe?",
+       "kind": "choice",
+       "options": [
+        "Six",
+        "Three",
+        "Ten",
+        "Two"
+       ],
+       "answer": "Six",
+       "explain": "The framework says there are six core data quality dimensions, as defined by DAMA UK."
+      },
+      {
+       "question": "Which dimension describes the degree to which there is no duplication in records?",
+       "kind": "choice",
+       "options": [
+        "Uniqueness",
+        "Timeliness",
+        "Validity",
+        "Completeness"
+       ],
+       "answer": "Uniqueness",
+       "explain": "The framework says uniqueness describes the degree to which there is no duplication in records."
+      },
+      {
+       "question": "What does NHS England's guidance say to do if record content is incorrect?",
+       "kind": "choice",
+       "options": [
+        "Correct it",
+        "Ignore it",
+        "Delete the whole record",
+        "Print it and file it"
+       ],
+       "answer": "Correct it",
+       "explain": "The guidance says if record content is incorrect then it should be corrected."
+      },
+      {
+       "question": "Why does the guidance warn against acronyms that are not expanded?",
+       "kind": "choice",
+       "options": [
+        "Patients are increasingly having access to their health records",
+        "Acronyms use too much storage",
+        "Acronyms are illegal",
+        "Suppliers charge for acronyms"
+       ],
+       "answer": "Patients are increasingly having access to their health records",
+       "explain": "The guidance says this is especially important when patients are increasingly having access to their health records."
+      },
+      {
+       "question": "What does the guidance say high quality records often are?",
+       "kind": "choice",
+       "options": [
+        "A mixture of free text and coded data",
+        "Free text only",
+        "Coded data only",
+        "Scanned paper only"
+       ],
+       "answer": "A mixture of free text and coded data",
+       "explain": "The guidance says high quality records are often a mixture of free text and coded data."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "A learner says data quality is the coding team's job, not theirs. Write a short reply using CARAT and one quote from NHS England's guidance.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Smartcards and access",
+     "minutes": 45,
+     "outcomes": [
+      "Explain what an NHS smartcard is.",
+      "Describe what a Registration Authority does.",
+      "State the four smartcard rules for users.",
+      "Explain what to do if a smartcard is locked or lost."
+     ],
+     "keyTerms": [
+      {
+       "term": "NHS smartcard",
+       "definition": "An authenticator token containing a chip with electronic certificates issued to it alongside a passcode (NHS England Digital)."
+      },
+      {
+       "term": "Registration Authority (RA)",
+       "definition": "The person or people within your organisation responsible for smartcards (NHS England Digital)."
+      },
+      {
+       "term": "Care Identity profile",
+       "definition": "In this course: the identity record that goes with your smartcard. NHS England Digital says if you have a smartcard, you have a Care Identity profile."
+      },
+      {
+       "term": "Self-service unlock",
+       "definition": "An application you can use to unlock a locked smartcard without contacting your Registration Authority (NHS England Digital)."
+      },
+      {
+       "term": "Authenticator",
+       "definition": "In this course: something you use to prove who you are when you log in. NHS England Digital lists smartcards and other authenticators such as passkeys and Windows Hello."
+      }
+     ],
+     "details": "## What a smartcard is\n\nNHS England Digital's page [Smartcards and authenticators](https://digital.nhs.uk/services/care-identity-service/smartcard-and-authentication-users) says: \"An NHS smartcard is an authenticator token containing a chip with electronic certificates issued to it alongside a passcode.\"\n\nIt adds: \"It looks like a 'chip and PIN' bank card.\"\n\nThe page says the smartcard will include your name, photograph and UUID (Unique User Identification) number, and that you use it to access clinical and personal data.\n\nIt says: \"These certificates need to be renewed at least every 3 years.\"\n\n## The Registration Authority\n\nThe same page says: \"The person or people within your organisation responsible for smartcards are called a Registration Authority or RA.\"\n\nIt adds that they \"could be known as the smartcard team in your organisation\" and are usually part of your HR team or IT department.\n\nThe page [Find your Registration Authority](https://digital.nhs.uk/services/care-identity-service/smartcard-and-authentication-users/find-your-registration-authority) says the RA \"can help with smartcards and smartcard certificates, register authenticators and grant roles in Care Identity Management\".\n\nThe [Registration Authority](https://digital.nhs.uk/services/registration-authorities-and-smartcards) page offers help for Registration Authority managers, agents, ID checkers, sponsors, local smartcard administrators and unlockers.\n\n## Why access is controlled\n\nThe [Registration Authority policy](https://digital.nhs.uk/services/care-identity-service/registration-authority-users/registration-authority-help/registration-authority-policy) says: \"National IT systems for health and care need to ensure that users of these systems are identified correctly and are given appropriate access.\"\n\nIt says this \"is achieved by identity verification and creating a national digital identity for each user\".\n\n## The rules for users\n\nNHS England Digital's smartcard page tells users to make sure they:\n\n- \"never share your passcode with anyone else\"\n- \"never allow anyone else to use your smartcard\"\n- \"never leave your smartcard unattended\"\n- \"always remove your smartcard from the reader when you've finished using it\"\n\nIt adds: \"By using a smartcard you are accepting these terms and conditions.\"\n\n## Common problems\n\nThe page says: \"If your smartcard is locked you can use the self-service application to unlock it.\"\n\nThe find your RA page says: \"You do not need to contact your Registration Authority to unlock your smartcard - you can use self-service unlock smartcard.\"\n\nIf you lose your card, the smartcard page says: \"You must contact your Registration Authority or smartcard team immediately, usually in your HR or IT department.\"\n\nIf you move jobs, it says: \"If you move to a different healthcare organisation, your smartcard moves with you.\"\n\n## Not only smartcards\n\nThe page says smartcards are \"still a common way to authenticate - but it is not the only way\". It lists other authenticators people can register on their own Care Identity profile, such as Microsoft Authenticator, a passkey and Windows Hello.\n\n## Smartcards and go-live\n\nNHS England Digital's GP migration guide page [Go live](https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/go-live) lists go-live tasks that include \"activate smart cards\". Course suggestion: check learners' smartcard access before training day, so nobody loses time.\n\nFor wider rules on confidentiality and security, see the built-in course *Data protection, information governance and cyber awareness*.\n\n## Why it matters for jobs\n\n- The smartcard page says \"It's important that a colleague takes you through the steps you need to follow to get started with your smartcard\". Course suggestion: as a trainer or floorwalker, be ready to be that colleague.\n- Course suggestion: knowing who your RA is, and what they can help with, saves learners time.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find out who your RA team is and how to contact them.\n2. Before each course, ask the RA or manager to confirm every learner has working access.\n3. Include the four smartcard rules in every EPR induction.\n4. Show the self-service unlock route in your quick reference guide.\n5. Never use your own smartcard to log a learner in.\n\n**In a corporate office:**\n\n1. If you train NHS customers, learn how they sign in to your system and to national services.\n2. Plan training accounts with the customer well before training day.\n3. Never ask a learner for their passcode.\n4. Teach learners to lock or log out when they leave a screen.\n5. Report any shared-login practice to the customer's information governance lead.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff or service user details for practice.\n",
+     "example": "A made-up healthcare assistant at Larkfield General arrives at EPR training with a locked smartcard.\n\n1. **Use self-service.** You point them to the self-service unlock route. Why: NHS England Digital says \"If your smartcard is locked you can use the self-service application to unlock it.\"\n2. **Do not share.** You do not let them use a colleague's card. Why: NHS England Digital says users must \"never allow anyone else to use your smartcard\".\n3. **Know the RA.** If self-service fails, you give them the RA contact. Why: NHS England Digital says the RA \"can help with smartcards and smartcard certificates\".\n4. **Reinforce the rules.** You remind the group to remove cards when they finish. Why: NHS England Digital says \"always remove your smartcard from the reader when you've finished using it\".\n5. **Prevent it next time.** You add an access check to the joining instructions. Why: course suggestion, so learners arrive ready to train.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Smartcards and authenticators",
+       "url": "https://digital.nhs.uk/services/care-identity-service/smartcard-and-authentication-users",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "How to use your smartcard",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Find your Registration Authority",
+       "url": "https://digital.nhs.uk/services/care-identity-service/smartcard-and-authentication-users/find-your-registration-authority",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "What your Registration Authority can help you with",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Registration Authority",
+       "url": "https://digital.nhs.uk/services/registration-authorities-and-smartcards",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Performing the Registration Authority role"
+      },
+      {
+       "type": "article",
+       "title": "Registration Authority policy",
+       "url": "https://digital.nhs.uk/services/care-identity-service/registration-authority-users/registration-authority-help/registration-authority-policy",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Purpose of Document"
+      },
+      {
+       "type": "practice task",
+       "title": "Write a smartcard first-aid card",
+       "instructions": "Write a half-page guide for made-up learners called Smartcard first aid. Cover: the four rules for users; what to do if your card is locked; what to do if you lose it; and who your made-up RA team is. Use the NHS England Digital wording for the rules.",
+       "doneWhen": "The guide includes all four rules in NHS England Digital's wording, covers locked and lost cards correctly, and uses a made-up RA contact.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How often does NHS England Digital say smartcard certificates need to be renewed?",
+       "kind": "choice",
+       "options": [
+        "At least every 3 years",
+        "Every week",
+        "Every 10 years",
+        "Never"
+       ],
+       "answer": "At least every 3 years",
+       "explain": "NHS England Digital says these certificates need to be renewed at least every 3 years."
+      },
+      {
+       "question": "What is the team responsible for smartcards in an organisation called?",
+       "kind": "choice",
+       "options": [
+        "Registration Authority (RA)",
+        "Clinical Safety Officer",
+        "Digital Maturity Assessment",
+        "Integrated care board"
+       ],
+       "answer": "Registration Authority (RA)",
+       "explain": "NHS England Digital says the people responsible for smartcards are called a Registration Authority or RA."
+      },
+      {
+       "question": "Which is one of NHS England Digital's smartcard rules for users?",
+       "kind": "choice",
+       "options": [
+        "Never share your passcode with anyone else",
+        "Share your passcode with your manager",
+        "Leave your card in the reader at lunch",
+        "Lend your card to a trainee"
+       ],
+       "answer": "Never share your passcode with anyone else",
+       "explain": "NHS England Digital says never share your passcode with anyone else."
+      },
+      {
+       "question": "Do you need to contact your RA to unlock your smartcard?",
+       "kind": "choice",
+       "options": [
+        "No, you can use self-service unlock",
+        "Yes, always in person",
+        "Yes, by letter",
+        "Only your supplier can unlock it"
+       ],
+       "answer": "No, you can use self-service unlock",
+       "explain": "NHS England Digital says you do not need to contact your Registration Authority to unlock your smartcard - you can use self-service unlock."
+      },
+      {
+       "question": "What should you do if you lose your smartcard?",
+       "kind": "choice",
+       "options": [
+        "Contact your Registration Authority or smartcard team immediately",
+        "Wait a month",
+        "Borrow a colleague's card",
+        "Use the training environment instead"
+       ],
+       "answer": "Contact your Registration Authority or smartcard team immediately",
+       "explain": "NHS England Digital says you must contact your Registration Authority or smartcard team immediately."
+      },
+      {
+       "question": "What happens to your smartcard if you move to a different healthcare organisation?",
+       "kind": "choice",
+       "options": [
+        "It moves with you",
+        "It is destroyed",
+        "It stops working forever",
+        "It must be posted to NHS England"
+       ],
+       "answer": "It moves with you",
+       "explain": "NHS England Digital says if you move to a different healthcare organisation, your smartcard moves with you."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "A learner asks to borrow your smartcard because theirs is locked. Write what you would say and do, using NHS England Digital's guidance.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l4",
+     "title": "Downtime procedures",
+     "minutes": 55,
+     "outcomes": [
+      "Explain why every healthcare organisation needs business continuity arrangements for IT.",
+      "Describe lessons from an NHS England downtime case study.",
+      "Describe how to record care when the record is not available.",
+      "Write a downtime checklist for a ward or clinic."
+     ],
+     "keyTerms": [
+      {
+       "term": "Downtime",
+       "definition": "In this course: any time staff cannot use the EPR as normal, planned or unplanned."
+      },
+      {
+       "term": "Business continuity arrangements",
+       "definition": "Arrangements to manage a situation where IT systems are unavailable for a significant period of time (NHS England Digital)."
+      },
+      {
+       "term": "Downtime pack",
+       "definition": "In this course: the paper forms and instructions staff use while the EPR is down. NHS England says ownership and maintenance of paper-based downtime packs needs to be clear."
+      },
+      {
+       "term": "Back-entry",
+       "definition": "In this course: entering data back onto an IT system following downtime, which NHS England says needs to be included in the downtime plan."
+      },
+      {
+       "term": "Hard copy contact list",
+       "definition": "In this course: a printed list of response team contacts. NHS England Digital says a hard copy must be kept securely and kept up to date."
+      }
+     ],
+     "details": "## What downtime means\n\nCourse note: in this course, downtime means any time staff cannot use the EPR as normal. It can be planned, such as an upgrade, or unplanned, such as a power or network failure.\n\nNHS England Digital's [Business continuity guidance - NHS e-Referral Service](https://digital.nhs.uk/services/e-referral-service/business-continuity-guidance) gives a clear principle: \"1.1 All organisations delivering health care should have existing business continuity arrangements in place to manage a situation where Information Technology (IT) systems are unavailable for a significant period of time.\"\n\nIt adds: \"These arrangements should be developed locally, agreed and shared with all stakeholders, be user-friendly and safe.\"\n\nIt also says: \"They should be tested on a regular basis as part of disaster recovery planning.\"\n\n## Lessons from a real incident\n\nNHS England's [NHS England business continuity management toolkit case study: electricity failure](https://www.england.nhs.uk/long-read/case-study-electricity-failure/) describes a hospital that lost mains power. The page says: \"Emergency power, supplied by generators, remained but the hospital was unable to accept elective or emergency patients.\"\n\nAmong the lessons identified, it says:\n\n- \"All staff need an awareness of IT downtime processes and paper-based procedures to be implemented should a power outage occur.\"\n- \"Ownership and maintenance of paper- based downtime packs needs to be clear.\"\n- \"Entering data back onto an IT system following downtime needs to be included in the downtime plan.\"\n\nIt also says regular communication to staff \"should be maintained as part of the communications strategy, even without electricity\". It adds that this should include when the end to an incident is declared and business as usual is resumed.\n\n## Keeping contacts available\n\nNHS England Digital's data security guide [Business continuity and disaster recovery - part 4 (7.3.1 - 7.3.6)](https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/data-security-and-protection-toolkit-assessment-guides/guide-7-continuity-planning/business-continuity-and-disaster-recovery---part-4) says that, when a plan is invoked, \"it's essential that team members can be contacted and assemble the response team\".\n\nIt says there is \"a mandate that a hard copy of the contacts for the response team is kept securely and kept up to date\".\n\n## Recording care without the system\n\nNHS England's GP guidance [High quality patient records](https://www.england.nhs.uk/long-read/high-quality-patient-records/) covers consulting without a patient record. It lists times when the record may not be available, including \"if the IT system is unavailable for some reason\".\n\nIt says: \"A full set of notes should be taken, including any discussion of history, medications, etc., and added to the full record at the earliest opportunity.\"\n\nIt adds: \"A note of the reasons for the record not being available should be included.\"\n\n## What goes in a downtime checklist\n\nCourse suggestion: a ward or clinic downtime checklist could cover:\n\n1. How staff will know the EPR is down, and who declares downtime.\n2. Where the paper downtime pack is kept, and who owns it.\n3. Which paper forms to use for each task, such as notes, orders and bookings.\n4. Where to find the most recent printed or read-only patient lists, if your organisation provides them.\n5. Who to call, from the hard copy contact list.\n6. How staff will hear that the system is back.\n7. How paper records will be entered back into the EPR, by whom, and how they will be checked.\n\n## The trainer's part\n\nCourse suggestion: trainers can include downtime in every EPR course. Show where the downtime pack is kept, and practise one paper form. After an incident, help teams with back-entry by reminding them of the correct screens.\n\n## Why it matters for jobs\n\n- NHS England's case study says all staff need an awareness of IT downtime processes. Course suggestion: trainers are well placed to build this awareness into induction.\n- Course suggestion: a trainer who can write a clear downtime checklist shows practical, safety-minded skills.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask your business continuity lead for the current downtime procedure.\n2. Show the downtime pack location in every EPR session for that area.\n3. Practise filling in one paper form during training.\n4. Teach the back-entry process and who checks it.\n5. Check the contact list in the pack is the current version.\n\n**In a corporate office:**\n\n1. If you work for a supplier, learn what your product offers during downtime, such as read-only access.\n2. Explain these features in customer training.\n3. Give customers a clear message to staff when downtime is planned.\n4. Help customers plan back-entry after an upgrade.\n5. Review lessons after every outage and update training.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff or service user details for practice.\n",
+     "example": "Made-up Ward 7 at Larkfield General loses EPR access for three hours because of a network fault.\n\n1. **Declare and switch.** The nurse in charge starts paper procedures. Why: NHS England says \"All staff need an awareness of IT downtime processes and paper-based procedures to be implemented should a power outage occur.\"\n2. **Use the pack.** Staff take the downtime pack from its agreed place. Why: NHS England says \"Ownership and maintenance of paper- based downtime packs needs to be clear.\"\n3. **Record fully.** Staff write full notes, including why the record was not available. Why: NHS England's guidance says \"A note of the reasons for the record not being available should be included.\"\n4. **Call for help.** The nurse in charge uses the hard copy contact list. Why: NHS England Digital mentions \"a hard copy of the contacts for the response team\".\n5. **Back-enter.** When the system returns, staff enter the paper notes and a second person checks them. Why: NHS England says back-entry \"needs to be included in the downtime plan\".",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Business continuity guidance - NHS e-Referral Service",
+       "url": "https://digital.nhs.uk/services/e-referral-service/business-continuity-guidance",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NHS England business continuity management toolkit case study: electricity failure",
+       "url": "https://www.england.nhs.uk/long-read/case-study-electricity-failure/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Lessons identified",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Business continuity and disaster recovery - part 4 (7.3.1 - 7.3.6)",
+       "url": "https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/data-security-and-protection-toolkit-assessment-guides/guide-7-continuity-planning/business-continuity-and-disaster-recovery---part-4",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Roles and responsibilities (7.3.2)"
+      },
+      {
+       "type": "article",
+       "title": "High quality patient records",
+       "url": "https://www.england.nhs.uk/long-read/high-quality-patient-records/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Consulting without a patient record"
+      },
+      {
+       "type": "practice task",
+       "title": "Write a downtime checklist",
+       "instructions": "Write a one-page downtime checklist for a made-up outpatient clinic. Cover the seven points in this lesson: how downtime is declared; the downtime pack and its owner; paper forms for each task; patient lists; the hard copy contact list; how staff hear the system is back; and back-entry with checking. Use made-up names, rooms and phone extensions.",
+       "doneWhen": "The checklist covers all seven points, names an owner for the pack and for back-entry, and uses only made-up details.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does NHS England Digital say all organisations delivering health care should have?",
+       "kind": "choice",
+       "options": [
+        "Business continuity arrangements for when IT systems are unavailable",
+        "A second EPR supplier",
+        "No paper forms",
+        "A permanent read-only mode"
+       ],
+       "answer": "Business continuity arrangements for when IT systems are unavailable",
+       "explain": "NHS England Digital says all organisations should have business continuity arrangements for when IT systems are unavailable for a significant period of time."
+      },
+      {
+       "question": "How often should business continuity arrangements be tested, according to NHS England Digital?",
+       "kind": "choice",
+       "options": [
+        "On a regular basis",
+        "Never",
+        "Only after a failure",
+        "Once every 20 years"
+       ],
+       "answer": "On a regular basis",
+       "explain": "NHS England Digital says they should be tested on a regular basis as part of disaster recovery planning."
+      },
+      {
+       "question": "What does NHS England's case study say needs to be clear about paper-based downtime packs?",
+       "kind": "choice",
+       "options": [
+        "Ownership and maintenance",
+        "Their colour",
+        "Their supplier",
+        "Their price"
+       ],
+       "answer": "Ownership and maintenance",
+       "explain": "The case study says ownership and maintenance of paper-based downtime packs needs to be clear."
+      },
+      {
+       "question": "What does the case study say needs to be included in the downtime plan?",
+       "kind": "choice",
+       "options": [
+        "Entering data back onto an IT system following downtime",
+        "A new EPR purchase",
+        "Closing the hospital permanently",
+        "Staff appraisals"
+       ],
+       "answer": "Entering data back onto an IT system following downtime",
+       "explain": "The case study says entering data back onto an IT system following downtime needs to be included in the downtime plan."
+      },
+      {
+       "question": "What does NHS England's GP guidance say to include when consulting without a patient record?",
+       "kind": "choice",
+       "options": [
+        "A note of the reasons for the record not being available",
+        "Nothing at all",
+        "Only the patient's name",
+        "A supplier invoice"
+       ],
+       "answer": "A note of the reasons for the record not being available",
+       "explain": "The guidance says a note of the reasons for the record not being available should be included."
+      },
+      {
+       "question": "What does NHS England Digital say must be kept securely and up to date?",
+       "kind": "choice",
+       "options": [
+        "A hard copy of the contacts for the response team",
+        "A copy of every patient record at home",
+        "Staff passcodes",
+        "Supplier marketing material"
+       ],
+       "answer": "A hard copy of the contacts for the response team",
+       "explain": "NHS England Digital says there is a mandate that a hard copy of the contacts for the response team is kept securely and kept up to date."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d4",
+       "question": "List, in order, the first five things a ward should do when the EPR goes down, using this lesson's checklist.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers clinical safety basics (DCB0129 and DCB0160), data quality in patient records, smartcards and access, and downtime procedures. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 2 capstone: a safe-use induction pack",
+       "instructions": "Write a safe-use induction pack for made-up new EPR users at Larkfield General. Include: a paragraph on clinical safety and the CSO; a CARAT data quality checklist; a smartcard first-aid section with the four rules; and a downtime checklist with back-entry steps. Give a source for every fact and use made-up names only.",
+       "doneWhen": "The pack covers all four parts, each fact has an official source, the smartcard rules use NHS England Digital's wording, and no real names or data appear.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does NHS England say digital clinical safety assurance is?",
+       "kind": "choice",
+       "options": [
+        "The process by which health IT used by care professionals is assured as safe and meets the required national standards",
+        "A type of smartcard",
+        "A data quality index",
+        "A training model"
+       ],
+       "answer": "The process by which health IT used by care professionals is assured as safe and meets the required national standards",
+       "explain": "NHS England defines it as the process by which health IT used by care professionals is assured as safe and meets the required national standards.",
+       "topic": "Clinical safety basics: DCB0129 and DCB0160"
+      },
+      {
+       "question": "Which standard covers the deployment, use, maintenance or decommissioning of Health IT Systems?",
+       "kind": "choice",
+       "options": [
+        "DCB0160",
+        "DCB0129",
+        "ISB 0149",
+        "FHIR R4"
+       ],
+       "answer": "DCB0160",
+       "explain": "The DCB0160 page says it applies to health organisations responsible for the deployment, use, maintenance or decommissioning of Health IT Systems.",
+       "topic": "Clinical safety basics: DCB0129 and DCB0160"
+      },
+      {
+       "question": "Which of these does NHS England list as a key document the CSO may review or develop?",
+       "kind": "choice",
+       "options": [
+        "Hazard log",
+        "Payroll report",
+        "Staff rota",
+        "Marketing plan"
+       ],
+       "answer": "Hazard log",
+       "explain": "NHS England lists the clinical safety case report, hazard log and clinical risk management plan.",
+       "topic": "Clinical safety basics: DCB0129 and DCB0160"
+      },
+      {
+       "question": "What does NHS England say the clinical safety case is?",
+       "kind": "choice",
+       "options": [
+        "A structured argument, supported by evidence, that a system is safe for release",
+        "A box for storing smartcards",
+        "A training evaluation form",
+        "A downtime pack"
+       ],
+       "answer": "A structured argument, supported by evidence, that a system is safe for release",
+       "explain": "NHS England describes the clinical safety case as a structured argument supported by a body of relevant evidence that a system is safe for release.",
+       "topic": "Clinical safety basics: DCB0129 and DCB0160"
+      },
+      {
+       "question": "When did the DCB review page say the public consultation launched?",
+       "kind": "choice",
+       "options": [
+        "29 June 2026",
+        "1 April 2020",
+        "8 May 2025",
+        "3 December 2020"
+       ],
+       "answer": "29 June 2026",
+       "explain": "The review page said the consultation launched on 29 June 2026, and was open until 11 September 2026.",
+       "topic": "Clinical safety basics: DCB0129 and DCB0160"
+      },
+      {
+       "question": "What does NHS England's GP guidance say high-quality patient records are?",
+       "kind": "choice",
+       "options": [
+        "The foundation of good clinical care delivery",
+        "Optional extras",
+        "Only for research",
+        "Only for billing"
+       ],
+       "answer": "The foundation of good clinical care delivery",
+       "explain": "The guidance says high-quality patient records are the foundation of good clinical care delivery.",
+       "topic": "Data quality in patient records"
+      },
+      {
+       "question": "Which data quality dimension describes the degree to which data matches reality?",
+       "kind": "choice",
+       "options": [
+        "Accuracy",
+        "Uniqueness",
+        "Completeness",
+        "Consistency"
+       ],
+       "answer": "Accuracy",
+       "explain": "The Government Data Quality Framework says accuracy describes the degree to which data matches reality.",
+       "topic": "Data quality in patient records"
+      },
+      {
+       "question": "Which data quality dimension describes whether data is in the range and format expected?",
+       "kind": "choice",
+       "options": [
+        "Validity",
+        "Timeliness",
+        "Uniqueness",
+        "Accuracy"
+       ],
+       "answer": "Validity",
+       "explain": "The framework says validity describes the degree to which the data is in the range and format expected.",
+       "topic": "Data quality in patient records"
+      },
+      {
+       "question": "What does NHS England's guidance say modern health record systems keep when content is amended?",
+       "kind": "choice",
+       "options": [
+        "A clear audit trail of what has been amended",
+        "No record at all",
+        "Only the new text",
+        "A paper copy only"
+       ],
+       "answer": "A clear audit trail of what has been amended",
+       "explain": "The guidance says modern systems allow deletion or amendment while keeping a clear audit trail of what has been amended.",
+       "topic": "Data quality in patient records"
+      },
+      {
+       "question": "When was the Government Data Quality Framework published?",
+       "kind": "choice",
+       "options": [
+        "3 December 2020",
+        "29 June 2022",
+        "26 March 2026",
+        "8 May 2025"
+       ],
+       "answer": "3 December 2020",
+       "explain": "The GOV.UK page shows it was published on 3 December 2020.",
+       "topic": "Data quality in patient records"
+      },
+      {
+       "question": "How often is the DQMI published?",
+       "kind": "choice",
+       "options": [
+        "Monthly",
+        "Every 10 years",
+        "Daily",
+        "Never"
+       ],
+       "answer": "Monthly",
+       "explain": "NHS England Digital says the DQMI is a monthly publication about data quality in the NHS.",
+       "topic": "Data quality in patient records"
+      },
+      {
+       "question": "What does an NHS smartcard contain, according to NHS England Digital?",
+       "kind": "choice",
+       "options": [
+        "A chip with electronic certificates issued to it alongside a passcode",
+        "A copy of the patient's record",
+        "A map of the hospital",
+        "The user's bank details"
+       ],
+       "answer": "A chip with electronic certificates issued to it alongside a passcode",
+       "explain": "NHS England Digital says an NHS smartcard is an authenticator token containing a chip with electronic certificates issued to it alongside a passcode.",
+       "topic": "Smartcards and access"
+      },
+      {
+       "question": "Which department is the RA usually part of, according to NHS England Digital?",
+       "kind": "choice",
+       "options": [
+        "HR team or IT department",
+        "Catering",
+        "Estates",
+        "Pharmacy"
+       ],
+       "answer": "HR team or IT department",
+       "explain": "NHS England Digital says the RA is usually part of your HR team or IT department.",
+       "topic": "Smartcards and access"
+      },
+      {
+       "question": "What does the Registration Authority policy say national IT systems need to ensure?",
+       "kind": "choice",
+       "options": [
+        "That users are identified correctly and are given appropriate access",
+        "That all users have the same access",
+        "That nobody needs identity checks",
+        "That passcodes are shared"
+       ],
+       "answer": "That users are identified correctly and are given appropriate access",
+       "explain": "The policy says national IT systems need to ensure that users are identified correctly and are given appropriate access.",
+       "topic": "Smartcards and access"
+      },
+      {
+       "question": "Which go-live task does NHS England Digital's GP migration guide list?",
+       "kind": "choice",
+       "options": [
+        "Activate smart cards",
+        "Destroy old smartcards",
+        "Share passcodes",
+        "Turn off all PCs"
+       ],
+       "answer": "Activate smart cards",
+       "explain": "The go live page lists tasks that include activate smart cards.",
+       "topic": "Smartcards and access"
+      },
+      {
+       "question": "Which of these is an alternative authenticator NHS England Digital lists?",
+       "kind": "choice",
+       "options": [
+        "Windows Hello",
+        "A paper password list",
+        "A shared login",
+        "A bank card"
+       ],
+       "answer": "Windows Hello",
+       "explain": "NHS England Digital lists alternatives including Microsoft Authenticator, passkey and Windows Hello.",
+       "topic": "Smartcards and access"
+      },
+      {
+       "question": "What does NHS England Digital say business continuity arrangements should be?",
+       "kind": "choice",
+       "options": [
+        "Developed locally, agreed and shared with all stakeholders, user-friendly and safe",
+        "Kept secret from staff",
+        "Written only by suppliers",
+        "Used only once"
+       ],
+       "answer": "Developed locally, agreed and shared with all stakeholders, user-friendly and safe",
+       "explain": "NHS England Digital says arrangements should be developed locally, agreed and shared with all stakeholders, be user-friendly and safe.",
+       "topic": "Downtime procedures"
+      },
+      {
+       "question": "In the NHS England case study, what remained when the mains power failed?",
+       "kind": "choice",
+       "options": [
+        "Emergency power, supplied by generators",
+        "Full mains power",
+        "Nothing at all",
+        "Solar power only"
+       ],
+       "answer": "Emergency power, supplied by generators",
+       "explain": "The case study says emergency power, supplied by generators, remained.",
+       "topic": "Downtime procedures"
+      },
+      {
+       "question": "What does NHS England's case study say all staff need an awareness of?",
+       "kind": "choice",
+       "options": [
+        "IT downtime processes and paper-based procedures",
+        "Supplier pricing",
+        "Board minutes",
+        "Every staff member's passcode"
+       ],
+       "answer": "IT downtime processes and paper-based procedures",
+       "explain": "The case study says all staff need an awareness of IT downtime processes and paper-based procedures.",
+       "topic": "Downtime procedures"
+      },
+      {
+       "question": "When should notes taken without a record be added to the full record, according to NHS England's GP guidance?",
+       "kind": "choice",
+       "options": [
+        "At the earliest opportunity",
+        "After one year",
+        "Never",
+        "Only if the patient asks"
+       ],
+       "answer": "At the earliest opportunity",
+       "explain": "The guidance says notes should be added to the full record at the earliest opportunity.",
+       "topic": "Downtime procedures"
+      },
+      {
+       "question": "What does the case study say communication to staff should include?",
+       "kind": "choice",
+       "options": [
+        "When the end to an incident is declared and business as usual is resumed",
+        "Only good news",
+        "Nothing until the next day",
+        "Only supplier updates"
+       ],
+       "answer": "When the end to an incident is declared and business as usual is resumed",
+       "explain": "The case study says communication should include when the end to an incident is declared and business as usual is resumed.",
+       "topic": "Downtime procedures"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

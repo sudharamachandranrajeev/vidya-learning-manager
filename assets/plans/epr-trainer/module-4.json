@@ -1,0 +1,845 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "EPR systems and becoming a digital trainer",
+  "goal": "Understand electronic patient records and NHS digitisation, work safely with EPRs, support go-live as a superuser, and design, deliver and evaluate EPR training on the way to trainer, analyst or clinical systems roles.",
+  "overview": {
+   "job": "EPR superuser, digital or EPR trainer, clinical systems or applications analyst, or admin staff moving into digital roles",
+   "personSpec": [
+    "Explains what an EPR is and NHS frontline digitisation targets",
+    "Describes interoperability (NHS number, Spine, FHIR, NHS App) in plain words",
+    "Applies clinical safety, data quality, smartcard access and downtime procedures",
+    "Supports go-live and cutover as a superuser and floorwalker",
+    "Designs training with ADDIE, writes quick reference guides and evaluates with Kirkpatrick",
+    "Knows EPR career routes and digital professional bodies"
+   ],
+   "entryLevel": "No IT background needed. Helpful if you use a patient or business system at work.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Volunteer as a superuser for your team's system, offer to write a quick reference guide, and ask your digital or EPR team about trainer or analyst roles.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. Evaluating training and building your career",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module covers evaluating training with the Kirkpatrick Model, including a training evaluation form, NHS careers in EPR training, clinical informatics and IT support from Health Careers and NHS Jobs, and the professional bodies FEDIP and BCS, ending with a 90-day plan. It uses Kirkpatrick Partners, Lumen Learning, Health Careers, NHS Jobs, FEDIP and BCS pages. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "Evaluating training with the Kirkpatrick Model",
+     "minutes": 60,
+     "outcomes": [
+      "Name and explain the four levels of the Kirkpatrick Model.",
+      "Explain why Kirkpatrick Partners says to start with Level 4.",
+      "Plan an evaluation for EPR training at all four levels.",
+      "Design a short training feedback form."
+     ],
+     "keyTerms": [
+      {
+       "term": "Kirkpatrick Model",
+       "definition": "A model that breaks evaluation into four levels (Kirkpatrick Partners)."
+      },
+      {
+       "term": "Level 1: Reaction",
+       "definition": "The degree to which the target audience finds an experience favorable, engaging, relevant, and supportive of the work needed (Kirkpatrick Partners)."
+      },
+      {
+       "term": "Level 2: Learning",
+       "definition": "The degree to which the target audience acquires the intended knowledge, skills, attitude, confidence, and commitment (Kirkpatrick Partners)."
+      },
+      {
+       "term": "Level 3: Behavior",
+       "definition": "The degree to which the target audience performs the critical behaviors in its environment (Kirkpatrick Partners)."
+      },
+      {
+       "term": "Level 4: Results",
+       "definition": "The degree to which targeted organizational outcomes occur as a result of an experience or initiative and performance support (Kirkpatrick Partners)."
+      },
+      {
+       "term": "Pulse check",
+       "definition": "In this course: a quick check of learners' views during a programme. Kirkpatrick Partners suggests pulse checks during the launch of a program."
+      }
+     ],
+     "details": "## Why evaluate training\n\nCourse suggestion: evaluation tells you whether training worked, what to change, and what to tell managers. In an EPR project, it also shows whether training controls in the hazard log were delivered.\n\nLumen Learning's page [Evaluating Training Effectiveness](https://courses.lumenlearning.com/wm-humanresourcesmgmt/chapter/evaluating-training-effectiveness/) says: \"The most common model for analyzing and evaluating the results of education training and development programs is the Kirkpatrick Model\".\n\n## The four levels\n\nThe Kirkpatrick Partners page [Kirkpatrick Partners, LLC. What is The Kirkpatrick Model?](https://www.kirkpatrickpartners.com/the-kirkpatrick-model/) says: \"At its core the Kirkpatrick Model breaks evaluation into four levels.\"\n\n### Level 1: Reaction\n\nThe page says: \"Level 1: Reaction measures the degree to which the target audience finds an experience or initiative favorable, engaging, relevant, and supportive of the work needed to achieve the targeted outcomes.\"\n\nIt adds: \"Most importantly at this level, is the measurement of relevancy.\"\n\nLumen Learning's page says: \"A common method of determining this is a post-training survey.\"\n\n### Level 2: Learning\n\nThe Kirkpatrick Partners page says: \"Level 2: Learning measures the degree to which the target audience acquires the intended knowledge, skills, attitude, confidence, and commitment necessary to achieve the targeted outcomes.\"\n\nIt says Level 2 is traditionally \"measured using pre- and post- tests\", and that other methods include role plays and teachbacks.\n\n### Level 3: Behavior\n\nThe page says: \"Level 3: Behavior measures the degree to which the target audience performs the critical behaviors in its environment and is supported in and accountable for its performance.\"\n\nIt warns that measuring behaviour \"cannot begin at 90 days after learning\". Lumen Learning's page says Level 3 \"might be assessed by observation or management evaluations\".\n\n### Level 4: Results\n\nThe page says: \"Level 4: Results measures the degree to which targeted organizational outcomes occur as a result of an experience or initiative and performance support.\"\n\n## Start with the end\n\nThe Kirkpatrick Partners page says it is \"critical to start with Level 4: Results\". It links this to understanding the purpose of the program and how it will affect the organization.\n\nIt also says: \"The four levels are linked, yet the model is not linear.\"\n\nLumen Learning's page says the way to use the model is not moving from Level 1 to Level 4, \"but in the reverse order\".\n\n## Evaluate during, not only after\n\nThe Kirkpatrick Partners page says one traditional downfall of Level 1 \"is waiting until the end of a program to do a post-event survey\". It suggests \"pulse checks during the launch of the program or initiative\".\n\nLumen Learning's ADDIE page [The ADDIE Model](https://courses.lumenlearning.com/wm-humanresourcesmgmt/chapter/the-addie-model/) also separates formative evaluations, conducted before implementation, from a summative evaluation after implementation.\n\n## Applying it to EPR training\n\nCourse suggestion: an evaluation plan for an EPR go-live could look like this:\n\n- **Level 4.** Choose one or two results the project cares about, such as fewer data quality errors in the first month.\n- **Level 3.** Check behaviour at work: floorwalking observations, log entries and manager check-ins in the first weeks.\n- **Level 2.** Use a short practical check at the end of each session, such as booking an appointment for a made-up patient.\n- **Level 1.** Use a short feedback form that asks about relevance, as well as enjoyment.\n\n## Designing a feedback form\n\nCourse suggestion: keep the form short, about five to eight questions. Mix rating scales with one or two open questions. Ask about relevance to the learner's job, their confidence to do the task, and what would help them use it at work. Do not ask for patient details, and make clear whether the form is anonymous.\n\n## Why it matters for jobs\n\n- Health Careers [Digital education, training and development](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/education-and-training-roles) says a training manager is likely to be responsible for \"planning, delivering and evaluating a range of training and development programmes\".\n- It lists \"Good performance measurement skills\" among must-have skills, depending on the role.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Agree the Level 4 results with the project team before training starts.\n2. Add a short practical check to every EPR session.\n3. Use the floorwalking log as Level 3 evidence.\n4. Share a short evaluation summary with the project board.\n5. Use the findings to update QRGs and sessions.\n\n**In a corporate office:**\n\n1. Agree evaluation measures with the customer in the training plan.\n2. Use the same feedback form across sites, so results can be compared.\n3. Report Level 1 and 2 results after each training wave.\n4. Ask the customer for Level 3 and 4 data after go-live.\n5. Feed lessons into the next release's training.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff or service user details for practice.\n",
+     "example": "You are planning evaluation for the made-up outpatient booking training at Larkfield General.\n\n1. **Start with results.** You agree with the project lead that the aim is fewer booking errors. Why: Kirkpatrick Partners says \"it is critical to start with Level 4: Results\".\n2. **Plan behaviour checks.** You plan floorwalking observations in the first two weeks. Why: Kirkpatrick Partners says measuring behaviour \"cannot begin at 90 days after learning\".\n3. **Check learning.** Each session ends with booking a follow-up for a made-up patient. Why: Kirkpatrick Partners says Level 2 measures the intended knowledge, skills, attitude, confidence and commitment.\n4. **Ask about relevance.** The feedback form asks how relevant the session was to the learner's job. Why: Kirkpatrick Partners says \"Most importantly at this level, is the measurement of relevancy.\"\n5. **Check during launch.** You ask two quick questions halfway through the first sessions. Why: Kirkpatrick Partners suggests \"pulse checks during the launch of the program or initiative\".",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Kirkpatrick Partners, LLC. What is The Kirkpatrick Model?",
+       "url": "https://www.kirkpatrickpartners.com/the-kirkpatrick-model/",
+       "source": "Kirkpatrick Partners",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "The Kirkpatrick Model",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Evaluating Training Effectiveness",
+       "url": "https://courses.lumenlearning.com/wm-humanresourcesmgmt/chapter/evaluating-training-effectiveness/",
+       "source": "Lumen Learning (CC BY)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Evaluating Training Effectiveness",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The ADDIE Model",
+       "url": "https://courses.lumenlearning.com/wm-humanresourcesmgmt/chapter/the-addie-model/",
+       "source": "Lumen Learning (CC BY)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Evaluation: Evaluate the results relative to the performance objectives."
+      },
+      {
+       "type": "practice task",
+       "title": "Design a training evaluation form",
+       "instructions": "Design a feedback form for a made-up 1-hour EPR booking session. Include five to eight questions: at least one on relevance, one on confidence, one on what will help at work, and one open question. Add a note on whether it is anonymous. Then write one line for each Kirkpatrick level saying how you would evaluate the session at that level.",
+       "doneWhen": "The form has five to eight questions including relevance, confidence, help at work and an open question, an anonymity note, no patient details, and one evaluation line for each of the four levels.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many levels does the Kirkpatrick Model break evaluation into?",
+       "kind": "choice",
+       "options": [
+        "Four",
+        "Two",
+        "Six",
+        "Ten"
+       ],
+       "answer": "Four",
+       "explain": "Kirkpatrick Partners says at its core the Kirkpatrick Model breaks evaluation into four levels."
+      },
+      {
+       "question": "Which level does Kirkpatrick Partners say it is critical to start with?",
+       "kind": "choice",
+       "options": [
+        "Level 4: Results",
+        "Level 1: Reaction",
+        "Level 2: Learning",
+        "Level 3: Behavior"
+       ],
+       "answer": "Level 4: Results",
+       "explain": "Kirkpatrick Partners says whenever applying the model, it is critical to start with Level 4: Results."
+      },
+      {
+       "question": "What does Kirkpatrick Partners say is most important to measure at Level 1?",
+       "kind": "choice",
+       "options": [
+        "Relevancy",
+        "Room temperature",
+        "Course length",
+        "Trainer's salary"
+       ],
+       "answer": "Relevancy",
+       "explain": "Kirkpatrick Partners says most importantly at this level, is the measurement of relevancy."
+      },
+      {
+       "question": "How is Level 2 traditionally measured, according to Kirkpatrick Partners?",
+       "kind": "choice",
+       "options": [
+        "Pre- and post- tests",
+        "Payroll data",
+        "Smartcard logs",
+        "Hazard logs"
+       ],
+       "answer": "Pre- and post- tests",
+       "explain": "Kirkpatrick Partners says Level 2 is traditionally measured using pre- and post- tests."
+      },
+      {
+       "question": "What does Kirkpatrick Partners say about the four levels?",
+       "kind": "choice",
+       "options": [
+        "They are linked, yet the model is not linear",
+        "They must be done strictly in order 1 to 4",
+        "Only Level 1 matters",
+        "They are unrelated"
+       ],
+       "answer": "They are linked, yet the model is not linear",
+       "explain": "Kirkpatrick Partners says the four levels are linked, yet the model is not linear."
+      },
+      {
+       "question": "How might Level 3 be assessed, according to Lumen Learning?",
+       "kind": "choice",
+       "options": [
+        "By observation or management evaluations",
+        "By a pre-test only",
+        "By room bookings",
+        "By supplier invoices"
+       ],
+       "answer": "By observation or management evaluations",
+       "explain": "Lumen Learning says Level 3 might be assessed by observation or management evaluations."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "For a made-up EPR go-live, write one measure for each Kirkpatrick level, starting with Level 4.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "EPR trainer, analyst and clinical systems careers",
+     "minutes": 55,
+     "outcomes": [
+      "Describe the trainer, training administrator and training manager roles from Health Careers.",
+      "Describe clinical informatics roles linked to EPRs.",
+      "Describe service desk and analyst roles in NHS IT operations.",
+      "Plan a portfolio of evidence for a trainer application."
+     ],
+     "keyTerms": [
+      {
+       "term": "Digital educator or trainer",
+       "definition": "Someone who supports NHS organisations by educating their workforce on how to implement, develop and use digital tools (Health Careers)."
+      },
+      {
+       "term": "Clinical informatics",
+       "definition": "In this course: clinical roles that use digital tools and data to support care. Health Careers says clinical informaticians work on rolling out and supporting electronic patient record systems."
+      },
+      {
+       "term": "Agenda for Change (AfC)",
+       "definition": "The national pay and conditions system that most NHS roles fall under (Health Careers)."
+      },
+      {
+       "term": "Service desk analyst",
+       "definition": "The first point of contact for IT support, providing frontline assistance to NHS staff (Health Careers)."
+      },
+      {
+       "term": "Person specification",
+       "definition": "In this course: the part of a job advert that lists the essential and desirable skills and experience."
+      }
+     ],
+     "details": "## Where EPR roles sit\n\nHealth Careers [Roles in digital, data and informatics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics) groups NHS roles in digital, data and informatics. Its list includes clinical informatics, digital education, training and development, NHS IT operations, and patient record and coding services.\n\n## Digital trainers and educators\n\nHealth Careers' page [Digital education, training and development](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/education-and-training-roles) says: \"Digital educators and trainers support NHS organisations by educating their workforce on how to implement, develop and use digital tools.\"\n\nIt names three typical roles: training administrator, trainer and training manager.\n\nFor a trainer, it says the responsibilities \"could include\":\n\n- \"identifying learning needs\"\n- \"designing and developing training materials and resources\"\n- \"supporting and assessing learners\"\n\nOn pay, it says: \"Education roles are available at all levels. Entry roles start at bands 2 - 5 through to senior education roles at band 8.\"\n\nOn entry, it says: \"You'll need sound IT skills and a minimum of at least five GCSEs, including English and maths to work as a training administrator.\"\n\nIt adds: \"You can make the move into this career straight from school, university or switch from other roles. Many administrators make the move into education, training and development.\"\n\n## Clinical informatics\n\nHealth Careers' page [Clinical informatics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/clinical-informatics) says clinical informaticians work on things like \"rolling out and supporting electronic patient record system\".\n\nIt says: \"You'll usually be a healthcare professional who has developed a passion for using IT and information.\"\n\nFor digital nurses and midwives it says: \"You may lead the implementation of specialist electronic patient record content by providing expert digital training and advice.\"\n\nOn pay, it says: \"Entry-level roles such as junior educators typically start at AfC Band 6.\"\n\n## IT operations and support analysts\n\nHealth Careers' page [NHS IT operations](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it) describes roles such as service desk analyst and problem analyst.\n\nIt says a service desk analyst will \"be the first point of contact for IT support, providing frontline assistance to NHS staff\".\n\nIt says: \"Service desk analysts start at band 4 with opportunities to progress, potentially up to band 9.\"\n\nCourse suggestion: for titles such as EPR analyst, clinical systems analyst or application support analyst, always read the job description for the actual duties, not only the job title.\n\n## Finding vacancies\n\nNHS Jobs [Apply on NHS Jobs](https://www.jobs.nhs.uk/) says: \"Search and apply for jobs in the NHS.\"\n\nCourse suggestion: search for terms such as EPR trainer, digital trainer, clinical systems and application support. Read the person specification first, and match your evidence to each essential point.\n\n## Building your evidence\n\nCourse suggestion: build a small portfolio, using made-up data only:\n\n1. A 1-hour session plan labelled with ADDIE phases.\n2. A one-page QRG.\n3. A floorwalking log template.\n4. A downtime checklist.\n5. A training evaluation form and a four-level evaluation plan.\n\nThe practical tasks in this course produce all five. For wider career planning, see the built-in course *Future-proof career roadmap*.\n\n## Why it matters for jobs\n\n- Health Careers says: \"Digital education and training in health is a growing profession and vacancies are frequently advertised.\"\n- Health Careers says senior educators \"can lead change programmes across organisations or even the whole country\".\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Tell your manager you are interested in EPR training or superuser work.\n2. Volunteer as a superuser for the next system change in your area.\n3. Ask to shadow a trainer or the digital team for a day.\n4. Keep a record of training you deliver and the feedback you get.\n5. Check NHS Jobs regularly for digital training roles.\n\n**In a corporate office:**\n\n1. If you work for a supplier or provider, ask about customer training or implementation roles.\n2. Build your knowledge of NHS terms using official pages.\n3. Learn the bands and pay system used in NHS adverts, from Health Careers.\n4. Keep your portfolio up to date with made-up examples.\n5. Prepare one clear story about a time you helped someone learn a system.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff or service user details for practice.\n",
+     "example": "A made-up ward clerk, Sam, wants to move into EPR training.\n\n1. **Explore the role.** Sam reads the Health Careers page on digital education. Why: Health Careers says digital trainers \"support NHS organisations by educating their workforce on how to implement, develop and use digital tools\".\n2. **Check the route.** Sam sees that administrators often make this move. Why: Health Careers says \"Many administrators make the move into education, training and development.\"\n3. **Build evidence.** Sam volunteers as a superuser and keeps a log of help given. Why: course suggestion, so Sam has real examples for interviews.\n4. **Match the skills.** Sam lists examples of identifying learning needs and supporting learners. Why: Health Careers lists \"identifying learning needs\" and \"supporting and assessing learners\" among trainer responsibilities.\n5. **Apply.** Sam searches NHS Jobs and tailors each application. Why: course suggestion, so each application matches the person specification.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Digital education, training and development",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/education-and-training-roles",
+       "source": "Health Careers (NHS England)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Roles in education and training",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Digital education, training and development",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/education-and-training-roles",
+       "source": "Health Careers (NHS England)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "How to become part of the digital education team",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Clinical informatics",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/clinical-informatics",
+       "source": "Health Careers (NHS England)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Life as a clinical informatician",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NHS IT operations",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it",
+       "source": "Health Careers (NHS England)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Roles in IT operations"
+      },
+      {
+       "type": "article",
+       "title": "Roles in digital, data and informatics",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics",
+       "source": "Health Careers (NHS England)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Apply on NHS Jobs",
+       "url": "https://www.jobs.nhs.uk/",
+       "source": "NHS Jobs",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Map yourself to a trainer role",
+       "instructions": "Using the Health Careers trainer responsibilities, write a table with three rows: identifying learning needs; designing and developing training materials and resources; supporting and assessing learners. For each row, write one example from your own work or this course's tasks, and one gap to close. Do not include anyone's real name.",
+       "doneWhen": "The table has all three responsibilities in Health Careers' wording, one example and one gap for each, and no real names.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which three typical roles does Health Careers name in digital education and training?",
+       "kind": "choice",
+       "options": [
+        "Training administrator, trainer and training manager",
+        "CSO, RA and DPO",
+        "Analyst, coder and auditor",
+        "Nurse, midwife and pharmacist"
+       ],
+       "answer": "Training administrator, trainer and training manager",
+       "explain": "Health Careers names training administrator, trainer and training manager."
+      },
+      {
+       "question": "What bands does Health Careers say entry education roles start at?",
+       "kind": "choice",
+       "options": [
+        "Bands 2 - 5",
+        "Band 9 only",
+        "Band 8 only",
+        "Band 1 only"
+       ],
+       "answer": "Bands 2 - 5",
+       "explain": "Health Careers says entry roles start at bands 2 - 5 through to senior education roles at band 8."
+      },
+      {
+       "question": "What does Health Careers say you need to work as a training administrator?",
+       "kind": "choice",
+       "options": [
+        "Sound IT skills and at least five GCSEs, including English and maths",
+        "A medical degree",
+        "A PhD",
+        "No skills at all"
+       ],
+       "answer": "Sound IT skills and at least five GCSEs, including English and maths",
+       "explain": "Health Careers says you'll need sound IT skills and a minimum of at least five GCSEs, including English and maths."
+      },
+      {
+       "question": "Where does Health Careers say entry-level clinical informatics roles such as junior educators typically start?",
+       "kind": "choice",
+       "options": [
+        "AfC Band 6",
+        "AfC Band 2",
+        "AfC Band 9",
+        "No band"
+       ],
+       "answer": "AfC Band 6",
+       "explain": "Health Careers says entry-level roles such as junior educators typically start at AfC Band 6."
+      },
+      {
+       "question": "Where does Health Careers say service desk analysts start?",
+       "kind": "choice",
+       "options": [
+        "Band 4",
+        "Band 9",
+        "Band 1",
+        "Band 8d"
+       ],
+       "answer": "Band 4",
+       "explain": "Health Careers says service desk analysts start at band 4 with opportunities to progress, potentially up to band 9."
+      },
+      {
+       "question": "According to Health Careers, who often makes the move into education, training and development?",
+       "kind": "choice",
+       "options": [
+        "Many administrators",
+        "Only doctors",
+        "Only suppliers",
+        "Nobody"
+       ],
+       "answer": "Many administrators",
+       "explain": "Health Careers says many administrators make the move into education, training and development."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "Write a three-sentence answer to the interview question: why do you want to be an EPR trainer? Use one fact from Health Careers.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Professional bodies and your next steps",
+     "minutes": 45,
+     "outcomes": [
+      "Explain what FEDIP is and its six registration levels.",
+      "Describe BCS professional registrations such as CITP and RITTech.",
+      "Start a CPD log.",
+      "Write a 90-day plan towards an EPR training role."
+     ],
+     "keyTerms": [
+      {
+       "term": "FEDIP",
+       "definition": "The Federation for Informatics Professionals in Health and Social Care, a collaboration between the leading professional bodies in health and care informatics (FEDIP)."
+      },
+      {
+       "term": "Public register",
+       "definition": "In this course: a list anyone can check of registered professionals. FEDIP says it maintains a public register of experienced practitioners."
+      },
+      {
+       "term": "BCS",
+       "definition": "BCS, The Chartered Institute for IT: one of FEDIP's member bodies, which offers professional IT registrations (BCS and FEDIP)."
+      },
+      {
+       "term": "CITP",
+       "definition": "Chartered IT Professional: a BCS registration that validates technical expertise and professional behaviours in the tech industry (BCS)."
+      },
+      {
+       "term": "RITTech",
+       "definition": "A BCS registration that recognises technical expertise and commitment (BCS)."
+      },
+      {
+       "term": "CPD",
+       "definition": "In this course: continuing professional development, the learning you keep doing and recording through your career."
+      }
+     ],
+     "details": "## Why professional bodies matter\n\nHealth Careers' page [Digital education, training and development](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/education-and-training-roles) says that if you are interested in becoming an educator, \"you can find more information on the websites of professional bodies that support these roles\". It names the Chartered Institute of Personnel and Development and the Federation for Informatics Professionals.\n\n## FEDIP\n\nFEDIP's page [Who We Are](https://www.fedip.org/about) says: \"FEDIP is the Federation for Informatics Professionals in Health and Social Care, a collaboration between the leading professional bodies in health and care informatics, supporting the development of the informatics profession.\"\n\nIt says the federation helps to \"establish professional standards in health informatics and maintain a public register of experienced practitioners\".\n\nIt says: \"Our current member bodies are AphA, BCS, CHIME, CILIP, IHRIM and Socitm.\"\n\nIt names six registration levels: Affiliate Practitioner, Associate Practitioner, Practitioner, Senior Practitioner, Advanced Practitioner and Leading Practitioner.\n\nThe page sets out three steps to become professionally registered: choose your professional body, choose your FEDIP level, and apply through your professional body.\n\nFEDIP's page [Why Join Us](https://www.fedip.org/why-join-us) says registered professionals can \"Display your credentials to colleagues, peers and employers using your new post nominal letters and shareable digital credentials.\"\n\nIt also describes the FEDIP Hub as \"a learning management platform that contains our catalogue of learning resources\".\n\n## BCS\n\nBCS, The Chartered Institute for IT, is one of FEDIP's member bodies. Its page [Membership and registrations](https://www.bcs.org/membership-and-registrations/) describes professional IT registrations, including:\n\n- **Chartered IT Professional (CITP).** The page says CITP \"validates technical expertise and professional behaviours in the tech industry\".\n- **RITTech.** The page says: \"RITTech status recognises your technical expertise and commitment, unlocking new career opportunities in the IT sector.\"\n\nIt says: \"Wherever you are in your career, there's a registration route open to you at BCS, so get ready to raise your professional profile!\"\n\n## Costs\n\nCourse note: the pages checked for this course did not show membership or registration fees. If you are interested, check fees and VAT on each body's own fees page before you apply. Membership is optional and is not needed for this course.\n\n## Continuing professional development\n\nCourse suggestion: keep a simple CPD log. For each entry, record the date, what you did, what you learned and how you used it at work. Examples include delivering a session, writing a QRG, attending a webinar, or completing e-learning.\n\nNHS England's elearning for healthcare hub, covered in Module 3, is one source of free learning for health and care professionals, with an account.\n\n## Your next steps\n\nCourse suggestion: a simple 90-day plan after this course:\n\n1. **Days 1 to 30.** Tell your manager about your interest. Ask to join the superuser or digital champion group.\n2. **Days 31 to 60.** Shadow a trainer. Write one QRG for a real task, using the training environment only.\n3. **Days 61 to 90.** Co-deliver a short session. Collect feedback using the form you designed. Add it all to your portfolio.\n\nFor a longer view of your career, see the built-in course *Future-proof career roadmap*.\n\n## Why it matters for jobs\n\n- FEDIP's page says registration is awarded at six levels, \"dependent on the competence, knowledge and experience of the applicant in the field of health informatics\".\n- Health Careers points would-be educators to professional bodies, naming FEDIP among them.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask whether your trust supports FEDIP registration or BCS membership.\n2. Start a CPD log this week.\n3. Join your organisation's digital or superuser network.\n4. Share what you learn with your team.\n5. Review your 90-day plan with your manager.\n\n**In a corporate office:**\n\n1. Check whether your employer supports professional registration.\n2. Use the FEDIP levels or BCS registrations to describe your development goals.\n3. Keep a CPD log alongside your portfolio.\n4. Mentor a newer colleague in training skills.\n5. Review your goals every three months.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff or service user details for practice.\n",
+     "example": "A made-up EPR trainer, Priya, wants to show her professional standing.\n\n1. **Find the body.** Priya reads the FEDIP about page. Why: FEDIP says it is \"a collaboration between the leading professional bodies in health and care informatics\".\n2. **Choose a route.** Priya sees that BCS is one of FEDIP's member bodies. Why: FEDIP says \"Our current member bodies are AphA, BCS, CHIME, CILIP, IHRIM and Socitm.\"\n3. **Pick a level.** Priya reads about the six FEDIP levels. Why: FEDIP says registration depends on \"the competence, knowledge and experience of the applicant in the field of health informatics\".\n4. **Check costs.** Priya checks fees and VAT on the body's own fees page. Why: course note, because the pages checked for this course did not show fees.\n5. **Keep CPD.** Priya starts a CPD log. Why: course suggestion, so she has evidence ready when she applies.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Who We Are",
+       "url": "https://www.fedip.org/about",
+       "source": "FEDIP",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "How To Become Professionally Registered",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Why Join Us",
+       "url": "https://www.fedip.org/why-join-us",
+       "source": "FEDIP",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Membership and registrations",
+       "url": "https://www.bcs.org/membership-and-registrations/",
+       "source": "BCS, The Chartered Institute for IT",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Explore professional IT registrations"
+      },
+      {
+       "type": "practice task",
+       "title": "Write a 90-day plan",
+       "instructions": "Write a 90-day plan towards an EPR training role. Split it into three 30-day blocks. In each block, list two actions, the evidence each will produce for your portfolio, and who you need to speak to (by role, not name). Add a CPD log with three made-up example entries.",
+       "doneWhen": "The plan has three blocks with two actions each, evidence for each action, roles rather than names, and a CPD log with three entries.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does FEDIP stand for?",
+       "kind": "choice",
+       "options": [
+        "Federation for Informatics Professionals in Health and Social Care",
+        "Fund for Digital IT Projects",
+        "Framework for EPR Delivery and Implementation",
+        "Forum for Data in Practice"
+       ],
+       "answer": "Federation for Informatics Professionals in Health and Social Care",
+       "explain": "FEDIP says it is the Federation for Informatics Professionals in Health and Social Care."
+      },
+      {
+       "question": "How many FEDIP registration levels does the FEDIP page name?",
+       "kind": "choice",
+       "options": [
+        "Six",
+        "Three",
+        "Ten",
+        "One"
+       ],
+       "answer": "Six",
+       "explain": "FEDIP names six levels from Affiliate Practitioner to Leading Practitioner."
+      },
+      {
+       "question": "Which of these is a FEDIP member body?",
+       "kind": "choice",
+       "options": [
+        "BCS",
+        "NHS Jobs",
+        "Health Careers",
+        "GOV.UK"
+       ],
+       "answer": "BCS",
+       "explain": "FEDIP says its current member bodies are AphA, BCS, CHIME, CILIP, IHRIM and Socitm."
+      },
+      {
+       "question": "Through whom do you apply for FEDIP registration, according to FEDIP?",
+       "kind": "choice",
+       "options": [
+        "Your professional body",
+        "NHS Jobs",
+        "Your EPR supplier",
+        "Your GP"
+       ],
+       "answer": "Your professional body",
+       "explain": "FEDIP's steps are to choose your professional body, choose your FEDIP level, and apply through your professional body."
+      },
+      {
+       "question": "What does BCS say CITP validates?",
+       "kind": "choice",
+       "options": [
+        "Technical expertise and professional behaviours in the tech industry",
+        "Clinical coding accuracy",
+        "Smartcard certificates",
+        "Patient records"
+       ],
+       "answer": "Technical expertise and professional behaviours in the tech industry",
+       "explain": "BCS says CITP validates technical expertise and professional behaviours in the tech industry."
+      },
+      {
+       "question": "Is professional body membership needed for this course?",
+       "kind": "choice",
+       "options": [
+        "No, it is optional",
+        "Yes, before Module 1",
+        "Yes, before the final test",
+        "Only for NHS staff"
+       ],
+       "answer": "No, it is optional",
+       "explain": "The lesson says membership is optional and is not needed for this course."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "Write your first three CPD log entries, using made-up or real activities from this course, with the date, what you did, what you learned and how you will use it.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 25,
+     "details": "This test covers evaluating training with the Kirkpatrick Model, EPR trainer, analyst and clinical systems careers, and professional bodies and your next steps. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 4 capstone: your EPR trainer portfolio",
+       "instructions": "Put together a portfolio from this course's tasks, using made-up data only: a session plan, a QRG, a floorwalking log, a downtime checklist and a training evaluation form with a four-level evaluation plan. Add a one-page cover note that maps the portfolio to the Health Careers trainer responsibilities, and your 90-day plan.",
+       "doneWhen": "The portfolio contains all five items and the cover note, maps each item to a Health Careers responsibility, includes the 90-day plan, and uses only made-up data.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does Lumen Learning call the Kirkpatrick Model?",
+       "kind": "choice",
+       "options": [
+        "The most common model for analyzing and evaluating the results of training programs",
+        "A clinical safety standard",
+        "A data quality framework",
+        "A smartcard policy"
+       ],
+       "answer": "The most common model for analyzing and evaluating the results of training programs",
+       "explain": "Lumen Learning says the most common model for analyzing and evaluating the results of education training and development programs is the Kirkpatrick Model.",
+       "topic": "Evaluating training with the Kirkpatrick Model"
+      },
+      {
+       "question": "Which Kirkpatrick level measures the degree to which targeted organizational outcomes occur?",
+       "kind": "choice",
+       "options": [
+        "Level 4: Results",
+        "Level 1: Reaction",
+        "Level 2: Learning",
+        "Level 3: Behavior"
+       ],
+       "answer": "Level 4: Results",
+       "explain": "Kirkpatrick Partners says Level 4: Results measures the degree to which targeted organizational outcomes occur.",
+       "topic": "Evaluating training with the Kirkpatrick Model"
+      },
+      {
+       "question": "Which Kirkpatrick level measures whether people perform the critical behaviors in their environment?",
+       "kind": "choice",
+       "options": [
+        "Level 3: Behavior",
+        "Level 1: Reaction",
+        "Level 2: Learning",
+        "Level 4: Results"
+       ],
+       "answer": "Level 3: Behavior",
+       "explain": "Kirkpatrick Partners says Level 3: Behavior measures the degree to which the target audience performs the critical behaviors in its environment.",
+       "topic": "Evaluating training with the Kirkpatrick Model"
+      },
+      {
+       "question": "What does Lumen Learning say is a common method of measuring Level 1?",
+       "kind": "choice",
+       "options": [
+        "A post-training survey",
+        "A payroll report",
+        "A hazard log",
+        "A smartcard audit"
+       ],
+       "answer": "A post-training survey",
+       "explain": "Lumen Learning says a common method of determining this is a post-training survey.",
+       "topic": "Evaluating training with the Kirkpatrick Model"
+      },
+      {
+       "question": "What does Kirkpatrick Partners suggest instead of waiting until the end for a post-event survey?",
+       "kind": "choice",
+       "options": [
+        "Pulse checks during the launch",
+        "No evaluation at all",
+        "One survey a year later",
+        "Only manager opinions"
+       ],
+       "answer": "Pulse checks during the launch",
+       "explain": "Kirkpatrick Partners suggests pulse checks during the launch of the program or initiative.",
+       "topic": "Evaluating training with the Kirkpatrick Model"
+      },
+      {
+       "question": "Which levels of the Kirkpatrick Model does Lumen Learning say to work through in reverse order?",
+       "kind": "choice",
+       "options": [
+        "Start at Level 4 and work back",
+        "Start at Level 1 and stop at Level 2",
+        "Only use Level 3",
+        "Skip Level 4"
+       ],
+       "answer": "Start at Level 4 and work back",
+       "explain": "Lumen Learning says the way to use the model is in the reverse order, starting at Level 4.",
+       "topic": "Evaluating training with the Kirkpatrick Model"
+      },
+      {
+       "question": "Which skill does Health Careers list among must-have skills, depending on the role?",
+       "kind": "choice",
+       "options": [
+        "Good performance measurement skills",
+        "Surgery",
+        "Prescribing",
+        "Legal advocacy"
+       ],
+       "answer": "Good performance measurement skills",
+       "explain": "Health Careers lists good performance measurement skills among must-have skills, depending on the role.",
+       "topic": "Evaluating training with the Kirkpatrick Model"
+      },
+      {
+       "question": "How does Health Careers describe digital educators and trainers?",
+       "kind": "choice",
+       "options": [
+        "They support NHS organisations by educating their workforce on how to implement, develop and use digital tools",
+        "They issue smartcards",
+        "They write clinical safety cases",
+        "They buy EPR systems"
+       ],
+       "answer": "They support NHS organisations by educating their workforce on how to implement, develop and use digital tools",
+       "explain": "Health Careers says digital educators and trainers support NHS organisations by educating their workforce on how to implement, develop and use digital tools.",
+       "topic": "EPR trainer, analyst and clinical systems careers"
+      },
+      {
+       "question": "Which is a trainer responsibility listed by Health Careers?",
+       "kind": "choice",
+       "options": [
+        "Designing and developing training materials and resources",
+        "Prescribing medicines",
+        "Signing contracts",
+        "Issuing NHS numbers"
+       ],
+       "answer": "Designing and developing training materials and resources",
+       "explain": "Health Careers lists designing and developing training materials and resources among trainer responsibilities.",
+       "topic": "EPR trainer, analyst and clinical systems careers"
+      },
+      {
+       "question": "Who does Health Careers say you will usually be in clinical informatics?",
+       "kind": "choice",
+       "options": [
+        "A healthcare professional who has developed a passion for using IT and information",
+        "A supplier sales lead",
+        "A patient",
+        "An auditor"
+       ],
+       "answer": "A healthcare professional who has developed a passion for using IT and information",
+       "explain": "Health Careers says you'll usually be a healthcare professional who has developed a passion for using IT and information.",
+       "topic": "EPR trainer, analyst and clinical systems careers"
+      },
+      {
+       "question": "Up to which band can service desk analysts potentially progress, according to Health Careers?",
+       "kind": "choice",
+       "options": [
+        "Band 9",
+        "Band 3",
+        "Band 5",
+        "Band 6"
+       ],
+       "answer": "Band 9",
+       "explain": "Health Careers says service desk analysts start at band 4 with opportunities to progress, potentially up to band 9.",
+       "topic": "EPR trainer, analyst and clinical systems careers"
+      },
+      {
+       "question": "What does NHS Jobs say you can do on its site?",
+       "kind": "choice",
+       "options": [
+        "Search and apply for jobs in the NHS",
+        "Renew smartcards",
+        "Report clinical incidents",
+        "Book GP appointments"
+       ],
+       "answer": "Search and apply for jobs in the NHS",
+       "explain": "NHS Jobs says: Search and apply for jobs in the NHS.",
+       "topic": "EPR trainer, analyst and clinical systems careers"
+      },
+      {
+       "question": "What does Health Careers say about vacancies in digital education and training?",
+       "kind": "choice",
+       "options": [
+        "It is a growing profession and vacancies are frequently advertised",
+        "There are no vacancies",
+        "Vacancies are only for doctors",
+        "Vacancies are only overseas"
+       ],
+       "answer": "It is a growing profession and vacancies are frequently advertised",
+       "explain": "Health Careers says digital education and training in health is a growing profession and vacancies are frequently advertised.",
+       "topic": "EPR trainer, analyst and clinical systems careers"
+      },
+      {
+       "question": "Which roles does Health Careers' digital, data and informatics list include?",
+       "kind": "choice",
+       "options": [
+        "Digital education, training and development",
+        "Surgery",
+        "Paramedic science",
+        "Dentistry"
+       ],
+       "answer": "Digital education, training and development",
+       "explain": "Health Careers' list includes clinical informatics, digital education, training and development, NHS IT operations, and patient record and coding services.",
+       "topic": "EPR trainer, analyst and clinical systems careers"
+      },
+      {
+       "question": "Which two professional bodies does Health Careers name for people interested in becoming an educator?",
+       "kind": "choice",
+       "options": [
+        "The Chartered Institute of Personnel and Development and the Federation for Informatics Professionals",
+        "The GMC and the NMC",
+        "The ICO and the CQC",
+        "NHS Jobs and Health Careers"
+       ],
+       "answer": "The Chartered Institute of Personnel and Development and the Federation for Informatics Professionals",
+       "explain": "Health Careers names the Chartered Institute of Personnel and Development and the Federation for Informatics Professionals.",
+       "topic": "Professional bodies and your next steps"
+      },
+      {
+       "question": "What does FEDIP say it maintains?",
+       "kind": "choice",
+       "options": [
+        "A public register of experienced practitioners",
+        "A list of EPR suppliers",
+        "A smartcard database",
+        "A hazard log for every trust"
+       ],
+       "answer": "A public register of experienced practitioners",
+       "explain": "FEDIP says it helps establish professional standards in health informatics and maintain a public register of experienced practitioners.",
+       "topic": "Professional bodies and your next steps"
+      },
+      {
+       "question": "Which FEDIP registration level is listed first on the FEDIP page?",
+       "kind": "choice",
+       "options": [
+        "Affiliate Practitioner",
+        "Leading Practitioner",
+        "Senior Practitioner",
+        "Advanced Practitioner"
+       ],
+       "answer": "Affiliate Practitioner",
+       "explain": "FEDIP lists six levels, starting with Affiliate Practitioner and ending with Leading Practitioner.",
+       "topic": "Professional bodies and your next steps"
+      },
+      {
+       "question": "What does FEDIP say registered professionals can display?",
+       "kind": "choice",
+       "options": [
+        "Post nominal letters and shareable digital credentials",
+        "Their smartcard passcode",
+        "Patient records",
+        "Supplier discounts"
+       ],
+       "answer": "Post nominal letters and shareable digital credentials",
+       "explain": "FEDIP says you can display your credentials using your new post nominal letters and shareable digital credentials.",
+       "topic": "Professional bodies and your next steps"
+      },
+      {
+       "question": "How does FEDIP describe the FEDIP Hub?",
+       "kind": "choice",
+       "options": [
+        "A learning management platform that contains its catalogue of learning resources",
+        "An EPR system",
+        "A job board",
+        "A smartcard reader"
+       ],
+       "answer": "A learning management platform that contains its catalogue of learning resources",
+       "explain": "FEDIP describes the FEDIP Hub as a learning management platform that contains its catalogue of learning resources.",
+       "topic": "Professional bodies and your next steps"
+      },
+      {
+       "question": "What does BCS say RITTech status recognises?",
+       "kind": "choice",
+       "options": [
+        "Technical expertise and commitment",
+        "Clinical registration",
+        "Patient satisfaction",
+        "Smartcard renewal"
+       ],
+       "answer": "Technical expertise and commitment",
+       "explain": "BCS says RITTech status recognises your technical expertise and commitment.",
+       "topic": "Professional bodies and your next steps"
+      },
+      {
+       "question": "What should you check before applying for a professional registration, according to this course?",
+       "kind": "choice",
+       "options": [
+        "Fees and VAT on the body's own fees page",
+        "Your smartcard certificate",
+        "Your NHS number",
+        "Your hazard log"
+       ],
+       "answer": "Fees and VAT on the body's own fees page",
+       "explain": "The lesson says to check fees and VAT on each body's own fees page before you apply.",
+       "topic": "Professional bodies and your next steps"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
