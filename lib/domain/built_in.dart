@@ -149,6 +149,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/ai-at-work/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Quality improvement and Lean',
+    about: 'The Model for Improvement and PDSA, process mapping and waste, root causes, run charts and SPC, demand and capacity, and sustaining change.',
+    modules: [
+      'assets/plans/quality-improvement/module-1.json',
+      'assets/plans/quality-improvement/module-2.json',
+      'assets/plans/quality-improvement/module-3.json',
+      'assets/plans/quality-improvement/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

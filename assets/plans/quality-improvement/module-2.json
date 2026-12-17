@@ -1,0 +1,840 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Quality improvement and Lean",
+  "goal": "Improve how work gets done: set aims, test changes with PDSA cycles, map processes, remove waste, find root causes, measure with run charts, and match capacity to demand.",
+  "overview": {
+   "job": "Admin, service improvement, project support or operations roles in the NHS or elsewhere that improve processes",
+   "personSpec": [
+    "Uses the Model for Improvement and PDSA cycles to test changes",
+    "Maps a process and finds waste and root causes",
+    "Measures improvement with run charts and SPC, and understands demand and capacity",
+    "Engages colleagues and sustains change, and knows the QSIR and Lean Six Sigma routes"
+   ],
+   "entryLevel": "No experience needed. Experience of fixing a work process helps.",
+   "hours": 14,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 4 hours\n- Module 3: about 3.5 hours\n- Module 4: about 3 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask who leads quality improvement in your organisation, join a small improvement project, and keep a short record of each change you test and what the data showed.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Process mapping, waste and root causes",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module shows you how to understand a process before changing it. You map a made-up clinic booking process, find waste using Lean's eight wastes (TIM WOODS), and look for root causes with a fishbone diagram and five whys, including a made-up fishbone for DNAs. Corporate examples use invoice processing and onboarding. Sources are the NHS QSIR tools hosted by Aqua, NHS England and the Institute for Healthcare Improvement, checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Process mapping",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can explain why you map a process before changing it.",
+      "By the end you can draw a high-level map using boxes, diamonds and arrows.",
+      "By the end you can choose who should attend a mapping session.",
+      "By the end you can use questions to find handoffs, bottlenecks and rework."
+     ],
+     "details": "## What a process map is\n\nThe QSIR tool [Mapping the process](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-mapping-the-process.pdf) says: \"Process mapping techniques can be used to create a visual representation of the patient's journey.\" The tool [Conventional process mapping](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-conventional-process-mapping.pdf) says a process map captures \"the reality of the process, exposing areas of duplication, waste, unhelpful variation and unnecessary steps.\"\n\nIt also explains why you map before you change: \"Using process mapping before making any service changes helps you gain a better understanding of how a whole patient pathway works.\" If you skip this, \"unintended consequences such as creating problems at another point in the journey may result.\"\n\n## Who should map\n\nThe mapping overview says: \"Mapping processes is a very empowering tool when it is undertaken by the staff who work the processes – the people who really know how things work.\"\n\nThe conventional mapping tool advises inviting representatives from all staff groups in the pathway, plus patients, service users and carers. It says: \"Include staff like porters and administrative staff who bring useful, different perspectives from clinical staff.\" It warns: \"The process map will only be as good as the list of people who attend\".\n\n## How to draw it\n\nThe conventional mapping tool gives this advice:\n\n- \"The best map is the simplest map that provides that insight.\"\n- \"It can be very useful to start with a high level process map of say, five to 10 steps, which you set a time limit to achieve (eg 20 minutes).\"\n- \"Define the start and end of the process you are looking at as this helps to establish scope\".\n\nYou need only three symbols. The tool uses \"a box (representing the task or activities of the process), a diamond to indicate a question or decision point and an arrow to represent the direction of flow\".\n\nFor complex processes, you can follow the high-level map with a detailed map that shows all steps and rework loops.\n\n## Questions to ask of your map\n\nThe tool lists questions, including:\n\n- \"How many steps are there?\"\n- \"How many hand offs are there?\"\n- \"Is there any duplication of work?\"\n- \"Are there any bottlenecks?\"\n- \"How much error correction/rework is being carried out?\"\n- \"How long does each step take?\"\n\nIt also says: \"Let your process map cross functional boundaries: you want to see the whole, end to end process, not just the piece of the process inside your department.\"\n\n## Value stream mapping\n\nThe QSIR tool [Value stream mapping](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-value-stream-mapping.pdf) says: \"The purpose of value stream mapping is very similar to conventional process mapping, but it usually goes into more detail and also has a specific emphasis on which steps within the process add value for the patient.\" It says: \"It is important to map the current state first before making any changes to the process or service.\" One measure it adds is lead time: \"the time it takes for a patient to move all the way through a process or value stream.\"\n\n## A made-up clinic booking process\n\nHere is a high-level map of a made-up outpatient booking process, from referral received to appointment letter sent:\n\n1. Referral arrives by email (box).\n2. Admin prints the referral and places it in a tray (box).\n3. Clinician triages the referral when free (box).\n4. Is the referral complete? (diamond). If no, admin emails the GP practice and waits (rework loop).\n5. Admin looks for a slot on the booking system (box).\n6. Admin phones the patient to agree a date (box). If no answer, retry the next day (loop).\n7. Admin posts a letter and books the slot (box).\n\nIn Lesson 2 you will look at this map for waste.\n\n## Why it matters for jobs\n\nThe conventional mapping tool says: \"This tool helps to build good working relationships within a team and across functional and organisational boundaries\". NHS England's [NHS IMPACT Operational Improvement Training Programme](https://www.england.nhs.uk/nhsimpact/nhs-impact-operational-improvement-training-programme/) page says its outpatients module covers \"optimising referrals, patient communication and clinic templating\". Course suggestion: process mapping is a practical skill to describe in admin, coordinator and project roles.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Agree the start and end points, such as referral received to appointment booked.\n2. Invite the people who do each step, including booking and reception staff.\n3. Draw a high-level map of five to 10 steps in about 20 minutes, using sticky notes.\n4. Walk the map with the team and mark handoffs, loops and waits.\n\n**In a corporate office:**\n\n1. Map invoice processing from invoice received to payment approved.\n2. Include accounts payable, the budget holder and the person who raises the purchase order.\n3. Use boxes for tasks, diamonds for decisions such as 'Does the invoice match the order?', and arrows for flow.\n4. Count steps, handoffs and rework loops, and note how long each step waits.\n\nAll names, numbers and data in this lesson are made up for practice. Never use real patient, staff or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Process map",
+       "definition": "A visual picture of how a pathway currently works, capturing the reality of the process (QSIR)."
+      },
+      {
+       "term": "High-level map",
+       "definition": "A first map of about five to 10 steps, drawn in a set time (QSIR)."
+      },
+      {
+       "term": "Decision point",
+       "definition": "A question in the process, shown as a diamond on the map (QSIR)."
+      },
+      {
+       "term": "Handoff",
+       "definition": "Where a patient's care transfers from one person or department to another (QSIR)."
+      },
+      {
+       "term": "Value stream mapping",
+       "definition": "A more detailed form of mapping that emphasises which steps add value for the patient (QSIR)."
+      },
+      {
+       "term": "Lead time",
+       "definition": "The time it takes for a patient to move all the way through a process or value stream (QSIR)."
+      },
+      {
+       "term": "Rework loop",
+       "definition": "In this course: a step that sends work back to be done again, such as returning an incomplete form."
+      }
+     ],
+     "example": "A made-up HR team maps onboarding for new starters.\n\n1. **Set the scope.** Start: offer accepted. End: new starter has a laptop and system access. Why: QSIR says to define the start and end of the process.\n2. **Invite the right people.** HR, IT, the hiring manager and a recent new starter. Why: the map is only as good as the list of people who attend.\n3. **Draw high level first.** Eight steps on sticky notes in 20 minutes. Why: QSIR suggests five to 10 steps with a time limit.\n4. **Ask questions.** They find four handoffs and a loop when the access form lacks a cost code. Why: QSIR lists handoffs and rework as questions to ask.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Conventional process mapping",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-conventional-process-mapping.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Mapping the process",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-mapping-the-process.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Value stream mapping",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-value-stream-mapping.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20
+      },
+      {
+       "type": "practice task",
+       "title": "Map a made-up clinic booking process",
+       "instructions": "Using the made-up booking steps in this lesson, or your own made-up version, draw a high-level process map on paper or in a drawing tool. Use boxes, diamonds and arrows. Mark every handoff with an H, every loop with an R and every wait with a W. Add an estimated time for each step and each wait, using made-up minutes or days.",
+       "doneWhen": "Your map has a clear start and end, 5 to 10 steps, at least one decision diamond, and marked handoffs, loops and waits.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Why map a process before changing it, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "To understand how the whole pathway works and avoid unintended consequences",
+        "To produce a poster",
+        "Because it replaces measurement",
+        "To find someone to blame"
+       ],
+       "answer": "To understand how the whole pathway works and avoid unintended consequences",
+       "explain": "The tool says mapping first avoids problems elsewhere in the journey."
+      },
+      {
+       "question": "Who does QSIR say should map the process?",
+       "kind": "choice",
+       "options": [
+        "The staff who work the processes",
+        "Only senior managers",
+        "Only external consultants",
+        "Only IT staff"
+       ],
+       "answer": "The staff who work the processes",
+       "explain": "The overview says mapping is empowering when done by staff who work the processes."
+      },
+      {
+       "question": "How many steps does QSIR suggest for a first high-level map?",
+       "kind": "choice",
+       "options": [
+        "Five to 10",
+        "50 or more",
+        "Exactly 3",
+        "As many as possible"
+       ],
+       "answer": "Five to 10",
+       "explain": "The tool suggests five to 10 steps."
+      },
+      {
+       "question": "Which symbol shows a decision point?",
+       "kind": "choice",
+       "options": [
+        "A diamond",
+        "A box",
+        "An arrow",
+        "A circle"
+       ],
+       "answer": "A diamond",
+       "explain": "QSIR uses a diamond for a question or decision point."
+      },
+      {
+       "question": "What does value stream mapping emphasise, compared with conventional mapping?",
+       "kind": "choice",
+       "options": [
+        "Which steps add value for the patient",
+        "Only costs",
+        "Only staff names",
+        "Only IT systems"
+       ],
+       "answer": "Which steps add value for the patient",
+       "explain": "The QSIR tool says this."
+      },
+      {
+       "question": "What should you define first to set the scope?",
+       "kind": "choice",
+       "options": [
+        "The start and end of the process",
+        "The budget",
+        "The software",
+        "The final solution"
+       ],
+       "answer": "The start and end of the process",
+       "explain": "QSIR says defining start and end helps establish scope."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Sketch a five-step map of making a cup of tea, with one decision diamond, in under two minutes.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Value and the eight wastes",
+     "minutes": 70,
+     "outcomes": [
+      "By the end you can explain value and waste in the QSIR sense.",
+      "By the end you can name the eight wastes using TIM WOODS.",
+      "By the end you can sort steps into value-adding, necessary and waste.",
+      "By the end you can spot waste on a process map."
+     ],
+     "details": "## What value and waste mean\n\nThe QSIR tool [Lean – Ohno’s eight wastes](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-lean-ohnos-eight-wastes.pdf) says: \"In a healthcare context, value is a combination of what is valued by patients within a care pathway and the achievement of appropriate health outcomes (linked to providing evidence-based care).\" It goes on: \"Any activity that does not contribute to this value can be classified as waste.\"\n\nIt says the eight wastes approach can help \"by enabling staff to examine their own workplace and eliminate activities that do not add value\". It adds that this \"can improve the patient experience and release time that frontline staff can reinvest in service provision.\"\n\nOne important point: \"Waste is a symptom rather than the root cause of a problem.\" Waste shows you where problems are. Lesson 3 helps you find the causes.\n\n## The eight wastes (TIM WOODS)\n\nThe tool says: \"These are the eight wastes, which can be remembered with the mnemonic TIM WOODS.\"\n\n1. **Transport.** Waste transport \"refers to the excess movement of the product, patient/service user or medical records, supplies and equipment through the process.\"\n2. **Inventory.** \"wasteful inventory is usually excessive inventory\". The tool also notes that running out of an item can cause other waste.\n3. **Motion.** \"the waste of motion refers to employees.\" Often this is walking.\n4. **Waiting.** \"waiting refers to those points in the process where nothing is happening – no value is being added.\"\n5. **Over production.** \"this is waste where an excess of a product or service is being created without there being any need for them.\" One example the tool gives is IT reporting.\n6. **Over processing.** \"doing unnecessary work or work to a higher quality than the customer requires.\"\n7. **Defects.** \"any work activities not done 'right first time'.\"\n8. **Skills.** \"not using people to the best of their abilities.\" The tool adds that this can be \"created through not engaging employees or listening to their ideas.\"\n\n## Value-adding, non-value-adding and necessary steps\n\nThe value stream mapping tool [Value stream mapping](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-value-stream-mapping.pdf) says that once the current state map is complete, \"you should be able to determine what adds value to patient care and what does not.\" It adds: \"Some steps add no value but are still necessary, such as transport.\" You should note these and aim to reduce them in the long term.\n\nIt suggests marking steps with coloured sticky dots and lists ways to improve, including to \"eliminate steps to reduce delay between them\" and \"simplify the system/process where possible\".\n\n## Waste in the made-up booking map\n\nLooking at the made-up booking map from Lesson 1:\n\n- **Waiting:** referrals sit in a tray until the clinician is free.\n- **Defects:** incomplete referrals go back to the GP practice (not right first time).\n- **Over processing:** printing an emailed referral and then filing it.\n- **Motion:** admin walks to the printer and the tray.\n- **Defects and waiting:** repeated phone calls when the patient does not answer.\n\n## Prevent waste\n\nThe tool says: \"Once you have succeeded in eliminating waste, your next step should be waste prevention.\" It also says: \"Ensure you design new services without inherently wasteful steps.\"\n\n## Why it matters for jobs\n\nThe IHI [Course Catalog](https://www.ihi.org/learn/courses/open-school/catalog) page lists a free course, \"TA 103: Increasing Value and Reducing Waste at the Point of Care\". Course suggestion: a waste walk with clear notes and a short summary is a practical piece of evidence for an improvement or operations role.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Take your booking process map and walk through it with the team.\n2. Label each step value-adding, necessary but not value-adding, or waste.\n3. Tag each waste with one of the TIM WOODS letters.\n4. Pick one waste to tackle with a PDSA cycle from Module 1.\n\n**In a corporate office:**\n\n1. Walk through invoice processing or onboarding with the people who do it.\n2. Look for waiting (invoices queued for sign-off), defects (invoices returned for missing order numbers) and over processing (printing and re-keying).\n3. Look for skills waste, such as experienced staff chasing signatures.\n4. Choose one waste and write a SMART aim for it.\n\nAll names, numbers and data in this lesson are made up for practice. Never use real patient, staff or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Value",
+       "definition": "In healthcare, a combination of what is valued by patients within a care pathway and the achievement of appropriate health outcomes (QSIR)."
+      },
+      {
+       "term": "Waste",
+       "definition": "Any activity that does not contribute to value (QSIR)."
+      },
+      {
+       "term": "TIM WOODS",
+       "definition": "A mnemonic for the eight wastes: Transport, Inventory, Motion, Waiting, Over production, Over processing, Defects, Skills (QSIR)."
+      },
+      {
+       "term": "Over processing",
+       "definition": "Doing unnecessary work or work to a higher quality than the customer requires (QSIR)."
+      },
+      {
+       "term": "Defects",
+       "definition": "Any work activities not done right first time (QSIR)."
+      },
+      {
+       "term": "Necessary non-value-adding step",
+       "definition": "A step that adds no value but is still necessary, such as transport (QSIR value stream mapping)."
+      }
+     ],
+     "example": "A made-up accounts payable team looks for waste in invoice processing.\n\n1. **Waiting.** Invoices wait an average of 4 made-up days in a manager's inbox for sign-off. Why: QSIR defines waiting as points where nothing is happening.\n2. **Defects.** 1 in 5 invoices comes back because the order number is missing. Why: defects are work not done right first time.\n3. **Over processing.** Each invoice is printed, stamped and scanned back in. Why: over processing is unnecessary work.\n4. **Skills.** A senior finance officer spends hours chasing signatures. Why: QSIR describes skills waste as not using people to the best of their abilities.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Lean – Ohno’s eight wastes",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-lean-ohnos-eight-wastes.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "How to use it",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Value stream mapping",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-value-stream-mapping.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10
+      },
+      {
+       "type": "course",
+       "title": "Course Catalog",
+       "url": "https://www.ihi.org/learn/courses/open-school/catalog",
+       "source": "Institute for Healthcare Improvement (IHI)",
+       "cost": "free (IHI account needed)",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Take Select Courses for Free"
+      },
+      {
+       "type": "practice task",
+       "title": "Find the waste in your booking map",
+       "instructions": "Take the made-up clinic booking map from Lesson 1. For each step, write V (value-adding), N (necessary but not value-adding) or W (waste). For each W, write which of the eight wastes it is, using TIM WOODS. Pick the two wastes you think cost patients the most time and write one change idea for each.",
+       "doneWhen": "Every step is labelled, each waste is matched to a TIM WOODS letter, and two change ideas are written.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to QSIR, what is waste?",
+       "kind": "choice",
+       "options": [
+        "Any activity that does not contribute to value",
+        "Any activity that costs money",
+        "Anything done by managers",
+        "Any paper form"
+       ],
+       "answer": "Any activity that does not contribute to value",
+       "explain": "The tool says this."
+      },
+      {
+       "question": "What does the W in TIM WOODS stand for?",
+       "kind": "choice",
+       "options": [
+        "Waiting",
+        "Workload",
+        "Wages",
+        "Writing"
+       ],
+       "answer": "Waiting",
+       "explain": "W is waiting."
+      },
+      {
+       "question": "Which waste refers to the movement of employees?",
+       "kind": "choice",
+       "options": [
+        "Motion",
+        "Transport",
+        "Inventory",
+        "Skills"
+       ],
+       "answer": "Motion",
+       "explain": "QSIR says motion refers to employees; transport refers to the product, patient or records."
+      },
+      {
+       "question": "An invoice returned because the order number is missing is an example of which waste?",
+       "kind": "choice",
+       "options": [
+        "Defects",
+        "Inventory",
+        "Over production",
+        "Motion"
+       ],
+       "answer": "Defects",
+       "explain": "Defects are work not done right first time."
+      },
+      {
+       "question": "What does QSIR say waste is a symptom of?",
+       "kind": "choice",
+       "options": [
+        "It is a symptom rather than the root cause of a problem",
+        "It is always the root cause",
+        "It is a sign of good performance",
+        "It is never linked to problems"
+       ],
+       "answer": "It is a symptom rather than the root cause of a problem",
+       "explain": "The tool says waste is a symptom rather than the root cause."
+      },
+      {
+       "question": "Which waste is not using people to the best of their abilities?",
+       "kind": "choice",
+       "options": [
+        "Skills",
+        "Waiting",
+        "Transport",
+        "Inventory"
+       ],
+       "answer": "Skills",
+       "explain": "QSIR defines skills waste this way."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Name all eight wastes from TIM WOODS from memory, with one office example of each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Root causes: fishbone and five whys",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can draw a fishbone diagram with four or more categories.",
+      "By the end you can use five whys on a simple problem.",
+      "By the end you can explain when five whys is not suitable.",
+      "By the end you can list common causes of DNAs from the QSIR tool."
+     ],
+     "details": "## Why look for root causes\n\nThe QSIR tool [Cause and effect (fishbone)](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-cause-and-effect-fishbone.pdf) says cause and effect analysis \"helps you to work through the possible 'underlying factors' of a problem - ie the possible contributory and causal factors (not just the symptoms), before you start to work on designing effective solutions.\"\n\nThe IHI [Quality Improvement Essentials Toolkit](https://www.ihi.org/library/tools/quality-improvement-essentials-toolkit) page describes its Cause and Effect Diagram tool, which \"helps you analyze the root causes contributing to an outcome.\"\n\n## Drawing a fishbone diagram\n\nThe QSIR tool gives these steps:\n\n1. \"Identify the problem and then consider and describe it in detail: who is involved, when and where it occurs.\" Write the problem in a box at the head of the fish.\n2. Draw \"four or more branches off the large arrow to represent main categories of potential underlying factors and label each line.\" The tool says: \"Categories may include for example: equipment, environment, procedures and people.\" It adds: \"Make sure the categories are relevant to your particular problem.\"\n3. For each category, identify possible factors and add smaller branches.\n4. Investigate the factors further, for example with data check sheets, interviews or process mapping.\n\nIts tips include: \"Aim to construct the diagram with the people involved in the problem.\" The diagram can be \"a working document that is updated as and when you collect more data\".\n\n## Five whys\n\nThe QSIR tool [Using five whys to review a simple problem](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-using-five-whys-to-review-a-simple-problem.pdf) says: \"By repeatedly asking the question 'why?' (use five as a rule of thumb), you can conduct a very superficial review of a simple problem.\" Keep asking why \"until the team agrees that they have identified a key reason for the issue\". It notes: \"This may take fewer or more than five 'whys?'\"\n\nKnow its limits. The tool says five whys \"is a very basic tool and can be completed without statistical analysis but is not suitable as a key technique to identify causal factors in a 'systems-based' patient safety incident investigation arising from a complex system.\" Use it for simple admin problems, not for patient safety investigations.\n\n## What QSIR says about DNAs\n\nThe QSIR tool [Reducing did not attends (DNAs)](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-reducing-dnas.pdf) says: \"DNAs have an enormous impact on the healthcare system in terms of increasing both costs and waiting times.\" It also says: \"The two most commonly cited reasons are patients forgetting and clerical errors or communication failures, which mean that the patient was unaware of the appointment.\"\n\nHospital factors it lists include:\n\n- \"Difficulty in cancelling appointments.\"\n- \"Poor appointment notification design.\"\n- \"Lack of notification or short notification.\"\n\nIt also says: \"Administrative staff will have a good idea of what could be improved and ideas for how to do it, but they often do not feel empowered to actually make the changes.\"\n\nAfter finding causes, test changes small. The tool reminds you: \"Remember, all improvement is change, but not all change is improvement\".\n\n## A made-up fishbone for DNAs\n\nProblem (head): 14% of made-up new-patient appointments in one clinic were DNAs last quarter.\n\n- **Methods:** letters posted only 5 days ahead; no reminder text.\n- **People:** patients unsure how to cancel; new staff not trained on recording cancellations.\n- **Environment:** clinic moved to a new building; parking is hard.\n- **Equipment:** cancellation phone line goes to voicemail after 4pm.\n\nThen ask why for one branch: Patients forget. Why? No reminder. Why? Text reminders are not set up for this clinic. Why? Nobody owns the reminder set-up.\n\n## Why it matters for jobs\n\nThe IHI [Course Catalog](https://www.ihi.org/learn/courses/open-school/catalog) page lists a course called \"PS 201: Root Cause Analyses and Actions\". NHS England's [NHS IMPACT Operational Improvement Training Programme](https://www.england.nhs.uk/nhsimpact/nhs-impact-operational-improvement-training-programme/) page says its core module covers \"practical approaches to identifying and understanding systemic problems\". Course suggestion: show that you look for causes before proposing solutions.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Write a clear problem statement with a number, place and time.\n2. Draw a fishbone with the booking and clinic team, using four or more categories.\n3. Circle the two causes the team thinks matter most, and check them with data.\n4. Use five whys only for a simple admin issue, never as a patient safety investigation.\n\n**In a corporate office:**\n\n1. Problem: 30% of made-up invoices miss the 30-day payment target in one team.\n2. Draw a fishbone with categories such as methods, people, systems and suppliers.\n3. Ask five whys for one cause, such as invoices sent to the wrong inbox.\n4. Test one change for the top cause with a PDSA cycle.\n\nAll names, numbers and data in this lesson are made up for practice. Never use real patient, staff or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Cause and effect (fishbone) diagram",
+       "definition": "A diagram that helps a team work through the possible underlying factors of a problem, not just the symptoms (QSIR)."
+      },
+      {
+       "term": "Five whys",
+       "definition": "Repeatedly asking why, with five as a rule of thumb, to review a simple problem (QSIR)."
+      },
+      {
+       "term": "Root cause",
+       "definition": "In this course: an underlying reason for a problem which, if fixed, stops the problem coming back."
+      },
+      {
+       "term": "DNA",
+       "definition": "Did not attend: patient non-attendance at an appointment (QSIR reducing DNAs tool)."
+      },
+      {
+       "term": "Problem statement",
+       "definition": "In this course: a short description of the problem, with who, where, when and how much."
+      },
+      {
+       "term": "Category",
+       "definition": "A main branch of a fishbone, such as equipment, environment, procedures or people (QSIR)."
+      }
+     ],
+     "example": "A made-up onboarding team uses five whys on a simple problem.\n\n1. **Problem.** New starters often have no email account on day one. Why: QSIR says to write down the simple problem first.\n2. **Why?** IT gets the request late. **Why?** Managers send the form after the start date is confirmed by HR. **Why?** HR confirms by letter, and managers are not copied. Why: keep asking until the team agrees on a key reason.\n3. **Key reason.** Managers are not told the start date. Why: it took three whys, which QSIR says can happen.\n4. **Next step.** Test copying managers into the confirmation for the next 4 new starters. Why: QSIR reminds you that not all change is improvement, so test it.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Cause and effect (fishbone)",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-cause-and-effect-fishbone.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "How to use it",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Using five whys to review a simple problem",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-using-five-whys-to-review-a-simple-problem.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "How to use it",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Reducing did not attends (DNAs)",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-reducing-dnas.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "How to use it",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Quality Improvement Essentials Toolkit",
+       "url": "https://www.ihi.org/library/tools/quality-improvement-essentials-toolkit",
+       "source": "Institute for Healthcare Improvement (IHI)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Highlights"
+      },
+      {
+       "type": "video",
+       "title": "IHI's QI Essentials Toolkit",
+       "url": "https://www.youtube.com/watch?v=r-3jveJ-uBA",
+       "source": "Institute for Healthcare Improvement (IHI) on YouTube",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 2,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "practice task",
+       "title": "Draw a fishbone for made-up DNAs",
+       "instructions": "Use this made-up problem: a clinic had 14% DNAs for new patients last quarter. Draw a fishbone with at least four categories, for example methods, people, environment and equipment. Add at least three possible causes on each branch, using the QSIR DNA tool's lists for ideas. Choose one cause and ask why up to five times. Then write one change idea you could test with a PDSA cycle.",
+       "doneWhen": "Your fishbone has a clear problem statement, at least four categories with three causes each, one five-whys chain and one change idea.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the first step in drawing a fishbone, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "Identify the problem and describe it in detail",
+        "Draw the categories",
+        "Choose a solution",
+        "Collect a year of data"
+       ],
+       "answer": "Identify the problem and describe it in detail",
+       "explain": "The tool starts with identifying and describing the problem."
+      },
+      {
+       "question": "How many main branches does QSIR suggest for a fishbone?",
+       "kind": "choice",
+       "options": [
+        "Four or more",
+        "Exactly one",
+        "Exactly two",
+        "Twenty"
+       ],
+       "answer": "Four or more",
+       "explain": "The tool says four or more branches."
+      },
+      {
+       "question": "When is five whys not suitable, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "As a key technique in a systems-based patient safety incident investigation",
+        "For a simple admin problem",
+        "When a team agrees the problem",
+        "When the problem is written down"
+       ],
+       "answer": "As a key technique in a systems-based patient safety incident investigation",
+       "explain": "The tool says it is not suitable for this."
+      },
+      {
+       "question": "What are the two most commonly cited reasons for DNAs, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "Patients forgetting, and clerical errors or communication failures",
+        "Bad weather and traffic",
+        "Staff sickness and holidays",
+        "Cost and parking"
+       ],
+       "answer": "Patients forgetting, and clerical errors or communication failures",
+       "explain": "The DNA tool names these two."
+      },
+      {
+       "question": "Who does the QSIR DNA tool say has a good idea of what could be improved?",
+       "kind": "choice",
+       "options": [
+        "Administrative staff",
+        "Only consultants",
+        "Only the board",
+        "Only patients who did not attend"
+       ],
+       "answer": "Administrative staff",
+       "explain": "The tool says administrative staff will have a good idea."
+      },
+      {
+       "question": "Must five whys always take exactly five questions?",
+       "kind": "choice",
+       "options": [
+        "No, it may take fewer or more",
+        "Yes, always five",
+        "It must take ten",
+        "It must take one"
+       ],
+       "answer": "No, it may take fewer or more",
+       "explain": "QSIR says it may take fewer or more than five."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Ask five whys out loud for a made-up office problem, such as a late monthly report, and state the key reason you reach.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers process mapping, value and the eight wastes, and root causes with fishbone diagrams and five whys. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 2 capstone: from map to cause",
+       "instructions": "Using only made-up details, take one process (clinic booking, invoice processing or onboarding). Draw a high-level map, label three wastes with TIM WOODS letters, then draw a fishbone for the biggest problem you find and pick one cause to test.",
+       "doneWhen": "You have a map with 5 to 10 steps, three labelled wastes, a fishbone with four or more categories, and one cause with a change idea.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does QSIR say a process map exposes?",
+       "kind": "choice",
+       "options": [
+        "Duplication, waste, unhelpful variation and unnecessary steps",
+        "Staff salaries",
+        "Patient diagnoses",
+        "Building plans"
+       ],
+       "answer": "Duplication, waste, unhelpful variation and unnecessary steps",
+       "explain": "The conventional mapping tool says this.",
+       "topic": "Process mapping"
+      },
+      {
+       "question": "Which staff does QSIR say to include in mapping for different perspectives?",
+       "kind": "choice",
+       "options": [
+        "Porters and administrative staff",
+        "Only consultants",
+        "Only external auditors",
+        "Nobody outside the department"
+       ],
+       "answer": "Porters and administrative staff",
+       "explain": "The tool names porters and administrative staff.",
+       "topic": "Process mapping"
+      },
+      {
+       "question": "According to QSIR, what is the best map?",
+       "kind": "choice",
+       "options": [
+        "The simplest map that provides insight",
+        "The largest map",
+        "The most colourful map",
+        "A map drawn by one person alone"
+       ],
+       "answer": "The simplest map that provides insight",
+       "explain": "The tool says the best map is the simplest one that gives insight.",
+       "topic": "Process mapping"
+      },
+      {
+       "question": "Which symbol shows the direction of flow?",
+       "kind": "choice",
+       "options": [
+        "An arrow",
+        "A diamond",
+        "A box",
+        "A star"
+       ],
+       "answer": "An arrow",
+       "explain": "QSIR uses an arrow for direction of flow.",
+       "topic": "Process mapping"
+      },
+      {
+       "question": "What does QSIR say about crossing department boundaries in a map?",
+       "kind": "choice",
+       "options": [
+        "Let your map cross functional boundaries to see the whole process",
+        "Map only your own department",
+        "Never include other teams",
+        "Boundaries do not matter"
+       ],
+       "answer": "Let your map cross functional boundaries to see the whole process",
+       "explain": "The tool says to see the whole, end to end process.",
+       "topic": "Process mapping"
+      },
+      {
+       "question": "What should you map first in value stream mapping?",
+       "kind": "choice",
+       "options": [
+        "The current state",
+        "The future state",
+        "The budget",
+        "The staff rota"
+       ],
+       "answer": "The current state",
+       "explain": "QSIR says to map the current state first.",
+       "topic": "Process mapping"
+      },
+      {
+       "question": "What is lead time, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "The time it takes for a patient to move all the way through a process",
+        "The time a manager leads a meeting",
+        "The time to train staff",
+        "The length of a phone call"
+       ],
+       "answer": "The time it takes for a patient to move all the way through a process",
+       "explain": "This is QSIR's definition.",
+       "topic": "Process mapping"
+      },
+      {
+       "question": "Which mnemonic does QSIR give for the eight wastes?",
+       "kind": "choice",
+       "options": [
+        "TIM WOODS",
+        "SMART",
+        "PDSA",
+        "RAG"
+       ],
+       "answer": "TIM WOODS",
+       "explain": "QSIR gives TIM WOODS.",
+       "topic": "Value and the eight wastes"
+      },
+      {
+       "question": "Which waste is doing work to a higher quality than the customer requires?",
+       "kind": "choice",
+       "options": [
+        "Over processing",
+        "Over production",
+        "Waiting",
+        "Motion"
+       ],
+       "answer": "Over processing",
+       "explain": "QSIR defines over processing this way.",
+       "topic": "Value and the eight wastes"
+      },
+      {
+       "question": "Which waste is creating more of a product or service than is needed?",
+       "kind": "choice",
+       "options": [
+        "Over production",
+        "Over processing",
+        "Skills",
+        "Defects"
+       ],
+       "answer": "Over production",
+       "explain": "QSIR defines over production this way.",
+       "topic": "Value and the eight wastes"
+      },
+      {
+       "question": "Excess stock in a store cupboard is an example of which waste?",
+       "kind": "choice",
+       "options": [
+        "Inventory",
+        "Motion",
+        "Skills",
+        "Defects"
+       ],
+       "answer": "Inventory",
+       "explain": "QSIR says wasteful inventory is usually excessive inventory.",
+       "topic": "Value and the eight wastes"
+      },
+      {
+       "question": "What does QSIR say about steps that add no value but are still necessary?",
+       "kind": "choice",
+       "options": [
+        "Note them and aim to reduce or eliminate them in the long term",
+        "Remove them today",
+        "They count as value",
+        "Ignore them"
+       ],
+       "answer": "Note them and aim to reduce or eliminate them in the long term",
+       "explain": "The value stream mapping tool says this.",
+       "topic": "Value and the eight wastes"
+      },
+      {
+       "question": "After eliminating waste, what does QSIR say should come next?",
+       "kind": "choice",
+       "options": [
+        "Waste prevention",
+        "A new budget",
+        "Staff cuts",
+        "Stopping all measurement"
+       ],
+       "answer": "Waste prevention",
+       "explain": "The tool says the next step should be waste prevention.",
+       "topic": "Value and the eight wastes"
+      },
+      {
+       "question": "Which IHI course does the catalogue list as free and about value and waste?",
+       "kind": "choice",
+       "options": [
+        "TA 103: Increasing Value and Reducing Waste at the Point of Care",
+        "QI 105",
+        "PS 202",
+        "L 201"
+       ],
+       "answer": "TA 103: Increasing Value and Reducing Waste at the Point of Care",
+       "explain": "TA 103 is one of the free courses.",
+       "topic": "Value and the eight wastes"
+      },
+      {
+       "question": "What does cause and effect analysis help you find, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "The possible underlying factors of a problem, not just the symptoms",
+        "Who to blame",
+        "The cheapest solution",
+        "A new aim"
+       ],
+       "answer": "The possible underlying factors of a problem, not just the symptoms",
+       "explain": "This is QSIR's description.",
+       "topic": "Root causes: fishbone and five whys"
+      },
+      {
+       "question": "Which are example fishbone categories in the QSIR tool?",
+       "kind": "choice",
+       "options": [
+        "Equipment, environment, procedures and people",
+        "Red, amber and green",
+        "Plan, do, study and act",
+        "Monday to Friday"
+       ],
+       "answer": "Equipment, environment, procedures and people",
+       "explain": "The tool gives these examples.",
+       "topic": "Root causes: fishbone and five whys"
+      },
+      {
+       "question": "Who does QSIR say to build the fishbone with?",
+       "kind": "choice",
+       "options": [
+        "The people involved in the problem",
+        "Only the project lead",
+        "Only external experts",
+        "Nobody"
+       ],
+       "answer": "The people involved in the problem",
+       "explain": "The tips say construct it with the people involved.",
+       "topic": "Root causes: fishbone and five whys"
+      },
+      {
+       "question": "How does QSIR describe a five whys review?",
+       "kind": "choice",
+       "options": [
+        "A very superficial review of a simple problem",
+        "A full patient safety investigation",
+        "A statistical test",
+        "A legal process"
+       ],
+       "answer": "A very superficial review of a simple problem",
+       "explain": "The tool says it is a very superficial review of a simple problem.",
+       "topic": "Root causes: fishbone and five whys"
+      },
+      {
+       "question": "Which is a hospital factor for DNAs listed by QSIR?",
+       "kind": "choice",
+       "options": [
+        "Difficulty in cancelling appointments",
+        "Too many car parks",
+        "Too many reminders",
+        "Free parking"
+       ],
+       "answer": "Difficulty in cancelling appointments",
+       "explain": "The DNA tool lists this.",
+       "topic": "Root causes: fishbone and five whys"
+      },
+      {
+       "question": "What does the QSIR DNA tool say about change and improvement?",
+       "kind": "choice",
+       "options": [
+        "All improvement is change, but not all change is improvement",
+        "All change is improvement",
+        "Change is never needed",
+        "Improvement needs no testing"
+       ],
+       "answer": "All improvement is change, but not all change is improvement",
+       "explain": "The tool says this before advising small tests.",
+       "topic": "Root causes: fishbone and five whys"
+      },
+      {
+       "question": "According to QSIR, what impact do DNAs have?",
+       "kind": "choice",
+       "options": [
+        "They increase both costs and waiting times",
+        "They reduce costs",
+        "They have no impact",
+        "They only affect staff rotas"
+       ],
+       "answer": "They increase both costs and waiting times",
+       "explain": "The tool says DNAs increase both costs and waiting times.",
+       "topic": "Root causes: fishbone and five whys"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

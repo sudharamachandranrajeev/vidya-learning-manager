@@ -1,0 +1,882 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Quality improvement and Lean",
+  "goal": "Improve how work gets done: set aims, test changes with PDSA cycles, map processes, remove waste, find root causes, measure with run charts, and match capacity to demand.",
+  "overview": {
+   "job": "Admin, service improvement, project support or operations roles in the NHS or elsewhere that improve processes",
+   "personSpec": [
+    "Uses the Model for Improvement and PDSA cycles to test changes",
+    "Maps a process and finds waste and root causes",
+    "Measures improvement with run charts and SPC, and understands demand and capacity",
+    "Engages colleagues and sustains change, and knows the QSIR and Lean Six Sigma routes"
+   ],
+   "entryLevel": "No experience needed. Experience of fixing a work process helps.",
+   "hours": 14,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 4 hours\n- Module 3: about 3.5 hours\n- Module 4: about 3 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask who leads quality improvement in your organisation, join a small improvement project, and keep a short record of each change you test and what the data showed.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Measuring improvement and demand and capacity",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module shows you how to measure improvement and plan clinic capacity. You choose outcome, process, structure and balancing measures, build a run chart from made-up weekly counts and apply the four run chart rules, learn what SPC adds, and use demand, capacity, activity and backlog to see why clinics can waste slots and still have growing waiting lists. It links to the Vidya course *Data skills at work: Excel, Power BI and SQL*. Sources are the NHS QSIR tools hosted by Aqua, NHS England and Microsoft Support, checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "Measures for improvement",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain how measurement for improvement differs from research.",
+      "By the end you can name outcome, process, structure and balancing measures.",
+      "By the end you can list the seven steps to measurement for improvement.",
+      "By the end you can write an operational definition for a measure."
+     ],
+     "details": "## Why measure for improvement\n\nThe QSIR tool [Measurement for improvement – an overview](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-measurement-for-improvement-overview.pdf) says: \"Measurement for improvement is designed to underpin service improvement\". It adds: \"It does not seek to prove or disprove whether clinical interventions work, it seeks to determine how we make evidence-based practice work and whether any changes made were an improvement.\"\n\nThe tool says: \"There are three main reasons why we measure: research, accountability and improvement\". Knowing which one you are doing shapes what data you collect and how often.\n\nIts key points to remember include:\n\n- \"Seek usefulness and not perfection\"\n- \"Measure just enough to get to the next step\"\n- \"The goal is improvement and not the measurement system.\"\n- \"Make measurement part of the daily routine\"\n\n## Four types of measure\n\nThe QSIR tool [A model for measuring quality care](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-measuring-quality-care.pdf) says: \"The three components are structure, process and outcomes. Measurement for improvement has an additional component – balancing measures.\"\n\n- **Outcome measures:** \"these reflect the impact on the patient and demonstrate the end result of your improvement work\".\n- **Process measures:** \"these reflect the way your systems and processes work to deliver the desired outcome.\"\n- **Structure measures:** \"these reflect the attributes of the service/provider such as staff to patient ratios and operating times of the service.\"\n- **Balancing measures:** \"these reflect unintended and/or wider consequences of the change that can be positive or negative.\"\n\nThe tool gives an example: \"An example of a balancing measure would be monitoring emergency re-admission rates following initiatives to reduce length of stay.\" It says balancing measures \"can often be identified by listening to the sceptics and their concerns.\"\n\nIt also explains why you need more than one type: \"If you measure just outcomes, you cannot be sure the changes actually occurred in practice and therefore cannot link the improvements to outcomes.\"\n\n## Seven steps to measurement\n\nThe QSIR tool [Seven steps to measurement for improvement](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-seven-steps-to-measurement-for-improvement.pdf) says the model \"was designed to complement the Model for Improvement and PDSA cycle.\" The seven steps are:\n\n1. Decide your aim and objectives\n2. Choose your measures\n3. Define measures\n4. Collect your data\n5. Analyse and present your data over time\n6. Review your data to understand what it is telling you\n7. Keep going!\n\nFor step 2, it says: \"A few good measures are better than lots of 'just in case' measures.\"\n\nFor step 3, it says: \"Measures require an operational definition – a description of what to measure and the procedures to follow in order to collect the data consistently.\" It asks two questions:\n\n- \"Repeatability – can the individual who created the definition understand it and repeat it?\"\n- \"Reproducibility – can another individual who is not the creator reproduce the definition that you have created?\"\n\n## Made-up measures for unused short-notice slots\n\n- **Outcome:** number of unused short-notice slots per week.\n- **Process:** percentage of freed slots offered to a patient within 2 hours.\n- **Structure:** number of clerk hours a day set aside for the call list.\n- **Balancing:** number of patients who complain that they were called too often.\n\nOperational definition for the outcome measure: a slot freed by a cancellation received less than 48 hours before the appointment that is still empty at the appointment time, counted each Friday from the booking system.\n\n## Why it matters for jobs\n\nThe QSIR seven steps tool's measurement checklist asks: \"Who owns this measure?\" It also gives \"create run chart or bar chart in Excel\" as an example of presenting results. If you have studied the Vidya course *Data skills at work: Excel, Power BI and SQL*, you can reuse its spreadsheet skills here. Course suggestion: in interviews, explain one measure you defined and how you made sure others could collect it the same way.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Write one outcome, one process and one balancing measure for your aim.\n2. Write an operational definition for each, including where the data comes from.\n3. Ask a colleague to read the definition and say how they would count it.\n4. Collect weekly, using data your booking system already holds where you can.\n\n**In a corporate office:**\n\n1. For invoice processing, choose an outcome such as the percentage paid within 30 days.\n2. Add a process measure, such as days from receipt to approval, and a balancing measure, such as supplier queries.\n3. Define each measure so that another analyst would count it the same way.\n4. Agree who owns each measure and how often it is reviewed.\n\nAll names, numbers and data in this lesson are made up for practice. Never use real patient, staff or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Outcome measure",
+       "definition": "A measure that reflects the impact on the patient and the end result of your improvement work (QSIR)."
+      },
+      {
+       "term": "Process measure",
+       "definition": "A measure that reflects the way your systems and processes work to deliver the desired outcome (QSIR)."
+      },
+      {
+       "term": "Structure measure",
+       "definition": "A measure of the attributes of the service or provider, such as staff to patient ratios (QSIR)."
+      },
+      {
+       "term": "Balancing measure",
+       "definition": "A measure of unintended or wider consequences of the change, positive or negative (QSIR)."
+      },
+      {
+       "term": "Operational definition",
+       "definition": "A description of what to measure and the procedures to follow in order to collect the data consistently (QSIR)."
+      },
+      {
+       "term": "Measurement for improvement",
+       "definition": "Measurement designed to underpin service improvement, checking whether changes were an improvement (QSIR)."
+      }
+     ],
+     "example": "A made-up onboarding team picks measures.\n\n1. **Outcome.** Percentage of new starters with full system access on day one. Why: QSIR says outcome measures show the end result of the improvement work.\n2. **Process.** Percentage of access requests sent to IT 10 working days before the start date. Why: process measures reflect how the system works to deliver the outcome.\n3. **Balancing.** IT team overtime hours. Why: balancing measures look for unintended consequences.\n4. **Definition test.** A second HR officer counts last month's data from the written definition and gets the same answer. Why: QSIR asks whether another person can reproduce the definition.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "A model for measuring quality care",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-measuring-quality-care.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Seven steps to measurement for improvement",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-seven-steps-to-measurement-for-improvement.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Measurement for improvement – an overview",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-measurement-for-improvement-overview.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "How to use it"
+      },
+      {
+       "type": "practice task",
+       "title": "Write measures for unused short-notice slots",
+       "instructions": "For the made-up clinic aim from Module 1, write one outcome, one process, one structure and one balancing measure. For each, write an operational definition: what is counted, where the data comes from, when it is collected and who collects it. Swap definitions with a friend or read them aloud, and fix any part that could be counted two ways.",
+       "doneWhen": "You have four measures of the right types, and each has a definition another person could follow.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does QSIR say measurement for improvement does not seek to do?",
+       "kind": "choice",
+       "options": [
+        "Prove or disprove whether clinical interventions work",
+        "Check whether changes were an improvement",
+        "Support service improvement",
+        "Use data"
+       ],
+       "answer": "Prove or disprove whether clinical interventions work",
+       "explain": "The tool says this directly."
+      },
+      {
+       "question": "Which type of measure looks for unintended consequences?",
+       "kind": "choice",
+       "options": [
+        "Balancing measure",
+        "Outcome measure",
+        "Structure measure",
+        "Process measure"
+       ],
+       "answer": "Balancing measure",
+       "explain": "QSIR defines balancing measures this way."
+      },
+      {
+       "question": "Staff to patient ratio is an example of which type of measure?",
+       "kind": "choice",
+       "options": [
+        "Structure",
+        "Outcome",
+        "Balancing",
+        "Process"
+       ],
+       "answer": "Structure",
+       "explain": "QSIR gives this as a structure measure."
+      },
+      {
+       "question": "What does QSIR say about the number of measures?",
+       "kind": "choice",
+       "options": [
+        "A few good measures are better than lots of just in case measures",
+        "More measures are always better",
+        "Use only one measure ever",
+        "Measures are optional"
+       ],
+       "answer": "A few good measures are better than lots of just in case measures",
+       "explain": "The seven steps tool says this."
+      },
+      {
+       "question": "What is the first of the seven steps?",
+       "kind": "choice",
+       "options": [
+        "Decide your aim and objectives",
+        "Collect your data",
+        "Keep going",
+        "Define measures"
+       ],
+       "answer": "Decide your aim and objectives",
+       "explain": "Step 1 is deciding your aim and objectives."
+      },
+      {
+       "question": "What does reproducibility ask?",
+       "kind": "choice",
+       "options": [
+        "Can another person reproduce the definition you created?",
+        "Can the data be deleted?",
+        "Can the measure be hidden?",
+        "Can the chart be printed?"
+       ],
+       "answer": "Can another person reproduce the definition you created?",
+       "explain": "QSIR asks whether someone who is not the creator can reproduce it."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Give one outcome, one process and one balancing measure for speeding up invoice approval, in under a minute.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "Run charts and SPC",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can explain common cause and special cause variation.",
+      "By the end you can draw a run chart with a median line.",
+      "By the end you can apply the four run chart rules.",
+      "By the end you can explain what an SPC chart adds."
+     ],
+     "details": "## Run charts\n\nThe QSIR tool [Run charts](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-run-charts.pdf) says: \"Run charts are displays of time-series data shown in graph form and are very useful tools for improvement work\". One advantage is that \"they preserve the time order of the data unlike statistical significance tests, which generally compare aggregated sets of data.\"\n\nIt explains two kinds of variation:\n\n- \"Common-cause variation is normal, random variation.\"\n- \"Special-cause variation is shown when changes in the pattern of data can be assigned to a specific cause ie performance is unpredictable.\"\n\nHow to draw one:\n\n1. \"Plot data in time order\". Time goes on the horizontal axis.\n2. \"Calculate and display the median as a line.\" The tool says: \"The median isn't influenced by extreme values in the data.\"\n3. Analyse the chart using the rules below.\n\n## The four run chart rules\n\n- **Shift:** \"Seven or more consecutive points either all above or all below the median.\" Points on the median do not count and do not break the shift.\n- **Trend:** \"Seven or more consecutive points all going up or all going down.\"\n- **Runs:** \"Special cause variation can be indicated by too many or too few runs.\" To count runs: \"count the number of times the line connecting the data points crosses the median and add one to that number.\"\n- **Astronomical point:** \"An astronomical data point is one that is obviously different from the rest of the points\". The tool adds: \"Don't confuse them with the highest and lowest data points – every chart has those.\"\n\nThe tool also says to \"keep a record of external factors and events that may influence the outcomes\".\n\n## SPC charts\n\nThe QSIR tool [Statistical process control](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-statistical-process-control.pdf) says: \"An SPC chart has an average line (mean or median – the mean is most often used in SPC charts) and two control lines above and below the average line\". It suggests \"a minimum of 25 data points or more ideally\". The first of its four rules is: \"any single point outside the control limits\".\n\nIt also says: \"It is also perfectly normal for a process to show no signs of special cause variation.\" And: \"Generally we use specialist software to create SPC charts, but charts can also be easily created using MS Excel.\"\n\nNHS England's [Making data count](https://www.england.nhs.uk/publication/making-data-count/) publication says its guides \"will show you how to make better use of your data\". The guide [Making data count - getting started](https://www.england.nhs.uk/wp-content/uploads/2019/12/making-data-count-getting-started-2019.pdf) says \"there is strong evidence that better decisions are made when using SPC rather than 'simple' techniques such as the popular RAG approach.\" It warns: \"All too often, we overreact to variation which is normal\". On how many points make a shift, it says: \"Most people use between seven and nine points.\" Course suggestion: agree your rule before you look at the data.\n\n## Building a run chart in Excel\n\nMicrosoft's page [MEDIAN function](https://support.microsoft.com/en-us/office/median-function-d0916313-4753-414c-8537-ce85bdd967d2) says the MEDIAN function \"Returns the median of the given numbers.\" Its syntax is MEDIAN(number1, [number2], ...). The page [Create a chart from start to finish](https://support.microsoft.com/en-us/office/create-a-chart-from-start-to-finish-0baf399e-dd61-4e18-8a73-b3fd5d5680c2) says: \"Select data for the chart.\" Then: \"Select Insert > Recommended Charts.\"\n\nMade-up weekly counts of unused short-notice slots (weeks 1 to 20): 12, 14, 11, 13, 12, 15, 10, 13, 12, 14, then after a change in week 11: 9, 8, 10, 7, 8, 6, 9, 7, 8, 7.\n\n1. Put weeks in column A and counts in column B, rows 2 to 21.\n2. In column C, put the median of B2:B21 in every row. The median here is 10.\n3. Select columns A to C and insert a line chart.\n4. Apply the rules. Week 7 and week 13 sit on the median, so skip them. Weeks 11 to 20 give 9 points below the median in a row. That is a shift.\n\nIf you have studied the Vidya course *Data skills at work: Excel, Power BI and SQL*, its Excel lessons will help you build this faster.\n\n## Why it matters for jobs\n\nThe Making Data Count guide says: \"Many start their development in Microsoft Excel which allows you to create formulas and do calculations quickly.\" NHS England's [Service level demand and capacity planning](https://www.england.nhs.uk/ourwork/demand-and-capacity/service-level-demand-and-capacity-planning/) page includes a short SPC video. Course suggestion: a clear run chart with a short note on what changed and when is a strong piece of evidence in a report.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Collect your weekly count for at least 10 weeks before a change, if you can.\n2. Plot it as a run chart with the median, and annotate the week of each change.\n3. Check the four rules before you claim improvement.\n4. Ask your information or business intelligence team whether they use SPC software.\n\n**In a corporate office:**\n\n1. Plot weekly invoices paid late, or new starters without access on day one.\n2. Add the median line with the MEDIAN function.\n3. Annotate events such as a system outage or a new form.\n4. Look for a shift, a trend, too few or too many runs, or an astronomical point.\n\nAll names, numbers and data in this lesson are made up for practice. Never use real patient, staff or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Run chart",
+       "definition": "A display of time-series data in graph form, with the median as a centre line (QSIR)."
+      },
+      {
+       "term": "Median",
+       "definition": "The number in the middle of a set of numbers (Microsoft Support)."
+      },
+      {
+       "term": "Common cause variation",
+       "definition": "Normal, random variation (QSIR)."
+      },
+      {
+       "term": "Special cause variation",
+       "definition": "Variation where changes in the pattern can be assigned to a specific cause (QSIR)."
+      },
+      {
+       "term": "Shift",
+       "definition": "Seven or more consecutive points all above or all below the median (QSIR run charts)."
+      },
+      {
+       "term": "Trend",
+       "definition": "Seven or more consecutive points all going up or all going down (QSIR run charts)."
+      },
+      {
+       "term": "SPC chart",
+       "definition": "A chart with an average line and two control lines above and below it (QSIR)."
+      }
+     ],
+     "example": "A made-up finance team plots invoices paid late each week.\n\n1. **Plot.** 16 weeks of made-up counts, in time order. Why: QSIR says to plot data in time order.\n2. **Median.** They add the median line using the MEDIAN function. Why: QSIR uses the median as the centre line.\n3. **Annotate.** They mark week 9, when a new approval rule started. Why: QSIR says to keep a record of external factors and events.\n4. **Rules.** Weeks 9 to 16 are all below the median: 8 points in a row. Why: seven or more points below the median is a shift.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Run charts",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-run-charts.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Statistical process control",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-statistical-process-control.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Making data count - getting started",
+       "url": "https://www.england.nhs.uk/wp-content/uploads/2019/12/making-data-count-getting-started-2019.pdf",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 30
+      },
+      {
+       "type": "article",
+       "title": "MEDIAN function",
+       "url": "https://support.microsoft.com/en-us/office/median-function-d0916313-4753-414c-8537-ce85bdd967d2",
+       "source": "Microsoft Support",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Create a chart from start to finish",
+       "url": "https://support.microsoft.com/en-us/office/create-a-chart-from-start-to-finish-0baf399e-dd61-4e18-8a73-b3fd5d5680c2",
+       "source": "Microsoft Support",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Create a chart"
+      },
+      {
+       "type": "video",
+       "title": "Service level demand and capacity planning",
+       "url": "https://www.england.nhs.uk/ourwork/demand-and-capacity/service-level-demand-and-capacity-planning/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 4,
+       "section": "Statistical Process Control (SPC)",
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "practice task",
+       "title": "Make a run chart from made-up weekly counts",
+       "instructions": "Use the 20 made-up weekly counts in this lesson. Build a run chart in Excel, Google Sheets or LibreOffice, or on paper: weeks on the horizontal axis, counts on the vertical axis, and a median line. Mark week 11 as the change. Apply all four rules and write two sentences: what the chart shows, and whether you would call it an improvement.",
+       "doneWhen": "Your chart is in time order, the median is 10, the change is marked, and you identify the shift in weeks 11 to 20.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What centre line does a run chart use?",
+       "kind": "choice",
+       "options": [
+        "The median",
+        "The maximum",
+        "The target",
+        "The first value"
+       ],
+       "answer": "The median",
+       "explain": "QSIR says to calculate and display the median as a line."
+      },
+      {
+       "question": "What is a shift on a run chart?",
+       "kind": "choice",
+       "options": [
+        "Seven or more consecutive points all above or all below the median",
+        "Two points above the median",
+        "Any high point",
+        "A change of staff"
+       ],
+       "answer": "Seven or more consecutive points all above or all below the median",
+       "explain": "This is QSIR's rule one."
+      },
+      {
+       "question": "What happens to points that fall on the median when counting a shift?",
+       "kind": "choice",
+       "options": [
+        "They do not count and do not break the shift",
+        "They break the shift",
+        "They count twice",
+        "The chart is invalid"
+       ],
+       "answer": "They do not count and do not break the shift",
+       "explain": "QSIR says points on the median do not count."
+      },
+      {
+       "question": "How do you count the number of runs?",
+       "kind": "choice",
+       "options": [
+        "Count how many times the line crosses the median and add one",
+        "Count all points",
+        "Count points above the median",
+        "Count the weeks"
+       ],
+       "answer": "Count how many times the line crosses the median and add one",
+       "explain": "This is QSIR's easy way to count runs."
+      },
+      {
+       "question": "What is the first SPC rule in the QSIR tool?",
+       "kind": "choice",
+       "options": [
+        "Any single point outside the control limits",
+        "Any point above the mean",
+        "Two points in a row",
+        "No points at all"
+       ],
+       "answer": "Any single point outside the control limits",
+       "explain": "Rule 1 is a point outside the control limits."
+      },
+      {
+       "question": "What does the Making Data Count guide say gives better decisions than RAG?",
+       "kind": "choice",
+       "options": [
+        "SPC",
+        "Pie charts",
+        "Averages only",
+        "Gut feeling"
+       ],
+       "answer": "SPC",
+       "explain": "The guide says there is strong evidence for SPC over RAG."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Look at any made-up line of 12 weekly numbers and state whether it shows a shift or a trend, explaining why in one sentence.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Demand and capacity for clinics",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can define demand, capacity, activity and backlog.",
+      "By the end you can convert capacity from minutes into patients.",
+      "By the end you can explain why planning on averages underestimates capacity.",
+      "By the end you can explain how unused slots and a growing backlog can exist together."
+     ],
+     "details": "## Why demand and capacity matters\n\nNHS England's page [Why demand and capacity matters](https://www.england.nhs.uk/ourwork/demand-and-capacity/why-demand-and-capacity-matters/) says: \"The mismatch between demand and capacity is one of the main reasons why waiting lists or backlogs develop and waiting times increase.\"\n\nThe QSIR tool [Demand and capacity – a comprehensive guide](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-demand-and-capacity-a-comprehensive-guide.pdf) puts it simply: \"Delays within systems occur when flow into the system is greater than flow out of the system.\"\n\n## Four things to measure\n\nThe QSIR guide asks you to \"Define and identify demand, capacity, activity and backlog for the service.\"\n\n- **Demand (what we should be doing):** \"All the requests/referrals coming in from all sources, both electronic and paper-based, and what resources they need (equipment time, staff time, room time) to be dealt with.\"\n- **Capacity (what we could be doing):** \"This refers to the resources available to do work.\"\n- **Activity (what we are actually doing):** \"This refers to all the work done.\" The guide warns that activity data \"should not be used instead of true capacity or demand data.\"\n- **Backlog (what we should have done):** \"This is previous demand that has not yet been dealt with, showing itself as a backlog of work.\" It adds: \"A backlog is different to a waiting list, in that a backlog is unsustainable\".\n\nThe guide says that \"if patient choice does not match the capacity provided, then it is possible that the backlog for a service could grow despite having unused clinic slots.\"\n\n## Measure in the same units\n\nThe guide says the four measures \"should all be measured in the same units for the same period of time, for example hourly, over a 24 hour period, weekly or monthly.\"\n\nIt shows how to convert capacity to patients: \"So, if a patient takes 20 minutes to process, then the capacity is 960/20, which equates to 48 patients.\" It shows backlog in minutes too: \"100 patients on the waiting list multiplied by 20 minute treatment time each equals a 2,000-minute (33.3 hours) waiting list.\"\n\n## Do not plan on averages\n\nThe QSIR tool [Demand and capacity – an overview](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-demand-and-capacity-an-overview.pdf) says: \"Often planning service provision based on data that has been averaged will lead to underestimating the amount of capacity that is required.\" It also says: \"Measure what actually happens – rather than what you think happens or what is supposed to happen.\"\n\nThe comprehensive guide says: \"It is important to flex capacity as much as possible to meet demand, and not plan around averages.\" It adds: \"Capacity should be set at a specific percentile of demand.\" The percentile \"will depend on the urgency profile and size of demand for your service; usually it will be somewhere between the 65th and 85th centile.\"\n\n## Bottlenecks and constraints\n\nThe guide says: \"The constraint is often a lack of availability of a specific skill or piece of equipment\". It also says: \"Backlogs usually occur before the constraint in the process map\".\n\n## Made-up weekly figures for one clinic\n\n| Week | Demand (new referrals) | Capacity (slots) | Activity (seen) | Unused slots |\n|---|---|---|---|---|\n| 1 | 42 | 40 | 34 | 6 |\n| 2 | 38 | 40 | 33 | 7 |\n| 3 | 45 | 40 | 35 | 5 |\n| 4 | 41 | 40 | 32 | 8 |\n\nAverage demand is 41.5, above capacity of 40, yet slots go unused. The backlog grows on two counts: demand is above capacity, and unused slots waste some of the capacity there is. Lessons from Modules 1 and 2 (short-notice call lists, fewer DNAs) attack the unused slots. Demand and capacity work checks whether 40 slots is enough.\n\n## Free training from NHS England\n\nNHS England's [Service level demand and capacity planning](https://www.england.nhs.uk/ourwork/demand-and-capacity/service-level-demand-and-capacity-planning/) page has short videos on ideal waiting list size, percentiles and SPC. It says introductory training \"is available via the e-learning for healthcare website and covers all the basics of demand and capacity modelling\".\n\n## Why it matters for jobs\n\nNHS England's [Why demand and capacity matters](https://www.england.nhs.uk/ourwork/demand-and-capacity/why-demand-and-capacity-matters/) page says demand and capacity can help ensure your service is staffed effectively, leading to \"Less pressure on staff and enhanced morale\". Course suggestion: if you work in outpatients or booking, learning to read demand and capacity charts helps you take part in planning meetings.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask your service or information team for weekly demand, capacity, activity and waiting list figures for one clinic.\n2. Put them in the same units for the same weeks, on one chart.\n3. Count unused slots each week as part of the picture.\n4. Watch the NHS England videos before you talk about percentiles.\n\n**In a corporate office:**\n\n1. For invoice processing, count invoices received (demand), invoices the team can process (capacity), invoices processed (activity) and invoices waiting (backlog) each week.\n2. Convert capacity into minutes of staff time, then into invoices.\n3. Look for weeks when demand peaks, such as month end.\n4. Plan for peaks, not the average, and test one change with a PDSA.\n\nAll names, numbers and data in this lesson are made up for practice. Never use real patient, staff or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Demand",
+       "definition": "All the requests or referrals coming in from all sources, and the resources they need (QSIR)."
+      },
+      {
+       "term": "Capacity",
+       "definition": "The resources available to do work (QSIR)."
+      },
+      {
+       "term": "Activity",
+       "definition": "All the work done (QSIR)."
+      },
+      {
+       "term": "Backlog",
+       "definition": "Previous demand that has not yet been dealt with (QSIR)."
+      },
+      {
+       "term": "Constraint",
+       "definition": "What restricts the capacity of the service at the bottleneck, often a skill or piece of equipment (QSIR)."
+      },
+      {
+       "term": "Percentile",
+       "definition": "In this course: the value below which a given percentage of weekly demand figures fall; QSIR suggests setting capacity at a percentile of demand."
+      }
+     ],
+     "example": "A made-up physiotherapy clinic checks its capacity.\n\n1. **Capacity in minutes.** Two physiotherapists each have 480 minutes of clinic time a day: 960 minutes. Why: QSIR measures capacity in staff time.\n2. **Capacity in patients.** Each appointment takes 20 minutes, so 960/20 = 48 patients a day. Why: this is QSIR's own worked calculation.\n3. **Backlog in minutes.** 100 patients are waiting, at 20 minutes each: 2,000 minutes. Why: QSIR converts the waiting list into time.\n4. **Plan for peaks.** They set capacity near the 75th percentile of weekly demand, not the average. Why: QSIR says capacity is usually set between the 65th and 85th centile.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Demand and capacity – a comprehensive guide",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-demand-and-capacity-a-comprehensive-guide.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 30,
+       "section": "How to use it",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Demand and capacity – an overview",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-demand-and-capacity-an-overview.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Why demand and capacity matters",
+       "url": "https://www.england.nhs.uk/ourwork/demand-and-capacity/why-demand-and-capacity-matters/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "video",
+       "title": "Why demand and capacity matters",
+       "url": "https://www.england.nhs.uk/ourwork/demand-and-capacity/why-demand-and-capacity-matters/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Case for change animation",
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "video",
+       "title": "Service level demand and capacity planning",
+       "url": "https://www.england.nhs.uk/ourwork/demand-and-capacity/service-level-demand-and-capacity-planning/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Ideal waiting list size",
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "video",
+       "title": "Service level demand and capacity planning",
+       "url": "https://www.england.nhs.uk/ourwork/demand-and-capacity/service-level-demand-and-capacity-planning/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 6,
+       "section": "Percentiles",
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "practice task",
+       "title": "Spot the demand and capacity gap",
+       "instructions": "Use the made-up four-week table in this lesson. Work out average demand, average activity, total unused slots, and how many more patients join the waiting list than are seen over the four weeks. Write three sentences for a team meeting: what the numbers show, why the average hides the risk, and one change to test first.",
+       "doneWhen": "Your figures are correct (average demand 41.5, average activity 33.5, 26 unused slots, 32 more referrals than patients seen), and your three sentences match them.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does NHS England say is one of the main reasons waiting lists or backlogs develop?",
+       "kind": "choice",
+       "options": [
+        "The mismatch between demand and capacity",
+        "Too many staff",
+        "Too few referrals",
+        "Bad weather"
+       ],
+       "answer": "The mismatch between demand and capacity",
+       "explain": "The page says this."
+      },
+      {
+       "question": "What does QSIR call what we could be doing?",
+       "kind": "choice",
+       "options": [
+        "Capacity",
+        "Demand",
+        "Activity",
+        "Backlog"
+       ],
+       "answer": "Capacity",
+       "explain": "Capacity is what we could be doing."
+      },
+      {
+       "question": "Why should activity data not replace demand data?",
+       "kind": "choice",
+       "options": [
+        "QSIR says it should not be used instead of true capacity or demand data",
+        "Activity data is always secret",
+        "Activity is always zero",
+        "Demand never changes"
+       ],
+       "answer": "QSIR says it should not be used instead of true capacity or demand data",
+       "explain": "Activity may include work carried over from earlier weeks."
+      },
+      {
+       "question": "If a patient takes 20 minutes and there are 960 minutes, what is the capacity?",
+       "kind": "choice",
+       "options": [
+        "48 patients",
+        "20 patients",
+        "96 patients",
+        "960 patients"
+       ],
+       "answer": "48 patients",
+       "explain": "QSIR's worked example gives 960/20 = 48."
+      },
+      {
+       "question": "What does QSIR say about planning on averaged data?",
+       "kind": "choice",
+       "options": [
+        "It will lead to underestimating the capacity required",
+        "It always gives the right capacity",
+        "It overestimates waiting lists",
+        "It is required"
+       ],
+       "answer": "It will lead to underestimating the capacity required",
+       "explain": "The overview tool says this."
+      },
+      {
+       "question": "Between which percentiles does QSIR say capacity is usually set?",
+       "kind": "choice",
+       "options": [
+        "The 65th and 85th",
+        "The 1st and 10th",
+        "The 90th and 100th",
+        "The 40th and 50th"
+       ],
+       "answer": "The 65th and 85th",
+       "explain": "The guide says between the 65th and 85th centile."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Explain to a colleague, in under a minute, how a clinic can have unused slots and a growing waiting list at the same time.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers measures for improvement, run charts and SPC, and demand and capacity. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 3 capstone: a one-page measurement report",
+       "instructions": "Using only made-up data, write a one-page report on unused short-notice slots or late invoices. Include your measures with definitions, a run chart with the median and the change marked, the rule you applied, and one sentence on whether demand is above capacity.",
+       "doneWhen": "The report has outcome, process and balancing measures, a correct run chart, a named rule, and a demand and capacity sentence that matches the data.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which three reasons for measuring does QSIR give?",
+       "kind": "choice",
+       "options": [
+        "Research, accountability and improvement",
+        "Cost, speed and blame",
+        "Audit, payroll and marketing",
+        "None"
+       ],
+       "answer": "Research, accountability and improvement",
+       "explain": "The overview tool lists these three.",
+       "topic": "Measures for improvement"
+      },
+      {
+       "question": "Which QSIR tip is about the amount of measurement?",
+       "kind": "choice",
+       "options": [
+        "Measure just enough to get to the next step",
+        "Measure everything possible",
+        "Never measure",
+        "Measure once a year"
+       ],
+       "answer": "Measure just enough to get to the next step",
+       "explain": "This is one of QSIR's tips.",
+       "topic": "Measures for improvement"
+      },
+      {
+       "question": "Which type of measure reflects the impact on the patient?",
+       "kind": "choice",
+       "options": [
+        "Outcome",
+        "Structure",
+        "Balancing",
+        "Process"
+       ],
+       "answer": "Outcome",
+       "explain": "QSIR defines outcome measures this way.",
+       "topic": "Measures for improvement"
+      },
+      {
+       "question": "Monitoring emergency re-admissions after reducing length of stay is an example of which measure?",
+       "kind": "choice",
+       "options": [
+        "Balancing",
+        "Outcome",
+        "Structure",
+        "Process"
+       ],
+       "answer": "Balancing",
+       "explain": "QSIR gives this as a balancing measure example.",
+       "topic": "Measures for improvement"
+      },
+      {
+       "question": "According to QSIR, how can balancing measures often be identified?",
+       "kind": "choice",
+       "options": [
+        "By listening to the sceptics and their concerns",
+        "By ignoring feedback",
+        "By asking only supporters",
+        "By guessing"
+       ],
+       "answer": "By listening to the sceptics and their concerns",
+       "explain": "The tool says this.",
+       "topic": "Measures for improvement"
+      },
+      {
+       "question": "Which step of the seven steps is 'Keep going!'?",
+       "kind": "choice",
+       "options": [
+        "Step 7",
+        "Step 1",
+        "Step 3",
+        "Step 5"
+       ],
+       "answer": "Step 7",
+       "explain": "Step 7 is keep going.",
+       "topic": "Measures for improvement"
+      },
+      {
+       "question": "What does repeatability ask?",
+       "kind": "choice",
+       "options": [
+        "Can the person who created the definition understand it and repeat it?",
+        "Can the data be copied?",
+        "Can the chart be repeated?",
+        "Can the meeting be repeated?"
+       ],
+       "answer": "Can the person who created the definition understand it and repeat it?",
+       "explain": "This is QSIR's repeatability question.",
+       "topic": "Measures for improvement"
+      },
+      {
+       "question": "What is one advantage of run charts, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "They preserve the time order of the data",
+        "They need no data",
+        "They hide variation",
+        "They replace process maps"
+       ],
+       "answer": "They preserve the time order of the data",
+       "explain": "QSIR says they preserve time order.",
+       "topic": "Run charts and SPC"
+      },
+      {
+       "question": "What is common cause variation, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "Normal, random variation",
+        "Variation from a specific cause",
+        "An error in the data",
+        "A data breach"
+       ],
+       "answer": "Normal, random variation",
+       "explain": "This is QSIR's definition.",
+       "topic": "Run charts and SPC"
+      },
+      {
+       "question": "What is a trend on a run chart?",
+       "kind": "choice",
+       "options": [
+        "Seven or more consecutive points all going up or all going down",
+        "Any two rising points",
+        "One high point",
+        "The median line"
+       ],
+       "answer": "Seven or more consecutive points all going up or all going down",
+       "explain": "This is QSIR's rule two.",
+       "topic": "Run charts and SPC"
+      },
+      {
+       "question": "What does QSIR say about astronomical points?",
+       "kind": "choice",
+       "options": [
+        "Do not confuse them with the highest and lowest points, which every chart has",
+        "Every high point is astronomical",
+        "They never happen",
+        "They are always errors"
+       ],
+       "answer": "Do not confuse them with the highest and lowest points, which every chart has",
+       "explain": "The tool says every chart has highest and lowest points.",
+       "topic": "Run charts and SPC"
+      },
+      {
+       "question": "How many data points does the QSIR SPC tool suggest as a minimum?",
+       "kind": "choice",
+       "options": [
+        "25",
+        "3",
+        "7",
+        "100"
+       ],
+       "answer": "25",
+       "explain": "It suggests a minimum of 25 data points.",
+       "topic": "Run charts and SPC"
+      },
+      {
+       "question": "What does the Microsoft MEDIAN function return?",
+       "kind": "choice",
+       "options": [
+        "The median of the given numbers",
+        "The average",
+        "The largest number",
+        "The count"
+       ],
+       "answer": "The median of the given numbers",
+       "explain": "The Microsoft page says it returns the median.",
+       "topic": "Run charts and SPC"
+      },
+      {
+       "question": "Can SPC charts be created in Excel, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "Yes, they can be easily created using MS Excel",
+        "No, never",
+        "Only on paper",
+        "Only by NHS England"
+       ],
+       "answer": "Yes, they can be easily created using MS Excel",
+       "explain": "The tool says this.",
+       "topic": "Run charts and SPC"
+      },
+      {
+       "question": "What does QSIR say causes delays?",
+       "kind": "choice",
+       "options": [
+        "Flow into the system greater than flow out",
+        "Too much capacity",
+        "Too few referrals",
+        "Using run charts"
+       ],
+       "answer": "Flow into the system greater than flow out",
+       "explain": "The guide says delays occur when flow in exceeds flow out.",
+       "topic": "Demand and capacity for clinics"
+      },
+      {
+       "question": "What does QSIR call what we should have done?",
+       "kind": "choice",
+       "options": [
+        "Backlog",
+        "Capacity",
+        "Activity",
+        "Demand"
+       ],
+       "answer": "Backlog",
+       "explain": "Backlog is what we should have done.",
+       "topic": "Demand and capacity for clinics"
+      },
+      {
+       "question": "How does QSIR say a backlog differs from a waiting list?",
+       "kind": "choice",
+       "options": [
+        "A backlog is unsustainable",
+        "They are the same",
+        "A waiting list is always longer",
+        "A backlog never grows"
+       ],
+       "answer": "A backlog is unsustainable",
+       "explain": "The guide says a backlog is unsustainable.",
+       "topic": "Demand and capacity for clinics"
+      },
+      {
+       "question": "100 patients waiting at 20 minutes each makes what size waiting list in minutes?",
+       "kind": "choice",
+       "options": [
+        "2,000 minutes",
+        "120 minutes",
+        "200 minutes",
+        "20,000 minutes"
+       ],
+       "answer": "2,000 minutes",
+       "explain": "This is QSIR's worked example.",
+       "topic": "Demand and capacity for clinics"
+      },
+      {
+       "question": "Where do backlogs usually occur, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "Before the constraint in the process map",
+        "After the constraint",
+        "Only at reception",
+        "Nowhere"
+       ],
+       "answer": "Before the constraint in the process map",
+       "explain": "The guide says before the constraint.",
+       "topic": "Demand and capacity for clinics"
+      },
+      {
+       "question": "Can a backlog grow even with unused clinic slots, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "Yes, if patient choice does not match the capacity provided",
+        "No, never",
+        "Only at weekends",
+        "Only for urgent referrals"
+       ],
+       "answer": "Yes, if patient choice does not match the capacity provided",
+       "explain": "The guide says this.",
+       "topic": "Demand and capacity for clinics"
+      },
+      {
+       "question": "Which NHS England page has short videos on waiting list size and percentiles?",
+       "kind": "choice",
+       "options": [
+        "Service level demand and capacity planning",
+        "Making data count",
+        "What is improvement?",
+        "QSIR Tools"
+       ],
+       "answer": "Service level demand and capacity planning",
+       "explain": "The service level page has these videos.",
+       "topic": "Demand and capacity for clinics"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
