@@ -230,6 +230,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/workflow-automation/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'EPR systems and becoming a digital trainer',
+    about: 'Electronic patient records and NHS digitisation, working safely with EPRs, go-live as a superuser, and designing, delivering and evaluating EPR training.',
+    modules: [
+      'assets/plans/epr-trainer/module-1.json',
+      'assets/plans/epr-trainer/module-2.json',
+      'assets/plans/epr-trainer/module-3.json',
+      'assets/plans/epr-trainer/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

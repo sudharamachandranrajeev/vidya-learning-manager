@@ -1,0 +1,1049 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "EPR systems and becoming a digital trainer",
+  "goal": "Understand electronic patient records and NHS digitisation, work safely with EPRs, support go-live as a superuser, and design, deliver and evaluate EPR training on the way to trainer, analyst or clinical systems roles.",
+  "overview": {
+   "job": "EPR superuser, digital or EPR trainer, clinical systems or applications analyst, or admin staff moving into digital roles",
+   "personSpec": [
+    "Explains what an EPR is and NHS frontline digitisation targets",
+    "Describes interoperability (NHS number, Spine, FHIR, NHS App) in plain words",
+    "Applies clinical safety, data quality, smartcard access and downtime procedures",
+    "Supports go-live and cutover as a superuser and floorwalker",
+    "Designs training with ADDIE, writes quick reference guides and evaluates with Kirkpatrick",
+    "Knows EPR career routes and digital professional bodies"
+   ],
+   "entryLevel": "No IT background needed. Helpful if you use a patient or business system at work.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Volunteer as a superuser for your team's system, offer to write a quick reference guide, and ask your digital or EPR team about trainer or analyst roles.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. EPRs and the NHS digital picture",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module explains what an electronic patient record is, the NHS England frontline digitisation policy with its official dates and targets, interoperability in plain words (the NHS number, Spine, FHIR, GP Connect and the NHS App), and EPR systems across the UK, including encompass in Northern Ireland and the Welsh Nursing Care Record. It uses NHS England, NHS England Digital, GOV.UK, NHS website, Department of Health (Northern Ireland), HSC trust, Digital Health and Care Wales and public supplier pages. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "What an electronic patient record is",
+     "minutes": 50,
+     "outcomes": [
+      "Explain what an electronic patient record (EPR) is, using the NHS England definition.",
+      "Recognise the terms EPR, EHR and EHCR.",
+      "Describe the benefits NHS England lists for teams, patients and the NHS.",
+      "Explain the difference between an EPR and a shared care record."
+     ],
+     "keyTerms": [
+      {
+       "term": "Electronic patient record (EPR)",
+       "definition": "A digital version of a patient's hospital record, including information such as diagnoses, treatments, medications, and test results (NHS England)."
+      },
+      {
+       "term": "Electronic health record (EHR)",
+       "definition": "Another name for a single, digital record for each person, listed alongside EPR and EHCR (Belfast Health and Social Care Trust)."
+      },
+      {
+       "term": "Shared care record",
+       "definition": "A safe and secure way of bringing electronic records from different health and care organisations together digitally in one place (NHS England)."
+      },
+      {
+       "term": "High-quality record",
+       "definition": "A record that contains all the information needed about a patient's health to provide good care to that person (NHS England GP guidance)."
+      },
+      {
+       "term": "SNOMED CT",
+       "definition": "A clinical vocabulary used to record highly structured clinical data (NHS England GP guidance)."
+      }
+     ],
+     "details": "## The official definition\n\nNHS England's page [Digitising the frontline](https://www.england.nhs.uk/digitaltechnology/digitising-the-frontline/) gives this definition: \"An EPR is a digital version of a patient's hospital record, including information such as diagnoses, treatments, medications, and test results.\"\n\nIt adds: \"It allows authorised healthcare providers to access and update patient information quickly and securely.\"\n\nCourse note: two words in that sentence matter for trainers. **Authorised** means people need the right access before they can use the record. **Update** means staff do not only read the record: they add to it, so the quality of what they enter matters.\n\n## Other names you will hear\n\nThe Belfast Health and Social Care Trust (an HSC trust in Northern Ireland) explains the terms on its page [encompass FAQs](https://belfasttrust.hscni.net/about/encompass/encompass-faqs/): \"An electronic health care record (EHCR), electronic patient record (EPR) or electronic health record (EHR) is a single, digital record for each person.\"\n\nThe same page says: \"This record records all the health and social care needs of a person for the whole of their life.\"\n\nCourse note: this course uses EPR, the term NHS England uses on its frontline digitisation page.\n\n## Why move away from paper\n\nNHS England's page explains the case for EPRs: \"Fundamentally, there are huge benefits to moving away from paper patient records to a digital system – from reducing errors caused by illegible handwriting, to enhancing data security with encryption and access controls, and enabling secure sharing of information with the right clinicians at the right time.\"\n\nUnder the heading Benefits of EPRs, it lists benefits for three groups:\n\n- **Health and care teams.** \"EPRs enable sharing of vital information to support the delivery of care without adding burden to staff.\"\n- **Patients.** \"EPRs contribute to an improved, safer experience of care, more convenient access to care, and provide the digital foundations for new tools (such as patient apps) that allow patients to manage their health and wellbeing needs.\"\n- **The NHS.** \"quality and efficiency gains from EPRs are projected to free up billions of pounds and staff hours for the NHS\".\n\n## From one record to shared records\n\nThe page says: \"EPRs also provide the foundation for connecting patient records across multiple healthcare organisations.\"\n\nIt then describes a shared care record: \"A shared care record is a safe and secure way of bringing electronic records from different health and care organisations together digitally in one place.\"\n\nIt adds: \"Each integrated care board (ICB) has a shared care record which is used across the ICB and in some areas across ICB boundaries.\"\n\nCourse note: so a hospital EPR is one record system. A shared care record brings information from several organisations together.\n\n## What makes a record good\n\nNHS England's guidance [High quality patient records](https://www.england.nhs.uk/long-read/high-quality-patient-records/) is part of its good practice guidelines for GP electronic patient records. It says: \"High-quality electronic records contain all the information needed about a patient's health to provide good care to that person.\"\n\nIt also says: \"Everyone in a health and care organisation is responsible for managing records appropriately.\"\n\nThe same guidance says records \"can be held in a variety of formats including paper, digital, emails, X-rays or photographs\". You will look at record quality in more depth in Module 2.\n\n## Clinical words in the record\n\nThe guidance says a record can hold \"highly structured clinical data in the form of a clinical vocabulary such as the SNOMED CT\". If clinical words and codes are new to you, the built-in course *Medical terminology and clinical coding* covers them.\n\n## Why it matters for jobs\n\n- Health Careers [Digital education, training and development](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/education-and-training-roles) says digital trainers may have responsibilities \"from training hospital staff to implement an electronic patient record to improving general practice staff's digital confidence\".\n- Course suggestion: if you can explain what an EPR is in two sentences, using the NHS England definition, you are ready to open a training session with confidence.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Learn your trust's name for its EPR and the names of the screens your learners use most.\n2. Start each induction session with the NHS England definition of an EPR.\n3. Explain that staff are authorised users who update the record, not only readers.\n4. Show where the record sits alongside any shared care record your area uses.\n5. Point new staff to your records management policy and lead, so they know who to ask.\n\n**In a corporate office:**\n\n1. If you work for a supplier or a private provider, learn the terms each customer uses: EPR, EHR or EHCR.\n2. Use the customer's own term in training materials, so staff recognise it.\n3. Explain the benefits in the customer's words, using official sources such as the NHS England page.\n4. Keep a short glossary of record terms for new trainers.\n5. Check each glossary entry against an official source before you share it.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff or service user details for practice.\n",
+     "example": "A made-up hospital, Larkfield General, is welcoming six new ward clerks. You are the EPR trainer and have 10 minutes to explain what the EPR is.\n\n1. **Define it.** You read out the NHS England definition. Why: NHS England says an EPR is \"a digital version of a patient's hospital record\".\n2. **Stress access.** You explain that each clerk will get their own access. Why: NHS England says the EPR \"allows authorised healthcare providers to access and update patient information quickly and securely\".\n3. **Explain the names.** You show that EPR, EHR and EHCR are used as names for the same idea. Why: the Belfast trust page lists all three names for \"a single, digital record for each person\".\n4. **Show the benefit.** You mention fewer errors from illegible handwriting. Why: NHS England lists \"reducing errors caused by illegible handwriting\" as a benefit.\n5. **Set the standard.** You tell the clerks that they share responsibility for the record. Why: NHS England's GP guidance says \"Everyone in a health and care organisation is responsible for managing records appropriately.\"",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Digitising the frontline",
+       "url": "https://www.england.nhs.uk/digitaltechnology/digitising-the-frontline/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Why invest in EPRs?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Digitising the frontline",
+       "url": "https://www.england.nhs.uk/digitaltechnology/digitising-the-frontline/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Benefits of EPRs",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "encompass FAQs",
+       "url": "https://belfasttrust.hscni.net/about/encompass/encompass-faqs/",
+       "source": "Belfast Health and Social Care Trust website (HSC trust)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10
+      },
+      {
+       "type": "article",
+       "title": "High quality patient records",
+       "url": "https://www.england.nhs.uk/long-read/high-quality-patient-records/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "High quality records"
+      },
+      {
+       "type": "practice task",
+       "title": "Explain an EPR in two minutes",
+       "instructions": "Write a two-minute script that explains what an EPR is to a made-up new ward clerk. Use the NHS England definition, name the other terms (EHR, EHCR), give two benefits from the NHS England page, and explain how a shared care record is different. Use made-up names only.",
+       "doneWhen": "The script quotes the NHS England definition, names EHR and EHCR, gives two sourced benefits, explains the shared care record, and takes about two minutes to read aloud.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does NHS England define an EPR?",
+       "kind": "choice",
+       "options": [
+        "A digital version of a patient's hospital record",
+        "A paper file kept on the ward",
+        "A staff rota system",
+        "A hospital payroll system"
+       ],
+       "answer": "A digital version of a patient's hospital record",
+       "explain": "NHS England says an EPR is a digital version of a patient's hospital record, including information such as diagnoses, treatments, medications, and test results."
+      },
+      {
+       "question": "Who does NHS England say an EPR allows to access and update patient information?",
+       "kind": "choice",
+       "options": [
+        "Authorised healthcare providers",
+        "Anyone who visits the hospital",
+        "Only the patient",
+        "Only the supplier"
+       ],
+       "answer": "Authorised healthcare providers",
+       "explain": "NHS England says an EPR allows authorised healthcare providers to access and update patient information quickly and securely."
+      },
+      {
+       "question": "Which benefit of digital records does NHS England list?",
+       "kind": "choice",
+       "options": [
+        "Reducing errors caused by illegible handwriting",
+        "Removing the need for any training",
+        "Ending all clinical risk",
+        "Replacing clinicians"
+       ],
+       "answer": "Reducing errors caused by illegible handwriting",
+       "explain": "NHS England lists reducing errors caused by illegible handwriting among the benefits of moving away from paper records."
+      },
+      {
+       "question": "What is a shared care record, according to NHS England?",
+       "kind": "choice",
+       "options": [
+        "A way of bringing electronic records from different health and care organisations together digitally in one place",
+        "A paper copy of the EPR",
+        "A list of staff passwords",
+        "A national staff directory"
+       ],
+       "answer": "A way of bringing electronic records from different health and care organisations together digitally in one place",
+       "explain": "NHS England describes a shared care record as a safe and secure way of bringing electronic records from different organisations together digitally in one place."
+      },
+      {
+       "question": "Which terms does the Belfast trust page list for a single, digital record for each person?",
+       "kind": "choice",
+       "options": [
+        "EHCR, EPR and EHR",
+        "RA, CSO and DCB",
+        "FHIR, PDS and EPS",
+        "ADDIE, DMA and FDSO"
+       ],
+       "answer": "EHCR, EPR and EHR",
+       "explain": "The Belfast trust page lists electronic health care record (EHCR), electronic patient record (EPR) and electronic health record (EHR)."
+      },
+      {
+       "question": "What does NHS England's GP guidance say about responsibility for records?",
+       "kind": "choice",
+       "options": [
+        "Everyone in a health and care organisation is responsible for managing records appropriately",
+        "Only IT staff are responsible",
+        "Only the patient is responsible",
+        "Nobody is responsible once records are digital"
+       ],
+       "answer": "Everyone in a health and care organisation is responsible for managing records appropriately",
+       "explain": "The guidance says everyone in a health and care organisation is responsible for managing records appropriately."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "In your own words, explain the difference between an EPR and a shared care record, using the NHS England page.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Frontline digitisation: policy, dates and targets",
+     "minutes": 55,
+     "outcomes": [
+      "Describe the Frontline Digitisation Programme and its investment.",
+      "Quote EPR targets with their official source and date.",
+      "Explain the difference between EPR coverage and digital capability.",
+      "Name the areas of focus NHS England gives after the March 2026 milestone."
+     ],
+     "keyTerms": [
+      {
+       "term": "Frontline Digitisation Programme",
+       "definition": "NHS England's programme that is laying the foundations for digital transformation across health and care (NHS England)."
+      },
+      {
+       "term": "Coverage",
+       "definition": "In this course: whether a trust has an EPR, or has one in progress. The accounting officer assessment uses coverage for this ambition."
+      },
+      {
+       "term": "Capability",
+       "definition": "In this course: how well a trust uses digital tools. The accounting officer assessment measures it against the core level of digitisation in the What Good Looks Like framework."
+      },
+      {
+       "term": "What Good Looks Like framework",
+       "definition": "An NHS England framework whose seven success measures are the basis for digital maturity assessments (NHS England)."
+      },
+      {
+       "term": "Digital maturity assessment (DMA)",
+       "definition": "An assessment that supports local systems and trusts to baseline their level of digital maturity and to prioritise and plan local digital investment (NHS England)."
+      },
+      {
+       "term": "Frontline Digitisation Support Offer (FDSO)",
+       "definition": "An NHS England offer that continues to offer EPR support, including best practice guidance (NHS England)."
+      }
+     ],
+     "details": "## The Frontline Digitisation Programme\n\nNHS England's page [Digitising the frontline](https://www.england.nhs.uk/digitaltechnology/digitising-the-frontline/) says: \"NHS England's Frontline Digitisation Programme is laying the foundations for digital transformation across health and care.\"\n\nIt gives the investment: \"£1.9 billion has been invested to ensure all NHS trusts achieve a baseline level of digital capability.\"\n\n## The targets, with their sources and dates\n\nCourse note: different official pages give the targets in different ways. Always say which page and date you are quoting.\n\n### The 2022 plan\n\nThe government's [A plan for digital health and social care](https://www.gov.uk/government/publications/a-plan-for-digital-health-and-social-care/a-plan-for-digital-health-and-social-care) was published on 29 June 2022. It set this aim: \"Our aim is that all NHS trusts will have an EPR system by March 2025 (90% by December 2023 and 100% by 2025).\"\n\nIt also described the starting point: \"At present, only 20% of NHS organisations are digitally mature, although 86% have a form of EPR in place.\"\n\n### The accounting officer assessment\n\nThe Department of Health and Social Care's [Frontline Digitisation Programme: accounting officer assessment](https://www.gov.uk/government/publications/department-of-health-and-social-care-accounting-officer-assessments/frontline-digitisation-programme-accounting-officer-assessment) was updated on 26 March 2026. It lists the programme's ambitions, including:\n\n- \"coverage: 100% of trusts will have an Electronic Patient Record (EPR) or implementation of the EPR will be in progress by March 2026\"\n- \"capability: 70% of trusts will reach the standard for the core level of digitisation set out in the What Good Looks Like framework by March 2026, with the remaining developing plans\"\n\nIt reports progress: \"The nationwide EPR coverage target of 90% was achieved on time in December 2023, and the programme is on track to achieve 100% coverage by March 2026, with all trusts having implemented or being in the process of implementing an EPR.\"\n\nOn capability it says: \"Currently, 56% of trusts meet these standards, and this is forecast to increase to 70% by March 2026.\"\n\n### NHS England's page\n\nNHS England's page says: \"It is expected that 95% of trusts will have implemented or upgraded an EPR by March 2026, and the final 5% will be delivering their plans to do so.\"\n\nCourse note: the 2022 plan, the 2026 assessment and the NHS England page each word the target differently. When you quote a figure, give the page and date with it.\n\n## What comes after the milestone\n\nNHS England's page says: \"Following this milestone, the focus will be on maximising the impact and usability of EPRs, as well as laying foundations to reach the government's aspiration for a single patient record.\"\n\nIts areas of focus for 2025 to 2026 include:\n\n- **EPR optimisation.** \"work to improve EPR functionality, efficiency and usability will continue to be a significant focus\".\n- **Digital maturity assessments (DMA).** These are based on \"the seven success measures from the What Good Looks Like framework\". The page notes the framework is on a platform that requires a log in.\n- **Frontline Digitisation Support Offer (FDSO).** The page says it \"continues to offer EPR support, including best practice guidance\".\n\n## The wider plan\n\nNHS England's page links this work to the 10 Year Health Plan for England and its three shifts: \"hospital to community\", \"analogue to digital\" and \"sickness to prevention\".\n\nIt also says: \"NHS England will have invested £20 million to connect care records by March 2026.\"\n\n## Why it matters for jobs\n\n- The accounting officer assessment says the next step is to make sure \"the coverage achieved is successfully turned into effective capability\". Course suggestion: trainers help turn a new system into everyday skill, so this focus is relevant to training roles.\n- NHS England names usability as a focus after the March 2026 milestone. Course suggestion: in interviews, be ready to talk about how training can help staff use an EPR well.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find out where your trust is in its EPR journey: new, upgrading or optimising.\n2. Read the NHS England page and note the date you checked it.\n3. When you quote a target in a briefing, give the source and date.\n4. Ask your digital team which What Good Looks Like measures your trust is working on.\n5. Link your training plans to the trust's EPR optimisation goals.\n\n**In a corporate office:**\n\n1. If you work for a supplier, read the same official pages your NHS customers read.\n2. Use the official figures, not figures from marketing material.\n3. Keep a dated note of each target and its source.\n4. Check the pages again before a bid or a customer presentation.\n5. Flag any change in targets to your team.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff or service user details for practice.\n",
+     "example": "You are asked to write a one-paragraph briefing on EPR targets for a made-up trust board paper at Larkfield General.\n\n1. **Start with the programme.** You name the Frontline Digitisation Programme. Why: NHS England says it \"is laying the foundations for digital transformation across health and care\".\n2. **Give the investment.** You state the £1.9 billion figure. Why: NHS England says \"£1.9 billion has been invested to ensure all NHS trusts achieve a baseline level of digital capability.\"\n3. **Quote the target with its date.** You quote the March 2026 coverage ambition from the assessment updated on 26 March 2026. Why: it says \"100% of trusts will have an Electronic Patient Record (EPR) or implementation of the EPR will be in progress by March 2026\".\n4. **Report progress.** You add that the 90% target was met in December 2023. Why: the assessment says the target \"was achieved on time in December 2023\".\n5. **Look ahead.** You end with usability. Why: NHS England says the focus will be on \"maximising the impact and usability of EPRs\".",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Digitising the frontline",
+       "url": "https://www.england.nhs.uk/digitaltechnology/digitising-the-frontline/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Areas of focus for 2025 to 2026",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Frontline Digitisation Programme: accounting officer assessment",
+       "url": "https://www.gov.uk/government/publications/department-of-health-and-social-care-accounting-officer-assessments/frontline-digitisation-programme-accounting-officer-assessment",
+       "source": "GOV.UK (Department of Health and Social Care)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Background and context",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "A plan for digital health and social care",
+       "url": "https://www.gov.uk/government/publications/a-plan-for-digital-health-and-social-care/a-plan-for-digital-health-and-social-care",
+       "source": "GOV.UK (Department of Health and Social Care)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Our starting point"
+      },
+      {
+       "type": "practice task",
+       "title": "Build a dated targets table",
+       "instructions": "Make a table with four columns: source, date, target wording, and status. Fill it in from the 2022 plan, the accounting officer assessment and the NHS England page. Quote each target exactly. Add one sentence below the table that explains the difference between coverage and capability.",
+       "doneWhen": "The table has a row for each of the three sources, each with a date and an exact quote, and the sentence explains coverage and capability correctly.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How much does NHS England say has been invested so all NHS trusts achieve a baseline level of digital capability?",
+       "kind": "choice",
+       "options": [
+        "£1.9 billion",
+        "£20 million",
+        "£90 million",
+        "£190 billion"
+       ],
+       "answer": "£1.9 billion",
+       "explain": "NHS England says £1.9 billion has been invested to ensure all NHS trusts achieve a baseline level of digital capability."
+      },
+      {
+       "question": "When does the accounting officer assessment say the 90% EPR coverage target was achieved?",
+       "kind": "choice",
+       "options": [
+        "December 2023",
+        "March 2020",
+        "June 2022",
+        "March 2030"
+       ],
+       "answer": "December 2023",
+       "explain": "The assessment says the nationwide EPR coverage target of 90% was achieved on time in December 2023."
+      },
+      {
+       "question": "What percentage of trusts does the assessment say currently meet the capability standards?",
+       "kind": "choice",
+       "options": [
+        "56%",
+        "20%",
+        "95%",
+        "100%"
+       ],
+       "answer": "56%",
+       "explain": "The assessment says 56% of trusts currently meet these standards, forecast to increase to 70% by March 2026."
+      },
+      {
+       "question": "What does NHS England say the focus will be after the March 2026 milestone?",
+       "kind": "choice",
+       "options": [
+        "Maximising the impact and usability of EPRs",
+        "Returning to paper records",
+        "Closing all shared care records",
+        "Stopping digital maturity assessments"
+       ],
+       "answer": "Maximising the impact and usability of EPRs",
+       "explain": "NHS England says the focus will be on maximising the impact and usability of EPRs, as well as laying foundations for a single patient record."
+      },
+      {
+       "question": "What are digital maturity assessments based on, according to NHS England?",
+       "kind": "choice",
+       "options": [
+        "The seven success measures from the What Good Looks Like framework",
+        "The number of staff in each trust",
+        "Patient satisfaction surveys only",
+        "Supplier sales figures"
+       ],
+       "answer": "The seven success measures from the What Good Looks Like framework",
+       "explain": "NHS England says DMAs are based on the seven success measures from the What Good Looks Like framework."
+      },
+      {
+       "question": "What did the 2022 plan say about EPRs at the time?",
+       "kind": "choice",
+       "options": [
+        "86% of NHS organisations had a form of EPR in place",
+        "No NHS organisation had an EPR",
+        "Every NHS organisation was digitally mature",
+        "EPRs were to be phased out"
+       ],
+       "answer": "86% of NHS organisations had a form of EPR in place",
+       "explain": "The 2022 plan said only 20% of NHS organisations were digitally mature, although 86% had a form of EPR in place."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Explain, in three sentences, why you should give a source and date whenever you quote an EPR target.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Interoperability in plain words",
+     "minutes": 55,
+     "outcomes": [
+      "Explain interoperability in plain words.",
+      "Describe the NHS number format and the check digit.",
+      "Explain what Spine, PDS, FHIR and GP Connect are for.",
+      "Describe who can use the NHS App."
+     ],
+     "keyTerms": [
+      {
+       "term": "NHS number",
+       "definition": "A number that helps health and social care staff identify patients correctly and match their details to their health and care records. It is 10 digits in a 3-3-4 format (NHS England Digital)."
+      },
+      {
+       "term": "Check digit",
+       "definition": "The 10th digit of an NHS Number, which checks that the NHS Number is valid (NHS England Digital)."
+      },
+      {
+       "term": "Spine",
+       "definition": "The infrastructure that supports health and social care IT in England, Wales and Isle of Man, joining together over 44,000 healthcare IT systems (NHS England Digital)."
+      },
+      {
+       "term": "Personal Demographics Service (PDS)",
+       "definition": "The national online database for NHS patient information (NHS England Digital)."
+      },
+      {
+       "term": "FHIR",
+       "definition": "Fast Healthcare Interoperability Resources: the global industry standard for passing healthcare data between systems, pronounced fire (NHS England Digital)."
+      },
+      {
+       "term": "GP Connect",
+       "definition": "A national NHS service that securely connects approved clinical and care systems to GP records, supporting direct patient care outside the GP practice (NHS England Digital)."
+      },
+      {
+       "term": "NHS App",
+       "definition": "An app that provides a simple and secure way for people to access a range of NHS services on their smartphone or tablet (NHS England Digital)."
+      }
+     ],
+     "details": "## What interoperability means\n\nNHS England's page [Interoperability](https://www.england.nhs.uk/digitaltechnology/connecteddigitalsystems/interoperability/) says better information sharing \"is reliant on the ability of IT systems across health and care to be interoperable with one another\".\n\nCourse note: in plain words, interoperable systems can pass information to each other and make sense of it. This lesson covers building blocks you will hear about as an EPR trainer: the NHS number, Spine, FHIR, GP Connect and the NHS App.\n\n## The NHS number\n\nNHS England Digital's page [NHS numbers for health and social care organisations](https://digital.nhs.uk/services/nhs-number) says: \"NHS numbers help health and social care staff and service providers identify patients correctly and match their details to their health and care records.\"\n\nIt gives the format: \"An NHS Number is 10 digits, separated by hyphens or spaces in a 3-3-4 format.\"\n\nIt adds: \"The 10th digit of an NHS Number is the check digit.\" The page says the check digit \"checks that the NHS Number is valid\".\n\nFor NHS trusts, the page says NHS numbers help to:\n\n- \"create and maintain a complete record for each patient\"\n- \"share patient information safely within and across organisational boundaries\"\n- \"link babies to their healthcare records for life\"\n\nNHS England's interoperability page quotes the NHS Standard Contract: \"The Provider must ensure that, with effect from 1 April 2020, the Service User's verified NHS Number is available to all clinical Staff when engaged in the provision of any Service to that Service User\".\n\nThe NHS website page [Find your NHS number](https://www.nhs.uk/nhs-services/online-services/find-nhs-number/) tells patients: \"You do not need to know your NHS number to use NHS services.\"\n\n## Spine\n\nNHS England Digital's page [Spine](https://digital.nhs.uk/services/spine) says: \"Spine supports the IT infrastructure for health and social care in England, Wales and Isle of Man, joining together over 44,000 healthcare IT systems in 26,000 organisations.\"\n\nIt lists national services that Spine hosts, including the Electronic Prescription Service (EPS), the Personal Demographics Service (PDS), GP Connect, the National Care Records Service (NCRS) and the Summary Care Record (SCR).\n\nThe NHS number page describes PDS as \"the national online database for NHS patient information\".\n\n## FHIR\n\nNHS England Digital's page [Our API technologies](https://digital.nhs.uk/developer/guides-and-documentation/our-api-technologies) says: \"Fast Healthcare Interoperability Resources (FHIR) is the global industry standard for passing healthcare data between systems.\"\n\nIt adds: \"It is free, open, and designed to be quick to learn and implement.\" On pronunciation it says: \"Where appropriate, our APIs follow the HL7 FHIR standard (pronounced 'fire').\"\n\nThe FHIR specification itself, [Overview - FHIR v5.0.0](https://hl7.org/fhir/overview.html), calls FHIR \"a standard for exchanging healthcare information electronically\".\n\nCourse suggestion: as a trainer, learn the name and what FHIR is for, so you can explain why information from one system can appear in another.\n\n## GP Connect\n\nNHS England Digital's page [GP Connect](https://digital.nhs.uk/services/gp-connect) says GP Connect \"securely connects approved clinical and care systems to GP records, supporting direct patient care outside the GP practice\".\n\nIt adds: \"Health and care staff use GP Connect through the clinical or care systems they already work with, rather than through a separate GP Connect service or website.\"\n\n## The NHS App\n\nNHS England Digital's page [NHS App](https://digital.nhs.uk/services/nhs-app) says: \"The NHS App provides a simple and secure way for people to access a range of NHS services on their smartphone or tablet.\"\n\nThe NHS website page [NHS App](https://www.nhs.uk/nhs-app/) says: \"To use the NHS App, you must be aged 13 or over and registered with a GP surgery in England.\"\n\n## Why it matters for jobs\n\n- The NHS Standard Contract text on NHS England's page requires the verified NHS Number to be available to all clinical staff. Course suggestion: trainers who teach staff to search by NHS number support this requirement.\n- Course suggestion: being able to explain Spine, FHIR and the NHS App in plain words helps you answer learners' questions about where information came from.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Teach staff to search for a patient by NHS number where your local procedure allows.\n2. Explain that the 10th digit is the check digit, which checks that the number is valid.\n3. Show which information in your EPR comes from national services, such as PDS.\n4. Use your training environment for practice, never the live system.\n5. Keep a one-page glossary of NHS number, Spine, PDS, FHIR and GP Connect.\n\n**In a corporate office:**\n\n1. If you train customers for a supplier, learn which national services your product connects to.\n2. Explain each connection in one plain sentence.\n3. Use the official names from NHS England Digital pages.\n4. Never use a real NHS number in a slide or guide.\n5. Check the pages again before each new training cycle.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff or service user details for practice.\n",
+     "example": "A made-up receptionist at Larkfield General asks why a patient's address changed in the EPR overnight. You explain interoperability in plain words.\n\n1. **Name the link.** You explain that the EPR can connect to national services. Why: NHS England Digital says Spine is \"joining together over 44,000 healthcare IT systems in 26,000 organisations\".\n2. **Name the service.** You explain that national demographic details come from PDS. Why: the NHS number page calls PDS \"the national online database for NHS patient information\".\n3. **Explain the key.** You show that the NHS number links the details to the right record. Why: NHS England Digital says NHS numbers help staff \"identify patients correctly and match their details to their health and care records\".\n4. **Explain the standard.** You mention FHIR as the common language. Why: NHS England Digital says FHIR \"is the global industry standard for passing healthcare data between systems\".\n5. **Point to procedure.** You tell the receptionist to follow the local process if details look wrong. Why: course suggestion, because local procedures decide who corrects what.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "NHS numbers for health and social care organisations",
+       "url": "https://digital.nhs.uk/services/nhs-number",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Spine",
+       "url": "https://digital.nhs.uk/services/spine",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Our API technologies",
+       "url": "https://digital.nhs.uk/developer/guides-and-documentation/our-api-technologies",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "FHIR standards",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "GP Connect",
+       "url": "https://digital.nhs.uk/services/gp-connect",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "NHS App",
+       "url": "https://digital.nhs.uk/services/nhs-app",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "NHS App",
+       "url": "https://www.nhs.uk/nhs-app/",
+       "source": "NHS website (nhs.uk)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Overview - FHIR v5.0.0",
+       "url": "https://hl7.org/fhir/overview.html",
+       "source": "HL7 International (FHIR specification)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Write a plain-words glossary",
+       "instructions": "Write a one-page glossary for new ward staff covering: NHS number, check digit, Spine, PDS, FHIR, GP Connect and the NHS App. Give each one a plain sentence based on the official pages in this lesson. Do not include any real NHS numbers.",
+       "doneWhen": "The glossary covers all seven terms, each matches the official page, the language is plain, and no real NHS numbers appear.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many digits does an NHS Number have?",
+       "kind": "choice",
+       "options": [
+        "10",
+        "8",
+        "12",
+        "6"
+       ],
+       "answer": "10",
+       "explain": "NHS England Digital says an NHS Number is 10 digits, separated by hyphens or spaces in a 3-3-4 format."
+      },
+      {
+       "question": "What does the 10th digit of an NHS Number do?",
+       "kind": "choice",
+       "options": [
+        "It is the check digit that checks the number is valid",
+        "It shows the patient's age",
+        "It shows the GP practice",
+        "It shows the hospital ward"
+       ],
+       "answer": "It is the check digit that checks the number is valid",
+       "explain": "NHS England Digital says the 10th digit is the check digit, which checks that the NHS Number is valid."
+      },
+      {
+       "question": "What does NHS England Digital say FHIR is?",
+       "kind": "choice",
+       "options": [
+        "The global industry standard for passing healthcare data between systems",
+        "A smartcard reader",
+        "A clinical safety standard",
+        "A training model"
+       ],
+       "answer": "The global industry standard for passing healthcare data between systems",
+       "explain": "NHS England Digital says FHIR is the global industry standard for passing healthcare data between systems."
+      },
+      {
+       "question": "Which areas does Spine support IT infrastructure for, according to NHS England Digital?",
+       "kind": "choice",
+       "options": [
+        "England, Wales and Isle of Man",
+        "Only Scotland",
+        "Only Northern Ireland",
+        "Only London"
+       ],
+       "answer": "England, Wales and Isle of Man",
+       "explain": "NHS England Digital says Spine supports IT infrastructure for health and social care in England, Wales and Isle of Man."
+      },
+      {
+       "question": "How do health and care staff use GP Connect, according to NHS England Digital?",
+       "kind": "choice",
+       "options": [
+        "Through the clinical or care systems they already work with",
+        "Through a separate GP Connect website only",
+        "By phoning the GP practice",
+        "By posting a form"
+       ],
+       "answer": "Through the clinical or care systems they already work with",
+       "explain": "NHS England Digital says staff use GP Connect through the clinical or care systems they already work with, rather than a separate service or website."
+      },
+      {
+       "question": "Who can use the NHS App, according to the NHS website?",
+       "kind": "choice",
+       "options": [
+        "People aged 13 or over and registered with a GP surgery in England",
+        "Only NHS staff",
+        "Anyone of any age anywhere",
+        "Only people over 65"
+       ],
+       "answer": "People aged 13 or over and registered with a GP surgery in England",
+       "explain": "The NHS website says you must be aged 13 or over and registered with a GP surgery in England."
+      },
+      {
+       "question": "Does a patient need to know their NHS number to use NHS services?",
+       "kind": "choice",
+       "options": [
+        "No, the NHS website says you do not need to know it",
+        "Yes, always",
+        "Only for GP appointments",
+        "Only in hospitals"
+       ],
+       "answer": "No, the NHS website says you do not need to know it",
+       "explain": "The NHS website says you do not need to know your NHS number to use NHS services."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "A learner asks why test results from another organisation appear in their EPR. Write a plain-words answer that mentions interoperability and FHIR.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l4",
+     "title": "EPR systems across the UK",
+     "minutes": 45,
+     "outcomes": [
+      "Name some EPR suppliers neutrally, using public pages only.",
+      "Describe encompass in Northern Ireland using official pages.",
+      "Describe the Welsh Nursing Care Record from the NHS Wales page.",
+      "Explain the purchasing framework rule from the accounting officer assessment."
+     ],
+     "keyTerms": [
+      {
+       "term": "encompass",
+       "definition": "A clinically and operationally-led integrated care record system in Northern Ireland, built with Epic (Department of Health, Northern Ireland)."
+      },
+      {
+       "term": "My Care",
+       "definition": "The patient portal through which patients and service users in Northern Ireland can access their health information online (Department of Health, Northern Ireland)."
+      },
+      {
+       "term": "Welsh Nursing Care Record (WNCR)",
+       "definition": "A digital system that is transforming the way nurses record, store and access patient information in Wales (Digital Health and Care Wales)."
+      },
+      {
+       "term": "CareFlow EPR",
+       "definition": "System C's cloud-based, mobile-enabled Electronic Patient Record (EPR) platform (System C)."
+      },
+      {
+       "term": "Clinical Digital Solutions (CDS) framework",
+       "definition": "The refreshed framework that has become the required framework for trusts to use to access Frontline Digitisation funding (DHSC accounting officer assessment)."
+      }
+     ],
+     "details": "## Many systems, one purpose\n\nThis lesson names some EPR suppliers neutrally, using only their own public pages and official public sector pages. It does not rank them.\n\nCourse note: the suppliers below are examples. This list is not complete, and naming a supplier here is not an endorsement.\n\n## Supplier pages\n\n- **Epic.** Epic's home page [Epic | ...With the patient at the heart](https://www.epic.com/) says: \"We develop software that helps people get well, helps people stay well, and helps future generations be healthier.\"\n- **Oracle Health.** Oracle's page [Oracle Health](https://www.oracle.com/uk/health/) says: \"With the largest global EHR market share, we are able to bring data together to enable clinicians, patients, and researchers to take meaningful action, advance health, and work to improve outcomes worldwide.\" This is the supplier's own claim.\n- **System C.** System C's home page [System C | Healthcare, Social Care & Education Solutions](https://www.systemc.com/) describes CareFlow EPR as \"A cloud-based, mobile-enabled Electronic Patient Record (EPR) platform designed to help hospitals digitally transform their services.\"\n\nCourse note: supplier pages are marketing pages. Use them for product names, not for facts about performance. This course uses only public supplier pages. It does not use any supplier's internal training material.\n\n## Northern Ireland: encompass\n\nThe Department of Health (Northern Ireland) news story [A new era in Northern Ireland’s health service as all Trusts ‘Go-Live’ on encompass](https://www.health-ni.gov.uk/news/new-era-northern-irelands-health-service-all-trusts-go-live-encompass), published on 8 May 2025, says: \"The Northern Ireland health and social care service has partnered with the global company Epic to build encompass\".\n\nIt says: \"encompass is a clinically and operationally-led integrated care record system, and allows for a single digital care record for every citizen in Northern Ireland who receives health and social care.\"\n\nIt reports that the last two Trusts \"completed 'Go-Live' on encompass which is now operational in all Trust areas\".\n\nIt also says patients \"will be able to access their health information online via My Care, the patient portal\".\n\nThe Belfast Health and Social Care Trust FAQ page (an HSC trust page) explains the choice: \"Epic is considered a global leader, currently providing electronic records for over 317 million people both within the UK and across the globe.\"\n\n## Wales: an example from NHS Wales\n\nDigital Health and Care Wales (an NHS Wales body) describes one national system on its page [Welsh Nursing Care Record (WNCR)](https://dhcw.nhs.wales/product-directory/our-digital-services/welsh-nursing-care-record/): \"The Welsh Nursing Care Record (WNCR) is a digital system that is transforming the way nurses record, store and access patient information.\"\n\nIt says: \"Rather than making notes on paper at a patient's bedside, nurses are using tablets to capture information and store it securely in the WNCR, so that care givers along a patient's healthcare journey have access to the same, up-to-date information.\"\n\n## England\n\nThe [Frontline Digitisation Programme: accounting officer assessment](https://www.gov.uk/government/publications/department-of-health-and-social-care-accounting-officer-assessments/frontline-digitisation-programme-accounting-officer-assessment) describes how trusts in England buy EPRs. It says NHS England required trusts \"to use either the Health Systems Support Framework (HSSF) or Clinical Digital Solutions (CDS) framework for EPR purchasing\". It adds: \"The HSSF expired on 16 December 2023, and the CDS framework expired on 31 March 2025.\"\n\nIt says the refreshed CDS framework \"is now operational and has become the required framework for trusts to use to access Frontline Digitisation funding\".\n\nCourse note: this course did not find an official page for Scotland that fitted this lesson, so Scotland is not covered here.\n\n## Why it matters for jobs\n\n- Course suggestion: if a role names a system you have not used, explain how the skills in this course apply: training design, go-live support and evaluation.\n- Course suggestion: in an interview, describe a supplier only in neutral, sourced terms.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find out which EPR your organisation uses, and which version or modules are live.\n2. Use the supplier's public pages for product names only.\n3. Use only training material your employer has licensed or approved.\n4. Never copy supplier training material into public or personal resources.\n5. Keep your own notes in your organisation's approved storage.\n\n**In a corporate office:**\n\n1. If you work for a supplier, follow your company's rules on what is public and what is confidential.\n2. When you talk about other suppliers, use neutral, sourced facts.\n3. Never claim access to a competitor's internal material.\n4. Use official public sector pages for national facts.\n5. Check every claim against its source before you publish.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff or service user details for practice.\n",
+     "example": "A made-up job advert at Larkfield General asks for an EPR trainer for its EPR system. You prepare a one-minute answer to the interview question: what do you know about EPR systems in the UK?\n\n1. **Stay neutral.** You name several suppliers without ranking them. Why: course suggestion, so your answer stays balanced and sourced.\n2. **Use an official example.** You mention encompass in Northern Ireland. Why: the Department of Health (Northern Ireland) says encompass \"allows for a single digital care record for every citizen in Northern Ireland who receives health and social care\".\n3. **Mention a patient portal.** You say NI patients can use My Care. Why: the Department of Health (Northern Ireland) says patients \"will be able to access their health information online via My Care, the patient portal\".\n4. **Show wider awareness.** You mention the Welsh Nursing Care Record. Why: Digital Health and Care Wales says nurses are \"using tablets to capture information and store it securely in the WNCR\".\n5. **Link to skills.** You end by explaining how your training skills apply to any EPR. Why: course suggestion.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "A new era in Northern Ireland’s health service as all Trusts ‘Go-Live’ on encompass",
+       "url": "https://www.health-ni.gov.uk/news/new-era-northern-irelands-health-service-all-trusts-go-live-encompass",
+       "source": "Department of Health (Northern Ireland)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "encompass FAQs",
+       "url": "https://belfasttrust.hscni.net/about/encompass/encompass-faqs/",
+       "source": "Belfast Health and Social Care Trust website (HSC trust)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10
+      },
+      {
+       "type": "article",
+       "title": "Welsh Nursing Care Record (WNCR)",
+       "url": "https://dhcw.nhs.wales/product-directory/our-digital-services/welsh-nursing-care-record/",
+       "source": "Digital Health and Care Wales (NHS Wales)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Epic | ...With the patient at the heart",
+       "url": "https://www.epic.com/",
+       "source": "Epic (vendor website)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Oracle Health",
+       "url": "https://www.oracle.com/uk/health/",
+       "source": "Oracle Health (vendor website)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "System C | Healthcare, Social Care & Education Solutions",
+       "url": "https://www.systemc.com/",
+       "source": "System C (vendor website)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Write a neutral supplier summary",
+       "instructions": "Write a half-page summary of EPR systems in the UK for a made-up new starter. Name at least three suppliers using only their public pages, describe encompass in Northern Ireland and the WNCR in Wales from official pages, and give the source of every fact. Do not rank the suppliers.",
+       "doneWhen": "The summary names three suppliers neutrally, covers encompass and WNCR from official pages, gives a source for every fact, and does not rank suppliers.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which company did the Northern Ireland health and social care service partner with to build encompass?",
+       "kind": "choice",
+       "options": [
+        "Epic",
+        "System C",
+        "Oracle Health",
+        "No supplier"
+       ],
+       "answer": "Epic",
+       "explain": "The Department of Health (Northern Ireland) says the service partnered with the global company Epic to build encompass."
+      },
+      {
+       "question": "What is My Care in Northern Ireland?",
+       "kind": "choice",
+       "options": [
+        "The patient portal",
+        "A smartcard",
+        "A clinical safety standard",
+        "A training model"
+       ],
+       "answer": "The patient portal",
+       "explain": "The Department of Health (Northern Ireland) says patients can access their health information online via My Care, the patient portal."
+      },
+      {
+       "question": "What does the Welsh Nursing Care Record replace at the bedside, according to Digital Health and Care Wales?",
+       "kind": "choice",
+       "options": [
+        "Making notes on paper",
+        "Smartcards",
+        "The NHS number",
+        "The NHS App"
+       ],
+       "answer": "Making notes on paper",
+       "explain": "Digital Health and Care Wales says that rather than making notes on paper at a patient's bedside, nurses use tablets to store information in the WNCR."
+      },
+      {
+       "question": "When did the HSSF expire, according to the accounting officer assessment?",
+       "kind": "choice",
+       "options": [
+        "16 December 2023",
+        "31 March 2025",
+        "8 May 2025",
+        "29 June 2022"
+       ],
+       "answer": "16 December 2023",
+       "explain": "The assessment says the HSSF expired on 16 December 2023, and the CDS framework expired on 31 March 2025."
+      },
+      {
+       "question": "How should you use supplier web pages in training materials, according to this course?",
+       "kind": "choice",
+       "options": [
+        "For product names, not for facts about performance",
+        "As proof that one supplier is best",
+        "As a source of internal training material",
+        "As a replacement for official pages"
+       ],
+       "answer": "For product names, not for facts about performance",
+       "explain": "This course notes that supplier pages are marketing pages, so use them for product names, not for facts about performance."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d4",
+       "question": "Write two neutral sentences about EPR systems in Northern Ireland and Wales, each with its official source.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers what an electronic patient record is, frontline digitisation policy, dates and targets, interoperability in plain words, and EPR systems across the UK. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 1 capstone: an EPR briefing pack",
+       "instructions": "Write a two-page briefing pack for made-up new EPR trainers at Larkfield General. Include: the NHS England definition of an EPR; a dated table of EPR targets from the three official sources; a plain-words glossary of NHS number, Spine, PDS, FHIR, GP Connect and the NHS App; and a neutral paragraph on EPR systems in Northern Ireland and Wales. Give a source for every fact and use made-up names only.",
+       "doneWhen": "The pack covers all four parts, every fact has an official source and date where relevant, suppliers are described neutrally, and no real names or data appear.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does NHS England say an EPR includes?",
+       "kind": "choice",
+       "options": [
+        "Information such as diagnoses, treatments, medications, and test results",
+        "Only staff rotas",
+        "Only billing data",
+        "Only appointment letters"
+       ],
+       "answer": "Information such as diagnoses, treatments, medications, and test results",
+       "explain": "NHS England says an EPR includes information such as diagnoses, treatments, medications, and test results.",
+       "topic": "What an electronic patient record is"
+      },
+      {
+       "question": "What does NHS England say about who can access and update an EPR?",
+       "kind": "choice",
+       "options": [
+        "Authorised healthcare providers",
+        "Any member of the public",
+        "Suppliers only",
+        "Patients only"
+       ],
+       "answer": "Authorised healthcare providers",
+       "explain": "NHS England says it allows authorised healthcare providers to access and update patient information.",
+       "topic": "What an electronic patient record is"
+      },
+      {
+       "question": "What does NHS England say each ICB has?",
+       "kind": "choice",
+       "options": [
+        "A shared care record",
+        "Its own NHS number system",
+        "Its own FHIR standard",
+        "Its own smartcard type"
+       ],
+       "answer": "A shared care record",
+       "explain": "NHS England says each integrated care board (ICB) has a shared care record.",
+       "topic": "What an electronic patient record is"
+      },
+      {
+       "question": "What does the Belfast trust page say an EHCR, EPR or EHR is?",
+       "kind": "choice",
+       "options": [
+        "A single, digital record for each person",
+        "A paper file",
+        "A staff directory",
+        "A billing tool"
+       ],
+       "answer": "A single, digital record for each person",
+       "explain": "The Belfast trust page says each is a single, digital record for each person.",
+       "topic": "What an electronic patient record is"
+      },
+      {
+       "question": "Which clinical vocabulary does NHS England's GP guidance name?",
+       "kind": "choice",
+       "options": [
+        "SNOMED CT",
+        "FHIR",
+        "ADDIE",
+        "DCB0160"
+       ],
+       "answer": "SNOMED CT",
+       "explain": "The guidance refers to highly structured clinical data in the form of a clinical vocabulary such as the SNOMED CT.",
+       "topic": "What an electronic patient record is"
+      },
+      {
+       "question": "According to NHS England, what share of trusts are expected to have implemented or upgraded an EPR by March 2026?",
+       "kind": "choice",
+       "options": [
+        "95%",
+        "50%",
+        "20%",
+        "10%"
+       ],
+       "answer": "95%",
+       "explain": "NHS England says it is expected that 95% of trusts will have implemented or upgraded an EPR by March 2026.",
+       "topic": "Frontline digitisation: policy, dates and targets"
+      },
+      {
+       "question": "When was A plan for digital health and social care published?",
+       "kind": "choice",
+       "options": [
+        "29 June 2022",
+        "26 March 2026",
+        "8 May 2025",
+        "1 April 2020"
+       ],
+       "answer": "29 June 2022",
+       "explain": "The GOV.UK page shows it was published on 29 June 2022.",
+       "topic": "Frontline digitisation: policy, dates and targets"
+      },
+      {
+       "question": "What did the 2022 plan aim for by March 2025?",
+       "kind": "choice",
+       "options": [
+        "All NHS trusts to have an EPR system",
+        "All trusts to close their EPRs",
+        "All patients to have smartcards",
+        "All GP practices to merge"
+       ],
+       "answer": "All NHS trusts to have an EPR system",
+       "explain": "The plan said the aim was that all NHS trusts will have an EPR system by March 2025.",
+       "topic": "Frontline digitisation: policy, dates and targets"
+      },
+      {
+       "question": "What is the capability ambition in the accounting officer assessment?",
+       "kind": "choice",
+       "options": [
+        "70% of trusts reach the core level of digitisation by March 2026",
+        "100% of patients use the NHS App",
+        "All trusts use the same supplier",
+        "No trust uses paper"
+       ],
+       "answer": "70% of trusts reach the core level of digitisation by March 2026",
+       "explain": "The assessment says 70% of trusts will reach the standard for the core level of digitisation by March 2026.",
+       "topic": "Frontline digitisation: policy, dates and targets"
+      },
+      {
+       "question": "How much does NHS England say it will have invested to connect care records by March 2026?",
+       "kind": "choice",
+       "options": [
+        "£20 million",
+        "£1.9 billion",
+        "£200 billion",
+        "£2 million"
+       ],
+       "answer": "£20 million",
+       "explain": "NHS England says it will have invested £20 million to connect care records by March 2026.",
+       "topic": "Frontline digitisation: policy, dates and targets"
+      },
+      {
+       "question": "Which is one of the three shifts NHS England names?",
+       "kind": "choice",
+       "options": [
+        "Analogue to digital",
+        "Digital to paper",
+        "Community to hospital",
+        "Prevention to sickness"
+       ],
+       "answer": "Analogue to digital",
+       "explain": "NHS England names hospital to community, analogue to digital and sickness to prevention.",
+       "topic": "Frontline digitisation: policy, dates and targets"
+      },
+      {
+       "question": "What format does NHS England Digital give for an NHS Number?",
+       "kind": "choice",
+       "options": [
+        "10 digits in a 3-3-4 format",
+        "8 digits in a 4-4 format",
+        "12 letters",
+        "6 digits and 2 letters"
+       ],
+       "answer": "10 digits in a 3-3-4 format",
+       "explain": "NHS England Digital says an NHS Number is 10 digits, separated by hyphens or spaces in a 3-3-4 format.",
+       "topic": "Interoperability in plain words"
+      },
+      {
+       "question": "From what date does the NHS Standard Contract text require the verified NHS Number to be available to clinical staff?",
+       "kind": "choice",
+       "options": [
+        "1 April 2020",
+        "1 April 2025",
+        "8 May 2025",
+        "16 December 2023"
+       ],
+       "answer": "1 April 2020",
+       "explain": "The contract text on NHS England's page says with effect from 1 April 2020.",
+       "topic": "Interoperability in plain words"
+      },
+      {
+       "question": "How many healthcare IT systems does NHS England Digital say Spine joins together?",
+       "kind": "choice",
+       "options": [
+        "Over 44,000",
+        "About 100",
+        "Exactly 26",
+        "About 1,000"
+       ],
+       "answer": "Over 44,000",
+       "explain": "NHS England Digital says Spine joins together over 44,000 healthcare IT systems in 26,000 organisations.",
+       "topic": "Interoperability in plain words"
+      },
+      {
+       "question": "How does NHS England Digital say FHIR is pronounced?",
+       "kind": "choice",
+       "options": [
+        "Fire",
+        "Fur",
+        "Fear",
+        "Fair"
+       ],
+       "answer": "Fire",
+       "explain": "NHS England Digital says the HL7 FHIR standard is pronounced fire.",
+       "topic": "Interoperability in plain words"
+      },
+      {
+       "question": "Which national service does NHS England Digital describe as the national online database for NHS patient information?",
+       "kind": "choice",
+       "options": [
+        "Personal Demographics Service (PDS)",
+        "GP Connect",
+        "NHS Jobs",
+        "Care Identity Service"
+       ],
+       "answer": "Personal Demographics Service (PDS)",
+       "explain": "The NHS number page describes PDS as the national online database for NHS patient information.",
+       "topic": "Interoperability in plain words"
+      },
+      {
+       "question": "What does NHS England Digital say the NHS App provides?",
+       "kind": "choice",
+       "options": [
+        "A simple and secure way for people to access a range of NHS services on their smartphone or tablet",
+        "A smartcard for staff",
+        "A training environment",
+        "A hazard log"
+       ],
+       "answer": "A simple and secure way for people to access a range of NHS services on their smartphone or tablet",
+       "explain": "NHS England Digital says the NHS App provides a simple and secure way for people to access a range of NHS services.",
+       "topic": "Interoperability in plain words"
+      },
+      {
+       "question": "On what date did the Department of Health (Northern Ireland) publish the news that all trusts had gone live on encompass?",
+       "kind": "choice",
+       "options": [
+        "8 May 2025",
+        "29 June 2022",
+        "1 April 2020",
+        "31 March 2025"
+       ],
+       "answer": "8 May 2025",
+       "explain": "The news story shows a publication date of 8 May 2025.",
+       "topic": "EPR systems across the UK"
+      },
+      {
+       "question": "For how many people does the Belfast trust page say Epic provides electronic records?",
+       "kind": "choice",
+       "options": [
+        "Over 317 million",
+        "About 3 million",
+        "About 31,000",
+        "Over 3 billion"
+       ],
+       "answer": "Over 317 million",
+       "explain": "The Belfast trust page says Epic is currently providing electronic records for over 317 million people.",
+       "topic": "EPR systems across the UK"
+      },
+      {
+       "question": "Which body describes the Welsh Nursing Care Record on its page?",
+       "kind": "choice",
+       "options": [
+        "Digital Health and Care Wales",
+        "Health Careers",
+        "FEDIP",
+        "BCS"
+       ],
+       "answer": "Digital Health and Care Wales",
+       "explain": "Digital Health and Care Wales describes the WNCR on its product page.",
+       "topic": "EPR systems across the UK"
+      },
+      {
+       "question": "Which framework does the assessment say is now required for trusts to access Frontline Digitisation funding?",
+       "kind": "choice",
+       "options": [
+        "The refreshed CDS framework",
+        "The HSSF",
+        "The ADDIE framework",
+        "The Kirkpatrick Model"
+       ],
+       "answer": "The refreshed CDS framework",
+       "explain": "The assessment says the refreshed CDS framework is now operational and has become the required framework.",
+       "topic": "EPR systems across the UK"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

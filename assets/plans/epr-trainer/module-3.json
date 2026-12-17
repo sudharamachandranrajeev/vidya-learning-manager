@@ -1,0 +1,1012 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "EPR systems and becoming a digital trainer",
+  "goal": "Understand electronic patient records and NHS digitisation, work safely with EPRs, support go-live as a superuser, and design, deliver and evaluate EPR training on the way to trainer, analyst or clinical systems roles.",
+  "overview": {
+   "job": "EPR superuser, digital or EPR trainer, clinical systems or applications analyst, or admin staff moving into digital roles",
+   "personSpec": [
+    "Explains what an EPR is and NHS frontline digitisation targets",
+    "Describes interoperability (NHS number, Spine, FHIR, NHS App) in plain words",
+    "Applies clinical safety, data quality, smartcard access and downtime procedures",
+    "Supports go-live and cutover as a superuser and floorwalker",
+    "Designs training with ADDIE, writes quick reference guides and evaluates with Kirkpatrick",
+    "Knows EPR career routes and digital professional bodies"
+   ],
+   "entryLevel": "No IT background needed. Helpful if you use a patient or business system at work.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Volunteer as a superuser for your team's system, offer to write a quick reference guide, and ask your digital or EPR team about trainer or analyst roles.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Go-live and becoming a trainer",
+   "kind": "course",
+   "hours": 4.5,
+   "summary": "This module covers superusers, cutover and go-live, how adults learn and the ADDIE model of training design, writing quick reference guides and e-learning, and running classroom sessions and floorwalking. Practical tasks include a 1-hour session plan, a quick reference guide for a made-up booking screen and a floorwalking log. It uses NHS England Digital's clinical system migration guide (written for GP practices), the University of Manchester, University of Washington Bothell and Lumen Learning pages, the NHS digital service manual, GOV.UK and elearning for healthcare. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "Superusers, go-live and cutover",
+     "minutes": 60,
+     "outcomes": [
+      "Explain what cutover and go-live mean.",
+      "Describe what happens to data entered during cutover.",
+      "Explain the difference between a superuser and a trainer.",
+      "Plan training against a go-live date."
+     ],
+     "keyTerms": [
+      {
+       "term": "Cutover",
+       "definition": "The time between the final data production (FDP) from the current system and go live on the new system (NHS England Digital)."
+      },
+      {
+       "term": "Final data production (FDP)",
+       "definition": "In this course: the final data extract taken from the current supplier's system and sent to the new supplier. NHS England Digital says this extract marks the start of the cutover period."
+      },
+      {
+       "term": "Go-live",
+       "definition": "The first day the new system is fully operational (NHS England Digital)."
+      },
+      {
+       "term": "Super user",
+       "definition": "Staff who will be there to support and/or maintain your system, not to deliver training (NHS England Digital). Also sometimes called a system champion."
+      },
+      {
+       "term": "Train the trainer (TTT)",
+       "definition": "In this course: training that prepares local trainers to train others. NHS England Digital says super user training is not the same as TTT."
+      },
+      {
+       "term": "Digital coach",
+       "definition": "The person who learns the new system first (NHS England Digital)."
+      }
+     ],
+     "details": "## About the source\n\nThis lesson uses NHS England Digital's clinical system migration guide, [Migration and implementation](https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation). The guide is written for GP practices that move to a new GP clinical system.\n\nCourse note: this course uses the guide because it explains each stage in plain words. Hospital EPR projects may use different names for these stages. Check your own project's plan.\n\n## Cutover\n\nThe guide's page [Planning for cutover](https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/planning-for-cutover) says: \"Cutover is the time between the final data production (FDP) from the current system and go live on the new system.\"\n\nIt says: \"The key to success is to keep the cutover time as short as possible.\"\n\nIt also says: \"At least 4 weeks before the final data production (FDP) date, practices should meet with all key people involved.\"\n\nThe page warns that practices can keep entering data into the current system, \"But you should be aware that it will not be migrated over.\" It adds: \"So it's essential to keep a record for manual re-entry into the new system post go live.\"\n\nThe page [Final data production and cutover](https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/final-data-production-and-cutover) says: \"The final data extract from the current supplier's system is taken and sent to the new supplier.\" It adds: \"This extract marks the start of the cutover period.\" It also says: \"Practice staff must log off before the extraction begins.\"\n\n## Go-live\n\nThe page [Go live](https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/go-live) says: \"Go live is the first day the new system is fully operational.\"\n\nIt says: \"Go live happens straight after the cutover and marks the start of your new GP clinical system being used.\"\n\nIt adds that, depending on the supplier, go-live is divided into technical go live and business go live. It also says: \"The old GP clinical system will be in read only mode for a limited time.\"\n\nOn training, it says: \"All practice staff need training on the new system for go live, in particular any new ways of doing things.\"\n\n## After go-live\n\nThe page [Post go live](https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/post-go-live) says: \"During verification, the practice usually has access to both the old and new systems.\"\n\nIt says you will need to re-enter any data that was not entered during the cutover period, such as printed prescriptions, patient consultations and printed referrals.\n\n## Training timelines\n\nThe page [Training](https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/training) says: \"Training should be planned at least 6 weeks prior to any go live date.\"\n\nIt also says: \"It is strongly recommended that all end user training takes place at least 6 weeks before your go live date.\"\n\nIt lists training formats that a new supplier is likely to provide: train the trainer, super user and end user sessions.\n\n## What a superuser is\n\nThe training page asks: \"Do you require super user training? This is not the same as TTT. It is for staff who will be there to support and/or maintain your system, not to deliver training.\"\n\nIt says super users might include \"practice staff to provide on hand support to colleagues\".\n\nThe guide's page [Digital adoption - change management](https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/digital-adoption---change-management) says: \"Most practices already have someone who's the go-to for system questions. They are sometimes called a super user or system champion.\"\n\nIt describes a related role: \"A digital coach is the person who learns the new system first.\"\n\nIt also describes change agents as \"team members who help with the change\".\n\n## Why it matters for jobs\n\n- Health Careers [Clinical informatics](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/clinical-informatics) says digital nurses and midwives work on \"bringing clinical systems to life on the ground, training teams, and supporting projects\".\n- Course suggestion: ask your project team whether you can volunteer as a superuser at go-live. It is a practical way to build EPR experience.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask your project team for the cutover and go-live dates, and plan training back from them.\n2. Make sure superusers know they support colleagues rather than run courses, unless they are also trainers.\n3. Give superusers a contact list and a way to log issues.\n4. Remind teams how to record work during cutover for re-entry after go-live.\n5. Check learners have access before go-live, including smartcards.\n\n**In a corporate office:**\n\n1. If you work for a supplier, share the training timeline with the customer early.\n2. Agree which formats you will deliver: train the trainer, super user or end user.\n3. Explain the difference between technical go-live and business go-live, if your product uses both.\n4. Plan support for the days straight after go-live.\n5. Review lessons learned with the customer after go-live.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff or service user details for practice.\n",
+     "example": "Made-up Elm Tree Surgery is moving to a new GP clinical system. You are the local trainer.\n\n1. **Plan the training.** You start planning more than six weeks before go-live. Why: NHS England Digital says \"Training should be planned at least 6 weeks prior to any go live date.\"\n2. **Brief superusers.** You explain that superusers support colleagues, not run courses. Why: NHS England Digital says super user training \"is for staff who will be there to support and/or maintain your system, not to deliver training\".\n3. **Explain cutover.** You tell staff that anything entered in the old system during cutover must be noted for re-entry. Why: NHS England Digital says such data \"will not be migrated over\".\n4. **Log off.** You remind staff to log off before the final extract. Why: NHS England Digital says \"Practice staff must log off before the extraction begins.\"\n5. **Support go-live.** You are on site on the first day. Why: course suggestion, because NHS England Digital says go live \"is the first day the new system is fully operational\".",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Planning for cutover",
+       "url": "https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/planning-for-cutover",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Planning for cutover",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Go live",
+       "url": "https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/go-live",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Go live",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Training",
+       "url": "https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/training",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Training considerations",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Digital adoption - change management",
+       "url": "https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/digital-adoption---change-management",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Preparation activities"
+      },
+      {
+       "type": "article",
+       "title": "Post go live",
+       "url": "https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/post-go-live",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Enter manual data"
+      },
+      {
+       "type": "practice task",
+       "title": "Draw a go-live training timeline",
+       "instructions": "Draw a timeline for a made-up EPR go-live on a date of your choice. Mark: the start of training planning; the latest date for end user training; superuser briefings; the final data extract; cutover; go-live; and the first two weeks of support. Note the official source for each timing you use.",
+       "doneWhen": "The timeline shows all seven points in a sensible order, uses the six-week timings from NHS England Digital, and cites a source for each timing.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does NHS England Digital say cutover is?",
+       "kind": "choice",
+       "options": [
+        "The time between the final data production and go live on the new system",
+        "The day the old system is installed",
+        "A type of smartcard",
+        "A training evaluation level"
+       ],
+       "answer": "The time between the final data production and go live on the new system",
+       "explain": "NHS England Digital says cutover is the time between the final data production (FDP) from the current system and go live on the new system."
+      },
+      {
+       "question": "What does NHS England Digital say is the key to success for cutover?",
+       "kind": "choice",
+       "options": [
+        "Keep the cutover time as short as possible",
+        "Make cutover last six months",
+        "Skip planning",
+        "Stop all training"
+       ],
+       "answer": "Keep the cutover time as short as possible",
+       "explain": "NHS England Digital says the key to success is to keep the cutover time as short as possible."
+      },
+      {
+       "question": "What happens to data entered in the current system during cutover, according to NHS England Digital?",
+       "kind": "choice",
+       "options": [
+        "It will not be migrated over, so keep a record for manual re-entry",
+        "It is migrated automatically",
+        "It is deleted at once",
+        "It is sent to the patient"
+       ],
+       "answer": "It will not be migrated over, so keep a record for manual re-entry",
+       "explain": "NHS England Digital says it will not be migrated over, so it's essential to keep a record for manual re-entry."
+      },
+      {
+       "question": "How far ahead does NHS England Digital say training should be planned?",
+       "kind": "choice",
+       "options": [
+        "At least 6 weeks prior to any go live date",
+        "The day before go-live",
+        "After go-live",
+        "One year after go-live"
+       ],
+       "answer": "At least 6 weeks prior to any go live date",
+       "explain": "NHS England Digital says training should be planned at least 6 weeks prior to any go live date."
+      },
+      {
+       "question": "Is super user training the same as train the trainer, according to NHS England Digital?",
+       "kind": "choice",
+       "options": [
+        "No, it is for staff who support and/or maintain the system, not to deliver training",
+        "Yes, they are identical",
+        "Yes, but only for doctors",
+        "No, super users are suppliers"
+       ],
+       "answer": "No, it is for staff who support and/or maintain the system, not to deliver training",
+       "explain": "NHS England Digital says super user training is not the same as TTT; it is for staff who will support and/or maintain the system."
+      },
+      {
+       "question": "What happens to the old GP clinical system at go-live, according to NHS England Digital?",
+       "kind": "choice",
+       "options": [
+        "It will be in read only mode for a limited time",
+        "It is deleted on day one",
+        "It stays fully editable forever",
+        "It becomes the training environment"
+       ],
+       "answer": "It will be in read only mode for a limited time",
+       "explain": "NHS England Digital says the old GP clinical system will be in read only mode for a limited time."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Explain to a made-up new superuser, in four sentences, what their role is at go-live and how it differs from a trainer's role.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "How adults learn and the ADDIE model",
+     "minutes": 60,
+     "outcomes": [
+      "Describe five principles of adult learning from the University of Manchester page.",
+      "Name and explain the five ADDIE phases.",
+      "Explain why ADDIE need not be followed in a straight line.",
+      "Plan a 1-hour EPR training session."
+     ],
+     "keyTerms": [
+      {
+       "term": "ADDIE",
+       "definition": "An acronym that stands for Analyze, Design, Develop, Implement, and Evaluate (University of Washington Bothell)."
+      },
+      {
+       "term": "Instructional design",
+       "definition": "In this course: planning and building training. Lumen Learning calls ADDIE the classic model of instructional design."
+      },
+      {
+       "term": "Training needs analysis",
+       "definition": "In this course: finding out who needs training and what they need to learn. NHS England Digital says go-live training planning will include it."
+      },
+      {
+       "term": "Learning objective",
+       "definition": "In this course: a short statement of what a learner will be able to do after training. The UWB page lists learning objectives as part of the design phase."
+      },
+      {
+       "term": "Formative evaluation",
+       "definition": "Interim evaluations conducted prior to implementation to confirm that the learning resources meet the specifications established in the design phase (Lumen Learning)."
+      },
+      {
+       "term": "Summative evaluation",
+       "definition": "An evaluation conducted after implementation to determine training effectiveness on participant satisfaction, learning and performance (Lumen Learning)."
+      }
+     ],
+     "details": "## How adults learn\n\nThe University of Manchester's staff page [How adults learn](https://www.staffnet.manchester.ac.uk/talent-development/learning-pathways/coaching-mentoring-and-cop/communities-of-practice/encouraging-participation/how-adults-learn/) summarises principles of adult learning. It presents them for planning meetings and interactive webinars for a community of practice. Course suggestion: use them for EPR training too.\n\nIt says adults:\n\n- want to know \"What is in it for me? How will this learning experience be personally relevant?\"\n- \"want to make connections between what they already know and the new things they are learning\"\n- \"want opportunities for practical application\"\n- \"bring their life experience to any learning opportunity\"\n- \"generally consider themselves self-directed and responsible\"\n\nThe page adds that adults want \"at least some control over their learning experience, and want to be treated with respect\".\n\nCourse suggestion: in EPR training, this means:\n\n- Start with why the screen matters for the learner's own job.\n- Link new steps to the paper or old-system steps they already know.\n- Give hands-on practice in a training environment.\n- Ask experienced staff to share tips with the group.\n- Let learners choose the order of some practice tasks.\n\nNHS England Digital's training page [Training](https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/training) also says: \"Allow staff time to play and learn the system in their own way and time.\"\n\n## The ADDIE model\n\nThe University of Washington Bothell's page [ADDIE Model](https://www.uwb.edu/it/addie) says ADDIE \"stands for Analyze, Design, Develop, Implement, and Evaluate\".\n\nLumen Learning's page [The ADDIE Model](https://courses.lumenlearning.com/wm-humanresourcesmgmt/chapter/the-addie-model/) calls it \"the classic model of instructional design that is used for developing educational and training programs and instructional materials\".\n\n### Analysis\n\nThe UWB page says that in this phase \"the instructional problem is clarified, the instructional goals and objectives are established and the learning environment and learner's existing knowledge and skills are identified\".\n\nLumen Learning's page puts it as \"identifying the performance gap and desired outcomes\".\n\n### Design\n\nThe UWB page says: \"The design phase deals with learning objectives, assessment instruments, exercises, content, subject matter analysis, lesson planning and media selection.\"\n\n### Development\n\nIt says: \"The development phase is where instructional designers and developers create and assemble the content assets that were blueprinted in the design phase.\"\n\n### Implementation\n\nIt says that in this phase \"a procedure for training the facilitators and the learners is developed\".\n\n### Evaluation\n\nIt says: \"The evaluation phase plays an important role in the beginning and at the end of the process.\"\n\n## Not a straight line\n\nThe UWB page says: \"Though the model appears linear, it does not have to be followed rigidly or in a linear approach, especially if you already have course materials developed.\"\n\nLumen Learning's page says: \"Although evaluation is listed last, in practice it is included in every aspect of the process.\"\n\n## ADDIE for an EPR go-live\n\nNHS England Digital's training page says planning will include \"training needs analysis\". Course note: this fits the Analysis phase of ADDIE.\n\nCourse suggestion: a simple 1-hour EPR session plan could look like this:\n\n1. **5 minutes.** Welcome, the session aim, and why it matters for the learners' jobs.\n2. **10 minutes.** Demonstration of the main task in the training environment.\n3. **30 minutes.** Hands-on practice with made-up patients and a short task sheet.\n4. **10 minutes.** Common mistakes, safety points and where to get help.\n5. **5 minutes.** A short check of learning and a feedback form.\n\n## Why it matters for jobs\n\n- Health Careers [Digital education, training and development](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/education-and-training-roles) lists trainer responsibilities that could include \"identifying learning needs\" and \"designing and developing training materials and resources\".\n- Course suggestion: if you can show an ADDIE-based plan in an interview, you show you can design training, not only deliver it.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Start each new course with a short training needs analysis for the staff group.\n2. Write two to four learning objectives that each describe a task in the EPR.\n3. Build practice tasks with made-up patients in the training environment.\n4. Ask a clinical or service lead to review the materials before use.\n5. Collect feedback after each session and update the plan.\n\n**In a corporate office:**\n\n1. Use ADDIE headings in your training project plan.\n2. Agree the objectives with the customer before you build anything.\n3. Reuse existing materials where they fit, since ADDIE need not be linear.\n4. Pilot the session with a small group.\n5. Keep a change log for each version of the course.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff or service user details for practice.\n",
+     "example": "You need a 1-hour session for made-up outpatient clerks at Larkfield General on booking follow-up appointments in the EPR.\n\n1. **Analyse.** You ask the clerks' manager what goes wrong today and what clerks already know. Why: the UWB page says analysis identifies \"learner's existing knowledge and skills\".\n2. **Design.** You write two objectives and plan the five-part hour. Why: the UWB page says design \"deals with learning objectives, assessment instruments, exercises\".\n3. **Develop.** You build a task sheet with three made-up patients. Why: the Manchester page says adults \"want opportunities for practical application\".\n4. **Implement.** You run the session in the training environment. Why: course suggestion, so learners practise safely.\n5. **Evaluate.** You collect feedback and a short check. Why: the UWB page says evaluation \"plays an important role in the beginning and at the end of the process\".",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "How adults learn",
+       "url": "https://www.staffnet.manchester.ac.uk/talent-development/learning-pathways/coaching-mentoring-and-cop/communities-of-practice/encouraging-participation/how-adults-learn/",
+       "source": "University of Manchester StaffNet",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "ADDIE Model",
+       "url": "https://www.uwb.edu/it/addie",
+       "source": "University of Washington Bothell IT",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Analysis Phase",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The ADDIE Model",
+       "url": "https://courses.lumenlearning.com/wm-humanresourcesmgmt/chapter/the-addie-model/",
+       "source": "Lumen Learning (CC BY)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Analysis: Identify the performance gap",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Plan a 1-hour training session",
+       "instructions": "Write a 1-hour session plan for a made-up EPR task, such as booking a follow-up appointment. Include: the audience and what they already know; two to four learning objectives; a timed running order; the practice tasks with made-up patients; how you will check learning; and how you will collect feedback. Label each part with its ADDIE phase.",
+       "doneWhen": "The plan has an audience note, two to four objectives, a timed running order adding up to 60 minutes, hands-on practice, a learning check and feedback, each labelled with an ADDIE phase, and uses only made-up data.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does ADDIE stand for, according to the UWB page?",
+       "kind": "choice",
+       "options": [
+        "Analyze, Design, Develop, Implement, and Evaluate",
+        "Assess, Deliver, Document, Inform, Exit",
+        "Access, Data, Digital, Information, Exchange",
+        "Audit, Debug, Deploy, Install, End"
+       ],
+       "answer": "Analyze, Design, Develop, Implement, and Evaluate",
+       "explain": "The UWB page says the acronym ADDIE stands for Analyze, Design, Develop, Implement, and Evaluate."
+      },
+      {
+       "question": "Does the UWB page say ADDIE must be followed in a strict straight line?",
+       "kind": "choice",
+       "options": [
+        "No, it does not have to be followed rigidly or in a linear approach",
+        "Yes, always",
+        "Yes, but only for e-learning",
+        "It does not mention this"
+       ],
+       "answer": "No, it does not have to be followed rigidly or in a linear approach",
+       "explain": "The UWB page says though the model appears linear, it does not have to be followed rigidly or in a linear approach."
+      },
+      {
+       "question": "Which phase does the UWB page say deals with learning objectives, assessment instruments and lesson planning?",
+       "kind": "choice",
+       "options": [
+        "Design",
+        "Evaluation",
+        "Implementation",
+        "Development"
+       ],
+       "answer": "Design",
+       "explain": "The UWB page says the design phase deals with learning objectives, assessment instruments, exercises and lesson planning."
+      },
+      {
+       "question": "According to the Manchester page, what do adults want?",
+       "kind": "choice",
+       "options": [
+        "Opportunities for practical application",
+        "Only lectures",
+        "No link to what they know",
+        "No control over their learning"
+       ],
+       "answer": "Opportunities for practical application",
+       "explain": "The Manchester page says adults want opportunities for practical application."
+      },
+      {
+       "question": "When does Lumen Learning say evaluation is included in practice?",
+       "kind": "choice",
+       "options": [
+        "In every aspect of the process",
+        "Only at the very end",
+        "Never",
+        "Only before analysis"
+       ],
+       "answer": "In every aspect of the process",
+       "explain": "Lumen Learning says although evaluation is listed last, in practice it is included in every aspect of the process."
+      },
+      {
+       "question": "What does NHS England Digital's training page say to allow staff time to do?",
+       "kind": "choice",
+       "options": [
+        "Play and learn the system in their own way and time",
+        "Skip training",
+        "Use live patient data for practice",
+        "Share smartcards"
+       ],
+       "answer": "Play and learn the system in their own way and time",
+       "explain": "NHS England Digital says allow staff time to play and learn the system in their own way and time."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Pick one adult learning principle from the Manchester page and describe how you would use it in a 1-hour EPR session.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Writing quick reference guides and e-learning",
+     "minutes": 60,
+     "outcomes": [
+      "Write a quick reference guide in plain English.",
+      "Apply the NHS digital service manual's rules on sentence length and active voice.",
+      "Explain why training materials need to be accessible.",
+      "Decide when e-learning suits a task."
+     ],
+     "keyTerms": [
+      {
+       "term": "Quick reference guide (QRG)",
+       "definition": "In this course: a one or two page sheet that shows how to do one task in a system."
+      },
+      {
+       "term": "Plain English",
+       "definition": "In this course: clear, everyday words. The NHS digital service manual says: We use plain English and do research to find out which words work best for them."
+      },
+      {
+       "term": "Active voice",
+       "definition": "In this course: a sentence where the doer comes first. The NHS digital service manual gives the example find a pharmacy rather than a pharmacy can be found."
+      },
+      {
+       "term": "Accessibility",
+       "definition": "Making sure a website or mobile app can be used by as many people as possible (GOV.UK)."
+      },
+      {
+       "term": "WCAG 2.2",
+       "definition": "In this course: the accessibility standard that GOV.UK tells public sector teams to check their websites and apps against."
+      },
+      {
+       "term": "Learning management system",
+       "definition": "In this course: a system that hosts e-learning and records who completed it. NHS England Digital lists it as one way practices can access eLearning."
+      }
+     ],
+     "details": "## What a quick reference guide is\n\nCourse note: in this course, a quick reference guide (QRG) is a one or two page sheet that shows how to do one task in a system. Staff use it at their desk, during training and after go-live.\n\n## Write it plainly\n\nThe NHS digital service manual's page [How we write](https://service-manual.nhs.uk/content/how-we-write) sets out how the NHS website writes. Course suggestion: apply its advice to QRGs.\n\nIt says: \"We use plain English and do research to find out which words work best for them.\"\n\nIt also says: \"We use short sentences of up to 20 words. We use short paragraphs of up to 3 sentences.\"\n\nIt adds: \"We use subheadings and bulleted lists to help users find what they need.\"\n\nIt also says: \"We use the active voice\". Its example is to write find a pharmacy rather than a pharmacy can be found.\n\nThe same page says: \"We avoid medical jargon and technical terms.\" It says: \"We use a plain English term first, then the medical term.\"\n\nIt also says: \"We use the same style for specialist audiences like health professionals.\"\n\n## A QRG layout\n\nCourse suggestion: a QRG for one EPR task could have:\n\n1. A clear title that names the task, such as Book a follow-up appointment.\n2. Who it is for and when to use it.\n3. Numbered steps, one action per step, starting with a verb.\n4. Button and field names written exactly as they appear on screen, in bold.\n5. Screenshots from the training environment with made-up patients only.\n6. A safety box, such as checking the patient banner before you save.\n7. Where to get help, and the version and date of the guide.\n\nNHS England's GP guidance [High quality patient records](https://www.england.nhs.uk/long-read/high-quality-patient-records/) warns against \"acronyms that are not expanded\". Course suggestion: spell out every abbreviation the first time you use it.\n\n## Make it accessible\n\nGOV.UK's page [Understanding accessibility requirements for public sector bodies](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps) says: \"Making a website or mobile app accessible means making sure it can be used by as many people as possible.\"\n\nIt says: \"At least 1 in 5 people in the UK have a long term illness, impairment or disability.\"\n\nIt also says: \"Intranet and extranet websites are covered by the accessibility regulations.\"\n\nIt tells public sector teams to \"check how far your website or mobile app currently meets WCAG 2.2, and where there are problems\".\n\nCourse suggestion: if your QRGs or e-learning live on an intranet, ask your web or digital team how they check accessibility. Use real headings, alt text for screenshots, and good colour contrast.\n\n## E-learning\n\nNHS England Digital's training page [Training](https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/training) lists delivery methods that may include \"interactive eLearning\" and \"video resources\".\n\nIt says practices should have access to eLearning materials through \"a learning management system\" or a \"training environment provided by your supplier\".\n\nNHS England's elearning for healthcare hub [NHSE elfh Hub](https://www.e-lfh.org.uk/) says its programmes \"can be accessed for free, 24/7 by health and care professionals\". The hub asks users to register and create an account.\n\nCourse suggestion: use short e-learning for simple, repeatable tasks, and keep complex tasks for hands-on sessions. Test every module with a few real users before release.\n\n## Why it matters for jobs\n\n- Health Careers [Digital education, training and development](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/education-and-training-roles) lists \"designing and developing training materials and resources\" among trainer responsibilities.\n- Course suggestion: bring a sample QRG, made with made-up data, to interviews for trainer roles.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Use your trust's QRG template if there is one.\n2. Take screenshots only from the training environment.\n3. Ask a learner to follow the QRG without help, and fix any step they get stuck on.\n4. Put a version number and review date on every guide.\n5. Store QRGs where staff can find them during downtime too, such as in the downtime pack.\n\n**In a corporate office:**\n\n1. Follow your company's style guide and brand rules.\n2. Write button names exactly as they appear in the current product version.\n3. Update QRGs with every product release.\n4. Check accessibility before you publish.\n5. Never include real customer or patient data in screenshots.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff or service user details for practice.\n",
+     "example": "You are writing a QRG for the made-up booking screen in Larkfield General's EPR training environment. The task is Book a follow-up appointment.\n\n1. **Name the task.** You title it Book a follow-up appointment. Why: course suggestion, so staff find it fast.\n2. **Keep sentences short.** Each step is one short sentence. Why: the NHS digital service manual says \"We use short sentences of up to 20 words.\"\n3. **Use active verbs.** Step 3 reads: Select the Book button. Why: the manual uses \"the active voice\".\n4. **Add a safety box.** You add: Check the patient banner before you save. Why: NHS England's guidance lists \"always checking you are entering information into the correct patient record\".\n5. **Check access.** You add alt text to the screenshots. Why: GOV.UK says accessibility means \"making sure it can be used by as many people as possible\".",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "How we write",
+       "url": "https://service-manual.nhs.uk/content/how-we-write",
+       "source": "NHS digital service manual",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Concise",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "How we write",
+       "url": "https://service-manual.nhs.uk/content/how-we-write",
+       "source": "NHS digital service manual",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Clear",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Understanding accessibility requirements for public sector bodies",
+       "url": "https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps",
+       "source": "GOV.UK (Government Digital Service and Central Digital and Data Office)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Understanding accessibility",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "NHSE elfh Hub",
+       "url": "https://www.e-lfh.org.uk/",
+       "source": "NHS England elearning for healthcare (elfh)",
+       "cost": "free (elfh account needed)",
+       "checked": "2026-12-17",
+       "minutes": 30
+      },
+      {
+       "type": "practice task",
+       "title": "Write a QRG for a made-up booking screen",
+       "instructions": "Write a one-page QRG called Book a follow-up appointment for a made-up EPR booking screen. Invent the screen: it has a Patient search box, a Clinic list, a Date picker, a Book button and a Confirm button. Use numbered steps, bold button names, one safety box and a help line. Keep each sentence under 20 words. Add a version number and date.",
+       "doneWhen": "The QRG has a task title, numbered steps that start with verbs, bold button names, sentences under 20 words, a safety box, a help line, a version and date, and only made-up data.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What sentence length does the NHS digital service manual use?",
+       "kind": "choice",
+       "options": [
+        "Short sentences of up to 20 words",
+        "Sentences of at least 50 words",
+        "No limit at all",
+        "Exactly 10 words"
+       ],
+       "answer": "Short sentences of up to 20 words",
+       "explain": "The manual says: We use short sentences of up to 20 words."
+      },
+      {
+       "question": "How long are paragraphs in the NHS digital service manual's style?",
+       "kind": "choice",
+       "options": [
+        "Up to 3 sentences",
+        "At least 10 sentences",
+        "One page",
+        "No limit"
+       ],
+       "answer": "Up to 3 sentences",
+       "explain": "The manual says: We use short paragraphs of up to 3 sentences."
+      },
+      {
+       "question": "Which example of active voice does the manual give?",
+       "kind": "choice",
+       "options": [
+        "Find a pharmacy",
+        "A pharmacy can be found",
+        "Pharmacies are located",
+        "A pharmacy may be found by you"
+       ],
+       "answer": "Find a pharmacy",
+       "explain": "The manual gives find a pharmacy rather than a pharmacy can be found."
+      },
+      {
+       "question": "Are intranet websites covered by the accessibility regulations, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "Yes, intranet and extranet websites are covered",
+        "No, never",
+        "Only if they are public",
+        "Only for patients"
+       ],
+       "answer": "Yes, intranet and extranet websites are covered",
+       "explain": "GOV.UK says intranet and extranet websites are covered by the accessibility regulations."
+      },
+      {
+       "question": "What proportion of people in the UK does GOV.UK say have a long term illness, impairment or disability?",
+       "kind": "choice",
+       "options": [
+        "At least 1 in 5",
+        "1 in 100",
+        "1 in 1,000",
+        "None"
+       ],
+       "answer": "At least 1 in 5",
+       "explain": "GOV.UK says at least 1 in 5 people in the UK have a long term illness, impairment or disability."
+      },
+      {
+       "question": "Which writing style does the manual say it uses for specialist audiences like health professionals?",
+       "kind": "choice",
+       "options": [
+        "The same style",
+        "A more complex style",
+        "Medical jargon only",
+        "Latin terms only"
+       ],
+       "answer": "The same style",
+       "explain": "The manual says: We use the same style for specialist audiences like health professionals."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Rewrite this step in plain, active English under 20 words: The appointment should be booked by the user after the clinic has been selected from the list.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l4",
+     "title": "Classroom sessions and floorwalking",
+     "minutes": 55,
+     "outcomes": [
+      "Explain why training uses a training environment with a dummy patient database.",
+      "Run a classroom session using tell, show, do, check.",
+      "Describe what floorwalking involves.",
+      "Build a floorwalking log with no patient details."
+     ],
+     "keyTerms": [
+      {
+       "term": "Training environment",
+       "definition": "In this course: a copy of the system for training. NHS England Digital says it uses a dummy patient database and should not be used with live patient data."
+      },
+      {
+       "term": "Dummy patient database",
+       "definition": "In this course: made-up patient records in the training environment, so learners never practise on real patients."
+      },
+      {
+       "term": "Floorwalking",
+       "definition": "In this course: trainers or superusers walking round wards and offices after go-live to help staff at their desks."
+      },
+      {
+       "term": "Floorwalking log",
+       "definition": "In this course: a record of each issue found while floorwalking, with no patient details."
+      },
+      {
+       "term": "Tell, show, do, check",
+       "definition": "In this course: a simple pattern for teaching one task: explain it, demonstrate it, let learners practise it, then confirm they can do it."
+      }
+     ],
+     "details": "## The training environment\n\nNHS England Digital's training page [Training](https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/training) describes a training environment \"that uses a dummy patient database\". It says it \"should be designed to closely replicate the live environment whenever possible\".\n\nIt also says: \"This should not be used for data checking or with live patient data.\"\n\nCourse suggestion: always train in the training environment, with made-up patients. Never demonstrate in the live system.\n\n## Delivery methods\n\nThe page lists delivery methods that may include \"face to face\", \"remote sessions\", \"interactive eLearning\" and \"video resources\".\n\nIt says: \"Ensure your staff are engaged, informed and available for training.\"\n\n## Running a classroom session\n\nCourse suggestion: a simple pattern for each EPR task is tell, show, do, check:\n\n1. **Tell.** Explain the task and why it matters, in one or two sentences.\n2. **Show.** Demonstrate it once on the big screen.\n3. **Do.** Learners practise it themselves with a made-up patient.\n4. **Check.** Ask a question or set a short task to confirm they can do it.\n\nCourse suggestion: before the session, check every learner has working access, the room PCs work, and the training environment has the made-up patients you need. Have a spare task for fast learners and a printed QRG for everyone.\n\nThe University of Manchester's page [How adults learn](https://www.staffnet.manchester.ac.uk/talent-development/learning-pathways/coaching-mentoring-and-cop/communities-of-practice/encouraging-participation/how-adults-learn/) says adults \"bring their life experience to any learning opportunity\". Course suggestion: invite experienced staff to share how the old process worked, then link it to the new screen.\n\n## Floorwalking\n\nCourse note: in this course, floorwalking means trainers or superusers walking round wards and offices after go-live to help staff at their desks. Projects may use other names for this.\n\nNHS England Digital's training page says super users might include \"practice staff to provide on hand support to colleagues\".\n\nIts change management page [Digital adoption - change management](https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/digital-adoption---change-management) says of a digital coach: \"They get trained up, and help everyone else get used to it. They spot problems early and make switching over easier for the whole team.\"\n\n## Floorwalking well\n\nCourse suggestion:\n\n1. Wear something that shows you are there to help, such as a badge or lanyard.\n2. Ask how people are getting on, rather than waiting to be called.\n3. Help the learner do the task themselves. Do not take over their keyboard unless it is safe and they agree.\n4. Never use your own login or smartcard on another person's session. NHS England Digital's page [Smartcards and authenticators](https://digital.nhs.uk/services/care-identity-service/smartcard-and-authentication-users) tells users to \"never allow anyone else to use your smartcard\".\n5. Log every issue, and pass system faults to the service desk.\n\n## The floorwalking log\n\nCourse suggestion: a floorwalking log could have these columns:\n\n- Date and time.\n- Area, such as ward or clinic.\n- Staff role, not name.\n- Task or screen.\n- What happened, in one line.\n- Type: training need, system fault or access issue.\n- Action taken, and whether it was resolved.\n- Reference number if passed to the service desk.\n\nCourse suggestion: do not record patient details in a floorwalking log. For the rules on handling personal data, see the built-in course *Data protection, information governance and cyber awareness*.\n\nCourse suggestion: review the log each day after go-live. Repeated training needs become topics for refresher sessions, new QRGs or e-learning.\n\n## Why it matters for jobs\n\n- Health Careers [Digital education, training and development](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/education-and-training-roles) lists \"supporting and assessing learners\" among trainer responsibilities.\n- Course suggestion: a well-kept floorwalking log is good evidence of your impact at go-live.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Book training rooms and check the PCs and the training environment the day before.\n2. Use tell, show, do, check for each task.\n3. Agree floorwalking rotas with ward and service managers before go-live.\n4. Keep the floorwalking log free of patient details.\n5. Share a daily summary of the log with the project team.\n\n**In a corporate office:**\n\n1. If you deliver training for a supplier, agree room, equipment and access needs in writing.\n2. Agree how floorwalkers will report system faults.\n3. Use roles, not names, in shared logs.\n4. Turn common log issues into product feedback.\n5. Run a short lessons-learned review after the go-live support period.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff or service user details for practice.\n",
+     "example": "It is day two after go-live on made-up Ward 9 at Larkfield General. You are floorwalking.\n\n1. **Offer help.** You ask a healthcare assistant how the observations screen is going. Why: course suggestion, so you find problems early.\n2. **Coach, do not take over.** You talk them through the steps while they use the keyboard. Why: course suggestion, because the aim is to help everyone else get used to it, as NHS England Digital describes for a digital coach.\n3. **Protect access.** You do not use your own smartcard on their session. Why: NHS England Digital says \"never allow anyone else to use your smartcard\".\n4. **Log it.** You record the role, task and fix, with no patient details. Why: course suggestion, so the log is safe to share.\n5. **Act on patterns.** Three similar entries lead you to write a new QRG. Why: course suggestion, so repeated needs are fixed once.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Training",
+       "url": "https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/training",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Understand the training standards",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Training",
+       "url": "https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/training",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Training and delivery",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Digital adoption - change management",
+       "url": "https://digital.nhs.uk/services/digital-services-for-integrated-care/clinical-system-migration-guide/migration-and-implementation/digital-adoption---change-management",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Preparation activities"
+      },
+      {
+       "type": "practice task",
+       "title": "Build a floorwalking log",
+       "instructions": "Build a floorwalking log template in a spreadsheet or table with the eight columns from this lesson. Then fill in six made-up entries from a made-up go-live day: at least two training needs, two system faults and one access issue. Use roles, not names, and no patient details. Finish with three lines that summarise the patterns and what you would do next.",
+       "doneWhen": "The log has all eight columns, six made-up entries of the right types, no names or patient details, and a short summary with next actions.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does NHS England Digital say the training environment uses?",
+       "kind": "choice",
+       "options": [
+        "A dummy patient database",
+        "Live patient data",
+        "Staff payroll data",
+        "No data at all"
+       ],
+       "answer": "A dummy patient database",
+       "explain": "NHS England Digital says it involves providing a training environment that uses a dummy patient database."
+      },
+      {
+       "question": "What should the training environment not be used for, according to NHS England Digital?",
+       "kind": "choice",
+       "options": [
+        "Data checking or with live patient data",
+        "Training",
+        "Practice tasks",
+        "Demonstrations"
+       ],
+       "answer": "Data checking or with live patient data",
+       "explain": "NHS England Digital says it should not be used for data checking or with live patient data."
+      },
+      {
+       "question": "Which super user group does NHS England Digital list?",
+       "kind": "choice",
+       "options": [
+        "Practice staff to provide on hand support to colleagues",
+        "Patients",
+        "Suppliers' sales staff",
+        "External auditors"
+       ],
+       "answer": "Practice staff to provide on hand support to colleagues",
+       "explain": "NHS England Digital lists practice staff to provide on hand support to colleagues."
+      },
+      {
+       "question": "What should a floorwalking log never contain, according to this course?",
+       "kind": "choice",
+       "options": [
+        "Patient details",
+        "The date",
+        "The task or screen",
+        "The action taken"
+       ],
+       "answer": "Patient details",
+       "explain": "The lesson says do not record patient details in a floorwalking log."
+      },
+      {
+       "question": "In tell, show, do, check, what happens at the do step?",
+       "kind": "choice",
+       "options": [
+        "Learners practise the task themselves with a made-up patient",
+        "The trainer leaves",
+        "Learners watch a video only",
+        "The trainer marks a test"
+       ],
+       "answer": "Learners practise the task themselves with a made-up patient",
+       "explain": "The lesson describes the do step as learners practising the task themselves with a made-up patient."
+      },
+      {
+       "question": "What does NHS England Digital say a digital coach does?",
+       "kind": "choice",
+       "options": [
+        "Spots problems early and makes switching over easier for the whole team",
+        "Sells the system",
+        "Writes the hazard log alone",
+        "Issues smartcards"
+       ],
+       "answer": "Spots problems early and makes switching over easier for the whole team",
+       "explain": "NHS England Digital says they spot problems early and make switching over easier for the whole team."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d4",
+       "question": "A busy nurse asks you to just do the task for them while floorwalking. Write what you would say and do.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers superusers, go-live and cutover, how adults learn and the ADDIE model, writing quick reference guides and e-learning, and classroom sessions and floorwalking. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 3 capstone: a go-live training pack",
+       "instructions": "Build a go-live training pack for a made-up EPR booking screen. Include: a go-live training timeline; a 1-hour session plan labelled with ADDIE phases; a one-page QRG; and a floorwalking log template with three made-up entries. Use made-up data only and give a source for each official timing or rule you use.",
+       "doneWhen": "The pack has all four parts, timings match NHS England Digital's guidance, the QRG follows the plain English rules, the log has no patient details, and all data is made up.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does NHS England Digital say marks the start of the cutover period?",
+       "kind": "choice",
+       "options": [
+        "The final data extract",
+        "Go-live",
+        "The first training session",
+        "The hazard log"
+       ],
+       "answer": "The final data extract",
+       "explain": "NHS England Digital says the final data extract marks the start of the cutover period.",
+       "topic": "Superusers, go-live and cutover"
+      },
+      {
+       "question": "What must practice staff do before the final extraction begins, according to NHS England Digital?",
+       "kind": "choice",
+       "options": [
+        "Log off",
+        "Delete their records",
+        "Share smartcards",
+        "Start a new system"
+       ],
+       "answer": "Log off",
+       "explain": "NHS England Digital says practice staff must log off before the extraction begins.",
+       "topic": "Superusers, go-live and cutover"
+      },
+      {
+       "question": "When does NHS England Digital say go live happens?",
+       "kind": "choice",
+       "options": [
+        "Straight after the cutover",
+        "Before cutover",
+        "A year after cutover",
+        "During planning"
+       ],
+       "answer": "Straight after the cutover",
+       "explain": "NHS England Digital says go live happens straight after the cutover.",
+       "topic": "Superusers, go-live and cutover"
+      },
+      {
+       "question": "Into which 2 phases does NHS England Digital say go live can be divided?",
+       "kind": "choice",
+       "options": [
+        "Technical go live and business go live",
+        "Design and evaluation",
+        "Tell and show",
+        "Level 1 and Level 2"
+       ],
+       "answer": "Technical go live and business go live",
+       "explain": "NHS England Digital says go live is divided into 2 phases: technical go live and business go live, depending on the supplier.",
+       "topic": "Superusers, go-live and cutover"
+      },
+      {
+       "question": "What does NHS England Digital say about end user training timing?",
+       "kind": "choice",
+       "options": [
+        "It is strongly recommended to take place at least 6 weeks before go live",
+        "It must happen after go live",
+        "It is not needed",
+        "It happens on go-live day only"
+       ],
+       "answer": "It is strongly recommended to take place at least 6 weeks before go live",
+       "explain": "NHS England Digital says it is strongly recommended that all end user training takes place at least 6 weeks before go live.",
+       "topic": "Superusers, go-live and cutover"
+      },
+      {
+       "question": "How does NHS England Digital describe a digital coach?",
+       "kind": "choice",
+       "options": [
+        "The person who learns the new system first",
+        "The supplier's account manager",
+        "The CSO",
+        "The RA manager"
+       ],
+       "answer": "The person who learns the new system first",
+       "explain": "NHS England Digital says a digital coach is the person who learns the new system first.",
+       "topic": "Superusers, go-live and cutover"
+      },
+      {
+       "question": "What does the Manchester page say adults want to make connections between?",
+       "kind": "choice",
+       "options": [
+        "What they already know and the new things they are learning",
+        "Two passwords",
+        "Two suppliers",
+        "Two hospitals"
+       ],
+       "answer": "What they already know and the new things they are learning",
+       "explain": "The page says adults want to make connections between what they already know and the new things they are learning.",
+       "topic": "How adults learn and the ADDIE model"
+      },
+      {
+       "question": "Which ADDIE phase does the UWB page say creates and assembles the content assets blueprinted in design?",
+       "kind": "choice",
+       "options": [
+        "Development",
+        "Analysis",
+        "Evaluation",
+        "Implementation"
+       ],
+       "answer": "Development",
+       "explain": "The UWB page says the development phase is where designers and developers create and assemble the content assets.",
+       "topic": "How adults learn and the ADDIE model"
+      },
+      {
+       "question": "What does Lumen Learning call ADDIE?",
+       "kind": "choice",
+       "options": [
+        "The classic model of instructional design",
+        "A clinical safety standard",
+        "A data quality dimension",
+        "A smartcard type"
+       ],
+       "answer": "The classic model of instructional design",
+       "explain": "Lumen Learning says ADDIE is the classic model of instructional design.",
+       "topic": "How adults learn and the ADDIE model"
+      },
+      {
+       "question": "How does Lumen Learning describe the analysis phase from a training standpoint?",
+       "kind": "choice",
+       "options": [
+        "Identifying the performance gap and desired outcomes",
+        "Delivering the course",
+        "Printing certificates",
+        "Booking rooms"
+       ],
+       "answer": "Identifying the performance gap and desired outcomes",
+       "explain": "Lumen Learning says it involves identifying the performance gap and desired outcomes.",
+       "topic": "How adults learn and the ADDIE model"
+      },
+      {
+       "question": "In which ADDIE phase is a procedure for training the facilitators and the learners developed?",
+       "kind": "choice",
+       "options": [
+        "Implementation",
+        "Analysis",
+        "Design",
+        "Evaluation"
+       ],
+       "answer": "Implementation",
+       "explain": "The UWB page says during the implementation phase, a procedure for training the facilitators and the learners is developed.",
+       "topic": "How adults learn and the ADDIE model"
+      },
+      {
+       "question": "What three bases does Lumen Learning give for a summative evaluation?",
+       "kind": "choice",
+       "options": [
+        "Participant satisfaction, learning and performance",
+        "Cost, time and size",
+        "Rooms, PCs and chairs",
+        "Names, emails and phones"
+       ],
+       "answer": "Participant satisfaction, learning and performance",
+       "explain": "Lumen Learning says a summative evaluation determines training effectiveness on participant satisfaction, participant learning and participant performance.",
+       "topic": "How adults learn and the ADDIE model"
+      },
+      {
+       "question": "What does the NHS digital service manual say about medical terms?",
+       "kind": "choice",
+       "options": [
+        "Use a plain English term first, then the medical term",
+        "Always use the medical term only",
+        "Never explain terms",
+        "Use Latin first"
+       ],
+       "answer": "Use a plain English term first, then the medical term",
+       "explain": "The manual says: We use a plain English term first, then the medical term.",
+       "topic": "Writing quick reference guides and e-learning"
+      },
+      {
+       "question": "What does the manual say it uses to help users find what they need?",
+       "kind": "choice",
+       "options": [
+        "Subheadings and bulleted lists",
+        "Long paragraphs",
+        "Small print",
+        "Footnotes only"
+       ],
+       "answer": "Subheadings and bulleted lists",
+       "explain": "The manual says: We use subheadings and bulleted lists to help users find what they need.",
+       "topic": "Writing quick reference guides and e-learning"
+      },
+      {
+       "question": "Which standard does GOV.UK tell public sector teams to check their websites and apps against?",
+       "kind": "choice",
+       "options": [
+        "WCAG 2.2",
+        "DCB0129",
+        "FHIR R4",
+        "ISB 0149"
+       ],
+       "answer": "WCAG 2.2",
+       "explain": "GOV.UK says check how far your website or mobile app currently meets WCAG 2.2.",
+       "topic": "Writing quick reference guides and e-learning"
+      },
+      {
+       "question": "What does the elfh hub say about access to its programmes?",
+       "kind": "choice",
+       "options": [
+        "They can be accessed for free, 24/7 by health and care professionals",
+        "They are only for suppliers",
+        "They cost £100 each",
+        "They are only available on paper"
+       ],
+       "answer": "They can be accessed for free, 24/7 by health and care professionals",
+       "explain": "The elfh hub says its programmes can be accessed for free, 24/7 by health and care professionals.",
+       "topic": "Writing quick reference guides and e-learning"
+      },
+      {
+       "question": "Which delivery methods does NHS England Digital's training page list?",
+       "kind": "choice",
+       "options": [
+        "Interactive eLearning and video resources, among others",
+        "Only printed manuals",
+        "Only lectures",
+        "Only phone calls"
+       ],
+       "answer": "Interactive eLearning and video resources, among others",
+       "explain": "The page lists delivery methods that may include interactive eLearning and video resources.",
+       "topic": "Writing quick reference guides and e-learning"
+      },
+      {
+       "question": "What does NHS England Digital say the training environment should closely replicate where possible?",
+       "kind": "choice",
+       "options": [
+        "The live environment",
+        "A paper record",
+        "A different supplier's system",
+        "A spreadsheet"
+       ],
+       "answer": "The live environment",
+       "explain": "NHS England Digital says it should be designed to closely replicate the live environment whenever possible.",
+       "topic": "Classroom sessions and floorwalking"
+      },
+      {
+       "question": "What does NHS England Digital say to ensure about staff and training?",
+       "kind": "choice",
+       "options": [
+        "That staff are engaged, informed and available for training",
+        "That staff avoid training",
+        "That staff train after go-live only",
+        "That staff train on live data"
+       ],
+       "answer": "That staff are engaged, informed and available for training",
+       "explain": "NHS England Digital says ensure your staff are engaged, informed and available for training.",
+       "topic": "Classroom sessions and floorwalking"
+      },
+      {
+       "question": "What does the Manchester page say adults bring to any learning opportunity?",
+       "kind": "choice",
+       "options": [
+        "Their life experience",
+        "Their smartcard passcode",
+        "A supplier contract",
+        "Nothing"
+       ],
+       "answer": "Their life experience",
+       "explain": "The page says adults bring their life experience to any learning opportunity.",
+       "topic": "Classroom sessions and floorwalking"
+      },
+      {
+       "question": "In this course's floorwalking log, how should staff be recorded?",
+       "kind": "choice",
+       "options": [
+        "By role, not name",
+        "By full name and address",
+        "By NHS number",
+        "By smartcard number"
+       ],
+       "answer": "By role, not name",
+       "explain": "The lesson's log columns include staff role, not name.",
+       "topic": "Classroom sessions and floorwalking"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
