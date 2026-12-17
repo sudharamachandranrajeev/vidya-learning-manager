@@ -1,0 +1,840 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Team leader and line manager",
+  "goal": "Step up from colleague to team leader: organise work fairly, run one-to-ones and appraisals, manage absence and wellbeing, handle performance and conduct, and recruit fairly within UK employment law.",
+  "overview": {
+   "job": "Admin team leader, supervisor or new line manager, in the NHS or any office",
+   "personSpec": [
+    "Builds fair rotas that meet working time rules on hours, breaks and rest",
+    "Runs one-to-ones and appraisals with SMART objectives",
+    "Manages sickness absence, fit notes and return-to-work meetings",
+    "Supports wellbeing and makes reasonable adjustments",
+    "Handles difficult conversations, discipline and grievance by the Acas Code (or LRA in Northern Ireland)",
+    "Shortlists, interviews and checks right to work fairly"
+   ],
+   "entryLevel": "No management experience needed. Helpful if you already work in a team.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 4 hours\n- Module 3: about 4.5 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask your manager to let you lead a small task or cover as supervisor, and look at NHS leadership programmes or a management apprenticeship.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Organising work and the team",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers working time law, rest breaks and building a fair rota, one-to-ones, SMART objectives and appraisals, and delegating, coaching and team meetings. It uses GOV.UK, Acas, nidirect and Labour Relations Agency pages on working time, Acas guidance on performance reviews and challenging conversations, the Health Education England (Kent, Surrey and Sussex) T-GROW coaching module and the Skills England team leader standard. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Working time, breaks and fair rotas",
+     "minutes": 80,
+     "outcomes": [
+      "State the main working time limits: the 48-hour average, the 20-minute break, 11 hours' daily rest and weekly rest.",
+      "Apply the extra rules for young workers and night workers.",
+      "Explain how Northern Ireland's rules are set out.",
+      "Build a fair rota with breaks from made-up team data."
+     ],
+     "details": "## The rules a rota must respect\n\nWhen you plan shifts, you must follow working time law. In England, Scotland and Wales this is the Working Time Regulations 1998. Acas says on [Understanding the Working Time Regulations - Working time rules](https://www.acas.org.uk/working-time-rules): \"The Working Time Regulations 1998 is the law that applies the EU Working Time Directive to England, Scotland and Wales.\" Northern Ireland has its own regulations, covered below.\n\n### The 48-hour average\n\nGOV.UK says on [Maximum weekly working hours: Overview](https://www.gov.uk/maximum-weekly-working-hours): \"You cannot work more than 48 hours a week on average - normally averaged over 17 weeks.\"\n\nWorkers over 18 can choose to opt out. The page [Maximum weekly working hours: Opting out of the 48 hour week](https://www.gov.uk/maximum-weekly-working-hours/weekly-maximum-working-hours-and-opting-out) says: \"Your employer can ask you to opt out, but you cannot be sacked or treated unfairly for refusing.\" It adds: \"It must be voluntary and in writing.\" and \"Your employer must keep a record that you’ve opted out.\"\n\n### Breaks during the day\n\nGOV.UK says on [Rest breaks at work: Overview](https://www.gov.uk/rest-breaks-work): \"Workers have the right to one uninterrupted 20 minute rest break during their working day, if they work more than 6 hours a day.\" It adds: \"The break does not have to be paid - it depends on their employment contract.\"\n\nThe page [Rest breaks at work: Taking breaks](https://www.gov.uk/rest-breaks-work/taking-breaks) explains when the break can be taken. Employers can set the time as long as \"the break is taken in one go somewhere in the middle of the day (not at the beginning or end)\". It also says: \"It does not count as a rest break if an employer says an employee should go back to work before their break is finished.\"\n\nAcas adds on [The right to rest - Rest and breaks at work](https://www.acas.org.uk/rest-breaks) that rest breaks \"should be: planned in advance\". It also says: \"For example, a 12-hour shift does not mean they're entitled to a 40-minute break, but the employer should consider it.\"\n\n### Rest between shifts and each week\n\nGOV.UK says: \"Workers have the right to 11 hours rest between working days. For example, if they finish work at 8pm, they should not start work again until 7am the next day.\"\n\nFor weekly rest, workers have the right to either \"an uninterrupted 24 hours without any work each week\" or \"an uninterrupted 48 hours without any work each fortnight\".\n\n### Young workers and night workers\n\nYoung workers have different rights. GOV.UK says on [Rest breaks at work: Young workers](https://www.gov.uk/rest-breaks-work/young-workers) that young workers (above school leaving age and under 18) are usually entitled to \"a 30 minute rest break if they work more than 4.5 hours (if possible this should be one continuous break)\", \"daily rest of 12 hours\" and \"weekly rest of 48 hours\". The 48-hour page adds: \"If you’re under 18, you cannot work more than 8 hours a day or 40 hours a week.\"\n\nFor night work, GOV.UK says on [Night working hours: Hours and limits](https://www.gov.uk/night-working-hours) that staff who regularly work at least 3 hours during the night period are night workers. \"The night period is 11pm to 6am, unless the worker and employer agree a different night period.\" It also says: \"Night workers must not work more than an average of 8 hours in a 24-hour period.\" and \"Workers cannot opt out of the limit.\"\n\n## Northern Ireland\n\nNorthern Ireland has its own Working Time Regulations. The Labour Relations Agency (LRA) page [Working Time Regulations](https://www.lra.org.uk/starting-out/rights-and-responsibilities/working-time-regulations-0) says: \"Under the Working Time Regulations (Northern Ireland) 2016 a worker has the right to a break of 20 minutes if required to work continuously for more than six hours.\"\n\nnidirect says on [Working time limits (the 48-hour week)](https://www.nidirect.gov.uk/articles/working-time-limits-48-hour-week): \"Your average working hours are calculated over a 17-week period.\" It also says: \"All adult workers are entitled to one day off a week.\" The LRA page adds: \"Young workers are entitled to a 30-minute break for each 4.5 hours worked.\"\n\nnidirect's [Rest breaks](https://www.nidirect.gov.uk/articles/rest-breaks) page adds that an employer might have to give more rest \"if this reduces a health and safety risk\".\n\n## A made-up front desk rota\n\nA made-up outpatient front desk opens Monday to Friday, 07:30 to 19:30. It needs at least two people at all times. There are two shifts: Early 07:30 to 15:30 and Late 11:30 to 19:30. Both are 8 hours including the break, so each needs a 20-minute break in the middle. Two Earlies and two Lates each day keep two people on the desk.\n\n| Staff | Shifts per week | Notes |\n|---|---|---|\n| Ash | 5 | No restrictions |\n| Bea | 5 | Asked for no Late on Fridays (caring) |\n| Cal | 5 | Prefers Lates |\n| Dee | 3 | Part time, Wednesday to Friday only |\n| Eli | 4 | Apprentice aged 17, at college on Fridays |\n\nCheck each line against the rules. Eli is under 18, so Eli cannot work more than 8 hours a day, needs a 30-minute break if working more than 4.5 hours, and needs 12 hours between shifts. Course suggestion: give Eli Early shifts only, so the 12-hour gap is easy to keep. A Late finishing at 19:30 followed by an Early at 07:30 leaves exactly 12 hours. That meets the adult 11-hour rule but should be avoided for Eli.\n\nCourse suggestion: spread Late shifts evenly and record why any request was or was not met. Fair treatment is easier to show when the reasons are written down.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n\n## Why it matters for jobs\n\n- Acas warns that if staff do not get enough rest it could lead to \"mistakes or accidents\". See [The right to rest - Rest and breaks at work](https://www.acas.org.uk/rest-breaks).\n- Course note: the Skills England team leader standard [Team leader / supervisor](https://skillsengland.education.gov.uk/apprenticeship-standards/st0384-v1-1) (an earlier version, now marked as retired) lists the \"Ability to organise, prioritise and allocate work\". A fair rota is one of the first places this shows.\n- Course suggestion: if you will build rotas in a spreadsheet, the built-in course *Data skills at work: Excel, Power BI and SQL* can help.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Check whether your trust uses an e-rostering system and its rules for breaks.\n2. Mark everyone under 18 and anyone who works nights before you start.\n3. Place breaks in the middle of each shift over 6 hours, and stagger them so cover stays safe.\n4. Check the gap between each Late and the next Early.\n5. Keep a copy of any opt-out agreement where your trust's policy says.\n\n**In a corporate office:**\n\n1. Find out whether your company's contracts give longer or paid breaks.\n2. Use a shared rota template so everyone can see the pattern.\n3. Track weekly hours to spot anyone near the 48-hour average.\n4. Record requests and decisions in one place.\n5. In Northern Ireland, check the LRA and nidirect pages above.\n",
+     "keyTerms": [
+      {
+       "term": "Working Time Regulations 1998",
+       "definition": "The law that applies the EU Working Time Directive to England, Scotland and Wales (Acas)."
+      },
+      {
+       "term": "Opt-out",
+       "definition": "A voluntary written agreement by a worker over 18 to work more than 48 hours a week on average (GOV.UK)."
+      },
+      {
+       "term": "Rest break",
+       "definition": "One uninterrupted 20 minute break during the working day for workers who work more than 6 hours a day (GOV.UK)."
+      },
+      {
+       "term": "Daily rest",
+       "definition": "The right to 11 hours rest between working days for adult workers, or 12 hours for young workers (GOV.UK)."
+      },
+      {
+       "term": "Young worker",
+       "definition": "A worker above school leaving age and under 18 (GOV.UK)."
+      },
+      {
+       "term": "Night worker",
+       "definition": "Staff who regularly work at least 3 hours during the night period, which is 11pm to 6am unless another period is agreed (GOV.UK)."
+      }
+     ],
+     "example": "A made-up supervisor, Jo, builds next week's rota for the front desk above.\n\n1. **List the rules.** Jo writes down: 20-minute break over 6 hours, 11 hours between shifts, 24 hours off each week, and Eli's extra limits. Why: GOV.UK sets these out for adults and young workers.\n2. **Place Eli first.** Jo gives Eli four Early shifts, Monday to Thursday, each with a 30-minute break. Why: GOV.UK says young workers usually get \"a 30 minute rest break if they work more than 4.5 hours\".\n3. **Fit the requests.** Jo keeps Bea off Late on Friday and notes the reason. Why: course suggestion, so fairness can be shown.\n4. **Check the gaps.** Jo checks that no adult goes from Late to Early with less than 11 hours. Why: GOV.UK says workers have the right to 11 hours rest between working days.\n5. **Stagger breaks.** Jo sets breaks at 11:30 and 12:00 for Earlies and 14:30 and 15:00 for Lates, when both shifts are in. Why: GOV.UK says the break must be \"somewhere in the middle of the day\".",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Rest breaks at work: Overview",
+       "url": "https://www.gov.uk/rest-breaks-work",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Overview",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Rest breaks at work: Taking breaks",
+       "url": "https://www.gov.uk/rest-breaks-work/taking-breaks",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Taking breaks",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Maximum weekly working hours: Overview",
+       "url": "https://www.gov.uk/maximum-weekly-working-hours",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Overview",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Rest breaks at work: Young workers",
+       "url": "https://www.gov.uk/rest-breaks-work/young-workers",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Young workers",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The right to rest - Rest and breaks at work",
+       "url": "https://www.acas.org.uk/rest-breaks",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "The right to rest",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Working Time Regulations",
+       "url": "https://www.lra.org.uk/starting-out/rights-and-responsibilities/working-time-regulations-0",
+       "source": "Labour Relations Agency (Northern Ireland)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Working Time Regulations — rest breaks"
+      },
+      {
+       "type": "practice task",
+       "title": "Build a fair rota with breaks",
+       "instructions": "Use the made-up front desk data in this lesson (Ash, Bea, Cal, Dee and Eli; desk open 07:30 to 19:30 Monday to Friday; at least two people at all times; Early 07:30 to 15:30 and Late 11:30 to 19:30). Build a one-week rota in a table or spreadsheet. Show each person's shifts and break times, matching the shifts per week in the table. Then write a short check list showing how the rota meets: the 20-minute break rule, 11 hours' daily rest, weekly rest, Eli's young worker limits, and Bea's request.",
+       "doneWhen": "Every shift has a mid-shift break, at least two people are on the desk at all times, Eli has no shift over 8 hours and has a 30-minute break, no adult has under 11 hours between shifts, and each check cites the GOV.UK page it comes from.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the maximum average weekly working time on GOV.UK, unless a worker opts out?",
+       "kind": "choice",
+       "options": [
+        "48 hours, normally averaged over 17 weeks",
+        "40 hours every week with no averaging",
+        "60 hours averaged over 4 weeks",
+        "37.5 hours exactly"
+       ],
+       "answer": "48 hours, normally averaged over 17 weeks",
+       "explain": "GOV.UK says you cannot work more than 48 hours a week on average, normally averaged over 17 weeks."
+      },
+      {
+       "question": "When do adult workers get a 20-minute rest break, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "If they work more than 6 hours a day",
+        "Only on night shifts",
+        "Only if they ask in writing",
+        "After 10 hours"
+       ],
+       "answer": "If they work more than 6 hours a day",
+       "explain": "GOV.UK says workers have the right to one uninterrupted 20 minute rest break if they work more than 6 hours a day."
+      },
+      {
+       "question": "Where must the rest break fall, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "In one go somewhere in the middle of the day",
+        "At the very start of the shift",
+        "At the very end of the shift",
+        "Split into four parts"
+       ],
+       "answer": "In one go somewhere in the middle of the day",
+       "explain": "GOV.UK says the break is taken in one go somewhere in the middle of the day, not at the beginning or end."
+      },
+      {
+       "question": "How much rest between working days does GOV.UK give a worker aged 17?",
+       "kind": "choice",
+       "options": [
+        "12 hours",
+        "8 hours",
+        "11 hours",
+        "24 hours"
+       ],
+       "answer": "12 hours",
+       "explain": "GOV.UK says young workers are usually entitled to daily rest of 12 hours."
+      },
+      {
+       "question": "Can night workers opt out of the 8-hour average limit, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "No, workers cannot opt out of the limit",
+        "Yes, in writing",
+        "Yes, verbally",
+        "Only if over 50"
+       ],
+       "answer": "No, workers cannot opt out of the limit",
+       "explain": "GOV.UK says workers cannot opt out of the night work limit."
+      },
+      {
+       "question": "Which regulations does the LRA name for Northern Ireland?",
+       "kind": "choice",
+       "options": [
+        "The Working Time Regulations (Northern Ireland) 2016",
+        "The Working Time Regulations 1998",
+        "The Equality Act 2010",
+        "The Data Protection Act 2018"
+       ],
+       "answer": "The Working Time Regulations (Northern Ireland) 2016",
+       "explain": "The LRA page refers to the Working Time Regulations (Northern Ireland) 2016."
+      },
+      {
+       "question": "What does Acas say about a 12-hour shift and breaks?",
+       "kind": "choice",
+       "options": [
+        "It does not mean a 40-minute break is required, but the employer should consider it",
+        "It always needs a 60-minute paid break",
+        "No break is needed",
+        "Two 20-minute breaks are required by law"
+       ],
+       "answer": "It does not mean a 40-minute break is required, but the employer should consider it",
+       "explain": "Acas says a 12-hour shift does not mean they're entitled to a 40-minute break, but the employer should consider it."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "A made-up worker finishes a Late shift at 19:30 and is rostered for an Early at 06:00 the next day. Is this allowed for an adult? For a 17-year-old? Explain using the GOV.UK rules.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "One-to-ones, objectives and appraisals",
+     "minutes": 70,
+     "outcomes": [
+      "Explain what a performance review or appraisal covers, using Acas guidance.",
+      "Run a regular one-to-one with a clear written record.",
+      "Write SMART objectives that are fair and reflect the employee's role.",
+      "Turn a vague goal into a SMART objective."
+     ],
+     "details": "## One-to-ones and reviews\n\nAcas explains reviews on [Reviews and appraisals - Performance management](https://www.acas.org.uk/performance-management). It says performance reviews are a chance to discuss someone's work, including \"what they are doing well\", \"any areas for improvement\", \"whether they need more support or training\" and \"their career and any development objectives\". It adds: \"They are sometimes known as 'appraisals'.\"\n\nOn how often, it says: \"Employers should conduct regular performance reviews for anyone with the legal status of employee. It's a good idea to do them at least once a year.\"\n\n### Informal check-ins\n\nThe same page says formal reviews are not enough on their own: \"Alongside more formal performance reviews, managers should still talk to employees informally about their performance on a regular basis.\" It gives examples: sharing regular feedback, coaching, and \"regular check-ins, sometimes known as one-to-ones\".\n\nAcas also says: \"It's important to keep a written record of what is discussed. This should be shared with the employee afterwards.\"\n\n### What a review is based on\n\nAcas says reviews might be based on whether an employee is:\n\n- \"meeting or has met any agreed objectives\"\n- \"demonstrating the right behaviours in their work\"\n- \"following an agreed development plan if there is one, for example by doing any ongoing training\"\n\nHealth and safety can come into one-to-ones too. HSE's [Stress Talking Toolkits](https://www.hse.gov.uk/stress/talking-toolkit.htm) page says its toolkits can be used by managers \"in performance reviews, sickness absence management or return to work interviews, or one-to-one meetings\". Module 3 covers these toolkits.\n\n## Setting SMART objectives\n\nAcas says: \"Objectives should be fair and reflect the employee's usual tasks and workload. But they might also stretch them to develop in certain areas.\"\n\nIt suggests objectives should be:\n\n- \"specific – by being clear about what the employee will actually do\"\n- \"measurable – so you know whether they've been achieved\"\n- \"achievable – they should be realistic\"\n- \"relevant – to the employee's job and responsibilities\"\n- \"time-bound – with a reasonable time-frame for achieving them\"\n\n\"These are also known as 'SMART objectives'.\"\n\n### The Acas example\n\nAcas gives an example about customer emails. The objective is to reduce response time. \"They agree to reduce their average response time by 48 hours. This makes the objective measurable.\" To make it time-bound, the employee and manager \"discuss progress in regular check-ins\" and \"arrange a meeting to review it in 3 months' time\".\n\n### A made-up team to practise on\n\n| Team member | Role | Current issue |\n|---|---|---|\n| Fay | Medical secretary | Typing backlog of 9 working days |\n| Gus | Receptionist | New to the patient booking system |\n| Hana | Admin assistant | Wants to move into a supervisor role |\n\nA weak objective for Fay would be 'Get the typing done faster.' A SMART version is 'Reduce the typing backlog from 9 to 5 working days by 31 March, using the agreed template letters, reviewed at our fortnightly one-to-ones.' This rewrite is a course example built on the Acas checklist.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n\n## Why it matters for jobs\n\n- The Skills England team leader standard asks team leaders to be \"Able to set operational and personal goals and objectives and monitor progress, providing clear guidance and feedback.\" See [Team leader / supervisor](https://skillsengland.education.gov.uk/apprenticeship-standards/st0384-v1-1) (an earlier version, now marked as retired).\n- Course note: this course uses Acas guidance for appraisals. Your employer's own appraisal policy sets the process and forms it uses.\n- Course suggestion: the built-in course *NHS leadership* covers 360-degree feedback, which some appraisals use.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Book a short one-to-one with each team member every two to four weeks. Keep the same day and time if you can.\n2. Use a simple record: what went well, concerns, support needed, actions.\n3. Share the notes with the team member after each meeting, as Acas suggests.\n4. Draft SMART objectives together before the yearly appraisal, not during it.\n5. Use your trust's appraisal form and policy.\n\n**In a corporate office:**\n\n1. Check the company's review cycle and the HR system used to record it.\n2. Link each objective to a team or company goal.\n3. Review objectives at each one-to-one, not only at year end.\n4. Record any training agreed and follow it up.\n",
+     "keyTerms": [
+      {
+       "term": "Performance review (appraisal)",
+       "definition": "A chance to discuss someone's work, including what they are doing well, areas for improvement, support or training, and development objectives (Acas)."
+      },
+      {
+       "term": "One-to-one",
+       "definition": "A regular check-in between a manager and an employee. Acas says regular check-ins are sometimes known as one-to-ones."
+      },
+      {
+       "term": "SMART objective",
+       "definition": "An objective that is specific, measurable, achievable, relevant and time-bound (Acas)."
+      },
+      {
+       "term": "Development plan",
+       "definition": "In this course: an agreed plan for learning, such as training. Acas says reviews may check whether an employee is following one."
+      },
+      {
+       "term": "Written record",
+       "definition": "In this course: notes of what was discussed in a review. Acas says this should be shared with the employee afterwards."
+      }
+     ],
+     "example": "A made-up team leader, Kit, prepares Gus's first review after three months.\n\n1. **Look back.** Kit reads the notes from Gus's last four one-to-ones. Why: Acas says it's important to keep a written record of what is discussed.\n2. **Ask first.** Kit opens by asking Gus what has gone well. Why: Acas says reviews cover \"what they are doing well\".\n3. **Agree support.** Gus asks for more training on the booking system. Kit books two sessions. Why: Acas lists \"whether they need more support or training\".\n4. **Set one objective.** They agree: 'Book routine appointments without help, with no more than one error a week, by the end of May.' Why: this follows the Acas SMART checklist.\n5. **Share the record.** Kit sends Gus the notes the same day. Why: Acas says the record should be shared with the employee afterwards.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Reviews and appraisals - Performance management",
+       "url": "https://www.acas.org.uk/performance-management",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Setting objectives",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Stress Talking Toolkits",
+       "url": "https://www.hse.gov.uk/stress/talking-toolkit.htm",
+       "source": "Health and Safety Executive (HSE)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Stress Talking Toolkits"
+      },
+      {
+       "type": "practice task",
+       "title": "Write SMART objectives",
+       "instructions": "Using the made-up team in this lesson (Fay, Gus and Hana), write one SMART objective for each person. For each objective, label the specific, measurable, achievable, relevant and time-bound parts. Then write one line on how you will review progress at one-to-ones.",
+       "doneWhen": "Three objectives are written, each has all five SMART parts labelled, each fits the person's role and issue, and each has a review date.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How often does Acas say it is a good idea to do performance reviews?",
+       "kind": "choice",
+       "options": [
+        "At least once a year",
+        "Only when there is a problem",
+        "Every five years",
+        "Never for employees"
+       ],
+       "answer": "At least once a year",
+       "explain": "Acas says it's a good idea to do them at least once a year."
+      },
+      {
+       "question": "What does Acas say regular check-ins are sometimes known as?",
+       "kind": "choice",
+       "options": [
+        "One-to-ones",
+        "Hearings",
+        "Grievances",
+        "Exit interviews"
+       ],
+       "answer": "One-to-ones",
+       "explain": "Acas lists regular check-ins, sometimes known as one-to-ones."
+      },
+      {
+       "question": "What does the M in SMART stand for in the Acas guidance?",
+       "kind": "choice",
+       "options": [
+        "Measurable",
+        "Mandatory",
+        "Monthly",
+        "Managed"
+       ],
+       "answer": "Measurable",
+       "explain": "Acas says measurable, so you know whether they've been achieved."
+      },
+      {
+       "question": "What should happen to the written record of a review, according to Acas?",
+       "kind": "choice",
+       "options": [
+        "It should be shared with the employee afterwards",
+        "It should be kept secret from the employee",
+        "It should be destroyed at once",
+        "It should be posted on a noticeboard"
+       ],
+       "answer": "It should be shared with the employee afterwards",
+       "explain": "Acas says the written record should be shared with the employee afterwards."
+      },
+      {
+       "question": "What does Acas say objectives should reflect?",
+       "kind": "choice",
+       "options": [
+        "The employee's usual tasks and workload",
+        "The manager's personal preferences",
+        "Another team's targets",
+        "Last year's pay award"
+       ],
+       "answer": "The employee's usual tasks and workload",
+       "explain": "Acas says objectives should be fair and reflect the employee's usual tasks and workload."
+      },
+      {
+       "question": "In the Acas example, what made the email objective time-bound?",
+       "kind": "choice",
+       "options": [
+        "Regular check-ins and a review meeting in 3 months' time",
+        "Sending automatic replies",
+        "Using templates",
+        "Answering every email"
+       ],
+       "answer": "Regular check-ins and a review meeting in 3 months' time",
+       "explain": "Acas says the employee and manager discuss progress in check-ins and arrange a review in 3 months' time."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Rewrite this vague objective as a SMART objective for a made-up receptionist: 'Be better on the phones.' Label each SMART part.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Delegating, coaching and team meetings",
+     "minutes": 70,
+     "outcomes": [
+      "Allocate and delegate work with a clear task, deadline, authority and check-in.",
+      "Run a coaching conversation using the T-GROW model.",
+      "Use open questions and avoid leading and multiple questions.",
+      "Plan and chair a short team meeting."
+     ],
+     "details": "## Allocating and delegating work\n\nA team leader decides who does what. The Skills England standard [Team leader / supervisor](https://skillsengland.education.gov.uk/apprenticeship-standards/st0384-v1-1) (an earlier version, now marked as retired) lists the skill: \"Ability to organise, prioritise and allocate work, and effectively use resources.\"\n\nIt also expects team leaders to be \"Able to communicate organisational strategy and deliver against operational plans, translating goals into deliverable actions for the team, and monitoring outcomes.\"\n\nDelegating means handing a task to someone else while you stay accountable for the result. That is a course definition, not a quote. Course suggestion: when you delegate, agree four things:\n\n1. What the task is and what good looks like.\n2. The deadline.\n3. What authority the person has, for example who they can contact.\n4. When you will check in.\n\nThe standard also says team leaders should \"Support the development of the team and people through coaching, role modelling values and behaviours, and managing change effectively.\"\n\n## Coaching with T-GROW\n\nHealth Education England, Kent, Surrey and Sussex published a short module for supervisors, [T - GROW Module in Communication Skills for Supervisors](https://kss.hee.nhs.uk/wp-content/uploads/sites/15/2022/08/Coaching-for-success-TGROW.pdf). It was written for supervisors of trainees. Course note: this course applies the same model to any team.\n\nIt says: \"Coaching is based on the principle that the person being coached already has everything within them that they need to be able to move forward.\"\n\nIt describes the coach's role: \"Rather than telling, advising, or instructing, the coach’s role is to support goal setting, ask open / effective questions and to listen fully, following the agenda of the person being coached, with unconditional positive regard.\"\n\n### The five stages\n\nThe module sets out the T-GROW model:\n\n| Stage | What the module says | Example question from the module |\n|---|---|---|\n| T | \"Topic for discussion\" | \"What would you like to focus on here?\" |\n| G | \"Goal for the conversation itself and the overall goal\" | \"What do you want to achieve in relation to this area?\" |\n| R | \"Reality – exploring the current situation\" | \"What have you tried already to address this?\" |\n| O | \"Options – exploring available options\" | \"What’s the simplest thing you could do?\" |\n| W | \"Way forward / When / Will / Who – pinning down next steps\" | \"What’s one simple step you could take to move you forward?\" |\n\nThe module stresses that the order is flexible: \"It is flexible – the conversation does not have to flow in the order of the model.\" It adds: \"In practice a conversation will often move back and forth between reality and options.\"\n\n### Good questions\n\nThe Acas guide [Challenging conversations and how to manage them](https://www.acas.org.uk/sites/default/files/2021-04/challenging-conversations-and-how-to-manage-them.pdf) describes question types. It says: \"Open questions normally start with who, where, what, why, when or how.\" It warns against leading questions such as 'You must admit that...', and against multiple questions asked at once.\n\n## Team meetings\n\nThe Skills England standard says team leaders should \"Know how to chair meetings, hold challenging conversations, provide constructive feedback and understand how to raise concerns.\" Its skills list includes being \"Able to communicate effectively (verbal, written, digital), chair meetings and present to team and management.\"\n\nCourse suggestion for a short weekly team meeting:\n\n| Part | Time | Notes |\n|---|---|---|\n| Updates | 5 min | Changes, news from senior managers |\n| Workload | 5 min | Backlogs, cover, who needs help |\n| One topic | 10 min | A problem the team solves together |\n| Actions | 5 min | Who does what by when |\n\nCourse suggestion: send short notes afterwards. Keep personal matters out of team meetings and deal with them one to one.\n\n## Why it matters for jobs\n\n- Acas lists coaching among the informal ways managers should talk to employees about performance. See [Reviews and appraisals - Performance management](https://www.acas.org.uk/performance-management).\n- Course note: the Skills England standard says team leaders should \"Understand different leadership styles and the benefits of coaching to support people and improve performance.\"\n- Course suggestion: in supervisor interviews, a short example of how you coached someone can show these skills. The built-in course *NHS interview skills* covers interview examples.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Keep a simple task list for the team showing who owns each task and the deadline.\n2. Delegate tasks that help people grow, not only the tasks you dislike.\n3. Try one T-GROW conversation in a one-to-one this month.\n4. Run a 25-minute weekly huddle with a fixed agenda and share brief notes on the team's usual channel.\n\n**In a corporate office:**\n\n1. Use the team's task tool to record delegated work and deadlines.\n2. Agree check-in points before work starts.\n3. Use open questions in one-to-ones and avoid leading questions.\n4. Rotate who leads the one-topic part of the team meeting.\n",
+     "keyTerms": [
+      {
+       "term": "Delegating",
+       "definition": "In this course: handing a task to someone else while you stay accountable for the result."
+      },
+      {
+       "term": "Coaching",
+       "definition": "An approach based on the principle that the person being coached already has everything within them that they need to be able to move forward (HEE KSS T-GROW module)."
+      },
+      {
+       "term": "T-GROW",
+       "definition": "A coaching model with five stages: Topic, Goal, Reality, Options and Way forward (HEE KSS T-GROW module)."
+      },
+      {
+       "term": "Open question",
+       "definition": "A question that normally starts with who, where, what, why, when or how (Acas)."
+      },
+      {
+       "term": "Leading question",
+       "definition": "In this course: a question that pushes the other person towards your answer. Acas says these questions should be avoided."
+      }
+     ],
+     "example": "A made-up team leader, Rin, coaches Hana, who wants to become a supervisor.\n\n1. **Topic.** Rin asks: \"What would you like to focus on here?\" Hana says she wants to lead the team's weekly huddle. Why: the T-GROW module starts with the topic.\n2. **Goal.** Rin asks what Hana wants to achieve. Hana says she wants to run the huddle alone within two months. Why: the module's G stage covers the goal.\n3. **Reality.** Rin asks: \"What have you tried already to address this?\" Hana says she has taken notes but never chaired. Why: the module says R is exploring the current situation.\n4. **Options.** Hana suggests co-chairing twice, then chairing with Rin present. Why: the module says O is exploring available options, and the ideas come from Hana.\n5. **Way forward.** Hana commits to co-chair next Tuesday. Rin adds it to the one-to-one notes. Why: the module says W is pinning down next steps.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "T - GROW Module in Communication Skills for Supervisors",
+       "url": "https://kss.hee.nhs.uk/wp-content/uploads/sites/15/2022/08/Coaching-for-success-TGROW.pdf",
+       "source": "Health Education England, Kent, Surrey and Sussex",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "The T - GROW model",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Challenging conversations and how to manage them",
+       "url": "https://www.acas.org.uk/sites/default/files/2021-04/challenging-conversations-and-how-to-manage-them.pdf",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Communicating",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Team leader / supervisor",
+       "url": "https://skillsengland.education.gov.uk/apprenticeship-standards/st0384-v1-1",
+       "source": "Skills England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Requirements: Knowledge, Skills and Behaviours"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the T in T-GROW stand for in the HEE KSS module?",
+       "kind": "choice",
+       "options": [
+        "Topic for discussion",
+        "Target",
+        "Timescale",
+        "Training"
+       ],
+       "answer": "Topic for discussion",
+       "explain": "The module lists T as Topic for discussion."
+      },
+      {
+       "question": "Which stage of T-GROW explores the current situation?",
+       "kind": "choice",
+       "options": [
+        "Reality",
+        "Goal",
+        "Options",
+        "Way forward"
+       ],
+       "answer": "Reality",
+       "explain": "The module says R is Reality, exploring the current situation."
+      },
+      {
+       "question": "Does the HEE KSS module say T-GROW must always be used in order?",
+       "kind": "choice",
+       "options": [
+        "No, the conversation does not have to flow in the order of the model",
+        "Yes, always in strict order",
+        "Only the W stage can move",
+        "It must be used backwards"
+       ],
+       "answer": "No, the conversation does not have to flow in the order of the model",
+       "explain": "The module says it is flexible and the conversation does not have to flow in the order of the model."
+      },
+      {
+       "question": "How does Acas say open questions normally start?",
+       "kind": "choice",
+       "options": [
+        "With who, where, what, why, when or how",
+        "With 'You must admit that'",
+        "With 'Did you'",
+        "With the person's name"
+       ],
+       "answer": "With who, where, what, why, when or how",
+       "explain": "The Acas guide says open questions normally start with who, where, what, why, when or how."
+      },
+      {
+       "question": "Which skill about allocating work does the Skills England standard list?",
+       "kind": "choice",
+       "options": [
+        "Ability to organise, prioritise and allocate work, and effectively use resources",
+        "Ability to set salaries",
+        "Ability to hire without HR",
+        "Ability to change contracts alone"
+       ],
+       "answer": "Ability to organise, prioritise and allocate work, and effectively use resources",
+       "explain": "The standard lists the ability to organise, prioritise and allocate work, and effectively use resources."
+      },
+      {
+       "question": "What does the HEE KSS module say the coach does instead of telling, advising or instructing?",
+       "kind": "choice",
+       "options": [
+        "Supports goal setting, asks open questions and listens fully",
+        "Gives orders",
+        "Writes the plan for the person",
+        "Decides the outcome in advance"
+       ],
+       "answer": "Supports goal setting, asks open questions and listens fully",
+       "explain": "The module says the coach's role is to support goal setting, ask open / effective questions and to listen fully."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Write one T-GROW question for each of the five stages that you could use with a made-up team member who is struggling to keep up with emails.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers working time, breaks and fair rotas, one-to-ones, objectives and appraisals, and delegating, coaching and team meetings. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 2 capstone: a month of team management",
+       "instructions": "For a made-up team of five, write a one-month plan. Include: a one-week rota summary that meets the GOV.UK break and rest rules; a one-to-one schedule with a simple record template; one SMART objective for each person; one task you will delegate, with the four points agreed; and a team meeting agenda. Use made-up names only.",
+       "doneWhen": "All five parts are present, the rota meets the break and rest rules, each objective has all SMART parts, and no real names are used.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which law applies the EU Working Time Directive to England, Scotland and Wales, according to Acas?",
+       "kind": "choice",
+       "options": [
+        "The Working Time Regulations 1998",
+        "The Equality Act 2010",
+        "The Employment Rights Act 2025",
+        "The Health and Safety at Work Act 1974"
+       ],
+       "answer": "The Working Time Regulations 1998",
+       "explain": "Acas says the Working Time Regulations 1998 apply the directive to England, Scotland and Wales.",
+       "topic": "Working time, breaks and fair rotas"
+      },
+      {
+       "question": "What does GOV.UK say about an employer who asks a worker to opt out of the 48-hour week?",
+       "kind": "choice",
+       "options": [
+        "The worker cannot be sacked or treated unfairly for refusing",
+        "The worker must agree",
+        "Refusal ends the contract",
+        "The opt-out can be verbal only"
+       ],
+       "answer": "The worker cannot be sacked or treated unfairly for refusing",
+       "explain": "GOV.UK says you cannot be sacked or treated unfairly for refusing.",
+       "topic": "Working time, breaks and fair rotas"
+      },
+      {
+       "question": "What weekly rest do adult workers have the right to, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "24 hours each week or 48 hours each fortnight",
+        "12 hours each week",
+        "One hour a day",
+        "No weekly rest"
+       ],
+       "answer": "24 hours each week or 48 hours each fortnight",
+       "explain": "GOV.UK lists an uninterrupted 24 hours each week or 48 hours each fortnight.",
+       "topic": "Working time, breaks and fair rotas"
+      },
+      {
+       "question": "How long is the rest break for a young worker who works more than 4.5 hours, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "30 minutes",
+        "10 minutes",
+        "20 minutes",
+        "60 minutes"
+       ],
+       "answer": "30 minutes",
+       "explain": "GOV.UK says young workers are usually entitled to a 30 minute rest break if they work more than 4.5 hours.",
+       "topic": "Working time, breaks and fair rotas"
+      },
+      {
+       "question": "What is the usual night period on GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "11pm to 6am",
+        "8pm to 4am",
+        "Midnight to 8am",
+        "10pm to 10am"
+       ],
+       "answer": "11pm to 6am",
+       "explain": "GOV.UK says the night period is 11pm to 6am unless another period is agreed.",
+       "topic": "Working time, breaks and fair rotas"
+      },
+      {
+       "question": "How many days off a week does nidirect say adult workers in Northern Ireland are entitled to?",
+       "kind": "choice",
+       "options": [
+        "One day off a week",
+        "Three days",
+        "None",
+        "Half a day"
+       ],
+       "answer": "One day off a week",
+       "explain": "nidirect says all adult workers are entitled to one day off a week.",
+       "topic": "Working time, breaks and fair rotas"
+      },
+      {
+       "question": "Is a rest break still a rest break if the employer calls the worker back before it ends, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only if paid",
+        "Only on nights"
+       ],
+       "answer": "No",
+       "explain": "GOV.UK says it does not count as a rest break if the employee is told to go back before the break is finished.",
+       "topic": "Working time, breaks and fair rotas"
+      },
+      {
+       "question": "What does Acas say performance reviews are sometimes known as?",
+       "kind": "choice",
+       "options": [
+        "Appraisals",
+        "Hearings",
+        "Grievances",
+        "Audits"
+       ],
+       "answer": "Appraisals",
+       "explain": "Acas says they are sometimes known as appraisals.",
+       "topic": "One-to-ones, objectives and appraisals"
+      },
+      {
+       "question": "Besides formal reviews, what does Acas say managers should do?",
+       "kind": "choice",
+       "options": [
+        "Talk to employees informally about performance on a regular basis",
+        "Avoid all informal talk",
+        "Only email staff",
+        "Wait for the yearly review"
+       ],
+       "answer": "Talk to employees informally about performance on a regular basis",
+       "explain": "Acas says managers should still talk to employees informally about their performance on a regular basis.",
+       "topic": "One-to-ones, objectives and appraisals"
+      },
+      {
+       "question": "What does the T in SMART stand for in the Acas guidance?",
+       "kind": "choice",
+       "options": [
+        "Time-bound",
+        "Tough",
+        "Team",
+        "Trained"
+       ],
+       "answer": "Time-bound",
+       "explain": "Acas says time-bound, with a reasonable time-frame for achieving them.",
+       "topic": "One-to-ones, objectives and appraisals"
+      },
+      {
+       "question": "Which of these does Acas list as a basis for a performance review?",
+       "kind": "choice",
+       "options": [
+        "Meeting or having met any agreed objectives",
+        "Age",
+        "Home address",
+        "Political views"
+       ],
+       "answer": "Meeting or having met any agreed objectives",
+       "explain": "Acas lists meeting agreed objectives, showing the right behaviours and following a development plan.",
+       "topic": "One-to-ones, objectives and appraisals"
+      },
+      {
+       "question": "In which settings does HSE say managers can use its stress talking toolkits?",
+       "kind": "choice",
+       "options": [
+        "Performance reviews and one-to-one meetings, among others",
+        "Only at job interviews",
+        "Only at board meetings",
+        "Never with staff"
+       ],
+       "answer": "Performance reviews and one-to-one meetings, among others",
+       "explain": "HSE lists performance reviews, sickness absence management, return to work interviews and one-to-one meetings.",
+       "topic": "One-to-ones, objectives and appraisals"
+      },
+      {
+       "question": "What does Acas say objectives might also do, besides reflecting usual tasks?",
+       "kind": "choice",
+       "options": [
+        "Stretch the employee to develop in certain areas",
+        "Replace the job description",
+        "Set the employee's pay",
+        "Remove the need for one-to-ones"
+       ],
+       "answer": "Stretch the employee to develop in certain areas",
+       "explain": "Acas says objectives might also stretch them to develop in certain areas.",
+       "topic": "One-to-ones, objectives and appraisals"
+      },
+      {
+       "question": "Which stage of T-GROW pins down next steps?",
+       "kind": "choice",
+       "options": [
+        "Way forward",
+        "Topic",
+        "Reality",
+        "Goal"
+       ],
+       "answer": "Way forward",
+       "explain": "The module says W is Way forward / When / Will / Who, pinning down next steps.",
+       "topic": "Delegating, coaching and team meetings"
+      },
+      {
+       "question": "What does the HEE KSS module say a conversation often moves back and forth between?",
+       "kind": "choice",
+       "options": [
+        "Reality and options",
+        "Topic and goal",
+        "Pay and holidays",
+        "Rules and penalties"
+       ],
+       "answer": "Reality and options",
+       "explain": "The module says a conversation will often move back and forth between reality and options.",
+       "topic": "Delegating, coaching and team meetings"
+      },
+      {
+       "question": "What principle is coaching based on, according to the HEE KSS module?",
+       "kind": "choice",
+       "options": [
+        "The person already has everything they need to move forward",
+        "The coach knows best",
+        "Only experts can solve problems",
+        "People need clear orders"
+       ],
+       "answer": "The person already has everything they need to move forward",
+       "explain": "The module says the person being coached already has everything within them that they need to be able to move forward.",
+       "topic": "Delegating, coaching and team meetings"
+      },
+      {
+       "question": "What does Acas say about leading questions?",
+       "kind": "choice",
+       "options": [
+        "They should be avoided",
+        "They are the best type",
+        "They must be used in every meeting",
+        "They are required by law"
+       ],
+       "answer": "They should be avoided",
+       "explain": "The Acas guide says leading questions should be avoided.",
+       "topic": "Delegating, coaching and team meetings"
+      },
+      {
+       "question": "Which meeting skill does the Skills England standard list?",
+       "kind": "choice",
+       "options": [
+        "Know how to chair meetings",
+        "Know how to cancel all meetings",
+        "Know how to avoid meetings",
+        "Know how to record meetings secretly"
+       ],
+       "answer": "Know how to chair meetings",
+       "explain": "The standard says team leaders should know how to chair meetings.",
+       "topic": "Delegating, coaching and team meetings"
+      },
+      {
+       "question": "In this course, who stays accountable when a team leader delegates a task?",
+       "kind": "choice",
+       "options": [
+        "The team leader",
+        "Nobody",
+        "The newest team member",
+        "HR"
+       ],
+       "answer": "The team leader",
+       "explain": "The course defines delegating as handing a task to someone else while you stay accountable for the result.",
+       "topic": "Delegating, coaching and team meetings"
+      },
+      {
+       "question": "What does the Skills England standard say about translating goals?",
+       "kind": "choice",
+       "options": [
+        "Translating goals into deliverable actions for the team, and monitoring outcomes",
+        "Translating documents into other languages",
+        "Leaving goals to senior managers",
+        "Keeping goals secret"
+       ],
+       "answer": "Translating goals into deliverable actions for the team, and monitoring outcomes",
+       "explain": "The standard expects team leaders to translate goals into deliverable actions for the team and monitor outcomes.",
+       "topic": "Delegating, coaching and team meetings"
+      },
+      {
+       "question": "Who was the HEE KSS T-GROW module written for?",
+       "kind": "choice",
+       "options": [
+        "Supervisors of trainees",
+        "Patients",
+        "Finance directors",
+        "Job applicants"
+       ],
+       "answer": "Supervisors of trainees",
+       "explain": "The module is part of Communication Skills for Supervisors and talks about conversations with trainees.",
+       "topic": "Delegating, coaching and team meetings"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

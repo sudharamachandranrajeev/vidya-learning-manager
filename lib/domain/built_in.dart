@@ -210,6 +210,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/medical-coding/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Team leader and line manager',
+    about: 'From colleague to team leader: rotas and working time, one-to-ones and appraisals, absence and wellbeing, performance, conduct and fair recruitment.',
+    modules: [
+      'assets/plans/team-leader/module-1.json',
+      'assets/plans/team-leader/module-2.json',
+      'assets/plans/team-leader/module-3.json',
+      'assets/plans/team-leader/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Built-in course: Team leader and line manager.** Moving from colleague to supervisor, NHS leadership programmes and management qualifications, fair rotas within working time rules, one-to-ones, SMART objectives and appraisals, delegating and coaching, sickness absence, fit notes and return-to-work, wellbeing and reasonable adjustments, difficult conversations, discipline and grievance (Acas Code, LRA in Northern Ireland) and fair recruitment with right to work checks. Four modules, checked by a second reviewer.
 - **Built-in course: Medical terminology and clinical coding.** Medical word building, body systems, abbreviations and their risks, specialties and reading clinic letters safely; clinical coding with ICD-10, OPCS-4 and SNOMED CT in the free NHS browsers, the coding process, standards and audit, HRGs and the NHS Payment Scheme, coder careers, the NCCQ exam and four-nation differences. Four modules, checked by a second reviewer.
 
 ## 0.9.0 (2026-12-17)
