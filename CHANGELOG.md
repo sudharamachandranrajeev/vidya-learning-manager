@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- **Daily check-in:** a card on Home asks what you learned today. Each line is saved as a note tagged "learned", so it syncs and counts like any note.
+- **Weekly review:** this week's learning, time, topics finished and quizzes under 70% to revisit, with Copy as text.
+- **Career pathway:** pick one of the six routes from the career roadmap. Home shows your stage; the Career pathway page shows the route, with Add this course on each stage.
+- **New quest:** Retake a quiz you scored under 70%.
+- **Reminders on Windows too,** and at most one a day: the daily check-in and the Sunday weekly review join card reviews. Each has its own switch in Settings, on by default once reminders are on. The Windows uninstaller now removes Vidya's notification settings.
+- Fixed: the Windows Start menu shortcut described Vidya as "Personal finance".
+
 ## 0.10.0 (2026-12-17)
 
 - **Career roadmap update:** the six career paths now include the four new courses, with new path totals.

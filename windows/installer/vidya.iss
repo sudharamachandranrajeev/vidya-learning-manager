@@ -45,8 +45,14 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 Source: "{#Release}\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
-Name: "{autoprograms}\Vidya"; Filename: "{app}\vidya.exe"; Comment: "Personal finance"
+Name: "{autoprograms}\Vidya"; Filename: "{app}\vidya.exe"; Comment: "Learning and knowledge"
 Name: "{autodesktop}\Vidya"; Filename: "{app}\vidya.exe"; Tasks: desktopicon
+
+[Registry]
+; Windows notification identity (Brahma.Vidya in lib/app/reminders.dart). The app
+; writes these on first use; the uninstaller removes them, leaving nothing behind.
+Root: HKCU; Subkey: "Software\Classes\AppUserModelId\Brahma.Vidya"; Flags: uninsdeletekey
+Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\PushNotifications\Backup\Brahma.Vidya"; Flags: uninsdeletekey
 
 [Run]
 Filename: "{app}\vidya.exe"; Description: "{cm:LaunchProgram,Vidya}"; Flags: nowait postinstall skipifsilent

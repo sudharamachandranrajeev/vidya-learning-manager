@@ -389,8 +389,9 @@ class _SchedulerCard extends ConsumerWidget {
   }
 }
 
-/// Review reminders: on this device only, at a time and a weekly limit the
-/// learner sets once. Each is tied to cards that are due.
+/// Reminders: on this device only, at a time the learner sets once. At most
+/// one a day: cards due (within a weekly limit), the daily check-in and the
+/// Sunday weekly review.
 class _RemindersCard extends ConsumerWidget {
   const _RemindersCard();
 
@@ -405,11 +406,11 @@ class _RemindersCard extends ConsumerWidget {
       child: Column(
         children: [
           SwitchListTile(
-            title: const Text('Remind me to review'),
+            title: const Text('Reminders'),
             subtitle: Text(
               supported
-                  ? 'A notification from this device when cards are due. Nothing is sent from a server.'
-                  : 'Available on Android.',
+                  ? 'At most one notification a day, from this device. Nothing is sent from a server.'
+                  : 'Available on Android and Windows.',
             ),
             value: supported && s.enabled,
             onChanged: supported
@@ -433,9 +434,21 @@ class _RemindersCard extends ConsumerWidget {
                 ],
               ),
             ),
+            SwitchListTile(
+              title: const Text('Daily check-in'),
+              subtitle: const Text('Asks what you learned today. Skipped once you have noted something.'),
+              value: s.dailyCheckIn,
+              onChanged: notifier.setDailyCheckIn,
+            ),
+            SwitchListTile(
+              title: const Text('Weekly review'),
+              subtitle: const Text('On Sundays: what you learned this week and what to revisit.'),
+              value: s.weeklyReview,
+              onChanged: notifier.setWeeklyReview,
+            ),
             ListTile(
-              title: const Text('At most per week'),
-              subtitle: const Text('Reminders stop at this limit, even if cards stay due.'),
+              title: const Text('Card reviews: at most per week'),
+              subtitle: const Text('Card reminders stop at this limit, even if cards stay due.'),
               trailing: DropdownButton<int>(
                 value: s.perWeek,
                 onChanged: (n) => n == null ? null : notifier.setPerWeek(n),

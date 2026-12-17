@@ -12,6 +12,8 @@ import 'package:vidya/app/app.dart';
 import 'package:vidya/app/providers.dart';
 import 'package:vidya/domain/book.dart';
 import 'package:vidya/domain/curriculum.dart';
+import 'package:vidya/domain/daily.dart';
+import 'package:vidya/domain/pathways.dart';
 
 import 'app_harness.dart';
 import 'seed.dart';
@@ -99,6 +101,69 @@ void main() {
     await h.go('Progress');
     await shot('progress-desktop');
     await h.close();
+    debugDisableShadows = true;
+  });
+
+  // The daily check-in, the career pathway and the weekly review, on a phone,
+  // light and dark. Only with VIDYA_SHOTS, like the rest.
+  testWidgets('daily and pathway screenshots', skip: out == null, (tester) async {
+    await tester.runAsync(loadFonts);
+    debugDisableShadows = false;
+    final key = GlobalKey();
+
+    Future<void> shot(String name) async {
+      final boundary = key.currentContext!.findRenderObject()! as RenderRepaintBoundary;
+      final bytes = await tester.runAsync(() async {
+        final image = await boundary.toImage(pixelRatio: tester.view.devicePixelRatio);
+        return image.toByteData(format: ui.ImageByteFormat.png);
+      });
+      File('$out/daily-$name.png')
+        ..createSync(recursive: true)
+        ..writeAsBytesSync(bytes!.buffer.asUint8List());
+    }
+
+    Future<void> seed(LearningBook b) async {
+      await seedBook(b, today: today());
+      await b.addLearned(['What a pre-mortem is', 'Reversible and one-way decisions'], today: today());
+      await b.setChosenPath(pathById('B'));
+      await b.addProgram('Data skills at work: Excel, Power BI and SQL', '', today: today());
+    }
+
+    for (final dark in [false, true]) {
+      tester.platformDispatcher.platformBrightnessTestValue = dark ? Brightness.dark : Brightness.light;
+      tester.view.physicalSize = const Size(1170, 2532);
+      tester.view.devicePixelRatio = 3;
+      final h = AppHarness(tester);
+      await h.open(seed: seed);
+      await tester.pumpWidget(
+        RepaintBoundary(
+          key: key,
+          child: ProviderScope(
+            overrides: vidyaOverrides(h.session),
+            retry: (_, _) => null,
+            child: const VidyaApp(),
+          ),
+        ),
+      );
+      await h.settle();
+      final mode = dark ? 'dark' : 'light';
+      await tester.ensureVisible(find.byKey(const ValueKey('check-in-field')));
+      await h.settle();
+      await shot('home-checkin-$mode');
+      await tester.ensureVisible(find.text('See the route'));
+      await h.settle();
+      await h.tapText('See the route');
+      await shot('pathway-$mode');
+      await tester.pageBack();
+      await h.settle();
+      await tester.ensureVisible(find.text('Weekly review'));
+      await h.settle();
+      await h.tapText('Weekly review');
+      await shot('week-review-$mode');
+      await h.close();
+    }
+    tester.platformDispatcher.clearPlatformBrightnessTestValue();
+    tester.view.reset();
     debugDisableShadows = true;
   });
 
