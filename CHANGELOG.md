@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.11.0 (2026-12-17)
 
 - **Daily check-in:** a card on Home asks what you learned today. Each line is saved as a note tagged "learned", so it syncs and counts like any note.
 - **Weekly review:** this week's learning, time, topics finished and quizzes under 70% to revisit, with Copy as text.
