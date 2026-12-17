@@ -83,16 +83,21 @@ Future<void> templateDialog(BuildContext context, WidgetRef ref) async {
     case ProgramTemplate t:
       await ref.mutate((s) => s.book.importTemplate(t, today: today()));
       if (context.mounted) notify(context, '${t.title} added. Edit anything to make it yours.');
-    case BuiltInCourse b:
-      final plans = await loadBuiltIn(b, rootBundle.loadString);
-      await ref.mutate((s) async {
-        // Modules merge by program title into one program.
-        for (final p in plans) {
-          await s.book.importCurriculum(p, today: today());
-        }
-      });
-      if (context.mounted) notify(context, '${b.title} added. Open a topic for its lesson.');
+    case BuiltInCourse b when context.mounted:
+      await addBuiltInCourse(context, ref, b);
   }
+}
+
+/// Adds every module of a built-in course; they merge into one program.
+Future<void> addBuiltInCourse(BuildContext context, WidgetRef ref, BuiltInCourse b) async {
+  final plans = await loadBuiltIn(b, rootBundle.loadString);
+  await ref.mutate((s) async {
+    // Modules merge by program title into one program.
+    for (final p in plans) {
+      await s.book.importCurriculum(p, today: today());
+    }
+  });
+  if (context.mounted) notify(context, '${b.title} added. Open a topic for its lesson.');
 }
 
 Future<void> addCourseDialog(BuildContext context, WidgetRef ref, {String? programId}) async {

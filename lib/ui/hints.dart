@@ -1,7 +1,7 @@
 /// Vidya's hints, by id, on top of the shared ones (coreHints). Page banners
 /// (ids starting `page.`) explain a whole screen once.
 const vidyaHints = <String, String>{
-  'nav.home': 'Your day: today’s quests, level and what to do next.',
+  'nav.home': 'Your day: today’s quests, check-in, pathway, level and what to do next.',
   'nav.learn': 'Programs, courses and topics: your curriculum.',
   'nav.progress': 'Every measure of how you are learning.',
   'nav.achievements': 'Milestones you have earned and the ones ahead.',
@@ -22,7 +22,7 @@ const vidyaHints = <String, String>{
       'arrive together.',
   'nav.settings': 'Streaks, sync, hints and security.',
   'page.home':
-      'Three small quests each day keep the habit gentle. Experience comes from topics finished, time '
+      'A few small quests each day keep the habit gentle; note what you learned in the check-in. Experience comes from topics finished, time '
       'studied, tests taken, skills raised, work shown, notes written and cards reviewed.',
   'page.learn':
       'A program is a goal; it holds courses; a course holds topics. Finish topics to move a course on, '

@@ -304,7 +304,17 @@ class Stats {
   List<Quest> get quests => [
     Quest('study', 'Study for 25 minutes', todayMinutes >= 25, 12, '${math.min(todayMinutes, 25)}/25 min'),
     Quest('topic', 'Finish a topic', topicsToday >= 1, 20, '$topicsToday/1'),
-    Quest('note', 'Capture a note', notes.any((n) => n.created == today), 10, null),
+    Quest('note', 'Note something you learned', notes.any((n) => n.created == today), 10, null),
+    // Only while a quiz from before today scored under weakQuizPercent: done
+    // when one of them is retaken today at that or more.
+    if (_weakBeforeToday case final weak when weak.isNotEmpty)
+      Quest(
+        'retry',
+        'Retake a quiz you scored under 70%',
+        assessments.any((a) => a.day == today && weak.contains(a.topicId) && _pct(a) >= weakQuizPercent),
+        15,
+        '${weak.length} to revisit',
+      ),
     // Only once there are cards to review; done when today's queue is empty.
     if (cards.isNotEmpty)
       Quest(
@@ -316,9 +326,26 @@ class Stats {
       ),
   ];
 
+  /// Topics whose best quiz score before today was under 70%.
+  Set<String> get _weakBeforeToday {
+    final best = <String, double>{};
+    for (final a in assessments) {
+      final t = a.topicId;
+      if (t == null || a.max <= 0 || a.day.compareTo(today) >= 0) continue;
+      best[t] = math.max(best[t] ?? 0, _pct(a));
+    }
+    return {
+      for (final MapEntry(:key, :value) in best.entries)
+        if (value < weakQuizPercent) key,
+    };
+  }
+
   /// Overall progress for the day, 0 to 1.
   double get questProgress => quests.where((q) => q.done).length / quests.length;
 }
+
+/// Below this a topic's best quiz score counts as a gap to revisit.
+const weakQuizPercent = 70;
 
 class Quest {
   const Quest(this.id, this.title, this.done, this.xp, this.detail);

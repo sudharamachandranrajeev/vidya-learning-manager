@@ -11,10 +11,12 @@ import '../domain/udyoga_link.dart';
 import 'charts.dart';
 import 'common.dart';
 import 'course_page.dart';
+import 'daily_pages.dart';
 import 'dialogs.dart';
 import 'focus_page.dart';
 import 'next_up_card.dart';
 import 'notes_page.dart';
+import 'pathway_page.dart';
 import 'readiness_page.dart';
 import 'ready_by_card.dart';
 import 'review_page.dart';
@@ -108,7 +110,9 @@ class _Body extends ConsumerWidget {
                 ),
                 const _OfferedPlans(),
                 const BlurFadeIn(index: 1, child: NextUpCard()),
+                const BlurFadeIn(index: 1, child: CheckInCard()),
                 const BlurFadeIn(index: 1, child: FromYourWorkCard()),
+                const BlurFadeIn(index: 2, child: PathwayHomeCard()),
                 const BlurFadeIn(index: 2, child: ReadinessCard()),
                 const BlurFadeIn(index: 2, child: ReadyByHomeCard()),
                 BlurFadeIn(index: 3, child: _LevelCard(s, streaks: streaks)),
@@ -397,6 +401,7 @@ class _Quests extends ConsumerWidget {
                     'study' => () => openFocus(context),
                     'review' => () => startReview(context),
                     'note' => () => noteEditor(context, ref),
+                    'retry' => () => openWeekReview(context),
                     _ => null,
                   },
           ),

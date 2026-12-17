@@ -15,7 +15,7 @@ import 'support.dart';
 class FakeScheduler implements ReminderScheduler {
   FakeScheduler({this.allow = true});
   final bool allow;
-  List<(DateTime, int)>? scheduled;
+  List<(DateTime, String)>? scheduled;
   int asked = 0;
 
   @override
@@ -28,7 +28,7 @@ class FakeScheduler implements ReminderScheduler {
   }
 
   @override
-  Future<void> replaceAll(List<(DateTime when, int due)> reminders) async => scheduled = reminders;
+  Future<void> replaceAll(List<(DateTime when, String body)> reminders) async => scheduled = reminders;
 }
 
 void main() {
@@ -55,6 +55,50 @@ void main() {
     test('today is skipped once its reminder time has passed, but its cards still count', () {
       final plan = planReminders([3, 0, 0, 0, 0, 0, 0], perWeek: 1, todayOpen: false);
       expect(plan, [(day: 1, due: 3)]);
+    });
+  });
+
+  group('planNudges', () {
+    List<Nudge> plan({
+      List<Reminder> cards = const [],
+      List<int> jobs = const [],
+      bool daily = true,
+      bool weekly = true,
+      bool learnedToday = false,
+      bool todayOpen = true,
+      int weekday = 3,
+    }) => planNudges(
+      cards: cards,
+      jobCheckIns: jobs,
+      dailyCheckIn: daily,
+      weeklyReview: weekly,
+      learnedToday: learnedToday,
+      todayOpen: todayOpen,
+      weekday: weekday,
+    );
+
+    test('at most one a day, everything due that day in one text', () {
+      final p = plan(cards: [(day: 1, due: 3)], jobs: [1], weekly: false);
+      expect(p.map((n) => n.day), [0, 1, 2, 3, 4, 5, 6]);
+      expect(p[1].body, contains('What did you learn today?'));
+      expect(p[1].body, contains('monthly job check-in'));
+      expect(p[1].body, contains('3 cards are ready to review.'));
+    });
+
+    test('the weekly review falls on Sunday, whatever today is', () {
+      // Wednesday (3): Sunday is 4 days on.
+      final p = plan(daily: false);
+      expect(p.map((n) => n.day), [4]);
+      expect(plan(daily: false, weekday: 7).map((n) => n.day), [0]);
+    });
+
+    test('no check-in today once something is noted, or once the time has passed', () {
+      expect(plan(weekly: false, learnedToday: true).first.day, 1);
+      expect(plan(weekly: false, todayOpen: false).first.day, 1);
+    });
+
+    test('all off and nothing due: nothing at all', () {
+      expect(plan(daily: false, weekly: false), isEmpty);
     });
   });
 
@@ -127,13 +171,15 @@ void main() {
       await n.setEnabled(true);
       await n.setHour(7);
       await n.setPerWeek(2);
+      await n.setDailyCheckIn(false);
+      await n.setWeeklyReview(false);
       await container.read(reminderSyncProvider.future);
 
       final plan = scheduler.scheduled!;
       expect(plan, hasLength(2));
-      for (final (at, due) in plan) {
+      for (final (at, body) in plan) {
         expect(at.hour, 7);
-        expect(due, 2);
+        expect(body, '2 cards are ready to review.');
         expect(at.isAfter(now), isTrue);
       }
 
@@ -142,7 +188,7 @@ void main() {
       expect(scheduler.scheduled, isEmpty);
     });
 
-    test('a monthly job check-in due is scheduled with due 0', () async {
+    test('a monthly job check-in due is scheduled', () async {
       await open();
       final now = DateTime.now();
       final day = isoDate(now);
@@ -165,8 +211,8 @@ void main() {
       await n.setHour(23);
       await container.read(reminderSyncProvider.future);
       final checkIns = [
-        for (final (at, due) in scheduler.scheduled!)
-          if (due == 0) at,
+        for (final (at, body) in scheduler.scheduled!)
+          if (body.contains('monthly job check-in')) at,
       ];
       expect(checkIns, hasLength(1));
       expect(checkIns.single.hour, 23);
