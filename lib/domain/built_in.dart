@@ -190,6 +190,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/corporate-essentials/module-5.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Future-proof career roadmap',
+    about: 'Growing skills, six career paths from an admin base with the Vidya courses to take in order, a 12-month plan and staying current.',
+    modules: [
+      'assets/plans/career-roadmap/module-1.json',
+      'assets/plans/career-roadmap/module-2.json',
+      'assets/plans/career-roadmap/module-3.json',
+      'assets/plans/career-roadmap/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,
