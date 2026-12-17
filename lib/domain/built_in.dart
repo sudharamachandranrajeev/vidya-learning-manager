@@ -159,6 +159,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/quality-improvement/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'IT service management and business analysis',
+    about: 'ITIL 4 basics, tickets and knowledge articles, business analysis, UAT and go-lives, and training users.',
+    modules: [
+      'assets/plans/service-ba/module-1.json',
+      'assets/plans/service-ba/module-2.json',
+      'assets/plans/service-ba/module-3.json',
+      'assets/plans/service-ba/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

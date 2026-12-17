@@ -1,0 +1,823 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "IT service management and business analysis",
+  "goal": "Work well in IT support, systems and change roles: ITIL basics, clear tickets and knowledge articles, business analysis, testing and go-lives, and training users.",
+  "overview": {
+   "job": "Service desk analyst, application support, systems trainer, superuser or junior business analyst, in the NHS or elsewhere",
+   "personSpec": [
+    "Explains ITIL 4 basics: incidents, problems, changes, service desk and service levels",
+    "Writes clear tickets, escalations and knowledge articles",
+    "Gathers requirements as user stories with acceptance criteria and prioritises them with MoSCoW",
+    "Maps as-is and to-be processes and does a gap analysis",
+    "Supports go-lives with UAT and plans user training from a training needs analysis"
+   ],
+   "entryLevel": "No IT qualification needed. Experience as a superuser or with system support helps.",
+   "hours": 16.5,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4.5 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask to see your team's ticket and change processes, write one knowledge article for a common question, and offer to help test or train at the next system update.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Tickets, escalations and knowledge articles",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module builds the everyday writing skills of support work: tickets that the next person can act on, escalations that a busy reader can decide on in a minute, and knowledge articles that others can find and follow. It uses the Knowledge-Centered Success (KCS) method from the Consortium for Service Innovation, GOV.UK role descriptions, Health Careers and the National Careers Service, checked on 2026-12-17. All practice uses made-up EPR and ERP issues.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Writing a good ticket",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can list the parts of a good support ticket.",
+      "By the end you can capture the user's words and the environment.",
+      "By the end you can describe impact and urgency in a ticket.",
+      "By the end you can keep personal data out of tickets."
+     ],
+     "details": "## What a ticket is for\n\nA ticket is the written record of a support request. The National Careers Service [IT support technician](https://nationalcareers.service.gov.uk/job-profiles/it-support-technician) profile says an IT support technician could \"record details of issues on a tracking system\" and \"find and fix faults, or assign tasks to the correct team\".\n\nThe government's [IT service manager](https://understand-digital-data-roles-skills.service.gov.uk/role/it-service-manager/) role page describes an IT service analyst's work as including \"responding to, documenting and resolving service desk incident tickets in a timely manner according to a service level agreement (SLA).\"\n\nCourse note: a good ticket lets the next person act without phoning the user again. That person may be on another team, on a later shift, or at the supplier.\n\n## Capture the user's words and the environment\n\nThe Consortium for Service Innovation publishes the Knowledge-Centered Success (KCS) method. Its [Technique 3.2: Capture the Requestor's Context](https://library.serviceinnovation.org/KCS/Knowledge-Centered_Success_Practices_Guide/201-Solve_Loop/Practice_3_Capture/Technique_3.2) page says: \"Record the requestor's perspective, in their words, to improve discoverability.\" It adds: \"The issue field belongs to the requestor.\"\n\nIts [Technique 4.1: Use a Simple Template](https://library.serviceinnovation.org/KCS/Knowledge-Centered_Success_Practices_Guide/201-Solve_Loop/Practice_4_Structure/Technique_4.1) page asks about the environment: \"what function, process, products, platforms, geography, categories, or topics does the requestor have an issue with? How is it configured? Has anything in the environment changed recently?\"\n\nThe [Technique 3.1: Capture Knowledge in the Moment](https://library.serviceinnovation.org/KCS/Knowledge-Centered_Success_Practices_Guide/201-Solve_Loop/Practice_3_Capture/Technique_3.1) page explains why to capture early: \"Context is clearest in the moment of use, when we are able to access tacit knowledge.\"\n\n## A simple ticket layout\n\nCourse suggestion: use these fields, even if your tool has different names.\n\n1. **Summary line:** system, module, what is wrong, and for whom. For example: EPR outpatient letters not printing, Clinic B, all users.\n2. **User's description:** in their words.\n3. **Environment:** system and version if known, site, device, browser, and any recent change.\n4. **Steps to reproduce:** numbered, so someone else can see it happen.\n5. **Exact error text** or a screenshot, with any personal data hidden.\n6. **Impact and urgency:** how many people are affected, what they cannot do, and any deadline, such as a clinic starting at 13:00 or a payment run at 16:00.\n7. **What you have tried** and any workaround.\n8. **Contact details and availability** for follow-up.\n\n## Impact, urgency and priority\n\nCourse note: many service desks set priority from impact (how many people or how much harm) and urgency (how fast it gets worse). Your employer's priority table comes first. In a clinical system, always say whether patient care is affected.\n\n## Keep personal data out\n\nCourse suggestion: put only the data the fixer needs in a ticket. Use a test record or a made-up example where you can. In the NHS, follow your trust's rules for patient identifiers in tickets. The course *Data protection, information governance and cyber awareness* covers this.\n\n## Why it matters for jobs\n\nHealth Careers' [NHS IT operations](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it) page lists service desk analyst tasks including \"responding to enquiries via phone, email or a ticketing system.\" Course suggestion: if your background is ERP support or EPR superuser work, a portfolio of two or three anonymised, made-up tickets shows employers how you write.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Search the knowledge base or service status page before you log a call.\n2. Write the summary line with the system, the clinic or ward, and the impact.\n3. Say clearly if patient care is affected and how.\n4. Hide patient details in screenshots unless your trust's process says otherwise.\n\n**In a corporate office:**\n\n1. Note the ERP module, company code or business unit, and transaction.\n2. Add the exact error message and the time it happened.\n3. State any business deadline, such as month-end close or a payment run.\n4. Keep the ticket number and add updates to the same ticket, not new ones.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Ticket",
+       "definition": "In this course: the written record of a support request in a tracking system."
+      },
+      {
+       "term": "Environment",
+       "definition": "The function, process, products, platforms and configuration involved in an issue (KCS Technique 4.1)."
+      },
+      {
+       "term": "Requestor",
+       "definition": "In this course: the person who reported the issue or asked for help."
+      },
+      {
+       "term": "Impact",
+       "definition": "In this course: how many people or how much work or care is affected."
+      },
+      {
+       "term": "Urgency",
+       "definition": "In this course: how quickly the effect gets worse if nothing is done."
+      },
+      {
+       "term": "Steps to reproduce",
+       "definition": "In this course: numbered steps that let someone else see the fault happen."
+      }
+     ],
+     "example": "A made-up ERP ticket, written well.\n\n1. **Summary.** ERP accounts payable: invoice posting fails with error AP-117, Finance Shared Services, 6 users. Why: the summary names the system, symptom and scale.\n2. **User's words.** Invoices go red when I press Post and nothing happens. Why: KCS says to record the requestor's perspective in their words.\n3. **Environment.** ERP finance module, company code 2000, Chrome, started after Saturday's update. Why: KCS asks whether anything in the environment changed recently.\n4. **Steps, error, impact.** Open invoice, press Post, see error AP-117. 140 invoices waiting; the payment run is at 16:00 today. Why: steps, error text and deadline let the next team act.\n5. **Tried.** Cleared browser cache; same error on a second PC. Why: this saves the next team repeating checks.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Technique 3.2: Capture the Requestor's Context",
+       "url": "https://library.serviceinnovation.org/KCS/Knowledge-Centered_Success_Practices_Guide/201-Solve_Loop/Practice_3_Capture/Technique_3.2",
+       "source": "Consortium for Service Innovation (KCS)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Capture Relevant Content",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Technique 4.1: Use a Simple Template",
+       "url": "https://library.serviceinnovation.org/KCS/Knowledge-Centered_Success_Practices_Guide/201-Solve_Loop/Practice_4_Structure/Technique_4.1",
+       "source": "Consortium for Service Innovation (KCS)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "IT support technician",
+       "url": "https://nationalcareers.service.gov.uk/job-profiles/it-support-technician",
+       "source": "National Careers Service (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "What you'll do"
+      },
+      {
+       "type": "article",
+       "title": "IT service manager",
+       "url": "https://understand-digital-data-roles-skills.service.gov.uk/role/it-service-manager/",
+       "source": "Government Digital and Data Profession Capability Framework (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "IT service manager role levels"
+      },
+      {
+       "type": "practice task",
+       "title": "Write a ticket for an EPR or ERP issue",
+       "instructions": "Choose one made-up issue: (a) EPR: the clinic list for Clinic B shows no patients for this afternoon although bookings exist; or (b) ERP: purchase orders over £5,000 are stuck at approval. Write a ticket using the eight-part layout in this lesson. Then swap with a partner or re-read it after a break, and mark anything the next person would have to phone the user about.",
+       "doneWhen": "Your ticket has all eight parts, the user's words, a clear impact line and no real personal data.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does KCS say to record about the requestor?",
+       "kind": "choice",
+       "options": [
+        "Their perspective, in their words",
+        "Their home address",
+        "Only the fix",
+        "Nothing until the end"
+       ],
+       "answer": "Their perspective, in their words",
+       "explain": "KCS Technique 3.2 says to record the requestor's perspective in their words."
+      },
+      {
+       "question": "Who does KCS say the issue field belongs to?",
+       "kind": "choice",
+       "options": [
+        "The requestor",
+        "The supplier",
+        "The manager",
+        "The auditor"
+       ],
+       "answer": "The requestor",
+       "explain": "KCS says the issue field belongs to the requestor."
+      },
+      {
+       "question": "Which question does KCS ask about the environment?",
+       "kind": "choice",
+       "options": [
+        "Has anything in the environment changed recently?",
+        "Who is to blame?",
+        "What is the user's salary?",
+        "Which team is fastest?"
+       ],
+       "answer": "Has anything in the environment changed recently?",
+       "explain": "KCS Technique 4.1 asks this."
+      },
+      {
+       "question": "What does the National Careers Service say an IT support technician records?",
+       "kind": "choice",
+       "options": [
+        "Details of issues on a tracking system",
+        "Patient diagnoses",
+        "Supplier contracts",
+        "Board minutes"
+       ],
+       "answer": "Details of issues on a tracking system",
+       "explain": "The profile says record details of issues on a tracking system."
+      },
+      {
+       "question": "In this lesson's layout, what is the first part of a ticket?",
+       "kind": "choice",
+       "options": [
+        "Summary line",
+        "Contact details",
+        "What you have tried",
+        "Exact error text"
+       ],
+       "answer": "Summary line",
+       "explain": "The layout starts with the summary line."
+      },
+      {
+       "question": "When does KCS say context is clearest?",
+       "kind": "choice",
+       "options": [
+        "In the moment of use",
+        "A month later",
+        "At year end",
+        "After the fix"
+       ],
+       "answer": "In the moment of use",
+       "explain": "KCS Technique 3.1 says context is clearest in the moment of use."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Rewrite this weak made-up ticket summary so the next person can act: ERP broken please help.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Escalating well",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain functional and hierarchical escalation.",
+      "By the end you can decide when to escalate.",
+      "By the end you can write a short, complete escalation message.",
+      "By the end you can flag possible patient safety impact."
+     ],
+     "details": "## What escalation means\n\nCourse note: escalation means passing a ticket to people with more skill or authority, or telling managers about a serious issue. Some teams call the first kind functional escalation and the second hierarchical escalation.\n\nThe sources describe escalation at each level:\n\n- Health Careers' [NHS IT operations](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it) page lists, for service desk analysts, \"escalating complex issues to higher-level support teams.\"\n- The [Service desk manager](https://understand-digital-data-roles-skills.service.gov.uk/role/service-desk-manager/) role page says a service desk analyst should \"know when to escalate issues to your manager\".\n- The [Incident manager](https://understand-digital-data-roles-skills.service.gov.uk/role/incident-manager/) role page says an incident manager will \"provide first-time resolution by troubleshooting and diagnosing or escalating faults (or both) to the major incident managers and problem managers to investigate and resolve\".\n- The [IT service manager](https://understand-digital-data-roles-skills.service.gov.uk/role/it-service-manager/) role page asks IT service managers to \"diagnose, evaluate and resolve complex problem situations or, when appropriate, escalate or route them to IT resolver groups\".\n\n## When to escalate\n\nCourse suggestion: escalate when any of these is true.\n\n1. The fix needs skills or access you do not have.\n2. The service level is about to be missed.\n3. Many users or a whole site are affected.\n4. There may be a risk to patient safety, money or data.\n5. The user or customer asks for a manager.\n\nThe [Incident manager](https://understand-digital-data-roles-skills.service.gov.uk/role/incident-manager/) page also describes a major incident manager who \"manages significant outages and crises and reports issues to problem management.\"\n\n## Patient safety and clinical systems\n\nNHS England Digital's [DCB0160: Clinical Risk Management: its Application in the Deployment and Use of Health IT Systems](https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems) page says the standard aims \"to promote and ensure the effective application of clinical risk management by those health organisations that are responsible for the deployment, use, maintenance or decommissioning of Health IT Systems within the health and care environment.\"\n\nCourse suggestion: if an EPR fault could affect patient care, such as missing results, wrong patient details or failed referrals, say so in the first line of the escalation. Then follow your trust's clinical safety and incident reporting process as well as the IT process.\n\n## A good escalation message\n\nCourse suggestion: keep it short and complete, so a busy reader can act in one minute.\n\n1. **Subject:** ticket number, system, impact, and the word urgent only if it is.\n2. **What is happening:** one or two sentences.\n3. **Impact:** who and how many, and any patient, money or deadline effect.\n4. **What has been done:** checks, workaround, and who else knows.\n5. **What you need:** a decision, access, a specialist or a supplier call.\n6. **By when:** the time the service level or deadline is reached.\n7. **Next update:** when you will update them.\n\nCourse note: escalating is not a failure. It is part of the job, and the role pages above list it as a skill.\n\n## Why it matters for jobs\n\nThe [Service desk manager](https://understand-digital-data-roles-skills.service.gov.uk/role/service-desk-manager/) page describes a senior service desk analyst who \"monitors inbound calls, supports operators in service resolution and intervenes in difficult calls.\" Course suggestion: in interviews, describe an escalation you made, what you included and what happened next.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Learn your trust's escalation routes for the EPR, including out of hours.\n2. Put patient safety impact in the first line if there is any.\n3. Report clinical incidents through the trust's incident system as well, if policy says so.\n4. Tell the ward or clinic manager what workaround to use while they wait.\n\n**In a corporate office:**\n\n1. Learn which resolver group owns each ERP module and the supplier contact route.\n2. Link escalations to the business deadline, such as the payroll or payment run.\n3. Copy your manager when money, data or many users are affected.\n4. Update the ticket after every call so the record stays complete.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Escalation",
+       "definition": "In this course: passing a ticket to people with more skill or authority, or alerting managers to a serious issue."
+      },
+      {
+       "term": "Functional escalation",
+       "definition": "In this course: passing a ticket to a more specialist support team or supplier."
+      },
+      {
+       "term": "Hierarchical escalation",
+       "definition": "In this course: telling managers about an issue that needs their decision or attention."
+      },
+      {
+       "term": "Resolver group",
+       "definition": "In this course: the team that owns fixing a type of issue, such as an application support team."
+      },
+      {
+       "term": "Major incident",
+       "definition": "In this course: a significant outage or crisis; GOV.UK describes major incident managers managing these."
+      },
+      {
+       "term": "DCB0160",
+       "definition": "An NHS information standard on clinical risk management in the deployment and use of health IT systems (NHS England Digital)."
+      }
+     ],
+     "example": "A made-up escalation for an EPR fault.\n\n1. **Subject.** INC-48213 EPR results not showing for Ward 7, possible patient safety impact. Why: patient safety impact goes in the first line.\n2. **What is happening.** Since 08:30, blood results ordered on Ward 7 do not appear in the EPR. Results show in the lab system. Why: one or two clear sentences.\n3. **Impact.** 28 inpatients, ward round at 10:00. Why: who, how many and the deadline.\n4. **Done so far.** Second line checked the interface queue; it has 46 stuck messages. Ward told to phone the lab for urgent results. Why: shows checks and the workaround.\n5. **Need and by when.** Interface team to restart the queue before 10:00; ward manager informed. Next update 09:30. Why: a clear ask, a time and a next update.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Incident manager",
+       "url": "https://understand-digital-data-roles-skills.service.gov.uk/role/incident-manager/",
+       "source": "Government Digital and Data Profession Capability Framework (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Incident manager role levels",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Service desk manager",
+       "url": "https://understand-digital-data-roles-skills.service.gov.uk/role/service-desk-manager/",
+       "source": "Government Digital and Data Profession Capability Framework (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Service desk manager role levels",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "DCB0160: Clinical Risk Management: its Application in the Deployment and Use of Health IT Systems",
+       "url": "https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Write an escalation",
+       "instructions": "Take the ticket you wrote in the previous lesson. The service level ends in 45 minutes and the first fix did not work. Write an escalation message using the seven parts in this lesson. Decide whether it is functional, hierarchical or both, and say why in one line.",
+       "doneWhen": "Your message has all seven parts, fits on one screen and states the impact and deadline.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which service desk analyst task does Health Careers list?",
+       "kind": "choice",
+       "options": [
+        "Escalating complex issues to higher-level support teams",
+        "Approving budgets",
+        "Writing laws",
+        "Signing contracts"
+       ],
+       "answer": "Escalating complex issues to higher-level support teams",
+       "explain": "Health Careers lists this task."
+      },
+      {
+       "question": "What does the GOV.UK service desk analyst level say you should know?",
+       "kind": "choice",
+       "options": [
+        "When to escalate issues to your manager",
+        "How to write code",
+        "How to audit accounts",
+        "How to design buildings"
+       ],
+       "answer": "When to escalate issues to your manager",
+       "explain": "The role page says this."
+      },
+      {
+       "question": "Who does a major incident manager report issues to, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "Problem management",
+        "The press",
+        "Patients",
+        "Suppliers' sales teams"
+       ],
+       "answer": "Problem management",
+       "explain": "The page says major incident managers report issues to problem management."
+      },
+      {
+       "question": "Where does this lesson suggest putting possible patient safety impact?",
+       "kind": "choice",
+       "options": [
+        "In the first line of the escalation",
+        "At the very end",
+        "Nowhere",
+        "In a separate email next week"
+       ],
+       "answer": "In the first line of the escalation",
+       "explain": "The lesson suggests the first line."
+      },
+      {
+       "question": "What is the first part of this lesson's escalation message?",
+       "kind": "choice",
+       "options": [
+        "Subject",
+        "By when",
+        "Next update",
+        "What you need"
+       ],
+       "answer": "Subject",
+       "explain": "The seven parts start with the subject."
+      },
+      {
+       "question": "What does DCB0160 cover?",
+       "kind": "choice",
+       "options": [
+        "Clinical risk management in the deployment and use of health IT systems",
+        "Staff pay",
+        "Car parking",
+        "Procurement law"
+       ],
+       "answer": "Clinical risk management in the deployment and use of health IT systems",
+       "explain": "The NHS England Digital page says this."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Name three signs that a made-up ticket should be escalated now rather than later.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Writing knowledge articles",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can lay out an article with the KCS template.",
+      "By the end you can write a clear title from the issue and environment.",
+      "By the end you can write short, numbered resolution steps.",
+      "By the end you can keep articles current with an owner and review date."
+     ],
+     "details": "## Why knowledge articles matter\n\nHealth Careers' [NHS IT operations](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it) page lists, for service desk analysts, \"maintaining and updating internal knowledge resources.\" For problem analysts it lists \"creating a knowledge base and updating procedures\". The National Careers Service says an IT support technician could \"update online knowledge bases for staff to refer to\".\n\n## The KCS template\n\nThe KCS [Technique 4.1: Use a Simple Template](https://library.serviceinnovation.org/KCS/Knowledge-Centered_Success_Practices_Guide/201-Solve_Loop/Practice_4_Structure/Technique_4.1) page says: \"Any situation or issue can be broken down into the following categories:\"\n\n- **Issue:** \"the situation in the requestor's words.\"\n- **Environment:** \"Environment statements should be precise, and will be true before and after the issue is resolved\".\n- **Resolution:** \"the answer to the question or the steps required to resolve the issue.\"\n- **Cause:** \"the underlying source of the issue.\" The page marks it as optional.\n- **Metadata:** \"attributes or information about the article.\"\n- **Title:** \"the main issue + the main environment.\"\n\nIt also says: \"Relevant environment statements are critical as this is how we distinguish this article from another with similar symptoms but a different resolution and cause.\"\n\nThe [Examples of KCS Structured Knowledge Articles](https://library.serviceinnovation.org/Get_Help/KCS_Methodology_Help/Examples_of_KCS_Structured_Knowledge_Articles) page shows articles laid out in this structure, with Issue, Resolution, Environment and Cause.\n\n## Short and findable\n\nThe [Technique 4.2: Complete Thoughts, Not Complete Sentences](https://library.serviceinnovation.org/KCS/Knowledge-Centered_Success_Practices_Guide/201-Solve_Loop/Practice_4_Structure/Technique_4.2) page says: \"In KCS, we capture in the moment, using the requestor's words, but not all of them.\" It favours \"complete thoughts or short phrases as opposed to complete sentences.\"\n\nGOV.UK's [Writing for user interfaces](https://www.gov.uk/service-manual/design/writing-for-user-interfaces) guidance, written for screen text, gives advice that also suits step lists: \"Break up copy into short sentences. One idea per sentence.\"\n\n## A worked layout\n\nCourse suggestion: a made-up article for an ERP issue.\n\n- **Title:** Invoice posting error AP-117 after supplier bank change, ERP accounts payable.\n- **Issue:** Post button gives error AP-117. Invoice stays red.\n- **Environment:** ERP finance module; company code 2000; supplier bank details changed in the last 24 hours.\n- **Resolution:** 1. Ask the supplier team to approve the bank change. 2. Wait 15 minutes for the overnight check to clear. 3. Post the invoice again.\n- **Cause:** new bank details are held until a second person approves them.\n- **Metadata:** audience first line; owner AP support; reviewed 2026-12-01.\n\n## Keep it current\n\nCourse suggestion: give each article an owner and a review date. Update it when the system changes, and retire it when it no longer applies. If an article was wrong, fix it at once and tell the team. After a go-live or upgrade, check the articles for that system first, because screens and button names often change.\n\n## Why it matters for jobs\n\nCourse note: knowledge articles show your writing to employers and save your team time. Course suggestion: if your background is EPR superuser work, quick guides you made for colleagues are a good starting point, rewritten with made-up data.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Search the knowledge base first; improve an article before writing a new one.\n2. Use the EPR's own names for screens and buttons.\n3. Never include real patient details or passwords.\n4. Ask a superuser or clinical lead to check articles that change clinical workflow.\n\n**In a corporate office:**\n\n1. Tag articles by ERP module and process so they are easy to find.\n2. Use the user's words in the issue line, as KCS advises.\n3. Add screenshots with test data only.\n4. Set a review date after each ERP upgrade.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Knowledge article",
+       "definition": "In this course: a short, reusable write-up of an issue and its resolution."
+      },
+      {
+       "term": "KCS",
+       "definition": "Knowledge-Centered Success, a method published by the Consortium for Service Innovation for capturing and reusing support knowledge."
+      },
+      {
+       "term": "Issue",
+       "definition": "The situation in the requestor's words (KCS)."
+      },
+      {
+       "term": "Resolution",
+       "definition": "The answer to the question or the steps required to resolve the issue (KCS)."
+      },
+      {
+       "term": "Cause",
+       "definition": "The underlying source of the issue; optional in the KCS template (KCS)."
+      },
+      {
+       "term": "Metadata",
+       "definition": "Attributes or information about the article (KCS)."
+      }
+     ],
+     "example": "A made-up EPR knowledge article.\n\n1. **Title.** Clinic letters not printing after printer change, EPR outpatients. Why: KCS says the title is the main issue plus the main environment.\n2. **Issue.** Letters say sent but nothing prints. Why: KCS puts the situation in the requestor's words.\n3. **Environment.** EPR outpatient module; clinic printer replaced in the last week. Why: environment statements are true before and after the fix.\n4. **Resolution.** 1. Open printer settings in the EPR. 2. Choose the new printer name. 3. Save and print a test letter. Why: KCS describes the resolution as the steps required to resolve the issue.\n5. **Cause.** The EPR still pointed to the old printer name. Why: cause is optional but useful here.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Technique 4.1: Use a Simple Template",
+       "url": "https://library.serviceinnovation.org/KCS/Knowledge-Centered_Success_Practices_Guide/201-Solve_Loop/Practice_4_Structure/Technique_4.1",
+       "source": "Consortium for Service Innovation (KCS)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Technique 4.2: Complete Thoughts, Not Complete Sentences",
+       "url": "https://library.serviceinnovation.org/KCS/Knowledge-Centered_Success_Practices_Guide/201-Solve_Loop/Practice_4_Structure/Technique_4.2",
+       "source": "Consortium for Service Innovation (KCS)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Examples of KCS Structured Knowledge Articles",
+       "url": "https://library.serviceinnovation.org/Get_Help/KCS_Methodology_Help/Examples_of_KCS_Structured_Knowledge_Articles",
+       "source": "Consortium for Service Innovation (KCS)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Writing for user interfaces",
+       "url": "https://www.gov.uk/service-manual/design/writing-for-user-interfaces",
+       "source": "GOV.UK Service Manual",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Keep copy short and direct"
+      },
+      {
+       "type": "practice task",
+       "title": "Write a knowledge article",
+       "instructions": "Write a KCS-style article for the made-up issue you used in this module's ticket task, with title, issue, environment, resolution steps, cause and metadata. Then ask someone outside IT to follow the steps and note where they got stuck.",
+       "doneWhen": "Your article has all six parts, numbered steps, an owner and review date, and no real personal data.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does KCS say a title should contain?",
+       "kind": "choice",
+       "options": [
+        "The main issue plus the main environment",
+        "The author's name",
+        "The ticket number only",
+        "The date only"
+       ],
+       "answer": "The main issue plus the main environment",
+       "explain": "KCS Technique 4.1 says this."
+      },
+      {
+       "question": "Which KCS field is optional?",
+       "kind": "choice",
+       "options": [
+        "Cause",
+        "Issue",
+        "Resolution",
+        "Environment"
+       ],
+       "answer": "Cause",
+       "explain": "The page marks cause as optional."
+      },
+      {
+       "question": "What does KCS say about environment statements?",
+       "kind": "choice",
+       "options": [
+        "They are true before and after the issue is resolved",
+        "They describe the fix",
+        "They are the user's feelings",
+        "They are optional always"
+       ],
+       "answer": "They are true before and after the issue is resolved",
+       "explain": "KCS Technique 4.1 says this."
+      },
+      {
+       "question": "What does KCS Technique 4.2 favour?",
+       "kind": "choice",
+       "options": [
+        "Complete thoughts or short phrases",
+        "Long essays",
+        "Legal language",
+        "No structure"
+       ],
+       "answer": "Complete thoughts or short phrases",
+       "explain": "It favours complete thoughts or short phrases."
+      },
+      {
+       "question": "What does GOV.UK's writing guidance say?",
+       "kind": "choice",
+       "options": [
+        "One idea per sentence",
+        "Use long paragraphs",
+        "Avoid headings",
+        "Use jargon"
+       ],
+       "answer": "One idea per sentence",
+       "explain": "It says break up copy into short sentences, one idea per sentence."
+      },
+      {
+       "question": "Which task does the National Careers Service list for IT support technicians?",
+       "kind": "choice",
+       "options": [
+        "Update online knowledge bases for staff to refer to",
+        "Sign supplier contracts",
+        "Set NHS policy",
+        "Run payroll"
+       ],
+       "answer": "Update online knowledge bases for staff to refer to",
+       "explain": "The profile lists this task."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Write a KCS-style title and issue line for a made-up problem where users cannot see a new ERP report.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers writing tickets, escalating and writing knowledge articles. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Ticket, escalation and article pack",
+       "instructions": "For one made-up EPR or ERP issue, put together a ticket, an escalation message and a knowledge article, using the layouts from this module.",
+       "doneWhen": "All three parts are complete, consistent with each other and use only made-up data.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the GOV.UK IT service analyst description include?",
+       "kind": "choice",
+       "options": [
+        "Documenting and resolving service desk incident tickets",
+        "Designing buildings",
+        "Setting budgets",
+        "Writing laws"
+       ],
+       "answer": "Documenting and resolving service desk incident tickets",
+       "explain": "The IT service manager page says this.",
+       "topic": "Writing a good ticket"
+      },
+      {
+       "question": "Why does KCS record the requestor's words?",
+       "kind": "choice",
+       "options": [
+        "To improve discoverability",
+        "To blame the user",
+        "To shorten the ticket",
+        "To meet a legal rule"
+       ],
+       "answer": "To improve discoverability",
+       "explain": "KCS says it improves discoverability.",
+       "topic": "Writing a good ticket"
+      },
+      {
+       "question": "Which belongs in a ticket's environment?",
+       "kind": "choice",
+       "options": [
+        "System, version, site and recent changes",
+        "The user's opinions about IT",
+        "The fix",
+        "The manager's name only"
+       ],
+       "answer": "System, version, site and recent changes",
+       "explain": "KCS asks about function, platforms, configuration and recent change.",
+       "topic": "Writing a good ticket"
+      },
+      {
+       "question": "What should a ticket say in a clinical system?",
+       "kind": "choice",
+       "options": [
+        "Whether patient care is affected",
+        "The patient's full record",
+        "Nothing about impact",
+        "Only the ticket number"
+       ],
+       "answer": "Whether patient care is affected",
+       "explain": "The lesson says to state whether patient care is affected.",
+       "topic": "Writing a good ticket"
+      },
+      {
+       "question": "Why list what you have tried?",
+       "kind": "choice",
+       "options": [
+        "So the next team does not repeat checks",
+        "To fill space",
+        "To make the ticket longer",
+        "It is never useful"
+       ],
+       "answer": "So the next team does not repeat checks",
+       "explain": "The example says this saves the next team repeating checks.",
+       "topic": "Writing a good ticket"
+      },
+      {
+       "question": "Where are rules on personal data in tickets covered in Vidya?",
+       "kind": "choice",
+       "options": [
+        "Data protection, information governance and cyber awareness",
+        "PRINCE2 and project qualifications",
+        "Quality improvement and Lean",
+        "Nowhere"
+       ],
+       "answer": "Data protection, information governance and cyber awareness",
+       "explain": "The lesson points to that course.",
+       "topic": "Writing a good ticket"
+      },
+      {
+       "question": "What does KCS say about capturing context?",
+       "kind": "choice",
+       "options": [
+        "Context is clearest in the moment of use",
+        "Context is not needed",
+        "Capture context a week later",
+        "Only managers capture context"
+       ],
+       "answer": "Context is clearest in the moment of use",
+       "explain": "KCS Technique 3.1 says this.",
+       "topic": "Writing a good ticket"
+      },
+      {
+       "question": "What are the two kinds of escalation in this course?",
+       "kind": "choice",
+       "options": [
+        "Functional and hierarchical",
+        "Fast and slow",
+        "Internal and secret",
+        "Paper and digital"
+       ],
+       "answer": "Functional and hierarchical",
+       "explain": "The lesson defines both.",
+       "topic": "Escalating well"
+      },
+      {
+       "question": "What does the GOV.UK incident manager level say about faults?",
+       "kind": "choice",
+       "options": [
+        "Troubleshoot, diagnose or escalate them",
+        "Ignore them",
+        "Close them unread",
+        "Send them to patients"
+       ],
+       "answer": "Troubleshoot, diagnose or escalate them",
+       "explain": "The role page says provide first-time resolution by troubleshooting and diagnosing or escalating faults.",
+       "topic": "Escalating well"
+      },
+      {
+       "question": "Where do IT service managers route complex problems when appropriate, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "IT resolver groups",
+        "The press office",
+        "Patients",
+        "Payroll"
+       ],
+       "answer": "IT resolver groups",
+       "explain": "The page says escalate or route them to IT resolver groups.",
+       "topic": "Escalating well"
+      },
+      {
+       "question": "Which is a reason to escalate in this lesson?",
+       "kind": "choice",
+       "options": [
+        "The service level is about to be missed",
+        "The user said thank you",
+        "The fix worked",
+        "It is lunchtime"
+       ],
+       "answer": "The service level is about to be missed",
+       "explain": "The lesson lists this.",
+       "topic": "Escalating well"
+      },
+      {
+       "question": "In the escalation layout, what comes after What you need?",
+       "kind": "choice",
+       "options": [
+        "By when",
+        "Subject",
+        "Impact",
+        "What is happening"
+       ],
+       "answer": "By when",
+       "explain": "The order is need, then by when, then next update.",
+       "topic": "Escalating well"
+      },
+      {
+       "question": "Who manages significant outages and crises, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "A major incident manager",
+        "A trainee business analyst",
+        "A training officer",
+        "A patient"
+       ],
+       "answer": "A major incident manager",
+       "explain": "The incident manager page says this.",
+       "topic": "Escalating well"
+      },
+      {
+       "question": "What does a senior service desk analyst do in difficult calls, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "Intervenes",
+        "Hangs up",
+        "Transfers to sales",
+        "Closes the ticket"
+       ],
+       "answer": "Intervenes",
+       "explain": "The page says intervenes in difficult calls.",
+       "topic": "Escalating well"
+      },
+      {
+       "question": "What does KCS call the answer or steps to fix an issue?",
+       "kind": "choice",
+       "options": [
+        "Resolution",
+        "Metadata",
+        "Environment",
+        "Title"
+       ],
+       "answer": "Resolution",
+       "explain": "KCS defines resolution this way.",
+       "topic": "Writing knowledge articles"
+      },
+      {
+       "question": "Which detail separates two articles with similar symptoms, according to KCS?",
+       "kind": "choice",
+       "options": [
+        "Relevant environment statements",
+        "Font size",
+        "The author's job title",
+        "The article length"
+       ],
+       "answer": "Relevant environment statements",
+       "explain": "KCS says relevant environment statements distinguish them.",
+       "topic": "Writing knowledge articles"
+      },
+      {
+       "question": "What does KCS say about the requestor's words?",
+       "kind": "choice",
+       "options": [
+        "Use them, but not all of them",
+        "Never use them",
+        "Use every word",
+        "Translate them into jargon"
+       ],
+       "answer": "Use them, but not all of them",
+       "explain": "KCS Technique 4.2 says this.",
+       "topic": "Writing knowledge articles"
+      },
+      {
+       "question": "Which Health Careers role lists creating a knowledge base?",
+       "kind": "choice",
+       "options": [
+        "Problem analyst",
+        "Patient",
+        "Porter",
+        "Pharmacist"
+       ],
+       "answer": "Problem analyst",
+       "explain": "Health Careers lists it for problem analysts.",
+       "topic": "Writing knowledge articles"
+      },
+      {
+       "question": "What does this lesson suggest each article has?",
+       "kind": "choice",
+       "options": [
+        "An owner and a review date",
+        "A password",
+        "A patient name",
+        "No title"
+       ],
+       "answer": "An owner and a review date",
+       "explain": "The lesson suggests an owner and review date.",
+       "topic": "Writing knowledge articles"
+      },
+      {
+       "question": "In the made-up ERP article, what was the cause?",
+       "kind": "choice",
+       "options": [
+        "New bank details held until a second person approved them",
+        "A broken printer",
+        "A power cut",
+        "A user typo"
+       ],
+       "answer": "New bank details held until a second person approved them",
+       "explain": "The worked layout gives this cause.",
+       "topic": "Writing knowledge articles"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
