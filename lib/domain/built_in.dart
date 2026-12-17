@@ -139,6 +139,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/data-skills/module-5.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'AI at work, safely',
+    about: 'Generative AI limits, prompting and Copilot Chat, UK and NHS rules on AI and data, and automation awareness.',
+    modules: [
+      'assets/plans/ai-at-work/module-1.json',
+      'assets/plans/ai-at-work/module-2.json',
+      'assets/plans/ai-at-work/module-3.json',
+      'assets/plans/ai-at-work/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

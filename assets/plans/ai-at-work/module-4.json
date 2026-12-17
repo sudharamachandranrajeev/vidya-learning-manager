@@ -1,0 +1,907 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "AI at work, safely",
+  "goal": "Use generative AI and Copilot for everyday office tasks, check what it produces, and follow UK and NHS rules on data, records and transparency.",
+  "overview": {
+   "job": "Any admin, digital, project or office role where AI tools such as Copilot Chat are used or being introduced, in the NHS or elsewhere",
+   "personSpec": [
+    "Explains what generative AI is and its limits, including made-up answers and bias",
+    "Writes clear prompts for drafting, summarising and making tables, and checks every output",
+    "Keeps personal and patient data out of public AI tools and follows ICO, GOV.UK and NHS guidance",
+    "Knows what workflow automation is and which training and credentials fit their role"
+   ],
+   "entryLevel": "No technical knowledge needed. Everyday Microsoft 365 use helps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Read your employer's AI policy, use only approved tools on your work account, and keep a short list of tasks where AI saved time and how you checked the result.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. Automation awareness and next steps",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module introduces automation with Microsoft Power Automate (awareness only, no labs), points you to official AI training, including free courses for UK workers, NHS staff and civil servants, and explains optional paid credentials with official price wording. You finish with a one-page AI-at-work plan. Sources are Microsoft Learn, GOV.UK, NHS England and Google, checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "Automation awareness: Power Automate basics",
+     "minutes": 55,
+     "outcomes": [
+      "By the end you can explain what Power Automate is.",
+      "By the end you can describe a cloud flow as a trigger, actions and connectors.",
+      "By the end you can name the three types of cloud flow.",
+      "By the end you can explain why the AI Playbook says a person must review AI actions."
+     ],
+     "details": "## What Power Automate is\n\nMicrosoft Learn's unit [Introducing Power Automate](https://learn.microsoft.com/en-us/training/modules/get-started-flows/1-introduction) says: \"Power Automate is the workflow automation service in Microsoft Power Platform.\" It adds: \"It connects apps and services so that repeatable tasks, such as sending notifications, saving files, and routing approvals, don't depend on someone completing every step manually.\"\n\nThis lesson is about knowing what automation can do, so you can spot chances and risks at work. It does not ask you to build flows. Your organisation decides who can build and run them.\n\n## Triggers, actions and connectors\n\nThe unit explains a cloud flow in three parts:\n\n- **Trigger.** \"A cloud flow starts with a trigger, such as an incoming email, a button selection, or a schedule.\"\n- **Actions.** \"It then performs actions, such as creating a file or sending a message.\"\n- **Connectors.** \"Connectors provide the operations that a flow uses to work with services such as Outlook, SharePoint, and Dataverse.\"\n\n## Three kinds of cloud flow\n\nMicrosoft Learn's page [Overview of cloud flows](https://learn.microsoft.com/en-us/power-automate/overview-cloud) says: \"Cloud flows are automated workflows that connect your apps and services to help you automate tasks and processes.\" It lists three types:\n\n- \"Automated cloud flow: Create an automation that is triggered by an event such as the arrival of an email from a specific person, or a mention of your company in social media.\"\n- \"Instant cloud flow: Start an automation with the selection of a button.\"\n- \"Scheduled cloud flow: Start a scheduled automation such as daily data upload to SharePoint or a database.\"\n\n## The Contoso example\n\nThe Microsoft Learn module uses a made-up company called Contoso. Its team \"receives reports as email attachments and maintains a contact list in Excel.\" The module shows two patterns:\n\n- \"Respond to an event. When a matching email arrives, a flow saves its attachments to SharePoint.\"\n- \"Run on a schedule. A flow reads an Excel contact table and sends an information email to each contact.\"\n\nThe unit says: \"A missed attachment or delayed email means more work for the team.\"\n\n## A made-up office example\n\nCourse suggestion: before anyone builds a flow, write the process down in plain words. For example, a made-up team's process:\n\n1. **Trigger:** every Monday at 08:00 (scheduled).\n2. **Action:** read a made-up 'Room bookings' table in Excel.\n3. **Action:** send each room owner an email listing that week's bookings.\n\nThen ask: what personal data does it touch, who will check it, and what happens if it sends the wrong email?\n\n## Keep a person in charge of AI actions\n\nThe UK Government's [Artificial Intelligence Playbook for the UK Government (HTML)](https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html) warns about generative AI that takes actions. It says: \"Hackers can subvert this approach to make the model perform different actions, which significantly limits the utility of generative AI in fully automated solutions.\" Its advice: \"To make sure the model is doing the right thing, there must be a human present to review the action before carrying it out.\"\n\nNHS England's [Microsoft 365 Copilot information governance guidance](https://digital.nhs.uk/data-and-information/information-governance/guidance/microsoft-365-copilot) makes a similar point about Copilot. It says Copilot \"also provides a chance to review the generated AI rather than fully automating these tasks.\"\n\n## Watch the overview\n\nThe unit says: \"Watch the following video for an overview of Power Automate.\" The video is on the unit page.\n\nAll text and data in this lesson is made up for practice. Never put real patient, staff or supplier details into an AI tool for practice.\n\n## Why it matters for jobs\n\nThe Microsoft Learn module [Get started with Power Automate](https://learn.microsoft.com/en-us/training/modules/get-started-flows/) is marked as Beginner level, with Business User among its roles. Its prerequisites include \"Familiarity with common business processes that involve email and files\". Course suggestion: being able to describe a manual task as a trigger and actions helps you talk to IT about automating it.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. List repetitive tasks, such as saving report attachments or sending weekly reminders.\n2. Describe each one as a trigger and actions, on paper.\n3. Ask IT or your digital team whether Power Automate is approved and who may build flows.\n4. Never automate anything that sends patient information without IG approval and a person checking it.\n\n**In a corporate office:**\n\n1. Pick one routine task that follows the same steps every time.\n2. Write it as a trigger, actions and connectors.\n3. Agree who owns the flow and who checks its results.\n4. Keep a person reviewing any step where AI generates content or takes an action.\n",
+     "keyTerms": [
+      {
+       "term": "Power Automate",
+       "definition": "The workflow automation service in Microsoft Power Platform (Microsoft Learn)."
+      },
+      {
+       "term": "Cloud flow",
+       "definition": "An automated workflow that connects your apps and services to help you automate tasks and processes."
+      },
+      {
+       "term": "Trigger",
+       "definition": "What starts a cloud flow, such as an incoming email, a button selection, or a schedule."
+      },
+      {
+       "term": "Action",
+       "definition": "A step a flow performs, such as creating a file or sending a message."
+      },
+      {
+       "term": "Connector",
+       "definition": "Provides the operations a flow uses to work with services such as Outlook and SharePoint."
+      },
+      {
+       "term": "Scheduled cloud flow",
+       "definition": "A flow that starts at a set time, such as a daily data upload."
+      }
+     ],
+     "example": "A made-up admin team spends an hour each week saving emailed reports to a shared folder.\n\n1. **Writes the process down: 'When an email with the report arrives, save the attachment to the team folder.'** Why: a cloud flow starts with a trigger and then performs actions.\n2. **Identifies it as an automated cloud flow.** Why: it is triggered by an event, the arrival of an email.\n3. **Checks the reports contain no patient data, then asks IT whether a flow is allowed.** Why: the organisation decides who can build flows.\n4. **Agrees that a named person checks the folder weekly.** Why: a missed attachment means more work for the team.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Introducing Power Automate",
+       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-flows/1-introduction",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "What is Power Automate?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Overview of cloud flows",
+       "url": "https://learn.microsoft.com/en-us/power-automate/overview-cloud",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Types of cloud flows",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Artificial Intelligence Playbook for the UK Government (HTML)",
+       "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+       "source": "GOV.UK (Government Digital Service)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Security risks"
+      },
+      {
+       "type": "course",
+       "title": "Get started with Power Automate",
+       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-flows/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 60
+      },
+      {
+       "type": "practice task",
+       "title": "Map a made-up manual process",
+       "instructions": "Pick a made-up weekly office task, such as sending a reminder about timesheets to a list of made-up names in a spreadsheet. Write it as: trigger, actions, connectors (which apps). Then answer three questions: what data does it touch, who checks the results, and what happens if it goes wrong?",
+       "doneWhen": "Your map has one trigger, at least two actions and the apps involved, and all three questions are answered.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is Power Automate, according to Microsoft Learn?",
+       "kind": "choice",
+       "options": [
+        "The workflow automation service in Microsoft Power Platform",
+        "A word processor",
+        "A video app",
+        "A public chatbot"
+       ],
+       "answer": "The workflow automation service in Microsoft Power Platform",
+       "explain": "The unit gives this description."
+      },
+      {
+       "question": "What does a cloud flow start with?",
+       "kind": "choice",
+       "options": [
+        "A trigger",
+        "An action",
+        "A connector",
+        "A report"
+       ],
+       "answer": "A trigger",
+       "explain": "The unit says a cloud flow starts with a trigger."
+      },
+      {
+       "question": "What do connectors provide?",
+       "kind": "choice",
+       "options": [
+        "The operations a flow uses to work with services",
+        "The trigger time",
+        "The user's password",
+        "The AI model"
+       ],
+       "answer": "The operations a flow uses to work with services",
+       "explain": "Connectors provide the operations that a flow uses."
+      },
+      {
+       "question": "Which type of cloud flow starts with the selection of a button?",
+       "kind": "choice",
+       "options": [
+        "Instant cloud flow",
+        "Scheduled cloud flow",
+        "Automated cloud flow",
+        "Manual email"
+       ],
+       "answer": "Instant cloud flow",
+       "explain": "The page says an instant cloud flow starts with the selection of a button."
+      },
+      {
+       "question": "In the Contoso example, what does the event-based flow do?",
+       "kind": "choice",
+       "options": [
+        "Saves email attachments to SharePoint",
+        "Deletes the contact list",
+        "Writes reports with AI",
+        "Books meeting rooms"
+       ],
+       "answer": "Saves email attachments to SharePoint",
+       "explain": "When a matching email arrives, a flow saves its attachments to SharePoint."
+      },
+      {
+       "question": "What does the AI Playbook say must happen before a generative AI model carries out an action?",
+       "kind": "choice",
+       "options": [
+        "A human must be present to review the action",
+        "Nothing",
+        "The model must ask itself",
+        "The action must be repeated"
+       ],
+       "answer": "A human must be present to review the action",
+       "explain": "The Playbook says there must be a human present to review the action."
+      },
+      {
+       "question": "Why does the Playbook say generative AI is limited in fully automated solutions?",
+       "kind": "choice",
+       "options": [
+        "Hackers can subvert it to perform different actions",
+        "It is too slow",
+        "It cannot send email",
+        "It costs nothing"
+       ],
+       "answer": "Hackers can subvert it to perform different actions",
+       "explain": "The Playbook says hackers can subvert this approach."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "Describe a made-up weekly office task as a trigger and actions in under one minute, and say who would check it.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "AI training options for work",
+     "minutes": 50,
+     "outcomes": [
+      "By the end you can name free official sources of AI training for UK workers.",
+      "By the end you can find the NHS Learning Hub AI catalogue and explain who it is for.",
+      "By the end you can describe the Microsoft Learn path for Copilot Chat.",
+      "By the end you can state the official UK price for Google AI Essentials and what may change it."
+     ],
+     "details": "## Start with official sources\n\nThe UK government, the Civil Service, the NHS and Microsoft all publish AI training. The GOV.UK, Civil Service and NHS pages below say their courses are free. Check each page before you start, because offers change.\n\n## UK government: AI Skills Hub\n\nThe UK government's press release [Free AI training for all, as government and industry programme expands to provide 10 million workers with key AI skills by 2030](https://www.gov.uk/government/news/free-ai-training-for-all-as-government-and-industry-programme-expands-to-provide-10-million-workers-with-key-ai-skills-by-2030) (28 January 2026) says: \"Every adult in the UK is eligible to take free, newly benchmarked courses to gain practical AI skills for work.\" It says that \"A selection of industry-developed AI courses, newly available on government’s AI Skills Hub, have been checked against Skills England’s AI foundation skills for work benchmark, with those who complete these courses receiving a virtual AI foundations badge.\"\n\nIt says the courses take \"as little as under 20 minutes\" and \"teach the use of AI for tasks like drafting text, creating content and completing administrative tasks\". It also says the NHS is among the new partners. Find the AI Skills Hub through the press release link on GOV.UK.\n\n## Civil servants: Civil Service Learning\n\nThe [Artificial Intelligence Playbook for the UK Government (HTML)](https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html) says: \"AI courses are freely available within Civil Service Learning, as well as a series of AI courses from the Government Campus which can be accessed through the learning frameworks.\" These are for civil servants.\n\n## NHS staff: the NHS Learning Hub AI catalogue\n\nThe NHS England Digital Academy's [Learning](https://digital-transformation.hee.nhs.uk/programmes) page lists an \"Artificial Intelligence learning catalogue\" for \"Generative AI learning for beginners, digital specialists and leaders. Hosted on the NHS Learning Hub\".\n\nThe Learning Hub's AI [Catalogue](https://learninghub.nhs.uk/catalogue/ai/about) page says: \"All resources are free to access and have been approved by a panel of AI in healthcare experts.\" It says the learning is mapped to a framework that recommends NHS staff gain awareness in five areas, including \"Ethical, legal and regulatory considerations in AI\". The page says: \"You have to be signed in to use this resource.\"\n\n## Microsoft Learn\n\nMicrosoft Learn's learning path [Build foundational generative AI skills](https://learn.microsoft.com/en-us/training/paths/explore-microsoft-365-copilot-business-chat/) has 4 modules at Beginner level. It says: \"This course teaches you the fundamentals of generative AI and responsible AI principles, then guides you through getting started with Microsoft Copilot Chat, writing effective prompts, and using its AI-powered features to enhance productivity, streamline work, and collaborate securely in real-time.\"\n\nIts first module is [Prepare to Use Generative AI at Work](https://learn.microsoft.com/en-us/training/modules/what-generative-ai/). The path's notes say your Copilot experience \"may differ from what is presented in this training\".\n\n## Google AI Essentials (paid, not required)\n\nGoogle's page [Google AI Essentials - Enroll Now](https://grow.google/intl/uk/enroll-certificates/ai-essentials-mid/) says: \"In the U.K. the subscription cost is $49 USD4 per month after an initial 7-day trial period at no cost.\" The '4' is a footnote marker. The footnote says: \"Final pricing is set by Coursera; standard fee of US$49 may vary in local currency. Additional fees may apply.\"\n\nThe page says the course \"includes 5 modules\", including \"Use AI Responsibly\". Check the final price, including any VAT, on Coursera before you subscribe. This course is optional. Nothing in this Vidya course needs it.\n\nAll text and data in this lesson is made up for practice. Never put real patient, staff or supplier details into an AI tool for practice.\n\n## Why it matters for jobs\n\nThe government press release says completing the benchmarked courses earns \"a virtual AI foundations badge\". It also says \"only 21% of UK workers feel confident using AI at work\". Course suggestion: pick one free course from this lesson and finish it before you consider any paid option.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Sign in to the NHS Learning Hub and look at the AI catalogue.\n2. Ask your manager whether learning time can be booked for it.\n3. Start with the resources on ethical, legal and regulatory considerations.\n4. Record what you complete in your appraisal or personal development plan.\n\n**In a corporate office:**\n\n1. Check whether your employer already licenses any AI training.\n2. Try a free government AI Skills Hub course first, or the Microsoft Learn path if your employer uses Copilot Chat.\n3. Only pay for a course if it adds something the free ones do not.\n4. Keep a list of completed courses and badges for your CV.\n",
+     "keyTerms": [
+      {
+       "term": "AI Skills Hub",
+       "definition": "The government's site for free AI courses, named in the GOV.UK press release of 28 January 2026."
+      },
+      {
+       "term": "Skills England",
+       "definition": "The body whose AI foundation skills for work benchmark the free courses were checked against."
+      },
+      {
+       "term": "Virtual AI foundations badge",
+       "definition": "What people receive for completing the benchmarked courses, according to GOV.UK."
+      },
+      {
+       "term": "Civil Service Learning",
+       "definition": "Where the Playbook says AI courses are freely available for civil servants."
+      },
+      {
+       "term": "NHS Learning Hub",
+       "definition": "The NHS learning platform that hosts the AI learning catalogue; you must be signed in."
+      },
+      {
+       "term": "Learning path",
+       "definition": "On Microsoft Learn, a set of modules; the Copilot Chat path has 4."
+      }
+     ],
+     "example": "A made-up NHS administrator wants to build AI skills without spending money.\n\n1. **Signs in to the NHS Learning Hub and opens the AI catalogue.** Why: the catalogue says all resources are free to access.\n2. **Chooses a resource on ethical, legal and regulatory considerations.** Why: this is one of the five framework areas.\n3. **Adds the Microsoft Learn Copilot Chat path, because the trust has approved Copilot Chat.** Why: the path covers prompts and responsible AI.\n4. **Decides not to pay for Google AI Essentials for now.** Why: free options cover the basics, and the paid course is optional.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Free AI training for all, as government and industry programme expands to provide 10 million workers with key AI skills by 2030",
+       "url": "https://www.gov.uk/government/news/free-ai-training-for-all-as-government-and-industry-programme-expands-to-provide-10-million-workers-with-key-ai-skills-by-2030",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 6,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Learning",
+       "url": "https://digital-transformation.hee.nhs.uk/programmes",
+       "source": "NHS England Digital Academy",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 3,
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Catalogue",
+       "url": "https://learninghub.nhs.uk/catalogue/ai/about",
+       "source": "NHS Learning Hub (NHS England; sign-in required)",
+       "cost": "free (sign-in needed)",
+       "checked": "2026-12-17",
+       "minutes": 120
+      },
+      {
+       "type": "course",
+       "title": "Build foundational generative AI skills",
+       "url": "https://learn.microsoft.com/en-us/training/paths/explore-microsoft-365-copilot-business-chat/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 240
+      },
+      {
+       "type": "course",
+       "title": "Google AI Essentials - Enroll Now",
+       "url": "https://grow.google/intl/uk/enroll-certificates/ai-essentials-mid/",
+       "source": "Google (course on Coursera)",
+       "cost": "$49 USD per month after a 7-day trial (Google UK page; final price set by Coursera, may vary in local currency; additional fees may apply)",
+       "checked": "2026-12-17",
+       "minutes": 300
+      },
+      {
+       "type": "practice task",
+       "title": "Choose your free training",
+       "instructions": "Look at the free options in this lesson. Choose two that fit your role (NHS or corporate). For each, write: the provider, what it covers, roughly how long it takes if the page says, and whether you need to sign in.",
+       "doneWhen": "You chose two free options and recorded provider, content, time (or 'not stated') and sign-in need for each.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who does the GOV.UK press release say is eligible for the free, newly benchmarked AI courses?",
+       "kind": "choice",
+       "options": [
+        "Every adult in the UK",
+        "Only civil servants",
+        "Only NHS doctors",
+        "Only students"
+       ],
+       "answer": "Every adult in the UK",
+       "explain": "The press release says every adult in the UK is eligible."
+      },
+      {
+       "question": "What do people who complete the benchmarked courses receive?",
+       "kind": "choice",
+       "options": [
+        "A virtual AI foundations badge",
+        "A degree",
+        "A pay rise",
+        "A laptop"
+       ],
+       "answer": "A virtual AI foundations badge",
+       "explain": "The press release says a virtual AI foundations badge."
+      },
+      {
+       "question": "What does the NHS Learning Hub AI catalogue say about its resources?",
+       "kind": "choice",
+       "options": [
+        "All resources are free to access and have been approved by a panel of AI in healthcare experts",
+        "They cost £100 each",
+        "They are only for managers",
+        "They need no sign-in"
+       ],
+       "answer": "All resources are free to access and have been approved by a panel of AI in healthcare experts",
+       "explain": "The catalogue page says this."
+      },
+      {
+       "question": "Where does the Playbook say AI courses are freely available for civil servants?",
+       "kind": "choice",
+       "options": [
+        "Civil Service Learning",
+        "Coursera",
+        "YouTube only",
+        "Nowhere"
+       ],
+       "answer": "Civil Service Learning",
+       "explain": "The Playbook names Civil Service Learning."
+      },
+      {
+       "question": "How many modules does the Microsoft Learn path 'Build foundational generative AI skills' have?",
+       "kind": "choice",
+       "options": [
+        "4",
+        "1",
+        "12",
+        "20"
+       ],
+       "answer": "4",
+       "explain": "The path page says 4 Modules."
+      },
+      {
+       "question": "What does Google's UK page say about the AI Essentials subscription cost?",
+       "kind": "choice",
+       "options": [
+        "$49 USD per month after an initial 7-day trial period at no cost",
+        "It is always free",
+        "£500 once",
+        "It is not available in the UK"
+       ],
+       "answer": "$49 USD per month after an initial 7-day trial period at no cost",
+       "explain": "This is the price on Google's UK page."
+      },
+      {
+       "question": "Who sets the final price for Google AI Essentials, according to its footnote?",
+       "kind": "choice",
+       "options": [
+        "Coursera",
+        "The UK government",
+        "The NHS",
+        "Microsoft"
+       ],
+       "answer": "Coursera",
+       "explain": "The footnote says final pricing is set by Coursera."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "Name three free official places to learn AI skills for work and who each is for.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Credentials and your AI-at-work plan",
+     "minutes": 55,
+     "outcomes": [
+      "By the end you can describe who the AB-730 AI Business Professional certification is for.",
+      "By the end you can state what happened to the AI-900 exam.",
+      "By the end you can find where Microsoft states exam prices and tax status.",
+      "By the end you can write a one-page AI-at-work plan."
+     ],
+     "details": "## Do you need a credential?\n\nCourse suggestion: a credential can help show employers your skills, but it is optional. Free learning and practice with approved tools come first. Nothing in this Vidya course requires an exam.\n\n## Microsoft Certified: AI Business Professional (Exam AB-730)\n\nThe certification page [Microsoft Certified: AI Business Professional](https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/) says: \"Candidates for this Microsoft Certification should be adept at using generative AI productivity tools and core Microsoft 365 apps to enhance business outcomes and decision-making, without requiring coding or app development skills.\"\n\nThe page lists what the exam assesses:\n\n- \"Understand generative AI fundamentals\"\n- \"Manage prompts and chats by using Microsoft 365 Copilot\"\n- \"Manage business content and collaboration by using Microsoft 365 Copilot\"\n- \"Drive business outcomes by using agents\"\n\nIt also says: \"You will have 45 minutes to complete this assessment.\" On retakes: \"You can retake it 24 hours after the first attempt.\"\n\nOn price, the page says: \"Price based on the country or region in which the exam is proctored.\" See the Microsoft exam page for the price in your country before you book.\n\nThe page also says: \"The English language version of this certification will be updated on January 11, 2027.\" The [Study guide for Exam AB-730: AI Business Professional](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730) lists the skills measured from that date. They include \"Recognize and mitigate risks to sensitive data\". So the modules in this course cover some of the same ground. Course suggestion: always check the latest study guide before you book.\n\nMicrosoft's YouTube video [Prepare for Microsoft Certification Exam AB-730: AI Business Professional](https://www.youtube.com/watch?v=T_Y3GTEb8pY) is on the Microsoft Learn channel. The certification page also links to \"Exam AB-730 prep videos\".\n\n## Microsoft Certified: Azure AI Fundamentals (AI-900, now AI-901)\n\nThe [Exam AI-900: Microsoft Azure AI Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-900/) page says: \"The AI-900 exam was retired on June 30, 2026, and has been replaced by AI-901.\" It also says: \"To earn this certification, candidates must now pass AI-901.\"\n\nThe [Microsoft Certified: Azure AI Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/) page says: \"Price based on the country or region in which the exam is proctored.\" Its footnote says: \"Pricing does not include applicable taxes.\"\n\nThis certification is more technical. The AI-900 exam page said it covered \"machine learning and AI concepts and related Microsoft Azure services\". Course suggestion: choose AB-730 if your work is mostly using Microsoft 365 apps, and Azure AI Fundamentals only if you want to move towards technical roles.\n\n## Build your AI-at-work plan\n\nCourse suggestion: write a one-page plan with four parts.\n\n1. **Approved tools.** Which AI tools your organisation allows, and on which account.\n2. **Safe tasks.** Three low-risk tasks you will use AI for, such as templates, summaries of non-personal notes and tables from public lists.\n3. **Checks.** The four checking steps from Module 1, and who you ask when you cannot confirm something.\n4. **Learning.** One free course to finish in the next month, and whether a credential would help later.\n\nAll text and data in this lesson is made up for practice. Never put real patient, staff or supplier details into an AI tool for practice.\n\n## Why it matters for jobs\n\nThe AB-730 page says candidates \"should be familiar with common business processes, including drafting emails, creating presentations, generating images, and managing documents.\" Course suggestion: in interviews, give one made-up or anonymised example of a task where you used AI and checked the result.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Share your AI-at-work plan with your line manager.\n2. Check that every tool in it is approved by your trust or organisation.\n3. Ask whether the trust supports exam fees before booking any paid exam.\n4. Review the plan when your organisation's AI policy changes.\n\n**In a corporate office:**\n\n1. Agree your plan with your manager and link it to your objectives.\n2. Ask whether your employer pays for Microsoft certification exams.\n3. Check the exam page price and tax position in your country before booking.\n4. Update your CV with completed courses and any credential you earn.\n",
+     "keyTerms": [
+      {
+       "term": "AB-730",
+       "definition": "The exam for Microsoft Certified: AI Business Professional."
+      },
+      {
+       "term": "AI-901",
+       "definition": "The exam that replaced AI-900 for Microsoft Certified: Azure AI Fundamentals."
+      },
+      {
+       "term": "Study guide",
+       "definition": "Microsoft's page that lists the skills measured for an exam."
+      },
+      {
+       "term": "Proctored exam",
+       "definition": "An exam taken under supervision; Microsoft says the AB-730 exam will be proctored."
+      },
+      {
+       "term": "Retake policy",
+       "definition": "Microsoft's rules on when you can retake an exam; for AB-730, 24 hours after the first attempt."
+      },
+      {
+       "term": "Credential",
+       "definition": "In this course: a certificate or certification that shows a skill."
+      }
+     ],
+     "example": "A made-up office manager writes an AI-at-work plan.\n\n1. **Approved tools: Copilot Chat on the work account.** Why: the plan starts from what the organisation allows.\n2. **Safe tasks: letter templates, action tables from non-personal notes, tidying public supplier lists.** Why: these are low-risk tasks from Module 2.\n3. **Checks: the four steps, plus asking the document owner.** Why: Module 1's steps apply to all AI output.\n4. **Learning: finish the Microsoft Learn Copilot Chat path, then decide about AB-730.** Why: learning comes before any exam; the exam is optional and priced by country.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Microsoft Certified: AI Business Professional",
+       "url": "https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 8,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Exam AI-900: Microsoft Azure AI Fundamentals",
+       "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-900/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 3,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Study guide for Exam AB-730: AI Business Professional",
+       "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Skills measured as of January 11, 2027"
+      },
+      {
+       "type": "course",
+       "title": "Microsoft Certified: AI Business Professional",
+       "url": "https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/",
+       "source": "Microsoft Learn",
+       "cost": "see Microsoft exam page",
+       "checked": "2026-12-17",
+       "minutes": 45,
+       "section": "Take the exam"
+      },
+      {
+       "type": "course",
+       "title": "Microsoft Certified: Azure AI Fundamentals",
+       "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/",
+       "source": "Microsoft Learn",
+       "cost": "see Microsoft exam page (pricing does not include applicable taxes)",
+       "checked": "2026-12-17",
+       "minutes": 45
+      },
+      {
+       "type": "video",
+       "title": "Prepare for Microsoft Certification Exam AB-730: AI Business Professional",
+       "url": "https://www.youtube.com/watch?v=T_Y3GTEb8pY",
+       "source": "Microsoft Learn (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 21,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "practice task",
+       "title": "Write your AI-at-work plan",
+       "instructions": "Write a one-page plan with four parts: approved tools, three safe tasks, your checking steps and who you ask, and one free course to finish next month. Use only made-up or general details, no real names or data.",
+       "doneWhen": "Your plan has all four parts, every task is low-risk and uses no personal data, and the course is a free one from this module.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who is the AB-730 certification for, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "People adept at using generative AI productivity tools and core Microsoft 365 apps, without requiring coding",
+        "Software developers only",
+        "Data scientists only",
+        "Network engineers"
+       ],
+       "answer": "People adept at using generative AI productivity tools and core Microsoft 365 apps, without requiring coding",
+       "explain": "The certification page says this."
+      },
+      {
+       "question": "How long do you have for the AB-730 exam, according to the certification page?",
+       "kind": "choice",
+       "options": [
+        "45 minutes",
+        "3 hours",
+        "10 minutes",
+        "A full day"
+       ],
+       "answer": "45 minutes",
+       "explain": "The page says you will have 45 minutes."
+      },
+      {
+       "question": "When can you first retake AB-730 if you fail?",
+       "kind": "choice",
+       "options": [
+        "24 hours after the first attempt",
+        "After a year",
+        "Never",
+        "Immediately"
+       ],
+       "answer": "24 hours after the first attempt",
+       "explain": "The page says 24 hours after the first attempt."
+      },
+      {
+       "question": "What does Microsoft say the AB-730 price is based on?",
+       "kind": "choice",
+       "options": [
+        "The country or region in which the exam is proctored",
+        "Your age",
+        "Your employer",
+        "The day of the week"
+       ],
+       "answer": "The country or region in which the exam is proctored",
+       "explain": "The page says price is based on the country or region."
+      },
+      {
+       "question": "What happened to the AI-900 exam?",
+       "kind": "choice",
+       "options": [
+        "It was retired on June 30, 2026, and replaced by AI-901",
+        "It became free",
+        "It was renamed AB-730",
+        "Nothing"
+       ],
+       "answer": "It was retired on June 30, 2026, and replaced by AI-901",
+       "explain": "The exam page says this."
+      },
+      {
+       "question": "What does the Azure AI Fundamentals pricing footnote say about taxes?",
+       "kind": "choice",
+       "options": [
+        "Pricing does not include applicable taxes",
+        "Taxes are always included",
+        "There are no taxes",
+        "Taxes are paid by Microsoft"
+       ],
+       "answer": "Pricing does not include applicable taxes",
+       "explain": "The footnote says pricing does not include applicable taxes."
+      },
+      {
+       "question": "In this course's plan, which part comes first?",
+       "kind": "choice",
+       "options": [
+        "Approved tools",
+        "Learning",
+        "Checks",
+        "Safe tasks"
+       ],
+       "answer": "Approved tools",
+       "explain": "The plan starts with approved tools."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "Explain your one-page AI-at-work plan to a manager in under two minutes, covering all four parts.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 25,
+     "details": "This test covers Power Automate basics, AI training options, and optional credentials. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Course capstone: present your safe AI approach",
+       "instructions": "Using only made-up examples, prepare a five-minute talk for your team covering: what generative AI is and its limits (Module 1), one prompt and the checks you make (Module 2), the data rules you follow (Module 3), one task that could be automated with a person checking it, and your learning plan (Module 4).",
+       "doneWhen": "Your talk covers all five points, uses only made-up examples, and every rule you state matches a source in this course.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which tasks does Microsoft Learn say Power Automate helps make not depend on manual steps?",
+       "kind": "choice",
+       "options": [
+        "Sending notifications, saving files, and routing approvals",
+        "Diagnosing illness",
+        "Signing contracts",
+        "Interviewing staff"
+       ],
+       "answer": "Sending notifications, saving files, and routing approvals",
+       "explain": "The unit lists these repeatable tasks.",
+       "topic": "Automation awareness: Power Automate basics"
+      },
+      {
+       "question": "Which is an example of a trigger in Microsoft Learn's description?",
+       "kind": "choice",
+       "options": [
+        "An incoming email",
+        "Creating a file",
+        "Sending a message",
+        "A SharePoint site"
+       ],
+       "answer": "An incoming email",
+       "explain": "Triggers include an incoming email, a button selection or a schedule.",
+       "topic": "Automation awareness: Power Automate basics"
+      },
+      {
+       "question": "Which type of cloud flow is triggered by an event such as an email from a specific person?",
+       "kind": "choice",
+       "options": [
+        "Automated cloud flow",
+        "Instant cloud flow",
+        "Scheduled cloud flow",
+        "Desktop flow"
+       ],
+       "answer": "Automated cloud flow",
+       "explain": "The page defines an automated cloud flow this way.",
+       "topic": "Automation awareness: Power Automate basics"
+      },
+      {
+       "question": "Which type of cloud flow suits a daily data upload to SharePoint?",
+       "kind": "choice",
+       "options": [
+        "Scheduled cloud flow",
+        "Instant cloud flow",
+        "Automated cloud flow",
+        "None"
+       ],
+       "answer": "Scheduled cloud flow",
+       "explain": "The page gives daily data upload as a scheduled flow example.",
+       "topic": "Automation awareness: Power Automate basics"
+      },
+      {
+       "question": "In the Contoso example, what does the scheduled flow do?",
+       "kind": "choice",
+       "options": [
+        "Reads an Excel contact table and sends an information email to each contact",
+        "Saves attachments",
+        "Deletes old files",
+        "Writes AI summaries"
+       ],
+       "answer": "Reads an Excel contact table and sends an information email to each contact",
+       "explain": "This is the scheduled pattern.",
+       "topic": "Automation awareness: Power Automate basics"
+      },
+      {
+       "question": "What does NHS England say Copilot provides instead of fully automating tasks?",
+       "kind": "choice",
+       "options": [
+        "A chance to review the generated AI",
+        "Automatic patient letters",
+        "Clinical decisions",
+        "Nothing"
+       ],
+       "answer": "A chance to review the generated AI",
+       "explain": "The guidance says it provides a chance to review the generated AI.",
+       "topic": "Automation awareness: Power Automate basics"
+      },
+      {
+       "question": "What level is the Microsoft Learn module 'Get started with Power Automate'?",
+       "kind": "choice",
+       "options": [
+        "Beginner",
+        "Expert",
+        "Advanced",
+        "Not stated"
+       ],
+       "answer": "Beginner",
+       "explain": "The module page says Beginner.",
+       "topic": "Automation awareness: Power Automate basics"
+      },
+      {
+       "question": "According to GOV.UK, the free courses on the AI Skills Hub were checked against whose benchmark?",
+       "kind": "choice",
+       "options": [
+        "Skills England's AI foundation skills for work benchmark",
+        "Microsoft's AB-730",
+        "Google's certificate",
+        "The NHS Constitution"
+       ],
+       "answer": "Skills England's AI foundation skills for work benchmark",
+       "explain": "The press release names Skills England's benchmark.",
+       "topic": "AI training options for work"
+      },
+      {
+       "question": "How short can the free government AI courses be, according to the press release?",
+       "kind": "choice",
+       "options": [
+        "As little as under 20 minutes",
+        "At least a year",
+        "Exactly 10 hours",
+        "Three days"
+       ],
+       "answer": "As little as under 20 minutes",
+       "explain": "The press release says as little as under 20 minutes.",
+       "topic": "AI training options for work"
+      },
+      {
+       "question": "What must you do to use the NHS Learning Hub AI catalogue?",
+       "kind": "choice",
+       "options": [
+        "Be signed in",
+        "Pay a fee",
+        "Be a doctor",
+        "Use a public chatbot"
+       ],
+       "answer": "Be signed in",
+       "explain": "The page says you have to be signed in to use this resource.",
+       "topic": "AI training options for work"
+      },
+      {
+       "question": "Which area is one of the five in the NHS AI capability framework?",
+       "kind": "choice",
+       "options": [
+        "Ethical, legal and regulatory considerations in AI",
+        "Car maintenance",
+        "Cooking",
+        "Gardening"
+       ],
+       "answer": "Ethical, legal and regulatory considerations in AI",
+       "explain": "This is one of the five areas listed.",
+       "topic": "AI training options for work"
+      },
+      {
+       "question": "Who is the NHS Learning Hub AI catalogue for, according to the Digital Academy page?",
+       "kind": "choice",
+       "options": [
+        "Beginners, digital specialists and leaders",
+        "Only surgeons",
+        "Only patients",
+        "Only suppliers"
+       ],
+       "answer": "Beginners, digital specialists and leaders",
+       "explain": "The page says generative AI learning for beginners, digital specialists and leaders.",
+       "topic": "AI training options for work"
+      },
+      {
+       "question": "What does Google's footnote say may apply beyond the US$49 fee?",
+       "kind": "choice",
+       "options": [
+        "Additional fees",
+        "A free laptop",
+        "Nothing",
+        "A government grant"
+       ],
+       "answer": "Additional fees",
+       "explain": "The footnote says additional fees may apply.",
+       "topic": "AI training options for work"
+      },
+      {
+       "question": "Is Google AI Essentials required for this Vidya course?",
+       "kind": "choice",
+       "options": [
+        "No, it is optional",
+        "Yes",
+        "Only for NHS staff",
+        "Only for Module 3"
+       ],
+       "answer": "No, it is optional",
+       "explain": "The lesson says nothing in this course needs it.",
+       "topic": "AI training options for work"
+      },
+      {
+       "question": "Which of these does the AB-730 certification page list as assessed?",
+       "kind": "choice",
+       "options": [
+        "Drive business outcomes by using agents",
+        "Build Azure virtual machines",
+        "Write Python code",
+        "Design databases"
+       ],
+       "answer": "Drive business outcomes by using agents",
+       "explain": "This is one of the four assessed areas.",
+       "topic": "Credentials and your AI-at-work plan"
+      },
+      {
+       "question": "When will the English version of the AB-730 certification be updated?",
+       "kind": "choice",
+       "options": [
+        "January 11, 2027",
+        "June 30, 2026",
+        "May 2, 2025",
+        "It will never be updated"
+       ],
+       "answer": "January 11, 2027",
+       "explain": "The page says January 11, 2027.",
+       "topic": "Credentials and your AI-at-work plan"
+      },
+      {
+       "question": "What must candidates now pass to earn Azure AI Fundamentals?",
+       "kind": "choice",
+       "options": [
+        "AI-901",
+        "AI-900",
+        "AB-730",
+        "No exam"
+       ],
+       "answer": "AI-901",
+       "explain": "The page says candidates must now pass AI-901.",
+       "topic": "Credentials and your AI-at-work plan"
+      },
+      {
+       "question": "Where should you check the price of a Microsoft exam in your country?",
+       "kind": "choice",
+       "options": [
+        "The Microsoft exam page",
+        "A social media post",
+        "A colleague's memory",
+        "A public chatbot"
+       ],
+       "answer": "The Microsoft exam page",
+       "explain": "Microsoft says price is based on the country or region.",
+       "topic": "Credentials and your AI-at-work plan"
+      },
+      {
+       "question": "Which channel published the AB-730 prep video on YouTube?",
+       "kind": "choice",
+       "options": [
+        "Microsoft Learn",
+        "GOV.UK",
+        "NHS England",
+        "Google"
+       ],
+       "answer": "Microsoft Learn",
+       "explain": "The video is on the Microsoft Learn channel.",
+       "topic": "Credentials and your AI-at-work plan"
+      },
+      {
+       "question": "Which skill in the AB-730 study guide links to Module 3 of this course?",
+       "kind": "choice",
+       "options": [
+        "Recognize and mitigate risks to sensitive data",
+        "Build mobile apps",
+        "Configure servers",
+        "Write SQL"
+       ],
+       "answer": "Recognize and mitigate risks to sensitive data",
+       "explain": "The study guide lists this skill.",
+       "topic": "Credentials and your AI-at-work plan"
+      },
+      {
+       "question": "In this course's AI-at-work plan, what goes in the 'Checks' part?",
+       "kind": "choice",
+       "options": [
+        "The four checking steps and who you ask",
+        "Your password",
+        "The exam fee",
+        "A list of colleagues' home addresses"
+       ],
+       "answer": "The four checking steps and who you ask",
+       "explain": "The plan's checks part lists the four steps and who to ask.",
+       "topic": "Credentials and your AI-at-work plan"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

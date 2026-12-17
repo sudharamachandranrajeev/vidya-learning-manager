@@ -1,0 +1,916 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "AI at work, safely",
+  "goal": "Use generative AI and Copilot for everyday office tasks, check what it produces, and follow UK and NHS rules on data, records and transparency.",
+  "overview": {
+   "job": "Any admin, digital, project or office role where AI tools such as Copilot Chat are used or being introduced, in the NHS or elsewhere",
+   "personSpec": [
+    "Explains what generative AI is and its limits, including made-up answers and bias",
+    "Writes clear prompts for drafting, summarising and making tables, and checks every output",
+    "Keeps personal and patient data out of public AI tools and follows ICO, GOV.UK and NHS guidance",
+    "Knows what workflow automation is and which training and credentials fit their role"
+   ],
+   "entryLevel": "No technical knowledge needed. Everyday Microsoft 365 use helps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Read your employer's AI policy, use only approved tools on your work account, and keep a short list of tasks where AI saved time and how you checked the result.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. What generative AI is and its limits",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module explains what generative AI is, how it produces an answer, where it goes wrong, and how to check what it gives you. You will use the UK Government's AI Playbook, Microsoft Learn, the National Cyber Security Centre, the ICO and NHS England's Copilot guidance. All practice uses made-up text. Sources were checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "How generative AI works",
+     "minutes": 55,
+     "outcomes": [
+      "By the end you can explain in plain words what generative AI is.",
+      "By the end you can describe the three parts of how a generative model makes an output.",
+      "By the end you can explain why the same prompt can give different answers.",
+      "By the end you can use three questions to decide whether a task suits generative AI."
+     ],
+     "details": "## What generative AI is\n\nMicrosoft Learn's unit [What is generative AI?](https://learn.microsoft.com/en-us/training/modules/what-generative-ai/2-what-is-generative-ai) says: \"Generative AI is a type of artificial intelligence that creates new content in response to instructions called prompts.\" Depending on the tool, the unit says this content can include drafts, reports and summaries, images, audio and video.\n\nThe UK Government's [Artificial Intelligence Playbook for the UK Government (HTML)](https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html) gives a fuller definition: \"Generative AI is a subset of AI capable of generating text, images, video or other forms of output by using probabilistic models trained across various domains.\" It lists publicly accessible tools such as ChatGPT, Claude, Gemini and Dall-E. It also says generative AI is \"becoming increasingly integrated into mainstream products\", and names Microsoft 365 Copilot as one example.\n\n## How it makes an answer\n\nThe Microsoft Learn unit describes three parts:\n\n- **Training.** \"The model learns patterns from examples in its training data.\"\n- **Input.** \"You provide a prompt that describes what you need.\"\n- **Generation.** \"The model interprets your input and uses learned patterns to build an output.\"\n\nIt adds: \"A language model generates text in small pieces, with each piece based on the prompt and the text that comes before it.\"\n\nThe Playbook describes large language models (LLMs) in a similar way. When a user gives an LLM a prompt, \"the model evaluates the probability of potential responses based on what it has learned from its training data.\" Then \"It then selects and presents the response that is likeliest to be the right fit for the given prompt.\"\n\nThe National Cyber Security Centre's blog post [ChatGPT and LLMs: what's the risk](https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk) was published on 14 March 2023. It says an LLM \"is where an algorithm has been trained on a large amount of text-based data, typically scraped from the open internet\". It adds that the volume is so large that \"it’s not possible to filter all offensive or inaccurate content at ingest\".\n\n## Why the same question can give different answers\n\nMicrosoft Learn says: \"Because a generative model creates rather than retrieves a fixed response, its output can vary even when prompts are similar.\" Microsoft Support's page [Get started writing prompts in Microsoft Copilot](https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot) says the same in plain terms: \"Using the same prompt multiple times can result in different responses.\"\n\n## It is not a search engine\n\nMicrosoft's unit [Understand Microsoft Copilot Chat](https://learn.microsoft.com/en-us/training/modules/get-started-microsoft-365-copilot-business-chat/2-understand-microsoft-365-copilot-chat) explains the difference: \"Unlike a search engine that primarily helps you locate information, Chat also helps you develop and transform it.\" It also warns: \"A response can contain mistakes, omit important details, or misunderstand your request.\"\n\nThe same unit says that for \"an authoritative policy, an approved business record, or an exact transaction result\", you should \"check the relevant source or system rather than treat an AI response as the final authority.\"\n\nMicrosoft Learn also separates two kinds of model:\n\n- \"Classification models: Identify and categorize information.\"\n- \"Generative models: Create new content based on learned patterns.\"\n\n## Office tasks it can help with\n\nMicrosoft Learn lists tasks that involve \"creating, transforming, or summarizing information\". Its examples are:\n\n- Draft an email, report, or presentation outline.\n- Rewrite content for a specific audience or tone.\n- Summarize meeting notes or a long document.\n- Develop initial ideas for a campaign, event, or project.\n\n## Three questions before you start\n\nThe unit suggests three questions before you use generative AI for a task:\n\n1. **What result do you need?** A draft, summary, rewrite or set of ideas \"isn't a final answer.\"\n2. **Can you check it?** \"You need a source, your own knowledge, or a qualified colleague to confirm the result.\"\n3. **What happens if it's wrong?** \"An error in early brainstorming is easy to catch and fix.\" But \"An error that reaches customers, commitments, or decisions about people has real consequences, so it needs careful review and appropriate oversight.\"\n\nAll text and data in this lesson is made up for practice. Never put real patient, staff or supplier details into an AI tool for practice.\n\n## Why it matters for jobs\n\nThe UK government's press release [Free AI training for all, as government and industry programme expands to provide 10 million workers with key AI skills by 2030](https://www.gov.uk/government/news/free-ai-training-for-all-as-government-and-industry-programme-expands-to-provide-10-million-workers-with-key-ai-skills-by-2030) (28 January 2026) says: \"Research published today finds only 21% of UK workers feel confident using AI at work\". It says the free courses on the government's AI Skills Hub \"teach the use of AI for tasks like drafting text, creating content and completing administrative tasks\". Course suggestion: practise explaining, in two or three plain sentences, how these tools make text and why they can be wrong.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find out which AI tools your organisation has approved before you try any of them. Ask your IG team if you are not sure.\n2. Before each task, answer the three questions from this lesson.\n3. Use AI for drafts you can check, such as a meeting room notice or a letter template with no patient details.\n4. Never use it for anything that decides a patient's care.\n\n**In a corporate office:**\n\n1. Check your company's AI or acceptable use policy and the list of approved tools.\n2. Answer the three questions before each task.\n3. Start with low-risk drafts, such as an internal reminder or a first outline.\n4. Keep the source you will check against open next to the AI output.\n",
+     "keyTerms": [
+      {
+       "term": "Generative AI",
+       "definition": "A type of AI that creates new content in response to instructions called prompts (Microsoft Learn)."
+      },
+      {
+       "term": "Prompt",
+       "definition": "The instruction or question you give a generative AI tool."
+      },
+      {
+       "term": "Large language model (LLM)",
+       "definition": "A model trained on a large amount of text that generates text based on learned patterns."
+      },
+      {
+       "term": "Training data",
+       "definition": "The examples a model learns patterns from."
+      },
+      {
+       "term": "Classification model",
+       "definition": "A model that identifies and categorises information, such as sorting email."
+      },
+      {
+       "term": "Generative model",
+       "definition": "A model that creates new content based on learned patterns."
+      }
+     ],
+     "example": "A made-up team administrator decides whether to use an approved AI tool for three tasks.\n\n1. **A notice about a meeting room move.** The result is a draft, she can check it against the booking system, and an error is easy to fix. She uses the tool. Why: Microsoft Learn's three questions show this is low risk.\n2. **A summary of a long internal guidance document.** She can check it against the document, so she uses the tool and then reads the source sections herself. Why: you need a source to confirm the result.\n3. **Deciding which made-up service user gets the next slot.** This is a decision about a person. She does not use the tool. Why: errors about people need careful review and appropriate oversight.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "What is generative AI?",
+       "url": "https://learn.microsoft.com/en-us/training/modules/what-generative-ai/2-what-is-generative-ai",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Understand how generative AI creates an output",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Artificial Intelligence Playbook for the UK Government (HTML)",
+       "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+       "source": "GOV.UK (Government Digital Service)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Generative AI",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Understand Microsoft Copilot Chat",
+       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-microsoft-365-copilot-business-chat/2-understand-microsoft-365-copilot-chat",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 7,
+       "section": "Understand Copilot Chat",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "ChatGPT and LLMs: what's the risk",
+       "url": "https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk",
+       "source": "National Cyber Security Centre (NCSC)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 8,
+       "section": "What is ChatGPT and what are LLMs?"
+      },
+      {
+       "type": "course",
+       "title": "Prepare to Use Generative AI at Work",
+       "url": "https://learn.microsoft.com/en-us/training/modules/what-generative-ai/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 30
+      },
+      {
+       "type": "practice task",
+       "title": "Sort made-up office tasks by risk",
+       "instructions": "Write down six made-up office tasks, for example: a meeting room notice, a staff newsletter paragraph, a summary of a public guidance page, a reply to a complaint, a list of ideas for a team day, and a choice about which made-up person gets an appointment. For each, answer the three questions from this lesson: what result do you need, can you check it, and what happens if it is wrong. Mark each task 'good to try', 'try with careful checks' or 'do not use AI'.",
+       "doneWhen": "Every task has answers to all three questions and a rating, and any decision about a person is marked 'do not use AI'.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to Microsoft Learn, what does generative AI create content in response to?",
+       "kind": "choice",
+       "options": [
+        "Instructions called prompts",
+        "Database queries only",
+        "Spreadsheet formulas only",
+        "Voice commands only"
+       ],
+       "answer": "Instructions called prompts",
+       "explain": "Microsoft Learn says generative AI creates new content in response to instructions called prompts."
+      },
+      {
+       "question": "What are the three parts of the process Microsoft Learn describes?",
+       "kind": "choice",
+       "options": [
+        "Training, input and generation",
+        "Search, copy and paste",
+        "Upload, store and delete",
+        "Plan, do and review"
+       ],
+       "answer": "Training, input and generation",
+       "explain": "The unit lists training, input and generation."
+      },
+      {
+       "question": "Why can the same prompt give a different answer each time?",
+       "kind": "choice",
+       "options": [
+        "A generative model creates rather than retrieves a fixed response",
+        "The tool is broken",
+        "Someone edits the answer",
+        "The internet changes every second"
+       ],
+       "answer": "A generative model creates rather than retrieves a fixed response",
+       "explain": "Microsoft Learn says output can vary because the model creates rather than retrieves a fixed response."
+      },
+      {
+       "question": "According to the NCSC blog post, where does an LLM's training text typically come from?",
+       "kind": "choice",
+       "options": [
+        "Scraped from the open internet",
+        "Only from government files",
+        "Only from books",
+        "From your own computer"
+       ],
+       "answer": "Scraped from the open internet",
+       "explain": "The NCSC says the text-based data is typically scraped from the open internet."
+      },
+      {
+       "question": "What does Microsoft say Chat does that a search engine primarily does not?",
+       "kind": "choice",
+       "options": [
+        "Helps you develop and transform information",
+        "Finds web pages",
+        "Stores files",
+        "Sends email"
+       ],
+       "answer": "Helps you develop and transform information",
+       "explain": "The unit says Chat also helps you develop and transform information."
+      },
+      {
+       "question": "Which question from Microsoft Learn asks whether a source, your knowledge or a colleague can confirm the result?",
+       "kind": "choice",
+       "options": [
+        "Can you check it?",
+        "What result do you need?",
+        "What happens if it's wrong?",
+        "Who wrote the model?"
+       ],
+       "answer": "Can you check it?",
+       "explain": "Can you check it? asks for a source, your own knowledge, or a qualified colleague."
+      },
+      {
+       "question": "Which kind of error does Microsoft Learn say needs careful review and appropriate oversight?",
+       "kind": "choice",
+       "options": [
+        "An error that reaches customers, commitments or decisions about people",
+        "An error in early brainstorming",
+        "A spelling slip in a private note",
+        "Any error in a draft you will delete"
+       ],
+       "answer": "An error that reaches customers, commitments or decisions about people",
+       "explain": "The unit says errors reaching customers, commitments or decisions about people have real consequences."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "Explain to a colleague in three sentences what generative AI is and why its answer can change each time.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Limits: hallucination, bias and other risks",
+     "minutes": 55,
+     "outcomes": [
+      "By the end you can explain what hallucination is and why it happens.",
+      "By the end you can describe how bias gets into AI outputs.",
+      "By the end you can name the three issues Microsoft Learn says to watch for when reviewing AI content.",
+      "By the end you can explain why AI outputs about people are statistically informed guesses."
+     ],
+     "details": "## AI is useful, but it has limits\n\nThe first principle in the UK Government's [Artificial Intelligence Playbook for the UK Government (HTML)](https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html) is \"You know what AI is and what its limitations are\". The Playbook says: \"AI systems currently lack reasoning and contextual awareness and their limitations vary depending on the tools you use and the context in which they operate. AI systems are also not guaranteed to be accurate.\"\n\n## Hallucination\n\nThe Playbook's section on limitations defines hallucination (also called confabulation). LLMs \"are vulnerable to creating content that appears plausible but may actually be factually incorrect\". This is because they return \"the most likely output for a given input based on the patterns learnt from the data they were trained on, without an actual understanding of the content\".\n\nIts security section adds: \"Counterintuitively for a machine, generative AI is better at creative tasks than fact retrieval.\" It also says: \"Fundamentally, generative AI models cannot be trusted to produce factual content.\"\n\nThe Playbook gives an example of harm. \"In the worst case, hallucination could even lead to direct harm if a user acted on faulty advice. For example, a user being advised not to seek medical attention when they needed to.\"\n\nThe NCSC blog post [ChatGPT and LLMs: what's the risk](https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk) lists the flaws of LLMs in plain words:\n\n- \"they can get things wrong and ‘hallucinate’ incorrect facts\"\n- \"they can be biased, are often gullible (in responding to leading questions, for example)\"\n- \"they can be coaxed into creating toxic content and are prone to ‘injection attacks’\"\n\n## Bias\n\nThe Playbook says AI systems' \"outputs tend to replicate the bias present in the data they were trained on.\" It also warns that LLMs \"can generate offensive or inappropriate content if not properly guided\".\n\nThe ICO's chapter [How do we ensure fairness in AI?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-fairness-in-ai/) reminds organisations that fairness and discrimination also come under other law: \"Fairness and discrimination are also concepts that exist in other legislation and regulatory frameworks that are relevant when using AI systems, in particular, the Equality Act 2010.\"\n\n## Other limits to know\n\nThe Playbook lists more limits of generative AI:\n\n- **No real judgement.** Some systems \"can give the appearance of reasoning\", but \"they are in no way sentient\".\n- **Not a domain expert.** \"LLMs are not domain experts. They are not a substitute for professional advice, especially in legal, medical or other critical areas where precise and contextually relevant information is essential\".\n- **Out-of-date knowledge.** The Playbook says some well-known LLMs can now include real-time internet data, \"But there are still many LLMs that do not have real-time access to the internet or data outside their training set\".\n\n## Prompt injection and overreliance\n\nMicrosoft Learn's unit [Understand responsible AI](https://learn.microsoft.com/en-us/training/modules/what-generative-ai/3-understand-responsible-ai) names three issues to watch for when you review AI content:\n\n- \"Inaccuracies: Copilot can generate responses that sound confident but contain incorrect facts, numbers, or citations.\"\n- \"Prompt injection: Malicious instructions hidden in user input or external content can trick Copilot into ignoring its intended rules or performing unintended actions.\"\n- \"Overreliance: Treating Copilot's output as final, without applying your own judgment, lets errors and biases reach your work unchecked.\"\n\nThe Playbook gives an office example of indirect prompt injection: \"an email attachment can include a prompt and when a generative AI model that is tasked with summarising emails reads the attachment, the prompt injection is triggered\".\n\n## Outputs are guesses, not facts\n\nThe Playbook's data protection section says: \"You should not treat AI outputs as factual information about the individual, but instead consider these as a ‘statistically informed guess’.\" The ICO says the same in [What do we need to know about accuracy and statistical accuracy?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-do-we-need-to-know-about-accuracy-and-statistical-accuracy/): outputs are often \"intended to represent a statistically informed guess as to something which may be true about the individual now or in the future.\"\n\nAll text and data in this lesson is made up for practice. Never put real patient, staff or supplier details into an AI tool for practice.\n\n## Why it matters for jobs\n\nThe Playbook says: \"You should make sure your users are trained not to uncritically trust the outputs of generative AI or to rely exclusively on their responses.\" NHS England's [Microsoft 365 Copilot information governance guidance](https://digital.nhs.uk/data-and-information/information-governance/guidance/microsoft-365-copilot) says: \"As a user, you should be aware that it is your responsibility to check the accuracy of Copilot outputs, particularly if any personal data is involved.\" Course suggestion: be ready to name two or three of these limits and say how you check for them.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Treat any AI answer about NHS rules, dates or figures as unchecked until you find the source.\n2. Never ask a general AI tool for medical or clinical advice for a patient.\n3. Read the whole document yourself before you let an AI tool summarise attachments from outside your organisation.\n4. Report odd or biased outputs through the route your organisation sets.\n\n**In a corporate office:**\n\n1. Check every figure, date, name and citation in an AI answer before you use it.\n2. Do not use AI as the only source for legal, HR or financial advice.\n3. Look for wording that is unfair to a group of people, and rewrite it.\n4. Treat text from unknown senders as possible prompt injection.\n",
+     "keyTerms": [
+      {
+       "term": "Hallucination",
+       "definition": "Content that appears plausible but may be factually incorrect (GOV.UK AI Playbook); also called confabulation."
+      },
+      {
+       "term": "Bias",
+       "definition": "Unfairness in outputs that tends to replicate the bias present in training data (GOV.UK AI Playbook)."
+      },
+      {
+       "term": "Prompt injection",
+       "definition": "Malicious instructions hidden in input or external content that trick an AI tool into ignoring its rules (Microsoft Learn)."
+      },
+      {
+       "term": "Overreliance",
+       "definition": "Treating AI output as final without applying your own judgement (Microsoft Learn)."
+      },
+      {
+       "term": "Statistically informed guess",
+       "definition": "How the ICO and the AI Playbook describe AI outputs about individuals: not facts."
+      },
+      {
+       "term": "Domain expert",
+       "definition": "The Playbook says LLMs are not domain experts and not a substitute for professional advice."
+      }
+     ],
+     "example": "A made-up procurement assistant asks a public AI tool, 'What is the current UK threshold for a public contract?' with no source attached.\n\n1. **The answer gives a confident figure and a date.** Why: the Playbook warns that content can appear plausible but be factually incorrect.\n2. **She does not use the figure.** Why: the Playbook says generative AI is better at creative tasks than fact retrieval.\n3. **She finds the figure on the official GOV.UK page instead and notes the page and date.** Why: Microsoft Learn says to check claims against trusted sources.\n4. **She uses AI only to tidy the wording of her own email, which contains no personal data.** Why: drafting is a task generative AI supports.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Artificial Intelligence Playbook for the UK Government (HTML)",
+       "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+       "source": "GOV.UK (Government Digital Service)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Limitations of AI",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Understand responsible AI",
+       "url": "https://learn.microsoft.com/en-us/training/modules/what-generative-ai/3-understand-responsible-ai",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 8,
+       "section": "Review AI-generated content before you use it",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "ChatGPT and LLMs: what's the risk",
+       "url": "https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk",
+       "source": "National Cyber Security Centre (NCSC)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 8,
+       "section": "What is ChatGPT and what are LLMs?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What do we need to know about accuracy and statistical accuracy?",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-do-we-need-to-know-about-accuracy-and-statistical-accuracy/",
+       "source": "Information Commissioner's Office (ICO)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "What is the difference between accuracy in data protection law and ‘statistical accuracy’ in AI?"
+      },
+      {
+       "type": "practice task",
+       "title": "Find the limits in a made-up AI answer",
+       "instructions": "Read this made-up AI answer: 'All NHS trusts must reply to complaints within 3 days. AI tools are always right about laws. Older staff usually find new software harder, so give them simpler tasks.' Underline each problem and label it: possible hallucination, overreliance, or bias. Then write one line on how you would check or fix each sentence.",
+       "doneWhen": "Each sentence has at least one label and a check or fix, and the third sentence is labelled as bias.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the first of the AI Playbook's ten principles?",
+       "kind": "choice",
+       "options": [
+        "You know what AI is and what its limitations are",
+        "You use AI for every task",
+        "You buy the cheapest tool",
+        "You never use AI"
+       ],
+       "answer": "You know what AI is and what its limitations are",
+       "explain": "Principle 1 is that you know what AI is and what its limitations are."
+      },
+      {
+       "question": "How does the AI Playbook describe hallucination?",
+       "kind": "choice",
+       "options": [
+        "Content that appears plausible but may actually be factually incorrect",
+        "A tool that stops working",
+        "A slow response",
+        "A spelling error"
+       ],
+       "answer": "Content that appears plausible but may actually be factually incorrect",
+       "explain": "The Playbook uses these words in its list of limitations."
+      },
+      {
+       "question": "According to the Playbook, what is generative AI better at than fact retrieval?",
+       "kind": "choice",
+       "options": [
+        "Creative tasks",
+        "Arithmetic",
+        "Legal advice",
+        "Medical diagnosis"
+       ],
+       "answer": "Creative tasks",
+       "explain": "The Playbook says it is better at creative tasks than fact retrieval."
+      },
+      {
+       "question": "Where does the Playbook say AI outputs tend to get their bias from?",
+       "kind": "choice",
+       "options": [
+        "The data they were trained on",
+        "The user's keyboard",
+        "The printer",
+        "The time of day"
+       ],
+       "answer": "The data they were trained on",
+       "explain": "The Playbook says outputs tend to replicate the bias present in training data."
+      },
+      {
+       "question": "Which Act does the ICO name as relevant to fairness and discrimination in AI?",
+       "kind": "choice",
+       "options": [
+        "Equality Act 2010",
+        "Road Traffic Act 1988",
+        "Companies Act 2006",
+        "Finance Act 2020"
+       ],
+       "answer": "Equality Act 2010",
+       "explain": "The ICO's fairness chapter names the Equality Act 2010."
+      },
+      {
+       "question": "Which issue does Microsoft Learn describe as treating Copilot's output as final without your own judgement?",
+       "kind": "choice",
+       "options": [
+        "Overreliance",
+        "Prompt injection",
+        "Grounding",
+        "Encryption"
+       ],
+       "answer": "Overreliance",
+       "explain": "Microsoft Learn calls this overreliance."
+      },
+      {
+       "question": "In the Playbook's example, what can trigger an indirect prompt injection?",
+       "kind": "choice",
+       "options": [
+        "An email attachment read by an AI tool that summarises emails",
+        "A user switching off their screen",
+        "A password change",
+        "A printed letter"
+       ],
+       "answer": "An email attachment read by an AI tool that summarises emails",
+       "explain": "The Playbook gives the email attachment example."
+      },
+      {
+       "question": "How do the ICO and the Playbook say you should treat AI outputs about individuals?",
+       "kind": "choice",
+       "options": [
+        "As statistically informed guesses, not facts",
+        "As confirmed facts",
+        "As legal decisions",
+        "As medical records"
+       ],
+       "answer": "As statistically informed guesses, not facts",
+       "explain": "Both describe outputs as statistically informed guesses."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Explain hallucination and bias to a new colleague in under one minute, with one made-up office example of each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Checking AI outputs",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can apply Microsoft Learn's four steps to check an AI output.",
+      "By the end you can choose the right source to check each kind of AI output against.",
+      "By the end you can find and correct errors in a made-up AI summary.",
+      "By the end you can explain why asking AI to confirm its own answer is not verification."
+     ],
+     "details": "## Every AI answer is a draft\n\nMicrosoft Learn's unit [Understand responsible AI](https://learn.microsoft.com/en-us/training/modules/what-generative-ai/3-understand-responsible-ai) puts it simply: \"Treat every AI-generated response as a draft. Before you use it or share it with anyone on any platform, review and verify the content yourself.\"\n\nNHS England's [Microsoft 365 Copilot information governance guidance](https://digital.nhs.uk/data-and-information/information-governance/guidance/microsoft-365-copilot) says something similar for Copilot in health and care: \"Users must use their judgement when reviewing the output before sending them to others or using them in official documentation.\" It adds that checking \"includes verifying information or statistics against an independent second source where possible.\"\n\n## Check AI output in four steps\n\nMicrosoft Learn gives four steps. They work for summaries, emails, reports and lists of ideas.\n\n1. **Review the full response.** \"Identify the facts, numbers, dates, names, quotations, decisions, and commitments that matter.\" The unit warns: \"AI can present a proposal as a decision.\"\n2. **Check the claims against trusted sources.** \"Compare each claim with the material you gave the AI, an authoritative record, or another trusted source.\" Open each cited source yourself. The unit also says: \"Asking AI to confirm its own answer isn't verification.\"\n3. **Resolve what you can't confirm.** \"A claim that the source doesn't mention isn't necessarily false, but it isn't confirmed.\" Check more of the record, or ask an expert or the owner.\n4. **Correct and approve the final version.** \"Keep what the source supports, and fix or remove the rest.\" Remove confidential, personal or restricted information that should not be shared. Then \"Take responsibility for the content before you use or share it.\"\n\n## Which source to check against\n\nThe unit gives a table of what to check for each kind of output. For a meeting summary, check \"Decisions, owners, deadlines\" against the \"Recording, transcript, or accepted action log\". For a report summary, check \"Figures, trends, conclusions\" against \"The original data or document\".\n\n## A worked check (made up)\n\nHere is a made-up source note from a supplier and a made-up AI summary of it.\n\n| Made-up source note | Made-up AI summary |\n|---|---|\n| Quote Q-17 from a made-up supplier: 40 chairs at £85 each. Delivery in 10 working days. Quote valid until 31 March 2027. Price excludes VAT. | The supplier quotes 40 chairs at £58 each, total £2,320 including VAT. Delivery is 5 days. The quote is valid until 31 May 2027. |\n\nUsing the four steps:\n\n1. The summary makes six claims: quantity, unit price, total, VAT, delivery time and expiry date.\n2. Against the note, only the quantity (40) is right. The price is £85, not £58. The note says the price excludes VAT. Delivery is 10 working days. The quote expires on 31 March 2027.\n3. Nothing is left unconfirmed, because the note covers every claim.\n4. Corrected version: '40 chairs at £85 each (£3,400 excluding VAT). Delivery in 10 working days. Quote valid until 31 March 2027.'\n\nCourse note: the total £3,400 is 40 × £85, worked out by hand, not by the AI tool.\n\n## Records and accuracy\n\nThe ICO's chapter [What do we need to know about accuracy and statistical accuracy?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-do-we-need-to-know-about-accuracy-and-statistical-accuracy/) says that where AI outputs about people are statistically informed guesses, \"you should ensure that your records indicate that they are statistically informed guesses rather than facts.\" It adds: \"Your records should also include information about the provenance of the data and the AI system used to generate the inference.\"\n\nAll text and data in this lesson is made up for practice. Never put real patient, staff or supplier details into an AI tool for practice.\n\n## Why it matters for jobs\n\nNHS England's Copilot guidance says that \"it is your responsibility to check the accuracy of Copilot outputs, particularly if any personal data is involved.\" Microsoft Learn calls this the human skill of \"verified output\". Course suggestion: keep a short list of the checks you made on any AI-assisted work, so you can explain them to a manager.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Check every date, time, clinic name and contact number in an AI draft against the booking system or the approved template.\n2. Check figures and statistics against a second, independent source, as NHS England's guidance says.\n3. Never paste an AI summary into a patient record or letter without checking it line by line.\n4. Ask the document owner when you cannot confirm a claim.\n\n**In a corporate office:**\n\n1. Check prices, dates and terms in AI summaries against the original contract or quote.\n2. Open every link or reference the AI gives you, and check that it says what the AI claims.\n3. Work out totals yourself or in a spreadsheet, not only in the AI answer.\n4. Approve the final version yourself before it leaves your desk.\n",
+     "keyTerms": [
+      {
+       "term": "Verification",
+       "definition": "Comparing each AI claim with the material you gave the AI, an authoritative record, or another trusted source (Microsoft Learn)."
+      },
+      {
+       "term": "Trusted source",
+       "definition": "In this course: a record you can rely on, such as the original quote, a transcript or an authoritative record."
+      },
+      {
+       "term": "Independent second source",
+       "definition": "A separate source used to verify information or statistics (NHS England Copilot guidance)."
+      },
+      {
+       "term": "Verified output",
+       "definition": "Microsoft Learn's name for the human skill of reviewing and verifying AI content before use."
+      },
+      {
+       "term": "Provenance",
+       "definition": "Where data came from; the ICO says records should include it for AI inferences."
+      }
+     ],
+     "example": "A made-up admin officer checks an AI summary of a made-up team meeting.\n\n1. **Lists the claims: 'Room 4 is booked for training on 12 May; Sam leads it.'** Why: step 1 is to identify facts, dates and names.\n2. **Opens the agreed action log.** Why: for a meeting summary, check decisions, owners and deadlines against the accepted action log.\n3. **Finds that the room is only proposed, and no leader was named.** Why: AI can present a proposal as a decision.\n4. **Corrects it: 'Room 4 is proposed for training on 12 May; the lead is not yet agreed.'** Why: keep what the source supports, and fix or remove the rest.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Understand responsible AI",
+       "url": "https://learn.microsoft.com/en-us/training/modules/what-generative-ai/3-understand-responsible-ai",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Check AI output in four steps",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Microsoft 365 Copilot information governance guidance",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/microsoft-365-copilot",
+       "source": "NHS England Digital (information governance guidance)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "The quality of the outputs of Copilot",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Artificial Intelligence Playbook for the UK Government (HTML)",
+       "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+       "source": "GOV.UK (Government Digital Service)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Accuracy"
+      },
+      {
+       "type": "practice task",
+       "title": "Spot the errors in a made-up AI answer",
+       "instructions": "Made-up source email: 'The Tuesday diabetes clinic moves from Room 2 to Room 6 from 3 March 2027. Start time stays at 09:00. Contact the clinic office on extension 4410.' Made-up AI summary: 'From 3 May 2027 the diabetes clinic moves to Room 2 and starts at 09:30. Call extension 4401.' Use the four steps: list every claim, check each one against the source email, mark it right or wrong, and write a corrected summary.",
+       "doneWhen": "You found all four errors (date, room, start time, extension) and your corrected summary matches the source email.",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Check a made-up summary against a made-up transcript",
+       "instructions": "Do Microsoft Learn's 'Exercise 2: Review another meeting summary' in the unit Understand responsible AI. Answer its three questions before you read the suggested answers, then compare.",
+       "doneWhen": "Your corrected summary matches the suggested answer in meaning.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does Microsoft Learn say you should treat every AI-generated response?",
+       "kind": "choice",
+       "options": [
+        "As a draft",
+        "As a final answer",
+        "As a legal record",
+        "As someone else's responsibility"
+       ],
+       "answer": "As a draft",
+       "explain": "The unit says treat every AI-generated response as a draft."
+      },
+      {
+       "question": "What is step 1 of Microsoft Learn's four steps?",
+       "kind": "choice",
+       "options": [
+        "Review the full response",
+        "Correct and approve the final version",
+        "Resolve what you can't confirm",
+        "Share the response"
+       ],
+       "answer": "Review the full response",
+       "explain": "Step 1 is to review the full response."
+      },
+      {
+       "question": "What does the unit say about asking AI to confirm its own answer?",
+       "kind": "choice",
+       "options": [
+        "It isn't verification",
+        "It is the best check",
+        "It is required",
+        "It replaces your own review"
+       ],
+       "answer": "It isn't verification",
+       "explain": "The unit says asking AI to confirm its own answer isn't verification."
+      },
+      {
+       "question": "What does the unit say about a claim the source does not mention?",
+       "kind": "choice",
+       "options": [
+        "It isn't necessarily false, but it isn't confirmed",
+        "It is always false",
+        "It is always true",
+        "It can be shared"
+       ],
+       "answer": "It isn't necessarily false, but it isn't confirmed",
+       "explain": "The unit uses these words in step 3."
+      },
+      {
+       "question": "For a meeting summary, what should you check decisions, owners and deadlines against?",
+       "kind": "choice",
+       "options": [
+        "Recording, transcript, or accepted action log",
+        "Public web search",
+        "The AI's own explanation",
+        "A colleague's memory only"
+       ],
+       "answer": "Recording, transcript, or accepted action log",
+       "explain": "The unit's table lists these sources for meeting summaries."
+      },
+      {
+       "question": "What does NHS England's Copilot guidance say checking includes where possible?",
+       "kind": "choice",
+       "options": [
+        "Verifying information or statistics against an independent second source",
+        "Asking Copilot again",
+        "Deleting the output",
+        "Sending it to patients first"
+       ],
+       "answer": "Verifying information or statistics against an independent second source",
+       "explain": "The guidance says to verify against an independent second source where possible."
+      },
+      {
+       "question": "In the made-up chair quote, which claim in the AI summary was right?",
+       "kind": "choice",
+       "options": [
+        "The quantity of 40 chairs",
+        "The £58 price",
+        "The 5-day delivery",
+        "The 31 May expiry"
+       ],
+       "answer": "The quantity of 40 chairs",
+       "explain": "Only the quantity matched the made-up source note."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Say aloud the four steps for checking an AI output, in order, with one example of what you would check at each step.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers how generative AI works, its limits, and how to check its outputs. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Write your own checking card",
+       "instructions": "On one page, write: the three questions to ask before using AI, the four checking steps, and three limits of generative AI with a made-up office example for each. Keep it to plain words you could show a new colleague.",
+       "doneWhen": "The card has all three questions, all four steps in order and three limits, each with a made-up example.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does generative AI create content in response to?",
+       "kind": "choice",
+       "options": [
+        "Instructions called prompts",
+        "Spreadsheet formulas only",
+        "Barcode scans",
+        "Fax messages"
+       ],
+       "answer": "Instructions called prompts",
+       "explain": "Microsoft Learn says instructions called prompts.",
+       "topic": "How generative AI works"
+      },
+      {
+       "question": "Which step comes first in Microsoft Learn's description of how generative AI makes an output?",
+       "kind": "choice",
+       "options": [
+        "Training",
+        "Generation",
+        "Input",
+        "Publication"
+       ],
+       "answer": "Training",
+       "explain": "The order is training, input, generation.",
+       "topic": "How generative AI works"
+      },
+      {
+       "question": "How does a language model generate text, according to Microsoft Learn?",
+       "kind": "choice",
+       "options": [
+        "In small pieces, each based on the prompt and the text before it",
+        "All at once from a stored answer",
+        "By copying a web page",
+        "By asking a human"
+       ],
+       "answer": "In small pieces, each based on the prompt and the text before it",
+       "explain": "The unit says it generates text in small pieces.",
+       "topic": "How generative AI works"
+      },
+      {
+       "question": "Which GOV.UK document defines generative AI as a subset of AI using probabilistic models?",
+       "kind": "choice",
+       "options": [
+        "The AI Playbook for the UK Government",
+        "The Highway Code",
+        "The NHS Constitution",
+        "The Companies Act"
+       ],
+       "answer": "The AI Playbook for the UK Government",
+       "explain": "The definition is in the AI Playbook.",
+       "topic": "How generative AI works"
+      },
+      {
+       "question": "What does Microsoft Support say happens when you use the same prompt several times?",
+       "kind": "choice",
+       "options": [
+        "It can result in different responses",
+        "It always gives the same response",
+        "It locks your account",
+        "It deletes earlier answers"
+       ],
+       "answer": "It can result in different responses",
+       "explain": "Microsoft Support says the same prompt can result in different responses.",
+       "topic": "How generative AI works"
+      },
+      {
+       "question": "For an authoritative policy or approved business record, what does Microsoft Learn say to do?",
+       "kind": "choice",
+       "options": [
+        "Check the relevant source or system",
+        "Treat the AI response as final",
+        "Ask a public chatbot",
+        "Skip checking"
+       ],
+       "answer": "Check the relevant source or system",
+       "explain": "The unit says check the relevant source or system.",
+       "topic": "How generative AI works"
+      },
+      {
+       "question": "Which kind of model sorts incoming email into categories?",
+       "kind": "choice",
+       "options": [
+        "A classification model",
+        "A generative model",
+        "A spreadsheet",
+        "A search engine"
+       ],
+       "answer": "A classification model",
+       "explain": "Microsoft Learn gives this example for classification models.",
+       "topic": "How generative AI works"
+      },
+      {
+       "question": "Which is NOT one of Microsoft Learn's three questions before you start?",
+       "kind": "choice",
+       "options": [
+        "Which tool is the cheapest?",
+        "What result do you need?",
+        "Can you check it?",
+        "What happens if it's wrong?"
+       ],
+       "answer": "Which tool is the cheapest?",
+       "explain": "The three questions are about the result, checking it, and the impact of errors.",
+       "topic": "How generative AI works"
+      },
+      {
+       "question": "What does the AI Playbook say AI systems currently lack?",
+       "kind": "choice",
+       "options": [
+        "Reasoning and contextual awareness",
+        "Speed",
+        "Storage",
+        "Electricity"
+       ],
+       "answer": "Reasoning and contextual awareness",
+       "explain": "Principle 1 says AI systems currently lack reasoning and contextual awareness.",
+       "topic": "Limits: hallucination, bias and other risks"
+      },
+      {
+       "question": "Which other name does the Playbook give for hallucination?",
+       "kind": "choice",
+       "options": [
+        "Confabulation",
+        "Compression",
+        "Classification",
+        "Calibration"
+       ],
+       "answer": "Confabulation",
+       "explain": "The Playbook writes hallucination (confabulation).",
+       "topic": "Limits: hallucination, bias and other risks"
+      },
+      {
+       "question": "According to the Playbook, can generative AI models be trusted to produce factual content?",
+       "kind": "choice",
+       "options": [
+        "No, fundamentally they cannot",
+        "Yes, always",
+        "Only on Mondays",
+        "Only with long prompts"
+       ],
+       "answer": "No, fundamentally they cannot",
+       "explain": "The Playbook says they cannot be trusted to produce factual content.",
+       "topic": "Limits: hallucination, bias and other risks"
+      },
+      {
+       "question": "Which flaw does the NCSC blog list for LLMs?",
+       "kind": "choice",
+       "options": [
+        "They can be biased and are often gullible",
+        "They never make mistakes",
+        "They cannot write text",
+        "They only work offline"
+       ],
+       "answer": "They can be biased and are often gullible",
+       "explain": "The NCSC lists bias and gullibility among the flaws.",
+       "topic": "Limits: hallucination, bias and other risks"
+      },
+      {
+       "question": "What does the Playbook say about LLMs and professional advice?",
+       "kind": "choice",
+       "options": [
+        "They are not a substitute for professional advice",
+        "They replace lawyers",
+        "They replace doctors",
+        "They are domain experts"
+       ],
+       "answer": "They are not a substitute for professional advice",
+       "explain": "The Playbook says LLMs are not domain experts or a substitute for professional advice.",
+       "topic": "Limits: hallucination, bias and other risks"
+      },
+      {
+       "question": "Which issue involves malicious instructions hidden in external content?",
+       "kind": "choice",
+       "options": [
+        "Prompt injection",
+        "Overreliance",
+        "Grounding",
+        "Formatting"
+       ],
+       "answer": "Prompt injection",
+       "explain": "Microsoft Learn describes prompt injection this way.",
+       "topic": "Limits: hallucination, bias and other risks"
+      },
+      {
+       "question": "Why can some LLMs give out-of-date answers, according to the Playbook?",
+       "kind": "choice",
+       "options": [
+        "Many do not have real-time access to the internet or data outside their training set",
+        "They are switched off at night",
+        "They only read printed books",
+        "They delete old data"
+       ],
+       "answer": "Many do not have real-time access to the internet or data outside their training set",
+       "explain": "The Playbook lists this limit.",
+       "topic": "Limits: hallucination, bias and other risks"
+      },
+      {
+       "question": "What does the ICO say records should show about AI inferences about people?",
+       "kind": "choice",
+       "options": [
+        "That they are statistically informed guesses rather than facts",
+        "That they are certain facts",
+        "Nothing",
+        "Only the user's name"
+       ],
+       "answer": "That they are statistically informed guesses rather than facts",
+       "explain": "The ICO says records should indicate they are statistically informed guesses.",
+       "topic": "Checking AI outputs"
+      },
+      {
+       "question": "What warning does Microsoft Learn give about proposals in AI summaries?",
+       "kind": "choice",
+       "options": [
+        "AI can present a proposal as a decision",
+        "AI never mentions proposals",
+        "Proposals are always approved",
+        "Proposals should be deleted"
+       ],
+       "answer": "AI can present a proposal as a decision",
+       "explain": "The unit warns AI can present a proposal as a decision.",
+       "topic": "Checking AI outputs"
+      },
+      {
+       "question": "What is the last of Microsoft Learn's four checking steps?",
+       "kind": "choice",
+       "options": [
+        "Correct and approve the final version",
+        "Review the full response",
+        "Check the claims against trusted sources",
+        "Resolve what you can't confirm"
+       ],
+       "answer": "Correct and approve the final version",
+       "explain": "Step 4 is correct and approve the final version.",
+       "topic": "Checking AI outputs"
+      },
+      {
+       "question": "For a report summary, what should you check figures, trends and conclusions against?",
+       "kind": "choice",
+       "options": [
+        "The original data or document",
+        "The AI's confidence",
+        "A social media post",
+        "Your memory only"
+       ],
+       "answer": "The original data or document",
+       "explain": "The unit's table says the original data or document.",
+       "topic": "Checking AI outputs"
+      },
+      {
+       "question": "Who does NHS England's guidance say is responsible for checking the accuracy of Copilot outputs?",
+       "kind": "choice",
+       "options": [
+        "The user",
+        "Microsoft only",
+        "The patient",
+        "Nobody"
+       ],
+       "answer": "The user",
+       "explain": "The guidance says it is your responsibility as a user.",
+       "topic": "Checking AI outputs"
+      },
+      {
+       "question": "What does NHS England's guidance say users must do before using Copilot outputs in official documentation?",
+       "kind": "choice",
+       "options": [
+        "Use their judgement when reviewing the output",
+        "Print them",
+        "Translate them",
+        "Delete the prompt"
+       ],
+       "answer": "Use their judgement when reviewing the output",
+       "explain": "The guidance says users must use their judgement when reviewing the output.",
+       "topic": "Checking AI outputs"
+      },
+      {
+       "question": "What does the ICO say records about AI inferences should also include?",
+       "kind": "choice",
+       "options": [
+        "The provenance of the data and the AI system used",
+        "The user's password",
+        "A photo of the user",
+        "Nothing else"
+       ],
+       "answer": "The provenance of the data and the AI system used",
+       "explain": "The ICO says records should include provenance and the AI system used.",
+       "topic": "Checking AI outputs"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
