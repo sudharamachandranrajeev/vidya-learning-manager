@@ -179,6 +179,17 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/erp-procurement/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Corporate essentials and workplace awareness',
+    about: 'Equality and workplace rights, health and wellbeing, plain English and accessibility, communication, business cases, budgets and Agile.',
+    modules: [
+      'assets/plans/corporate-essentials/module-1.json',
+      'assets/plans/corporate-essentials/module-2.json',
+      'assets/plans/corporate-essentials/module-3.json',
+      'assets/plans/corporate-essentials/module-4.json',
+      'assets/plans/corporate-essentials/module-5.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

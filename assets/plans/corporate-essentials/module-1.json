@@ -1,0 +1,1037 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Corporate essentials and workplace awareness",
+  "goal": "Build the everyday skills and awareness every employer expects: equality and workplace rights, health and wellbeing, plain English and accessibility, communication, business cases, budgets and Agile.",
+  "overview": {
+   "job": "Any office, admin, project or support role, in the NHS or a company",
+   "personSpec": [
+    "Applies the Equality Act 2010 and supports reasonable adjustments",
+    "Knows the basics of contracts, flexible working, grievances and recent changes to employment law",
+    "Works safely: risk assessment, screen work, stress and mental health awareness",
+    "Writes in plain English and makes accessible documents",
+    "Communicates clearly in emails, meetings, presentations and feedback",
+    "Writes a simple business case, tracks a budget and works in an Agile team"
+   ],
+   "entryLevel": "No experience needed.",
+   "hours": 19.5,
+   "schedule": "At 8 to 10 hours a week, about two to three weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 3.5 hours\n- Module 5: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Read your employer's equality, wellbeing and flexible working policies, finish its mandatory training, and ask your manager how business cases and budgets are approved in your team.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. Equality, inclusion and workplace rights",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers the Equality Act 2010, its nine protected characteristics and the four types of discrimination, then equality, diversity and inclusion, unconscious bias and the public sector equality duty. You learn how reasonable adjustments work and plan a made-up adjustment conversation using Acas's meeting steps. Finally you cover the written statement, flexible working, grievances and the Employment Rights Act 2025 changes. Sources are legislation.gov.uk, GOV.UK, Acas and NHS England, checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "The Equality Act 2010 and protected characteristics",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can list the nine protected characteristics in the Equality Act 2010.",
+      "By the end you can tell direct discrimination, indirect discrimination, harassment and victimisation apart.",
+      "By the end you can explain equality, diversity and inclusion using Acas's words.",
+      "By the end you can describe the public sector equality duty and the NHS Workforce Race Equality Standard."
+     ],
+     "details": "## What the law protects\n\nThe Acas page [Discrimination and the Equality Act 2010 - Discrimination at work](https://www.acas.org.uk/discrimination-and-the-law) says: \"Discrimination law (Equality Act 2010) protects people against discrimination at work.\" Section 4 of the Act, on [Equality Act 2010](https://www.legislation.gov.uk/ukpga/2010/15/section/4), lists nine protected characteristics:\n\n1. age\n2. disability\n3. gender reassignment\n4. marriage and civil partnership\n5. pregnancy and maternity\n6. race\n7. religion or belief\n8. sex\n9. sexual orientation\n\nGOV.UK's page [Discrimination: your rights: Types of discrimination ('protected characteristics')](https://www.gov.uk/discrimination-your-rights) gives the same list in plain words. It says you are protected at work, in education, as a consumer and when using public services, among other places. You are also protected if you are associated with someone who has a protected characteristic, such as a family member or friend. You are protected if you have complained about discrimination or supported someone else's claim, too.\n\nGOV.UK's page [Definition of disability under the Equality Act 2010](https://www.gov.uk/definition-of-disability-under-equality-act-2010) says: \"The Equality Act 2010 does not apply to Northern Ireland.\" Course note: if you work in Northern Ireland, ask your employer which equality rules apply to you.\n\n## Who is protected and who is responsible\n\nThe Acas page says the Act protects \"anyone who works for an employer\", contractors and self-employed people hired to personally do the work, job applicants and former workers.\n\nAcas also says: \"The main responsibility for discrimination at work lies with employers.\" By law, employers must take steps to prevent discrimination. They must also \"do all they reasonably can to protect people from discrimination by others\". But each person counts too. Acas says: \"Anyone who discriminates against someone at work is also responsible for their own actions.\"\n\n## Four types of discrimination\n\nGOV.UK's page [Discrimination: your rights: How you can be discriminated against](https://www.gov.uk/discrimination-your-rights/how-you-can-be-discriminated-against) lists four forms:\n\n- \"direct discrimination - treating someone with a protected characteristic less favourably than others\"\n- **indirect discrimination:** rules or arrangements that apply to everyone but put someone with a protected characteristic at an unfair disadvantage\n- **harassment:** unwanted behaviour linked to a protected characteristic that violates someone's dignity or creates an offensive environment for them\n- \"victimisation - treating someone unfairly because they’ve complained about discrimination or harassment\"\n\nThe page adds: \"It can be lawful to have specific rules or arrangements in place, as long as they can be justified.\" Acas adds: \"It can still be discrimination even if the less favourable treatment was not intended.\"\n\n## A recent change on harassment\n\nThe Acas page [Employment Rights Act 2025](https://www.acas.org.uk/employment-rights-act-2025) says that from 30 October 2026, employers must take 'all reasonable steps' to prevent sexual harassment of their workers. Before that, the law said 'reasonable steps'. The page also says \"employers are liable for harassment from third parties, for example customers or clients, unless they have taken all reasonable steps to prevent it\".\n\n## Equality, diversity and inclusion\n\nThe Acas page [What they are - Equality, diversity and inclusion](https://www.acas.org.uk/improving-equality-diversity-and-inclusion) explains the three words:\n\n- **Equality:** \"Equality in the workplace means equal job opportunities and fairness for employees and job applicants.\"\n- **Diversity:** \"Diversity is the range of people in your workforce.\" Acas says it also means valuing those differences.\n- **Inclusion:** \"An inclusive workplace means everyone feels valued at work.\"\n\nAcas says a workplace that encourages equality, diversity and inclusion can help to \"attract and keep good staff\" and to \"improve ideas and problem-solving\".\n\n## Unconscious bias\n\nThe Acas page [Unconscious bias - Equality, diversity and inclusion](https://www.acas.org.uk/improving-equality-diversity-and-inclusion/unconscious-bias) says: \"Everyone can think in a way that involves unconscious bias at some point.\" Its ways to avoid unconscious bias include:\n\n- advertising a job vacancy in at least 2 different places\n- holding back details such as the applicant's name or sex on application forms, which Acas calls 'blind sifting'\n- having more than one person sift applications, interview and decide\n- allowing time to make decisions\n- \"keeping a written record of why decisions were made\"\n\n## The public sector equality duty\n\nSection 149 of the Act, on [Equality Act 2010](https://www.legislation.gov.uk/ukpga/2010/15/section/149), says: \"A public authority must, in the exercise of its functions, have due regard to the need to\" eliminate prohibited conduct, advance equality of opportunity and foster good relations. The last two apply between people who share a relevant protected characteristic and people who do not.\n\nFor the NHS, NHS England's page [NHS Workforce Race Equality Standard](https://www.england.nhs.uk/about/equality/equality-hub/workforce-equality-data-standards/equality-standard/) says: \"Implementing the Workforce Race Equality Standard (WRES) is a requirement for NHS commissioners and NHS healthcare providers, through the NHS standard contract.\" It says WRES was introduced in 2015 \"to help NHS organisations identify improvements to manage and monitor inequalities through nine workforce indicators\".\n\n## Free learning\n\nThe Acas page [E-learning](https://www.acas.org.uk/online-training) says: \"Our free e-learning courses are for employers and employees.\" Equality, diversity and inclusion is one of the topics. To start, you must \"sign in or create your free e-learning account\", so this course lists it as optional.\n\n## Why it matters for jobs\n\nAcas says complaints and tribunal claims about discrimination \"can be made against individuals as well as employers\". Acas also links equality, diversity and inclusion to keeping good staff and better ideas. Course suggestion: be ready to give one example, at interview, of how you treated people fairly or made a process easier for everyone to use.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find your organisation's equality, diversity and inclusion policy and read how to raise a concern.\n2. Look at your team's rules, such as booking by phone only. Ask whether any rule could put people with a protected characteristic at a disadvantage, and tell your manager.\n3. If you help with recruitment, keep a written record of why each shortlisting decision was made.\n4. If you work for an NHS provider, ask where it publishes its WRES report.\n\n**In a corporate office:**\n\n1. Read your company's equal opportunities or equality, diversity and inclusion policy.\n2. If you help with recruitment, suggest advertising in at least 2 places, as Acas suggests.\n3. Score applications against the person specification with a second person.\n4. Report harassment, including harassment by customers, through the route in your policy.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Protected characteristic",
+       "definition": "One of nine characteristics listed in section 4 of the Equality Act 2010, such as age, disability, race or sex (legislation.gov.uk)."
+      },
+      {
+       "term": "Direct discrimination",
+       "definition": "Treating someone with a protected characteristic less favourably than others (GOV.UK)."
+      },
+      {
+       "term": "Indirect discrimination",
+       "definition": "Putting rules or arrangements in place that apply to everyone, but that put someone with a protected characteristic at an unfair disadvantage (GOV.UK)."
+      },
+      {
+       "term": "Harassment",
+       "definition": "Unwanted behaviour linked to a protected characteristic that violates someone's dignity or creates an offensive environment for them (GOV.UK)."
+      },
+      {
+       "term": "Victimisation",
+       "definition": "Treating someone unfairly because they have complained about discrimination or harassment (GOV.UK)."
+      },
+      {
+       "term": "Positive action",
+       "definition": "Doing something voluntarily to help people with a protected characteristic (GOV.UK)."
+      },
+      {
+       "term": "Unconscious bias",
+       "definition": "Beliefs and views about other people that might not be right or reasonable, held without the person realising (Acas)."
+      },
+      {
+       "term": "Public sector equality duty",
+       "definition": "The duty in section 149 of the Equality Act 2010 for a public authority to have due regard to eliminating discrimination, advancing equality of opportunity and fostering good relations (legislation.gov.uk)."
+      }
+     ],
+     "example": "A made-up company is hiring an office administrator. The hiring manager wants a fair process.\n\n1. **Advertise widely.** She posts the advert on the company website and on one jobs board. Why: Acas suggests advertising in at least 2 different places.\n2. **Hide details that could bias the sift.** HR removes names from the forms before shortlisting. Why: Acas calls this 'blind sifting' and lists it as a way to avoid unconscious bias.\n3. **Use more than one person.** Two people score each form against the person specification. Why: Acas suggests more than one person sifts, interviews and decides.\n4. **Write down the reasons.** The panel records why each person was or was not shortlisted. Why: Acas lists keeping a written record of why decisions were made.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Discrimination and the Equality Act 2010 - Discrimination at work",
+       "url": "https://www.acas.org.uk/discrimination-and-the-law",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "What discrimination means",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Discrimination: your rights: Types of discrimination ('protected characteristics')",
+       "url": "https://www.gov.uk/discrimination-your-rights",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Discrimination: your rights: How you can be discriminated against",
+       "url": "https://www.gov.uk/discrimination-your-rights/how-you-can-be-discriminated-against",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What they are - Equality, diversity and inclusion",
+       "url": "https://www.acas.org.uk/improving-equality-diversity-and-inclusion",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Inclusion",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Unconscious bias - Equality, diversity and inclusion",
+       "url": "https://www.acas.org.uk/improving-equality-diversity-and-inclusion/unconscious-bias",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Ways to avoid unconscious bias"
+      },
+      {
+       "type": "article",
+       "title": "Equality Act 2010",
+       "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/149",
+       "source": "legislation.gov.uk",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Public sector equality duty"
+      },
+      {
+       "type": "article",
+       "title": "NHS Workforce Race Equality Standard",
+       "url": "https://www.england.nhs.uk/about/equality/equality-hub/workforce-equality-data-standards/equality-standard/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Background to WRES"
+      },
+      {
+       "type": "course",
+       "title": "E-learning",
+       "url": "https://www.acas.org.uk/online-training",
+       "source": "Acas",
+       "cost": "free (Acas account needed)",
+       "checked": "2026-12-17",
+       "minutes": 60,
+       "section": "Sign up for Acas e-learning"
+      },
+      {
+       "type": "practice task",
+       "title": "Name the type of discrimination",
+       "instructions": "Write four short made-up workplace scenarios, one for each type on the GOV.UK page: direct discrimination, indirect discrimination, harassment and victimisation. For each one, name the protected characteristic involved. Do not use real people or real events. For each scenario, add one action a manager could take, using the Acas pages in this lesson.",
+       "doneWhen": "You have four scenarios, each labelled with the correct type and characteristic, and each has one action.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many protected characteristics does section 4 of the Equality Act 2010 list?",
+       "kind": "choice",
+       "options": [
+        "Nine",
+        "Five",
+        "Seven",
+        "Twelve"
+       ],
+       "answer": "Nine",
+       "explain": "Section 4 lists nine, from age to sexual orientation."
+      },
+      {
+       "question": "Which of these is a protected characteristic?",
+       "kind": "choice",
+       "options": [
+        "Pregnancy and maternity",
+        "Job title",
+        "Postcode",
+        "Football team"
+       ],
+       "answer": "Pregnancy and maternity",
+       "explain": "Pregnancy and maternity is in the section 4 list."
+      },
+      {
+       "question": "What does GOV.UK call treating someone unfairly because they have complained about discrimination?",
+       "kind": "choice",
+       "options": [
+        "Victimisation",
+        "Direct discrimination",
+        "Positive action",
+        "Indirect discrimination"
+       ],
+       "answer": "Victimisation",
+       "explain": "GOV.UK defines victimisation this way."
+      },
+      {
+       "question": "A rule applies to everyone but puts people with a protected characteristic at an unfair disadvantage. What is this called?",
+       "kind": "choice",
+       "options": [
+        "Indirect discrimination",
+        "Victimisation",
+        "Positive action",
+        "Harassment"
+       ],
+       "answer": "Indirect discrimination",
+       "explain": "This matches GOV.UK's description of indirect discrimination."
+      },
+      {
+       "question": "According to Acas, can it be discrimination if the less favourable treatment was not intended?",
+       "kind": "choice",
+       "options": [
+        "Yes, it can still be discrimination",
+        "No, intent is always needed",
+        "Only if a manager did it",
+        "Only in the public sector"
+       ],
+       "answer": "Yes, it can still be discrimination",
+       "explain": "Acas says it can still be discrimination even if not intended."
+      },
+      {
+       "question": "From 30 October 2026, what must employers take to prevent sexual harassment of their workers?",
+       "kind": "choice",
+       "options": [
+        "All reasonable steps",
+        "No steps",
+        "Only written steps",
+        "Steps chosen by the worker"
+       ],
+       "answer": "All reasonable steps",
+       "explain": "Acas says the law changed from 'reasonable steps' to 'all reasonable steps'."
+      },
+      {
+       "question": "Which way to avoid unconscious bias does Acas list?",
+       "kind": "choice",
+       "options": [
+        "Keeping a written record of why decisions were made",
+        "Letting one person make every decision",
+        "Making decisions as fast as possible",
+        "Advertising in only one place"
+       ],
+       "answer": "Keeping a written record of why decisions were made",
+       "explain": "This is on the Acas unconscious bias page."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "Explain in under a minute the difference between direct and indirect discrimination, with one made-up example of each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Reasonable adjustments at work",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain what reasonable adjustments are and when an employer must make them.",
+      "By the end you can list the four things Acas says an employer must consider when deciding what is reasonable.",
+      "By the end you can explain who pays and where Access to Work fits.",
+      "By the end you can plan a reasonable adjustment conversation using the Acas meeting steps."
+     ],
+     "details": "## Who counts as disabled\n\nGOV.UK's page [Definition of disability under the Equality Act 2010](https://www.gov.uk/definition-of-disability-under-equality-act-2010) says: \"You’re disabled under the Equality Act 2010 if you have a physical or mental impairment that has a ‘substantial’ and ‘long-term’ negative effect on your ability to do normal daily activities.\" It says long-term means 12 months or more. It also says you meet the definition from the day you are diagnosed with HIV infection, cancer or multiple sclerosis.\n\n## What reasonable adjustments are\n\nThe Acas page [What reasonable adjustments are - Reasonable adjustments at work](https://www.acas.org.uk/reasonable-adjustments) says: \"Reasonable adjustments are changes an employer makes to remove or reduce a disadvantage related to someone's disability.\" It gives four broad kinds:\n\n- finding a different way to do something\n- making changes to the workplace\n- changing someone's working arrangements\n- providing equipment, services or support\n\nAcas also says: \"It's not enough for employers to provide disabled people with exactly the same working conditions as non-disabled people. Employers must make reasonable adjustments by law.\"\n\nSection 20 of the Equality Act, on [Equality Act 2010](https://www.legislation.gov.uk/ukpga/2010/15/section/20), sets out the legal duty. It says: \"The duty comprises the following three requirements.\" They cover a provision, criterion or practice, a physical feature, and the provision of an auxiliary aid.\n\n## When an employer must act\n\nAcas says employers must make reasonable adjustments when:\n\n- they know, or could reasonably be expected to know, someone is disabled\n- a disabled staff member or job applicant asks for adjustments\n- someone who is disabled is having difficulty with any part of their job\n- someone's absence record, sickness record or delay in returning to work is because of, or linked to, their disability\n\n## What reasonable means\n\nAcas says: \"What is reasonable depends on each situation.\" The employer must consider whether the adjustment will remove or reduce the disadvantage, is practical, is affordable, and could harm the health and safety of others. Acas adds: \"The employer does not have to change the basic nature of the job.\"\n\n## Who pays\n\nAcas says: \"The employer is responsible for paying for any reasonable adjustments.\" Access to Work is a government scheme. GOV.UK's page [Access to Work: get support if you have a disability or health condition: What Access to Work is](https://www.gov.uk/access-to-work) says it \"can help you get or stay in work if you have a physical or mental health condition or disability.\" But Acas says it \"is not a substitute for the employer's legal obligation to make reasonable adjustments or pay for them.\"\n\n## Examples from GOV.UK\n\nGOV.UK's page [Reasonable adjustments for workers with disabilities or health conditions](https://www.gov.uk/reasonable-adjustments-for-disabled-workers) gives examples, including:\n\n- \"allowing someone with social anxiety disorder to have their own desk instead of hot-desking\"\n- installing a ramp for a wheelchair user, or an audio-visual fire alarm for a deaf person\n- \"providing a special keyboard if they have arthritis\"\n- a phased return to work, including flexible hours or part-time working\n\n## Asking for and agreeing adjustments\n\nThe Acas page [Making and handling requests - Reasonable adjustments at work](https://www.acas.org.uk/reasonable-adjustments/asking-for-reasonable-adjustments) says a person can ask in writing, in a meeting with their manager, or through a formal process if the organisation has one. It says: \"Employers should take the lead from the person asking for reasonable adjustments.\" It also says: \"An employer should confirm any agreed reasonable adjustments in writing.\"\n\nThe Acas page [Having a meeting - Reasonable adjustments at work](https://www.acas.org.uk/reasonable-adjustments/having-a-meeting) says: \"Employees and employers should work together to agree reasonable adjustments. Having a meeting is a good way to do this.\" It lists what each side can do to prepare. It ends with three joint steps. Together, the employer and employee should:\n\n1. \"discuss how the reasonable adjustments could work in practice\"\n2. \"agree the reasonable adjustments to try\"\n3. \"agree a plan to review and monitor the reasonable adjustments\"\n\nAcas says an occupational health professional \"can give advice on what adjustments might be suitable.\"\n\n## Reviewing and keeping a record\n\nThe Acas page [Reviewing and keeping a record - Reasonable adjustments at work](https://www.acas.org.uk/reasonable-adjustments/reviewing-reasonable-adjustments-and-keeping-a-record) says: \"It's important to review reasonable adjustments regularly and keep a record.\" It suggests talking with the manager regularly, \"for example, this could be every 6 months or if something changes.\" A 'reasonable adjustments passport' records how the disability affects the person at work and what has been agreed. Acas says this means a person whose manager changes \"can show their new manager what's been agreed\".\n\n## Why it matters for jobs\n\nAcas says that if someone does not get the reasonable adjustments they need, \"they could make a claim to an employment tribunal.\" Course suggestion: if you manage people or support a manager, knowing the Acas meeting steps helps you handle requests calmly and fairly.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find your organisation's reasonable adjustments policy and any passport form it uses.\n2. When a colleague asks for an adjustment, arrange a private meeting and share the policy first.\n3. Ask your manager whether a referral to occupational health would help.\n4. Confirm what was agreed in an email and set a review date.\n\n**In a corporate office:**\n\n1. Find your HR policy on reasonable adjustments.\n2. Use the Acas meeting steps to plan the conversation.\n3. Confirm the agreed adjustments in writing.\n4. Review them at least every 6 months, or sooner if the role or equipment changes.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Disability (Equality Act 2010)",
+       "definition": "A physical or mental impairment that has a substantial and long-term negative effect on a person's ability to do normal daily activities (GOV.UK)."
+      },
+      {
+       "term": "Long-term",
+       "definition": "Lasting 12 months or more, for the disability definition (GOV.UK)."
+      },
+      {
+       "term": "Reasonable adjustments",
+       "definition": "Changes an employer makes to remove or reduce a disadvantage related to someone's disability (Acas)."
+      },
+      {
+       "term": "Access to Work",
+       "definition": "A government scheme that can help a person get or stay in work if they have a physical or mental health condition or disability (GOV.UK)."
+      },
+      {
+       "term": "Occupational health",
+       "definition": "In this course: a professional service that, as Acas says, can give advice on what adjustments might be suitable."
+      },
+      {
+       "term": "Reasonable adjustments passport",
+       "definition": "A record of how a person's disability affects them at work and the adjustments agreed with their employer (Acas)."
+      }
+     ],
+     "example": "A made-up administrator, Worker A, tells her manager that bright overhead lights trigger her migraines and that she finds long phone shifts hard.\n\n1. **Arrange a meeting.** The manager books a private room and sends the adjustments policy beforehand. Why: Acas says employers should agree a time and place and share relevant policies before the meeting.\n2. **Listen first.** He asks Worker A what would help and why. Why: Acas says employers should take the lead from the person asking.\n3. **Check what is reasonable.** They agree a desk lamp instead of the overhead light and shorter phone shifts. He checks the cost and the effect on the team. Why: Acas lists practicality, cost and effect on others as things to consider.\n4. **Agree a review.** They agree to try the changes and review them in 6 months. Why: Acas says to agree a plan to review and monitor, for example every 6 months.\n5. **Confirm in writing.** He sends an email summary that day. Why: Acas says agreed adjustments should be confirmed in writing.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "What reasonable adjustments are - Reasonable adjustments at work",
+       "url": "https://www.acas.org.uk/reasonable-adjustments",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "What 'reasonable' means",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Having a meeting - Reasonable adjustments at work",
+       "url": "https://www.acas.org.uk/reasonable-adjustments/having-a-meeting",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Having the conversation and agreeing a plan",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Reasonable adjustments for workers with disabilities or health conditions",
+       "url": "https://www.gov.uk/reasonable-adjustments-for-disabled-workers",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Making and handling requests - Reasonable adjustments at work",
+       "url": "https://www.acas.org.uk/reasonable-adjustments/asking-for-reasonable-adjustments",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "How the employer should handle a reasonable adjustment request"
+      },
+      {
+       "type": "article",
+       "title": "Reviewing and keeping a record - Reasonable adjustments at work",
+       "url": "https://www.acas.org.uk/reasonable-adjustments/reviewing-reasonable-adjustments-and-keeping-a-record",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Reasonable adjustments passports"
+      },
+      {
+       "type": "article",
+       "title": "Definition of disability under the Equality Act 2010",
+       "url": "https://www.gov.uk/definition-of-disability-under-equality-act-2010",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "video",
+       "title": "Reasonable adjustments at work",
+       "url": "https://www.youtube.com/watch?v=m07cl_UPNqc",
+       "source": "Acas (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 6,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "video",
+       "title": "Acas Webinar - Reasonable adjustments: How to get them right",
+       "url": "https://www.youtube.com/watch?v=nLRiDPK3sis",
+       "source": "Acas (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 37,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "practice task",
+       "title": "Plan a reasonable adjustment conversation",
+       "instructions": "Use this made-up case: a new administrator has dyslexia and finds long printed procedures hard to follow. Write a one-page plan for the meeting. Use the Acas headings: preparing (time, place, policy to share), questions to ask, possible adjustments with a check against the four 'reasonable' tests, and the three joint steps. Do not use any real person's details. Add a short email that confirms the agreed adjustments and the review date.",
+       "doneWhen": "Your plan covers preparing, questions, at least two possible adjustments checked against the four tests, and the three joint steps, and your email gives a review date.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to GOV.UK, how long must an effect last to be long-term?",
+       "kind": "choice",
+       "options": [
+        "12 months or more",
+        "1 month or more",
+        "3 months or more",
+        "5 years or more"
+       ],
+       "answer": "12 months or more",
+       "explain": "GOV.UK says long-term means 12 months or more."
+      },
+      {
+       "question": "Who does Acas say is responsible for paying for reasonable adjustments?",
+       "kind": "choice",
+       "options": [
+        "The employer",
+        "The employee",
+        "Acas",
+        "The trade union"
+       ],
+       "answer": "The employer",
+       "explain": "Acas says the employer is responsible for paying."
+      },
+      {
+       "question": "What does Acas say about Access to Work?",
+       "kind": "choice",
+       "options": [
+        "It is not a substitute for the employer's legal obligation",
+        "It replaces the employer's duty",
+        "It is only for employers",
+        "It must be paid back"
+       ],
+       "answer": "It is not a substitute for the employer's legal obligation",
+       "explain": "Acas says Access to Work does not replace the employer's obligation."
+      },
+      {
+       "question": "Which is one of the things Acas says the employer must consider about an adjustment?",
+       "kind": "choice",
+       "options": [
+        "Whether it is affordable",
+        "Whether the employee is popular",
+        "Whether other firms have made it",
+        "Whether it was asked for in writing"
+       ],
+       "answer": "Whether it is affordable",
+       "explain": "Acas lists affordability with removing the disadvantage, practicality and health and safety."
+      },
+      {
+       "question": "Which example of an adjustment is on the GOV.UK page?",
+       "kind": "choice",
+       "options": [
+        "Providing a special keyboard for someone with arthritis",
+        "Cutting the person's pay",
+        "Moving the person to a less senior role without discussion",
+        "Asking them to work longer hours"
+       ],
+       "answer": "Providing a special keyboard for someone with arthritis",
+       "explain": "GOV.UK lists providing a special keyboard."
+      },
+      {
+       "question": "What does Acas say about confirming agreed adjustments?",
+       "kind": "choice",
+       "options": [
+        "They should be confirmed in writing",
+        "They should never be written down",
+        "They need a court order",
+        "They are confirmed only after a year"
+       ],
+       "answer": "They should be confirmed in writing",
+       "explain": "Acas says to confirm agreed adjustments in writing."
+      },
+      {
+       "question": "What is the first of the three joint steps Acas lists for the meeting?",
+       "kind": "choice",
+       "options": [
+        "Discuss how the reasonable adjustments could work in practice",
+        "Agree a plan to review and monitor",
+        "Agree the reasonable adjustments to try",
+        "Close the case"
+       ],
+       "answer": "Discuss how the reasonable adjustments could work in practice",
+       "explain": "Discussing how they could work in practice comes first in the Acas list."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Talk through how you would open a meeting about reasonable adjustments with a made-up colleague, using the Acas steps.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Workplace rights: contracts, flexible working and grievances",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain the difference between an employment contract and the written statement of employment particulars.",
+      "By the end you can describe who can request flexible working and how employers must respond.",
+      "By the end you can list the six Acas grievance steps and what a grievance letter should contain.",
+      "By the end you can name key Employment Rights Act 2025 changes and when Acas says they happen."
+     ],
+     "details": "## Your contract and written statement\n\nGOV.UK's page [Employment contracts: Overview](https://www.gov.uk/employment-contracts-and-conditions) says: \"As soon as someone accepts a job offer they have a contract with their employer. An employment contract does not have to be written down.\"\n\nGOV.UK's page [Employment contracts: Written statement of employment particulars](https://www.gov.uk/employment-contracts-and-conditions/written-statement-of-employment-particulars) explains the 'written statement of employment particulars'. It says: \"It is not an employment contract.\" The statement has two parts:\n\n- a principal statement, which the employer must give on the first day of employment\n- a wider written statement, which the employer must give within 2 months of the start\n\nThe principal statement must include at least the employer's name, your job title or description of work and start date, pay, hours, holiday, where you will work and any probation period. The wider statement covers pensions, collective agreements, other training rights and \"disciplinary and grievance procedures\".\n\n## Flexible working\n\nGOV.UK's page [Flexible working: Overview](https://www.gov.uk/flexible-working) says: \"All employees have the legal right to request flexible working.\" You can ask to change the number of hours you work, when you start or finish, the days you work and where you work. It says: \"Employees can make a request for flexible working from their first day in a job.\" It also says: \"Flexible working rules are different in Northern Ireland.\"\n\nEmployers must deal with requests in a 'reasonable manner'. GOV.UK gives examples: assessing the advantages and disadvantages, discussing alternatives and offering an appeal.\n\nThe page [Flexible working: After the application](https://www.gov.uk/flexible-working/after-the-application) says: \"They must make a decision within 2 months of the request (or longer if agreed with the employee).\" Before refusing, the employer must have discussed the request with the employee. GOV.UK lists eight business reasons for refusal, such as \"extra costs that will damage the business\" or \"the work cannot be reorganised among other staff\".\n\nThe Acas page [Acas Code of Practice on requests for flexible working](https://www.acas.org.uk/acas-code-of-practice-on-flexible-working-requests) links to the Acas Code of Practice. It says the Code \"covers the statutory flexible working request procedure for employees and employers.\"\n\n## Coming changes from the Employment Rights Act 2025\n\nThe Acas page [Employment Rights Act 2025](https://www.acas.org.uk/employment-rights-act-2025) says: \"The Employment Rights Act 2025 became law on 18 December 2025.\" It also says: \"Many changes have not happened yet.\" Some changes Acas lists:\n\n- **January 2027:** employees \"will have the right to claim unfair dismissal after 6 months of being in a job, instead of 2 years\".\n- **October 2027:** if an employer rejects a flexible working request, they will have to state the business reason from a list of 8 and explain why they believe the refusal is reasonable.\n- **Already changed:** tribunal time limits rose to 6 months on 1 October 2026. The previous limit was 3 months.\n\nCourse note: dates can move. Check the Acas page again before you rely on a date.\n\n## Raising a problem: informal first\n\nGOV.UK's page [Solve a workplace dispute: Overview](https://www.gov.uk/solve-workplace-dispute) says: \"Explain your concern to your manager to see if you can sort out any problems informally.\" It also says you have the right to be accompanied to grievance or disciplinary meetings by a colleague or trade union representative.\n\nThe Acas page [Step 1: Understanding the options - Formal grievance procedure](https://www.acas.org.uk/grievance-procedure-step-by-step) says: \"If an employee has a problem at work it's usually a good idea for them to raise it informally first.\" It defines the formal route: \"A grievance procedure is a formal way for an employee to raise a problem or complaint to their employer.\" An employee can raise a grievance if raising it informally has not worked, they do not want it dealt with informally, or it is a very serious issue.\n\n## The formal grievance steps\n\nAcas sets out six steps:\n\n1. Understanding the options\n2. Raising a grievance\n3. Responding to a grievance\n4. The grievance meeting\n5. Deciding the outcome\n6. After the grievance\n\nThe Acas page [Step 2: Raising a grievance - Formal grievance procedure](https://www.acas.org.uk/grievance-procedure-step-by-step/step-2-raising-a-formal-grievance) says the employee \"should put it in writing to whoever is most appropriate.\" The letter or email should say what the grievance is about, give any evidence and say what the employee wants the employer to do. Acas says it is a good idea to be specific and realistic.\n\nThe Acas page [Acas Code of Practice on disciplinary and grievance procedures](https://www.acas.org.uk/acas-code-of-practice-on-disciplinary-and-grievance-procedures) says the Code \"is the minimum an employer should follow for handling these issues at work.\" Acas also says mediation can be used at any stage, and: \"Both sides will need to agree to mediation.\"\n\nCourse note: the two Acas webinar videos in this lesson were published on YouTube in September 2024, before the Employment Rights Act 2025 became law. Where a video and the Acas pages above differ, follow the pages.\n\n## Why it matters for jobs\n\nAcas says the procedure an employer follows \"will be taken into account if the case reaches an employment tribunal.\" Course suggestion: knowing the written statement, flexible working and grievance rules helps you answer staff questions correctly. This matters in HR, admin and team leader roles.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find your written statement and check the hours, place of work and probation terms.\n2. Read your organisation's flexible working and grievance policies on the intranet.\n3. Before raising a grievance, try to sort the issue informally with your manager.\n4. If a colleague asks you to accompany them to a meeting, check the policy on who can attend.\n\n**In a corporate office:**\n\n1. Keep your offer letter and written statement together.\n2. Before you request flexible working, write down how the team could cover the work.\n3. Put any formal grievance in writing with evidence and the outcome you want.\n4. Check the Acas Employment Rights Act 2025 page every few months for new dates.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Employment contract",
+       "definition": "An agreement that sets out an employee's employment conditions, rights, responsibilities and duties; it does not have to be written down (GOV.UK)."
+      },
+      {
+       "term": "Written statement of employment particulars",
+       "definition": "A document stating the main conditions of employment, made up of a principal statement and a wider written statement; it is not an employment contract (GOV.UK)."
+      },
+      {
+       "term": "Statutory application",
+       "definition": "A request to change hours, times, days or place of work under the legal right to request flexible working (GOV.UK)."
+      },
+      {
+       "term": "Grievance procedure",
+       "definition": "A formal way for an employee to raise a problem or complaint to their employer (Acas)."
+      },
+      {
+       "term": "Mediation",
+       "definition": "An independent, impartial person working with both sides to find a solution (Acas)."
+      },
+      {
+       "term": "Employment Rights Act 2025",
+       "definition": "A law that became law on 18 December 2025, with changes taking effect in 2026 and 2027 (Acas)."
+      }
+     ],
+     "example": "A made-up payroll assistant, Worker B, has been paid late three months in a row.\n\n1. **Try informally first.** He emails his manager, explains the dates and asks what can be done. Why: GOV.UK and Acas both say to try to sort problems informally first.\n2. **Check the policy.** The late pay happens again, so he reads the grievance policy to find who to send it to. Why: Acas says the employee should check the organisation's grievance policy.\n3. **Write it down.** He writes a short grievance letter with the dates, copies of his payslips and the outcome he wants: to be paid on time in future. Why: Acas says to include what it is about, evidence and what you want the employer to do.\n4. **Bring a companion.** He asks a colleague to come to the meeting. Why: GOV.UK says you can be accompanied by a colleague or trade union representative.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Employment contracts: Written statement of employment particulars",
+       "url": "https://www.gov.uk/employment-contracts-and-conditions/written-statement-of-employment-particulars",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Flexible working: Overview",
+       "url": "https://www.gov.uk/flexible-working",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Flexible working: After the application",
+       "url": "https://www.gov.uk/flexible-working/after-the-application",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Reasons for refusing",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Step 1: Understanding the options - Formal grievance procedure",
+       "url": "https://www.acas.org.uk/grievance-procedure-step-by-step",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Following a formal procedure",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Step 2: Raising a grievance - Formal grievance procedure",
+       "url": "https://www.acas.org.uk/grievance-procedure-step-by-step/step-2-raising-a-formal-grievance",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "How an employee can raise a grievance",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Employment Rights Act 2025",
+       "url": "https://www.acas.org.uk/employment-rights-act-2025",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Upcoming changes",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Acas Code of Practice on disciplinary and grievance procedures",
+       "url": "https://www.acas.org.uk/acas-code-of-practice-on-disciplinary-and-grievance-procedures",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "About this Code"
+      },
+      {
+       "type": "article",
+       "title": "Acas Code of Practice on requests for flexible working",
+       "url": "https://www.acas.org.uk/acas-code-of-practice-on-flexible-working-requests",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "About this Code"
+      },
+      {
+       "type": "video",
+       "title": "Acas Webinar - Employment Contracts: frequently asked questions",
+       "url": "https://www.youtube.com/watch?v=H1nfDUNUkqc",
+       "source": "Acas (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 18,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "video",
+       "title": "Acas Webinar - Discipline, Dismissal and Grievance: frequently asked questions",
+       "url": "https://www.youtube.com/watch?v=6uMvT5t8S3k",
+       "source": "Acas (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 21,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "practice task",
+       "title": "Draft a flexible working request and a grievance letter",
+       "instructions": "Using made-up details only, write two short documents. First, a flexible working request from an administrator who wants to start at 10am on two days a week; say how the work could be covered. Second, a grievance letter about repeated late pay, with what it is about, the evidence you would attach and the outcome wanted. Add a short note on which GOV.UK reasons for refusal an employer might consider for the request, and how the employee could answer them.",
+       "doneWhen": "Both documents are under one page, use plain words, and the grievance letter has the three parts Acas lists.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to GOV.UK, when does someone have a contract with their employer?",
+       "kind": "choice",
+       "options": [
+        "As soon as they accept a job offer",
+        "Only when they sign a written contract",
+        "After probation",
+        "After 2 months"
+       ],
+       "answer": "As soon as they accept a job offer",
+       "explain": "GOV.UK says a contract exists as soon as the job offer is accepted."
+      },
+      {
+       "question": "When must the employer give the principal statement?",
+       "kind": "choice",
+       "options": [
+        "On the first day of employment",
+        "Within 2 months",
+        "Within a year",
+        "Only on request"
+       ],
+       "answer": "On the first day of employment",
+       "explain": "GOV.UK says the principal statement is due on the first day."
+      },
+      {
+       "question": "From when can employees request flexible working, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "From their first day in a job",
+        "After 26 weeks",
+        "After 2 years",
+        "Only after probation"
+       ],
+       "answer": "From their first day in a job",
+       "explain": "GOV.UK says from their first day in a job."
+      },
+      {
+       "question": "How long does GOV.UK say an employer has to decide on a flexible working request?",
+       "kind": "choice",
+       "options": [
+        "2 months, or longer if agreed with the employee",
+        "2 weeks",
+        "6 months",
+        "There is no limit"
+       ],
+       "answer": "2 months, or longer if agreed with the employee",
+       "explain": "GOV.UK gives 2 months, or longer if agreed."
+      },
+      {
+       "question": "What does Acas say is usually a good idea before a formal grievance?",
+       "kind": "choice",
+       "options": [
+        "Raise it informally first",
+        "Go straight to a tribunal",
+        "Post about it online",
+        "Wait a year"
+       ],
+       "answer": "Raise it informally first",
+       "explain": "Acas says it is usually a good idea to raise it informally first."
+      },
+      {
+       "question": "Which is step 2 of the Acas formal grievance procedure?",
+       "kind": "choice",
+       "options": [
+        "Raising a grievance",
+        "The grievance meeting",
+        "Deciding the outcome",
+        "After the grievance"
+       ],
+       "answer": "Raising a grievance",
+       "explain": "Step 2 is raising a grievance."
+      },
+      {
+       "question": "From January 2027, after how long in a job will employees have the right to claim unfair dismissal, according to Acas?",
+       "kind": "choice",
+       "options": [
+        "6 months",
+        "2 years",
+        "1 month",
+        "5 years"
+       ],
+       "answer": "6 months",
+       "explain": "Acas says 6 months instead of 2 years from 1 January 2027."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Explain to a made-up new starter what the principal statement is and when they should get it.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers the Equality Act 2010 and protected characteristics, reasonable adjustments, and workplace rights on contracts, flexible working and grievances. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 1 capstone: a fair-work checklist",
+       "instructions": "Using made-up details only, write a one-page checklist for a new team leader. Include: the nine protected characteristics, how to handle a reasonable adjustment request (with the Acas meeting steps), what goes in the principal statement, how to handle a flexible working request, and the steps for a grievance.",
+       "doneWhen": "Your checklist covers all five areas, each in short plain bullet points, and every point matches a source in this module.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which law lists the protected characteristics?",
+       "kind": "choice",
+       "options": [
+        "Equality Act 2010",
+        "Health and Safety at Work etc. Act 1974",
+        "Climate Change Act 2008",
+        "Employment Rights Act 2025"
+       ],
+       "answer": "Equality Act 2010",
+       "explain": "Section 4 of the Equality Act 2010 lists them.",
+       "topic": "The Equality Act 2010 and protected characteristics"
+      },
+      {
+       "question": "Which of these is NOT one of the nine protected characteristics?",
+       "kind": "choice",
+       "options": [
+        "Hair colour",
+        "Religion or belief",
+        "Sexual orientation",
+        "Gender reassignment"
+       ],
+       "answer": "Hair colour",
+       "explain": "Hair colour is not in the section 4 list.",
+       "topic": "The Equality Act 2010 and protected characteristics"
+      },
+      {
+       "question": "According to GOV.UK, who else is protected from discrimination?",
+       "kind": "choice",
+       "options": [
+        "Someone associated with a person who has a protected characteristic",
+        "Only managers",
+        "Only people over 50",
+        "Nobody else"
+       ],
+       "answer": "Someone associated with a person who has a protected characteristic",
+       "explain": "GOV.UK says you are protected if you are associated with someone who has a protected characteristic.",
+       "topic": "The Equality Act 2010 and protected characteristics"
+      },
+      {
+       "question": "Where does GOV.UK say the Equality Act 2010 does not apply?",
+       "kind": "choice",
+       "options": [
+        "Northern Ireland",
+        "Wales",
+        "Scotland",
+        "London"
+       ],
+       "answer": "Northern Ireland",
+       "explain": "GOV.UK says it does not apply to Northern Ireland.",
+       "topic": "The Equality Act 2010 and protected characteristics"
+      },
+      {
+       "question": "How does Acas define inclusion?",
+       "kind": "choice",
+       "options": [
+        "An inclusive workplace means everyone feels valued at work",
+        "Hiring only people who are alike",
+        "Having a large office",
+        "Paying everyone the same"
+       ],
+       "answer": "An inclusive workplace means everyone feels valued at work",
+       "explain": "This is Acas's wording.",
+       "topic": "The Equality Act 2010 and protected characteristics"
+      },
+      {
+       "question": "What does section 149 of the Equality Act 2010 require a public authority to have?",
+       "kind": "choice",
+       "options": [
+        "Due regard to the need to eliminate discrimination and advance equality",
+        "A profit target",
+        "A diversity quota for every team",
+        "A yearly tribunal"
+       ],
+       "answer": "Due regard to the need to eliminate discrimination and advance equality",
+       "explain": "Section 149 sets out the public sector equality duty.",
+       "topic": "The Equality Act 2010 and protected characteristics"
+      },
+      {
+       "question": "How many workforce indicators does WRES use, according to NHS England?",
+       "kind": "choice",
+       "options": [
+        "Nine",
+        "Three",
+        "Twelve",
+        "Twenty"
+       ],
+       "answer": "Nine",
+       "explain": "NHS England says nine workforce indicators.",
+       "topic": "The Equality Act 2010 and protected characteristics"
+      },
+      {
+       "question": "What do reasonable adjustments do, according to Acas?",
+       "kind": "choice",
+       "options": [
+        "Remove or reduce a disadvantage related to someone's disability",
+        "Reduce an employee's pay",
+        "Change the basic nature of every job",
+        "Replace the Equality Act"
+       ],
+       "answer": "Remove or reduce a disadvantage related to someone's disability",
+       "explain": "This is Acas's definition.",
+       "topic": "Reasonable adjustments at work"
+      },
+      {
+       "question": "Which is one situation when Acas says an employer must make reasonable adjustments?",
+       "kind": "choice",
+       "options": [
+        "A disabled staff member asks for adjustments",
+        "The employee has worked there 2 years",
+        "A customer asks",
+        "The team is overstaffed"
+       ],
+       "answer": "A disabled staff member asks for adjustments",
+       "explain": "Acas lists a request from a disabled staff member or job applicant.",
+       "topic": "Reasonable adjustments at work"
+      },
+      {
+       "question": "From when does GOV.UK say a person with cancer meets the disability definition?",
+       "kind": "choice",
+       "options": [
+        "From the day they are diagnosed",
+        "After 12 months",
+        "After 2 years",
+        "Only if they stop work"
+       ],
+       "answer": "From the day they are diagnosed",
+       "explain": "GOV.UK says from the day of diagnosis for HIV infection, cancer or multiple sclerosis.",
+       "topic": "Reasonable adjustments at work"
+      },
+      {
+       "question": "What does Acas say about the basic nature of the job?",
+       "kind": "choice",
+       "options": [
+        "The employer does not have to change it",
+        "It must always change",
+        "It changes after every request",
+        "It is set by Acas"
+       ],
+       "answer": "The employer does not have to change it",
+       "explain": "Acas says the employer does not have to change the basic nature of the job.",
+       "topic": "Reasonable adjustments at work"
+      },
+      {
+       "question": "How often does Acas suggest reviewing adjustments, for example?",
+       "kind": "choice",
+       "options": [
+        "Every 6 months or if something changes",
+        "Every 5 years",
+        "Never",
+        "Only when someone leaves"
+       ],
+       "answer": "Every 6 months or if something changes",
+       "explain": "Acas gives every 6 months or if something changes as an example.",
+       "topic": "Reasonable adjustments at work"
+      },
+      {
+       "question": "Who does Acas say can give advice on what adjustments might be suitable?",
+       "kind": "choice",
+       "options": [
+        "An occupational health professional",
+        "A customer",
+        "A recruitment agency",
+        "A tribunal judge"
+       ],
+       "answer": "An occupational health professional",
+       "explain": "Acas names occupational health.",
+       "topic": "Reasonable adjustments at work"
+      },
+      {
+       "question": "How many requirements does section 20 say the duty to make adjustments comprises?",
+       "kind": "choice",
+       "options": [
+        "Three",
+        "One",
+        "Five",
+        "Nine"
+       ],
+       "answer": "Three",
+       "explain": "Section 20 says the duty comprises three requirements.",
+       "topic": "Reasonable adjustments at work"
+      },
+      {
+       "question": "What does GOV.UK say the written statement of employment particulars is NOT?",
+       "kind": "choice",
+       "options": [
+        "An employment contract",
+        "A legal document",
+        "A list of conditions",
+        "Something given on day one"
+       ],
+       "answer": "An employment contract",
+       "explain": "GOV.UK says it is not an employment contract.",
+       "topic": "Workplace rights: contracts, flexible working and grievances"
+      },
+      {
+       "question": "When must the wider written statement be given?",
+       "kind": "choice",
+       "options": [
+        "Within 2 months of the start of employment",
+        "On the first day",
+        "Within 1 year",
+        "Only if asked"
+       ],
+       "answer": "Within 2 months of the start of employment",
+       "explain": "GOV.UK says within 2 months.",
+       "topic": "Workplace rights: contracts, flexible working and grievances"
+      },
+      {
+       "question": "Which is one of the GOV.UK reasons an employer can refuse flexible working?",
+       "kind": "choice",
+       "options": [
+        "The work cannot be reorganised among other staff",
+        "The manager prefers office working",
+        "The employee is new",
+        "The request was by email"
+       ],
+       "answer": "The work cannot be reorganised among other staff",
+       "explain": "This is one of the eight listed reasons.",
+       "topic": "Workplace rights: contracts, flexible working and grievances"
+      },
+      {
+       "question": "What must an employer do before refusing a flexible working request?",
+       "kind": "choice",
+       "options": [
+        "Discuss the request with the employee",
+        "Get a court order",
+        "Ask Acas for permission",
+        "Nothing"
+       ],
+       "answer": "Discuss the request with the employee",
+       "explain": "GOV.UK says they must have discussed the request first.",
+       "topic": "Workplace rights: contracts, flexible working and grievances"
+      },
+      {
+       "question": "Who can accompany you to a grievance meeting, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "A colleague or trade union representative",
+        "Only a solicitor",
+        "Nobody",
+        "Only your manager"
+       ],
+       "answer": "A colleague or trade union representative",
+       "explain": "GOV.UK names a colleague or trade union representative.",
+       "topic": "Workplace rights: contracts, flexible working and grievances"
+      },
+      {
+       "question": "What does Acas say about mediation?",
+       "kind": "choice",
+       "options": [
+        "Both sides will need to agree to mediation",
+        "It is always compulsory",
+        "It replaces all grievances",
+        "It is only for tribunals"
+       ],
+       "answer": "Both sides will need to agree to mediation",
+       "explain": "Acas says both sides must agree.",
+       "topic": "Workplace rights: contracts, flexible working and grievances"
+      },
+      {
+       "question": "When did tribunal time limits increase to 6 months, according to Acas?",
+       "kind": "choice",
+       "options": [
+        "1 October 2026",
+        "1 January 2027",
+        "18 December 2025",
+        "October 2027"
+       ],
+       "answer": "1 October 2026",
+       "explain": "Acas says this happened on 1 October 2026.",
+       "topic": "Workplace rights: contracts, flexible working and grievances"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
