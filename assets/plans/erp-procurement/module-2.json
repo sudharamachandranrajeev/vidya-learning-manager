@@ -1,0 +1,877 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "ERP and procurement",
+  "goal": "Work confidently with ERP systems and buying processes: Oracle basics, purchase-to-pay, stock control, UK public procurement rules and fraud checks.",
+  "overview": {
+   "job": "Procurement, purchasing, finance, stores or ERP support roles in the NHS or elsewhere",
+   "personSpec": [
+    "Explains what ERP is and how Oracle E-Business Suite and Oracle Fusion Cloud are used",
+    "Follows purchase-to-pay: requisitions, purchase orders, goods receipt, invoices and three-way match",
+    "Applies approvals and segregation of duties",
+    "Manages stock with reorder points, min-max levels and stocktakes",
+    "Knows Procurement Act 2023 basics and checks supplier bank-detail changes against fraud"
+   ],
+   "entryLevel": "No procurement qualification needed. Ordering or ERP experience helps.",
+   "hours": 15,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 3 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Read your employer's financial procedures and scheme of delegation, learn who your local counter fraud specialist is, and ask for read-only access to see how orders flow in your ERP.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Purchase-to-pay",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module follows purchase-to-pay from requisition and approval to purchase order, goods receipt, invoice and payment. It explains two-, three- and four-way matching with a worked price and quantity variance, and it shows how segregation of duties protects against fraud and error. Sources are Oracle documentation (EBS and Fusion Cloud), NHS Counter Fraud Authority guidance, NHS Supply Chain and the Business Services Organisation (HSC Northern Ireland), checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "From requisition to purchase order",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can name the four main steps of purchase-to-pay.",
+      "By the end you can list what a good requisition includes.",
+      "By the end you can describe how Oracle Fusion routes requisition approvals.",
+      "By the end you can describe NHS ordering routes through catalogues and frameworks."
+     ],
+     "details": "## The purchase-to-pay chain\n\nCourse note: purchase-to-pay, often shortened to P2P, is the chain of steps from asking for goods or services to paying the supplier. Some systems call it procure-to-pay.\n\nThe NHS Counter Fraud Authority's quick guide [Buying goods and services: NHS fraud prevention quick guide](https://cfa.nhs.uk/resources/downloads/guidance/fraud-awareness/quick-reference-guides/Buying_goods-and-services.pdf?v=3.0) names the main steps when it describes the controls an NHS body needs: \"NHS organisations should use an electronic P2P accounts payable system with key controls around separation of duties between requisitioning, ordering, checking receipt of goods and services and authorising payment.\"\n\nSo the four steps are:\n\n1. **Requisition:** someone asks for goods or services.\n2. **Order:** a purchase order (PO) is sent to the supplier.\n3. **Receipt:** the goods or services arrive and someone records that.\n4. **Payment:** the invoice is checked and paid.\n\nThis lesson covers the first two steps. Lesson 2 covers receipt and invoices. Lesson 3 covers who approves what.\n\n## The requisition\n\nOracle Fusion Cloud's [Requisition Life Cycle](https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/requisition-life-cycle.html) page says: \"Requisition Life Cycle refers to the entire process of requesting goods or services, receiving them, and ensuring that suppliers are paid.\"\n\nThe same page lists what you can see on the life cycle page: Requisition Lines, Negotiations, Orders, Shipments, Receipts and Invoices. Course note: this is useful when a requester asks where their order is. The life cycle page shows whether it is still waiting for approval, has become a PO, or has been received.\n\nCourse suggestion: a good requisition has what is needed, how many, the unit of measure, the price or catalogue item, the delivery address, the date needed and the cost centre to charge. Course note: Module 1 covered why item, supplier and cost centre records must be right.\n\n## Approval\n\nRequisitions are approved before they become orders. Oracle Fusion Cloud's [Considerations for Setting Up Requisition Approval Task](https://docs.oracle.com/en/cloud/saas/procurement/26d/oapro/considerations-for-setting-up-requisition-approval-task.html) page says: \"There are four seeded stages for requisition approvals and within each stage, there are seeded participants.\"\n\nThe stages run in this order: Header Preapproval Stage, Header Stage, Header Postapproval Stage and Postapproval FYI Stage. Two points stand out:\n\n- The preapproval stage \"is used to route requisitions for preapproved requisitions, such as emergency requisitions.\"\n- \"The header stage is often used for fiscal approvals, based on the requisition amount.\"\n\nThe page also lists ways to build the list of approvers: Supervisory, Position, Job Level, Single User, User-Defined Routing and Approval Groups. Course note: in plain words, a requisition can go up the manager chain, to a named post, or to a group, depending on the rules your organisation sets.\n\n## The purchase order\n\nCourse note: once approved, the requisition becomes a purchase order, made by a buyer or by the system. Oracle Fusion Cloud's [Purchase Order Life Cycle](https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/purchase-order-life-cycle.html) page says: \"Managing the purchase order life cycle enables all key stakeholders of the purchase order; the procurement agent, the requester, and the supplier to track and monitor the execution cycle of the order and initiate and manage changes to the order including cancellations.\"\n\nIts key life cycle tasks include placing an order on hold, closing an order for invoicing, closing an order for receiving, starting amendments including cancellations, and finally closing the document.\n\n## NHS ordering routes\n\nNHS England's [Procurement](https://www.england.nhs.uk/nhs-commercial/nhs-england-procurement/) page says: \"Framework agreements are a commonly used route to market across the NHS.\" NHS Supply Chain's [Catering Consumables and Equipment](https://www.supplychain.nhs.uk/product-information/contract-launch-brief/catering-equipment-and-consumables/) page lists the supply routes for one framework: Direct, Stocked and eDirect. It says: \"Products available via our Stocked and eDirect supply routes can be purchased using our online catalogue or through your own purchase-to-pay system.\"\n\nFor the direct route, the page says a quotation is needed, and the category team then provides a Unique Reference Number (URN). It says: \"This URN must be detailed on your purchase order to order the required equipment.\"\n\nIn Northern Ireland, the Business Services Organisation's [Information for Customers](https://bso.hscni.net/directorates/operations/procurement-and-logistics-service/procurement/information-for-customers/) page (HSC Northern Ireland) has a section called E-Procurement (E-Proc). It says products not held in stock are ordered from contracted suppliers, and \"where the item is on contract, our new systems will place the order directly with the supplier once it has been authorised by your line manager.\"\n\n## Orders outside the system\n\nThe NHSCFA guide warns: \"Non-purchase order spend is not fraud, but where non-PO spend occurs, an organisation is exposed to a far greater risk of fraud in the procurement process.\" Course note: this is one reason many organisations have a no PO, no pay rule. Check your own policy.\n\n## Why it matters for jobs\n\nThe NHSCFA guide says it is for NHS staff, \"particularly budget holders, those with responsibility for requisitioning goods and services or approving invoices, and procurement and finance teams\". Course suggestion: if you used NHS eProcurement screens during an Oracle Fusion rollout, you can describe the requisition and approval steps you did in these terms.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Search the catalogue first. Use a framework or catalogue item where one exists.\n2. Fill in every field on the requisition, including the cost centre and delivery point.\n3. Check the approval route shown before you submit.\n4. Use the requisition life cycle view to answer where-is-my-order questions.\n\n**In a corporate office:**\n\n1. Raise a requisition before you speak to a supplier about an order.\n2. Attach quotes or specifications where your policy asks for them.\n3. Track the PO number and share it with the supplier.\n4. Never place an order by phone or email without a PO, unless your policy allows it.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Purchase-to-pay (P2P)",
+       "definition": "In this course: the chain from requisitioning through ordering and receipt to paying the supplier."
+      },
+      {
+       "term": "Requisition life cycle",
+       "definition": "The entire process of requesting goods or services, receiving them and ensuring suppliers are paid (Oracle documentation)."
+      },
+      {
+       "term": "Purchase order (PO)",
+       "definition": "In this course: the formal order sent to a supplier, created from an approved requisition."
+      },
+      {
+       "term": "Header stage",
+       "definition": "The Oracle Fusion requisition approval stage often used for fiscal approvals based on the requisition amount (Oracle documentation)."
+      },
+      {
+       "term": "Non-PO spend",
+       "definition": "In this course: spending that does not go through a purchase order. NHSCFA says it exposes an organisation to far greater fraud risk."
+      },
+      {
+       "term": "Unique Reference Number (URN)",
+       "definition": "A number NHS Supply Chain's category team gives for a direct-route quotation, which must be detailed on the purchase order (NHS Supply Chain)."
+      }
+     ],
+     "example": "A made-up requisition for 20 pairs of patient slippers:\n\n1. The ward clerk searches the catalogue and finds the item on a framework. Why: NHS Supply Chain says catalogue products can be bought through your own purchase-to-pay system.\n2. She enters 20 pairs, the ward cost centre and the delivery point. Why: a full requisition avoids delays and wrong charges.\n3. The requisition, worth £96.00, goes to the ward manager under the header stage. Why: Oracle says the header stage is often used for approvals based on amount.\n4. Once approved, a PO is created and its number is shown on the life cycle page. Why: the life cycle page groups information by PO number.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Buying goods and services: NHS fraud prevention quick guide",
+       "url": "https://cfa.nhs.uk/resources/downloads/guidance/fraud-awareness/quick-reference-guides/Buying_goods-and-services.pdf?v=3.0",
+       "source": "NHS Counter Fraud Authority",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Requisition Life Cycle",
+       "url": "https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/requisition-life-cycle.html",
+       "source": "Oracle documentation (Fusion Cloud, release 26D)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Life Cycle Information",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Considerations for Setting Up Requisition Approval Task",
+       "url": "https://docs.oracle.com/en/cloud/saas/procurement/26d/oapro/considerations-for-setting-up-requisition-approval-task.html",
+       "source": "Oracle documentation (Fusion Cloud, release 26D)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Header Stage",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Purchase Order Life Cycle",
+       "url": "https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/purchase-order-life-cycle.html",
+       "source": "Oracle documentation (Fusion Cloud, release 26D)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Life Cycle Tasks",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Catering Consumables and Equipment",
+       "url": "https://www.supplychain.nhs.uk/product-information/contract-launch-brief/catering-equipment-and-consumables/",
+       "source": "NHS Supply Chain",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Information for Customers",
+       "url": "https://bso.hscni.net/directorates/operations/procurement-and-logistics-service/procurement/information-for-customers/",
+       "source": "Business Services Organisation, Procurement and Logistics Service (HSC Northern Ireland)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Raise and approve a made-up requisition",
+       "instructions": "Write a requisition on paper for this made-up need: 12 desk lamps for a new office, catalogue price £18.50 each, cost centre 4410, delivery to Building B by 30 June. List every field. Then act as the approver: check the item, quantity, price, cost centre and total, and write approve or reject with one reason. Finally, note which Oracle approval stage would handle it if the approval limit for team leaders is £200.",
+       "doneWhen": "Your requisition has all fields, the total is £222.00, and your approval note gives a reason and names the header stage.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which four steps does NHSCFA name for separation of duties?",
+       "kind": "choice",
+       "options": [
+        "Requisitioning, ordering, checking receipt and authorising payment",
+        "Hiring, training, appraising and paying",
+        "Planning, building, testing and launching",
+        "Counting, storing, issuing and disposing"
+       ],
+       "answer": "Requisitioning, ordering, checking receipt and authorising payment",
+       "explain": "The NHSCFA guide names these four steps."
+      },
+      {
+       "question": "What does Oracle say the requisition life cycle covers?",
+       "kind": "choice",
+       "options": [
+        "Requesting goods or services, receiving them and ensuring suppliers are paid",
+        "Only the approval step",
+        "Only supplier registration",
+        "Only stock counts"
+       ],
+       "answer": "Requesting goods or services, receiving them and ensuring suppliers are paid",
+       "explain": "The Requisition Life Cycle page says this."
+      },
+      {
+       "question": "How many seeded stages does Oracle Fusion have for requisition approvals?",
+       "kind": "choice",
+       "options": [
+        "Four",
+        "Two",
+        "Six",
+        "Ten"
+       ],
+       "answer": "Four",
+       "explain": "The page says there are four seeded stages."
+      },
+      {
+       "question": "Which Oracle approval stage is used for emergency requisitions?",
+       "kind": "choice",
+       "options": [
+        "Header Preapproval Stage",
+        "Postapproval FYI Stage",
+        "Header Stage",
+        "Final close"
+       ],
+       "answer": "Header Preapproval Stage",
+       "explain": "The preapproval stage is used to route preapproved requisitions such as emergency requisitions."
+      },
+      {
+       "question": "What must be detailed on a PO for NHS Supply Chain's direct route?",
+       "kind": "choice",
+       "options": [
+        "The Unique Reference Number (URN)",
+        "The supplier's bank details",
+        "The buyer's home address",
+        "A QR code"
+       ],
+       "answer": "The Unique Reference Number (URN)",
+       "explain": "The catering framework page says the URN must be detailed on your purchase order."
+      },
+      {
+       "question": "What does NHSCFA say about non-PO spend?",
+       "kind": "choice",
+       "options": [
+        "It is not fraud, but it exposes an organisation to far greater fraud risk",
+        "It is always fraud",
+        "It is safer than PO spend",
+        "It is banned by law"
+       ],
+       "answer": "It is not fraud, but it exposes an organisation to far greater fraud risk",
+       "explain": "The quick guide says this."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Explain to a new requester, in four sentences, what happens to their requisition after they press submit.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Goods receipt, invoices and three-way match",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain two-way, three-way and four-way matching.",
+      "By the end you can work out a price and quantity variance.",
+      "By the end you can explain what a matching hold is.",
+      "By the end you can list the NHSCFA invoice checks."
+     ],
+     "details": "## Receiving goods\n\nCourse note: when goods arrive, someone checks them against the PO and records a receipt in the system. The receipt says what came, how many, and when. Without a receipt, the system cannot tell whether the supplier has delivered what the invoice claims.\n\n## What matching means\n\nOracle's older [Two-, Three-, and Four-way Matching (Oracle Payables Help)](https://docs.oracle.com/cd/A60725_05/html/comnls/us/ap/point04.htm) help page sets out the checks.\n\n**Two-way matching** checks the PO against the invoice. The page says: \"2-way matching verifies that purchase order and invoice information match within your tolerances as follows:\" The two conditions are that the quantity billed is less than or equal to the quantity ordered, and that the invoice price is less than or equal to the PO price.\n\n**Three-way matching** adds the receipt. The page says: \"3-way matching adds a third criterion to verify that receipt and invoice information match with the quantity tolerances you define:\" The condition is that the quantity billed is less than or equal to the quantity received.\n\n**Four-way matching** adds inspection. The condition is that the quantity billed is less than or equal to the quantity accepted.\n\nThe EBS 12.2 [Oracle Purchasing User's Guide](https://docs.oracle.com/cd/E26401_01/doc.122/e48931/T446883T443960.htm) uses the same idea: \"Three-way match approval is the process of verifying that the purchase order, invoice, and receiving information matches within accepted tolerance levels.\" It adds: \"The four-way match approval level is available with the Inspection Required purchasing option.\"\n\nOracle Fusion Cloud's [Match Approval Level Options](https://docs.oracle.com/en/cloud/saas/procurement/26d/oapro/match-approval-level-options.html) page says, for three-way: \"Purchase order, receipt, and invoice quantities must match within tolerance before the corresponding invoice can be paid.\"\n\n## Tolerances and holds\n\nThe help page explains what happens when the figures do not agree: \"If the invoice and purchase order do not match within the tolerances you define for quantity and price, Approval places a matching hold on the invoice. You must release the hold before you can pay the invoice.\"\n\nCourse note: a tolerance is the small difference your organisation accepts, for example a price up to 2% higher. The rules are set locally, so check yours.\n\nThe EBS guide also says: \"Oracle Payables requires that you approve invoices before you create accounting entries for them or pay them.\"\n\n## A worked variance\n\nHere is a made-up example. A PO is for 100 boxes of gloves at £12.00 a box. The receipt shows 90 boxes. The invoice bills 100 boxes at £12.50 a box. The local price tolerance is 2%.\n\n- **Quantity:** billed 100, received 90. Billed is more than received, so the three-way check fails by 10 boxes.\n- **Price:** invoice £12.50, PO £12.00. That is 50p more, or about 4.2% higher, which is outside the 2% tolerance.\n- **Money at stake:** the invoice is £1,250.00. The amount that matches the receipt at the PO price is 90 × £12.00 = £1,080.00. The difference is £170.00.\n\nResult: the invoice goes on hold. Course suggestion: ask the receiver whether 10 more boxes arrived but were not booked, and ask the buyer whether a price change was agreed. Ask the supplier for a credit note if neither is true.\n\n## NHS invoice checks\n\nThe NHSCFA quick guide [Buying goods and services: NHS fraud prevention quick guide](https://cfa.nhs.uk/resources/downloads/guidance/fraud-awareness/quick-reference-guides/Buying_goods-and-services.pdf?v=3.0) lists checks staff should make on invoices, including:\n\n- \"The PO number is correct.\"\n- \"The supplier’s bank details, including account name, number and sort code, are correct.\"\n- \"A full breakdown of the amount being invoiced is provided, including VAT, additional fees and discounts, as applicable.\"\n\nIt also says: \"In conjunction with procurement teams, staff should carry out an exercise of reconciliation of POs, where possible, or booking confirmations and goods received against invoices.\" And: \"The organisation should use a payment system which is able to identify duplicate invoices.\"\n\n## Why it matters for jobs\n\nThe NHSCFA guide is aimed at staff who approve invoices and at finance teams who process invoices and payments. Course suggestion: if you have worked on matching holds, as a user or in support, name the match levels and hold types you handled when you apply for accounts payable or P2P roles.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Book receipts on the day goods arrive, with the actual quantity, not the ordered quantity.\n2. If goods are short or damaged, record that and tell the buyer.\n3. When asked about a held invoice, check the PO, the receipt and the invoice side by side.\n4. Never release a hold without the reason being recorded.\n\n**In a corporate office:**\n\n1. Know your organisation's match level and tolerances.\n2. Work matching holds in date order, oldest first, to protect payment terms.\n3. Record the cause of each hold, such as price, quantity or missing receipt.\n4. Review the causes monthly to fix the source, such as late receipting.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Receipt",
+       "definition": "In this course: the record in the system that goods or services have arrived, with the quantity."
+      },
+      {
+       "term": "Two-way matching",
+       "definition": "Checking that purchase order and invoice information match within tolerances (Oracle documentation)."
+      },
+      {
+       "term": "Three-way matching",
+       "definition": "Checking that the purchase order, receipt and invoice match within tolerances (Oracle documentation)."
+      },
+      {
+       "term": "Four-way matching",
+       "definition": "Three-way matching plus a check against quantity accepted after inspection (Oracle documentation)."
+      },
+      {
+       "term": "Tolerance",
+       "definition": "In this course: the small difference in price or quantity that an organisation accepts before an invoice is held."
+      },
+      {
+       "term": "Matching hold",
+       "definition": "A hold placed on an invoice that does not match within tolerances; it must be released before payment (Oracle documentation)."
+      },
+      {
+       "term": "Variance",
+       "definition": "In this course: the difference between what was ordered or received and what was invoiced."
+      }
+     ],
+     "example": "A made-up three-way match for 40 printer cartridges:\n\n1. The PO is for 40 cartridges at £25.00 each. Why: the PO is the first document in the match.\n2. The receipt shows 40 cartridges. Why: three-way matching checks billed quantity against received quantity.\n3. The invoice bills 40 cartridges at £25.00, total £1,000.00. Why: two-way checks price and quantity against the PO.\n4. All three agree, so the invoice is not held and can be approved for payment. Why: Oracle says quantities must match within tolerance before the invoice can be paid.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Two-, Three-, and Four-way Matching (Oracle Payables Help)",
+       "url": "https://docs.oracle.com/cd/A60725_05/html/comnls/us/ap/point04.htm",
+       "source": "Oracle documentation (Oracle Payables Help, older release)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Two-, Three-, and Four-way Matching",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Match Approval Level Options",
+       "url": "https://docs.oracle.com/en/cloud/saas/procurement/26d/oapro/match-approval-level-options.html",
+       "source": "Oracle documentation (Fusion Cloud, release 26D)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Three-Way",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Oracle Purchasing User's Guide",
+       "url": "https://docs.oracle.com/cd/E26401_01/doc.122/e48931/T446883T443960.htm",
+       "source": "Oracle documentation (E-Business Suite 12.2)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Enforce Match Approval Levels to Ensure Proper Payment",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Buying goods and services: NHS fraud prevention quick guide",
+       "url": "https://cfa.nhs.uk/resources/downloads/guidance/fraud-awareness/quick-reference-guides/Buying_goods-and-services.pdf?v=3.0",
+       "source": "NHS Counter Fraud Authority",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Preventative action",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Three-way match with a variance",
+       "instructions": "Made-up data: PO for 60 reams of paper at £4.00 each. Receipt shows 50 reams. Invoice bills 60 reams at £4.20 each. Price tolerance is 3%. Work out: the quantity variance, the price variance in pence and as a percentage, the invoice total, and the amount that matches the receipt at the PO price. Then write the action you would take and who you would contact.",
+       "doneWhen": "You found a 10-ream quantity variance, a 20p (5%) price variance, an invoice of £252.00, a matched amount of £200.00, and a hold with a clear next step.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does three-way matching add to two-way matching?",
+       "kind": "choice",
+       "options": [
+        "A check against the quantity received",
+        "A check against the supplier's website",
+        "A check against staff rotas",
+        "A check against the budget for next year"
+       ],
+       "answer": "A check against the quantity received",
+       "explain": "The Oracle help page says 3-way matching adds the receipt check."
+      },
+      {
+       "question": "What does four-way matching add?",
+       "kind": "choice",
+       "options": [
+        "A check against the quantity accepted",
+        "A check against the bank",
+        "A second invoice",
+        "A phone call"
+       ],
+       "answer": "A check against the quantity accepted",
+       "explain": "The Oracle help page says 4-way matching checks quantity accepted."
+      },
+      {
+       "question": "What happens when an invoice does not match within tolerance?",
+       "kind": "choice",
+       "options": [
+        "Approval places a matching hold on the invoice",
+        "It is paid at once",
+        "It is deleted",
+        "The PO is cancelled"
+       ],
+       "answer": "Approval places a matching hold on the invoice",
+       "explain": "The Oracle help page says a matching hold is placed."
+      },
+      {
+       "question": "PO 100 boxes at £12.00, receipt 90, invoice 100 at £12.50. What is the quantity variance?",
+       "kind": "choice",
+       "options": [
+        "10 boxes",
+        "0 boxes",
+        "50 boxes",
+        "100 boxes"
+       ],
+       "answer": "10 boxes",
+       "explain": "100 billed minus 90 received is 10."
+      },
+      {
+       "question": "In the same example, what is the price difference per box?",
+       "kind": "choice",
+       "options": [
+        "50p",
+        "£1.00",
+        "£12.50",
+        "5p"
+       ],
+       "answer": "50p",
+       "explain": "£12.50 minus £12.00 is 50p."
+      },
+      {
+       "question": "Which purchasing option makes four-way matching available in EBS?",
+       "kind": "choice",
+       "options": [
+        "Inspection Required",
+        "Emergency Requisition",
+        "Supplier Portal",
+        "Final Close"
+       ],
+       "answer": "Inspection Required",
+       "explain": "The EBS guide says four-way is available with the Inspection Required option."
+      },
+      {
+       "question": "Which invoice check does the NHSCFA guide list?",
+       "kind": "choice",
+       "options": [
+        "The PO number is correct",
+        "The supplier's logo is colourful",
+        "The invoice is handwritten",
+        "The invoice has no VAT"
+       ],
+       "answer": "The PO number is correct",
+       "explain": "The NHSCFA guide lists checking that the PO number is correct."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Explain three-way matching to a budget holder in three sentences, using a made-up example.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Approvals and segregation of duties",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain segregation of duties in plain words.",
+      "By the end you can describe insider fraud risks named by NHSCFA.",
+      "By the end you can spot risky pairs of duties in a role list.",
+      "By the end you can suggest a compensating check where duties cannot be split."
+     ],
+     "details": "## Why one person should not do it all\n\nThe NHSCFA quick guide [Buying goods and services: NHS fraud prevention quick guide](https://cfa.nhs.uk/resources/downloads/guidance/fraud-awareness/quick-reference-guides/Buying_goods-and-services.pdf?v=3.0) says: \"Ensure appropriate segregation of duties and job rotation to increase protection from fraud and error. This is achieved by dividing a process between two or more people so that no one person is responsible for the entire purchasing process.\"\n\nCourse note: segregation of duties (SoD) means the person who asks for goods, the person who approves, the person who receives and the person who pays should not all be the same person. Each step checks the one before.\n\n## What can go wrong\n\nThe NHSCFA guidance [Payment diversion fraud: Guidance for prevention and detection](https://cfa.nhs.uk/resources/downloads/guidance/fraud-awareness/quick-reference-guides/Payment-Diversion-Fraud.pdf) describes insider fraud. It says: \"An insider refers to an employee, contractor or individual with legitimate access to the organisations systems.\"\n\nIts examples include:\n\n- \"false payment requests: an insider using false authorisations for payment, submits a false invoice.\"\n- an insider who \"creates fictitious suppliers and, or shell companies for fraudulent payments into accounts they control\"\n- an insider who \"colludes with a supplier to submit marked-up invoices\"\n- an insider who \"makes improper changes to supplier payment terms or other supplier details\"\n\nCourse note: in each case, one person was able to do two steps that should have been split. For example, creating a supplier and approving its invoices.\n\n## Controls that help\n\nThe same guidance lists prevention steps, including:\n\n- \"ensure appropriate due diligence checks are undertaken on new and existing suppliers\"\n- \"maintain segregation of duties and ensure appropriate levels of access with respect to invoice processing in payment systems\"\n- keeping an up-to-date list of authorisers, and removing authorisers who are no longer in post\n\nThe NHSCFA quick guide [Buying goods and services: NHS fraud prevention quick guide](https://cfa.nhs.uk/resources/downloads/guidance/fraud-awareness/quick-reference-guides/Buying_goods-and-services.pdf?v=3.0) adds:\n\n- \"Only suitable authorised individuals should have access to invoice processing tools within the payment systems.\"\n- \"Staff should approve all invoices in accordance with their NHS organisation’s SFIs.\"\n- \"Duties and responsibilities should be made clear to the budget holder/ approver/ requisitioner at the point of accountability.\"\n\nCourse note: SFIs are Standing Financial Instructions, the local rules on who may approve what. Your organisation's scheme of delegation sets the limits.\n\n## How the system helps\n\nERP systems can enforce some of these rules. Oracle Fusion Cloud's [Considerations for Setting Up Requisition Approval Task](https://docs.oracle.com/en/cloud/saas/procurement/26d/oapro/considerations-for-setting-up-requisition-approval-task.html) page shows approval lists built from the supervisory chain, positions, job levels or approval groups. Its Header Stage Consensus participant \"requires approval from all approvers.\"\n\nOracle's [Overview of Supplier Audit History](https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview-of-supplier-audit-history.html) page says: \"Detailed change history provides real-time traceability of all recorded supplier profile updates.\" Course note: this lets reviewers see who changed a supplier record, which helps spot a person who both edits suppliers and processes their invoices.\n\nCourse note: systems only help if access is set up well. Roles are given to people, and a person can end up with too many roles over time, for example after covering for a colleague.\n\n## Checking for conflicts\n\nCourse suggestion: a simple way to check SoD is a conflict table. List each person and the steps they can do. Then look for risky pairs:\n\n| Pair of steps | Why it is risky |\n|---|---|\n| Create supplier + approve invoice | A person could create a fake supplier and pay it |\n| Raise requisition + approve the same requisition | No second check on the need |\n| Approve PO + book the receipt | A person could confirm goods that never came |\n| Change bank details + run payments | Payments could be diverted |\n\nCourse note: the first and last pairs link to the NHSCFA insider fraud examples above.\n\n## If a conflict cannot be avoided\n\nCourse suggestion: in a small team, full separation may not be possible. Then add a compensating check, such as a manager reviewing a report of all invoices paid to suppliers created in the last 30 days. Write down who does the check and when.\n\n## Why it matters for jobs\n\nThe NHSCFA quick guide is aimed at budget holders, requisitioners, invoice approvers and finance teams. Course suggestion: in support or system administration roles, knowing which role combinations clash helps you set up user access safely. If your background is Oracle support, you can describe access requests you handled in these terms.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Never approve your own requisition, even if the system lets you.\n2. If you cover for a colleague, ask for temporary access and make sure it is removed after.\n3. Know your approval limit under your organisation's SFIs.\n4. Report concerns to your Local Counter Fraud Specialist, using your local route.\n\n**In a corporate office:**\n\n1. Ask for a list of users and roles for your area each quarter.\n2. Check it against a conflict table like the one above.\n3. Remove access for leavers and role changes promptly.\n4. Record any compensating check and keep evidence that it was done.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Segregation of duties",
+       "definition": "Dividing a process between two or more people so that no one person is responsible for the entire purchasing process (NHSCFA)."
+      },
+      {
+       "term": "Insider",
+       "definition": "An employee, contractor or individual with legitimate access to the organisation's systems (NHSCFA)."
+      },
+      {
+       "term": "Standing Financial Instructions (SFIs)",
+       "definition": "In this course: an NHS organisation's local financial rules, which NHSCFA says invoices must be approved in line with."
+      },
+      {
+       "term": "Conflict table",
+       "definition": "In this course: a list of people and the steps they can do, used to spot risky pairs."
+      },
+      {
+       "term": "Compensating check",
+       "definition": "In this course: an extra review added when duties cannot be fully split."
+      },
+      {
+       "term": "Due diligence",
+       "definition": "In this course: checks on a new or existing supplier before and while doing business with it. NHSCFA says they should be undertaken."
+      }
+     ],
+     "example": "A made-up role review in a small finance team:\n\n1. The reviewer lists four people and their system roles. Why: a conflict table starts with who can do what.\n2. She finds that one clerk can both create suppliers and approve invoices. Why: NHSCFA names fictitious suppliers as an insider fraud risk.\n3. She asks for the supplier creation role to move to another person. Why: NHSCFA says to divide a process between two or more people.\n4. Until the change is made, a manager checks a weekly report of new suppliers paid. Why: a compensating check reduces the risk in the meantime.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Buying goods and services: NHS fraud prevention quick guide",
+       "url": "https://cfa.nhs.uk/resources/downloads/guidance/fraud-awareness/quick-reference-guides/Buying_goods-and-services.pdf?v=3.0",
+       "source": "NHS Counter Fraud Authority",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Control measures",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Payment diversion fraud: Guidance for prevention and detection",
+       "url": "https://cfa.nhs.uk/resources/downloads/guidance/fraud-awareness/quick-reference-guides/Payment-Diversion-Fraud.pdf",
+       "source": "NHS Counter Fraud Authority",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "7. Insider fraud",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Overview of Supplier Audit History",
+       "url": "https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview-of-supplier-audit-history.html",
+       "source": "Oracle documentation (Fusion Cloud, release 26D)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Segregation of duties check",
+       "instructions": "Made-up role list: Alex can raise requisitions and approve requisitions up to £1,000. Bea can create suppliers and approve invoices. Cal can book receipts and approve POs. Dee can change supplier bank details and run payment batches. For each person, say whether there is a conflict, why, and one fix. Then suggest one compensating check for a team too small to split every duty.",
+       "doneWhen": "You named conflicts for all four people, linked each to a risk, gave a fix for each and wrote one compensating check.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does NHSCFA say segregation of duties is achieved?",
+       "kind": "choice",
+       "options": [
+        "By dividing a process between two or more people",
+        "By giving one person all the access",
+        "By using paper forms only",
+        "By paying suppliers in cash"
+       ],
+       "answer": "By dividing a process between two or more people",
+       "explain": "The quick guide says this."
+      },
+      {
+       "question": "Which is an insider fraud example from NHSCFA?",
+       "kind": "choice",
+       "options": [
+        "Creating fictitious suppliers",
+        "Booking a meeting room",
+        "Ordering from a framework",
+        "Using the catalogue"
+       ],
+       "answer": "Creating fictitious suppliers",
+       "explain": "NHSCFA lists creating fictitious suppliers and shell companies."
+      },
+      {
+       "question": "Which pair of duties is most risky for one person?",
+       "kind": "choice",
+       "options": [
+        "Change bank details and run payments",
+        "Raise a requisition and read the catalogue",
+        "Book a receipt and file the delivery note",
+        "Read a report and print it"
+       ],
+       "answer": "Change bank details and run payments",
+       "explain": "Payments could be diverted if one person does both."
+      },
+      {
+       "question": "Who does NHSCFA say should have access to invoice processing tools?",
+       "kind": "choice",
+       "options": [
+        "Only suitable authorised individuals",
+        "Every member of staff",
+        "Suppliers",
+        "Nobody"
+       ],
+       "answer": "Only suitable authorised individuals",
+       "explain": "The quick guide says only suitable authorised individuals."
+      },
+      {
+       "question": "What does the Oracle Header Stage Consensus participant require?",
+       "kind": "choice",
+       "options": [
+        "Approval from all approvers",
+        "Approval from the first responder only",
+        "No approval",
+        "Supplier approval"
+       ],
+       "answer": "Approval from all approvers",
+       "explain": "The Oracle page says it requires approval from all approvers."
+      },
+      {
+       "question": "What is a compensating check?",
+       "kind": "choice",
+       "options": [
+        "An extra review when duties cannot be fully split",
+        "A payment to staff",
+        "A type of invoice",
+        "A supplier discount"
+       ],
+       "answer": "An extra review when duties cannot be fully split",
+       "explain": "Course note: it reduces risk when separation is not possible."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Give one made-up example of a segregation of duties conflict and explain how it could be misused.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers requisitions and purchase orders, receipts, invoices and matching, and approvals and segregation of duties. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Walk one order through purchase-to-pay",
+       "instructions": "Using only made-up details, follow one order from requisition to payment: the requisition fields, the approval route, the PO, the receipt (with a short delivery), the invoice and the match result. Name who does each step and show that no one person does two risky steps.",
+       "doneWhen": "Your walk-through covers six steps, shows the match result with the variance, and names a different person for each risky step.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does P2P stand for in this course?",
+       "kind": "choice",
+       "options": [
+        "Purchase-to-pay",
+        "Person-to-person",
+        "Plan-to-produce",
+        "Pay-to-print"
+       ],
+       "answer": "Purchase-to-pay",
+       "explain": "Course note: P2P is purchase-to-pay.",
+       "topic": "From requisition to purchase order"
+      },
+      {
+       "question": "Which Oracle page lists Requisition Lines, Orders, Receipts and Invoices?",
+       "kind": "choice",
+       "options": [
+        "Requisition Life Cycle",
+        "Cost Centers and Departments",
+        "Duplicate Supplier Check",
+        "Overview of Items"
+       ],
+       "answer": "Requisition Life Cycle",
+       "explain": "The Requisition Life Cycle page lists them.",
+       "topic": "From requisition to purchase order"
+      },
+      {
+       "question": "Which approval stage comes first in Oracle Fusion?",
+       "kind": "choice",
+       "options": [
+        "Header Preapproval Stage",
+        "Header Stage",
+        "Header Postapproval Stage",
+        "Postapproval FYI Stage"
+       ],
+       "answer": "Header Preapproval Stage",
+       "explain": "The stages run in that order, starting with Header Preapproval.",
+       "topic": "From requisition to purchase order"
+      },
+      {
+       "question": "Which list builder does Oracle name for requisition approvals?",
+       "kind": "choice",
+       "options": [
+        "Supervisory",
+        "Random",
+        "Alphabetical",
+        "Supplier choice"
+       ],
+       "answer": "Supervisory",
+       "explain": "Supervisory is one of the list builders.",
+       "topic": "From requisition to purchase order"
+      },
+      {
+       "question": "Which life cycle task does Oracle list for purchase orders?",
+       "kind": "choice",
+       "options": [
+        "Close order for receiving",
+        "Create supplier bank account",
+        "Run payroll",
+        "Count stock"
+       ],
+       "answer": "Close order for receiving",
+       "explain": "The Purchase Order Life Cycle page lists it.",
+       "topic": "From requisition to purchase order"
+      },
+      {
+       "question": "Which supply routes does the NHS Supply Chain catering page list?",
+       "kind": "choice",
+       "options": [
+        "Direct, Stocked, eDirect",
+        "Online, Phone, Post",
+        "Fast, Slow, Express",
+        "Local, Regional, National"
+       ],
+       "answer": "Direct, Stocked, eDirect",
+       "explain": "The page lists Direct, Stocked, eDirect.",
+       "topic": "From requisition to purchase order"
+      },
+      {
+       "question": "In HSC Northern Ireland, who authorises an on-contract order before it goes to the supplier, according to BSO?",
+       "kind": "choice",
+       "options": [
+        "Your line manager",
+        "The supplier",
+        "The bank",
+        "Nobody"
+       ],
+       "answer": "Your line manager",
+       "explain": "BSO says the order is placed once authorised by your line manager.",
+       "topic": "From requisition to purchase order"
+      },
+      {
+       "question": "What does two-way matching compare?",
+       "kind": "choice",
+       "options": [
+        "Purchase order and invoice",
+        "Receipt and stocktake",
+        "Supplier and bank",
+        "Budget and forecast"
+       ],
+       "answer": "Purchase order and invoice",
+       "explain": "The Oracle help page says this.",
+       "topic": "Goods receipt, invoices and three-way match"
+      },
+      {
+       "question": "Under three-way matching, which must be true?",
+       "kind": "choice",
+       "options": [
+        "Quantity billed is less than or equal to quantity received",
+        "Quantity billed is more than quantity ordered",
+        "Invoice price is more than PO price",
+        "No receipt is needed"
+       ],
+       "answer": "Quantity billed is less than or equal to quantity received",
+       "explain": "The Oracle help page states this condition.",
+       "topic": "Goods receipt, invoices and three-way match"
+      },
+      {
+       "question": "What must happen before an invoice on matching hold can be paid?",
+       "kind": "choice",
+       "options": [
+        "The hold must be released",
+        "The PO must be deleted",
+        "The supplier must be removed",
+        "Nothing"
+       ],
+       "answer": "The hold must be released",
+       "explain": "Oracle says you must release the hold before you can pay the invoice.",
+       "topic": "Goods receipt, invoices and three-way match"
+      },
+      {
+       "question": "PO 60 reams at £4.00, invoice 60 at £4.20. What is the price variance as a percentage?",
+       "kind": "choice",
+       "options": [
+        "5%",
+        "2%",
+        "20%",
+        "0.5%"
+       ],
+       "answer": "5%",
+       "explain": "20p on £4.00 is 5%.",
+       "topic": "Goods receipt, invoices and three-way match"
+      },
+      {
+       "question": "In Oracle Fusion, what must match under three-way before payment?",
+       "kind": "choice",
+       "options": [
+        "Purchase order, receipt, and invoice quantities",
+        "Invoice and bank statement",
+        "Supplier name and logo",
+        "Requisition and budget"
+       ],
+       "answer": "Purchase order, receipt, and invoice quantities",
+       "explain": "The Match Approval Level Options page says this.",
+       "topic": "Goods receipt, invoices and three-way match"
+      },
+      {
+       "question": "Which control does NHSCFA say a payment system should have?",
+       "kind": "choice",
+       "options": [
+        "The ability to identify duplicate invoices",
+        "Automatic approval of all invoices",
+        "No audit trail",
+        "Payments by QR code"
+       ],
+       "answer": "The ability to identify duplicate invoices",
+       "explain": "The quick guide says this.",
+       "topic": "Goods receipt, invoices and three-way match"
+      },
+      {
+       "question": "When should a receipt record the quantity?",
+       "kind": "choice",
+       "options": [
+        "As actually received",
+        "As ordered, always",
+        "As invoiced",
+        "It should not record quantity"
+       ],
+       "answer": "As actually received",
+       "explain": "Course suggestion: book the actual quantity so the match works.",
+       "topic": "Goods receipt, invoices and three-way match"
+      },
+      {
+       "question": "Which NHSCFA document describes insider fraud?",
+       "kind": "choice",
+       "options": [
+        "Payment diversion fraud guidance",
+        "NHS e-procurement strategy",
+        "Procurement Act 2023",
+        "PPN 023"
+       ],
+       "answer": "Payment diversion fraud guidance",
+       "explain": "Section 7 of the payment diversion fraud guidance covers insider fraud.",
+       "topic": "Approvals and segregation of duties"
+      },
+      {
+       "question": "Which is an insider fraud example NHSCFA gives?",
+       "kind": "choice",
+       "options": [
+        "Colluding with a supplier to submit marked-up invoices",
+        "Ordering from the catalogue",
+        "Booking receipts on time",
+        "Using MFA"
+       ],
+       "answer": "Colluding with a supplier to submit marked-up invoices",
+       "explain": "NHSCFA lists this example.",
+       "topic": "Approvals and segregation of duties"
+      },
+      {
+       "question": "What does NHSCFA say invoices should be approved in line with?",
+       "kind": "choice",
+       "options": [
+        "The organisation's SFIs",
+        "The supplier's wishes",
+        "The cheapest option",
+        "The newest staff member's view"
+       ],
+       "answer": "The organisation's SFIs",
+       "explain": "The quick guide says staff should approve invoices in accordance with SFIs.",
+       "topic": "Approvals and segregation of duties"
+      },
+      {
+       "question": "Why is create supplier plus approve invoice a risky pair?",
+       "kind": "choice",
+       "options": [
+        "A person could create a fake supplier and pay it",
+        "It slows down ordering",
+        "It needs a printer",
+        "It breaks the catalogue"
+       ],
+       "answer": "A person could create a fake supplier and pay it",
+       "explain": "NHSCFA names fictitious suppliers as an insider fraud risk.",
+       "topic": "Approvals and segregation of duties"
+      },
+      {
+       "question": "What does Oracle supplier audit history give?",
+       "kind": "choice",
+       "options": [
+        "Real-time traceability of supplier profile updates",
+        "Faster deliveries",
+        "Lower prices",
+        "Free stock"
+       ],
+       "answer": "Real-time traceability of supplier profile updates",
+       "explain": "The page says detailed change history provides real-time traceability.",
+       "topic": "Approvals and segregation of duties"
+      },
+      {
+       "question": "What does NHSCFA say about authorisers?",
+       "kind": "choice",
+       "options": [
+        "Keep an up-to-date list and remove those no longer in post",
+        "Never record them",
+        "Let suppliers choose them",
+        "Give everyone authority"
+       ],
+       "answer": "Keep an up-to-date list and remove those no longer in post",
+       "explain": "The insider fraud prevention list says this.",
+       "topic": "Approvals and segregation of duties"
+      },
+      {
+       "question": "In the made-up role review, what did the reviewer do first?",
+       "kind": "choice",
+       "options": [
+        "Listed the people and their system roles",
+        "Removed every role",
+        "Paid all invoices",
+        "Called the supplier"
+       ],
+       "answer": "Listed the people and their system roles",
+       "explain": "The example starts with listing who can do what.",
+       "topic": "Approvals and segregation of duties"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

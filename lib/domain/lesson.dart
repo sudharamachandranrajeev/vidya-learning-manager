@@ -190,14 +190,25 @@ bool isLibrarySource(String url) {
   return checkedLibrary.any((h) => host == h || host.endsWith('.$h'));
 }
 
-/// A reference's cost from a plan: "free", or a price such as "£150".
-/// Returns the item extras to keep: `access` (free or paid) and `price`.
+/// A reference's cost from a plan: "free", "free (account needed)", a price
+/// such as "£150", or a short paid label such as "$434 exam" or "see CIPS page".
+/// Returns the item extras to keep: `access` (free or paid) and `price`, the
+/// text shown after the Free or Paid label.
 Map<String, String> costExtras(Object? cost) {
   final c = _str(cost, 40);
+  final lower = c.toLowerCase();
   if (c.isEmpty) return const {};
-  if (c.toLowerCase() == 'free') return {'access': Access.free.key};
+  if (lower == 'free') return {'access': Access.free.key};
+  if (lower.startsWith('free (')) return {'access': Access.free.key, 'price': c.substring(5)};
   if (RegExp(r'^£\s?\d[\d,]*(\.\d{1,2})?$').hasMatch(c)) {
     return {'access': Access.paid.key, 'price': c.replaceAll(' ', '')};
+  }
+  if (lower.startsWith('paid')) {
+    final rest = c.substring(4).replaceFirst(RegExp(r'^[\s;:,.-]+'), '');
+    return {'access': Access.paid.key, if (rest.isNotEmpty) 'price': rest};
+  }
+  if (lower.startsWith('see ') || RegExp(r'[£$€]\s?\d').hasMatch(c)) {
+    return {'access': Access.paid.key, 'price': c};
   }
   return const {};
 }
