@@ -1,0 +1,1002 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Corporate essentials and workplace awareness",
+  "goal": "Build the everyday skills and awareness every employer expects: equality and workplace rights, health and wellbeing, plain English and accessibility, communication, business cases, budgets and Agile.",
+  "overview": {
+   "job": "Any office, admin, project or support role, in the NHS or a company",
+   "personSpec": [
+    "Applies the Equality Act 2010 and supports reasonable adjustments",
+    "Knows the basics of contracts, flexible working, grievances and recent changes to employment law",
+    "Works safely: risk assessment, screen work, stress and mental health awareness",
+    "Writes in plain English and makes accessible documents",
+    "Communicates clearly in emails, meetings, presentations and feedback",
+    "Writes a simple business case, tracks a budget and works in an Agile team"
+   ],
+   "entryLevel": "No experience needed.",
+   "hours": 19.5,
+   "schedule": "At 8 to 10 hours a week, about two to three weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 3.5 hours\n- Module 5: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Read your employer's equality, wellbeing and flexible working policies, finish its mandatory training, and ask your manager how business cases and budgets are approved in your team.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Health, safety and wellbeing",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers the general health and safety duties of employers and employees, HSE's five steps to manage risk, and safe work with display screens. You then learn HSE's definition of stress, the six Management Standards, the Talking Toolkits and the Working Minds 5 Rs. Finally you cover the NHS 5 steps to mental wellbeing, signs of stress and burnout, Acas advice on talking about mental health and where to get urgent help. Sources are legislation.gov.uk, HSE, the Work Right campaign site, the NHS website and Acas, checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Health and safety basics: risk assessment and screen work",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can describe the general duties of employers and employees under the Health and Safety at Work etc. Act 1974.",
+      "By the end you can list HSE's five steps to manage risk.",
+      "By the end you can explain who counts as a DSE user and what employers must do for them.",
+      "By the end you can explain what 'reasonably practicable' means in HSE's words."
+     ],
+     "details": "## Duties on employers and employees\n\nThe Health and Safety at Work etc. Act 1974 sets out general duties for employers and employees. Section 2, on [Health and Safety at Work etc. Act 1974](https://www.legislation.gov.uk/ukpga/1974/37/section/2), says: \"It shall be the duty of every employer to ensure, so far as is reasonably practicable, the health, safety and welfare at work of all his employees.\"\n\nEmployees have duties too. Section 7, on [Health and Safety at Work etc. Act 1974](https://www.legislation.gov.uk/ukpga/1974/37/section/7), says every employee must \"take reasonable care for the health and safety of himself and of other persons who may be affected by his acts or omissions at work\". Employees must also co-operate with the employer so the employer can meet its own duties.\n\n## The basics HSE lists\n\nHSE's page [Health and safety basics for your business](https://www.hse.gov.uk/simple-health-safety/index.htm) says: \"If you are a small low-risk business, these basic steps may be all you need to comply with health and safety law.\" Its list includes:\n\n- prepare a health and safety policy\n- manage risks and do a risk assessment\n- report certain injuries, near-misses and work-related illnesses to HSE\n- provide information and training\n- consult your workers\n- have the right workplace facilities\n- first aid\n- display the law poster, or give workers the equivalent leaflet\n- appoint a competent person\n\n## Risk assessment: the minimum\n\nHSE's page [Managing risks and risk assessment at work: Overview](https://www.hse.gov.uk/simple-health-safety/risk/index.htm) says: \"Under the Management of Health and Safety at Work Regulations 1999, the minimum you must do is:\"\n\n1. identify what could cause injury or illness in your business (hazards)\n2. decide how likely it is that someone could be harmed and how seriously (the risk)\n3. take action to eliminate the hazard, or if this is not possible, control the risk\n\n## The five steps\n\nHSE's page [Risk assessment: Steps needed to manage risk](https://www.hse.gov.uk/simple-health-safety/risk/steps-needed-to-manage-risk.htm) breaks risk management into five steps:\n\n1. **Identify hazards.** HSE says to think about \"hazards to health, such as manual handling, use of chemicals and causes of work-related stress\". It also says: \"Involve your employees as they will usually have good ideas.\"\n2. **Assess the risks.** Decide who might be harmed and how, what you already do, what further action is needed, who does it and by when.\n3. **Control the risks.** First ask whether you can get rid of the hazard altogether.\n4. **Record your findings.** HSE says: \"If you employ 5 or more people, you must record your significant findings\".\n5. **Review the controls.** Review them if they may no longer work, or if staff, processes or equipment change.\n\nHSE explains 'reasonably practicable' like this: \"You're not expected to eliminate all risks but you need to do everything 'reasonably practicable' to protect people from harm.\" It means balancing the risk against the money, time or trouble of controlling it.\n\n## Working safely with screens\n\nCourse note: most office work uses display screen equipment (DSE). HSE's page [Working safely with display screen equipment](https://www.hse.gov.uk/msd/dse/index.htm) says the DSE Regulations \"apply to workers who use DSE daily, for continuous periods of an hour or more.\" HSE calls these workers 'DSE users'.\n\nHSE says that in law, employers must:\n\n- do a DSE workstation assessment\n- reduce risks, including making sure workers take breaks from DSE work or do something different\n- provide an eye test if a worker asks for one\n- provide training and information for workers\n\nHSE says the law applies to home workers and people who hot-desk too. It warns that poor use of DSE or poorly designed workstations \"can lead to pain in necks, shoulders, backs, arms, wrists and hands as well as fatigue and eye strain.\"\n\nHSE's page on [Working safely with display screen equipment](https://www.hse.gov.uk/msd/dse/assessment.htm) says employers must also do an assessment when a new workstation is set up, a new user starts, a workstation changes, or \"users complain of pain or discomfort\".\n\nOn breaks, HSE's page [Working safely with display screen equipment](https://www.hse.gov.uk/msd/dse/work-routine.htm) says: \"Take short breaks often, rather than longer ones less often. For example 5 to 10 minutes every hour is better than 20 minutes every 2 hours.\"\n\n## Why it matters for jobs\n\nHSE says that, as an employer, \"you're required by law to protect your employees, and others, from harm.\" Course suggestion: office managers, team leaders and administrators often support risk assessments, DSE checks and new starter inductions. Knowing the HSE steps helps you do this well.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find your organisation's health and safety policy and how to report an incident or near-miss.\n2. Complete the DSE self-assessment your employer uses when you start, move desk or work from home.\n3. Tell your manager if you have pain or discomfort, so the assessment can be repeated.\n4. Plan short screen breaks, such as filing or phone calls, into each hour.\n\n**In a corporate office:**\n\n1. Find out who the competent person for health and safety is.\n2. Check where the law poster is displayed or where the leaflet is kept.\n3. If you set up a new starter, make sure their DSE assessment is booked.\n4. Help review the office risk assessment after a move or a change in equipment.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Hazard",
+       "definition": "Something that could cause injury or illness (HSE)."
+      },
+      {
+       "term": "Risk",
+       "definition": "How likely it is that someone could be harmed by a hazard, and how seriously (HSE)."
+      },
+      {
+       "term": "Reasonably practicable",
+       "definition": "Balancing the level of risk against the measures needed to control it in terms of money, time or trouble (HSE)."
+      },
+      {
+       "term": "Display screen equipment (DSE)",
+       "definition": "Equipment such as PCs, laptops, tablets and smartphones (HSE)."
+      },
+      {
+       "term": "DSE user",
+       "definition": "A worker who uses DSE daily, for continuous periods of an hour or more (HSE)."
+      },
+      {
+       "term": "Competent person",
+       "definition": "In this course: the person an employer chooses to help it manage health and safety, as HSE's basics page describes."
+      }
+     ],
+     "example": "A made-up admin team of 8 moves to a new office floor.\n\n1. **Identify hazards.** The office manager walks the floor with two team members and notes trailing cables and a desk by a glaring window. Why: HSE says to look around and involve employees.\n2. **Assess the risks.** She notes that anyone could trip on the cables and that the glare could cause eye strain for one user. Why: HSE says to decide who might be harmed and how.\n3. **Control the risks.** Cable covers go in and a blind is fitted. Why: HSE says to get rid of the hazard or control the risk.\n4. **Record findings.** She writes the hazards, who is affected and the controls in the template. Why: HSE says employers with 5 or more people must record significant findings.\n5. **Reassess DSE.** Each person redoes their workstation assessment. Why: HSE says to assess when a workstation changes.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Managing risks and risk assessment at work: Overview",
+       "url": "https://www.hse.gov.uk/simple-health-safety/risk/index.htm",
+       "source": "Health and Safety Executive (HSE)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "1. Overview",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Risk assessment: Steps needed to manage risk",
+       "url": "https://www.hse.gov.uk/simple-health-safety/risk/steps-needed-to-manage-risk.htm",
+       "source": "Health and Safety Executive (HSE)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "2. Steps needed to manage risk",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Working safely with display screen equipment",
+       "url": "https://www.hse.gov.uk/msd/dse/index.htm",
+       "source": "Health and Safety Executive (HSE)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "1. Overview",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Working safely with display screen equipment",
+       "url": "https://www.hse.gov.uk/msd/dse/assessment.htm",
+       "source": "Health and Safety Executive (HSE)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "2. Workstations and assessment",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Working safely with display screen equipment",
+       "url": "https://www.hse.gov.uk/msd/dse/work-routine.htm",
+       "source": "Health and Safety Executive (HSE)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "4. Work routine and breaks"
+      },
+      {
+       "type": "article",
+       "title": "Health and safety basics for your business",
+       "url": "https://www.hse.gov.uk/simple-health-safety/index.htm",
+       "source": "Health and Safety Executive (HSE)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Guidance"
+      },
+      {
+       "type": "article",
+       "title": "Health and Safety at Work etc. Act 1974",
+       "url": "https://www.legislation.gov.uk/ukpga/1974/37/section/7",
+       "source": "legislation.gov.uk",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "General duties of employees at work"
+      },
+      {
+       "type": "practice task",
+       "title": "Do a made-up office risk assessment",
+       "instructions": "Picture a made-up office with 6 staff, a small kitchen and two desks by a window. Use HSE's five steps. List at least four hazards, who might be harmed and how, what controls are in place and what more is needed, with a named role (not a real person) and a date for each action. Add a short DSE checklist for one made-up worker who works from home two days a week.",
+       "doneWhen": "Your assessment covers all five steps, has at least four hazards with actions and dates, and your DSE checklist covers breaks, eye tests and when to reassess.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which Act sets out the general duties of employers and employees for health and safety at work?",
+       "kind": "choice",
+       "options": [
+        "Health and Safety at Work etc. Act 1974",
+        "Equality Act 2010",
+        "Climate Change Act 2008",
+        "Employment Rights Act 2025"
+       ],
+       "answer": "Health and Safety at Work etc. Act 1974",
+       "explain": "Sections 2 and 7 of the 1974 Act set out these duties."
+      },
+      {
+       "question": "What is the first of HSE's five steps to manage risk?",
+       "kind": "choice",
+       "options": [
+        "Identify hazards",
+        "Record your findings",
+        "Review the controls",
+        "Control the risks"
+       ],
+       "answer": "Identify hazards",
+       "explain": "HSE lists identifying hazards first."
+      },
+      {
+       "question": "When must an employer record significant findings, according to HSE?",
+       "kind": "choice",
+       "options": [
+        "If they employ 5 or more people",
+        "Only if they have 50 staff",
+        "Never",
+        "Only after an accident"
+       ],
+       "answer": "If they employ 5 or more people",
+       "explain": "HSE says 5 or more people."
+      },
+      {
+       "question": "Who counts as a DSE user, according to HSE?",
+       "kind": "choice",
+       "options": [
+        "Workers who use DSE daily for continuous periods of an hour or more",
+        "Anyone who owns a phone",
+        "Only IT staff",
+        "Workers who use a screen once a week"
+       ],
+       "answer": "Workers who use DSE daily for continuous periods of an hour or more",
+       "explain": "This is HSE's description."
+      },
+      {
+       "question": "Which is one thing HSE says employers must do for DSE users?",
+       "kind": "choice",
+       "options": [
+        "Provide an eye test if a worker asks for one",
+        "Buy every worker a new laptop each year",
+        "Ban home working",
+        "Limit screen use to one hour a day"
+       ],
+       "answer": "Provide an eye test if a worker asks for one",
+       "explain": "HSE lists providing an eye test on request."
+      },
+      {
+       "question": "Which break pattern does HSE say is better?",
+       "kind": "choice",
+       "options": [
+        "5 to 10 minutes every hour",
+        "20 minutes every 2 hours",
+        "One long break at lunch",
+        "No breaks"
+       ],
+       "answer": "5 to 10 minutes every hour",
+       "explain": "HSE says short, frequent breaks are better."
+      },
+      {
+       "question": "When must a DSE assessment be done again, according to HSE?",
+       "kind": "choice",
+       "options": [
+        "When users complain of pain or discomfort",
+        "Only every 10 years",
+        "Never",
+        "Only when a manager leaves"
+       ],
+       "answer": "When users complain of pain or discomfort",
+       "explain": "HSE lists this as one trigger."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Walk through HSE's five steps aloud for a made-up hazard in an office kitchen.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Work-related stress and the Management Standards",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can give HSE's definition of stress and the employer's legal duty.",
+      "By the end you can name and explain the six HSE Management Standards.",
+      "By the end you can spot signs of stress in a team and in a worker.",
+      "By the end you can use the Talking Toolkits and the Working Minds 5 Rs to plan a team conversation."
+     ],
+     "details": "## What stress is\n\nHSE's page [Work-related stress and how to manage it](https://www.hse.gov.uk/stress/overview.htm) says: \"HSE defines stress as 'the adverse reaction people have to excessive pressures or other types of demand placed on them.'\" It also says: \"Stress is not an illness, but it can make you ill.\"\n\nHSE says: \"Employers have a legal duty to protect workers from stress at work by doing a risk assessment and acting on it.\" It adds that this is the same duty employers have for other health and safety risks.\n\n## How big the problem is\n\nThe HSE Working Minds campaign page [Working Minds](https://workright.campaign.gov.uk/campaigns/working-minds/) says: \"Stress, depression or anxiety accounted for almost half (49%) of work-related ill health in Great Britain (England, Scotland and Wales) in 2025/26.\" It estimates that 891,000 workers were affected, with 18.2 million working days lost.\n\n## The six Management Standards\n\nHSE's page [What are the Management Standards?](https://www.hse.gov.uk/stress/standards/overview.htm) lists six key areas of work design. HSE says these, if not properly managed, are associated with poor health, lower productivity and more accidents and sickness absence:\n\n1. **Demands:** \"this includes issues such as workload, work patterns and the work environment\"\n2. **Control:** \"how much say the person has in the way they do their work\"\n3. **Support:** the encouragement, sponsorship and resources from the organisation, line management and colleagues\n4. **Relationships:** \"this includes promoting positive working to avoid conflict and dealing with unacceptable behaviour\"\n5. **Role:** whether people understand their role and do not have conflicting roles\n6. **Change:** \"how organisational change (large or small) is managed and communicated in the organisation\"\n\nHSE says that if you are starting from scratch, following the Management Standards step-by-step approach \"may save you time, and the tools and guidance are free.\"\n\n## Signs of stress\n\nHSE's page [Work-related stress and how to manage it](https://www.hse.gov.uk/stress/signs.htm) lists signs of stress in a team: arguments, higher staff turnover, more reports of stress, more sickness absence, decreased performance and more complaints and grievances. In a worker, signs can include taking more time off, arriving later, mood swings, being withdrawn and \"loss of motivation, commitment and confidence\".\n\nHSE says these signs can be symptoms of other conditions. It says managers who are worried should encourage the worker to see their GP.\n\n## Stress risk assessment\n\nHSE's page [Work-related stress and how to manage it](https://www.hse.gov.uk/stress/risk-assessment.htm) says: \"If you have five or more workers, you are required by law to write the risk assessment down.\" It says the paperwork does not need to be a big exercise: \"just note the main points about the significant risks and what you decided.\"\n\n## Talking Toolkits\n\nHSE's page [Stress Talking Toolkits](https://www.hse.gov.uk/stress/talking-toolkit.htm) says: \"These toolkits are designed to help managers talk with workers as part of their overall approach to preventing and managing work-related stress.\" The page lists several toolkits, including an NHS England Talking Toolkit, an NHS Scotland Talking Toolkit and an NHS Wales Talking Toolkit. HSE warns: \"The toolkits should not be used in isolation as your only measure for preventing stress.\"\n\n## Working Minds: the 5 Rs\n\nThe Working Minds campaign suggests a simple framework for managers:\n\n1. **Reach out:** start conversations with your team.\n2. **Recognise:** identify the signs and causes of stress.\n3. **Respond:** take action to address the risks.\n4. **Reflect:** review what has worked and what could be improved.\n5. **Make it routine:** regularly check in and monitor progress.\n\nThe campaign's page [Working Minds resources](https://workright.campaign.gov.uk/working-minds/working-minds-resources/) lists templates, the Talking Toolkit, a stress indicator tool and short videos.\n\n## Why it matters for jobs\n\nThe Working Minds page says unmanaged stress \"can reduce productivity, increase sickness absence and contribute to staff turnover.\" Course suggestion: if you lead a team or support a manager, a short Talking Toolkit conversation is a practical first step.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find the NHS England Talking Toolkit on HSE's toolkit page.\n2. Ask your manager whether your organisation has a stress risk assessment for your team.\n3. In one-to-ones, use the six Management Standards as a checklist of topics.\n4. Record agreed actions and review them at the next meeting.\n\n**In a corporate office:**\n\n1. Use HSE's Stress Talking Toolkit for a team conversation.\n2. Map what you hear against the six Management Standards.\n3. Agree two or three practical changes, such as clearer priorities or fewer late changes.\n4. Check in again after a month, as the 5 Rs suggest.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Stress",
+       "definition": "The adverse reaction people have to excessive pressures or other types of demand placed on them (HSE)."
+      },
+      {
+       "term": "Management Standards",
+       "definition": "HSE's six areas of work design that can affect stress: demands, control, support, relationships, role and change (HSE)."
+      },
+      {
+       "term": "Demands",
+       "definition": "Issues such as workload, work patterns and the work environment (HSE)."
+      },
+      {
+       "term": "Control",
+       "definition": "How much say the person has in the way they do their work (HSE)."
+      },
+      {
+       "term": "Talking Toolkit",
+       "definition": "An HSE toolkit to help managers talk with workers about preventing and managing work-related stress (HSE)."
+      },
+      {
+       "term": "Working Minds",
+       "definition": "An HSE campaign that provides free tools, guidance and learning to help employers tackle the causes of work-related stress (Work Right campaign site)."
+      }
+     ],
+     "example": "A made-up appointments team has had more sickness absence and two complaints between colleagues this quarter.\n\n1. **Reach out.** The team leader books a team talk using HSE's Stress Talking Toolkit. Why: HSE says the toolkits help managers talk with workers about preventing stress.\n2. **Recognise.** She notes sickness absence and arguments as possible signs. Why: HSE lists these as signs of stress in a team.\n3. **Map the causes.** The team says workload spikes on Mondays and roles overlap. She maps these to demands and role. Why: these are two of the six Management Standards.\n4. **Respond.** They agree a Monday rota and a one-page role list. Why: the 5 Rs say to take action to address the risks.\n5. **Reflect and record.** She writes the main points in the team's risk assessment and reviews in a month. Why: HSE says note the main points about significant risks and what you decided.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Work-related stress and how to manage it",
+       "url": "https://www.hse.gov.uk/stress/overview.htm",
+       "source": "Health and Safety Executive (HSE)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "1. Overview",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What are the Management Standards?",
+       "url": "https://www.hse.gov.uk/stress/standards/overview.htm",
+       "source": "Health and Safety Executive (HSE)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Work-related stress and how to manage it",
+       "url": "https://www.hse.gov.uk/stress/signs.htm",
+       "source": "Health and Safety Executive (HSE)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "3. Signs of stress",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Stress Talking Toolkits",
+       "url": "https://www.hse.gov.uk/stress/talking-toolkit.htm",
+       "source": "Health and Safety Executive (HSE)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Talking Toolkits",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Work-related stress and how to manage it",
+       "url": "https://www.hse.gov.uk/stress/risk-assessment.htm",
+       "source": "Health and Safety Executive (HSE)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "4. Stress risk assessment"
+      },
+      {
+       "type": "article",
+       "title": "Working Minds",
+       "url": "https://workright.campaign.gov.uk/campaigns/working-minds/",
+       "source": "Work Right campaign (HSE, GOV.UK campaign site)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Use the 5 Rs to prevent work-related stress"
+      },
+      {
+       "type": "article",
+       "title": "Working Minds resources",
+       "url": "https://workright.campaign.gov.uk/working-minds/working-minds-resources/",
+       "source": "Work Right campaign (HSE, GOV.UK campaign site)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Useful tools and templates"
+      },
+      {
+       "type": "video",
+       "title": "Working Minds - Prevent stress before it starts",
+       "url": "https://www.youtube.com/watch?v=EnaXXAp0SQ4",
+       "source": "Health and Safety Executive (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 1,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "practice task",
+       "title": "Map a team's stress risks",
+       "instructions": "Use this made-up team: 7 administrators, a new system launched last month, two people off sick, and frequent last-minute rota changes. Make a table with the six Management Standards as rows. For each, write what might be going wrong, one sign you might see and one practical action. Write three open questions you would ask in a Talking Toolkit conversation with this team.",
+       "doneWhen": "Your table has all six standards with a sign and an action for each, and your questions are open questions.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does HSE define stress?",
+       "kind": "choice",
+       "options": [
+        "The adverse reaction people have to excessive pressures or other types of demand placed on them",
+        "A mental illness",
+        "Any hard work",
+        "A medical diagnosis made by a GP"
+       ],
+       "answer": "The adverse reaction people have to excessive pressures or other types of demand placed on them",
+       "explain": "This is HSE's definition."
+      },
+      {
+       "question": "What does HSE say employers have a legal duty to do about stress?",
+       "kind": "choice",
+       "options": [
+        "Do a risk assessment and act on it",
+        "Ignore it unless reported",
+        "Send every worker to a GP",
+        "Pay a stress allowance"
+       ],
+       "answer": "Do a risk assessment and act on it",
+       "explain": "HSE says to do a risk assessment and act on it."
+      },
+      {
+       "question": "Which is one of the six Management Standards?",
+       "kind": "choice",
+       "options": [
+        "Role",
+        "Salary",
+        "Location",
+        "Overtime pay"
+       ],
+       "answer": "Role",
+       "explain": "Role is one of the six."
+      },
+      {
+       "question": "What does the Control standard cover?",
+       "kind": "choice",
+       "options": [
+        "How much say the person has in the way they do their work",
+        "The office temperature",
+        "Who controls the budget",
+        "IT access controls"
+       ],
+       "answer": "How much say the person has in the way they do their work",
+       "explain": "This is HSE's description."
+      },
+      {
+       "question": "Which is a sign of stress in a team, according to HSE?",
+       "kind": "choice",
+       "options": [
+        "More sickness absence",
+        "Fewer complaints",
+        "Lower staff turnover",
+        "More holidays booked early"
+       ],
+       "answer": "More sickness absence",
+       "explain": "HSE lists more sickness absence."
+      },
+      {
+       "question": "When must a stress risk assessment be written down, according to HSE?",
+       "kind": "choice",
+       "options": [
+        "If you have five or more workers",
+        "Only if you have 100 workers",
+        "Never",
+        "Only after a tribunal claim"
+       ],
+       "answer": "If you have five or more workers",
+       "explain": "HSE says five or more workers."
+      },
+      {
+       "question": "What is the first of the Working Minds 5 Rs?",
+       "kind": "choice",
+       "options": [
+        "Reach out",
+        "Reflect",
+        "Respond",
+        "Make it routine"
+       ],
+       "answer": "Reach out",
+       "explain": "Reach out comes first."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Name the six Management Standards and give a one-line office example for each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Mental health awareness and looking after yourself",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can list the NHS's 5 steps to mental wellbeing.",
+      "By the end you can spot signs of work-related stress and burnout in yourself.",
+      "By the end you can explain your choices about telling your employer, using Acas guidance.",
+      "By the end you can support a colleague with a private, open conversation and know where urgent help is."
+     ],
+     "details": "## Five steps to wellbeing\n\nThe NHS page [5 steps to mental wellbeing](https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/) says: \"Evidence suggests there are 5 steps you can take to improve your mental health and wellbeing.\" The five steps are:\n\n1. Connect with other people\n2. Be physically active\n3. Learn new skills\n4. Help other people\n5. Pay attention to the present moment (mindfulness)\n\n## Signs of work-related stress in yourself\n\nThe NHS Every Mind Matters page [Work-related stress](https://www.nhs.uk/every-mind-matters/lifes-challenges/work-related-stress/) says: \"Many people experience work-related stress at some point.\" It groups signs into emotions, thoughts and behaviour. Examples include feeling withdrawn, losing motivation, \"jumping to conclusions without having all the facts\", working longer hours or weekends, and taking more time off work.\n\nHSE's page [Work-related stress and how to manage it](https://www.hse.gov.uk/stress/help-for-workers.htm) says: \"But stress is not a weakness and can happen to anyone.\" It says that if you feel signs of stress at work, \"it is important to talk to someone, for example your manager.\"\n\n## Managing stress at work\n\nThe Every Mind Matters page suggests:\n\n- **Work out what you find stressful.** For example, ask yourself whether you have too much to do or whether there is a lot of change.\n- **Focus on what you can change.** You may not be able to change a colleague's behaviour, but you may be able to change how you respond, set boundaries or ask your manager for support.\n- **Talk to someone you trust.** This could be your manager, a colleague, your wellbeing or HR team, or a friend or family member.\n- **Set boundaries.** The page says: \"Boundaries are limits you set to protect your time, energy and wellbeing.\" Ideas include taking breaks, finishing work on time and switching off work notifications outside your working hours.\n\nThe page also explains burnout: \"Burnout is physical and emotional exhaustion.\" It says: \"Burnout can be caused by long-term stress, but they are not the same.\"\n\n## Telling your employer\n\nThe Acas page [Looking after yourself - Supporting mental health at work](https://www.acas.org.uk/supporting-mental-health-workplace/looking-after-your-mental-health) says: \"If you have a mental health problem, it's up to you whether you disclose it to your manager and at what stage.\" It says it can be a good idea to talk early, because your manager might be able to help, for example with extra breaks or a changed start and finish time.\n\nAcas also says: \"Employers have a 'duty of care'. This means they must do all they reasonably can to support your health, safety and wellbeing.\" Some organisations offer counselling through an employee assistance programme (EAP).\n\nThe Acas page [Mental health and the law - Supporting mental health at work](https://www.acas.org.uk/supporting-mental-health-workplace) says: \"Employers must treat mental and physical health as equally important.\" It also says poor mental health can be considered a disability under the Equality Act 2010 in some cases. If so, the employer must make reasonable adjustments.\n\n## Supporting a colleague\n\nThe Acas page [Talking about mental health - Supporting mental health at work](https://www.acas.org.uk/supporting-mental-health-workplace/managing-your-employees-mental-health-at-work) gives managers advice that also helps colleagues. To help the person feel comfortable, you should \"talk to them in private\", be flexible about when and where you talk, and be positive and supportive. During the conversation:\n\n- \"listen carefully to what they say\"\n- try to find the cause, for example \"by keeping questions open ended\"\n- think about ways to help\n- reassure them that you will help them get support\n\nAcas says you should not share what they tell you without their permission, unless there is a good reason to. Acas also says: \"You should not be expected to be an expert in mental health.\"\n\n## When help is urgent\n\nThe NHS page [Where to get urgent help for mental health](https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/) says: \"If you need help for a mental health crisis or emergency, you should get immediate expert advice and assessment.\" It says to get advice from NHS 111 or ask for an urgent GP appointment if you need urgent help. It says to call 999 or go to A&E now if someone's life is at risk or you do not feel you can keep yourself or someone else safe. It adds: \"A mental health emergency should be taken as seriously as a physical one.\"\n\n## Why it matters for jobs\n\nAcas says: \"The sooner an employer becomes aware of a mental health problem, the sooner they can provide help and support.\" Course suggestion: in team leader and HR support roles, being able to hold a calm, private conversation and point to support is a practical skill.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find your organisation's staff health and wellbeing offer and any employee assistance programme.\n2. Save the NHS urgent help page in your browser bookmarks.\n3. Use the five steps to plan one small action a week, such as a walk at lunch.\n4. If a colleague seems withdrawn, offer a private chat and listen.\n\n**In a corporate office:**\n\n1. Check whether your employer has an EAP, mental health champions or a wellbeing network.\n2. Set two boundaries from the Every Mind Matters list, such as switching off notifications after work.\n3. If you manage people, follow the Acas conversation steps.\n4. Keep what a colleague tells you confidential unless there is a good reason not to.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Mental wellbeing",
+       "definition": "In this course: how you feel and cope day to day, which the NHS 5 steps aim to improve."
+      },
+      {
+       "term": "Burnout",
+       "definition": "Physical and emotional exhaustion, which can be caused by long-term stress (NHS)."
+      },
+      {
+       "term": "Boundaries",
+       "definition": "Limits you set to protect your time, energy and wellbeing (NHS)."
+      },
+      {
+       "term": "Duty of care",
+       "definition": "An employer's duty to do all they reasonably can to support your health, safety and wellbeing (Acas)."
+      },
+      {
+       "term": "Employee assistance programme (EAP)",
+       "definition": "A scheme through which some organisations offer counselling (Acas)."
+      },
+      {
+       "term": "Mental health champion",
+       "definition": "Someone at work who leads on changing attitudes to mental health (Acas)."
+      }
+     ],
+     "example": "A made-up finance assistant, Worker C, has been working weekends to clear a backlog and feels exhausted.\n\n1. **Notice the signs.** She sees she is working longer hours and losing motivation. Why: the NHS lists both as signs of work-related stress.\n2. **Work out the cause.** She writes down that a new invoice system doubled her checks. Why: the NHS suggests working out what you find stressful.\n3. **Talk to someone.** She asks her manager for a private chat. Why: HSE says it is important to talk to someone, for example your manager.\n4. **Agree changes.** They agree a clear priority list and no weekend work. Why: the NHS suggests agreeing realistic deadlines and workloads.\n5. **Use support.** Her manager mentions the company EAP. Why: Acas says some organisations offer counselling through an EAP.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "5 steps to mental wellbeing",
+       "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/",
+       "source": "NHS website",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Work-related stress",
+       "url": "https://www.nhs.uk/every-mind-matters/lifes-challenges/work-related-stress/",
+       "source": "NHS website",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "How can I manage stress at work?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Talking about mental health - Supporting mental health at work",
+       "url": "https://www.acas.org.uk/supporting-mental-health-workplace/managing-your-employees-mental-health-at-work",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "During the conversation",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Looking after yourself - Supporting mental health at work",
+       "url": "https://www.acas.org.uk/supporting-mental-health-workplace/looking-after-your-mental-health",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Talking to your manager",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Where to get urgent help for mental health",
+       "url": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
+       "source": "NHS website",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Work-related stress and how to manage it",
+       "url": "https://www.hse.gov.uk/stress/help-for-workers.htm",
+       "source": "Health and Safety Executive (HSE)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "5. Help for workers on stress at work"
+      },
+      {
+       "type": "article",
+       "title": "Mental health and the law - Supporting mental health at work",
+       "url": "https://www.acas.org.uk/supporting-mental-health-workplace",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "The law on mental health"
+      },
+      {
+       "type": "video",
+       "title": "Does your workplace support your mental health and wellbeing?",
+       "url": "https://www.youtube.com/watch?v=yQR1_sipQ-g",
+       "source": "Acas (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 4,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "practice task",
+       "title": "Write a personal wellbeing and boundaries plan",
+       "instructions": "Write a one-page plan for a made-up office worker. Add one action for each of the NHS 5 steps, two boundaries from the Every Mind Matters page, and the support routes they could use at work. Add where to get urgent help, using the NHS page. Add five open questions a manager could use, following the Acas conversation advice.",
+       "doneWhen": "Your plan has an action for all 5 steps, two boundaries, support routes and urgent help routes, and your questions are open.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which is one of the NHS 5 steps to mental wellbeing?",
+       "kind": "choice",
+       "options": [
+        "Learn new skills",
+        "Work longer hours",
+        "Avoid other people",
+        "Skip breaks"
+       ],
+       "answer": "Learn new skills",
+       "explain": "Learn new skills is step 3."
+      },
+      {
+       "question": "What does HSE say about stress?",
+       "kind": "choice",
+       "options": [
+        "Stress is not a weakness and can happen to anyone",
+        "Stress only affects managers",
+        "Stress is always caused by home life",
+        "Stress is a weakness"
+       ],
+       "answer": "Stress is not a weakness and can happen to anyone",
+       "explain": "HSE says this on its help for workers page."
+      },
+      {
+       "question": "How does the NHS describe burnout?",
+       "kind": "choice",
+       "options": [
+        "Physical and emotional exhaustion",
+        "A short bad day",
+        "A type of holiday",
+        "A physical injury only"
+       ],
+       "answer": "Physical and emotional exhaustion",
+       "explain": "This is the NHS description."
+      },
+      {
+       "question": "According to Acas, who decides whether to disclose a mental health problem to a manager?",
+       "kind": "choice",
+       "options": [
+        "You do",
+        "Your manager",
+        "HR",
+        "Your GP"
+       ],
+       "answer": "You do",
+       "explain": "Acas says it is up to you whether and when to disclose."
+      },
+      {
+       "question": "What does Acas say about mental and physical health?",
+       "kind": "choice",
+       "options": [
+        "Employers must treat them as equally important",
+        "Physical health always comes first",
+        "Mental health is not the employer's concern",
+        "Only physical health is covered by law"
+       ],
+       "answer": "Employers must treat them as equally important",
+       "explain": "Acas says employers must treat them as equally important."
+      },
+      {
+       "question": "Which is one Acas tip for a conversation about mental health?",
+       "kind": "choice",
+       "options": [
+        "Talk to them in private",
+        "Talk in front of the team",
+        "Keep it as short as possible",
+        "Use closed questions only"
+       ],
+       "answer": "Talk to them in private",
+       "explain": "Acas says to talk to them in private."
+      },
+      {
+       "question": "What does the NHS urgent help page say to do if someone's life is at risk?",
+       "kind": "choice",
+       "options": [
+        "Call 999 or go to A&E now",
+        "Wait for a GP appointment next month",
+        "Send an email to HR",
+        "Post on social media"
+       ],
+       "answer": "Call 999 or go to A&E now",
+       "explain": "The NHS page says call 999 or go to A&E."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Role-play opening a private, supportive conversation with a made-up colleague who seems withdrawn, using two open questions.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers health and safety basics and screen work, work-related stress and the Management Standards, and mental health awareness. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 2 capstone: a team wellbeing check",
+       "instructions": "Using made-up details only, write a one-page wellbeing check for a small office team. Include a short risk assessment using HSE's five steps, a table of the six Management Standards with one question each, the NHS 5 steps as team ideas, and where people can get support and urgent help.",
+       "doneWhen": "Your check has all four parts, uses plain words and cites the HSE, NHS or Acas page for each part.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under section 2 of the 1974 Act, what must every employer ensure, so far as is reasonably practicable?",
+       "kind": "choice",
+       "options": [
+        "The health, safety and welfare at work of all employees",
+        "Free lunches for staff",
+        "A pay rise every year",
+        "Home working for all"
+       ],
+       "answer": "The health, safety and welfare at work of all employees",
+       "explain": "This is the general duty in section 2.",
+       "topic": "Health and safety basics: risk assessment and screen work"
+      },
+      {
+       "question": "What does section 7 say every employee must take?",
+       "kind": "choice",
+       "options": [
+        "Reasonable care for the health and safety of themselves and others",
+        "A first aid course",
+        "A yearly eye test",
+        "Responsibility for the risk assessment"
+       ],
+       "answer": "Reasonable care for the health and safety of themselves and others",
+       "explain": "Section 7 sets out employees' general duties.",
+       "topic": "Health and safety basics: risk assessment and screen work"
+      },
+      {
+       "question": "Under the 1999 Regulations, what is the minimum HSE says employers must do?",
+       "kind": "choice",
+       "options": [
+        "Identify hazards, decide the risk and take action",
+        "Hire a consultant",
+        "Buy insurance only",
+        "Write a 50-page manual"
+       ],
+       "answer": "Identify hazards, decide the risk and take action",
+       "explain": "HSE lists these three things.",
+       "topic": "Health and safety basics: risk assessment and screen work"
+      },
+      {
+       "question": "What does HSE say 'reasonably practicable' involves?",
+       "kind": "choice",
+       "options": [
+        "Balancing the level of risk against the money, time or trouble of controlling it",
+        "Removing every possible risk",
+        "Ignoring small risks",
+        "Doing what is cheapest"
+       ],
+       "answer": "Balancing the level of risk against the money, time or trouble of controlling it",
+       "explain": "This is HSE's explanation.",
+       "topic": "Health and safety basics: risk assessment and screen work"
+      },
+      {
+       "question": "Does the DSE law apply to home workers, according to HSE?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No",
+        "Only in Scotland",
+        "Only for managers"
+       ],
+       "answer": "Yes",
+       "explain": "HSE lists home workers.",
+       "topic": "Health and safety basics: risk assessment and screen work"
+      },
+      {
+       "question": "What must an employer do for DSE users, according to HSE?",
+       "kind": "choice",
+       "options": [
+        "Provide training and information",
+        "Ban breaks",
+        "Buy standing desks for all",
+        "Limit screen size"
+       ],
+       "answer": "Provide training and information",
+       "explain": "HSE lists providing training and information.",
+       "topic": "Health and safety basics: risk assessment and screen work"
+      },
+      {
+       "question": "What is the last of HSE's five steps?",
+       "kind": "choice",
+       "options": [
+        "Review the controls",
+        "Identify hazards",
+        "Assess the risks",
+        "Record your findings"
+       ],
+       "answer": "Review the controls",
+       "explain": "Review the controls is step five.",
+       "topic": "Health and safety basics: risk assessment and screen work"
+      },
+      {
+       "question": "According to HSE, is stress an illness?",
+       "kind": "choice",
+       "options": [
+        "No, but it can make you ill",
+        "Yes, always",
+        "Only if it lasts a year",
+        "Only for managers"
+       ],
+       "answer": "No, but it can make you ill",
+       "explain": "HSE says stress is not an illness, but it can make you ill.",
+       "topic": "Work-related stress and the Management Standards"
+      },
+      {
+       "question": "What does the Demands standard include?",
+       "kind": "choice",
+       "options": [
+        "Workload, work patterns and the work environment",
+        "Pay and pensions",
+        "Holiday rules",
+        "Car parking"
+       ],
+       "answer": "Workload, work patterns and the work environment",
+       "explain": "This is HSE's description of Demands.",
+       "topic": "Work-related stress and the Management Standards"
+      },
+      {
+       "question": "What does the Change standard cover?",
+       "kind": "choice",
+       "options": [
+        "How organisational change is managed and communicated",
+        "Changing desks every day",
+        "Exchange rates",
+        "Uniform changes"
+       ],
+       "answer": "How organisational change is managed and communicated",
+       "explain": "This is HSE's description of Change.",
+       "topic": "Work-related stress and the Management Standards"
+      },
+      {
+       "question": "What share of work-related ill health did stress, depression or anxiety account for in 2025/26, according to Working Minds?",
+       "kind": "choice",
+       "options": [
+        "Almost half (49%)",
+        "About 5%",
+        "About 90%",
+        "None"
+       ],
+       "answer": "Almost half (49%)",
+       "explain": "The Working Minds page gives 49%.",
+       "topic": "Work-related stress and the Management Standards"
+      },
+      {
+       "question": "What does HSE say the Management Standards tools and guidance cost?",
+       "kind": "choice",
+       "options": [
+        "They are free",
+        "A yearly licence fee",
+        "A charge per worker",
+        "They are only for HSE inspectors"
+       ],
+       "answer": "They are free",
+       "explain": "HSE says the tools and guidance are free.",
+       "topic": "Work-related stress and the Management Standards"
+      },
+      {
+       "question": "What warning does HSE give about the Talking Toolkits?",
+       "kind": "choice",
+       "options": [
+        "They should not be used in isolation as your only measure",
+        "They must not be used in the NHS",
+        "They replace risk assessment",
+        "They are only for large firms"
+       ],
+       "answer": "They should not be used in isolation as your only measure",
+       "explain": "HSE says they should not be the only measure.",
+       "topic": "Work-related stress and the Management Standards"
+      },
+      {
+       "question": "Which Working Minds step means reviewing what has worked?",
+       "kind": "choice",
+       "options": [
+        "Reflect",
+        "Reach out",
+        "Recognise",
+        "Respond"
+       ],
+       "answer": "Reflect",
+       "explain": "Reflect is about reviewing what has worked.",
+       "topic": "Work-related stress and the Management Standards"
+      },
+      {
+       "question": "Which NHS step is about mindfulness?",
+       "kind": "choice",
+       "options": [
+        "Pay attention to the present moment",
+        "Be physically active",
+        "Help other people",
+        "Connect with other people"
+       ],
+       "answer": "Pay attention to the present moment",
+       "explain": "Step 5 is about mindfulness.",
+       "topic": "Mental health awareness and looking after yourself"
+      },
+      {
+       "question": "Which is a behaviour sign of work-related stress on the NHS page?",
+       "kind": "choice",
+       "options": [
+        "Working longer hours or weekends",
+        "Taking regular breaks",
+        "Finishing on time",
+        "Sleeping well"
+       ],
+       "answer": "Working longer hours or weekends",
+       "explain": "The NHS lists working longer hours or weekends.",
+       "topic": "Mental health awareness and looking after yourself"
+      },
+      {
+       "question": "How does the NHS say burnout relates to stress?",
+       "kind": "choice",
+       "options": [
+        "Burnout can be caused by long-term stress, but they are not the same",
+        "They are the same thing",
+        "Burnout causes stress only",
+        "They are unrelated"
+       ],
+       "answer": "Burnout can be caused by long-term stress, but they are not the same",
+       "explain": "This is the NHS's wording.",
+       "topic": "Mental health awareness and looking after yourself"
+      },
+      {
+       "question": "Through what scheme do some organisations offer counselling, according to Acas?",
+       "kind": "choice",
+       "options": [
+        "An employee assistance programme (EAP)",
+        "A pension scheme",
+        "A payroll scheme",
+        "A bonus scheme"
+       ],
+       "answer": "An employee assistance programme (EAP)",
+       "explain": "Acas names the EAP.",
+       "topic": "Mental health awareness and looking after yourself"
+      },
+      {
+       "question": "What does Acas say about being an expert?",
+       "kind": "choice",
+       "options": [
+        "You should not be expected to be an expert in mental health",
+        "Managers must be qualified counsellors",
+        "Only doctors may talk about mental health",
+        "Colleagues must diagnose each other"
+       ],
+       "answer": "You should not be expected to be an expert in mental health",
+       "explain": "Acas says you should not be expected to be an expert.",
+       "topic": "Mental health awareness and looking after yourself"
+      },
+      {
+       "question": "Where does the NHS say to get advice if you need urgent help for your mental health?",
+       "kind": "choice",
+       "options": [
+        "NHS 111 or an urgent GP appointment",
+        "Your bank",
+        "A job centre",
+        "Your landlord"
+       ],
+       "answer": "NHS 111 or an urgent GP appointment",
+       "explain": "The NHS urgent help page says this.",
+       "topic": "Mental health awareness and looking after yourself"
+      },
+      {
+       "question": "What does Acas say about sharing what a colleague tells you?",
+       "kind": "choice",
+       "options": [
+        "Do not share it without their permission, unless there is a good reason to",
+        "Share it with the whole team",
+        "Always tell HR straight away",
+        "Post it in the team chat"
+       ],
+       "answer": "Do not share it without their permission, unless there is a good reason to",
+       "explain": "Acas covers confidentiality this way.",
+       "topic": "Mental health awareness and looking after yourself"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

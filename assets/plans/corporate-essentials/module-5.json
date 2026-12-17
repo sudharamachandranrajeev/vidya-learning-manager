@@ -1,0 +1,879 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Corporate essentials and workplace awareness",
+  "goal": "Build the everyday skills and awareness every employer expects: equality and workplace rights, health and wellbeing, plain English and accessibility, communication, business cases, budgets and Agile.",
+  "overview": {
+   "job": "Any office, admin, project or support role, in the NHS or a company",
+   "personSpec": [
+    "Applies the Equality Act 2010 and supports reasonable adjustments",
+    "Knows the basics of contracts, flexible working, grievances and recent changes to employment law",
+    "Works safely: risk assessment, screen work, stress and mental health awareness",
+    "Writes in plain English and makes accessible documents",
+    "Communicates clearly in emails, meetings, presentations and feedback",
+    "Writes a simple business case, tracks a budget and works in an Agile team"
+   ],
+   "entryLevel": "No experience needed.",
+   "hours": 19.5,
+   "schedule": "At 8 to 10 hours a week, about two to three weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 3.5 hours\n- Module 5: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Read your employer's equality, wellbeing and flexible working policies, finish its mandatory training, and ask your manager how business cases and budgets are approved in your team.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "5. Business cases, budgets and Agile",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers business cases using HM Treasury's Five Case Model and proportionality guidance, then simple budget tracking with a made-up tracker and Managing Public Money. Finally it covers Scrum from the free Scrum Guide and agile practice from the GOV.UK Service Manual, with a practical stand-up and retrospective. Sources are HM Treasury (GOV.UK), the GOV.UK Service Manual, Scrum Guides and Scrum.org (YouTube), checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m5-l1",
+     "title": "Business cases and the Five Case Model",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can name and describe the five cases in the Five Case Model.",
+      "By the end you can explain business as usual, SMART objectives and critical success factors.",
+      "By the end you can list the options a business case should always include.",
+      "By the end you can write a one-page Business Justification Case for a small proposal."
+     ],
+     "details": "## What a business case is for\n\nHM Treasury's guidance [Proportionality: Guidance for business cases](https://www.gov.uk/government/publications/developing-proportionate-business-cases/proportionality-guidance-for-business-cases) says: \"Business cases form the basis of UK public spending decisions.\" It also says a business case should be proportionate: \"it should contain enough detail to support sound decision making but take no more time and resource than necessary.\"\n\nThe effort should reflect the proposal's scale, cost, complexity and risk.\n\n## The Five Case Model\n\nThe Green Book [The Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) says: \"The Five Case Model is a framework for developing business cases.\" Its Table 2 describes each case:\n\n| Case | What it covers (Green Book wording) |\n|---|---|\n| Strategic | \"This sets out the rationale and objectives for the intervention.\" |\n| Economic | Sets out the longlist and shortlist of options and \"identifies the preferred option that delivers the best value for money.\" |\n| Commercial | \"This describes how the government will source the inputs required for delivering the preferred option.\" |\n| Financial | \"This is concerned with the affordability of the proposal for the public bodies involved.\" |\n| Management | \"This sets out the practical arrangements for implementation.\" |\n\n## Key ideas in the strategic case\n\n**Business as usual (BAU).** The Green Book defines BAU as \"the outcome that is expected if current arrangements continue and the proposal is not implemented.\" It adds: \"BAU does not mean doing nothing.\"\n\n**SMART objectives.** The Green Book says: \"The objectives of a proposal must be SMART.\" In the Green Book, SMART means \"specific, measurable, achievable, realistic, and time-limited\". Note that Acas uses slightly different words (relevant, time-bound), as you saw in Module 4. Use the words your organisation's template uses.\n\n**Critical success factors.** The Green Book says these \"are the attributes that any potential option must have in order to deliver the objectives successfully.\"\n\n## Options\n\nThe proportionality guidance says options \"should always include the ‘business as usual’ (BAU), a ‘preferred way forward’ and a ‘do minimum’ where the preferred way forward is not the do minimum.\"\n\nThe Green Book recommends around five options for detailed shortlist appraisal, but the guidance says fewer may suit smaller proposals where there is a clear rationale.\n\n## Small proposals: the Business Justification Case\n\nThe guidance says: \"Small, straightforward proposals may only need a single-stage Business Justification Case (BJC). This covers all five cases in a single document and can be considered at one approval point.\"\n\nHM Treasury's page [The Green Book: templates and support material](https://www.gov.uk/government/publications/the-green-book-templates-and-support-material) includes a \"Template for low cost and risk Business Justification Case\". The guidance also says many public bodies have developed their own templates. If your organisation has one, use it.\n\n## Keep it short and clear\n\nThe guidance gives ten guidelines. The first is: \"Business cases should be no longer or more detailed than necessary\". It says: \"Business cases should be clear and concise.\" Another guideline is \"Say it once, in the right place\".\n\nOn AI tools, it says: \"AI should support rather than replace the thinking and judgement that underpin a high-quality business case.\" It adds that practitioners should check AI outputs thoroughly. The Vidya course *AI at work, safely* covers this in more depth.\n\n## Why it matters for jobs\n\nHM Treasury's training page [Access to training and accreditation in best practice business cases](https://www.gov.uk/government/publications/the-green-book-training/access-to-training-and-accreditation-in-best-practice-business-cases--2) says the UK government requires all officials who develop, review or approve spending proposals to receive training and accreditation through the Better Business Cases programme. It lists two courses, Foundation and Practitioner, each ending in an exam. Course note: the page lists training providers on a separate Better Business Cases webpage; check costs there.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask your manager or finance team which business case template your organisation uses.\n2. Write the case for change and SMART objectives first.\n3. Include BAU, a do minimum and your preferred way forward.\n4. Ask a finance colleague to check the cost figures before you submit.\n\n**In a corporate office:**\n\n1. Find your company's investment or project approval template.\n2. Fit the five cases into it, even if the headings differ.\n3. Keep the main document short and put detail in an appendix only if it helps the decision.\n4. Ask the decision maker early what they need to see.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Five Case Model",
+       "definition": "A framework for developing business cases, with strategic, economic, commercial, financial and management cases (HM Treasury Green Book)."
+      },
+      {
+       "term": "Business as usual (BAU)",
+       "definition": "The outcome that is expected if current arrangements continue and the proposal is not implemented (HM Treasury Green Book)."
+      },
+      {
+       "term": "SMART objective (Green Book)",
+       "definition": "An objective which is specific, measurable, achievable, realistic, and time-limited (HM Treasury Green Book)."
+      },
+      {
+       "term": "Critical success factors",
+       "definition": "The attributes that any potential option must have in order to deliver the objectives successfully (HM Treasury Green Book)."
+      },
+      {
+       "term": "Business Justification Case (BJC)",
+       "definition": "A single-stage business case for small, straightforward proposals that covers all five cases in one document (HM Treasury)."
+      },
+      {
+       "term": "Preferred way forward",
+       "definition": "The shortlisted option expected to achieve the best value for money (HM Treasury Green Book)."
+      }
+     ],
+     "example": "A made-up team wants a shared online tracker for room bookings, replacing a paper diary.\n\n1. **Strategic case.** Case for change: double bookings happen about twice a week. Objective: cut double bookings to zero within 3 months. Why: the Green Book says objectives must be SMART.\n2. **Options.** BAU (keep the diary), do minimum (a shared spreadsheet), preferred way forward (a booking tool already licensed by the organisation). Why: the guidance says options should always include BAU, a preferred way forward and a do minimum.\n3. **Economic case.** Compare time saved and errors avoided for each option. Why: the economic case identifies the option with the best value for money.\n4. **Commercial and financial cases.** No new purchase is needed; set-up takes 2 days of staff time. Why: the financial case is about affordability.\n5. **Management case.** Owner, go-live date, training plan and a review after 3 months. Why: the management case sets out the practical arrangements for implementation.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Proportionality: Guidance for business cases",
+       "url": "https://www.gov.uk/government/publications/developing-proportionate-business-cases/proportionality-guidance-for-business-cases",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20,
+       "section": "4. Use the right type of business case for the proposal",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Green Book (2026)",
+       "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Table 2. The Five Case Model",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Green Book: templates and support material",
+       "url": "https://www.gov.uk/government/publications/the-green-book-templates-and-support-material",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Access to training and accreditation in best practice business cases",
+       "url": "https://www.gov.uk/government/publications/the-green-book-training/access-to-training-and-accreditation-in-best-practice-business-cases--2",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Better Business Cases"
+      },
+      {
+       "type": "practice task",
+       "title": "Write a one-page business case for a new tracker tool",
+       "instructions": "Use this made-up case: your team tracks 300 equipment loans a month on paper and loses about 10 items a month. Write a one-page Business Justification Case for a new tracker tool. Use the five cases as headings. Include a case for change, two SMART objectives, three options (BAU, do minimum, preferred way forward), a made-up cost table and a short management plan. Add one critical success factor and show which options meet it.",
+       "doneWhen": "Your page uses all five cases, includes BAU, a do minimum and a preferred way forward, has SMART objectives, and uses only made-up figures.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the Green Book say the Five Case Model is?",
+       "kind": "choice",
+       "options": [
+        "A framework for developing business cases",
+        "A procurement law",
+        "A type of spreadsheet",
+        "A risk register"
+       ],
+       "answer": "A framework for developing business cases",
+       "explain": "This is the Green Book's opening sentence on the model."
+      },
+      {
+       "question": "Which case is concerned with the affordability of the proposal?",
+       "kind": "choice",
+       "options": [
+        "Financial case",
+        "Strategic case",
+        "Commercial case",
+        "Management case"
+       ],
+       "answer": "Financial case",
+       "explain": "Table 2 says the financial case is concerned with affordability."
+      },
+      {
+       "question": "Which case sets out the rationale and objectives for the intervention?",
+       "kind": "choice",
+       "options": [
+        "Strategic case",
+        "Economic case",
+        "Financial case",
+        "Commercial case"
+       ],
+       "answer": "Strategic case",
+       "explain": "Table 2 says this about the strategic case."
+      },
+      {
+       "question": "What does the Green Book say about business as usual?",
+       "kind": "choice",
+       "options": [
+        "BAU does not mean doing nothing",
+        "BAU means stopping all work",
+        "BAU is always the preferred option",
+        "BAU is optional"
+       ],
+       "answer": "BAU does not mean doing nothing",
+       "explain": "The Green Book says this directly."
+      },
+      {
+       "question": "In the Green Book, what does the R in SMART stand for?",
+       "kind": "choice",
+       "options": [
+        "Realistic",
+        "Relevant",
+        "Rapid",
+        "Reviewed"
+       ],
+       "answer": "Realistic",
+       "explain": "The Green Book uses specific, measurable, achievable, realistic, and time-limited."
+      },
+      {
+       "question": "Which options should a business case always include, according to the proportionality guidance?",
+       "kind": "choice",
+       "options": [
+        "Business as usual, a preferred way forward and a do minimum",
+        "Only the preferred option",
+        "At least 20 options",
+        "Only options from consultants"
+       ],
+       "answer": "Business as usual, a preferred way forward and a do minimum",
+       "explain": "The guidance lists these three, with a do minimum where the preferred way forward is not the do minimum."
+      },
+      {
+       "question": "What may small, straightforward proposals only need?",
+       "kind": "choice",
+       "options": [
+        "A single-stage Business Justification Case",
+        "Three separate business cases",
+        "No business case at all",
+        "A consultant's report"
+       ],
+       "answer": "A single-stage Business Justification Case",
+       "explain": "The guidance says a BJC covers all five cases in a single document."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d1",
+       "question": "Explain the five cases of the Five Case Model in one sentence each, using a made-up proposal.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-l2",
+     "title": "Budgets and simple budget tracking",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain the duty to use public money responsibly.",
+      "By the end you can describe what a financial case should show.",
+      "By the end you can build a simple budget tracker with budget, actual, committed, forecast and variance.",
+      "By the end you can explain and flag a budget variance."
+     ],
+     "details": "## Why budgets matter\n\nHM Treasury's page [Managing public money](https://www.gov.uk/government/publications/managing-public-money) says: \"Public servants have a demanding fiduciary duty to use public money responsibly.\" It also says: \"Much of what managing public money requires is just good common sense, or sound financial management.\"\n\n## The financial case\n\nThe proportionality guidance [Proportionality: Guidance for business cases](https://www.gov.uk/government/publications/developing-proportionate-business-cases/proportionality-guidance-for-business-cases) says the financial case \"should give decision makers a clear view of the financial implications of the proposal, how it will be funded and whether it is affordable.\" Practitioners should set out the cost of the preferred option \"with appropriate breakdowns by financial year and source of funding\".\n\nIt also says: \"Decision makers should not have to perform calculations, or piece together information from different parts of the business case, to understand the exact cost of the proposal.\"\n\nHM Treasury's templates page [The Green Book: templates and support material](https://www.gov.uk/government/publications/the-green-book-templates-and-support-material) includes a \"Template Financial Annex 1 – all Business Justification Cases\" spreadsheet.\n\n## Value for money\n\nThe Green Book [The Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) says: \"Value for money is the balanced judgement about the optimal use of public resources to achieve the objectives of a proposal.\" Its factors include the costs and benefits, the public sector financial impact, and risk and uncertainty.\n\nIt also says: \"Options that do not deliver a proposal’s objectives cannot represent value for money.\"\n\n## Simple budget tracking\n\nIn this course, these terms are used for a simple team budget:\n\n- **Budget:** the amount agreed for a period, for example a year or a month.\n- **Actual:** what has really been spent so far.\n- **Committed:** money promised, for example by an order, but not yet paid.\n- **Variance:** budget minus actual (and committed, if you track it).\n- **Forecast:** what you expect to spend by the end of the period.\n\nCourse suggestion: a simple tracker has one row per budget line and these columns:\n\n| Budget line | Annual budget | Spent to date | Committed | Forecast year end | Variance |\n|---|---|---|---|---|---|\n| Stationery | £1,200 | £700 | £100 | £1,150 | £50 |\n| Training | £3,000 | £2,600 | £500 | £3,100 | -£100 |\n| Equipment | £2,000 | £400 | £0 | £1,800 | £200 |\n\nAll figures are made up. In this course's table, variance is annual budget minus forecast year end. A negative variance means a forecast overspend.\n\n## Good habits\n\nCourse suggestion:\n\n1. **Update monthly.** Use the finance report or ledger your organisation provides.\n2. **Explain big variances.** Write one line on why, for example 'Two extra course places approved in June'.\n3. **Flag early.** Tell your budget holder as soon as a forecast overspend appears.\n4. **Keep evidence.** Store order numbers and invoices where your organisation's process says.\n5. **Show totals clearly,** so nobody has to add figures up themselves, as the guidance above advises for decision makers.\n\nThe Vidya course *Data skills at work: Excel, Power BI and SQL* covers spreadsheet formulas, such as SUM and simple charts, in more depth.\n\n## Why it matters for jobs\n\nManaging Public Money sets out the duty to use public money responsibly. Course suggestion: if a job advert asks for budget monitoring and you track a small budget, mention it in applications with the size and what you did when a variance appeared.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask your budget holder which cost centre and budget lines you can see.\n2. Match each order to a budget line when you raise it.\n3. Compare the monthly finance report with your tracker and note any differences.\n4. Tell your budget holder about any forecast overspend straight away.\n\n**In a corporate office:**\n\n1. Ask finance for the budget for your team or project.\n2. Build a tracker with budget, spent, committed, forecast and variance columns.\n3. Review it monthly with your manager.\n4. Add a one-line reason for any variance above an agreed amount.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Value for money",
+       "definition": "The balanced judgement about the optimal use of public resources to achieve the objectives of a proposal (HM Treasury Green Book)."
+      },
+      {
+       "term": "Financial case",
+       "definition": "The part of a business case concerned with the affordability of the proposal for the public bodies involved (HM Treasury Green Book)."
+      },
+      {
+       "term": "Budget",
+       "definition": "In this course: the amount agreed for a period, for example a year or a month."
+      },
+      {
+       "term": "Committed spend",
+       "definition": "In this course: money promised, for example by an order, but not yet paid."
+      },
+      {
+       "term": "Forecast",
+       "definition": "In this course: what you expect to spend by the end of the period."
+      },
+      {
+       "term": "Variance",
+       "definition": "In this course: the difference between the budget and the forecast or actual spend; a negative variance means an overspend."
+      }
+     ],
+     "example": "A made-up admin officer tracks a £6,200 team budget.\n\n1. **Set up the tracker.** One row per budget line, with budget, spent, committed, forecast and variance. Why: Course suggestion: these columns give a full picture.\n2. **Update monthly.** She enters figures from the monthly finance report. Why: Course suggestion: update monthly from the official report.\n3. **Spot a variance.** Training shows a forecast overspend of £100. Why: In this course, a negative variance means a forecast overspend.\n4. **Explain and flag.** She writes 'One extra course place approved in June' and tells the budget holder. Why: Course suggestion: explain big variances and flag early.\n5. **Show totals.** She adds a total row so the manager does not need to add figures. Why: the guidance says decision makers should not have to perform calculations.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Managing public money",
+       "url": "https://www.gov.uk/government/publications/managing-public-money",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Proportionality: Guidance for business cases",
+       "url": "https://www.gov.uk/government/publications/developing-proportionate-business-cases/proportionality-guidance-for-business-cases",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "3.3 Financial case",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Green Book (2026)",
+       "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Box 1. Definition of value for money"
+      },
+      {
+       "type": "practice task",
+       "title": "Build a simple budget tracker",
+       "instructions": "Use this made-up data: a team has an annual budget of £5,000 split into stationery £800, travel £1,700, training £2,000 and equipment £500. By month 6 they have spent £450, £1,100, £900 and £300, with £200 committed on training. Build a tracker in a spreadsheet with budget, spent, committed, forecast year end and variance. Assume spending continues at the same monthly rate for the forecast, plus committed. Write a three-line note to the budget holder explaining the biggest variance and what you suggest.",
+       "doneWhen": "Your tracker has correct totals, a variance for each line, and the note names the biggest variance with a reason and a suggestion, using only made-up figures.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What duty does Managing Public Money say public servants have?",
+       "kind": "choice",
+       "options": [
+        "A demanding fiduciary duty to use public money responsibly",
+        "A duty to spend the whole budget",
+        "No duty at all",
+        "A duty to avoid all spending"
+       ],
+       "answer": "A demanding fiduciary duty to use public money responsibly",
+       "explain": "Managing Public Money says this."
+      },
+      {
+       "question": "According to Managing Public Money, much of what it requires is what?",
+       "kind": "choice",
+       "options": [
+        "Just good common sense, or sound financial management",
+        "Advanced mathematics",
+        "Legal training",
+        "Secret rules"
+       ],
+       "answer": "Just good common sense, or sound financial management",
+       "explain": "The page says this."
+      },
+      {
+       "question": "How should the cost of the preferred option be broken down, according to the proportionality guidance?",
+       "kind": "choice",
+       "options": [
+        "By financial year and source of funding",
+        "By staff name",
+        "By postcode",
+        "It should not be broken down"
+       ],
+       "answer": "By financial year and source of funding",
+       "explain": "The guidance asks for appropriate breakdowns by financial year and source of funding."
+      },
+      {
+       "question": "What should decision makers not have to do, according to the guidance?",
+       "kind": "choice",
+       "options": [
+        "Perform calculations to understand the exact cost",
+        "Read the business case",
+        "Approve anything",
+        "Meet the team"
+       ],
+       "answer": "Perform calculations to understand the exact cost",
+       "explain": "The guidance says decision makers should not have to perform calculations."
+      },
+      {
+       "question": "In this course's tracker, what does a negative variance mean?",
+       "kind": "choice",
+       "options": [
+        "A forecast overspend",
+        "A forecast underspend",
+        "No spending",
+        "A data error"
+       ],
+       "answer": "A forecast overspend",
+       "explain": "In this course, variance is annual budget minus forecast year end."
+      },
+      {
+       "question": "What does the Green Book say about options that do not deliver a proposal's objectives?",
+       "kind": "choice",
+       "options": [
+        "They cannot represent value for money",
+        "They are always cheapest",
+        "They should be preferred",
+        "They are always BAU"
+       ],
+       "answer": "They cannot represent value for money",
+       "explain": "The Green Book says this in its definition of value for money."
+      },
+      {
+       "question": "What is committed spend, in this course?",
+       "kind": "choice",
+       "options": [
+        "Money promised, for example by an order, but not yet paid",
+        "Money already paid",
+        "The total budget",
+        "Money returned"
+       ],
+       "answer": "Money promised, for example by an order, but not yet paid",
+       "explain": "This is the course's working definition."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d2",
+       "question": "Explain a made-up £200 forecast overspend to a budget holder in three sentences.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-l3",
+     "title": "Agile and Scrum basics",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can describe Scrum's pillars, values, roles, events and artifacts.",
+      "By the end you can explain the core principles of agile used in UK government.",
+      "By the end you can run a 15-minute stand-up.",
+      "By the end you can host a simple retrospective and record actions."
+     ],
+     "details": "## What Scrum is\n\nThe Scrum Guide [Scrum Guide](https://scrumguides.org/scrum-guide.html) says: \"Scrum is a lightweight framework that helps people, teams and organizations generate value through adaptive solutions for complex problems.\" Its end note says: \"Scrum is free and offered in this Guide.\"\n\nScrum rests on three pillars: transparency, inspection and adaptation. The guide lists five values: \"Commitment, Focus, Openness, Respect, and Courage\".\n\n## The Scrum Team\n\nThe guide says: \"The Scrum Team consists of one Scrum Master, one Product Owner, and Developers.\" It adds that the team is \"typically 10 or fewer people\".\n\n- **Product Owner:** \"accountable for maximizing the value of the product resulting from the work of the Scrum Team.\"\n- **Scrum Master:** \"accountable for establishing Scrum as defined in the Scrum Guide.\"\n- **Developers:** \"the people in the Scrum Team that are committed to creating any aspect of a usable Increment each Sprint.\"\n\n## The events\n\n- **The Sprint.** Sprints are \"fixed length events of one month or less to create consistency.\" All other events happen inside the Sprint.\n- **Sprint Planning.** The team decides why the Sprint is valuable, what can be done and how.\n- **Daily Scrum.** \"The Daily Scrum is a 15-minute event for the Developers of the Scrum Team.\" It is held at the same time and place every working day of the Sprint.\n- **Sprint Review.** \"The purpose of the Sprint Review is to inspect the outcome of the Sprint and determine future adaptations.\"\n- **Sprint Retrospective.** \"The purpose of the Sprint Retrospective is to plan ways to increase quality and effectiveness.\" The guide says it is timeboxed to a maximum of three hours for a one-month Sprint.\n\n## The artifacts\n\n- **Product Backlog:** \"an emergent, ordered list of what is needed to improve the product.\"\n- **Sprint Backlog:** the Sprint Goal, the items selected for the Sprint and a plan for delivering the Increment.\n- **Increment** and the **Definition of Done.** The guide says the Definition of Done \"is a formal description of the state of the Increment when it meets the quality measures required for the product.\"\n\n## Agile in government\n\nThe GOV.UK Service Manual page [Core principles of agile](https://www.gov.uk/service-manual/agile-delivery/core-principles-agile) says: \"You must build and run your service using agile methods.\" Its core principles are: focus on user needs, deliver iteratively, keep improving how your team works, fail fast and learn quickly, and keep planning.\n\n## Running a stand-up\n\nThe page [Agile tools and techniques](https://www.gov.uk/service-manual/agile-delivery/agile-tools-techniques) says the standup is \"a short meeting that teams have every day.\" It says you should:\n\n- \"keep it to 15 minutes or less (if your team is very big, you might need a little longer)\"\n- \"hold the meeting at the same time every day\"\n- use a format and tools that let the whole team take part, including remote workers\n\n## Running a retrospective\n\nThe same page says: \"The point of a retro is to fix any problems in the team and to make sure you keep doing the things that are working.\" It suggests:\n\n1. One person hosts and decides on questions.\n2. \"Allow 60 to 90 minutes for the meeting\".\n3. Cover 3 or 4 topics, such as what went well, what went badly, what is puzzling the team and who the team wants to thank.\n4. Make a list of actions and assign them to people.\n5. \"You should aim to get the actions done before the next retro.\"\n\nIt says retros \"should have an open atmosphere where every member of the team can speak honestly\".\n\n## Free and paid learning\n\nThe Scrum Guide is free to read. Scrum.org's video (optional, 64 minutes) introduces the framework. Course note: this course could not open Scrum.org's certification pages, so no price is given here. If you want a Scrum certification, check the provider's own page for the price and any VAT. The Vidya courses *Project coordinator and administrator* and *PRINCE2 and project qualifications* cover other project roles and qualifications.\n\n## Why it matters for jobs\n\nThe GOV.UK Service Manual says government services must be built and run using agile methods. Course suggestion: if you join a digital or project team, being able to take part in stand-ups and retros from day one helps.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. If your team uses a board (for example Planner or a whiteboard), keep your cards up to date before the stand-up.\n2. In the stand-up, say what you did, what you will do and any blocker, in under a minute.\n3. In a retro, write one thing that went well and one thing to improve.\n4. Take one action from the retro and finish it before the next one.\n\n**In a corporate office:**\n\n1. Learn the names of the Scrum roles and events your team uses.\n2. Ask where the Product Backlog is and who orders it.\n3. Keep stand-ups to 15 minutes; take long discussions offline.\n4. Track retro actions on the team board.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Scrum",
+       "definition": "A lightweight framework that helps people, teams and organizations generate value through adaptive solutions for complex problems (Scrum Guide)."
+      },
+      {
+       "term": "Sprint",
+       "definition": "A fixed length event of one month or less, in which all the work of Scrum happens (Scrum Guide)."
+      },
+      {
+       "term": "Daily Scrum",
+       "definition": "A 15-minute event for the Developers of the Scrum Team, held at the same time and place every working day of the Sprint (Scrum Guide)."
+      },
+      {
+       "term": "Sprint Retrospective",
+       "definition": "An event whose purpose is to plan ways to increase quality and effectiveness (Scrum Guide)."
+      },
+      {
+       "term": "Product Backlog",
+       "definition": "An emergent, ordered list of what is needed to improve the product (Scrum Guide)."
+      },
+      {
+       "term": "Definition of Done",
+       "definition": "A formal description of the state of the Increment when it meets the quality measures required for the product (Scrum Guide)."
+      },
+      {
+       "term": "Standup",
+       "definition": "A short meeting that teams have every day to discuss what they are working on and any problems or dependencies (GOV.UK Service Manual)."
+      }
+     ],
+     "example": "A made-up team of five is building a shared tracker for equipment loans in two-week Sprints.\n\n1. **Sprint Planning.** They pick the goal 'Staff can book a laptop online' and choose four backlog items. Why: the Scrum Guide says Sprint Planning covers why, what and how.\n2. **Daily stand-up.** Each day at 9:30 they meet for no more than 15 minutes. Why: the Service Manual says keep it to 15 minutes or less at the same time every day.\n3. **Sprint Review.** They show the booking screen to the office manager. Why: the Scrum Guide says the review inspects the outcome of the Sprint.\n4. **Retrospective.** The host asks what went well, what went badly and who to thank. Why: the Service Manual suggests these topics.\n5. **Actions.** They agree two actions with owners, to finish before the next retro. Why: the Service Manual says aim to get the actions done before the next retro.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Scrum Guide",
+       "url": "https://scrumguides.org/scrum-guide.html",
+       "source": "Scrum Guides",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 30,
+       "section": "Scrum Events",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Agile tools and techniques",
+       "url": "https://www.gov.uk/service-manual/agile-delivery/agile-tools-techniques",
+       "source": "GOV.UK Service Manual",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Retrospective meetings",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Core principles of agile",
+       "url": "https://www.gov.uk/service-manual/agile-delivery/core-principles-agile",
+       "source": "GOV.UK Service Manual",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10
+      },
+      {
+       "type": "video",
+       "title": "What is Scrum: An Introduction to the Scrum Framework",
+       "url": "https://www.youtube.com/watch?v=-xudUyGsNfc",
+       "source": "Scrum.org (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 64,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "practice task",
+       "title": "Run a stand-up and a retrospective",
+       "instructions": "Use this made-up case: a team of four is setting up a new shared inbox over a two-week Sprint. Write a script for a 15-minute stand-up on day 5 (three updates with made-up blockers, and how you handle one blocker after the meeting). Then plan a 60-minute retrospective: the questions you will ask, made-up answers for each, and three actions with owners by role. Write the Definition of Done the team could use for the shared inbox.",
+       "doneWhen": "Your stand-up fits in 15 minutes, your retro uses 3 or 4 topics, and every action has an owner and is due before the next retro.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the Scrum Guide describe Scrum?",
+       "kind": "choice",
+       "options": [
+        "A lightweight framework that helps people, teams and organizations generate value through adaptive solutions for complex problems",
+        "A heavy project management method",
+        "A software product",
+        "A legal contract"
+       ],
+       "answer": "A lightweight framework that helps people, teams and organizations generate value through adaptive solutions for complex problems",
+       "explain": "This is the Scrum Guide's definition."
+      },
+      {
+       "question": "How long is the Daily Scrum, according to the Scrum Guide?",
+       "kind": "choice",
+       "options": [
+        "15 minutes",
+        "1 hour",
+        "3 hours",
+        "5 minutes"
+       ],
+       "answer": "15 minutes",
+       "explain": "The guide says it is a 15-minute event."
+      },
+      {
+       "question": "What is the purpose of the Sprint Retrospective?",
+       "kind": "choice",
+       "options": [
+        "To plan ways to increase quality and effectiveness",
+        "To assign blame",
+        "To approve budgets",
+        "To hire staff"
+       ],
+       "answer": "To plan ways to increase quality and effectiveness",
+       "explain": "This is the purpose given in the Scrum Guide."
+      },
+      {
+       "question": "Which roles make up a Scrum Team?",
+       "kind": "choice",
+       "options": [
+        "One Scrum Master, one Product Owner, and Developers",
+        "A manager and assistants",
+        "Only Developers",
+        "A board of directors"
+       ],
+       "answer": "One Scrum Master, one Product Owner, and Developers",
+       "explain": "The Scrum Guide lists these."
+      },
+      {
+       "question": "How long are Sprints, according to the Scrum Guide?",
+       "kind": "choice",
+       "options": [
+        "Fixed length events of one month or less",
+        "Any length",
+        "At least three months",
+        "One year"
+       ],
+       "answer": "Fixed length events of one month or less",
+       "explain": "The guide says one month or less."
+      },
+      {
+       "question": "How long does the Service Manual suggest allowing for a retro?",
+       "kind": "choice",
+       "options": [
+        "60 to 90 minutes",
+        "5 minutes",
+        "A full day",
+        "15 minutes"
+       ],
+       "answer": "60 to 90 minutes",
+       "explain": "The Service Manual says allow 60 to 90 minutes."
+      },
+      {
+       "question": "When should retro actions be done, according to the Service Manual?",
+       "kind": "choice",
+       "options": [
+        "Before the next retro",
+        "At the end of the year",
+        "Never",
+        "Only if the manager asks"
+       ],
+       "answer": "Before the next retro",
+       "explain": "The Service Manual says aim to get the actions done before the next retro."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m5-d3",
+       "question": "Give a made-up stand-up update in under one minute: what you did, what you will do and one blocker.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m5-test",
+     "title": "Module 5 test",
+     "minutes": 25,
+     "details": "This test covers business cases and the Five Case Model, budgets and simple budget tracking, and Agile and Scrum basics. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 5 capstone: plan and run a small change",
+       "instructions": "Using made-up details only, take the tracker tool from Lesson 1. Write a short budget tracker for its first year, then plan its first two-week Sprint: the Sprint Goal, five backlog items, a stand-up schedule and a retrospective plan.",
+       "doneWhen": "Your plan links the business case objectives to the Sprint Goal, the budget has a variance column, and the Scrum events match the Scrum Guide.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which case describes how the government will source the inputs required for the preferred option?",
+       "kind": "choice",
+       "options": [
+        "Commercial case",
+        "Strategic case",
+        "Financial case",
+        "Management case"
+       ],
+       "answer": "Commercial case",
+       "explain": "Table 2 says this about the commercial case.",
+       "topic": "Business cases and the Five Case Model"
+      },
+      {
+       "question": "Which case sets out the practical arrangements for implementation?",
+       "kind": "choice",
+       "options": [
+        "Management case",
+        "Economic case",
+        "Strategic case",
+        "Commercial case"
+       ],
+       "answer": "Management case",
+       "explain": "Table 2 says this about the management case.",
+       "topic": "Business cases and the Five Case Model"
+      },
+      {
+       "question": "Which case identifies the preferred option that delivers the best value for money?",
+       "kind": "choice",
+       "options": [
+        "Economic case",
+        "Commercial case",
+        "Financial case",
+        "Management case"
+       ],
+       "answer": "Economic case",
+       "explain": "Table 2 says this about the economic case.",
+       "topic": "Business cases and the Five Case Model"
+      },
+      {
+       "question": "What are critical success factors, according to the Green Book?",
+       "kind": "choice",
+       "options": [
+        "The attributes that any potential option must have in order to deliver the objectives successfully",
+        "The names of the project team",
+        "The final costs",
+        "The approval dates"
+       ],
+       "answer": "The attributes that any potential option must have in order to deliver the objectives successfully",
+       "explain": "This is the Green Book definition.",
+       "topic": "Business cases and the Five Case Model"
+      },
+      {
+       "question": "What is the first of the ten proportionality guidelines?",
+       "kind": "choice",
+       "options": [
+        "Business cases should be no longer or more detailed than necessary",
+        "Use consultants for every business case",
+        "Always write at least 100 pages",
+        "Avoid engaging decision makers"
+       ],
+       "answer": "Business cases should be no longer or more detailed than necessary",
+       "explain": "This is guideline 1.",
+       "topic": "Business cases and the Five Case Model"
+      },
+      {
+       "question": "What does the guidance say AI should do in business cases?",
+       "kind": "choice",
+       "options": [
+        "Support rather than replace the thinking and judgement",
+        "Write the whole business case unchecked",
+        "Replace decision makers",
+        "Be banned"
+       ],
+       "answer": "Support rather than replace the thinking and judgement",
+       "explain": "The guidance says AI should support rather than replace the thinking and judgement.",
+       "topic": "Business cases and the Five Case Model"
+      },
+      {
+       "question": "What does the government require of officials who develop, review or approve spending proposals?",
+       "kind": "choice",
+       "options": [
+        "Training and accreditation through the Better Business Cases programme",
+        "A law degree",
+        "Nothing",
+        "A Scrum certificate"
+       ],
+       "answer": "Training and accreditation through the Better Business Cases programme",
+       "explain": "HM Treasury's training page says this.",
+       "topic": "Business cases and the Five Case Model"
+      },
+      {
+       "question": "What spreadsheet does HM Treasury's templates page offer for all Business Justification Cases?",
+       "kind": "choice",
+       "options": [
+        "Template Financial Annex 1",
+        "A payroll template",
+        "A holiday tracker",
+        "A timesheet"
+       ],
+       "answer": "Template Financial Annex 1",
+       "explain": "The templates page lists Template Financial Annex 1 – all Business Justification Cases.",
+       "topic": "Budgets and simple budget tracking"
+      },
+      {
+       "question": "What should the financial case give decision makers, according to the guidance?",
+       "kind": "choice",
+       "options": [
+        "A clear view of the financial implications, how it will be funded and whether it is affordable",
+        "Only the total cost",
+        "A list of staff",
+        "Nothing about funding"
+       ],
+       "answer": "A clear view of the financial implications, how it will be funded and whether it is affordable",
+       "explain": "The guidance says this.",
+       "topic": "Budgets and simple budget tracking"
+      },
+      {
+       "question": "What is the Green Book's definition of value for money?",
+       "kind": "choice",
+       "options": [
+        "The balanced judgement about the optimal use of public resources to achieve the objectives of a proposal",
+        "The cheapest option",
+        "The most expensive option",
+        "Spending the full budget"
+       ],
+       "answer": "The balanced judgement about the optimal use of public resources to achieve the objectives of a proposal",
+       "explain": "This is Box 1 in the Green Book.",
+       "topic": "Budgets and simple budget tracking"
+      },
+      {
+       "question": "In this course's tracker, how is variance calculated?",
+       "kind": "choice",
+       "options": [
+        "Annual budget minus forecast year end",
+        "Spent plus committed",
+        "Forecast plus budget",
+        "Budget divided by 12"
+       ],
+       "answer": "Annual budget minus forecast year end",
+       "explain": "This is the course's method.",
+       "topic": "Budgets and simple budget tracking"
+      },
+      {
+       "question": "What does the course suggest doing when a forecast overspend appears?",
+       "kind": "choice",
+       "options": [
+        "Tell your budget holder as soon as possible",
+        "Hide it",
+        "Wait until year end",
+        "Delete the row"
+       ],
+       "answer": "Tell your budget holder as soon as possible",
+       "explain": "Course suggestion: flag early.",
+       "topic": "Budgets and simple budget tracking"
+      },
+      {
+       "question": "Which Vidya course covers spreadsheet formulas in more depth?",
+       "kind": "choice",
+       "options": [
+        "Data skills at work: Excel, Power BI and SQL",
+        "NHS interview skills",
+        "ERP and procurement",
+        "AI at work, safely"
+       ],
+       "answer": "Data skills at work: Excel, Power BI and SQL",
+       "explain": "The lesson points to this course.",
+       "topic": "Budgets and simple budget tracking"
+      },
+      {
+       "question": "What does the course suggest writing for a big variance?",
+       "kind": "choice",
+       "options": [
+        "A one-line reason",
+        "Nothing",
+        "A full report every day",
+        "A complaint"
+       ],
+       "answer": "A one-line reason",
+       "explain": "Course suggestion: explain big variances.",
+       "topic": "Budgets and simple budget tracking"
+      },
+      {
+       "question": "What are the three Scrum pillars?",
+       "kind": "choice",
+       "options": [
+        "Transparency, inspection and adaptation",
+        "Cost, time and quality",
+        "Plan, do and check",
+        "People, process and tools"
+       ],
+       "answer": "Transparency, inspection and adaptation",
+       "explain": "The Scrum Guide names these pillars.",
+       "topic": "Agile and Scrum basics"
+      },
+      {
+       "question": "Which of these is one of the five Scrum values?",
+       "kind": "choice",
+       "options": [
+        "Courage",
+        "Speed",
+        "Profit",
+        "Control"
+       ],
+       "answer": "Courage",
+       "explain": "The values are Commitment, Focus, Openness, Respect, and Courage.",
+       "topic": "Agile and Scrum basics"
+      },
+      {
+       "question": "How big is a Scrum Team typically, according to the Scrum Guide?",
+       "kind": "choice",
+       "options": [
+        "10 or fewer people",
+        "50 people",
+        "Exactly 3 people",
+        "100 or more people"
+       ],
+       "answer": "10 or fewer people",
+       "explain": "The guide says typically 10 or fewer people.",
+       "topic": "Agile and Scrum basics"
+      },
+      {
+       "question": "What is the Product Backlog?",
+       "kind": "choice",
+       "options": [
+        "An emergent, ordered list of what is needed to improve the product",
+        "A list of staff holidays",
+        "A financial report",
+        "A list of completed work only"
+       ],
+       "answer": "An emergent, ordered list of what is needed to improve the product",
+       "explain": "This is the Scrum Guide's description.",
+       "topic": "Agile and Scrum basics"
+      },
+      {
+       "question": "What does the Service Manual say you must use to build and run government services?",
+       "kind": "choice",
+       "options": [
+        "Agile methods",
+        "Waterfall only",
+        "No method",
+        "Paper forms"
+       ],
+       "answer": "Agile methods",
+       "explain": "The Service Manual page on core principles says this.",
+       "topic": "Agile and Scrum basics"
+      },
+      {
+       "question": "Which is one of the retro topics suggested in the Service Manual?",
+       "kind": "choice",
+       "options": [
+        "Who the team wants to thank",
+        "Who to blame",
+        "Everyone's salary",
+        "Holiday plans"
+       ],
+       "answer": "Who the team wants to thank",
+       "explain": "The Service Manual lists this topic.",
+       "topic": "Agile and Scrum basics"
+      },
+      {
+       "question": "What does the Scrum Guide say about the cost of Scrum?",
+       "kind": "choice",
+       "options": [
+        "Scrum is free and offered in this Guide",
+        "It needs a paid licence",
+        "It costs per user",
+        "It is only for companies"
+       ],
+       "answer": "Scrum is free and offered in this Guide",
+       "explain": "This is in the Scrum Guide's end note.",
+       "topic": "Agile and Scrum basics"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

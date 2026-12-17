@@ -1,0 +1,855 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Corporate essentials and workplace awareness",
+  "goal": "Build the everyday skills and awareness every employer expects: equality and workplace rights, health and wellbeing, plain English and accessibility, communication, business cases, budgets and Agile.",
+  "overview": {
+   "job": "Any office, admin, project or support role, in the NHS or a company",
+   "personSpec": [
+    "Applies the Equality Act 2010 and supports reasonable adjustments",
+    "Knows the basics of contracts, flexible working, grievances and recent changes to employment law",
+    "Works safely: risk assessment, screen work, stress and mental health awareness",
+    "Writes in plain English and makes accessible documents",
+    "Communicates clearly in emails, meetings, presentations and feedback",
+    "Writes a simple business case, tracks a budget and works in an Agile team"
+   ],
+   "entryLevel": "No experience needed.",
+   "hours": 19.5,
+   "schedule": "At 8 to 10 hours a week, about two to three weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 3.5 hours\n- Module 5: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Read your employer's equality, wellbeing and flexible working policies, finish its mandatory training, and ask your manager how business cases and budgets are approved in your team.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. Professional communication",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module covers clear, accessible emails to stakeholders, using Civil Service behaviour examples and Microsoft's Outlook guidance. You then plan meetings, make Teams meetings and PowerPoint decks accessible and practise a short update. Finally you learn Acas guidance on performance reviews, SMART objectives, capability and conduct, and how to prepare for and run a feedback conversation. Sources are the Cabinet Office (GOV.UK), Microsoft Support, the NHS digital service manual and Acas, checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "Professional emails and messages to stakeholders",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can describe good communication using the Civil Service behaviour examples.",
+      "By the end you can choose the right channel for a message.",
+      "By the end you can structure a clear email to a stakeholder.",
+      "By the end you can make an email accessible in Outlook."
+     ],
+     "details": "## What good communication looks like\n\nThe Civil Service page [Success Profiles: Civil Service behaviours](https://www.gov.uk/government/publications/success-profiles/success-profiles-civil-service-behaviours) sets out the Civil Service Behaviours that recruiting managers may assess. It defines Communicating and Influencing like this: \"Communicate purpose and direction with clarity, integrity and enthusiasm. Respect the needs, responses and opinions of others.\"\n\nAt the entry grades (AA and AO), its examples include:\n\n- \"put forward your views in a clear, constructive and considerate manner\"\n- \"use an appropriate method of communication for each person - for example an email, phone call, face-to-face - taking into consideration their individual needs\"\n- \"use plain and simple language, being careful to check written work for errors\"\n\nAt Executive Officer (EO) grade, one example is to \"communicate clearly and concisely both orally and in writing\".\n\n## Choose the right channel\n\nThe Civil Service example above says to pick the method that suits each person. Course suggestion: a simple rule of thumb is:\n\n- **Email** for decisions, records and anything people need to find later.\n- **A chat message** for quick, low-risk questions inside the team.\n- **A call or meeting** for anything sensitive, complex or likely to upset someone.\n\nAcas makes a similar point about difficult news. Its guide [Challenging conversations and how to manage them](https://www.acas.org.uk/sites/default/files/2021-04/challenging-conversations-and-how-to-manage-them.pdf) says \"face to face is more effective than telephone or email, as the employee can see the matter is being taken seriously\".\n\n## Structure an email\n\nCourse suggestion: this structure applies the NHS writing rules from Module 3 to emails.\n\n1. **Subject line:** say what it is and what you need, for example 'Decision needed by Friday: new clinic letter'.\n2. **First line:** the main point or the request.\n3. **Context:** only what the reader needs to decide or act.\n4. **Actions:** a short list of who does what, by when.\n5. **Close:** who to contact with questions.\n\nThe NHS page [How we write](https://service-manual.nhs.uk/content/how-we-write) says: \"We use short sentences of up to 20 words.\" It also says: \"We use subheadings and bulleted lists to help users find what they need.\" Both work well in emails.\n\n## Know your stakeholder\n\nIn this course, a stakeholder is anyone affected by, or with influence over, your work. A short note on each one helps you write the right email. Course suggestion: before you write, answer three questions.\n\n- What does this person care about most: cost, time, quality, patients or customers?\n- How much detail do they want?\n- What do you need from them, and by when?\n\nA senior stakeholder usually needs the decision, the options and the risk in a few lines. A colleague doing the work needs steps and dates.\n\n## Make emails accessible\n\nMicrosoft's page [Make your Outlook email accessible to people with disabilities](https://support.microsoft.com/en-us/accessibility/outlook/make-your-outlook-email-accessible-to-people-with-disabilities) says Outlook's Accessibility Checker runs in the background as you write. It says: \"To manually launch the Accessibility Checker, select Review > Check Accessibility.\" Its tips include:\n\n- \"To reduce the reading load, select familiar sans serif fonts such as Arial or Calibri.\"\n- \"Avoid using all capital letters and excessive italics or underlines.\"\n- organise the information into small chunks such as bulleted or numbered lists\n- use the Automatic setting for font colours so text displays well in high contrast mode\n\nIn Microsoft Teams, Microsoft's page [Make your Microsoft Teams meetings, calls, and messages accessible to people with disabilities](https://support.microsoft.com/en-us/accessibility/teams/make-your-microsoft-teams-meetings-calls-and-messages-accessible-to-people-with-disabilities) says that adding a descriptive subject to channel messages helps screen reader users \"to scan and navigate posts in a channel\".\n\n## Keep personal data safe\n\nCourse note: emails often contain personal data. The Vidya course *Data protection, information governance and cyber awareness* covers how to share personal data safely. Check your organisation's rules before you email any names, NHS numbers or customer details.\n\n## Why it matters for jobs\n\nThe Civil Service behaviours page says: \"Read the job description carefully to see which behaviours are required for the job you are applying for.\" Clear, accurate written work is among its examples at entry grades. Course suggestion: in applications, give one example of a message that helped a stakeholder decide quickly.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Before you write, check whether a call or a meeting would suit the person better.\n2. Put the action and date in the subject line.\n3. Remove patient details unless your organisation's rules allow them in email.\n4. Run Review > Check Accessibility before you send to a large group.\n\n**In a corporate office:**\n\n1. List your main stakeholders and what each one cares about.\n2. Lead with the decision or request in the first line.\n3. Use a short bulleted list for actions, owners and dates.\n4. Read the email aloud once and check names, numbers and dates.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Stakeholder",
+       "definition": "In this course: anyone affected by, or with influence over, your work."
+      },
+      {
+       "term": "Communicating and Influencing",
+       "definition": "A Civil Service behaviour: communicate purpose and direction with clarity, integrity and enthusiasm, and respect the needs, responses and opinions of others (Cabinet Office)."
+      },
+      {
+       "term": "Subject line",
+       "definition": "In this course: the short title of an email, which should say what it is about and what you need."
+      },
+      {
+       "term": "Accessibility Checker",
+       "definition": "A Microsoft tool that reviews your content and flags accessibility issues; in Outlook it runs in the background while you write (Microsoft Support)."
+      },
+      {
+       "term": "Sans serif font",
+       "definition": "A familiar font such as Arial or Calibri, which Microsoft suggests to reduce the reading load (Microsoft Support)."
+      }
+     ],
+     "example": "A made-up admin officer needs a finance manager to approve £400 for a new label printer.\n\n1. **Pick the channel.** She uses email because the manager needs a record of the decision. Why: the Civil Service example says to use an appropriate method for each person.\n2. **Write the subject.** 'Approval needed by 20 March: £400 label printer'. Why: Course suggestion: put the action and date in the subject.\n3. **Lead with the request.** 'Please can you approve £400 for a label printer for the booking team?' Why: Course suggestion: put the main point first.\n4. **Give short context.** Two lines: the old printer has failed three times this month, and labels are now handwritten. Why: the NHS uses short sentences of up to 20 words.\n5. **Check it.** She runs Review > Check Accessibility and rereads the figures. Why: Microsoft gives this path, and the Civil Service example says to check written work for errors.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Success Profiles: Civil Service behaviours",
+       "url": "https://www.gov.uk/government/publications/success-profiles/success-profiles-civil-service-behaviours",
+       "source": "Cabinet Office (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Communicating and influencing",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Make your Outlook email accessible to people with disabilities",
+       "url": "https://support.microsoft.com/en-us/accessibility/outlook/make-your-outlook-email-accessible-to-people-with-disabilities",
+       "source": "Microsoft Support",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Check accessibility while you work in Outlook for Windows",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Make your Microsoft Teams meetings, calls, and messages accessible to people with disabilities",
+       "url": "https://support.microsoft.com/en-us/accessibility/teams/make-your-microsoft-teams-meetings-calls-and-messages-accessible-to-people-with-disabilities",
+       "source": "Microsoft Support",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Add a message subject to a channel message"
+      },
+      {
+       "type": "practice task",
+       "title": "Write an email to a stakeholder",
+       "instructions": "Use this made-up case: you coordinate a team that wants to switch from paper sign-in sheets to a shared spreadsheet. Write an email to the department manager asking for a decision. Use a clear subject line, the request in the first line, three lines of context, a list of actions with dates, and a contact line. Keep every sentence to 20 words or fewer. Write a second, shorter version for a colleague who will do the set-up, with steps and dates instead of options.",
+       "doneWhen": "Both emails lead with the main point, use short sentences and lists, contain no real names or personal data, and would pass the Accessibility Checker.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the Civil Service define Communicating and Influencing?",
+       "kind": "choice",
+       "options": [
+        "Communicate purpose and direction with clarity, integrity and enthusiasm",
+        "Always send long emails",
+        "Speak only at meetings",
+        "Avoid written records"
+       ],
+       "answer": "Communicate purpose and direction with clarity, integrity and enthusiasm",
+       "explain": "This is the start of the Civil Service definition."
+      },
+      {
+       "question": "Which entry grade example is on the Civil Service behaviours page?",
+       "kind": "choice",
+       "options": [
+        "Use plain and simple language, being careful to check written work for errors",
+        "Use as much jargon as possible",
+        "Copy everyone into every email",
+        "Avoid phone calls"
+       ],
+       "answer": "Use plain and simple language, being careful to check written work for errors",
+       "explain": "This is one of the AA and AO examples."
+      },
+      {
+       "question": "What does Acas say about face to face conversations for difficult matters?",
+       "kind": "choice",
+       "options": [
+        "They are more effective than telephone or email",
+        "They should be avoided",
+        "They are less effective than email",
+        "They need a lawyer"
+       ],
+       "answer": "They are more effective than telephone or email",
+       "explain": "Acas says the employee can see the matter is being taken seriously."
+      },
+      {
+       "question": "How do you manually start the Accessibility Checker in Outlook?",
+       "kind": "choice",
+       "options": [
+        "Review > Check Accessibility",
+        "File > Print",
+        "Insert > Picture",
+        "Home > Delete"
+       ],
+       "answer": "Review > Check Accessibility",
+       "explain": "Microsoft gives this path."
+      },
+      {
+       "question": "Which fonts does Microsoft suggest to reduce the reading load?",
+       "kind": "choice",
+       "options": [
+        "Familiar sans serif fonts such as Arial or Calibri",
+        "Decorative script fonts",
+        "All capital letters",
+        "Mixed fonts in each line"
+       ],
+       "answer": "Familiar sans serif fonts such as Arial or Calibri",
+       "explain": "Microsoft names Arial or Calibri."
+      },
+      {
+       "question": "What helps screen reader users scan Teams channel posts, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "A descriptive subject",
+        "More emojis",
+        "Bold capitals",
+        "Animated GIFs"
+       ],
+       "answer": "A descriptive subject",
+       "explain": "Microsoft says adding a descriptive subject helps."
+      },
+      {
+       "question": "At EO grade, which communication example does the Civil Service list?",
+       "kind": "choice",
+       "options": [
+        "Communicate clearly and concisely both orally and in writing",
+        "Only communicate in writing",
+        "Never speak at meetings",
+        "Use long reports for every update"
+       ],
+       "answer": "Communicate clearly and concisely both orally and in writing",
+       "explain": "This is one of the EO examples."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "Say aloud the first line of an email asking a made-up manager to approve a small purchase by Friday.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Running meetings and presenting",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can plan a meeting with a clear purpose, agenda and action notes.",
+      "By the end you can make a Teams meeting more accessible with captions, spotlight and fewer distractions.",
+      "By the end you can make a PowerPoint deck accessible.",
+      "By the end you can deliver a short, clear update."
+     ],
+     "details": "## Plan the meeting\n\nCourse suggestion: before you book a meeting, ask whether an email would do. If you need a meeting, plan these parts:\n\n1. **Purpose:** one sentence on what the meeting must decide or achieve.\n2. **People:** only those who need to decide, do the work or be told.\n3. **Agenda:** a short list of items, each with an owner and a time.\n4. **Papers:** send them early, as accessible documents.\n5. **Actions:** record who does what, by when, and send them out the same day.\n\nAcas's guide [Challenging conversations and how to manage them](https://www.acas.org.uk/sites/default/files/2021-04/challenging-conversations-and-how-to-manage-them.pdf) gives advice for one-to-one meetings that also helps here: \"Allow sufficient time\". It also says to set out how the meeting will run at the start.\n\n## Make online meetings accessible\n\nMicrosoft's page [Make your Microsoft Teams meetings, calls, and messages accessible to people with disabilities](https://support.microsoft.com/en-us/accessibility/teams/make-your-microsoft-teams-meetings-calls-and-messages-accessible-to-people-with-disabilities) says: \"Whether you're a meeting or event organizer or presenter, or just simply setting up a call, ensure that everyone can participate in and contribute to the meeting or call.\" It suggests:\n\n- **Turn on transcriptions and captions.** Microsoft says that with these, \"people who are deaf, hard-of-hearing, or have a learning disability like dyslexia, for example, can follow the meeting audio as text.\"\n- **Spotlight a video,** for example a sign language interpreter's video.\n- **Reduce distractions.** Blur your background or use a steady image. Microsoft says to avoid animated, flashing or busy backgrounds.\n- **Record meetings.** This lets people revisit the points discussed in their own time.\n\nMicrosoft also says that if you plan to share content such as PowerPoint presentations, \"use the Accessibility Checker to make sure the content is accessible before sharing it.\"\n\nCourse note: recording or transcribing a meeting can capture personal data. Check your organisation's rules and tell people before you record.\n\n## Make your slides accessible\n\nMicrosoft's page [Make your PowerPoint presentations accessible to people with disabilities](https://support.microsoft.com/en-us/accessibility/powerpoint/make-your-powerpoint-presentations-accessible-to-people-with-disabilities) gives practical steps:\n\n- **Use an accessible template.** Microsoft says to search for accessible templates when you create a new presentation (File > New).\n- **Give every slide a title.** Microsoft says: \"A person with a visual disability that uses a screen reader relies on the slide titles to know which slide is which.\"\n- **Use readable fonts and colours.** Microsoft says: \"To reduce the reading load, select familiar sans serif fonts such as Arial or Calibri.\"\n- **Add alt text** to pictures and charts, and avoid tables where you can.\n- **Run the Accessibility Checker** before you share.\n\n## Presenting clearly\n\nThe Civil Service behaviours page [Success Profiles: Civil Service behaviours](https://www.gov.uk/government/publications/success-profiles/success-profiles-civil-service-behaviours) lists, at EO grade, \"communicate clearly and concisely both orally and in writing\" and \"respond constructively and objectively to comments and questions\".\n\nCourse suggestion: a simple shape for a short talk is:\n\n1. **Tell them the point.** One sentence on what you want them to know or decide.\n2. **Show the evidence.** Two or three facts, one per slide.\n3. **Ask for the action.** Say what you need and by when.\n4. **Take questions.** Listen to the whole question before you answer.\n\nKeep slides light. Put the detail in a handout or follow-up email, not on the slide.\n\n## Why it matters for jobs\n\nMicrosoft's guidance on captions, transcripts and recordings shows how meetings can include everyone. Course suggestion: clear agendas, accessible slides and same-day action notes help any coordinator or admin role.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Send the agenda and papers at least two working days before the meeting, if your team's process allows.\n2. Turn on captions for online meetings and tell people they are on.\n3. Check your organisation's rules before you record a meeting.\n4. Send action notes the same day, with owners and dates.\n\n**In a corporate office:**\n\n1. Use an accessible PowerPoint template for team updates.\n2. Give every slide a unique title.\n3. Run the Accessibility Checker before you share slides in Teams.\n4. End each meeting by reading back the actions.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Agenda",
+       "definition": "In this course: a short list of meeting items, each with an owner and a time."
+      },
+      {
+       "term": "Action notes",
+       "definition": "In this course: a record of who will do what, by when, sent after a meeting."
+      },
+      {
+       "term": "Live captions",
+       "definition": "Text versions of the meeting audio that help people who are deaf, hard-of-hearing or have a learning disability like dyslexia (Microsoft Support)."
+      },
+      {
+       "term": "Spotlight",
+       "definition": "A Teams feature that lets an organiser or presenter pin someone's video for everyone, for example a sign language interpreter (Microsoft Support)."
+      },
+      {
+       "term": "Slide title",
+       "definition": "A unique, descriptive title on each slide that screen reader users rely on to know which slide is which (Microsoft Support)."
+      }
+     ],
+     "example": "A made-up team leader runs a 30-minute online meeting to agree a new holiday booking process.\n\n1. **Set the purpose.** 'Agree the new holiday booking steps.' Why: Course suggestion: one sentence on what the meeting must decide.\n2. **Send papers.** A 4-slide deck made from an accessible template, each slide with a title. Why: Microsoft says screen reader users rely on slide titles.\n3. **Turn on captions.** She switches on live captions at the start. Why: Microsoft says captions help people follow the audio as text.\n4. **Present briefly.** Point, three facts, the decision needed. Why: Course suggestion: tell them the point, show the evidence, ask for the action.\n5. **Send actions.** Same-day email with owners and dates. Why: Course suggestion: record and send actions the same day.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Make your Microsoft Teams meetings, calls, and messages accessible to people with disabilities",
+       "url": "https://support.microsoft.com/en-us/accessibility/teams/make-your-microsoft-teams-meetings-calls-and-messages-accessible-to-people-with-disabilities",
+       "source": "Microsoft Support",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Make your meetings, live events, and calls accessible",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Make your PowerPoint presentations accessible to people with disabilities",
+       "url": "https://support.microsoft.com/en-us/accessibility/powerpoint/make-your-powerpoint-presentations-accessible-to-people-with-disabilities",
+       "source": "Microsoft Support",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Create accessible slides",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Success Profiles: Civil Service behaviours",
+       "url": "https://www.gov.uk/government/publications/success-profiles/success-profiles-civil-service-behaviours",
+       "source": "Cabinet Office (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Executive Officer (EO) grade or equivalent"
+      },
+      {
+       "type": "practice task",
+       "title": "Plan a meeting and a short accessible deck",
+       "instructions": "Use this made-up case: your team is moving to a new shared inbox next month. Write a one-page meeting plan (purpose, attendees by role, agenda with times, papers, how you will make it accessible). Then build a 4-slide PowerPoint deck from an accessible template with a title on every slide and alt text on one picture. Run the Accessibility Checker. Write the action notes you would send after the meeting, with three made-up actions, owners by role and dates.",
+       "doneWhen": "Your plan has all five parts, the deck has a title on every slide and no checker errors, and your notes have owners and dates.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does Microsoft say captions and transcriptions help people do?",
+       "kind": "choice",
+       "options": [
+        "Follow the meeting audio as text",
+        "Skip the meeting",
+        "Mute everyone",
+        "Change the agenda"
+       ],
+       "answer": "Follow the meeting audio as text",
+       "explain": "Microsoft says this helps people who are deaf, hard-of-hearing or have dyslexia."
+      },
+      {
+       "question": "What can you spotlight in a Teams meeting to help participants with a hearing disability?",
+       "kind": "choice",
+       "options": [
+        "A sign language interpreter's video",
+        "The chat window",
+        "A spreadsheet",
+        "Your calendar"
+       ],
+       "answer": "A sign language interpreter's video",
+       "explain": "Microsoft gives this example."
+      },
+      {
+       "question": "What kind of Teams background does Microsoft say to avoid?",
+       "kind": "choice",
+       "options": [
+        "Animated, flashing or busy images",
+        "A blurred background",
+        "A plain steady image",
+        "A high-contrast image"
+       ],
+       "answer": "Animated, flashing or busy images",
+       "explain": "Microsoft says these can make it harder for some users."
+      },
+      {
+       "question": "Why does Microsoft say every slide should have a title?",
+       "kind": "choice",
+       "options": [
+        "Screen reader users rely on slide titles to know which slide is which",
+        "Titles make files smaller",
+        "Titles are required by law",
+        "Titles hide content"
+       ],
+       "answer": "Screen reader users rely on slide titles to know which slide is which",
+       "explain": "This is Microsoft's reason."
+      },
+      {
+       "question": "What should you do before sharing a PowerPoint in a Teams meeting, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "Use the Accessibility Checker",
+        "Delete the speaker notes",
+        "Convert it to an image",
+        "Add animations"
+       ],
+       "answer": "Use the Accessibility Checker",
+       "explain": "Microsoft says use the Accessibility Checker before sharing."
+      },
+      {
+       "question": "How does Microsoft suggest you find an accessible PowerPoint template?",
+       "kind": "choice",
+       "options": [
+        "File > New, then search for accessible templates",
+        "Review > Delete",
+        "Insert > Table",
+        "View > Zoom"
+       ],
+       "answer": "File > New, then search for accessible templates",
+       "explain": "Microsoft gives these steps."
+      },
+      {
+       "question": "Which EO communication example is on the Civil Service page?",
+       "kind": "choice",
+       "options": [
+        "Respond constructively and objectively to comments and questions",
+        "Avoid all questions",
+        "Only speak to senior staff",
+        "Read slides word for word"
+       ],
+       "answer": "Respond constructively and objectively to comments and questions",
+       "explain": "This is one of the EO examples."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "Give a 60-second update on a made-up project using the point, evidence, action shape.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Giving and receiving feedback",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain what Acas says a performance review covers.",
+      "By the end you can write a SMART objective.",
+      "By the end you can tell capability and conduct issues apart.",
+      "By the end you can prepare for and run a feedback conversation using the Acas guide."
+     ],
+     "details": "## Feedback in performance reviews\n\nThe Acas page [Reviews and appraisals - Performance management](https://www.acas.org.uk/performance-management) says performance reviews are a chance to discuss someone's work, including:\n\n- what they are doing well\n- any areas for improvement\n- whether they need more support or training\n- their career and any development objectives\n\nAcas says it is a good idea to do them at least once a year. It says: \"It's important to keep a written record of what is discussed. This should be shared with the employee afterwards.\"\n\nReviews are not the only time for feedback. Acas says managers should still talk to employees informally about their performance on a regular basis, for example through \"sharing regular feedback\", coaching and regular check-ins, sometimes known as one-to-ones.\n\n## SMART objectives\n\nAcas says it is a good idea for objectives to be specific, measurable, achievable, relevant and time-bound. It calls these \"SMART objectives\". Its example is an employee who agrees to cut their average response time to customer emails, with a review in 3 months' time.\n\n## When there is a problem\n\nThe Acas page [Problems with an employee's performance - Performance management](https://www.acas.org.uk/performance-management/problems-with-an-employees-performance) says: \"If there are problems with someone's performance at work, employers should try to understand why.\" It separates:\n\n- **capability:** \"someone's ability to do their job\"\n- **conduct:** \"someone's behaviour at work\"\n\nFor capability, Acas suggests support such as coaching or mentoring, and training. For conduct, Acas says employers should talk to employees informally first, unless the issue is more serious. Acas also says that something that looks like conduct \"could actually be capability\", for example lateness linked to a condition. If this is considered to be a disability, Acas says the employer will need to consider if a reasonable adjustment is needed.\n\nIf informal steps do not work, Acas says employers could consider a performance improvement plan (PIP). It should set out specific objectives, a reasonable timeline and any further support or training.\n\n## Preparing for a difficult conversation\n\nThe Acas guide [Challenging conversations and how to manage them](https://www.acas.org.uk/sites/default/files/2021-04/challenging-conversations-and-how-to-manage-them.pdf) says to prepare by:\n\n1. establishing the facts\n2. reflecting on what you know about the individual\n3. getting support\n4. checking your policies\n5. planning the meeting\n\nIt says: \"Ideally, if you have been giving regular feedback, there should not be any surprises in store for the employee at the meeting.\"\n\n## Questions and listening\n\nThe guide says: \"at the start of the discussion it is usually best to ask open questions\". You might then follow up with probing questions, and check facts with closed questions. It says leading questions and multiple questions \"should be avoided\".\n\nOn listening, the guide says: \"Active listening is a vital part of oral communication.\" Its tips include making eye contact without staring, taking notes, and asking questions while trying to avoid interrupting. It warns against making up your mind too quickly without hearing the whole story.\n\n## Running the conversation\n\nThe guide's steps for the more formal meetings start with setting the right tone:\n\n- begin by explaining the purpose of the meeting\n- set out the structure\n- adopt a calm and professional manner\n- \"Remember to focus on the issue and not the person.\"\n\nThen state the issues and give evidence, using specific examples and dates. Then ask for an explanation and \"Keep an open mind and don’t jump to conclusions\".\n\n## Receiving feedback\n\nThe Civil Service page [Success Profiles: Civil Service behaviours](https://www.gov.uk/government/publications/success-profiles/success-profiles-civil-service-behaviours) lists, at entry grades, \"listen to and act on feedback from colleagues to find areas you can develop\". At EO grade it lists \"encourage and listen to developmental feedback from colleagues\" and \"handle challenging conversations with confidence and sensitivity\".\n\nCourse suggestion: when you receive feedback, listen to the end, thank the person, ask one question to understand an example, and agree one action.\n\n## Why it matters for jobs\n\nAcas calls the ability to talk about sensitive issues \"an integral part of effective line management\". Course suggestion: if you are moving into a supervisor or team leader role, practise one feedback conversation using the Acas steps.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Use your organisation's appraisal form and policy for formal reviews.\n2. Give short, specific feedback soon after you see good work.\n3. Before a difficult conversation, check the relevant policy and speak to HR if unsure.\n4. Write down what was agreed and share it with the person.\n\n**In a corporate office:**\n\n1. Hold regular one-to-ones, not just a yearly review.\n2. Write objectives in SMART form.\n3. Start difficult conversations with an open question and listen.\n4. Ask your own manager for one piece of developmental feedback each month.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Performance review",
+       "definition": "A chance to discuss someone's work, sometimes known as an appraisal (Acas)."
+      },
+      {
+       "term": "SMART objective",
+       "definition": "An objective that is specific, measurable, achievable, relevant and time-bound (Acas)."
+      },
+      {
+       "term": "Capability",
+       "definition": "Someone's ability to do their job (Acas)."
+      },
+      {
+       "term": "Conduct",
+       "definition": "Someone's behaviour at work (Acas)."
+      },
+      {
+       "term": "Performance improvement plan (PIP)",
+       "definition": "A plan setting out specific objectives, a reasonable timeline and any further support or training (Acas)."
+      },
+      {
+       "term": "Open question",
+       "definition": "A question that encourages the other person to talk freely, normally starting with who, where, what, why, when or how (Acas)."
+      },
+      {
+       "term": "Active listening",
+       "definition": "Listening that picks up the more subtle signals as well as the words (Acas)."
+      }
+     ],
+     "example": "A made-up team leader notices that a usually accurate data entry clerk, Worker D, has made many errors over two weeks.\n\n1. **Establish the facts.** She notes the dates and types of errors. Why: Acas says establish the facts first.\n2. **Check the policy.** She reads the performance policy and speaks to HR. Why: Acas says get support and check your policies.\n3. **Open well.** In a private room she explains the purpose and asks: 'How have the last two weeks been for you?' Why: Acas says begin by explaining the purpose and start with open questions.\n4. **Give evidence.** She shows three examples with dates. Why: Acas says give specific examples and refer to dates.\n5. **Listen and agree.** Worker D says a new screen layout is confusing. They agree training and a check-in in two weeks. Why: Acas says keep an open mind; for capability issues it suggests support such as training.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Reviews and appraisals - Performance management",
+       "url": "https://www.acas.org.uk/performance-management",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "How to review performance",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Problems with an employee's performance - Performance management",
+       "url": "https://www.acas.org.uk/performance-management/problems-with-an-employees-performance",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "If it's a capability issue",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Challenging conversations and how to manage them",
+       "url": "https://www.acas.org.uk/sites/default/files/2021-04/challenging-conversations-and-how-to-manage-them.pdf",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20,
+       "section": "Remember your skills",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Plan a feedback conversation",
+       "instructions": "Use this made-up case: an admin assistant often sends meeting notes three days late, which delays actions. Plan a feedback conversation using the Acas guide: the facts with made-up dates, the policy to check, three open questions, the evidence you will share, and two possible agreed actions. Then write one SMART objective for the assistant. Write how you would respond if the assistant says the delay is because they are overloaded.",
+       "doneWhen": "Your plan follows the Acas preparation steps, uses open questions first, and your objective is specific, measurable, achievable, relevant and time-bound.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How often does Acas say it is a good idea to do performance reviews?",
+       "kind": "choice",
+       "options": [
+        "At least once a year",
+        "Every 5 years",
+        "Only when there is a problem",
+        "Never"
+       ],
+       "answer": "At least once a year",
+       "explain": "Acas says at least once a year."
+      },
+      {
+       "question": "What does the M in SMART stand for, according to Acas?",
+       "kind": "choice",
+       "options": [
+        "Measurable",
+        "Monthly",
+        "Managed",
+        "Minimal"
+       ],
+       "answer": "Measurable",
+       "explain": "Acas lists measurable."
+      },
+      {
+       "question": "How does Acas define a capability issue?",
+       "kind": "choice",
+       "options": [
+        "A problem with someone's ability to do their job",
+        "A problem with someone's behaviour",
+        "A pay dispute",
+        "A holiday request"
+       ],
+       "answer": "A problem with someone's ability to do their job",
+       "explain": "Acas defines capability as someone's ability to do their job."
+      },
+      {
+       "question": "What does Acas say employers should do first about conduct problems, unless the issue is more serious?",
+       "kind": "choice",
+       "options": [
+        "Talk to employees informally first",
+        "Dismiss them",
+        "Start a tribunal claim",
+        "Ignore it"
+       ],
+       "answer": "Talk to employees informally first",
+       "explain": "Acas says talk informally first."
+      },
+      {
+       "question": "Which type of question does Acas say is usually best at the start of a discussion?",
+       "kind": "choice",
+       "options": [
+        "Open questions",
+        "Leading questions",
+        "Multiple questions",
+        "Closed questions"
+       ],
+       "answer": "Open questions",
+       "explain": "Acas says start with open questions."
+      },
+      {
+       "question": "Which question types does Acas say should be avoided?",
+       "kind": "choice",
+       "options": [
+        "Leading and multiple questions",
+        "Open questions",
+        "Probing questions",
+        "Closed questions"
+       ],
+       "answer": "Leading and multiple questions",
+       "explain": "Acas says both should be avoided."
+      },
+      {
+       "question": "What does Acas say to focus on in a difficult conversation?",
+       "kind": "choice",
+       "options": [
+        "The issue and not the person",
+        "The person's personality",
+        "Past arguments",
+        "Winning"
+       ],
+       "answer": "The issue and not the person",
+       "explain": "Acas says remember to focus on the issue and not the person."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "Ask three open questions you could use to start a feedback conversation with a made-up colleague.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 25,
+     "details": "This test covers professional emails to stakeholders, running meetings and presenting, and giving and receiving feedback. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 4 capstone: a communication pack",
+       "instructions": "Using made-up details only, prepare a pack for a small change in your team (for example a new rota tool): an email to a senior stakeholder asking for a decision, a meeting agenda with an accessibility checklist, a 3-slide accessible deck outline, and a short plan for one feedback conversation with a team member who is struggling with the change.",
+       "doneWhen": "All four parts are present, written in plain English, and follow the Civil Service, Microsoft and Acas guidance in this module.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to the Civil Service page, what should you take into consideration when choosing a method of communication?",
+       "kind": "choice",
+       "options": [
+        "Each person's individual needs",
+        "Your own preference only",
+        "The cheapest option",
+        "The longest option"
+       ],
+       "answer": "Each person's individual needs",
+       "explain": "The AA and AO example mentions individual needs.",
+       "topic": "Professional emails and messages to stakeholders"
+      },
+      {
+       "question": "Which channel does the course suggest for decisions and records?",
+       "kind": "choice",
+       "options": [
+        "Email",
+        "A hallway chat",
+        "A sticky note",
+        "No record"
+       ],
+       "answer": "Email",
+       "explain": "Course suggestion: email suits decisions and records.",
+       "topic": "Professional emails and messages to stakeholders"
+      },
+      {
+       "question": "Which NHS writing rule also suits emails?",
+       "kind": "choice",
+       "options": [
+        "Short sentences of up to 20 words",
+        "Paragraphs of at least 10 sentences",
+        "No lists",
+        "All capitals for key points"
+       ],
+       "answer": "Short sentences of up to 20 words",
+       "explain": "The NHS uses short sentences of up to 20 words.",
+       "topic": "Professional emails and messages to stakeholders"
+      },
+      {
+       "question": "What does Microsoft say to avoid in emails to reduce the reading load?",
+       "kind": "choice",
+       "options": [
+        "All capital letters and excessive italics or underlines",
+        "Short sentences",
+        "Lists",
+        "Sans serif fonts"
+       ],
+       "answer": "All capital letters and excessive italics or underlines",
+       "explain": "Microsoft says avoid these.",
+       "topic": "Professional emails and messages to stakeholders"
+      },
+      {
+       "question": "Which Outlook setting does Microsoft say to use for font colours?",
+       "kind": "choice",
+       "options": [
+        "Automatic",
+        "Bright red",
+        "Light grey",
+        "Random"
+       ],
+       "answer": "Automatic",
+       "explain": "Microsoft says use the Automatic setting.",
+       "topic": "Professional emails and messages to stakeholders"
+      },
+      {
+       "question": "Which Vidya course covers sharing personal data safely?",
+       "kind": "choice",
+       "options": [
+        "Data protection, information governance and cyber awareness",
+        "The UK driving test",
+        "ERP and procurement",
+        "NHS leadership"
+       ],
+       "answer": "Data protection, information governance and cyber awareness",
+       "explain": "The lesson points to this course.",
+       "topic": "Professional emails and messages to stakeholders"
+      },
+      {
+       "question": "What does the course suggest putting in an email's first line?",
+       "kind": "choice",
+       "options": [
+        "The main point or the request",
+        "A long greeting",
+        "The history of the project",
+        "Your job title"
+       ],
+       "answer": "The main point or the request",
+       "explain": "Course suggestion: lead with the main point.",
+       "topic": "Professional emails and messages to stakeholders"
+      },
+      {
+       "question": "Who can captions help, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "People who are deaf, hard-of-hearing, or have a learning disability like dyslexia",
+        "Only the meeting organiser",
+        "Only people outside the UK",
+        "Nobody"
+       ],
+       "answer": "People who are deaf, hard-of-hearing, or have a learning disability like dyslexia",
+       "explain": "Microsoft lists these groups.",
+       "topic": "Running meetings and presenting"
+      },
+      {
+       "question": "What does Microsoft say recording a meeting lets participants do?",
+       "kind": "choice",
+       "options": [
+        "Revisit the points discussed in their own time",
+        "Avoid the meeting",
+        "Edit what others said",
+        "Skip captions"
+       ],
+       "answer": "Revisit the points discussed in their own time",
+       "explain": "Microsoft says this.",
+       "topic": "Running meetings and presenting"
+      },
+      {
+       "question": "What does Microsoft say you can do to reduce distractions when presenting?",
+       "kind": "choice",
+       "options": [
+        "Blur your background or use a steady image",
+        "Use a flashing background",
+        "Leave your mic on with background noise",
+        "Turn off captions"
+       ],
+       "answer": "Blur your background or use a steady image",
+       "explain": "Microsoft suggests this.",
+       "topic": "Running meetings and presenting"
+      },
+      {
+       "question": "Which font advice does Microsoft give for slides?",
+       "kind": "choice",
+       "options": [
+        "Familiar sans serif fonts such as Arial or Calibri",
+        "Script fonts",
+        "All capital letters",
+        "Very small text"
+       ],
+       "answer": "Familiar sans serif fonts such as Arial or Calibri",
+       "explain": "Microsoft gives this advice.",
+       "topic": "Running meetings and presenting"
+      },
+      {
+       "question": "What does the course suggest checking before recording a meeting?",
+       "kind": "choice",
+       "options": [
+        "Your organisation's rules, and tell people first",
+        "Nothing",
+        "The weather",
+        "The projector bulb"
+       ],
+       "answer": "Your organisation's rules, and tell people first",
+       "explain": "Course note: recordings can capture personal data.",
+       "topic": "Running meetings and presenting"
+      },
+      {
+       "question": "What does the Acas guide say about allowing time?",
+       "kind": "choice",
+       "options": [
+        "Allow sufficient time",
+        "Keep it under 2 minutes",
+        "Never schedule breaks",
+        "Hold it after hours"
+       ],
+       "answer": "Allow sufficient time",
+       "explain": "The Acas guide says allow sufficient time.",
+       "topic": "Running meetings and presenting"
+      },
+      {
+       "question": "What is the last part of the course's short talk shape?",
+       "kind": "choice",
+       "options": [
+        "Take questions",
+        "Show the evidence",
+        "Tell them the point",
+        "Ask for the action"
+       ],
+       "answer": "Take questions",
+       "explain": "Course suggestion: take questions at the end.",
+       "topic": "Running meetings and presenting"
+      },
+      {
+       "question": "What does Acas say about a written record of a review?",
+       "kind": "choice",
+       "options": [
+        "Keep one and share it with the employee afterwards",
+        "Never write anything down",
+        "Keep it secret from the employee",
+        "Only HR may see it"
+       ],
+       "answer": "Keep one and share it with the employee afterwards",
+       "explain": "Acas says keep a written record and share it.",
+       "topic": "Giving and receiving feedback"
+      },
+      {
+       "question": "Which informal methods does Acas list for talking about performance?",
+       "kind": "choice",
+       "options": [
+        "Sharing regular feedback, coaching and regular check-ins",
+        "Only yearly reviews",
+        "Anonymous letters",
+        "Public rankings"
+       ],
+       "answer": "Sharing regular feedback, coaching and regular check-ins",
+       "explain": "Acas lists these.",
+       "topic": "Giving and receiving feedback"
+      },
+      {
+       "question": "What should a performance improvement plan set out, according to Acas?",
+       "kind": "choice",
+       "options": [
+        "Specific objectives, a reasonable timeline and any further support or training",
+        "A dismissal date",
+        "A pay cut",
+        "Nothing in writing"
+       ],
+       "answer": "Specific objectives, a reasonable timeline and any further support or training",
+       "explain": "Acas lists these three things.",
+       "topic": "Giving and receiving feedback"
+      },
+      {
+       "question": "What is the first preparation step in the Acas guide?",
+       "kind": "choice",
+       "options": [
+        "Establish the facts",
+        "Plan the meeting",
+        "Check your policies",
+        "Get support"
+       ],
+       "answer": "Establish the facts",
+       "explain": "Establishing the facts comes first.",
+       "topic": "Giving and receiving feedback"
+      },
+      {
+       "question": "What does Acas say could be behind something that looks like a conduct issue?",
+       "kind": "choice",
+       "options": [
+        "It could actually be capability",
+        "It is always misconduct",
+        "It is always a pay issue",
+        "Nothing else"
+       ],
+       "answer": "It could actually be capability",
+       "explain": "Acas gives lateness linked to a condition as an example.",
+       "topic": "Giving and receiving feedback"
+      },
+      {
+       "question": "Which listening tip is in the Acas guide?",
+       "kind": "choice",
+       "options": [
+        "Take notes and jot down key words",
+        "Interrupt often",
+        "Decide quickly before hearing the whole story",
+        "Avoid eye contact entirely"
+       ],
+       "answer": "Take notes and jot down key words",
+       "explain": "Acas lists taking notes.",
+       "topic": "Giving and receiving feedback"
+      },
+      {
+       "question": "Which Civil Service entry grade example is about receiving feedback?",
+       "kind": "choice",
+       "options": [
+        "Listen to and act on feedback from colleagues to find areas you can develop",
+        "Ignore feedback",
+        "Only accept feedback from senior staff",
+        "Give feedback only once a year"
+       ],
+       "answer": "Listen to and act on feedback from colleagues to find areas you can develop",
+       "explain": "This is one of the AA and AO examples.",
+       "topic": "Giving and receiving feedback"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
