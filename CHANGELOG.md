@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.10.0 (2026-12-17)
 
 - **Career roadmap update:** the six career paths now include the four new courses, with new path totals.
 - **Built-in course: EPR systems and becoming a digital trainer.** What an EPR is, frontline digitisation targets, interoperability in plain words, EPR systems across the UK, clinical safety (DCB0129 and DCB0160), data quality, smartcards and downtime, superusers, go-live and cutover, ADDIE, quick reference guides, classroom and floorwalking, Kirkpatrick evaluation, and EPR trainer, analyst and clinical systems careers. Four modules, checked by a second reviewer.
