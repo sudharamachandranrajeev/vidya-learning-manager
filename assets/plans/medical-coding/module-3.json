@@ -1,0 +1,1020 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Medical terminology and clinical coding",
+  "goal": "Read medical words, abbreviations and clinic letters with confidence, understand how clinical coding with ICD-10, OPCS-4 and SNOMED CT works, and know the route into clinical coder jobs.",
+  "overview": {
+   "job": "Clinical coder trainee, medical secretary, ward clerk, outpatient or records admin, or anyone who handles clinical letters",
+   "personSpec": [
+    "Breaks medical words into prefix, root and suffix and explains their meaning",
+    "Expands common abbreviations and flags unsafe ones in letters",
+    "Matches referrals and clinics to the right specialty",
+    "Looks up ICD-10, OPCS-4 and SNOMED CT codes in the free NHS browsers",
+    "Explains the coding process, audit and how coding links to payment and data",
+    "Knows the clinical coder career route and the national exam"
+   ],
+   "entryLevel": "No medical or coding experience needed.",
+   "hours": 15,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 3.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n\nTake each module's test and exam at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask your coding or records team about shadowing, and look for trainee clinical coder posts on NHS Jobs or HSC Jobs.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Clinical coding: classifications and terminology",
+   "kind": "course",
+   "hours": 4.5,
+   "summary": "This module explains what clinical coding is and why it matters, the ICD-10 and OPCS-4 classifications and the free NHS Classifications Browser, the SNOMED CT terminology and its browser, and the four-step coding process, national standards and audit. Sources are the NHS England National Clinical Coding Standards for ICD-10 and OPCS-4, NHS England Digital Terminology and Classifications pages, the NHS England SNOMED CT long read, the NHS 2026/27 Payment Scheme and the Skills England clinical coder apprenticeship standard. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "What clinical coding is and why it matters",
+     "minutes": 55,
+     "outcomes": [
+      "Define clinical coding using the NHS England and Skills England wording.",
+      "Explain the difference between a classification and a terminology.",
+      "Name the classifications and terminology used in England.",
+      "List the main uses of coded data: care, statistics, research, audit and payment."
+     ],
+     "details": "## A plain definition\n\nThe NHS England [National Clinical Coding Standards ICD-10 5th Edition for Morbidity Coding (2026)](https://classbrowser.nhs.uk/ref_books/ICD-10_2026_5th_Ed_NCCS.pdf) defines it like this: \"Clinical coding is the translation of medical terminology that describes a patient’s complaint, problem, diagnosis, treatment or other reason for seeking medical attention into codes that can then be easily tabulated, aggregated and sorted for statistical analysis in an efficient and meaningful manner.\"\n\nThe Skills England apprenticeship standard [Clinical coder](https://skillsengland.education.gov.uk/apprenticeship-standards/st0535-v1-0) puts it more simply: \"Clinical coding is the process of translating medical information from patient records in hospitals, into alphanumeric codes.\"\n\nThe NHS England Digital guide [Building healthcare software - clinical coding, classifications and terminology](https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology) gives an example. It says 'disorder of lung' may also be called 'lung disorder' or 'pulmonary disease'. One code removes the ambiguity of different terms used by different people.\n\n## Who does it\n\nThe same coding standards book says: \"A clinical coder is the health informatics professional that undertakes the translation of the medical terminology in a patient’s medical record into classification codes.\" It says a clinical coder \"will be accredited (or working towards accreditation) in this specialist field to meet a minimum standard.\"\n\n## Two types: classifications and terminology\n\nNHS England Digital's [Terminology and Classifications](https://digital.nhs.uk/services/terminology-and-classifications) page says its service \"develops and maintains products that enable health and care information to be recorded, shared and categorised.\" It says there are two types of products: \"terminologies and classifications\".\n\nThe building healthcare software guide explains the difference:\n\n- **Classifications:** \"Classifications are about giving specific codes to 'groups' of illnesses, symptoms, or procedures.\" Its example is that I50.0 is the ICD-10 code for congestive heart failure.\n- **Terminology:** \"Terminology is about giving specific codes for each 'individual' illness, symptom, procedure or medicine.\"\n\nThe guide says: \"a single episode of patient care might produce only 3 or 4 classification codes, but the same episode could produce dozens or hundreds of unique terminology codes.\"\n\nIn England, the classifications are ICD-10 for diagnoses and OPCS-4 for procedures. The terminology that all NHS healthcare providers in England must use is SNOMED CT. Lessons 2 and 3 cover each one.\n\n## Why codes matter\n\nThe Terminology and Classifications page says these products \"are used to record or categorise health and social care information into codes that support care delivery, statistical analysis, research and the reimbursement of health and care providers.\"\n\nThe ICD-10 coding standards book gives examples of how coded data is used:\n\n- \"Epidemiologists use statistical data to study frequency and occurrence of disease.\"\n- \"Planners and managers use statistical data to review caseloads to determine specialty needs, inform staffing levels, patient admissions and clinic schedules in hospitals.\"\n- \"Clinical audit uses coded data to compare patient care and measure outcomes within specialities.\"\n- \"The UK has a mandatory obligation to collect and submit ICD-10 data to the World Health Organization (WHO) for the production of international statistical and epidemiological data.\"\n\nThe Skills England standard adds payment. It lists: \"Determining the payment required for patients seen or treated.\" Module 4 explains how payment works.\n\n## Codes are a legal standard\n\nThe Terminology and Classifications page says that in England these terminologies and classifications \"are approved information standards published under section 250 of the Health and Social Care Act 2012\". The ICD-10 book says the classification of diagnoses using ICD-10 is \"a mandatory national requirement\" for the NHS Admitted Patient Care Commissioning Data Set, which includes day cases.\n\n## Why it matters for jobs\n\n- Health Careers [Patient record and coding services](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/patient-record-and-coding) says of clinical coding: \"You will convert each patient’s diagnosis and treatment into code.\" Module 4 covers pay bands and routes in.\n- The building healthcare software guide says clinical coders still have \"a prominent role\" in secondary care for the more complex types of classification mapping.\n- Course suggestion: if you have worked with structured data in an ERP or procurement system, the idea of one agreed code per item will feel familiar. Coding applies the same idea to clinical information, with strict national rules.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find out who does clinical coding in your organisation and where the team sits.\n2. Learn which of your admin tasks feed coded data, for example recording outpatient outcomes or attendance types.\n3. Record admin details accurately and on time, as coders and analysts rely on them.\n4. Ask the coding team for a short talk on how they use the record.\n\n**In a corporate office:**\n\n1. If you work for a health software supplier, insurer or analytics company, learn which code sets your products or data use.\n2. Never invent local codes or labels to replace a national code set without approval.\n3. Keep a glossary that separates classification codes (ICD-10, OPCS-4) from terminology codes (SNOMED CT).\n4. Ask your clinical safety or data lead which code set version you must use.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "Clinical coding",
+       "definition": "The translation of medical terminology about a patient's complaint, problem, diagnosis, treatment or other reason for seeking medical attention into codes for statistical analysis (NHS England, ICD-10 coding standards)."
+      },
+      {
+       "term": "Clinical coder",
+       "definition": "The health informatics professional who translates the medical terminology in a patient's medical record into classification codes (NHS England, ICD-10 coding standards)."
+      },
+      {
+       "term": "Classification",
+       "definition": "A code system that gives specific codes to groups of illnesses, symptoms or procedures (NHS England Digital, building healthcare software guide)."
+      },
+      {
+       "term": "Terminology",
+       "definition": "A code system that gives specific codes for each individual illness, symptom, procedure or medicine (NHS England Digital, building healthcare software guide)."
+      },
+      {
+       "term": "Section 250 information standard",
+       "definition": "In this course: a standard published under section 250 of the Health and Social Care Act 2012, as the Terminology and Classifications page says ICD-10, OPCS-4 and SNOMED CT are in England."
+      }
+     ],
+     "example": "A made-up patient admin officer explains coding to a new colleague.\n\n1. **Start with the purpose.** Coding turns words in the record into codes. Why: NHS England defines clinical coding as the translation of medical terminology into codes.\n2. **Name the two types.** Classifications group conditions; terminology records each one in detail. Why: the NHS England Digital guide explains this difference.\n3. **Name the code sets.** ICD-10 for diagnoses, OPCS-4 for procedures, SNOMED CT as the terminology. Why: the Terminology and Classifications page names them.\n4. **Explain the uses.** Statistics, planning, audit, research and payment. Why: the ICD-10 standards book and the Skills England standard list these uses.\n5. **Explain the admin link.** Accurate admin data supports good coded data. Why: course suggestion based on the coders' reliance on the full record.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Terminology and Classifications",
+       "url": "https://digital.nhs.uk/services/terminology-and-classifications",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Building healthcare software - clinical coding, classifications and terminology",
+       "url": "https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Classifications",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Clinical coder",
+       "url": "https://skillsengland.education.gov.uk/apprenticeship-standards/st0535-v1-0",
+       "source": "Skills England (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Occupational profile",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Classification or terminology?",
+       "instructions": "Using the NHS England Digital building healthcare software guide, write a short table with two columns: classification and terminology. Add at least four facts to each column, such as what it codes, how many codes one episode produces, who assigns the codes and when. Then write two sentences explaining why England uses both.",
+       "doneWhen": "Each column has at least four facts taken from the guide, and the two sentences mention both statistics or payment and individual patient care.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to Skills England, what is clinical coding?",
+       "kind": "choice",
+       "options": [
+        "Translating medical information from patient records in hospitals into alphanumeric codes",
+        "Writing software for hospitals",
+        "Booking clinic appointments",
+        "Prescribing medicines"
+       ],
+       "answer": "Translating medical information from patient records in hospitals into alphanumeric codes",
+       "explain": "The clinical coder apprenticeship standard gives this definition."
+      },
+      {
+       "question": "What does a classification give codes to, according to NHS England Digital?",
+       "kind": "choice",
+       "options": [
+        "Groups of illnesses, symptoms or procedures",
+        "Each individual medicine only",
+        "Staff members",
+        "Hospital buildings"
+       ],
+       "answer": "Groups of illnesses, symptoms or procedures",
+       "explain": "The building healthcare software guide says classifications give codes to groups."
+      },
+      {
+       "question": "Which is the terminology used in England?",
+       "kind": "choice",
+       "options": [
+        "SNOMED CT",
+        "ICD-10",
+        "OPCS-4",
+        "HRG4+"
+       ],
+       "answer": "SNOMED CT",
+       "explain": "The Terminology and Classifications page lists SNOMED CT as a terminology; ICD-10 and OPCS-4 are classifications."
+      },
+      {
+       "question": "What is the ICD-10 code for congestive heart failure, as given in the NHS England Digital guide?",
+       "kind": "choice",
+       "options": [
+        "I50.0",
+        "M72.1",
+        "22298006",
+        "J46.1"
+       ],
+       "answer": "I50.0",
+       "explain": "The guide gives I50.0 as the ICD-10 code for congestive heart failure."
+      },
+      {
+       "question": "Which organisation does the UK have a mandatory obligation to submit ICD-10 data to?",
+       "kind": "choice",
+       "options": [
+        "The World Health Organization (WHO)",
+        "The European Union",
+        "The United Nations Children's Fund",
+        "The World Bank"
+       ],
+       "answer": "The World Health Organization (WHO)",
+       "explain": "The ICD-10 coding standards book says this."
+      },
+      {
+       "question": "Under which Act are ICD-10, OPCS-4 and SNOMED CT approved information standards in England?",
+       "kind": "choice",
+       "options": [
+        "Health and Social Care Act 2012",
+        "Data Protection Act 2018",
+        "Equality Act 2010",
+        "Companies Act 2006"
+       ],
+       "answer": "Health and Social Care Act 2012",
+       "explain": "The Terminology and Classifications page says they are published under section 250 of the Health and Social Care Act 2012."
+      },
+      {
+       "question": "How many classification codes might one episode produce, according to the NHS England Digital guide?",
+       "kind": "choice",
+       "options": [
+        "Only 3 or 4",
+        "Hundreds",
+        "Exactly one",
+        "None"
+       ],
+       "answer": "Only 3 or 4",
+       "explain": "The guide says a single episode might produce only 3 or 4 classification codes but dozens or hundreds of terminology codes."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "In your own words, explain the difference between a classification and a terminology, with one example code from the NHS England Digital guide.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "ICD-10, OPCS-4 and the Classifications Browser",
+     "minutes": 70,
+     "outcomes": [
+      "Describe what ICD-10 and OPCS-4 each classify.",
+      "Name the volumes of ICD-10 and OPCS-4.",
+      "State the current versions in use and the official plan for ICD-11.",
+      "Use the NHS Classifications Browser to search and check a code."
+     ],
+     "details": "## ICD-10 for diagnoses\n\nThe ICD-10 coding standards book says ICD-10 is the World Health Organization classification \"developed for use in the collection of morbidity and mortality information.\" Morbidity means disease and mortality means causes of death. It says: \"The ICD is used to translate diagnoses and other health problems from words into alphanumeric codes, which permits easy storage, retrieval and analysis of data\".\n\nICD-10 has three volumes:\n\n- **Volume 1: Tabular List.** Codes and titles at three and four character levels.\n- **Volume 2: Instruction Manual.** Structure, rules and guidelines.\n- **Volume 3: Alphabetical Index.** Index terms for diseases and injuries.\n\nThe book says the NHS implemented the ICD-10 5th Edition on 1 April 2016. The NHS England Digital guide [Building healthcare software - clinical coding, classifications and terminology](https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology) says ICD-10 uses \"about 18,000 four or five-character alphanumeric codes\".\n\n## OPCS-4 for procedures\n\nThe [National Clinical Coding Standards OPCS-4 (2026)](https://classbrowser.nhs.uk/ref_books/OPCS-4.11_NCCS-2026.pdf) says OPCS-4 \"was developed for use in the collection of intervention and surgical procedure information.\" It says: \"OPCS-4 is used to translate surgical procedures and interventions from words into alphanumeric codes\".\n\nOPCS-4 has two volumes: Volume I, the Tabular List, and Volume II, the Alphabetical Index.\n\nThe OPCS-4 book lists its secondary uses, including operational and strategic planning, resource use, research and the NHS payment system.\n\nThe current version is OPCS-4.11. The [2026/27 NHS Payment Scheme](https://www.england.nhs.uk/long-read/2026-27-nhs-payment-scheme/) says: \"From 1 April 2026, a new edition (v4.11) of OPCS procedure codes will be introduced.\" The OPCS-4 book describes OPCS-4.11 as implemented in April 2026.\n\n## What comes next: ICD-11\n\nThe [Terminology and Classifications](https://digital.nhs.uk/services/terminology-and-classifications) page says ICD-11 is the latest WHO revision. It says: \"It will become a mandated information standard for the NHS in England to replace ICD-10 in the next 5 years.\" Course note: the page does not give a fixed date, so check it for updates.\n\n## The NHS Classifications Browser\n\nThe [Classifications Browser](https://classbrowser.nhs.uk/) is where coders look up ICD-10 and OPCS-4. The ICD-10 book says: \"It is freely available online to anyone with an internet connection.\" The [Classifications Browser Resources](https://classbrowser.nhs.uk/resources.html) page says the browser \"is updated each time a new release of the ICD-10 or OPCS-4 classifications or the National Clinical Coding Standards Reference Books is released.\"\n\nThe [NHS Classifications Browser User Guide](https://classbrowser.nhs.uk/NHS%20Classifications%20Browser%20User%20Guide%20Sep%202026.pdf) explains how to use it:\n\n- Choose ICD-10 or OPCS-4 using the buttons on the home page.\n- The search pane is where you enter search terms. The guide says: \"You must enter at least 3 characters to start a search.\"\n- The tree pane shows the hierarchy of the classification.\n- The classification content pane shows the codes and notes.\n\nThe guide warns that the ICD-10 content follows the printed WHO books, so \"American spelling is used in the Alphabetical Index\". This links back to the US and UK spelling note in Module 1. The guide also explains wildcards. For example, if you are unsure of a single character you can use a question mark.\n\nCourse note: the browser home page may show older banner text. Always check the version shown in the top left of the screen, as the guide describes.\n\n## Why it matters for jobs\n\n- The ICD-10 book says ICD-10 is \"a vital component of national data sets\", including Hospital Episode Statistics in England.\n- Course suggestion: the free browser lets you practise look-ups before you apply for a coding role. It does not replace the formal training covered in Module 4.\n- Course suggestion: if you work in data or reporting, see the course *Data skills at work: Excel, Power BI and SQL* for skills to analyse coded data.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Open the Classifications Browser and note the version numbers shown.\n2. Practise finding a diagnosis term in the ICD-10 Alphabetical Index.\n3. Then check the code in the Tabular List and read any notes.\n4. Never add or change codes in a live record unless coding is your job and you have been trained.\n\n**In a corporate office:**\n\n1. If your product or reports use ICD-10 or OPCS-4, record which version each data set uses.\n2. Check that version against the current release in the Classifications Browser.\n3. Plan for version changes, such as OPCS-4.11 from April 2026.\n4. Ask your data lead how ICD-11 plans may affect your work.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "ICD-10",
+       "definition": "The WHO International Statistical Classification of Diseases and Related Health Problems, Tenth Revision, used to translate diagnoses into codes (NHS England, ICD-10 coding standards)."
+      },
+      {
+       "term": "OPCS-4",
+       "definition": "The UK OPCS Classification of Interventions and Procedures, used to translate surgical procedures and interventions into codes (NHS England, OPCS-4 coding standards)."
+      },
+      {
+       "term": "Tabular List",
+       "definition": "The volume of a classification with codes and titles; Volume 1 of ICD-10 and Volume I of OPCS-4 (NHS England coding standards)."
+      },
+      {
+       "term": "Alphabetical Index",
+       "definition": "The volume used to find terms alphabetically; Volume 3 of ICD-10 and Volume II of OPCS-4 (NHS England coding standards)."
+      },
+      {
+       "term": "Morbidity",
+       "definition": "In this course: disease or illness, as opposed to mortality, which is death. The ICD-10 book separates morbidity coding from mortality coding."
+      },
+      {
+       "term": "NHS Classifications Browser",
+       "definition": "The online tool to browse and search ICD-10 and OPCS-4, freely available online to anyone with an internet connection (NHS England coding standards)."
+      },
+      {
+       "term": "ICD-11",
+       "definition": "The latest WHO revision of the ICD classification, which NHS England Digital says will replace ICD-10 as a mandated standard in England."
+      }
+     ],
+     "example": "A made-up trainee practises in the NHS Classifications Browser.\n\n1. **Open the right classification.** The trainee selects ICD-10 from the home page. Why: the user guide says to access the classifications using the buttons on the home page.\n2. **Search.** The trainee types 'heart failure', more than three characters. Why: the guide says you must enter at least 3 characters to start a search.\n3. **Use the index first.** The trainee looks at the Alphabetical Index results. Why: the coding standards use Volume 3, the Alphabetical Index, before Volume 1.\n4. **Check the Tabular List.** The trainee opens I50.0 in the Tabular List and reads the notes. Why: the NHS England Digital guide gives I50.0 as congestive heart failure, and the standards say codes are verified in the Tabular List.\n5. **Note the spelling.** The index uses American spelling. Why: the user guide says American spelling is used in the Alphabetical Index.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "National Clinical Coding Standards ICD-10 5th Edition for Morbidity Coding (2026)",
+       "url": "https://classbrowser.nhs.uk/ref_books/ICD-10_2026_5th_Ed_NCCS.pdf",
+       "source": "NHS England, NHS Classifications Browser (PDF)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Introduction",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NHS Classifications Browser User Guide",
+       "url": "https://classbrowser.nhs.uk/NHS%20Classifications%20Browser%20User%20Guide%20Sep%202026.pdf",
+       "source": "NHS England, NHS Classifications Browser (PDF)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Search",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Classifications Browser",
+       "url": "https://classbrowser.nhs.uk/",
+       "source": "NHS Classifications Browser (NHS England)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Look up codes in the Classifications Browser",
+       "instructions": "Open the NHS Classifications Browser. In ICD-10, search for 'congestive heart failure' and confirm the code the NHS England Digital guide gives (I50.0) in the Tabular List. Then find codes for two more conditions from Module 1, such as pericarditis and dermatitis. In OPCS-4, search for 'appendicectomy' or 'colonoscopy' and note the code and its title. Record the version shown for each classification.",
+       "doneWhen": "Four codes are recorded with their exact titles from the Tabular List, the version of each classification is noted, and no real patient data is used.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many volumes does ICD-10 have?",
+       "kind": "choice",
+       "options": [
+        "Three",
+        "Two",
+        "One",
+        "Four"
+       ],
+       "answer": "Three",
+       "explain": "The ICD-10 standards book lists Volume 1 Tabular List, Volume 2 Instruction Manual and Volume 3 Alphabetical Index."
+      },
+      {
+       "question": "What does OPCS-4 classify?",
+       "kind": "choice",
+       "options": [
+        "Interventions and surgical procedures",
+        "Diagnoses only",
+        "Medicines only",
+        "Staff roles"
+       ],
+       "answer": "Interventions and surgical procedures",
+       "explain": "The OPCS-4 standards book says it was developed for intervention and surgical procedure information."
+      },
+      {
+       "question": "Which OPCS-4 version came into use from 1 April 2026?",
+       "kind": "choice",
+       "options": [
+        "OPCS-4.11",
+        "OPCS-4.9",
+        "OPCS-4.10",
+        "OPCS-5"
+       ],
+       "answer": "OPCS-4.11",
+       "explain": "The 2026/27 NHS Payment Scheme says a new edition (v4.11) will be introduced from 1 April 2026."
+      },
+      {
+       "question": "When did the NHS implement the ICD-10 5th Edition?",
+       "kind": "choice",
+       "options": [
+        "1 April 2016",
+        "1 April 2026",
+        "1 January 2000",
+        "1 April 2023"
+       ],
+       "answer": "1 April 2016",
+       "explain": "The ICD-10 standards book says it was implemented by the NHS on 1 April 2016."
+      },
+      {
+       "question": "How many characters must you enter to start a search in the Classifications Browser?",
+       "kind": "choice",
+       "options": [
+        "At least 3",
+        "At least 1",
+        "At least 10",
+        "Exactly 5"
+       ],
+       "answer": "At least 3",
+       "explain": "The user guide says you must enter at least 3 characters."
+      },
+      {
+       "question": "What spelling does the user guide say the ICD-10 Alphabetical Index uses?",
+       "kind": "choice",
+       "options": [
+        "American spelling",
+        "British spelling only",
+        "Latin only",
+        "French"
+       ],
+       "answer": "American spelling",
+       "explain": "The user guide says American spelling is used in the Alphabetical Index."
+      },
+      {
+       "question": "What does NHS England Digital say will replace ICD-10 as a mandated standard in England?",
+       "kind": "choice",
+       "options": [
+        "ICD-11",
+        "OPCS-5",
+        "SNOMED CT",
+        "Read codes"
+       ],
+       "answer": "ICD-11",
+       "explain": "The Terminology and Classifications page says ICD-11 will become a mandated information standard to replace ICD-10."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Explain how you would look up and check an ICD-10 code in the NHS Classifications Browser, naming the two volumes you use.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "SNOMED CT: the clinical terminology",
+     "minutes": 60,
+     "outcomes": [
+      "Describe SNOMED CT and who must use it in England.",
+      "Explain concepts, descriptions and relationships with an example.",
+      "Explain how SNOMED CT maps to ICD-10 for coders.",
+      "Describe the official warning about free text.",
+      "Search the NHS SNOMED CT Browser for a concept."
+     ],
+     "details": "## What SNOMED CT is\n\nNHS England's [Clinical coding – SNOMED CT](https://www.england.nhs.uk/long-read/clinical-coding-snomed-ct/) says SNOMED CT \"is a structured clinical vocabulary for recording clinical information in patient records, also known as a ‘terminology’.\" It says: \"SNOMED CT is suitable for use across all care settings.\"\n\nNHS England Digital's [SNOMED CT](https://digital.nhs.uk/services/terminology-and-classifications/snomed-ct) page says SNOMED CT gives clinical IT systems a single shared language. It says: \"It contains all the clinical terms needed for the whole NHS, from procedures and symptoms through to clinical measurements, diagnoses and medications.\"\n\n## Who must use it\n\nThe long read says: \"All NHS healthcare providers in England must use SNOMED CT for capturing clinical information.\" It says this includes primary care, secondary care, mental health and community systems.\n\nThe NHS England Digital page says Northern Ireland, Scotland and Wales \"also have programmes of work underway in relation to SNOMED CT\".\n\nThe long read says SNOMED CT replaced the older Read codes in primary care. It lists their limits, such as lack of comprehensive coverage for all clinical specialities and the presence of duplicate terms.\n\n## How it is built\n\nThe long read says the content has \"three basic building blocks: concepts, descriptions, and relationships.\"\n\n- **Concepts** are clinical meanings. Myocardial infarction is a concept.\n- **Descriptions** are the ways to describe a concept. The long read says myocardial infarction \"can also be described as cardiac infarction or heart attack\".\n- **Relationships** link concepts. An is-a relationship is a parent-child link, for example bacterial pneumonia is a child of infective pneumonia.\n\nEach concept has a number. The long read says: \"The long number SCTID: 22298006 is the computer-readable code for the clinical concept of myocardial infarction.\" The most precise description is the fully specified name (FSN).\n\nIt says SNOMED CT groups concepts into 19 hierarchies, and that each concept can have more than one parent.\n\n## Terminology and classification together\n\nThe NHS England Digital guide [Building healthcare software - clinical coding, classifications and terminology](https://digital.nhs.uk/developer/guides-and-documentation/building-healthcare-software/clinical-coding-classifications-and-terminology) explains: \"Clinicians assign specific terminology codes at the point of care\". It says IT systems then assign classification codes \"based on pre-defined mappings from terminology codes to classification codes\".\n\nThe [National Clinical Coding Standards ICD-10 5th Edition for Morbidity Coding (2026)](https://classbrowser.nhs.uk/ref_books/ICD-10_2026_5th_Ed_NCCS.pdf) says the national maps between the SNOMED CT UK Edition and ICD-10 are built into software \"to present the ICD-10 code(s) attached to a SNOMED CT concept, for validation by the clinical coding expert.\" So where a hospital records SNOMED CT in an electronic patient record, the maps can suggest ICD-10 codes for a coder to check.\n\n## Free text and safety\n\nThe long read warns: \"free text entry should never be used to alter the meaning of the coded information.\" Its example is a record coded as diabetes mellitus type 2 and then changed by free text. A computer will still read the coded diagnosis.\n\nIt also says: \"Information can, however, also be entered into patient records by summarisers, coders, and admin staff.\" And: \"Clinical coding is everybody’s responsibility.\"\n\n## The SNOMED CT browser\n\nThe [NHSDigital SNOMED CT Browser](https://termbrowser.nhs.uk/) lets you search the SNOMED CT UK Edition. The page says: \"The Browser is provided by NHS Digital to anyone for reference purposes.\" You must accept a licence agreement before you use it. The page also says the interface and REST APIs \"are not to be used as part of production systems\".\n\n## Why it matters for jobs\n\n- NHS England says all NHS providers in England must use SNOMED CT, so EPR, coding, data and admin roles all meet it.\n- Course suggestion: if you have been an EPR superuser, you may have trained staff to pick diagnoses or problems from a search list. Those lists often use SNOMED CT. Knowing the structure helps you explain why picking the exact concept matters.\n- See also the course *NHS and HSC digital roles*.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. If your role involves entering coded information, ask for the local training first.\n2. Pick the concept that matches the clinician's wording. Do not pick a near match.\n3. Never use free text to change the meaning of a code.\n4. If you cannot find the right concept, ask a clinician or the coding team.\n\n**In a corporate office:**\n\n1. If you work for a health software or data company, ask which SNOMED CT release your product uses.\n2. Use the public browser for reference only, as its page says it is not for production systems.\n3. Do not create your own local codes to stand in for SNOMED CT concepts.\n4. Follow your company's licence and clinical safety rules.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "SNOMED CT",
+       "definition": "A structured clinical vocabulary for recording clinical information in patient records, also known as a terminology (NHS England)."
+      },
+      {
+       "term": "Concept",
+       "definition": "A clinical meaning or phrase to be recorded, such as myocardial infarction (NHS England, Clinical coding – SNOMED CT)."
+      },
+      {
+       "term": "Description",
+       "definition": "One of the ways users can describe a clinical concept, such as heart attack for myocardial infarction (NHS England, Clinical coding – SNOMED CT)."
+      },
+      {
+       "term": "Fully specified name (FSN)",
+       "definition": "The description that is the most unambiguous and applicable across multiple contexts (NHS England, Clinical coding – SNOMED CT)."
+      },
+      {
+       "term": "Is-a relationship",
+       "definition": "A parent-child relationship between SNOMED CT concepts (NHS England, Clinical coding – SNOMED CT)."
+      },
+      {
+       "term": "Read codes",
+       "definition": "The older coding system that SNOMED CT improves upon, previously used in primary care (NHS England, Clinical coding – SNOMED CT)."
+      },
+      {
+       "term": "Map",
+       "definition": "In this course: a pre-defined link from a SNOMED CT concept to an ICD-10 code, which NHS England provides for validation by the clinical coding expert."
+      }
+     ],
+     "example": "A made-up EPR trainer uses the SNOMED CT browser to prepare a training slide.\n\n1. **Accept the licence.** The trainer accepts the licence agreement on the browser. Why: the browser page asks users to accept the licence before use.\n2. **Search a common phrase.** The trainer searches 'heart attack'. Why: the long read says heart attack is a description of myocardial infarction.\n3. **Find the concept ID.** The trainer notes SCTID 22298006. Why: the long read gives this as the code for myocardial infarction.\n4. **Show the FSN.** The slide shows myocardial infarction (disorder) as the fully specified name. Why: the long read says users should try to use the FSN or preferred term.\n5. **Warn about free text.** The slide says free text must never change a coded meaning. Why: the long read gives this warning with its diabetes example.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Clinical coding – SNOMED CT",
+       "url": "https://www.england.nhs.uk/long-read/clinical-coding-snomed-ct/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20,
+       "section": "Concepts, descriptions and relationships",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "SNOMED CT",
+       "url": "https://digital.nhs.uk/services/terminology-and-classifications/snomed-ct",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NHSDigital SNOMED CT Browser",
+       "url": "https://termbrowser.nhs.uk/",
+       "source": "NHS SNOMED CT Browser (NHS England)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Find concepts in the SNOMED CT browser",
+       "instructions": "Open the NHS SNOMED CT Browser and accept the licence. Search for 'heart attack' and confirm that it leads to the concept with ID 22298006. Then search for two more terms from Modules 1 and 2, such as gastroscopy and atrial fibrillation. For each, record the concept ID, the fully specified name, one synonym and one parent concept.",
+       "doneWhen": "Three concepts are recorded with ID, fully specified name, one synonym and one parent each, and the first one is 22298006.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does NHS England say all NHS healthcare providers in England must use for capturing clinical information?",
+       "kind": "choice",
+       "options": [
+        "SNOMED CT",
+        "Read codes",
+        "ICD-11",
+        "Free text only"
+       ],
+       "answer": "SNOMED CT",
+       "explain": "The long read says all NHS healthcare providers in England must use SNOMED CT."
+      },
+      {
+       "question": "What are the three building blocks of SNOMED CT content?",
+       "kind": "choice",
+       "options": [
+        "Concepts, descriptions and relationships",
+        "Chapters, codes and notes",
+        "Volumes, indexes and lists",
+        "Prefixes, roots and suffixes"
+       ],
+       "answer": "Concepts, descriptions and relationships",
+       "explain": "The long read names concepts, descriptions and relationships."
+      },
+      {
+       "question": "What is the SNOMED CT concept ID for myocardial infarction in the NHS England example?",
+       "kind": "choice",
+       "options": [
+        "22298006",
+        "I50.0",
+        "19829001",
+        "M72.1"
+       ],
+       "answer": "22298006",
+       "explain": "The long read gives SCTID 22298006."
+      },
+      {
+       "question": "Into how many hierarchies does SNOMED CT group concepts?",
+       "kind": "choice",
+       "options": [
+        "19",
+        "3",
+        "10",
+        "100"
+       ],
+       "answer": "19",
+       "explain": "The long read says SNOMED CT groups concepts into 19 hierarchies."
+      },
+      {
+       "question": "What does NHS England say free text should never be used for?",
+       "kind": "choice",
+       "options": [
+        "To alter the meaning of the coded information",
+        "To add context",
+        "To add narrative",
+        "To record what the patient said"
+       ],
+       "answer": "To alter the meaning of the coded information",
+       "explain": "The long read says free text entry should never be used to alter the meaning of the coded information."
+      },
+      {
+       "question": "Who does the NHS SNOMED CT Browser page say it is provided to?",
+       "kind": "choice",
+       "options": [
+        "Anyone, for reference purposes",
+        "Only NHS staff with a login",
+        "Only software suppliers",
+        "Only clinicians"
+       ],
+       "answer": "Anyone, for reference purposes",
+       "explain": "The browser page says it is provided to anyone for reference purposes."
+      },
+      {
+       "question": "What are the SNOMED CT to ICD-10 maps provided for, according to the ICD-10 standards book?",
+       "kind": "choice",
+       "options": [
+        "Validation by the clinical coding expert",
+        "Replacing coders entirely",
+        "Billing patients directly",
+        "Translating into other languages"
+       ],
+       "answer": "Validation by the clinical coding expert",
+       "explain": "The book says the maps present ICD-10 codes for validation by the clinical coding expert."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Explain concepts, descriptions and relationships using the myocardial infarction example.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l4",
+     "title": "The coding process, standards and audit",
+     "minutes": 65,
+     "outcomes": [
+      "Explain why the medical record is the source of truth for coding.",
+      "List the four steps of the ICD-10 coding process in order.",
+      "Describe the general principles and three dimensions of coding accuracy.",
+      "Explain the rules for local coding policy and clinical coding audit."
+     ],
+     "details": "## The medical record comes first\n\nThe ICD-10 coding standards book is clear about where coders get information. It says: \"As the medical record is the source of truth for the purposes of clinical coding it is recommended that the clinical coder has access to the full medical record\". It also says: \"The National Clinical Coding Standards cannot provide direction to compensate for deficiencies in the documentation, recording or coding process.\"\n\nWhen the record is not enough, the book says: \"When the medical record does not contain sufficient information to assign a code, the clinical coder must consult the responsible consultant (or their designated representative).\"\n\nIt also says it is not the coder's job to look through previous hospital stays to find conditions to code.\n\n## The four-step coding process\n\nThe ICD-10 book says: \"The four-step coding process is the key to ensuring correct use of ICD-10 and accurate coding of the diagnostic statement(s) in the medical record.\" The four steps are:\n\n1. Analyse medical terminology to determine lead term(s) and modifier(s).\n2. Locate the lead term(s) in the Alphabetical Index (ICD-10 Volume 3).\n3. Assign a tentative code(s) using the Alphabetical Index and taking into account all rules, conventions and standards.\n4. Verify the code(s) using the Tabular List (ICD-10 Volume 1) and taking into account instructional notes.\n\nThe book says the process can be done in the Classifications Browser by two methods. The Classic method follows the four steps. With the Search method, \"steps 2 and 3 must be done together\". It says: \"Steps 1 and 4 are the same in both methods.\"\n\nCourse note: step 1 uses the word-building skills from Module 1. You find the main condition word, the lead term, and the words that describe it, the modifiers.\n\n## General rules for choosing codes\n\nThe book lists general principles. Among them:\n\n- \"Code the minimum number of codes which accurately reflect the patient’s condition during the episode.\"\n- \"Code each problem to the furthest level of specificity, i.e. third, fourth or fifth character, which is available in the classification and supported by the medical record.\"\n- Do not code background information or chronic problems that are no longer active and do not influence the care in the episode.\n\nIt says: \"Uniformity means that whenever a given condition or reason for an episode is coded, the same code is always used to represent that condition or reason for the encounter.\"\n\n## Three dimensions of accuracy\n\nThe book describes three dimensions of coding accuracy:\n\n- **Individual codes:** each diagnosis must have the correct code.\n- **Totality of codes:** all codes needed to give an accurate clinical picture must be assigned.\n- **Sequencing of codes:** codes must be in the right order. The book says a significant aspect of sequencing is the selection of the main condition treated.\n\n## Local policy and audit\n\nThe book says: \"It is acceptable to agree local coding policy, provided this does not contravene any national coding standard.\" Local policies must be written down and signed off.\n\nOn audit it says: \"Coded clinical data is audited against national clinical coding standards.\" It says audit \"must be objective and provide value to the local organisation\". It says local coding policy documents should be inspected in audit to check they are up to date and do not contravene national standards.\n\nCourse note: think of audit as a quality check, not a blame exercise. The book says audit should also acknowledge evidence of best practice.\n\n## Why it matters for jobs\n\n- The Skills England clinical coder standard lists the skill to \"Consistently and correctly apply the four-step coding process\". See [Clinical coder](https://skillsengland.education.gov.uk/apprenticeship-standards/st0535-v1-0).\n- Digital Health and Care Wales (NHS Wales) says on its [Clinical Coding Training Programme](https://dhcw.nhs.wales/data/information-standards/clinical-classifications-and-terminology-standards/clinical-coding-training-programme/) page: \"For those who wish to specialise further, NHS England offers courses in Auditing and Training other coders, for coders with a minimum of three years practical experience and the NCCQ.\"\n- Course suggestion: if you have a quality or audit background, for example from engineering or procurement, the idea of checking work against a written standard will be familiar. See also the course *Quality improvement and Lean*.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. If you work alongside coders, make sure the records you handle are complete and filed to the right episode.\n2. Send coders the documents they ask for promptly.\n3. If you are a trainee coder, follow the four steps every time, even for codes you think you know.\n4. Take part in audit openly and use the findings to learn.\n\n**In a corporate office:**\n\n1. If your company uses coded data, write down which standards and versions apply.\n2. Check a sample of coded records against those standards on a regular cycle.\n3. Record any local rules and confirm they do not conflict with the national standards.\n4. Share audit results as learning, not blame.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "Source of truth",
+       "definition": "How the ICD-10 coding standards describe the medical record for the purposes of clinical coding."
+      },
+      {
+       "term": "Lead term",
+       "definition": "In this course: the main word in a diagnostic statement that a coder looks up in the Alphabetical Index, as named in step 1 of the four-step process."
+      },
+      {
+       "term": "Modifier",
+       "definition": "In this course: a word that describes the lead term, such as acute or chronic, identified in step 1 of the four-step process."
+      },
+      {
+       "term": "Uniformity",
+       "definition": "Whenever a given condition or reason for an episode is coded, the same code is always used (NHS England, ICD-10 coding standards)."
+      },
+      {
+       "term": "Totality of codes",
+       "definition": "All codes necessary to give an accurate clinical picture of the episode must be assigned (NHS England, ICD-10 coding standards)."
+      },
+      {
+       "term": "Sequencing",
+       "definition": "Putting codes in the order the clinical coding standards require, including selecting the main condition treated (NHS England, ICD-10 coding standards)."
+      },
+      {
+       "term": "Clinical coding audit",
+       "definition": "Checking coded clinical data against national clinical coding standards (NHS England, ICD-10 coding standards)."
+      }
+     ],
+     "example": "A made-up trainee coder works through a made-up discharge statement: 'acute appendicitis'.\n\n1. **Analyse the terminology.** The lead term is appendicitis and the modifier is acute. Why: step 1 is to analyse medical terminology to determine lead terms and modifiers.\n2. **Locate the lead term.** The trainee searches appendicitis in the ICD-10 Alphabetical Index. Why: step 2 is to locate the lead term in Volume 3.\n3. **Assign a tentative code.** The trainee checks the entries under appendicitis for one that matches acute. Why: step 3 is to assign a tentative code using the Alphabetical Index.\n4. **Verify.** The trainee opens the code in the Tabular List and reads the notes. Why: step 4 is to verify the code using the Tabular List and its instructional notes.\n5. **Ask if unclear.** The made-up record does not say if there was a complication, so the trainee asks the responsible consultant. Why: the standards say the coder must consult the responsible consultant when the record is not sufficient.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "National Clinical Coding Standards ICD-10 5th Edition for Morbidity Coding (2026)",
+       "url": "https://classbrowser.nhs.uk/ref_books/ICD-10_2026_5th_Ed_NCCS.pdf",
+       "source": "NHS England, NHS Classifications Browser (PDF)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 25,
+       "section": "Data Quality",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Walk the four steps on made-up statements",
+       "instructions": "Use the NHS Classifications Browser (ICD-10). For each made-up diagnostic statement, write the lead term and modifiers (step 1), the index entry you followed (step 2), your tentative code (step 3) and the verified code with any note you read in the Tabular List (step 4): 'acute appendicitis', 'chronic kidney disease', 'type 2 diabetes mellitus', 'acute bronchitis'. Then write one question you would ask the responsible consultant if the record were unclear.",
+       "doneWhen": "Each statement has all four steps recorded, every final code was checked in the Tabular List, and one clear question to the consultant is written.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What do the coding standards call the medical record for the purposes of clinical coding?",
+       "kind": "choice",
+       "options": [
+        "The source of truth",
+        "An optional extra",
+        "A draft",
+        "A summary only"
+       ],
+       "answer": "The source of truth",
+       "explain": "The ICD-10 standards book says the medical record is the source of truth for the purposes of clinical coding."
+      },
+      {
+       "question": "What is step 1 of the four-step coding process?",
+       "kind": "choice",
+       "options": [
+        "Analyse medical terminology to determine lead term(s) and modifier(s)",
+        "Verify the code using the Tabular List",
+        "Locate the lead term in the Alphabetical Index",
+        "Assign a tentative code"
+       ],
+       "answer": "Analyse medical terminology to determine lead term(s) and modifier(s)",
+       "explain": "Step 1 is to analyse medical terminology to determine lead terms and modifiers."
+      },
+      {
+       "question": "In which volume do you verify the code in step 4?",
+       "kind": "choice",
+       "options": [
+        "The Tabular List (ICD-10 Volume 1)",
+        "The Alphabetical Index (ICD-10 Volume 3)",
+        "The Instruction Manual (Volume 2)",
+        "The SNOMED CT browser"
+       ],
+       "answer": "The Tabular List (ICD-10 Volume 1)",
+       "explain": "Step 4 is to verify the code using the Tabular List, Volume 1."
+      },
+      {
+       "question": "What must the coder do when the medical record does not contain sufficient information?",
+       "kind": "choice",
+       "options": [
+        "Consult the responsible consultant or their designated representative",
+        "Guess the most likely code",
+        "Code from a previous admission",
+        "Leave the episode uncoded forever"
+       ],
+       "answer": "Consult the responsible consultant or their designated representative",
+       "explain": "The standards book says the coder must consult the responsible consultant."
+      },
+      {
+       "question": "When is local coding policy acceptable?",
+       "kind": "choice",
+       "options": [
+        "When it does not contravene any national coding standard",
+        "Always",
+        "Never",
+        "Only when the coder agrees"
+       ],
+       "answer": "When it does not contravene any national coding standard",
+       "explain": "The book says local coding policy is acceptable provided it does not contravene any national coding standard."
+      },
+      {
+       "question": "Which steps are the same in the Classic and Search methods?",
+       "kind": "choice",
+       "options": [
+        "Steps 1 and 4",
+        "Steps 2 and 3",
+        "All four steps differ",
+        "Only step 3"
+       ],
+       "answer": "Steps 1 and 4",
+       "explain": "The book says steps 1 and 4 are the same in both methods."
+      },
+      {
+       "question": "Against what is coded clinical data audited?",
+       "kind": "choice",
+       "options": [
+        "National clinical coding standards",
+        "The coder's personal notes",
+        "Patient feedback forms",
+        "Social media posts"
+       ],
+       "answer": "National clinical coding standards",
+       "explain": "The book says coded clinical data is audited against national clinical coding standards."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d4",
+       "question": "List the four steps of the coding process in order and say which ICD-10 volume each step uses.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers what clinical coding is, ICD-10, OPCS-4 and the Classifications Browser, SNOMED CT, and the coding process, standards and audit. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 3 capstone: code a made-up discharge summary",
+       "instructions": "Use this made-up discharge summary: 'Admitted with acute cholecystitis. Laparoscopic cholecystectomy performed. Known type 2 diabetes mellitus, diet controlled. Discharged day 2.' Using the NHS Classifications Browser, apply the four steps to find the ICD-10 codes for the diagnoses and look up an OPCS-4 code for the procedure. Then find the SNOMED CT concept for acute cholecystitis in the NHS SNOMED CT Browser. Write one paragraph on which parts were easy and where a real coder would need the full record or the consultant.",
+       "doneWhen": "ICD-10 codes are verified in the Tabular List, an OPCS-4 code is recorded with its title, a SNOMED CT concept ID is recorded, and the paragraph names at least one point where the full record or the consultant would be needed.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who does the ICD-10 standards book say undertakes the translation of medical terminology into classification codes?",
+       "kind": "choice",
+       "options": [
+        "The clinical coder",
+        "The patient",
+        "The receptionist",
+        "The GP surgery manager"
+       ],
+       "answer": "The clinical coder",
+       "explain": "The book defines the clinical coder as the health informatics professional who does this.",
+       "topic": "What clinical coding is and why it matters"
+      },
+      {
+       "question": "What does a terminology give codes to, according to NHS England Digital?",
+       "kind": "choice",
+       "options": [
+        "Each individual illness, symptom, procedure or medicine",
+        "Only groups of illnesses",
+        "Only buildings",
+        "Only staff"
+       ],
+       "answer": "Each individual illness, symptom, procedure or medicine",
+       "explain": "The building healthcare software guide says this.",
+       "topic": "What clinical coding is and why it matters"
+      },
+      {
+       "question": "Which use of coded data does the ICD-10 book give for planners and managers?",
+       "kind": "choice",
+       "options": [
+        "To review caseloads, inform staffing levels and plan clinic schedules",
+        "To set staff salaries",
+        "To choose hospital names",
+        "To write press releases"
+       ],
+       "answer": "To review caseloads, inform staffing levels and plan clinic schedules",
+       "explain": "The book says planners and managers use statistical data to review caseloads, inform staffing levels and clinic schedules.",
+       "topic": "What clinical coding is and why it matters"
+      },
+      {
+       "question": "Which use of codes does the Skills England clinical coder standard list?",
+       "kind": "choice",
+       "options": [
+        "Determining the payment required for patients seen or treated",
+        "Hiring doctors",
+        "Ordering stationery",
+        "Marketing services"
+       ],
+       "answer": "Determining the payment required for patients seen or treated",
+       "explain": "The standard lists this use.",
+       "topic": "What clinical coding is and why it matters"
+      },
+      {
+       "question": "What does the Terminology and Classifications page say its products support, besides care delivery?",
+       "kind": "choice",
+       "options": [
+        "Statistical analysis, research and the reimbursement of providers",
+        "Staff holidays",
+        "Car parking",
+        "Catering"
+       ],
+       "answer": "Statistical analysis, research and the reimbursement of providers",
+       "explain": "The page lists care delivery, statistical analysis, research and reimbursement.",
+       "topic": "What clinical coding is and why it matters"
+      },
+      {
+       "question": "What does the ICD-10 Volume 3 contain?",
+       "kind": "choice",
+       "options": [
+        "The Alphabetical Index",
+        "The Tabular List",
+        "The Instruction Manual",
+        "Procedure codes"
+       ],
+       "answer": "The Alphabetical Index",
+       "explain": "The ICD-10 standards book says Volume 3 is the Alphabetical Index.",
+       "topic": "ICD-10, OPCS-4 and the Classifications Browser"
+      },
+      {
+       "question": "How many volumes does OPCS-4 have?",
+       "kind": "choice",
+       "options": [
+        "Two",
+        "Three",
+        "One",
+        "Five"
+       ],
+       "answer": "Two",
+       "explain": "The OPCS-4 standards book lists Volume I Tabular List and Volume II Alphabetical Index.",
+       "topic": "ICD-10, OPCS-4 and the Classifications Browser"
+      },
+      {
+       "question": "What does the ICD-10 book say about access to the Classifications Browser?",
+       "kind": "choice",
+       "options": [
+        "It is freely available online to anyone with an internet connection",
+        "It needs a paid licence",
+        "It is only on paper",
+        "It is only for doctors"
+       ],
+       "answer": "It is freely available online to anyone with an internet connection",
+       "explain": "The book says this.",
+       "topic": "ICD-10, OPCS-4 and the Classifications Browser"
+      },
+      {
+       "question": "Which of these is a secondary use of OPCS-4 listed in the OPCS-4 book?",
+       "kind": "choice",
+       "options": [
+        "NHS payment system",
+        "Staff rotas",
+        "Patient transport",
+        "Food menus"
+       ],
+       "answer": "NHS payment system",
+       "explain": "The OPCS-4 book lists the NHS payment system among secondary uses.",
+       "topic": "ICD-10, OPCS-4 and the Classifications Browser"
+      },
+      {
+       "question": "About how many codes does NHS England Digital say ICD-10 uses?",
+       "kind": "choice",
+       "options": [
+        "About 18,000",
+        "About 180",
+        "About 1.8 million",
+        "About 50"
+       ],
+       "answer": "About 18,000",
+       "explain": "The building healthcare software guide says about 18,000 four or five-character codes.",
+       "topic": "ICD-10, OPCS-4 and the Classifications Browser"
+      },
+      {
+       "question": "What can you use in the Classifications Browser if you are unsure of a single character?",
+       "kind": "choice",
+       "options": [
+        "A question mark wildcard",
+        "A full stop",
+        "A hash sign",
+        "Nothing"
+       ],
+       "answer": "A question mark wildcard",
+       "explain": "The user guide says use a question mark ? if you are unsure of a single character.",
+       "topic": "ICD-10, OPCS-4 and the Classifications Browser"
+      },
+      {
+       "question": "What does SNOMED CT stand for in the NHS England long read?",
+       "kind": "choice",
+       "options": [
+        "Systemized Nomenclature of Medicine – Clinical Terms",
+        "Standard National Medical Codes – Clinical Tables",
+        "System of Medical Data – Coding Tool",
+        "Simple Notes on Medicine – Care Terms"
+       ],
+       "answer": "Systemized Nomenclature of Medicine – Clinical Terms",
+       "explain": "The long read gives this full name.",
+       "topic": "SNOMED CT: the clinical terminology"
+      },
+      {
+       "question": "Which older system did SNOMED CT replace in primary care?",
+       "kind": "choice",
+       "options": [
+        "Read codes",
+        "ICD-10",
+        "OPCS-4",
+        "HRGs"
+       ],
+       "answer": "Read codes",
+       "explain": "The long read says SNOMED CT improves upon Read codes previously used in primary care.",
+       "topic": "SNOMED CT: the clinical terminology"
+      },
+      {
+       "question": "Which description does NHS England give for the concept myocardial infarction?",
+       "kind": "choice",
+       "options": [
+        "Heart attack",
+        "Heart failure",
+        "Chest infection",
+        "Stroke"
+       ],
+       "answer": "Heart attack",
+       "explain": "The long read says myocardial infarction can also be described as cardiac infarction or heart attack.",
+       "topic": "SNOMED CT: the clinical terminology"
+      },
+      {
+       "question": "When does NHS England Digital say clinicians assign terminology codes?",
+       "kind": "choice",
+       "options": [
+        "At the point of care",
+        "Only after discharge",
+        "Once a year",
+        "Never"
+       ],
+       "answer": "At the point of care",
+       "explain": "The building healthcare software guide says clinicians assign specific terminology codes at the point of care.",
+       "topic": "SNOMED CT: the clinical terminology"
+      },
+      {
+       "question": "What does the NHS England long read say about clinical coding and responsibility?",
+       "kind": "choice",
+       "options": [
+        "Clinical coding is everybody’s responsibility",
+        "Only coders are responsible",
+        "Only GPs are responsible",
+        "Nobody is responsible"
+       ],
+       "answer": "Clinical coding is everybody’s responsibility",
+       "explain": "The long read says clinical coding is everybody’s responsibility.",
+       "topic": "SNOMED CT: the clinical terminology"
+      },
+      {
+       "question": "What is step 2 of the four-step coding process?",
+       "kind": "choice",
+       "options": [
+        "Locate the lead term(s) in the Alphabetical Index (ICD-10 Volume 3)",
+        "Analyse medical terminology",
+        "Verify the code using the Tabular List",
+        "Consult the patient"
+       ],
+       "answer": "Locate the lead term(s) in the Alphabetical Index (ICD-10 Volume 3)",
+       "explain": "Step 2 is to locate the lead terms in the Alphabetical Index.",
+       "topic": "The coding process, standards and audit"
+      },
+      {
+       "question": "What does uniformity mean in the coding standards?",
+       "kind": "choice",
+       "options": [
+        "The same code is always used for a given condition or reason",
+        "All coders wear the same clothes",
+        "All episodes get the same code",
+        "Codes change each year"
+       ],
+       "answer": "The same code is always used for a given condition or reason",
+       "explain": "The book says uniformity means the same code is always used to represent that condition or reason.",
+       "topic": "The coding process, standards and audit"
+      },
+      {
+       "question": "Which is one of the three dimensions of coding accuracy?",
+       "kind": "choice",
+       "options": [
+        "Sequencing of codes",
+        "Speed of codes",
+        "Colour of codes",
+        "Length of codes"
+       ],
+       "answer": "Sequencing of codes",
+       "explain": "The book lists individual codes, totality of codes and sequencing of codes.",
+       "topic": "The coding process, standards and audit"
+      },
+      {
+       "question": "What does the book say about coding chronic problems that are no longer active and do not influence care?",
+       "kind": "choice",
+       "options": [
+        "Do not code them",
+        "Always code them",
+        "Code them twice",
+        "Code them as the main condition"
+       ],
+       "answer": "Do not code them",
+       "explain": "The general principles say not to code background information or inactive chronic problems that do not influence care.",
+       "topic": "The coding process, standards and audit"
+      },
+      {
+       "question": "What should be inspected as part of a clinical coding audit?",
+       "kind": "choice",
+       "options": [
+        "Local coding policy and procedure documents",
+        "Staff car parking permits",
+        "Patient menus",
+        "Hospital signage"
+       ],
+       "answer": "Local coding policy and procedure documents",
+       "explain": "The book says local coding policy and procedure documents should be inspected during audit.",
+       "topic": "The coding process, standards and audit"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

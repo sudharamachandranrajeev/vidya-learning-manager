@@ -200,6 +200,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/career-roadmap/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Medical terminology and clinical coding',
+    about: 'Medical word building, abbreviations and clinic letters, then clinical coding with ICD-10, OPCS-4 and SNOMED CT, payment and coder careers.',
+    modules: [
+      'assets/plans/medical-coding/module-1.json',
+      'assets/plans/medical-coding/module-2.json',
+      'assets/plans/medical-coding/module-3.json',
+      'assets/plans/medical-coding/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

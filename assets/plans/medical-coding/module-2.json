@@ -1,0 +1,856 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Medical terminology and clinical coding",
+  "goal": "Read medical words, abbreviations and clinic letters with confidence, understand how clinical coding with ICD-10, OPCS-4 and SNOMED CT works, and know the route into clinical coder jobs.",
+  "overview": {
+   "job": "Clinical coder trainee, medical secretary, ward clerk, outpatient or records admin, or anyone who handles clinical letters",
+   "personSpec": [
+    "Breaks medical words into prefix, root and suffix and explains their meaning",
+    "Expands common abbreviations and flags unsafe ones in letters",
+    "Matches referrals and clinics to the right specialty",
+    "Looks up ICD-10, OPCS-4 and SNOMED CT codes in the free NHS browsers",
+    "Explains the coding process, audit and how coding links to payment and data",
+    "Knows the clinical coder career route and the national exam"
+   ],
+   "entryLevel": "No medical or coding experience needed.",
+   "hours": 15,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 3.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n\nTake each module's test and exam at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask your coding or records team about shadowing, and look for trainee clinical coder posts on NHS Jobs or HSC Jobs.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Abbreviations, specialties and clinic letters",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module covers medical abbreviations and the official advice on their risks, the specialties and clinics that organise hospital work, and how to read clinic letters and referrals safely. Sources are the NHS website abbreviations list, NHS England's medication safety standards, the NHS digital service manual, the Academy of Medical Royal Colleges guidance on writing to patients, Health Careers specialty pages, the 2026/27 NHS Payment Scheme Annex B and MedlinePlus. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Medical abbreviations and their risks",
+     "minutes": 65,
+     "outcomes": [
+      "Explain what an abbreviation is and why clinicians use them.",
+      "Expand common abbreviations using the NHS App list.",
+      "Describe the risk that one abbreviation can mean different things.",
+      "State the NHS England standard on writing units for insulin.",
+      "Apply official advice on explaining abbreviations in letters and web content."
+     ],
+     "details": "## What an abbreviation is\n\nThe NHS website page [Understanding abbreviations in the NHS App](https://www.nhs.uk/nhs-app/help/understanding-abbreviations/) says: \"An abbreviation is a short way of writing a longer word or phrase.\" The page then lists common medical abbreviations with their meanings.\n\nThe [MedlinePlus: Understanding Medical Words Tutorial](https://medlineplus.gov/medwords/Tutorial_Understanding_Medical_Words.pdf) (PDF) explains why they exist: \"Health professionals use abbreviations so they don't have to repeatedly write out those long medical words!\" Some come from Latin. The tutorial says b-i-d comes from the Latin bis in die, meaning twice-daily dosage.\n\n## Abbreviations you will meet\n\nThese examples are all from the NHS App list:\n\n| Abbreviation | Meaning on the NHS App list |\n|---|---|\n| A&E | accident and emergency |\n| BP | blood pressure |\n| CXR | chest X-ray |\n| DNACPR | do not attempt cardiopulmonary resuscitation |\n| Dx | diagnosis |\n| ECG | electrocardiogram |\n| FBC | full blood count (a type of blood test) |\n| Hx | history |\n| NBM | nil by mouth |\n| o/e | on examination |\n| PRN | as needed |\n| Rx | treatment |\n| TCI | to come in |\n| TTA | to take away |\n\nThe MedlinePlus list [MedlinePlus: Appendix B: Some Common Abbreviations](https://medlineplus.gov/appendixb.html) is a longer US list. Use it for meanings, but check UK usage on NHS pages.\n\n## The main risk: one abbreviation, more than one meaning\n\nThe NHS App page gives a clear warning: \"Healthcare professionals sometimes use the same abbreviation to mean different things.\" It adds: \"If you're unsure about the meaning of something, ask your healthcare professional.\"\n\nThe MedlinePlus tutorial gives an example of the risk. It says the electrocardiogram is sometimes written EKG so that it is not confused with an electroencephalogram (EEG). In the UK, the NHS website calls the heart test an ECG.\n\nCourse note: look at these entries on the NHS App list. qd means every day, but qds means 4 times a day. qid also means 4 times a day, and qod means every other day. One extra letter can change how often a medicine is given. This is why you should never guess.\n\n## Official advice on avoiding abbreviations\n\n**Medicines.** NHS England's [Medication safety](https://www.england.nhs.uk/patient-safety/patient-safety-insight/patient-safety-alerts/enduring-standards/standards-that-remain-valid/medication-safety/) page sets out standards from past patient safety alerts that remain valid. One says: \"when prescribing insulin, the term ‘units’ is used in all contexts. Abbreviations such as U or IU are never used\". The page says this principle can be applied to other medicines, for example heparin.\n\n**Letters to patients.** The Academy of Medical Royal Colleges guidance [Please write to me: Guidance for writing directly to patients](https://www.aomrc.org.uk/wp-content/uploads/2026/06/Please_write_to_me_update_130426.pdf) says: \"In the medication list, use English instead of Latin. For example, 'twice daily' instead of 'bd'.\" It also says: \"Explain acronyms, these are often unclear to non-specialists as well as to patients.\"\n\n**NHS web content.** The NHS digital service manual page [Formatting](https://service-manual.nhs.uk/content/formatting) says: \"We explain an abbreviation or acronym in full on its first use unless it's well known, like UK, NHS, GP.\"\n\n## What this means for admin staff\n\nCourse note: admin staff do not prescribe and should not change clinical wording. But you may type letters from dictation, enter details into systems or read referrals to book appointments. In all of these, an abbreviation you are not sure of is a risk.\n\n- Never expand an abbreviation by guessing.\n- Never add your own abbreviations to clinical text.\n- If a letter template uses abbreviations without explaining them, raise it with the clinical author or the template owner.\n\n## Why it matters for jobs\n\n- NHS England says medication-related incidents \"remain one of the most frequently reported categories of patient safety incidents, accounting for about 10% of reported incidents\".\n- Course suggestion: if you work with an electronic patient record, you may see abbreviations in order lists, clinic outcome forms and letters. Knowing the NHS App list and the risks helps you ask the right question at the right time.\n- See also the course *NHS administrator (Band 2 to 4)* for wider admin skills.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Keep the NHS App abbreviations page bookmarked.\n2. When you meet an abbreviation, check it on that page.\n3. If it has more than one possible meaning, or is not listed, ask the author. Do not guess.\n4. When you type a letter, keep units, doses and drug names exactly as the clinician wrote them.\n5. Report repeated unclear abbreviations in templates through your local process.\n\n**In a corporate office:**\n\n1. If your company handles medical reports, agree a short approved abbreviation list with the clinical lead.\n2. Spell out any abbreviation on first use in documents you write, as the NHS service manual does.\n3. Never shorten a dose, unit or drug name.\n4. Send unclear abbreviations back to the report author for clarification.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "Abbreviation",
+       "definition": "A short way of writing a longer word or phrase (NHS website, Understanding abbreviations in the NHS App)."
+      },
+      {
+       "term": "Acronym",
+       "definition": "A word made of letters from several words (MedlinePlus: Understanding Medical Words Tutorial)."
+      },
+      {
+       "term": "TCI",
+       "definition": "To come in (NHS App abbreviations list)."
+      },
+      {
+       "term": "TTA",
+       "definition": "To take away (NHS App abbreviations list)."
+      },
+      {
+       "term": "NBM",
+       "definition": "Nil by mouth (NHS App abbreviations list)."
+      },
+      {
+       "term": "PRN",
+       "definition": "As needed (NHS App abbreviations list)."
+      },
+      {
+       "term": "Enduring standard",
+       "definition": "A standard from a past patient safety alert that NHS England says remains valid (NHS England, Medication safety)."
+      }
+     ],
+     "example": "A made-up ward clerk reads a made-up note that says 'TCI Monday, NBM from midnight'.\n\n1. **Check the list.** TCI means to come in and NBM means nil by mouth. Why: both are on the NHS App abbreviations list.\n2. **Spot a doubt.** The note also says 'review PT'. The clerk is not sure if this is a physiotherapist or something else. Why: the NHS App page warns that professionals sometimes use the same abbreviation to mean different things.\n3. **Ask, do not guess.** The clerk asks the nurse in charge. Why: the NHS App page says to ask if you are unsure.\n4. **Keep doses as written.** A medicines line says '10 units'. The clerk copies it exactly. Why: NHS England's enduring standard says units is used in all contexts for insulin and U or IU are never used.\n5. **Record the answer.** The clerk adds the confirmed meaning to the team's local glossary. Why: course suggestion, so the next person does not have to ask.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Understanding abbreviations in the NHS App",
+       "url": "https://www.nhs.uk/nhs-app/help/understanding-abbreviations/",
+       "source": "NHS website (nhs.uk)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "List of abbreviations",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Medication safety",
+       "url": "https://www.england.nhs.uk/patient-safety/patient-safety-insight/patient-safety-alerts/enduring-standards/standards-that-remain-valid/medication-safety/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Formatting",
+       "url": "https://service-manual.nhs.uk/content/formatting",
+       "source": "NHS digital service manual (NHS England)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Abbreviations and acronyms",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "MedlinePlus: Appendix B: Some Common Abbreviations",
+       "url": "https://medlineplus.gov/appendixb.html",
+       "source": "MedlinePlus (US National Library of Medicine)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Sort safe and risky abbreviations",
+       "instructions": "From the NHS App abbreviations list, pick 15 abbreviations. Sort them into two columns: those with one clear meaning, and those that could be misread or confused with another entry, such as qd and qds. For each risky one, write what could go wrong in plain words.",
+       "doneWhen": "Fifteen abbreviations are sorted, at least four are marked risky, and each risky one has a plain-words reason.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What warning does the NHS App abbreviations page give?",
+       "kind": "choice",
+       "options": [
+        "Healthcare professionals sometimes use the same abbreviation to mean different things",
+        "Abbreviations are never used in health records",
+        "All abbreviations are Latin",
+        "Abbreviations always mean the same thing"
+       ],
+       "answer": "Healthcare professionals sometimes use the same abbreviation to mean different things",
+       "explain": "The page gives this warning in its Important box."
+      },
+      {
+       "question": "What does TTA mean on the NHS App list?",
+       "kind": "choice",
+       "options": [
+        "To take away",
+        "Time to arrive",
+        "Test to assess",
+        "Treatment to adjust"
+       ],
+       "answer": "To take away",
+       "explain": "The NHS App list gives TTA as to take away."
+      },
+      {
+       "question": "What does NHS England's enduring standard say about writing insulin doses?",
+       "kind": "choice",
+       "options": [
+        "The term units is used in all contexts and U or IU are never used",
+        "Always write U",
+        "Always write IU",
+        "Write the dose in Latin"
+       ],
+       "answer": "The term units is used in all contexts and U or IU are never used",
+       "explain": "The Medication safety page states this enduring standard."
+      },
+      {
+       "question": "What does the Academy of Medical Royal Colleges guidance say to use in a medication list?",
+       "kind": "choice",
+       "options": [
+        "English instead of Latin, for example twice daily instead of bd",
+        "Latin instead of English",
+        "Only abbreviations",
+        "Only drug codes"
+       ],
+       "answer": "English instead of Latin, for example twice daily instead of bd",
+       "explain": "The guidance says to use English instead of Latin in the medication list."
+      },
+      {
+       "question": "When does the NHS digital service manual explain an abbreviation in full?",
+       "kind": "choice",
+       "options": [
+        "On its first use, unless it is well known like UK, NHS or GP",
+        "Never",
+        "Only in footnotes",
+        "Only at the end of the page"
+       ],
+       "answer": "On its first use, unless it is well known like UK, NHS or GP",
+       "explain": "The Formatting page says this."
+      },
+      {
+       "question": "On the NHS App list, what is the difference between qd and qds?",
+       "kind": "choice",
+       "options": [
+        "qd is every day and qds is 4 times a day",
+        "They mean the same",
+        "qd is 4 times a day and qds is every day",
+        "qd is weekly and qds is monthly"
+       ],
+       "answer": "qd is every day and qds is 4 times a day",
+       "explain": "The NHS App list gives qd as every day and qds as 4 times a day."
+      },
+      {
+       "question": "Why does the MedlinePlus tutorial say electrocardiogram is sometimes written EKG?",
+       "kind": "choice",
+       "options": [
+        "So it is not confused with an electroencephalogram (EEG)",
+        "Because EKG is the UK spelling",
+        "Because ECG is a drug",
+        "Because EKG is shorter"
+       ],
+       "answer": "So it is not confused with an electroencephalogram (EEG)",
+       "explain": "The tutorial says it is to make sure you get a heart test instead of a brain test called EEG."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Explain in plain words why an admin worker should never guess the meaning of an abbreviation, using one example from the NHS App list.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Specialties, clinics and who does what",
+     "minutes": 60,
+     "outcomes": [
+      "Explain the endings -ology, -ologist and -iatry in specialty names.",
+      "Name the main areas of work for doctors listed by Health Careers.",
+      "Recognise common medical and surgical specialties and their body systems.",
+      "Describe how treatment function codes link clinics to specialty and attendance type."
+     ],
+     "details": "## Why specialty names matter\n\nReferrals, clinic lists and letters are organised by specialty. To book, file or track them, you need to know what each specialty does. Specialty names also use the word parts from Module 1.\n\nThe [MedlinePlus: Understanding Medical Words Tutorial](https://medlineplus.gov/medwords/Tutorial_Understanding_Medical_Words.pdf) (PDF) explains the endings: -ology is \"the study of a part of the body\". An -ologist is \"a person working with a specific part of the body or a specific disease\". So a cardiologist works with the heart, and a neurologist works with the nerves.\n\n## Main areas for doctors\n\nHealth Careers [Roles for doctors](https://www.healthcareers.nhs.uk/explore-roles/doctors/roles-doctors) lists these main areas, with a short description of each:\n\n- **Anaesthesia:** \"You'll give anaesthetics for surgical, medical and psychiatric procedures.\"\n- **Clinical radiology:** \"You'll use images to diagnose, treat and manage medical conditions and diseases.\"\n- **Emergency medicine:** working in accident and emergency (A&E) on immediate assessment and treatment.\n- **General practice (GP):** \"You'll treat all common medical conditions and refer patients to hospitals and other medical services for urgent and specialist treatment.\"\n- **Obstetrics and gynaecology:** caring for pregnant women, their unborn children and diseases specific to women.\n- **Ophthalmology:** \"You'll help people of all ages with acute and long term eye disease.\"\n- **Paediatrics:** \"You'll care for infants, children and young people with a range of medical conditions.\"\n- **Psychiatry:** \"You'll be part of the team helping people with mental health problems.\"\n\nOther areas on the page include clinical oncology, community sexual and reproductive health, intensive care medicine, occupational medicine, pathology, public health and surgery.\n\n## Medicine: 29 specialties\n\nHealth Careers [Opportunities in medicine](https://www.healthcareers.nhs.uk/explore-roles/doctors/roles-doctors/medicine) says: \"Medicine provides 29 different specialties\". The page lists them. Examples you will often see in clinic names are:\n\n- cardiology (heart)\n- dermatology (skin)\n- endocrinology and diabetes\n- gastroenterology (stomach and intestines)\n- geriatric medicine\n- neurology (nerves and brain)\n- renal medicine (kidneys)\n- respiratory medicine (lungs)\n- rheumatology\n\nThe words in brackets are course notes that use the Module 1 roots.\n\n## Surgery: ten main specialties\n\nHealth Careers [Opportunities in surgery](https://www.healthcareers.nhs.uk/explore-roles/doctors/roles-doctors/surgery) says: \"Surgery offers ten main specialties including cardiothoracic or plastic surgery and even more options for specialisation within them.\" The page lists cardiothoracic surgery, general surgery, neurosurgery, oral maxillofacial surgery, otorhinolaryngology (ENT) surgery, paediatric surgery, plastic surgery, trauma and orthopaedic surgery, urology and vascular surgery.\n\n## Other professionals in letters\n\nThe NHS App abbreviations list also names other staff you will see in records. Examples are OT (occupational therapist), PT (physiotherapist), SLT (speech and language therapist), POD (podiatrist), HCA (healthcare assistant), CPN (community psychiatric nurse) and SpR (specialist registrar).\n\n## How clinics link to payment data\n\nThe [2026/27 NHS Payment Scheme Annex B: Guidance on currencies](https://www.england.nhs.uk/wp-content/uploads/2026/03/PRN02348-26-27-nhs-payment-scheme-pay-award-annex-b-guidance-on-currencies.pdf) explains that outpatient attendances use treatment function codes (TFCs). It says the TFC currency \"is based on groupings that relate to clinical specialty and attendance type (e.g. first or follow-up attendance).\" So choosing the right clinic and the right attendance type matters for data as well as for the patient. Module 4 covers payment in more detail.\n\n## Why it matters for jobs\n\n- Health Careers shows that hospital medicine alone has 29 specialties and surgery has ten main ones, so clinic names vary widely between hospitals.\n- Course suggestion: if you plan to move into referral management or waiting list work, the course *NHS referral to treatment (RTT) in depth* builds on this lesson.\n- Course suggestion: if you have used an electronic patient record as a superuser, compare its clinic or service list with the Health Careers names to learn the local labels.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Get your hospital's list of clinics and the specialty each belongs to.\n2. Match each clinic to a Health Careers specialty name.\n3. When a referral arrives, book it to the service the referrer named or the one your triage process gives. Do not choose a specialty on clinical grounds yourself.\n4. Check the attendance type, first or follow-up, before you book.\n\n**In a corporate office:**\n\n1. If your company works with healthcare providers, for example as a supplier or insurer, keep a list of specialty names and plain-English meanings.\n2. Use the provider's own specialty labels in reports and invoices.\n3. Ask the provider when a label is unclear.\n4. Keep the list up to date when providers change their service names.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "-ology",
+       "definition": "The study of a part of the body (MedlinePlus: Understanding Medical Words Tutorial)."
+      },
+      {
+       "term": "-ologist",
+       "definition": "A person working with a specific part of the body or a specific disease (MedlinePlus: Understanding Medical Words Tutorial)."
+      },
+      {
+       "term": "Specialty",
+       "definition": "In this course: a branch of medicine or surgery, such as cardiology or urology, used to organise doctors, clinics and referrals."
+      },
+      {
+       "term": "Treatment function code (TFC)",
+       "definition": "The outpatient attendance currency, based on groupings that relate to clinical specialty and attendance type (2026/27 NHS Payment Scheme Annex B)."
+      },
+      {
+       "term": "Otorhinolaryngology (ENT)",
+       "definition": "One of the ten main surgical specialties listed by Health Careers."
+      },
+      {
+       "term": "Paediatrics",
+       "definition": "Care for infants, children and young people with a range of medical conditions (Health Careers)."
+      }
+     ],
+     "example": "A made-up referral coordinator learns the clinic list for a new made-up hospital.\n\n1. **Read the clinic names.** The list includes Renal, Derm and T&O. Why: course suggestion, local labels often shorten Health Careers names.\n2. **Match to official names.** Renal is renal medicine, Derm is dermatology and T&O is trauma and orthopaedic surgery. Why: these names are on the Health Careers medicine and surgery pages.\n3. **Use word parts.** Dermatology contains derma, the skin root. Why: the MedlinePlus tutorial says dermatitis is inflammation of the skin.\n4. **Check attendance type.** A new patient goes to a first attendance slot. Why: the NHS Payment Scheme Annex B says TFC groupings relate to clinical specialty and attendance type.\n5. **Leave triage to clinicians.** A referral with no clear service is passed to the triage clinician. Why: course suggestion, choosing a specialty on clinical grounds is not an admin decision.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Roles for doctors",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/doctors/roles-doctors",
+       "source": "Health Careers (NHS England)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Opportunities in medicine",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/doctors/roles-doctors/medicine",
+       "source": "Health Careers (NHS England)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Explore medicine roles now",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Opportunities in surgery",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/doctors/roles-doctors/surgery",
+       "source": "Health Careers (NHS England)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Explore roles in surgery now",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "2026/27 NHS Payment Scheme Annex B: Guidance on currencies",
+       "url": "https://www.england.nhs.uk/wp-content/uploads/2026/03/PRN02348-26-27-nhs-payment-scheme-pay-award-annex-b-guidance-on-currencies.pdf",
+       "source": "NHS England (PDF)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Pick the specialty for made-up referrals",
+       "instructions": "For each of these made-up referral reasons, name the most likely specialty from the Health Careers pages and give the word part or description that helped you: 'itchy rash on both arms', 'cataract affecting reading', 'falling kidney function', 'child with recurring chest infections', 'knee pain, considering joint replacement', 'blood in urine', 'hearing loss in one ear', 'irregular heartbeat', 'low mood for six months', 'indigestion needing gastroscopy'. Then write one sentence on why, in a real job, the referral would follow the referrer's request or the triage process, not your choice.",
+       "doneWhen": "All ten referrals have a specialty that appears on a Health Careers page with a reason, and the closing sentence explains why admin staff do not triage.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the ending -ologist mean in the MedlinePlus tutorial?",
+       "kind": "choice",
+       "options": [
+        "A person working with a specific part of the body or a specific disease",
+        "Removal of a part",
+        "Inflammation",
+        "A picture"
+       ],
+       "answer": "A person working with a specific part of the body or a specific disease",
+       "explain": "The tutorial gives this meaning."
+      },
+      {
+       "question": "How many specialties does Health Careers say medicine provides?",
+       "kind": "choice",
+       "options": [
+        "29",
+        "10",
+        "5",
+        "50"
+       ],
+       "answer": "29",
+       "explain": "The Opportunities in medicine page says medicine provides 29 different specialties."
+      },
+      {
+       "question": "How many main specialties does Health Careers say surgery offers?",
+       "kind": "choice",
+       "options": [
+        "Ten",
+        "Three",
+        "Twenty-nine",
+        "Fifteen"
+       ],
+       "answer": "Ten",
+       "explain": "The Opportunities in surgery page says surgery offers ten main specialties."
+      },
+      {
+       "question": "Which specialty does Health Careers describe as caring for infants, children and young people?",
+       "kind": "choice",
+       "options": [
+        "Paediatrics",
+        "Geriatric medicine",
+        "Psychiatry",
+        "Ophthalmology"
+       ],
+       "answer": "Paediatrics",
+       "explain": "The Roles for doctors page describes paediatrics this way."
+      },
+      {
+       "question": "Which of these is listed by Health Careers as a surgical specialty?",
+       "kind": "choice",
+       "options": [
+        "Urology",
+        "Dermatology",
+        "Cardiology",
+        "Rheumatology"
+       ],
+       "answer": "Urology",
+       "explain": "Urology is on the Health Careers surgery list; the others are medical specialties."
+      },
+      {
+       "question": "What does the TFC currency relate to, according to the NHS Payment Scheme Annex B?",
+       "kind": "choice",
+       "options": [
+        "Clinical specialty and attendance type",
+        "Patient age only",
+        "Hospital size",
+        "Distance travelled"
+       ],
+       "answer": "Clinical specialty and attendance type",
+       "explain": "Annex B says the TFC currency is based on groupings that relate to clinical specialty and attendance type."
+      },
+      {
+       "question": "What does SLT stand for on the NHS App list?",
+       "kind": "choice",
+       "options": [
+        "Speech and language therapist",
+        "Senior lead technician",
+        "Surgical list team",
+        "Short-term leave"
+       ],
+       "answer": "Speech and language therapist",
+       "explain": "The NHS App list gives SLT as speech and language therapist."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Name five specialties from the Health Careers pages and, for each, the body system or patient group it deals with.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Reading clinic letters and referrals safely",
+     "minutes": 65,
+     "outcomes": [
+      "List what the Academy of Medical Royal Colleges says an outpatient letter should include.",
+      "Explain why letters to the GP are usually seen by the patient.",
+      "Explain why the medical record is a medico-legal document.",
+      "Apply a safe reading method to a made-up letter or referral.",
+      "Describe the official cautions on AI-scribes and unapproved AI tools."
+     ],
+     "details": "## What a clinic letter should contain\n\nThe Academy of Medical Royal Colleges guidance [Please write to me: Guidance for writing directly to patients](https://www.aomrc.org.uk/wp-content/uploads/2026/06/Please_write_to_me_update_130426.pdf) sets out what good outpatient letters and discharge summaries contain. It says: \"Outpatient letters and discharge summaries are an essential means of sharing information between clinicians and patients.\"\n\nIt says an outpatient clinic letter should include:\n\n- the reason for the visit\n- a summary of the history and relevant examination findings\n- questions asked by the patient and GP, with answers\n- documentation that any decisions made were shared decisions\n- an agreed management plan\n- a list of medications with explanations about new or changed treatments\n- actions to be taken by the patient, the secondary care clinician and the primary care team\n- a hospital phone number and email address for follow-up questions and correcting errors\n\nIt says a discharge summary should include a list of problems or diagnoses, a brief description of the episode of care, investigations and procedures, known allergies, medications and actions.\n\n## Who letters go to\n\nThe guidance says: \"Letters sent to the GP are routinely shared with the patient via the NHS App.\" It also says the patient should be asked how they would like to be contacted, and this should be recorded in their health record.\n\nIt says: \"Ask the patient's verbal permission to write them a letter\". Patients \"may not want sensitive information about themselves posted in a letter to their home. They may prefer an email or text.\"\n\nCourse note: this is why the address, contact preference and copy list on a letter matter. Sending a letter to the wrong address or copying the wrong person can put private information at risk. Report it as your employer's policy says. See the course *Data protection, information governance and cyber awareness*.\n\n## The medical record is a legal record\n\nThe NHS England [National Clinical Coding Standards ICD-10 5th Edition for Morbidity Coding (2026)](https://classbrowser.nhs.uk/ref_books/ICD-10_2026_5th_Ed_NCCS.pdf) describes the medical record as \"a medico-legal document\". It says the responsible consultant, or healthcare practitioner, \"is accountable for the clinical information they record in the medical record.\"\n\nCourse note: this is why admin staff should not change clinical wording. If something looks wrong, flag it to the author.\n\n## Letters made with templates and AI\n\nThe guidance says: \"Templates for creating letters within the Electronic Patient Record (EPR) should be consistent with the sections listed above.\" It also covers AI-scribes. It says: \"Check every document produced for you by the AI-scribe.\" It warns that AI models can produce statements that are untrue or misleading. It says: \"Submitting data to non-approved AI providers is likely to breach governance rules, even where the data is anonymised.\"\n\nCourse note: never paste a real letter or referral into an AI tool that your employer has not approved.\n\n## A safe reading method\n\nCourse suggestion: use these steps when you read a letter or referral as part of an admin task.\n\n1. Check it is the right patient, using the identifiers your procedure requires.\n2. Find the actions for your team, such as book a follow-up or arrange a test.\n3. List any abbreviations and check them on the NHS App list.\n4. Flag anything unclear, unsafe or missing to the author. Do not guess.\n5. Record what you did in the system, as your procedure requires.\n\n## Why it matters for jobs\n\n- The Academy guidance says outpatient letters and discharge summaries are an essential means of sharing information between clinicians and patients, so errors in them affect care.\n- The guidance says it \"is relevant to all members of the multidisciplinary team\".\n- Course suggestion: if you have trained others on an electronic patient record, you could use this checklist to build a short guide on letter checks for new staff.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Use the safe reading method for each letter or referral you process.\n2. Check the copy list and contact preference before sending.\n3. Flag unclear abbreviations or missing actions to the author.\n4. Never paste patient letters into unapproved AI tools.\n\n**In a corporate office:**\n\n1. If you receive medical letters, for example as an insurer or occupational health provider, check you have consent or another lawful basis to hold them, as your company's data protection policy sets out.\n2. Use the same safe reading method.\n3. Store letters only in the approved system.\n4. Send clinical questions back to the letter's author through the agreed route.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "Outpatient letter",
+       "definition": "In this course: the letter written after an outpatient clinic visit, which the Academy guidance says should include the reason for the visit, a plan and actions."
+      },
+      {
+       "term": "Discharge summary",
+       "definition": "In this course: the document written when a patient leaves hospital, which the Academy guidance says should list problems or diagnoses, care, investigations, allergies, medications and actions."
+      },
+      {
+       "term": "Medico-legal document",
+       "definition": "How the NHS England ICD-10 coding standards book describes the medical record."
+      },
+      {
+       "term": "Responsible consultant",
+       "definition": "The clinician the NHS England coding standards say is accountable for the clinical information they record in the medical record."
+      },
+      {
+       "term": "AI-scribe",
+       "definition": "In this course: an AI tool that captures information from a clinician and patient conversation to draft a document, as described in the Academy guidance."
+      }
+     ],
+     "example": "A made-up outpatient secretary processes a made-up clinic letter.\n\n1. **Check the patient.** The secretary matches the identifiers to the system record. Why: course suggestion, step 1 of the safe reading method.\n2. **Find the actions.** The letter says 'FU 6/12 in clinic'. The secretary reads this as follow-up in six months but confirms with the clinician because the shorthand is not on the NHS App list. Why: the NHS App page says to ask if you are unsure.\n3. **Check the copy list.** The patient asked for letters by email. The secretary follows the recorded preference. Why: the Academy guidance says to ask how the patient would like to be communicated with and record it.\n4. **Flag the gap.** The letter has no medication list. The secretary tells the author. Why: the Academy guidance says letters should include a list of medications.\n5. **Avoid unapproved AI.** The secretary does not paste the letter into a public chatbot. Why: the Academy guidance says submitting data to non-approved AI providers is likely to breach governance rules.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Please write to me: Guidance for writing directly to patients",
+       "url": "https://www.aomrc.org.uk/wp-content/uploads/2026/06/Please_write_to_me_update_130426.pdf",
+       "source": "Academy of Medical Royal Colleges (PDF)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20,
+       "section": "Structure and content of outpatient letters and discharge summaries",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Understanding abbreviations in the NHS App",
+       "url": "https://www.nhs.uk/nhs-app/help/understanding-abbreviations/",
+       "source": "NHS website (nhs.uk)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "List of abbreviations",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Expand abbreviations in a made-up clinic letter",
+       "instructions": "Read this made-up letter text: 'Seen in clinic. Hx of AF. o/e BP stable. Rx: continue current tablets bd. Plan: FBC and ECG, TCI for EUA next month. Insulin 10u od. Review PT. FU 6/12.' Write out every abbreviation in full using the NHS App abbreviations list. Then flag each one that is unsafe or unclear: abbreviations not on the list, abbreviations with more than one meaning, and any that NHS England or the Academy guidance says to avoid. Write what you would ask the author.",
+       "doneWhen": "Every abbreviation is expanded or marked as not found, at least three unsafe or unclear items are flagged with a reason and a source, and the insulin dose is flagged under the NHS England units standard.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the Academy guidance say about letters sent to the GP?",
+       "kind": "choice",
+       "options": [
+        "They are routinely shared with the patient via the NHS App",
+        "They are never seen by the patient",
+        "They must be on paper",
+        "They must use Latin"
+       ],
+       "answer": "They are routinely shared with the patient via the NHS App",
+       "explain": "The guidance says letters sent to the GP are routinely shared with the patient via the NHS App."
+      },
+      {
+       "question": "Which item does the Academy guidance say an outpatient clinic letter should include?",
+       "kind": "choice",
+       "options": [
+        "An agreed management plan",
+        "The patient's bank details",
+        "The clinician's home address",
+        "A list of other patients"
+       ],
+       "answer": "An agreed management plan",
+       "explain": "The guidance lists an agreed management plan among the contents."
+      },
+      {
+       "question": "How does the NHS England ICD-10 coding standards book describe the medical record?",
+       "kind": "choice",
+       "options": [
+        "A medico-legal document",
+        "An optional note",
+        "A marketing record",
+        "A draft only"
+       ],
+       "answer": "A medico-legal document",
+       "explain": "The book says the medical record is a medico-legal document."
+      },
+      {
+       "question": "What does the Academy guidance say about AI-scribe documents?",
+       "kind": "choice",
+       "options": [
+        "Check every document produced for you by the AI-scribe",
+        "Send them without checking",
+        "They never contain errors",
+        "They replace the clinician"
+       ],
+       "answer": "Check every document produced for you by the AI-scribe",
+       "explain": "The guidance says to check every document produced by the AI-scribe."
+      },
+      {
+       "question": "In the safe reading method in this lesson, what is the first step?",
+       "kind": "choice",
+       "options": [
+        "Check it is the right patient",
+        "Find the actions for your team",
+        "List the abbreviations",
+        "Record what you did"
+       ],
+       "answer": "Check it is the right patient",
+       "explain": "Step 1 of the course's safe reading method is to check it is the right patient."
+      },
+      {
+       "question": "What does the Academy guidance say about submitting data to non-approved AI providers?",
+       "kind": "choice",
+       "options": [
+        "It is likely to breach governance rules, even where the data is anonymised",
+        "It is always allowed",
+        "It is fine if the data is anonymised",
+        "It is required"
+       ],
+       "answer": "It is likely to breach governance rules, even where the data is anonymised",
+       "explain": "The guidance says this in its section on Electronic Patient Records and Artificial Intelligence."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Walk through the five steps of the safe reading method for a made-up referral, saying what you check at each step.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers medical abbreviations and their risks, specialties and clinics, and reading clinic letters and referrals safely. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 2 capstone: a letter-check card",
+       "instructions": "Write a one-page check card for processing clinic letters in an admin role. Include: the five steps of the safe reading method, ten abbreviations with meanings from the NHS App list, three abbreviation risks with their official source, and the specialty names for the five clinics you think you are most likely to support. Use made-up examples only.",
+       "doneWhen": "The card has all five steps, ten abbreviations, three risks with sources, and five specialty names that appear on Health Careers pages.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the NHS App page define an abbreviation?",
+       "kind": "choice",
+       "options": [
+        "A short way of writing a longer word or phrase",
+        "A Latin word",
+        "A drug name",
+        "A type of test"
+       ],
+       "answer": "A short way of writing a longer word or phrase",
+       "explain": "The NHS App page gives this definition.",
+       "topic": "Medical abbreviations and their risks"
+      },
+      {
+       "question": "What does the NHS App page say to do if you are unsure what something means?",
+       "kind": "choice",
+       "options": [
+        "Ask your healthcare professional",
+        "Guess from context",
+        "Search social media",
+        "Ignore it"
+       ],
+       "answer": "Ask your healthcare professional",
+       "explain": "The page says if you're unsure about the meaning of something, ask your healthcare professional.",
+       "topic": "Medical abbreviations and their risks"
+      },
+      {
+       "question": "What does NBM mean on the NHS App list?",
+       "kind": "choice",
+       "options": [
+        "Nil by mouth",
+        "No blood marker",
+        "New bed move",
+        "Next booked meeting"
+       ],
+       "answer": "Nil by mouth",
+       "explain": "The NHS App list gives NBM as nil by mouth.",
+       "topic": "Medical abbreviations and their risks"
+      },
+      {
+       "question": "Which abbreviations does NHS England say are never used for insulin?",
+       "kind": "choice",
+       "options": [
+        "U or IU",
+        "mg or ml",
+        "od or bd",
+        "IV or IM"
+       ],
+       "answer": "U or IU",
+       "explain": "The Medication safety page says abbreviations such as U or IU are never used.",
+       "topic": "Medical abbreviations and their risks"
+      },
+      {
+       "question": "What share of reported patient safety incidents does NHS England say are medication-related?",
+       "kind": "choice",
+       "options": [
+        "About 10%",
+        "About 50%",
+        "About 1%",
+        "About 90%"
+       ],
+       "answer": "About 10%",
+       "explain": "The Medication safety page says about 10% of reported incidents.",
+       "topic": "Medical abbreviations and their risks"
+      },
+      {
+       "question": "Which abbreviations does the NHS digital service manual say are well known and need no expansion?",
+       "kind": "choice",
+       "options": [
+        "UK, NHS, GP",
+        "BMI, ECG, FBC",
+        "TCI, TTA, NBM",
+        "qd, qds, prn"
+       ],
+       "answer": "UK, NHS, GP",
+       "explain": "The Formatting page gives UK, NHS and GP as well-known examples.",
+       "topic": "Medical abbreviations and their risks"
+      },
+      {
+       "question": "Where does the Latin b-i-d come from, according to MedlinePlus?",
+       "kind": "choice",
+       "options": [
+        "bis in die, meaning twice-daily dosage",
+        "bis in dolore, meaning pain twice",
+        "bene in dies, meaning good days",
+        "It is not Latin"
+       ],
+       "answer": "bis in die, meaning twice-daily dosage",
+       "explain": "The MedlinePlus tutorial says this.",
+       "topic": "Medical abbreviations and their risks"
+      },
+      {
+       "question": "Which page lists the 29 specialties of medicine?",
+       "kind": "choice",
+       "options": [
+        "Health Careers: Opportunities in medicine",
+        "NHS App abbreviations",
+        "NHS England Medication safety",
+        "SEER Training"
+       ],
+       "answer": "Health Careers: Opportunities in medicine",
+       "explain": "The Health Careers Opportunities in medicine page lists them.",
+       "topic": "Specialties, clinics and who does what"
+      },
+      {
+       "question": "Which specialty does Health Careers say uses images to diagnose, treat and manage conditions?",
+       "kind": "choice",
+       "options": [
+        "Clinical radiology",
+        "Psychiatry",
+        "Anaesthesia",
+        "Occupational medicine"
+       ],
+       "answer": "Clinical radiology",
+       "explain": "Health Careers describes clinical radiology this way.",
+       "topic": "Specialties, clinics and who does what"
+      },
+      {
+       "question": "Which surgical specialty is shortened to ENT?",
+       "kind": "choice",
+       "options": [
+        "Otorhinolaryngology",
+        "Oral maxillofacial surgery",
+        "Neurosurgery",
+        "Vascular surgery"
+       ],
+       "answer": "Otorhinolaryngology",
+       "explain": "Health Careers lists Otorhinolaryngology (ENT) surgery.",
+       "topic": "Specialties, clinics and who does what"
+      },
+      {
+       "question": "What does Health Careers say GPs do besides treating common conditions?",
+       "kind": "choice",
+       "options": [
+        "Refer patients to hospitals and other medical services for urgent and specialist treatment",
+        "Perform all surgery",
+        "Run all A&E departments",
+        "Only do research"
+       ],
+       "answer": "Refer patients to hospitals and other medical services for urgent and specialist treatment",
+       "explain": "The Roles for doctors page says this.",
+       "topic": "Specialties, clinics and who does what"
+      },
+      {
+       "question": "Which of these is a medical (not surgical) specialty on Health Careers?",
+       "kind": "choice",
+       "options": [
+        "Gastroenterology",
+        "Vascular surgery",
+        "Plastic surgery",
+        "Neurosurgery"
+       ],
+       "answer": "Gastroenterology",
+       "explain": "Gastroenterology is on the Opportunities in medicine list.",
+       "topic": "Specialties, clinics and who does what"
+      },
+      {
+       "question": "What does OT stand for on the NHS App list?",
+       "kind": "choice",
+       "options": [
+        "Occupational therapist",
+        "Operating theatre",
+        "Out of town",
+        "Overtime"
+       ],
+       "answer": "Occupational therapist",
+       "explain": "The NHS App list gives OT as occupational therapist.",
+       "topic": "Specialties, clinics and who does what"
+      },
+      {
+       "question": "In Annex B, which outpatient activity uses treatment function codes as its currency?",
+       "kind": "choice",
+       "options": [
+        "Outpatient attendances",
+        "Admitted patients",
+        "A&E",
+        "Outpatient procedures"
+       ],
+       "answer": "Outpatient attendances",
+       "explain": "Annex B says HRGs are used for admitted patients, outpatient procedures and A&E, and TFCs for outpatient attendances.",
+       "topic": "Specialties, clinics and who does what"
+      },
+      {
+       "question": "What does the Academy guidance say written correspondence should do?",
+       "kind": "choice",
+       "options": [
+        "Repeat and add to information shared during a consultation or hospital stay",
+        "Give upsetting news for the first time",
+        "Replace the consultation",
+        "Be written only to the GP"
+       ],
+       "answer": "Repeat and add to information shared during a consultation or hospital stay",
+       "explain": "The guidance says written correspondence should repeat and add to information shared during a consultation or hospital stay.",
+       "topic": "Reading clinic letters and referrals safely"
+      },
+      {
+       "question": "Which item does the Academy guidance say a discharge summary should include?",
+       "kind": "choice",
+       "options": [
+        "Any known allergies, intolerances or adverse reactions",
+        "The patient's salary",
+        "The ward's staffing rota",
+        "A list of other patients"
+       ],
+       "answer": "Any known allergies, intolerances or adverse reactions",
+       "explain": "The guidance lists known allergies among the contents.",
+       "topic": "Reading clinic letters and referrals safely"
+      },
+      {
+       "question": "Who does the NHS England coding standards book say is accountable for the clinical information recorded?",
+       "kind": "choice",
+       "options": [
+        "The responsible consultant or healthcare practitioner",
+        "The admin team",
+        "The clinical coder",
+        "The patient"
+       ],
+       "answer": "The responsible consultant or healthcare practitioner",
+       "explain": "The book says the responsible consultant, or healthcare practitioner, is accountable.",
+       "topic": "Reading clinic letters and referrals safely"
+      },
+      {
+       "question": "What does the Academy guidance say EPR letter templates should be consistent with?",
+       "kind": "choice",
+       "options": [
+        "The sections listed in the guidance",
+        "The hospital logo only",
+        "The previous year's letters",
+        "Social media style"
+       ],
+       "answer": "The sections listed in the guidance",
+       "explain": "The guidance says templates should be consistent with the sections listed above.",
+       "topic": "Reading clinic letters and referrals safely"
+      },
+      {
+       "question": "What might a patient prefer instead of a letter to their home, according to the Academy guidance?",
+       "kind": "choice",
+       "options": [
+        "An email or text",
+        "A fax",
+        "A visit from admin staff",
+        "A phone call to their employer"
+       ],
+       "answer": "An email or text",
+       "explain": "The guidance says they may prefer an email or text.",
+       "topic": "Reading clinic letters and referrals safely"
+      },
+      {
+       "question": "What should you never do with a real patient letter?",
+       "kind": "choice",
+       "options": [
+        "Paste it into an AI tool your employer has not approved",
+        "Check its copy list",
+        "Read the actions",
+        "Flag unclear items"
+       ],
+       "answer": "Paste it into an AI tool your employer has not approved",
+       "explain": "The Academy guidance says submitting data to non-approved AI providers is likely to breach governance rules.",
+       "topic": "Reading clinic letters and referrals safely"
+      },
+      {
+       "question": "What should be recorded about how a patient wants to be contacted?",
+       "kind": "choice",
+       "options": [
+        "It should be recorded in their health record so other clinicians are aware",
+        "Nothing should be recorded",
+        "It should be posted on a notice board",
+        "It should be sent to all staff"
+       ],
+       "answer": "It should be recorded in their health record so other clinicians are aware",
+       "explain": "The Academy guidance says to ask the patient and record this in their health record.",
+       "topic": "Reading clinic letters and referrals safely"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

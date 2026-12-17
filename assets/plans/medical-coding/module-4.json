@@ -1,0 +1,872 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Medical terminology and clinical coding",
+  "goal": "Read medical words, abbreviations and clinic letters with confidence, understand how clinical coding with ICD-10, OPCS-4 and SNOMED CT works, and know the route into clinical coder jobs.",
+  "overview": {
+   "job": "Clinical coder trainee, medical secretary, ward clerk, outpatient or records admin, or anyone who handles clinical letters",
+   "personSpec": [
+    "Breaks medical words into prefix, root and suffix and explains their meaning",
+    "Expands common abbreviations and flags unsafe ones in letters",
+    "Matches referrals and clinics to the right specialty",
+    "Looks up ICD-10, OPCS-4 and SNOMED CT codes in the free NHS browsers",
+    "Explains the coding process, audit and how coding links to payment and data",
+    "Knows the clinical coder career route and the national exam"
+   ],
+   "entryLevel": "No medical or coding experience needed.",
+   "hours": 15,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 3.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 3.5 hours\n\nTake each module's test and exam at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask your coding or records team about shadowing, and look for trainee clinical coder posts on NHS Jobs or HSC Jobs.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. Payment, data and clinical coder careers",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module explains how coded data feeds Healthcare Resource Groups and the 2026/27 NHS Payment Scheme, the clinical coder career path with its bands, training rules and the National Clinical Coding Qualification (NCCQ) with official fees, and how coding differs across England, Northern Ireland, Scotland and Wales. Sources are NHS England, NHS England Digital, the NHS Standards Directory, Health Careers, Skills England, IHRIM, Digital Health and Care Northern Ireland, Digital Health and Care Wales and Public Health Scotland. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "Coding, HRGs and the NHS Payment Scheme",
+     "minutes": 60,
+     "outcomes": [
+      "Explain how ICD-10 and OPCS-4 codes feed Healthcare Resource Groups.",
+      "Define a currency and name the currencies used in 2026/27.",
+      "Describe what the NHS Payment Scheme does and name its four payment mechanisms.",
+      "Explain why the NHS Payment Scheme requires accurate coded data."
+     ],
+     "details": "## From codes to payment\n\nNHS England Digital's [Terminology and Classifications](https://digital.nhs.uk/services/terminology-and-classifications) page says: \"The ICD-10 and OPCS-4 classification data are used for secondary uses such as planning, commissioning, and calculating payments.\" It also says: \"The ICD-10 and OPCS-4 codes within patient records provide the underpinning data for use in Healthcare Resource Groups, which are used in the national costing and reimbursement systems in England.\"\n\nSo the chain in England is: the medical record, then ICD-10 and OPCS-4 codes, then Healthcare Resource Groups (HRGs), then payment and costing.\n\n## What HRGs are\n\nThe NHS Standards Directory page [Healthcare Resource Groups](https://standards.nhs.uk/published-standards/healthcare-resource-groups) says HRGs \"offer organisations the ability to understand their activity in terms of the types of patients they care for, and the treatments they undertake.\" It says: \"HRGs are currently used as a means of determining fair and equitable reimbursement for care services delivered by providers.\"\n\nIt also says that in HRG4 \"the code length has been increased from three characters to five to allow more information to be conveyed and support more detailed analysis\".\n\nThe [National Casemix Office](https://digital.nhs.uk/services/national-casemix-office) designs the HRGs. Its page says: \"The National Casemix Office (NCO) designs and refines classifications used to describe NHS healthcare activity in England. These classifications underpin the national reimbursement system from costing through to payment, and support local commissioning and performance management.\"\n\n## Currencies and grouping\n\nThe [2026/27 NHS Payment Scheme Annex B: Guidance on currencies](https://www.england.nhs.uk/wp-content/uploads/2026/03/PRN02348-26-27-nhs-payment-scheme-pay-award-annex-b-guidance-on-currencies.pdf) explains the idea of a currency: \"A currency is a way of grouping patients or activities into units that are clinically similar and have broadly similar resource needs and costs.\"\n\nIt says HRGs are used as the currency for admitted patients, outpatient procedures and A&E. Outpatient attendances use treatment function codes, as Module 2 showed.\n\nIt says: \"The HRG currency design used for the 2026/27 NHSPS prices is HRG4+ phase 3.\" And: \"Each unit of activity delivered will be grouped to a currency, based on the diagnosis and treatment codes.\" The software that does this is called a grouper. Annex B says: \"the HRG4+ 2026/27 Local Payment Grouper will be used for the NHSPS in 2026/27\".\n\n## The NHS Payment Scheme\n\nThe [2026/27 NHS Payment Scheme](https://www.england.nhs.uk/long-read/2026-27-nhs-payment-scheme/) says: \"The NHSPS sets rules for determining the amount payable by a commissioner for the provision of NHS health care services and some public health services.\" The 2026/27 scheme has effect from 1 April 2026 until the next scheme comes into effect.\n\nThe scheme uses four payment mechanisms:\n\n- aligned payment and incentives (API)\n- low volume activity (LVA) block payments\n- activity-based payment\n- local agreement\n\nActivity-based payment applies to services with NHSPS unit prices delivered by non-NHS providers.\n\nThe scheme links payment directly to coding quality. In section 3.1.2 it says: \"Both provider(s) and commissioner(s) must ensure they have confidence the underlying patient level data (including the coded clinical information) submitted is accurate, complete and fit for the purposes of payment under the NHSPS.\"\n\n## A note on older names\n\nCourse note: older documents and job adverts may say Payment by Results or PbR. The [National Clinical Coding Standards OPCS-4 (2026)](https://classbrowser.nhs.uk/ref_books/OPCS-4.11_NCCS-2026.pdf) describes how OPCS-4.2 was developed \"to meet the needs of the Payment by Results programme which relies on detailed and accurate coding.\" Today's rules are in the NHS Payment Scheme.\n\n## Why it matters for jobs\n\n- The NHS Payment Scheme says the coded clinical information submitted must be accurate, complete and fit for the purposes of payment. Coding errors can therefore affect what a provider is paid.\n- Course suggestion: if you have worked in procurement or finance systems, the idea of grouping items into priced units will feel familiar. Here the units are clinical, and national rules set them.\n- Course suggestion: if you want to analyse activity and payment data, see the course *Data skills at work: Excel, Power BI and SQL*.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find out which payment mechanism applies to your service, by asking your finance or information team.\n2. Learn how your admin data, such as attendance type and clinic, feeds the currency.\n3. Record outcomes and attendance types on time and accurately.\n4. Report recurring data gaps to your information or coding team.\n\n**In a corporate office:**\n\n1. If you are a non-NHS provider of NHS services, check whether activity-based payment applies to you, as the scheme describes.\n2. Make sure your clinical data is coded to the required standards before submission.\n3. Keep an audit trail of submitted activity.\n4. Ask your commissioner for the version of the grouper and prices that apply.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "Healthcare Resource Group (HRG)",
+       "definition": "A grouping that lets organisations understand activity by the types of patients and treatments, currently used to determine fair and equitable reimbursement (NHS Standards Directory)."
+      },
+      {
+       "term": "Currency",
+       "definition": "A way of grouping patients or activities into units that are clinically similar and have broadly similar resource needs and costs (2026/27 NHS Payment Scheme Annex B)."
+      },
+      {
+       "term": "Grouper",
+       "definition": "In this course: the software that groups coded activity into HRGs, such as the HRG4+ 2026/27 Local Payment Grouper named in Annex B."
+      },
+      {
+       "term": "NHS Payment Scheme (NHSPS)",
+       "definition": "Rules for determining the amount payable by a commissioner for NHS health care services and some public health services (NHS England)."
+      },
+      {
+       "term": "Commissioner",
+       "definition": "In this course: the body that pays for NHS services, such as an integrated care board or NHS England, as described in the NHS Payment Scheme."
+      },
+      {
+       "term": "National Casemix Office (NCO)",
+       "definition": "The office that designs and refines classifications used to describe NHS healthcare activity in England (NHS England Digital)."
+      },
+      {
+       "term": "Payment by Results (PbR)",
+       "definition": "In this course: an older name for the payment programme that the OPCS-4 standards say relied on detailed and accurate coding."
+      }
+     ],
+     "example": "A made-up information officer explains to a made-up clinic manager how a day-case operation is paid.\n\n1. **Start with the record.** The surgeon records the operation in the patient's record. Why: the coding standards call the medical record the source of truth.\n2. **Code it.** A coder assigns ICD-10 and OPCS-4 codes. Why: NHS England Digital says these codes are the underpinning data for HRGs.\n3. **Group it.** The grouper assigns an HRG. Why: Annex B says each unit of activity will be grouped to a currency based on the diagnosis and treatment codes.\n4. **Apply the rules.** The payment follows the NHS Payment Scheme mechanism for this service. Why: the NHSPS sets rules for determining the amount payable by a commissioner.\n5. **Check the quality.** The officer reminds the manager that late or missing notes delay coding. Why: the NHSPS says coded clinical information must be accurate, complete and fit for payment.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Healthcare Resource Groups",
+       "url": "https://standards.nhs.uk/published-standards/healthcare-resource-groups",
+       "source": "NHS Standards Directory (NHS England)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "More information",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "2026/27 NHS Payment Scheme",
+       "url": "https://www.england.nhs.uk/long-read/2026-27-nhs-payment-scheme/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "1. Introduction",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "2026/27 NHS Payment Scheme Annex B: Guidance on currencies",
+       "url": "https://www.england.nhs.uk/wp-content/uploads/2026/03/PRN02348-26-27-nhs-payment-scheme-pay-award-annex-b-guidance-on-currencies.pdf",
+       "source": "NHS England (PDF)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Draw the codes-to-payment chain",
+       "instructions": "Draw a simple flow diagram with five boxes: medical record, ICD-10 and OPCS-4 codes, HRG grouper, HRG currency, NHS Payment Scheme rules. Under each box, write one sentence quoting or citing the source from this lesson. Then add one box showing where an admin error, such as a wrong attendance type, could enter the chain.",
+       "doneWhen": "All five boxes have a sourced sentence, and the admin error box is placed at a sensible point with a one-line reason.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does NHS England Digital say ICD-10 and OPCS-4 codes provide the underpinning data for?",
+       "kind": "choice",
+       "options": [
+        "Healthcare Resource Groups",
+        "Staff rotas",
+        "Car parking charges",
+        "Hospital menus"
+       ],
+       "answer": "Healthcare Resource Groups",
+       "explain": "The Terminology and Classifications page says this."
+      },
+      {
+       "question": "What does the NHS Standards Directory say HRGs are currently used for?",
+       "kind": "choice",
+       "options": [
+        "Determining fair and equitable reimbursement for care services delivered by providers",
+        "Recruiting staff",
+        "Writing clinic letters",
+        "Prescribing medicines"
+       ],
+       "answer": "Determining fair and equitable reimbursement for care services delivered by providers",
+       "explain": "The HRG standard page says this."
+      },
+      {
+       "question": "Which HRG currency design is used for 2026/27 NHSPS prices?",
+       "kind": "choice",
+       "options": [
+        "HRG4+ phase 3",
+        "HRG3.5",
+        "HRG2",
+        "ICD-11"
+       ],
+       "answer": "HRG4+ phase 3",
+       "explain": "Annex B says the HRG currency design used for 2026/27 is HRG4+ phase 3."
+      },
+      {
+       "question": "Which of these is one of the NHS Payment Scheme payment mechanisms?",
+       "kind": "choice",
+       "options": [
+        "Aligned payment and incentives (API)",
+        "Pay per patient smile",
+        "Annual lottery",
+        "Staff voting"
+       ],
+       "answer": "Aligned payment and incentives (API)",
+       "explain": "Table 1 of the scheme lists API, LVA block payments, activity-based payment and local agreement."
+      },
+      {
+       "question": "What did HRG4 change about the code length?",
+       "kind": "choice",
+       "options": [
+        "It increased from three characters to five",
+        "It reduced from five to three",
+        "It removed codes",
+        "It added letters only"
+       ],
+       "answer": "It increased from three characters to five",
+       "explain": "The HRG standard page says the code length has been increased from three characters to five."
+      },
+      {
+       "question": "Which organisation designs and refines the classifications used to describe NHS healthcare activity in England?",
+       "kind": "choice",
+       "options": [
+        "The National Casemix Office",
+        "The World Health Organization",
+        "Skills England",
+        "IHRIM"
+       ],
+       "answer": "The National Casemix Office",
+       "explain": "The National Casemix Office page says this."
+      },
+      {
+       "question": "Which older programme name does the OPCS-4 book say relies on detailed and accurate coding?",
+       "kind": "choice",
+       "options": [
+        "Payment by Results",
+        "Agenda for Change",
+        "Choose and Book",
+        "Connecting for Health"
+       ],
+       "answer": "Payment by Results",
+       "explain": "The OPCS-4 standards describe OPCS-4.2 being developed to meet the needs of the Payment by Results programme."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "Explain in four sentences how a coded diagnosis and procedure become part of a payment under the NHS Payment Scheme.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Clinical coder careers, training and the NCCQ",
+     "minutes": 70,
+     "outcomes": [
+      "Describe the clinical coder role and its Agenda for Change bands.",
+      "Explain the entry requirements and the two main routes in.",
+      "Describe the national CCSC and refresher training rules in England.",
+      "Explain what the NCCQ and ACC are, including the official fees and VAT status."
+     ],
+     "details": "## The role and pay bands\n\nHealth Careers [Patient record and coding services](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/patient-record-and-coding) says of clinical coding: \"You will convert each patient’s diagnosis and treatment into code.\" Tasks include \"liaising with clinical professionals, including doctors, nurses and other staff to ensure that information is recorded accurately\".\n\nIt says staff are paid under Agenda for Change. Its examples include:\n\n- Health records operative: Band 2\n- Ward clerk: Band 2/3\n- Inpatient/outpatient booking clerk: Band 3\n- Clinical coder: band 4\n- Senior clinical coder: band 5/6\n\n## Entry requirements\n\nHealth Careers says: \"You’ll need a minimum of five GCSEs with English and maths at Level 2 which is equivalent to GCSE Grade 4 or C or equivalent qualification such as functional skills.\" It adds: \"For clinical coding roles at bands 3 to 4 you may also need the Certificate of Technical Competence and for bands 4 and above, the National Clinical Coding Qualification\".\n\nIHRIM runs the [Certificates of Technical Competence (CTC)](https://ihrim.co.uk/qualifications/ctc). Its page says the Entry Level Certificate \"is designed for individuals beginning their journey within Health Informatics, digital healthcare or information support roles.\"\n\n## Two ways in\n\nHealth Careers says: \"You might be able to secure an entry level role with in-house training without previous clinical coding experience.\" It adds: \"Or you might start by joining the level 3 Clinical coder apprenticeship programme and after gaining experience and skills, move onto more senior positions.\"\n\nThe Skills England standard [Clinical coder](https://skillsengland.education.gov.uk/apprenticeship-standards/st0535-v1-0) says the apprenticeship is Level 3 and lasts \"typically 18-24 months\". It says: \"Individual employers will set selection criteria.\" The page also says: \"This apprenticeship is in revision\". Check the page for changes before you apply.\n\n## National training in England\n\nNHS England Digital's [Annex - Training for clinical coding (only)](https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/data-security-and-protection-toolkit-assessment-guides/guide-3---staff-training/annex---training-for-clinical-coding-only/) sets the training standard. It says: \"The CCSC is delivered in no less than 23 days duration for an acute trust coder and 3 days for a mental health trust coder.\" CCSC is the Clinical Coding Standards Course.\n\nIt says: \"Attendance on the CCSC must start within 6 months of commencing employment as a clinical coder\". Staff then attend a refresher course, the CCSRC, every 3 years.\n\nIt also says only people \"already employed as clinical coders within an NHS trust or an independent sector treatment centre\", or contract coders who have passed the CCSC, can attend national courses. Course note: this means you usually get the national training after you are hired, not before.\n\n## The National Clinical Coding Qualification (NCCQ)\n\nIHRIM's page [NCCQ Qualification (UK) - Clinical Coding Certification](https://ihrim.co.uk/qualifications/nccq-uk) says: \"The National Clinical Coding Qualification (UK) is the only nationally recognised qualification for clinical coders working in the NHS. Upon passing the examination a clinical coder is able to use the post-nominal letters ACC.\" ACC means Accredited Clinical Coder.\n\nIt says a trainee \"needs to agree a 2-3 year development plan with their employer\". It says that from March 2027 the exam \"will now be held over two mornings rather than on the same day.\" It says: \"Resits are possible.\"\n\nThe IHRIM [2027 March NCCQ Registration Form](https://ihrim.co.uk/library/2027-march-nccq-registration-form/download) (a Word document) lists the fees for the March 2027 exam:\n\n| Exam | NHS employees | Non-NHS employees |\n|---|---|---|\n| Full examination | £470.00 plus VAT (shown as £564.00) | £708.00 plus VAT (shown as £849.60) |\n| Re-sit, per single paper | £312.00 plus VAT (shown as £374.40) | £470.00 plus VAT (shown as £564.00) |\n\nThe form says: \"All candidates are required to register as a student member of IHRIM before acceptance of NCCQ(UK) registrations.\" The form does not state the membership fee, so see the IHRIM page for it. The form also says the names of those who pass are published on the IHRIM and NHS England websites.\n\nIHRIM recommends candidates have completed a CCSC, attended a refresher or revision workshop in the last 12 months, and have \"a minimum of 1 years’ experience, but ideally 2 years’ experience of operational coding before taking the exam\".\n\nThe DSPT annex says the organisation \"should provide a training and assessment framework which supports its clinical coders in gaining Accredited Clinical Coder (ACC) status\". Course note: ask your employer whether it pays the exam fee. This course does not assume it will.\n\n## Why it matters for jobs\n\n- Health Careers gives clinical coder as band 4 and senior clinical coder as band 5/6.\n- Course suggestion: if you are already in an NHS admin role at Band 2 to 4, an in-house trainee coder post may be a route to try, as Health Careers describes. See the course *Future-proof career roadmap* to fit it into a wider plan.\n- Course suggestion: if your degree is in engineering or another non-health subject, the GCSE-level entry requirements mean your degree is not a barrier. Your attention to detail and system skills may help in applications.\n- See also the course *NHS interview skills*.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask your clinical coding manager whether trainee coder posts or apprenticeships are planned.\n2. Ask to shadow a coder for a day, if your employer allows it.\n3. Practise word building and the Classifications Browser in your own time.\n4. If you are hired as a coder, confirm your CCSC start date is within 6 months.\n\n**In a corporate office:**\n\n1. Independent sector providers also employ coders. Check whether yours does.\n2. Ask how the company supports CCSC, refresher training and the NCCQ.\n3. Check whether you would pay the non-NHS employee fee for the NCCQ.\n4. Keep a log of your coding experience, as IHRIM recommends at least 1 year before the exam.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "Agenda for Change (AfC)",
+       "definition": "The national pay and conditions system that Health Careers says patient record and coding staff are employed on."
+      },
+      {
+       "term": "Clinical Coding Standards Course (CCSC)",
+       "definition": "The national coding course that NHS England Digital says is delivered in no less than 23 days for an acute trust coder."
+      },
+      {
+       "term": "CCSRC",
+       "definition": "The clinical coding standards refresher course that NHS England Digital says relevant staff must attend every 3 years."
+      },
+      {
+       "term": "NCCQ (UK)",
+       "definition": "The National Clinical Coding Qualification, the only nationally recognised qualification for clinical coders working in the NHS (IHRIM)."
+      },
+      {
+       "term": "ACC",
+       "definition": "Accredited Clinical Coder: the post-nominal letters a coder can use after passing the NCCQ (IHRIM)."
+      },
+      {
+       "term": "Certificate of Technical Competence (CTC)",
+       "definition": "An IHRIM qualification that Health Careers says you may need for clinical coding roles at bands 3 to 4."
+      },
+      {
+       "term": "In-house training",
+       "definition": "In this course: training given by your own employer in an entry level role, which Health Careers says may let you start without previous coding experience."
+      }
+     ],
+     "example": "A made-up Band 3 booking clerk plans a move into coding.\n\n1. **Check the bands.** Clinical coder is band 4. Why: Health Careers lists clinical coder as band 4.\n2. **Check entry rules.** The clerk has five GCSEs with English and maths. Why: Health Careers gives this as the minimum.\n3. **Choose a route.** The clerk applies for a trainee coder post with in-house training. Why: Health Careers says this can be possible without previous coding experience.\n4. **Plan the training.** Once hired, the CCSC must start within 6 months. Why: the NHS England Digital annex says so.\n5. **Plan the exam.** The clerk aims for the NCCQ after at least 1 year of coding and asks if the employer pays the fee. Why: IHRIM recommends at least 1 year's experience, and the form lists fees plus VAT.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Patient record and coding services",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/patient-record-and-coding",
+       "source": "Health Careers (NHS England)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "How much can I earn",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Annex - Training for clinical coding (only)",
+       "url": "https://digital.nhs.uk/cyber-and-data-security/guidance-and-resources/data-security-and-protection-toolkit-assessment-guides/guide-3---staff-training/annex---training-for-clinical-coding-only/",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "NCCQ Qualification (UK) - Clinical Coding Certification",
+       "url": "https://ihrim.co.uk/qualifications/nccq-uk",
+       "source": "IHRIM (Institute of Health Records and Information Management)",
+       "cost": "£470 + VAT exam (NHS employees)",
+       "checked": "2026-12-17",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Plan your route into coding",
+       "instructions": "Write a one-page route plan into clinical coding. Include: the band you would start at and the band you aim for (from Health Careers), which route you would try (in-house trainee or apprenticeship), the training you would need after hiring (CCSC within 6 months, CCSRC every 3 years), and the NCCQ with its official fee and VAT status for your employer type. Use conditional wording, for example 'If I am hired as a trainee, then...'.",
+       "doneWhen": "The plan names a start and target band, one route, the CCSC and CCSRC rules, and the NCCQ fee with VAT status, each with its source.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which band does Health Careers give for a clinical coder?",
+       "kind": "choice",
+       "options": [
+        "Band 4",
+        "Band 2",
+        "Band 7",
+        "Band 8"
+       ],
+       "answer": "Band 4",
+       "explain": "The Patient record and coding services page lists clinical coder at band 4."
+      },
+      {
+       "question": "What is the minimum length of the CCSC for an acute trust coder?",
+       "kind": "choice",
+       "options": [
+        "No less than 23 days",
+        "1 day",
+        "6 months",
+        "3 years"
+       ],
+       "answer": "No less than 23 days",
+       "explain": "The NHS England Digital annex says no less than 23 days for an acute trust coder."
+      },
+      {
+       "question": "Within what time must CCSC attendance start after becoming a clinical coder?",
+       "kind": "choice",
+       "options": [
+        "6 months",
+        "2 weeks",
+        "3 years",
+        "10 years"
+       ],
+       "answer": "6 months",
+       "explain": "The annex says attendance on the CCSC must start within 6 months of commencing employment as a clinical coder."
+      },
+      {
+       "question": "What post-nominal letters can a coder use after passing the NCCQ?",
+       "kind": "choice",
+       "options": [
+        "ACC",
+        "NCC",
+        "MCIPS",
+        "RN"
+       ],
+       "answer": "ACC",
+       "explain": "IHRIM says upon passing the examination a clinical coder is able to use the post-nominal letters ACC."
+      },
+      {
+       "question": "What is the full NCCQ examination fee for NHS employees on the March 2027 registration form?",
+       "kind": "choice",
+       "options": [
+        "£470.00 plus VAT",
+        "£470.00 including VAT",
+        "Free",
+        "£708.00 plus VAT"
+       ],
+       "answer": "£470.00 plus VAT",
+       "explain": "The IHRIM registration form lists £470.00 plus VAT for NHS employees; £708.00 plus VAT is the non-NHS fee."
+      },
+      {
+       "question": "What must all NCCQ candidates do before their registration is accepted?",
+       "kind": "choice",
+       "options": [
+        "Register as a student member of IHRIM",
+        "Pass a driving test",
+        "Hold a degree",
+        "Work in Scotland"
+       ],
+       "answer": "Register as a student member of IHRIM",
+       "explain": "The registration form says all candidates are required to register as a student member of IHRIM."
+      },
+      {
+       "question": "What level is the Skills England clinical coder apprenticeship?",
+       "kind": "choice",
+       "options": [
+        "Level 3",
+        "Level 6",
+        "Level 1",
+        "Level 7"
+       ],
+       "answer": "Level 3",
+       "explain": "The Skills England standard lists Level 3."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "Describe the training steps a newly hired NHS clinical coder in England goes through from day one to the NCCQ, with the time limits for each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Clinical coding across the four UK nations",
+     "minutes": 50,
+     "outcomes": [
+      "Explain how England's coding standards are used in Northern Ireland and Wales.",
+      "Name the hospital data sets for each UK nation.",
+      "Describe who sets coding standards and training in Northern Ireland, Wales and Scotland.",
+      "Explain why the NHS Payment Scheme applies in England only."
+     ],
+     "details": "## Shared classifications, local rules\n\nThe NHS England coding standards books, the [National Clinical Coding Standards ICD-10 5th Edition for Morbidity Coding (2026)](https://classbrowser.nhs.uk/ref_books/ICD-10_2026_5th_Ed_NCCS.pdf) and the [National Clinical Coding Standards OPCS-4 (2026)](https://classbrowser.nhs.uk/ref_books/OPCS-4.11_NCCS-2026.pdf), both say: \"These clinical coding standards are also used in Northern Ireland and Wales, with some local variance.\" They say that for Scotland you should contact Public Health Scotland's Terminology Services.\n\nThe [Classifications Browser Resources](https://classbrowser.nhs.uk/resources.html) page has a section headed Clinical Coding in Northern Ireland, Scotland and Wales. It says coders working there \"can access the relevant clinical coding standards using the links below\".\n\n## National data sets\n\nThe ICD-10 book says ICD-10 is \"a vital component of national data sets\". It names these hospital data sets:\n\n| Nation | Data set |\n|---|---|\n| England | Hospital Episode Statistics (HES) |\n| Northern Ireland | Hospital In-patient Statistics (HIS) |\n| Wales | Patient Episode Data for Wales (PEDW) |\n| Scotland | Scottish Morbidity Records (SMR) |\n\nNHS England Digital's [Hospital Episode Statistics (HES)](https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/hospital-episode-statistics) page says HES \"is a curated data product containing details about admissions, outpatient appointments and historical accident and emergency attendances at NHS hospitals in England.\"\n\n## Northern Ireland\n\nDigital Health and Care Northern Ireland's [Digital health and care data](https://dhcni.hscni.net/about-dhcni/responsibilities/digital-health-and-care-data/) page says: \"DHCNI Data is comprised of Analytics (including Multi-Disciplinary Team Data Analysts), Regional Clinical Coding and Information Standards.\"\n\nIts regional clinical coding team's work includes to \"develop and publish NI Coding Standards; deliver training to coders across the Trusts and also bespoke training for both coders & non-coders; carryout clinical coding audits\".\n\nThe Classifications Browser Resources page lists a Clinical Coding Sharing platform for Northern Ireland, which it says is only available to NI Clinical Coders.\n\n## Wales\n\nDigital Health and Care Wales (NHS Wales) says on its [Clinical Coding Training Programme](https://dhcw.nhs.wales/data/information-standards/clinical-classifications-and-terminology-standards/clinical-coding-training-programme/) page: \"Clinical coding training in Wales is delivered through a nationally coordinated programme provided by Digital Health and Care Wales (DHCW).\"\n\nIt lists \"A comprehensive 24-day Clinical Coding Standards Course provided by an approved trainer.\" It also lists three-yearly refresher courses and support for the NCCQ.\n\nIt says: \"This training is exclusively available to individuals already currently employed in clinical coding roles within NHS Wales.\"\n\n## Scotland\n\nPublic Health Scotland publishes Scotland's own coding standards. Its page [Scottish Clinical Coding Standards Number 41 (March 2026)](https://publichealthscotland.scot/publications/scottish-clinical-coding-standards-number-41-march-2026/) describes the publication as the \"March 2026 version of Scottish Clinical Coding Standards\". Course note: the Public Health Scotland coding web pages load most of their content with scripts, so this course could not quote more from them. Check the Public Health Scotland site for its training and Certificate of Technical Competence details.\n\n## Payment rules differ\n\nThe [2026/27 NHS Payment Scheme](https://www.england.nhs.uk/long-read/2026-27-nhs-payment-scheme/) says: \"The pricing provisions of the 2012 Act cover healthcare services in the NHS in England only.\" It says: \"The devolved administrations (DAs) are responsible for the NHS in Scotland, Wales and Northern Ireland.\" Its section 2.6 explains cross-border cases.\n\n## The NCCQ is UK-wide\n\nIHRIM's [NCCQ Qualification (UK) - Clinical Coding Certification](https://ihrim.co.uk/qualifications/nccq-uk) page says the NCCQ \"was also developed in collaboration with NHS Scotland, NHS Cymru, and the Health and Social Services Executive (Northern Ireland).\" It is the National Clinical Coding Qualification (UK).\n\n## Why it matters for jobs\n\n- The Wales training page says the national course is only for people already employed in NHS Wales coding roles, so in Wales too the formal training follows hiring.\n- Course suggestion: if you might move between UK nations, the shared classifications and the UK-wide NCCQ make coding skills portable, but you will need to learn the local standards.\n- Course suggestion: in Northern Ireland, health and social care is delivered through HSC. See the course *NHS and HSC digital roles* for HSC digital roles.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find out which nation's coding standards apply to your organisation.\n2. Bookmark the right standards from the Classifications Browser Resources page.\n3. If you are in Wales or Northern Ireland, ask how local variance is shared with coders.\n4. For cross-border patients, ask your information team how activity is recorded.\n\n**In a corporate office:**\n\n1. If your company works across the UK, record which nation each data set comes from.\n2. Do not assume English payment rules apply in Scotland, Wales or Northern Ireland.\n3. Use the correct national data set name in reports, such as HES or PEDW.\n4. Ask the relevant national body when standards differ.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "keyTerms": [
+      {
+       "term": "Local variance",
+       "definition": "In this course: the differences that NHS England's coding standards books say apply when their standards are used in Northern Ireland and Wales."
+      },
+      {
+       "term": "Hospital Episode Statistics (HES)",
+       "definition": "A curated data product with details of admissions, outpatient appointments and historical A&E attendances at NHS hospitals in England (NHS England Digital)."
+      },
+      {
+       "term": "PEDW",
+       "definition": "Patient Episode Data for Wales, a national data set named in the ICD-10 coding standards."
+      },
+      {
+       "term": "SMR",
+       "definition": "Scottish Morbidity Records, a national data set named in the ICD-10 coding standards."
+      },
+      {
+       "term": "HIS",
+       "definition": "Hospital In-patient Statistics in Northern Ireland, a national data set named in the ICD-10 coding standards."
+      },
+      {
+       "term": "Devolved administrations",
+       "definition": "The administrations responsible for the NHS in Scotland, Wales and Northern Ireland (2026/27 NHS Payment Scheme)."
+      }
+     ],
+     "example": "A made-up coding team leader prepares a briefing for a coder moving from Wales to England.\n\n1. **Same classifications.** ICD-10 and OPCS-4 are used in both. Why: the NHS England standards books say their standards are also used in Wales, with some local variance.\n2. **Different data sets.** Welsh data flows to PEDW and English data to HES. Why: the ICD-10 book names both.\n3. **Different training body.** In Wales, DHCW ran the coder's course; in England, NHS England sets the CCSC standard. Why: the DHCW and NHS England Digital pages say so.\n4. **Same qualification.** The coder's ACC status still applies. Why: IHRIM describes the NCCQ as a UK qualification developed with all four nations.\n5. **Different payment rules.** English activity is paid under the NHS Payment Scheme. Why: the scheme says its pricing provisions cover the NHS in England only.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Classifications Browser Resources",
+       "url": "https://classbrowser.nhs.uk/resources.html",
+       "source": "NHS Classifications Browser (NHS England)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Clinical Coding in Northern Ireland, Scotland and Wales",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Digital health and care data",
+       "url": "https://dhcni.hscni.net/about-dhcni/responsibilities/digital-health-and-care-data/",
+       "source": "Digital Health and Care Northern Ireland (HSC)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Regional clinical coding team",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Clinical Coding Training Programme",
+       "url": "https://dhcw.nhs.wales/data/information-standards/clinical-classifications-and-terminology-standards/clinical-coding-training-programme/",
+       "source": "Digital Health and Care Wales (NHS Wales)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Scottish Clinical Coding Standards Number 41 (March 2026)",
+       "url": "https://publichealthscotland.scot/publications/scottish-clinical-coding-standards-number-41-march-2026/",
+       "source": "Public Health Scotland (NHS Scotland)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Hospital Episode Statistics (HES)",
+       "url": "https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/hospital-episode-statistics",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Compare coding across the four nations",
+       "instructions": "Make a table with four rows, one for each UK nation. For each, record: the body that publishes or supports coding standards, the hospital data set name, one fact about coder training, and the source page. Mark any cell you could not fill from the official pages in this lesson as 'not found'.",
+       "doneWhen": "All four rows are filled or marked not found, every filled cell names its source, and no information is guessed.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Where do NHS England's coding standards books say their standards are also used?",
+       "kind": "choice",
+       "options": [
+        "Northern Ireland and Wales, with some local variance",
+        "Only in England",
+        "Only in Scotland",
+        "Across the whole of Europe"
+       ],
+       "answer": "Northern Ireland and Wales, with some local variance",
+       "explain": "Both books say the standards are also used in Northern Ireland and Wales, with some local variance."
+      },
+      {
+       "question": "What is the Welsh hospital data set named in the ICD-10 book?",
+       "kind": "choice",
+       "options": [
+        "Patient Episode Data for Wales (PEDW)",
+        "Hospital Episode Statistics (HES)",
+        "Scottish Morbidity Records (SMR)",
+        "Hospital In-patient Statistics (HIS)"
+       ],
+       "answer": "Patient Episode Data for Wales (PEDW)",
+       "explain": "The ICD-10 book names PEDW for Wales."
+      },
+      {
+       "question": "How long is the Clinical Coding Standards Course in Wales, according to DHCW?",
+       "kind": "choice",
+       "options": [
+        "24 days",
+        "3 days",
+        "23 weeks",
+        "1 year"
+       ],
+       "answer": "24 days",
+       "explain": "The DHCW page lists a comprehensive 24-day Clinical Coding Standards Course."
+      },
+      {
+       "question": "Which body's regional clinical coding team develops and publishes NI Coding Standards?",
+       "kind": "choice",
+       "options": [
+        "Digital Health and Care Northern Ireland (DHCNI)",
+        "Public Health Scotland",
+        "NHS England",
+        "IHRIM"
+       ],
+       "answer": "Digital Health and Care Northern Ireland (DHCNI)",
+       "explain": "The DHCNI Digital health and care data page says this."
+      },
+      {
+       "question": "What does the 2026/27 NHS Payment Scheme say about its pricing provisions?",
+       "kind": "choice",
+       "options": [
+        "They cover healthcare services in the NHS in England only",
+        "They cover the whole UK",
+        "They cover only Scotland",
+        "They cover private care only"
+       ],
+       "answer": "They cover healthcare services in the NHS in England only",
+       "explain": "Section 2.6 says the pricing provisions of the 2012 Act cover the NHS in England only."
+      },
+      {
+       "question": "Which version of the Scottish Clinical Coding Standards is published for March 2026?",
+       "kind": "choice",
+       "options": [
+        "Number 41",
+        "Number 1",
+        "Number 10",
+        "Number 100"
+       ],
+       "answer": "Number 41",
+       "explain": "The Public Health Scotland page is titled Scottish Clinical Coding Standards Number 41 (March 2026)."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "Name the hospital data set and the coding standards or training body for each of the four UK nations.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 25,
+     "details": "This test covers coding, HRGs and the NHS Payment Scheme, clinical coder careers and the NCCQ, and coding across the four UK nations. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 4 capstone: your 12-month clinical coding plan",
+       "instructions": "Write a 12-month plan to move towards a clinical coding role. Include: why coding matters (one sourced fact on payment and one on data), the band and route you aim for, the national training you would need after hiring, the NCCQ with its official fee and VAT status, and which nation's standards apply where you live or work. Use conditional wording and made-up examples only.",
+       "doneWhen": "The plan has a sourced fact on payment and one on data, a named band and route, the CCSC and CCSRC rules, the NCCQ fee with VAT status, and the correct nation's standards body.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does NHS England Digital say ICD-10 and OPCS-4 data are used for, besides planning?",
+       "kind": "choice",
+       "options": [
+        "Commissioning and calculating payments",
+        "Hiring staff",
+        "Booking holidays",
+        "Advertising"
+       ],
+       "answer": "Commissioning and calculating payments",
+       "explain": "The Terminology and Classifications page lists planning, commissioning and calculating payments.",
+       "topic": "Coding, HRGs and the NHS Payment Scheme"
+      },
+      {
+       "question": "How does Annex B define a currency?",
+       "kind": "choice",
+       "options": [
+        "A way of grouping patients or activities into units that are clinically similar with broadly similar costs",
+        "A type of money",
+        "A staff grade",
+        "A clinic room"
+       ],
+       "answer": "A way of grouping patients or activities into units that are clinically similar with broadly similar costs",
+       "explain": "Annex B gives this definition.",
+       "topic": "Coding, HRGs and the NHS Payment Scheme"
+      },
+      {
+       "question": "What is each unit of activity grouped to a currency based on, according to Annex B?",
+       "kind": "choice",
+       "options": [
+        "The diagnosis and treatment codes",
+        "The patient's postcode",
+        "The day of the week",
+        "The staff member's band"
+       ],
+       "answer": "The diagnosis and treatment codes",
+       "explain": "Annex B says each unit will be grouped to a currency based on the diagnosis and treatment codes.",
+       "topic": "Coding, HRGs and the NHS Payment Scheme"
+      },
+      {
+       "question": "Which payment mechanism applies to services with NHSPS unit prices delivered by non-NHS providers?",
+       "kind": "choice",
+       "options": [
+        "Activity-based payment",
+        "Aligned payment and incentives",
+        "Low volume activity block payments",
+        "No payment"
+       ],
+       "answer": "Activity-based payment",
+       "explain": "Table 1 of the NHS Payment Scheme says this.",
+       "topic": "Coding, HRGs and the NHS Payment Scheme"
+      },
+      {
+       "question": "What must providers and commissioners be confident about under section 3.1.2 of the NHSPS?",
+       "kind": "choice",
+       "options": [
+        "That patient level data, including coded clinical information, is accurate, complete and fit for payment",
+        "That staff are happy",
+        "That buildings are new",
+        "That patients pay on time"
+       ],
+       "answer": "That patient level data, including coded clinical information, is accurate, complete and fit for payment",
+       "explain": "Section 3.1.2 says this.",
+       "topic": "Coding, HRGs and the NHS Payment Scheme"
+      },
+      {
+       "question": "From what date does the 2026/27 NHS Payment Scheme have effect?",
+       "kind": "choice",
+       "options": [
+        "1 April 2026",
+        "1 January 2026",
+        "1 April 2027",
+        "1 October 2026"
+       ],
+       "answer": "1 April 2026",
+       "explain": "The scheme says it has effect for the period beginning on 1 April 2026.",
+       "topic": "Coding, HRGs and the NHS Payment Scheme"
+      },
+      {
+       "question": "Which grouper does Annex B say will be used for the NHSPS in 2026/27?",
+       "kind": "choice",
+       "options": [
+        "HRG4+ 2026/27 Local Payment Grouper",
+        "HRG4+ 2018/19 Reference Cost Grouper",
+        "ICD-10 Grouper 2016",
+        "SNOMED CT Grouper"
+       ],
+       "answer": "HRG4+ 2026/27 Local Payment Grouper",
+       "explain": "Annex B names the HRG4+ 2026/27 Local Payment Grouper.",
+       "topic": "Coding, HRGs and the NHS Payment Scheme"
+      },
+      {
+       "question": "What minimum GCSEs does Health Careers give for patient record and coding roles?",
+       "kind": "choice",
+       "options": [
+        "Five GCSEs with English and maths at Level 2",
+        "Ten GCSEs in sciences",
+        "No GCSEs",
+        "Two A levels"
+       ],
+       "answer": "Five GCSEs with English and maths at Level 2",
+       "explain": "The Entry requirements section says a minimum of five GCSEs with English and maths at Level 2.",
+       "topic": "Clinical coder careers, training and the NCCQ"
+      },
+      {
+       "question": "For which bands does Health Careers say you may need the National Clinical Coding Qualification?",
+       "kind": "choice",
+       "options": [
+        "Bands 4 and above",
+        "Band 2 only",
+        "Band 1",
+        "Band 9 only"
+       ],
+       "answer": "Bands 4 and above",
+       "explain": "The page says for bands 4 and above, the National Clinical Coding Qualification.",
+       "topic": "Clinical coder careers, training and the NCCQ"
+      },
+      {
+       "question": "How long does Skills England say the clinical coder apprenticeship typically lasts?",
+       "kind": "choice",
+       "options": [
+        "18-24 months",
+        "6 weeks",
+        "5 years",
+        "3 days"
+       ],
+       "answer": "18-24 months",
+       "explain": "The standard says typically 18-24 months.",
+       "topic": "Clinical coder careers, training and the NCCQ"
+      },
+      {
+       "question": "How often must relevant staff attend the CCSRC?",
+       "kind": "choice",
+       "options": [
+        "Every 3 years",
+        "Every month",
+        "Once only",
+        "Every 10 years"
+       ],
+       "answer": "Every 3 years",
+       "explain": "The NHS England Digital annex says every 3 years.",
+       "topic": "Clinical coder careers, training and the NCCQ"
+      },
+      {
+       "question": "What development plan does IHRIM say a trainee NHS clinical coder needs to agree with their employer?",
+       "kind": "choice",
+       "options": [
+        "A 2-3 year development plan",
+        "A 2-week plan",
+        "A 10-year plan",
+        "No plan"
+       ],
+       "answer": "A 2-3 year development plan",
+       "explain": "The IHRIM NCCQ page says a 2-3 year development plan.",
+       "topic": "Clinical coder careers, training and the NCCQ"
+      },
+      {
+       "question": "From when does IHRIM say the NCCQ will be held over two mornings?",
+       "kind": "choice",
+       "options": [
+        "March 2027",
+        "March 2020",
+        "September 2019",
+        "June 2021"
+       ],
+       "answer": "March 2027",
+       "explain": "The IHRIM page says this will take effect from March 2027.",
+       "topic": "Clinical coder careers, training and the NCCQ"
+      },
+      {
+       "question": "What is the full NCCQ examination fee for non-NHS employees on the March 2027 form?",
+       "kind": "choice",
+       "options": [
+        "£708.00 plus VAT",
+        "£470.00 plus VAT",
+        "£312.00 plus VAT",
+        "Free"
+       ],
+       "answer": "£708.00 plus VAT",
+       "explain": "The IHRIM registration form lists £708.00 plus VAT for non-NHS employees.",
+       "topic": "Clinical coder careers, training and the NCCQ"
+      },
+      {
+       "question": "What minimum operational coding experience does IHRIM recommend before the NCCQ?",
+       "kind": "choice",
+       "options": [
+        "1 year, ideally 2 years",
+        "1 week",
+        "10 years",
+        "None"
+       ],
+       "answer": "1 year, ideally 2 years",
+       "explain": "The registration form recommends a minimum of 1 years’ experience, but ideally 2 years.",
+       "topic": "Clinical coder careers, training and the NCCQ"
+      },
+      {
+       "question": "Which nation's hospital data set is Scottish Morbidity Records (SMR)?",
+       "kind": "choice",
+       "options": [
+        "Scotland",
+        "England",
+        "Wales",
+        "Northern Ireland"
+       ],
+       "answer": "Scotland",
+       "explain": "The ICD-10 book names SMR for Scotland.",
+       "topic": "Clinical coding across the four UK nations"
+      },
+      {
+       "question": "Who can attend the national coding training in Wales, according to DHCW?",
+       "kind": "choice",
+       "options": [
+        "Individuals already employed in clinical coding roles within NHS Wales",
+        "Anyone who pays a fee",
+        "Only students",
+        "Only doctors"
+       ],
+       "answer": "Individuals already employed in clinical coding roles within NHS Wales",
+       "explain": "The DHCW page says the training is exclusively available to those already employed in coding roles in NHS Wales.",
+       "topic": "Clinical coding across the four UK nations"
+      },
+      {
+       "question": "Which platform does the Classifications Browser Resources page say is only available to NI Clinical Coders?",
+       "kind": "choice",
+       "options": [
+        "The Clinical Coding Sharing platform",
+        "The SNOMED CT browser",
+        "NHS Jobs",
+        "The NHS App"
+       ],
+       "answer": "The Clinical Coding Sharing platform",
+       "explain": "The Resources page lists the Clinical Coding Sharing platform as only available to NI Clinical Coders.",
+       "topic": "Clinical coding across the four UK nations"
+      },
+      {
+       "question": "Who does the NHS Payment Scheme say is responsible for the NHS in Scotland, Wales and Northern Ireland?",
+       "kind": "choice",
+       "options": [
+        "The devolved administrations",
+        "NHS England",
+        "The World Health Organization",
+        "IHRIM"
+       ],
+       "answer": "The devolved administrations",
+       "explain": "Section 2.6 says the devolved administrations are responsible.",
+       "topic": "Clinical coding across the four UK nations"
+      },
+      {
+       "question": "Which organisation does the ICD-10 book say to contact about coding in Scotland?",
+       "kind": "choice",
+       "options": [
+        "Public Health Scotland Terminology Services",
+        "NHS England",
+        "DHCW",
+        "DHCNI"
+       ],
+       "answer": "Public Health Scotland Terminology Services",
+       "explain": "The book lists Scotland – Terminology Services - Public Health Scotland.",
+       "topic": "Clinical coding across the four UK nations"
+      },
+      {
+       "question": "What does HES contain, according to NHS England Digital?",
+       "kind": "choice",
+       "options": [
+        "Details about admissions, outpatient appointments and historical A&E attendances at NHS hospitals in England",
+        "Staff pay records",
+        "GP appointment bookings only",
+        "Prescription prices"
+       ],
+       "answer": "Details about admissions, outpatient appointments and historical A&E attendances at NHS hospitals in England",
+       "explain": "The HES page gives this description.",
+       "topic": "Clinical coding across the four UK nations"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
