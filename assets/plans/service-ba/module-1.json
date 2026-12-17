@@ -1,0 +1,841 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "IT service management and business analysis",
+  "goal": "Work well in IT support, systems and change roles: ITIL basics, clear tickets and knowledge articles, business analysis, testing and go-lives, and training users.",
+  "overview": {
+   "job": "Service desk analyst, application support, systems trainer, superuser or junior business analyst, in the NHS or elsewhere",
+   "personSpec": [
+    "Explains ITIL 4 basics: incidents, problems, changes, service desk and service levels",
+    "Writes clear tickets, escalations and knowledge articles",
+    "Gathers requirements as user stories with acceptance criteria and prioritises them with MoSCoW",
+    "Maps as-is and to-be processes and does a gap analysis",
+    "Supports go-lives with UAT and plans user training from a training needs analysis"
+   ],
+   "entryLevel": "No IT qualification needed. Experience as a superuser or with system support helps.",
+   "hours": 16.5,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4.5 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask to see your team's ticket and change processes, write one knowledge article for a common question, and offer to help test or train at the next system update.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. IT service management basics",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module introduces IT service management using ITIL 4: services, the service value system, the four dimensions, and the practices you meet most in support work (incident, problem and change, the service desk and service levels). It explains that ITIL (Version 5) is being released in phases while ITIL 4 remains available. Sources are PeopleCert (owner of ITIL), the GOV.UK Government Digital and Data Profession Capability Framework, Health Careers and the National Careers Service, checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "What IT service management and ITIL are",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain what IT service management and ITIL are.",
+      "By the end you can name the four dimensions of service management.",
+      "By the end you can describe the service value system in plain words.",
+      "By the end you can explain how ITIL 4 and ITIL (Version 5) relate."
+     ],
+     "details": "## Services, not just systems\n\nCourse note: IT service management is about running IT as services that people rely on, such as an electronic patient record (EPR), an enterprise resource planning (ERP) system or email. ITIL is a framework for doing this. PeopleCert's [ITIL 4 Practitioner: Incident Management](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-incident-management-3684) page says: \"ITIL 4 is the world's most used IT Service Management framework, adopted by industry-leading brands around the world.\"\n\nITIL and PeopleCert are linked: the [ITIL Foundation (Version 5) – What’s New?](https://itil.com/Itil-News-and-Announcements/itil-version-5-foundation-whats-new-guide) page says ITIL and PeopleCert \"are registered trademarks of PeopleCert International Ltd.\"\n\n## What ITIL 4 Foundation covers\n\nPeopleCert's [ITIL 4 Foundation](https://www.peoplecert.org/ITIL-4-Foundation) page lists what you learn. In its words:\n\n- **Service management concepts:** \"What defines a service? What are its components? What is its value to stakeholders?\"\n- **Service value system:** \"Discover the framework that will help you create, deliver, and manage services, including the Service Value Chain, guiding principles, and governance.\"\n- **Four dimensions:** \"organisations and people, information and technology, partners and suppliers, and value streams and processes.\"\n- **Guiding principles:** \"Develop a mindset for adopting ITIL practices and adapting them to your specific needs with the seven guiding principles of ITIL 4.\"\n- **Service Value Chain:** \"Understand how the Service Value Chain helps organisations create value by optimising their activities and resources.\"\n- **Continuous improvement:** \"Focus on the central ITIL 4 concept of continuous improvement, and the ways in which organisations can iterate and adapt their processes and services.\"\n\n## Practices\n\nITIL 4 describes ways of working as practices. The [ITIL Foundation (Version 5) – What’s New?](https://itil.com/Itil-News-and-Announcements/itil-version-5-foundation-whats-new-guide) article says ITIL 4's service value system \"evolved the previous, process-based model into a set of practices\". It also says \"the 34 practices proved overwhelming for some learners at this level.\" Course note: this course covers five practices that come up most in support and go-live work: incident management, problem management, change enablement, service desk and service level management.\n\n## ITIL (Version 5) has arrived\n\nITIL is changing. PeopleCert's [ITIL Foundation (Version 5)](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154) page is live, and the [New ITIL Explained for Certified Professionals | ITIL (Version 5)](https://www.peoplecert.org/news-and-announcements/itil-version-5-explained) page says: \"ITIL (Version 5) is being introduced through a gradual, phased release, with new modules and learning options introduced over time. In the meantime, ITIL 4 remains available for those who wish to continue their current certification journey.\"\n\nPeopleCert's [ITIL FAQ page](https://www.peoplecert.org/Global/FAQs-Redesign/FAQ-DROPDOWN/ITIL-FAQ-Old) says: \"ITIL 4 and ITIL (Version 5) will run in parallel for a period to support a smooth transition for professionals and organizations.\" It also says: \"ITIL (Version 5) incorporates proven concepts and models from ITIL 4 and earlier, including the value system and guiding principles.\"\n\nThe [ITIL Foundation (Version 5) – What’s New?](https://itil.com/Itil-News-and-Announcements/itil-version-5-foundation-whats-new-guide) article lists the eight-stage product and service lifecycle in Version 5: Discover, Design, Acquire, Build, Transition, Operate, Deliver and Support.\n\nCourse note: this course teaches the ITIL 4 ideas that both versions share. If you plan to take an exam, check Module 4 and the PeopleCert pages for which version to choose.\n\n## Why it matters for jobs\n\nUnder \"Unlock career opportunities\", the ITIL 4 Foundation page lists roles including \"IT Operations Specialist\" and \"IT Specialist Change Management\". The page also describes the certification as suitable for \"any career stage\". Course suggestion: if you have worked with an EPR or ERP system, as a user, superuser or support person, ITIL gives you shared words for what you already did, such as logging an incident or waiting for a change to be approved.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. List three IT services you use daily, for example the EPR, NHSmail and the booking system.\n2. For each, note who supports it and how you report a fault.\n3. Ask your IT service desk where its service catalogue or support pages are.\n4. Note one improvement you would suggest to the support process.\n\n**In a corporate office:**\n\n1. List the services you use, such as the ERP finance module, the HR system and email.\n2. For each, find the support route, such as a portal, phone number or chat.\n3. Note which teams own each service.\n4. Use the four dimensions to describe one service: its people, its information and technology, its suppliers and its processes.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "IT service management",
+       "definition": "In this course: running IT as services that people rely on, and managing how they are delivered and supported."
+      },
+      {
+       "term": "ITIL",
+       "definition": "An IT service management framework, described by PeopleCert as the world's most used (PeopleCert)."
+      },
+      {
+       "term": "Service value system",
+       "definition": "The framework for creating, delivering and managing services, including the Service Value Chain, guiding principles and governance (PeopleCert)."
+      },
+      {
+       "term": "Four dimensions",
+       "definition": "Organisations and people, information and technology, partners and suppliers, and value streams and processes (PeopleCert)."
+      },
+      {
+       "term": "Practice",
+       "definition": "In this course: a set of ways of working in ITIL 4, such as incident management."
+      },
+      {
+       "term": "ITIL (Version 5)",
+       "definition": "The new version of ITIL, released in phases, running in parallel with ITIL 4 for a period (PeopleCert)."
+      }
+     ],
+     "example": "A made-up ERP purchase-order service described with the four dimensions:\n\n1. **Organisations and people:** the purchasing team, approvers and the ERP support team. Why: PeopleCert names organisations and people as a dimension.\n2. **Information and technology:** the ERP purchasing module and its supplier records. Why: information and technology is a dimension.\n3. **Partners and suppliers:** the software vendor that hosts the ERP. Why: partners and suppliers is a dimension.\n4. **Value streams and processes:** request, approve, order, receive, pay. Why: value streams and processes is a dimension.",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "ITIL 4 Foundation",
+       "url": "https://www.peoplecert.org/ITIL-4-Foundation",
+       "source": "PeopleCert (owner of ITIL)",
+       "cost": "Exam bundle £541.00 incl. VAT; eLearning bundles £1,235.00 and £1,483.00 incl. VAT (PeopleCert page)",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Purchase options"
+      },
+      {
+       "type": "article",
+       "title": "New ITIL Explained for Certified Professionals | ITIL (Version 5)",
+       "url": "https://www.peoplecert.org/news-and-announcements/itil-version-5-explained",
+       "source": "PeopleCert (owner of ITIL)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "ITIL Foundation (Version 5) – What’s New?",
+       "url": "https://itil.com/Itil-News-and-Announcements/itil-version-5-foundation-whats-new-guide",
+       "source": "PeopleCert (owner of ITIL)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "From ITIL 4 to ITIL (Version 5)",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Describe a service with the four dimensions",
+       "instructions": "Pick a made-up service: an EPR outpatient booking module or an ERP invoice approval module. Write one or two lines for each of the four dimensions. Then write one line on how the service creates value for its users.",
+       "doneWhen": "You have one or two lines for each dimension and a value line, all using made-up details.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does PeopleCert call ITIL 4?",
+       "kind": "choice",
+       "options": [
+        "The world's most used IT Service Management framework",
+        "A software product",
+        "A UK law",
+        "A database"
+       ],
+       "answer": "The world's most used IT Service Management framework",
+       "explain": "The incident management page says this."
+      },
+      {
+       "question": "Which is one of the four dimensions?",
+       "kind": "choice",
+       "options": [
+        "Partners and suppliers",
+        "Sales and marketing",
+        "Weather and climate",
+        "Buildings and car parks"
+       ],
+       "answer": "Partners and suppliers",
+       "explain": "Partners and suppliers is one of the four dimensions."
+      },
+      {
+       "question": "How many guiding principles does ITIL 4 have, according to PeopleCert?",
+       "kind": "choice",
+       "options": [
+        "Seven",
+        "Three",
+        "Ten",
+        "Twenty"
+       ],
+       "answer": "Seven",
+       "explain": "The page refers to the seven guiding principles of ITIL 4."
+      },
+      {
+       "question": "How many practices does the itil.com article say ITIL 4 had?",
+       "kind": "choice",
+       "options": [
+        "34",
+        "4",
+        "7",
+        "100"
+       ],
+       "answer": "34",
+       "explain": "It says the 34 practices proved overwhelming for some learners."
+      },
+      {
+       "question": "What does PeopleCert say about ITIL 4 and ITIL (Version 5)?",
+       "kind": "choice",
+       "options": [
+        "They will run in parallel for a period",
+        "ITIL 4 was withdrawn in 2019",
+        "Version 5 replaced ITIL 4 overnight",
+        "They are unrelated"
+       ],
+       "answer": "They will run in parallel for a period",
+       "explain": "The FAQ page says they will run in parallel for a period."
+      },
+      {
+       "question": "What is the first stage of the Version 5 lifecycle listed on itil.com?",
+       "kind": "choice",
+       "options": [
+        "Discover",
+        "Support",
+        "Operate",
+        "Build"
+       ],
+       "answer": "Discover",
+       "explain": "The list starts with Discover."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "In three sentences, explain to a new colleague what ITIL is and why ITIL 4 is still worth learning.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Incidents, problems and changes",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can tell an incident from a problem.",
+      "By the end you can explain what change enablement is for.",
+      "By the end you can describe how incidents, problems and changes link.",
+      "By the end you can describe the role of a workaround."
+     ],
+     "details": "## Incident management\n\nPeopleCert's [ITIL 4 Practitioner: Incident Management](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-incident-management-3684) page describes \"the purpose and key concepts of Incident Management, including its role in restoring normal service operations swiftly following disruptions.\"\n\nThe government's [Incident manager](https://understand-digital-data-roles-skills.service.gov.uk/role/incident-manager/) role page says: \"Incident managers aim to restore normal service operation as quickly as possible and minimise any adverse effects on business operations.\" It also names a higher role level, the major incident manager.\n\nCourse note: in plain words, an incident is something that has broken or got worse, and the aim is to get people working again fast, even if only with a workaround.\n\n## Problem management\n\nPeopleCert's [ITIL 4 Practitioner: Problem Management](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-problem-management-3688) page describes Problem Management's \"role in identifying and managing the root causes of incidents to prevent recurrence.\" The ITIL 4 Foundation page lists a Problem Management skill: \"Learn how to reduce the likelihood and impact of incidents by identifying actual and potential causes of incidents and managing workarounds and known errors.\"\n\nThe [Problem manager](https://understand-digital-data-roles-skills.service.gov.uk/role/problem-manager/) role page says problem managers \"aim to resolve and control the root causes of incidents caused by errors within the IT infrastructure.\"\n\nHealth Careers' [NHS IT operations](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it) page describes a problem analyst's tasks, including:\n\n- \"reviewing incident reports to identify patterns or recurring issues\"\n- \"creating a knowledge base and updating procedures\"\n- \"coordinating changes and monitoring their effectiveness.\"\n\nCourse note: incident management deals with today's disruption, and problem management works to stop it coming back. If you have studied *Quality improvement and Lean*, root cause tools such as five whys and fishbone diagrams fit here.\n\n## Change enablement\n\nPeopleCert's [ITIL 4 Practitioner: Change Enablement](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-change-enablement-3794) page describes Change Enablement's \"importance in managing changes effectively to minimise risk and ensure business continuity.\"\n\nThe [Change and release manager](https://understand-digital-data-roles-skills.service.gov.uk/role/change-and-release-manager/) role page says change and release managers \"lead the change advisory board, ensuring adequate risk assessment and scheduling of technical changes and releases.\" The [Service transition manager](https://understand-digital-data-roles-skills.service.gov.uk/role/service-transition-manager/) role page describes \"enabling beneficial changes to be made with minimum disruption to IT services.\"\n\n## How the three link\n\nA made-up example in an EPR:\n\n1. **Incident:** at 09:10, clinic letters fail to print in outpatients. The service desk logs it and suggests printing from a second printer as a workaround.\n2. **Problem:** the same fault happened four times this month. A problem record is opened to find the root cause.\n3. **Change:** the cause is a print driver. A change to update the driver is risk-assessed and scheduled out of hours.\n4. **Knowledge:** a known-error article tells the service desk the workaround until the change is done.\n\n## Why it matters for jobs\n\nThe government's incident manager page says an incident manager \"oversees incidents and restores normal operations as quickly as possible, with the least impact on the business or the user.\" Health Careers says problem analysts start at \"band 6 or 7\". Course suggestion: in interviews, describe a time you told the difference between fixing a single fault and stopping it recurring.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. When something breaks, report the impact first: who cannot work and on what.\n2. Mention any workaround you found, so the service desk can share it.\n3. If the same fault recurs, ask whether a problem record is open.\n4. Before a planned change to a clinical system, check the communication about downtime and contingency.\n\n**In a corporate office:**\n\n1. If invoice posting in the ERP fails, report the impact, such as how many invoices are stuck and any payment deadlines.\n2. Note any workaround, such as manual posting approved by your manager.\n3. Track repeat faults in a simple list so you can ask for a problem review.\n4. For planned ERP updates, read the change notice and plan around the downtime.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Incident management",
+       "definition": "Restoring normal service operation as quickly as possible and minimising adverse effects (GOV.UK incident manager role)."
+      },
+      {
+       "term": "Problem management",
+       "definition": "Identifying and managing the root causes of incidents to prevent recurrence (PeopleCert)."
+      },
+      {
+       "term": "Change enablement",
+       "definition": "Managing changes effectively to minimise risk and ensure business continuity (PeopleCert)."
+      },
+      {
+       "term": "Workaround",
+       "definition": "In this course: a temporary way to get people working while the real fix is found."
+      },
+      {
+       "term": "Known error",
+       "definition": "In this course: a problem whose cause is known, often with a documented workaround."
+      },
+      {
+       "term": "Change advisory board",
+       "definition": "A group led by the change and release manager that helps ensure risk assessment and scheduling of changes (GOV.UK)."
+      }
+     ],
+     "example": "A made-up ERP issue moves through the practices.\n\n1. **Incident.** Supplier invoices fail to post on Monday morning. The service desk logs it and restores posting by restarting the interface. Why: incident management aims to restore normal service as quickly as possible.\n2. **Problem.** It happens three Mondays in a row, so a problem record is opened. Why: problem management finds root causes to prevent recurrence.\n3. **Change.** The cause is a weekend batch job clash, so a change moves the job. It is risk-assessed and scheduled. Why: change enablement manages changes to minimise risk.\n4. **Knowledge.** The workaround is written up for the service desk. Why: problem analysts create a knowledge base and update procedures.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Incident manager",
+       "url": "https://understand-digital-data-roles-skills.service.gov.uk/role/incident-manager/",
+       "source": "Government Digital and Data Profession Capability Framework (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "What an incident manager does",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Problem manager",
+       "url": "https://understand-digital-data-roles-skills.service.gov.uk/role/problem-manager/",
+       "source": "Government Digital and Data Profession Capability Framework (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "What a problem manager does",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Change and release manager",
+       "url": "https://understand-digital-data-roles-skills.service.gov.uk/role/change-and-release-manager/",
+       "source": "Government Digital and Data Profession Capability Framework (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "What a change and release manager does",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NHS IT operations",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it",
+       "source": "Health Careers (NHS)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Roles in IT operations"
+      },
+      {
+       "type": "practice task",
+       "title": "Sort incidents, problems and changes",
+       "instructions": "Read this made-up list and label each line as an incident, a problem or a change: (a) the EPR is slow for the whole ward this morning; (b) the ERP report has failed every month-end for six months; (c) a new version of the booking module will be installed on Sunday; (d) a user cannot log in after a password reset; (e) printers in three clinics drop off the network every week; (f) a new approval step is being added to purchase orders. For one incident, write the workaround you would suggest, and for one problem, write who you would involve.",
+       "doneWhen": "Each line is labelled, with a one-line reason, plus one workaround and one list of people.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the aim of incident management, according to the GOV.UK role page?",
+       "kind": "choice",
+       "options": [
+        "Restore normal service operation as quickly as possible",
+        "Find every root cause first",
+        "Write new software",
+        "Approve budgets"
+       ],
+       "answer": "Restore normal service operation as quickly as possible",
+       "explain": "Incident managers aim to restore normal service as quickly as possible."
+      },
+      {
+       "question": "What does problem management aim to prevent?",
+       "kind": "choice",
+       "options": [
+        "Recurrence of incidents",
+        "All changes",
+        "Service desk calls",
+        "Staff training"
+       ],
+       "answer": "Recurrence of incidents",
+       "explain": "PeopleCert says it manages root causes to prevent recurrence."
+      },
+      {
+       "question": "Who leads the change advisory board, according to the GOV.UK role page?",
+       "kind": "choice",
+       "options": [
+        "Change and release managers",
+        "Service desk analysts",
+        "Patients",
+        "Suppliers"
+       ],
+       "answer": "Change and release managers",
+       "explain": "Change and release managers lead the change advisory board."
+      },
+      {
+       "question": "Which is a problem analyst task listed by Health Careers?",
+       "kind": "choice",
+       "options": [
+        "Reviewing incident reports to identify patterns",
+        "Setting NHS pay bands",
+        "Booking patient appointments",
+        "Writing laws"
+       ],
+       "answer": "Reviewing incident reports to identify patterns",
+       "explain": "Health Careers lists reviewing incident reports to identify patterns or recurring issues."
+      },
+      {
+       "question": "What does PeopleCert say change enablement is important for?",
+       "kind": "choice",
+       "options": [
+        "Managing changes effectively to minimise risk",
+        "Hiring staff",
+        "Marketing",
+        "Writing user stories"
+       ],
+       "answer": "Managing changes effectively to minimise risk",
+       "explain": "The change enablement page says this."
+      },
+      {
+       "question": "What does the ITIL 4 Foundation page say problem management manages?",
+       "kind": "choice",
+       "options": [
+        "Workarounds and known errors",
+        "Payroll",
+        "Holiday rotas",
+        "Recruitment"
+       ],
+       "answer": "Workarounds and known errors",
+       "explain": "It mentions managing workarounds and known errors."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Explain the difference between an incident and a problem using one made-up EPR or ERP example.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Service desk and service levels",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can describe what a service desk does.",
+      "By the end you can explain lines of support.",
+      "By the end you can explain what an SLA is for.",
+      "By the end you can read a simple service desk report."
+     ],
+     "details": "## The service desk\n\nPeopleCert's [ITIL 4 Practitioner: Service Desk](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-service-desk-3706) page describes the Service Desk practice as \"the central point of contact between the service provider and the users, facilitating effective communication.\"\n\nHealth Careers' [NHS IT operations](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it) page says a service desk analyst will \"be the first point of contact for IT support, providing frontline assistance to NHS staff.\" It adds: \"You’ll log and resolve incidents and service requests, ensuring minimal disruption to healthcare services.\" Tasks it lists include:\n\n- \"responding to enquiries via phone, email or a ticketing system.\"\n- \"diagnosing and resolving computer or software issues.\"\n- \"escalating complex issues to higher-level support teams.\"\n- \"maintaining and updating internal knowledge resources.\"\n\nThe [Service desk manager](https://understand-digital-data-roles-skills.service.gov.uk/role/service-desk-manager/) role page says a service desk manager is responsible for \"managing the first- and second-line technical support for all departmental IT applications and services across sites\".\n\n## Lines of support\n\nCourse note: many organisations organise support in lines. First line takes the call and fixes what it can. Second line has deeper skills, often for one application. Third line may be developers or the supplier. The exact split varies by employer.\n\nThe [Application operations engineer](https://understand-digital-data-roles-skills.service.gov.uk/role/application-operations-engineer/) role page says an application operations engineer \"supports, manages and maintains a single application or a suite of applications.\" Course suggestion: if you have supported an ERP or EPR module, this is the kind of role your experience maps to.\n\n## Service level management\n\nPeopleCert's [ITIL 4 Practitioner: Service Level Management](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-service-level-management-3867) page describes the practice's \"significance in defining, negotiating, and managing service levels to meet customer expectations.\" The ITIL 4 Foundation page includes \"Service Level Agreements\": \"Study the role of SLAs in defining and managing service quality, and the role of service level management in this context.\"\n\nThe [IT service manager](https://understand-digital-data-roles-skills.service.gov.uk/role/it-service-manager/) role page says: \"An IT service manager is responsible for defining service level agreements (SLAs) and operational level agreements (OLAs) across all relevant business functions.\" The service desk manager page includes the skill to \"resolve user requests to a minimum of the agreed service level agreement\".\n\n## Metrics\n\nThe ITIL 4 Foundation page also lists \"Key metrics and performance indicators\": \"Grasp the importance of defining and tracking metrics and KPIs to measure the performance and effectiveness of IT services.\"\n\nA made-up monthly service desk report:\n\n| Measure | Target | Actual |\n|---|---|---|\n| Priority 1 incidents fixed within 4 hours | 95% | 92% |\n| Calls answered within 60 seconds | 80% | 85% |\n| First contact resolution | 65% | 61% |\n\nCourse suggestion: when a target is missed, look at the trend over several months before acting. A run chart, as in *Quality improvement and Lean*, helps.\n\n## Why it matters for jobs\n\nHealth Careers says: \"Service desk analysts start at band 4 with opportunities to progress, potentially up to band 9.\" The National Careers Service [IT support technician](https://nationalcareers.service.gov.uk/job-profiles/it-support-technician) profile lists alternative titles including \"service desk analyst\" and gives an average salary of £24,000 starter to £36,000 experienced.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find your IT service desk's contact routes and opening hours.\n2. Ask what the service levels are for urgent and routine calls.\n3. When you call, have your user name, location, system and impact ready.\n4. If a call misses its service level, ask politely for an update and the next step.\n\n**In a corporate office:**\n\n1. Read your IT service desk's service level summary, if one is published.\n2. Learn the difference between an incident and a service request in your portal.\n3. Keep your ticket numbers so you can chase in one message.\n4. If you work in support, check your own queue against the service levels each morning.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Service desk",
+       "definition": "The central point of contact between the service provider and the users (PeopleCert)."
+      },
+      {
+       "term": "Service request",
+       "definition": "In this course: a request for something standard, such as access or a new device, rather than a fault."
+      },
+      {
+       "term": "Service level agreement (SLA)",
+       "definition": "In this course: an agreed set of service levels, such as how fast calls are fixed. GOV.UK says IT service managers define SLAs."
+      },
+      {
+       "term": "Operational level agreement (OLA)",
+       "definition": "In this course: an internal agreement between support teams that helps meet the SLA."
+      },
+      {
+       "term": "First line support",
+       "definition": "In this course: the first team a user contacts, which fixes what it can and passes on the rest."
+      },
+      {
+       "term": "KPI",
+       "definition": "In this course: a key performance indicator, a measure used to track how well a service performs."
+      }
+     ],
+     "example": "A made-up service desk call for an EPR fault:\n\n1. **Contact.** A ward clerk phones: she cannot open the discharge summary screen. Why: the service desk is the central point of contact.\n2. **Log.** The analyst logs the call with the user, location, system, error text and impact. Why: Health Careers lists logging incidents and service requests.\n3. **Try to fix.** The analyst clears the user's session and the screen opens. Why: diagnosing and resolving issues is a listed task.\n4. **Close or escalate.** It works, so the call is closed and a short note is added to the knowledge base. Why: maintaining internal knowledge resources is a listed task.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "NHS IT operations",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it",
+       "source": "Health Careers (NHS)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Service desk analyst",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Service desk manager",
+       "url": "https://understand-digital-data-roles-skills.service.gov.uk/role/service-desk-manager/",
+       "source": "Government Digital and Data Profession Capability Framework (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "What a service desk manager does",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "IT service manager",
+       "url": "https://understand-digital-data-roles-skills.service.gov.uk/role/it-service-manager/",
+       "source": "Government Digital and Data Profession Capability Framework (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "What an IT service manager does"
+      },
+      {
+       "type": "article",
+       "title": "IT support technician",
+       "url": "https://nationalcareers.service.gov.uk/job-profiles/it-support-technician",
+       "source": "National Careers Service (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "What you'll do"
+      },
+      {
+       "type": "practice task",
+       "title": "Read a service desk report",
+       "instructions": "Using the made-up report in this lesson, write three sentences: which targets were met, which were missed, and one question you would ask the service desk manager. Then add a made-up fourth measure that would matter to clinic or finance users, with a target.",
+       "doneWhen": "Your sentences correctly say that calls answered was met and the other two were missed, and your new measure has a clear target.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does PeopleCert call the service desk?",
+       "kind": "choice",
+       "options": [
+        "The central point of contact between the service provider and the users",
+        "A type of furniture",
+        "A software licence",
+        "A project board"
+       ],
+       "answer": "The central point of contact between the service provider and the users",
+       "explain": "The service desk page says this."
+      },
+      {
+       "question": "Which is a service desk analyst task on Health Careers?",
+       "kind": "choice",
+       "options": [
+        "Escalating complex issues to higher-level support teams",
+        "Setting the NHS budget",
+        "Writing clinical notes",
+        "Approving changes alone"
+       ],
+       "answer": "Escalating complex issues to higher-level support teams",
+       "explain": "Health Careers lists escalating complex issues."
+      },
+      {
+       "question": "Who is responsible for defining SLAs, according to the GOV.UK role page?",
+       "kind": "choice",
+       "options": [
+        "An IT service manager",
+        "A patient",
+        "A supplier's sales team",
+        "A trainee analyst"
+       ],
+       "answer": "An IT service manager",
+       "explain": "The IT service manager page says this."
+      },
+      {
+       "question": "What does the service desk manager page say about first- and second-line support?",
+       "kind": "choice",
+       "options": [
+        "The manager is responsible for managing it",
+        "It is not needed",
+        "It is done by patients",
+        "It is only for printers"
+       ],
+       "answer": "The manager is responsible for managing it",
+       "explain": "The page says this."
+      },
+      {
+       "question": "At what band do service desk analysts start, according to Health Careers?",
+       "kind": "choice",
+       "options": [
+        "Band 4",
+        "Band 9",
+        "Band 1",
+        "Band 8d"
+       ],
+       "answer": "Band 4",
+       "explain": "Health Careers says they start at band 4."
+      },
+      {
+       "question": "In the made-up report, which target was met?",
+       "kind": "choice",
+       "options": [
+        "Calls answered within 60 seconds",
+        "Priority 1 incidents fixed within 4 hours",
+        "First contact resolution",
+        "None"
+       ],
+       "answer": "Calls answered within 60 seconds",
+       "explain": "85% against 80% is met; the other two are below target."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Explain what an SLA is and give one made-up example for an EPR or ERP service.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers ITIL basics, incidents, problems and changes, and the service desk and service levels. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Map a service you know",
+       "instructions": "Using only made-up details, describe one EPR or ERP service: its four dimensions, how users report incidents, who handles problems, how changes are approved and one service level.",
+       "doneWhen": "Your description covers all five parts and uses only made-up names and data.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which framework does PeopleCert call the world's most used for IT service management?",
+       "kind": "choice",
+       "options": [
+        "ITIL 4",
+        "PRINCE2",
+        "MoSCoW",
+        "BABOK"
+       ],
+       "answer": "ITIL 4",
+       "explain": "The PeopleCert page says ITIL 4 is the world's most used.",
+       "topic": "What IT service management and ITIL are"
+      },
+      {
+       "question": "Which of these is one of the four dimensions?",
+       "kind": "choice",
+       "options": [
+        "Value streams and processes",
+        "Marketing and sales",
+        "Cost and profit",
+        "Office and estates"
+       ],
+       "answer": "Value streams and processes",
+       "explain": "It is one of the four dimensions.",
+       "topic": "What IT service management and ITIL are"
+      },
+      {
+       "question": "What does the service value system include, according to PeopleCert?",
+       "kind": "choice",
+       "options": [
+        "The Service Value Chain, guiding principles and governance",
+        "Only the service desk",
+        "Only hardware",
+        "Only contracts"
+       ],
+       "answer": "The Service Value Chain, guiding principles and governance",
+       "explain": "The page lists these.",
+       "topic": "What IT service management and ITIL are"
+      },
+      {
+       "question": "What does PeopleCert say about ITIL 4 during the Version 5 release?",
+       "kind": "choice",
+       "options": [
+        "ITIL 4 remains available",
+        "ITIL 4 exams have stopped",
+        "ITIL 4 certificates are cancelled",
+        "ITIL 4 is free"
+       ],
+       "answer": "ITIL 4 remains available",
+       "explain": "The explainer says ITIL 4 remains available.",
+       "topic": "What IT service management and ITIL are"
+      },
+      {
+       "question": "What does ITIL (Version 5) incorporate, according to PeopleCert's FAQ?",
+       "kind": "choice",
+       "options": [
+        "Proven concepts from ITIL 4 and earlier, including the value system and guiding principles",
+        "Nothing from ITIL 4",
+        "Only AI tools",
+        "Only PRINCE2"
+       ],
+       "answer": "Proven concepts from ITIL 4 and earlier, including the value system and guiding principles",
+       "explain": "The FAQ says this.",
+       "topic": "What IT service management and ITIL are"
+      },
+      {
+       "question": "Which is a Version 5 lifecycle stage?",
+       "kind": "choice",
+       "options": [
+        "Transition",
+        "Invoice",
+        "Recruit",
+        "Audit"
+       ],
+       "answer": "Transition",
+       "explain": "Transition is one of the eight stages.",
+       "topic": "What IT service management and ITIL are"
+      },
+      {
+       "question": "What does PeopleCert's ITIL 4 Foundation page call the central ITIL 4 concept of iterating and adapting?",
+       "kind": "choice",
+       "options": [
+        "Continuous improvement",
+        "Big bang",
+        "Waterfall",
+        "Outsourcing"
+       ],
+       "answer": "Continuous improvement",
+       "explain": "The page calls continuous improvement a central ITIL 4 concept.",
+       "topic": "What IT service management and ITIL are"
+      },
+      {
+       "question": "What do incident managers aim to do?",
+       "kind": "choice",
+       "options": [
+        "Restore normal service operation as quickly as possible",
+        "Prevent all change",
+        "Approve budgets",
+        "Write requirements"
+       ],
+       "answer": "Restore normal service operation as quickly as possible",
+       "explain": "The GOV.UK role page says this.",
+       "topic": "Incidents, problems and changes"
+      },
+      {
+       "question": "What does problem management focus on?",
+       "kind": "choice",
+       "options": [
+        "Root causes of incidents",
+        "Staff rotas",
+        "Office moves",
+        "Marketing"
+       ],
+       "answer": "Root causes of incidents",
+       "explain": "PeopleCert says it identifies and manages root causes.",
+       "topic": "Incidents, problems and changes"
+      },
+      {
+       "question": "What is a workaround in this course?",
+       "kind": "choice",
+       "options": [
+        "A temporary way to get people working while the real fix is found",
+        "A permanent fix",
+        "A type of SLA",
+        "A user story"
+       ],
+       "answer": "A temporary way to get people working while the real fix is found",
+       "explain": "The key term defines it this way.",
+       "topic": "Incidents, problems and changes"
+      },
+      {
+       "question": "What does change enablement aim to minimise?",
+       "kind": "choice",
+       "options": [
+        "Risk",
+        "Training",
+        "Documentation",
+        "Users"
+       ],
+       "answer": "Risk",
+       "explain": "PeopleCert says it manages changes to minimise risk.",
+       "topic": "Incidents, problems and changes"
+      },
+      {
+       "question": "What does the service transition manager role page say changes should cause?",
+       "kind": "choice",
+       "options": [
+        "Minimum disruption to IT services",
+        "Maximum downtime",
+        "No records",
+        "New incidents"
+       ],
+       "answer": "Minimum disruption to IT services",
+       "explain": "It says beneficial changes with minimum disruption.",
+       "topic": "Incidents, problems and changes"
+      },
+      {
+       "question": "Which higher incident role does the GOV.UK page name?",
+       "kind": "choice",
+       "options": [
+        "Major incident manager",
+        "Chief incident officer",
+        "Incident director general",
+        "Senior patient"
+       ],
+       "answer": "Major incident manager",
+       "explain": "The page names the major incident manager.",
+       "topic": "Incidents, problems and changes"
+      },
+      {
+       "question": "In the made-up printing example, what did the change do?",
+       "kind": "choice",
+       "options": [
+        "Updated the print driver",
+        "Hired a new clerk",
+        "Removed the EPR",
+        "Closed the clinic"
+       ],
+       "answer": "Updated the print driver",
+       "explain": "The cause was a print driver, so a change updated it.",
+       "topic": "Incidents, problems and changes"
+      },
+      {
+       "question": "What does Health Careers say a service desk analyst logs?",
+       "kind": "choice",
+       "options": [
+        "Incidents and service requests",
+        "Patient diagnoses",
+        "Supplier invoices",
+        "Payroll"
+       ],
+       "answer": "Incidents and service requests",
+       "explain": "Health Careers says you will log and resolve incidents and service requests.",
+       "topic": "Service desk and service levels"
+      },
+      {
+       "question": "What does an application operations engineer do, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "Supports, manages and maintains a single application or a suite of applications",
+        "Manages hospital estates",
+        "Delivers clinical care",
+        "Runs payroll"
+       ],
+       "answer": "Supports, manages and maintains a single application or a suite of applications",
+       "explain": "The role page says this.",
+       "topic": "Service desk and service levels"
+      },
+      {
+       "question": "What does PeopleCert say service level management involves?",
+       "kind": "choice",
+       "options": [
+        "Defining, negotiating and managing service levels",
+        "Writing software",
+        "Recruiting staff",
+        "Running payroll"
+       ],
+       "answer": "Defining, negotiating and managing service levels",
+       "explain": "The service level management page says this.",
+       "topic": "Service desk and service levels"
+      },
+      {
+       "question": "What does the ITIL 4 Foundation page say KPIs measure?",
+       "kind": "choice",
+       "options": [
+        "The performance and effectiveness of IT services",
+        "Staff height",
+        "Office temperature",
+        "Share prices"
+       ],
+       "answer": "The performance and effectiveness of IT services",
+       "explain": "The page says this.",
+       "topic": "Service desk and service levels"
+      },
+      {
+       "question": "What average starter salary does the National Careers Service give for IT support technicians?",
+       "kind": "choice",
+       "options": [
+        "£24,000",
+        "£55,000",
+        "£12,000",
+        "£80,000"
+       ],
+       "answer": "£24,000",
+       "explain": "The profile gives £24,000 starter.",
+       "topic": "Service desk and service levels"
+      },
+      {
+       "question": "In the made-up report, what was first contact resolution?",
+       "kind": "choice",
+       "options": [
+        "61% against a 65% target",
+        "85% against 80%",
+        "92% against 95%",
+        "100%"
+       ],
+       "answer": "61% against a 65% target",
+       "explain": "The table shows 61% against 65%.",
+       "topic": "Service desk and service levels"
+      },
+      {
+       "question": "Which alternative title does the National Careers Service list for IT support technician?",
+       "kind": "choice",
+       "options": [
+        "Service desk analyst",
+        "Business analyst",
+        "Training officer",
+        "Architect"
+       ],
+       "answer": "Service desk analyst",
+       "explain": "The profile lists service desk analyst.",
+       "topic": "Service desk and service levels"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

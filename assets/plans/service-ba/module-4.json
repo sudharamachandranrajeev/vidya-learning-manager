@@ -1,0 +1,866 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "IT service management and business analysis",
+  "goal": "Work well in IT support, systems and change roles: ITIL basics, clear tickets and knowledge articles, business analysis, testing and go-lives, and training users.",
+  "overview": {
+   "job": "Service desk analyst, application support, systems trainer, superuser or junior business analyst, in the NHS or elsewhere",
+   "personSpec": [
+    "Explains ITIL 4 basics: incidents, problems, changes, service desk and service levels",
+    "Writes clear tickets, escalations and knowledge articles",
+    "Gathers requirements as user stories with acceptance criteria and prioritises them with MoSCoW",
+    "Maps as-is and to-be processes and does a gap analysis",
+    "Supports go-lives with UAT and plans user training from a training needs analysis"
+   ],
+   "entryLevel": "No IT qualification needed. Experience as a superuser or with system support helps.",
+   "hours": 16.5,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4.5 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask to see your team's ticket and change processes, write one knowledge article for a common question, and offer to help test or train at the next system update.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. Go-lives, training and career routes",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers supporting a system go-live and building a career in IT service and business analysis. It explains user acceptance testing with test scripts and defects, go-live approaches and NHS clinical safety (DCB0160), superusers and training needs analysis, and NHS and corporate roles with FEDIP registration. It compares ITIL 4 Foundation, the BCS Foundation Certificate in Business Analysis and IIBA ECBA, with prices and VAT or tax status as stated on the official pages, checked on 2026-12-17. None of the paid routes is required.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "Supporting a go-live: testing and UAT",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can explain what UAT is for.",
+      "By the end you can write a UAT test script.",
+      "By the end you can describe four go-live transition approaches.",
+      "By the end you can log a defect clearly."
+     ],
+     "details": "## What a go-live is\n\nCourse note: a go-live is the moment a new or changed system starts being used for real work. Examples are a new EPR module in outpatients or a new ERP purchasing process. Good go-lives depend on testing, training and support planned well before the date.\n\nHealth Careers' [NHS IT operations](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it) page says a service transition manager will \"oversee the introduction of new or improved IT services from development to live operation.\" Tasks it lists include \"collaborating with development teams to ensure new services meet service acceptance criteria\", \"managing knowledge transfer between teams\" and \"conducting readiness assessments\".\n\n## User acceptance testing (UAT)\n\nThe BCS syllabus for the [Business Analysis BCS Foundation Certificate](https://www.bcs.org/media/e3fllbw3/ba-foundation-syllabus.pdf) lists, for the test stage, acceptance testing and test criteria as part of the business analyst's role.\n\nThe government's [Business analyst](https://understand-digital-data-roles-skills.service.gov.uk/role/business-analyst/) role page lists the skill of business and user acceptance testing. At the starting level it says you can \"describe how to create business scenarios to validate that business and user needs are met\". At the business analyst level it says you can:\n\n- \"work with others to ensure appropriate test coverage, data and scenarios, in line with acceptance criteria\"\n- \"document and triage defects, and their risks, so they can be traced and resolved\"\n- \"work with others to review test outcomes to validate that business and user needs are met\"\n\nThe [Service transition manager](https://understand-digital-data-roles-skills.service.gov.uk/role/service-transition-manager/) role page describes a service acceptance analyst who will \"validate changes against the acceptance criteria, gathering evidence and creating materials as necessary.\"\n\nCourse note: UAT is where real users check that the system supports their work, using test scripts based on the user stories and acceptance criteria from Module 3.\n\n## A UAT test script\n\nCourse suggestion: each test script has these parts.\n\n1. **Script ID and title**, linked to a user story.\n2. **Preconditions**, such as the user role and test environment.\n3. **Test data**, always made-up or approved test records.\n4. **Steps**, numbered and specific.\n5. **Expected result** for each step.\n6. **Actual result** and **pass or fail**.\n7. **Defect reference** if it fails, with severity and a screenshot of test data only.\n8. **Tester and date.**\n\n## Going live\n\nThe syllabus lists transition approaches: \"Direct changeover (big bang). • Parallel. • Pilot. • Phased.\" It also lists a business readiness assessment.\n\nCourse note: a pilot starts with one site or team; phased goes area by area; parallel runs old and new together for a time; big bang switches everyone at once.\n\n## Clinical safety in the NHS\n\nNHS England Digital's [DCB0160: Clinical Risk Management: its Application in the Deployment and Use of Health IT Systems](https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems) standard covers \"the effective application of clinical risk management by those health organisations that are responsible for the deployment, use, maintenance or decommissioning of Health IT Systems within the health and care environment.\" The page says: \"NHS England has started a review of digital clinical standards DCB0129 and DCB0160 to ensure they remain up-to-date, practical and aligned with the latest advancements in healthcare technology and clinical practice.\"\n\nCourse suggestion: in NHS UAT, tell the project's clinical safety lead about any defect that could affect patient care, such as wrong patient details or a lost referral.\n\n## Why it matters for jobs\n\nHealth Careers says service transition managers \"range from band 7 to 8b\". Course suggestion: if you have been an EPR superuser, testing changes and supporting colleagues on go-live day are skills to name on your CV, in the terms used above.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask the project team for the user stories or requirements before testing starts.\n2. Write test scripts with made-up test patients only.\n3. Log every defect with steps, expected and actual results, and safety impact.\n4. On go-live day, know the support route and the fallback plan for your area.\n\n**In a corporate office:**\n\n1. Get the test scenarios for your ERP process from the business analyst.\n2. Test end to end, such as from requisition to payment, not just single screens.\n3. Retest fixed defects and record the result.\n4. Sign off only when the agreed acceptance criteria are met.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Go-live",
+       "definition": "In this course: the moment a new or changed system starts being used for real work."
+      },
+      {
+       "term": "User acceptance testing (UAT)",
+       "definition": "In this course: testing by real users to check that a system supports their work against agreed acceptance criteria."
+      },
+      {
+       "term": "Test script",
+       "definition": "In this course: numbered steps with test data and expected results for one test."
+      },
+      {
+       "term": "Defect",
+       "definition": "In this course: a fault found in testing, logged so it can be traced and resolved."
+      },
+      {
+       "term": "Pilot",
+       "definition": "A transition approach listed by BCS; in this course, starting with one site or team."
+      },
+      {
+       "term": "Readiness assessment",
+       "definition": "A check that a service is ready to go live; Health Careers lists conducting readiness assessments as a service transition task."
+      }
+     ],
+     "example": "A made-up UAT script for an EPR clinic booking change.\n\n1. **ID and story.** UAT-014, linked to the story: as a booking clerk, I want to see all free slots on one screen. Why: scripts trace back to user stories.\n2. **Preconditions and data.** Booking clerk role; test environment; test patient TEST, Alpha (made-up). Why: test data must be made-up.\n3. **Steps and expected results.** Open Clinic B; choose next week; expect all free slots on one screen, urgent slots marked. Why: GOV.UK frames acceptance criteria as outcomes to check.\n4. **Result.** Fail: urgent slots not marked. Defect DEF-031 logged with screenshot of test data. Why: GOV.UK's framework lists documenting and triaging defects.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Business analyst",
+       "url": "https://understand-digital-data-roles-skills.service.gov.uk/role/business-analyst/",
+       "source": "Government Digital and Data Profession Capability Framework (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Business analyst role levels",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Service transition manager",
+       "url": "https://understand-digital-data-roles-skills.service.gov.uk/role/service-transition-manager/",
+       "source": "Government Digital and Data Profession Capability Framework (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Service transition manager role levels",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NHS IT operations",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it",
+       "source": "Health Careers (NHS)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Service transition manager"
+      },
+      {
+       "type": "article",
+       "title": "DCB0160: Clinical Risk Management: its Application in the Deployment and Use of Health IT Systems",
+       "url": "https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Write a UAT test script",
+       "instructions": "Take one user story you wrote in Module 3 for the clinic booking change. Write two UAT test scripts with the eight parts in this lesson: one where the test should pass and one that checks an error case, such as booking into a slot held for urgent referrals. Then write one made-up defect record for a failed step.",
+       "doneWhen": "Both scripts have all eight parts and made-up data, and the defect record has steps, expected and actual results and an impact.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which task does Health Careers list for service transition managers?",
+       "kind": "choice",
+       "options": [
+        "Conducting readiness assessments",
+        "Writing patient letters",
+        "Setting tax rates",
+        "Running payroll"
+       ],
+       "answer": "Conducting readiness assessments",
+       "explain": "Health Careers lists conducting readiness assessments."
+      },
+      {
+       "question": "What does the GOV.UK framework say a business analyst does with defects?",
+       "kind": "choice",
+       "options": [
+        "Documents and triages them, and their risks",
+        "Ignores them",
+        "Hides them",
+        "Deletes them"
+       ],
+       "answer": "Documents and triages them, and their risks",
+       "explain": "The role page says document and triage defects, and their risks."
+      },
+      {
+       "question": "What does a service acceptance analyst validate changes against?",
+       "kind": "choice",
+       "options": [
+        "The acceptance criteria",
+        "The weather",
+        "Staff opinions",
+        "The budget only"
+       ],
+       "answer": "The acceptance criteria",
+       "explain": "The service transition manager page says this."
+      },
+      {
+       "question": "Which is a BCS transition approach?",
+       "kind": "choice",
+       "options": [
+        "Parallel",
+        "Random",
+        "Silent",
+        "Backwards"
+       ],
+       "answer": "Parallel",
+       "explain": "BCS lists direct changeover, parallel, pilot and phased."
+      },
+      {
+       "question": "What test data should UAT use?",
+       "kind": "choice",
+       "options": [
+        "Made-up or approved test records",
+        "Real patient records",
+        "Staff home addresses",
+        "Live supplier bank details"
+       ],
+       "answer": "Made-up or approved test records",
+       "explain": "The lesson says always made-up or approved test records."
+      },
+      {
+       "question": "What does DCB0160 cover?",
+       "kind": "choice",
+       "options": [
+        "Clinical risk management in deploying and using health IT systems",
+        "Staff parking",
+        "Procurement thresholds",
+        "Pay bands"
+       ],
+       "answer": "Clinical risk management in deploying and using health IT systems",
+       "explain": "The NHS England Digital page says this."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "Explain the difference between a pilot and a big bang go-live, and give one made-up reason to choose each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Training users: superusers and training needs analysis",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can explain the superuser role in a go-live.",
+      "By the end you can follow the five TNA steps.",
+      "By the end you can write a role-based TNA table.",
+      "By the end you can choose a training method for a need."
+     ],
+     "details": "## Training is part of the go-live\n\nHealth Careers' [Digital education, training and development](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/education-and-training-roles) page says: \"NHS digital educators develop and deliver education and training that improves the digital skills of NHS staff.\" It adds: \"You may have a wide range of responsibilities from training hospital staff to implement an electronic patient record to improving general practice staff’s digital confidence.\"\n\nFor trainers it lists tasks including \"identifying learning needs\", \"designing and developing training materials and resources\" and \"supporting and assessing learners\".\n\nThe National Careers Service [Training officer](https://nationalcareers.service.gov.uk/job-profiles/training-officer) profile lists alternative titles including \"IT trainer\". Tasks include \"identify the training needs of individuals and organisations\" and \"measure the effectiveness of courses and supply data to managers\".\n\n## Superusers and champions\n\nCourse note: a superuser is a member of staff, often in the clinic or office, who gets extra training on a system and helps colleagues on the floor. Many go-lives use superusers alongside trainers and IT support.\n\nHealth Careers describes a related non-clinical role: \"Your role could be to bring together NHS staff who believe in the power of digital technology and are willing to champion it across your organisation.\"\n\nCourse suggestion: a good superuser network has named people per area and shift, extra hands-on practice before go-live, a quick route to raise issues, and time released from their normal work during go-live.\n\n## Training needs analysis (TNA)\n\nThe Improvement Cymru Academy (NHS Wales) publishes a [Training Needs Analysis](https://performanceandimprovement.nhs.wales/our-work/ow/qsi/improvement/improvement-cymru-academy/resource-library/academy-toolkit-guides/training-needs-analysis-toolkit-guide/) toolkit guide. It says a TNA \"is the process to identify the gap between the actual and the desired knowledge, skills, and abilities of staff.\" The guide is dated May 2024, with a review date of May 2026.\n\nIt describes three levels: organisational, team and individual. Its steps are:\n\n1. \"Define the Strategic and Operational Objectives.\"\n2. \"Define the Knowledge, Skills and Behaviours Individuals need.\"\n3. \"Perform a Gap Analysis\"\n4. \"Identify Training Needs\"\n5. \"Evaluation\"\n\nIt lists ways to collect information, including \"interviews, focus groups, surveys, job descriptions, performance reviews, stakeholder analysis\" and SWOT analysis. Its template has columns for objectives, the knowledge, behaviour or skill needed, expectations of role, gap analysis, training required, and how the training will be evaluated.\n\nCourse note: the gap analysis step works like the one in Module 3, but for people's skills instead of a process.\n\n## A made-up go-live TNA\n\n| Role | Needs to do on day one | Current skill | Gap | Training | Evaluation |\n|---|---|---|---|---|---|\n| Booking clerk | Book, move and cancel in new screen | Uses old screen | New screen and urgent slot rules | 2-hour hands-on session | Practice booking check |\n| Consultant | Review triage list | Paper list | Whole new task | 30-minute demo plus guide | Triage 5 test referrals |\n| Superuser | Help others, raise issues | Experienced user | Issue route and fixes | Half-day extra session | Shadow on go-live day |\n\n## Training methods\n\nCourse suggestion: match the method to the need. Use hands-on practice in a training environment with made-up data, short role-based guides, and drop-in help after go-live. Reuse your knowledge articles from Module 2 as quick guides.\n\n## Why it matters for jobs\n\nHealth Careers says: \"Entry roles start at bands 2 - 5 through to senior education roles at band 8.\" The National Careers Service gives training officers an average salary of £24,000 starter to £40,000 experienced. Course suggestion: if your background includes EPR superuser work, show the training and floor support you gave, with outcomes, in made-up or anonymised form.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. List every role that will use the new system, including bank and agency staff.\n2. Run a TNA using the five steps, at team and individual level.\n3. Book training close to go-live so skills are fresh.\n4. Agree superuser cover for every shift in the first weeks.\n\n**In a corporate office:**\n\n1. Map ERP roles, such as requester, approver and buyer, to the tasks they must do.\n2. Use a short survey and interviews to find the gaps.\n3. Plan role-based sessions and quick guides.\n4. Check the training worked, such as by error rates in the first month.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Superuser",
+       "definition": "In this course: a member of staff with extra training on a system who helps colleagues on the floor."
+      },
+      {
+       "term": "Training needs analysis (TNA)",
+       "definition": "The process to identify the gap between the actual and the desired knowledge, skills and abilities of staff (Improvement Cymru Academy)."
+      },
+      {
+       "term": "Digital educator",
+       "definition": "A role that develops and delivers education and training to improve NHS staff's digital skills (Health Careers)."
+      },
+      {
+       "term": "Training environment",
+       "definition": "In this course: a copy of the system with made-up data used for practice."
+      },
+      {
+       "term": "Evaluation",
+       "definition": "The fifth TNA step: checking whether the individual is now competent to meet the objectives (Improvement Cymru Academy)."
+      }
+     ],
+     "example": "A made-up TNA for an ERP purchasing go-live.\n\n1. **Objectives.** All orders raised in the new ERP from 1 March, with approvals in the system. Why: step 1 defines strategic and operational objectives.\n2. **Skills needed.** Requesters raise orders; approvers approve on screen; buyers convert to purchase orders. Why: step 2 defines the knowledge, skills and behaviours needed.\n3. **Gap.** Approvers have never used the ERP; buyers use an older version. Why: step 3 is a gap analysis.\n4. **Training and evaluation.** Approvers get a 30-minute session and a one-page guide; success is 95% of approvals done in the system in week one. Why: steps 4 and 5 identify training and evaluate it.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Training Needs Analysis",
+       "url": "https://performanceandimprovement.nhs.wales/our-work/ow/qsi/improvement/improvement-cymru-academy/resource-library/academy-toolkit-guides/training-needs-analysis-toolkit-guide/",
+       "source": "Improvement Cymru Academy (NHS Wales)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Digital education, training and development",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/education-and-training-roles",
+       "source": "Health Careers (NHS)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Roles in education and training",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Training officer",
+       "url": "https://nationalcareers.service.gov.uk/job-profiles/training-officer",
+       "source": "National Careers Service (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "What you'll do"
+      },
+      {
+       "type": "practice task",
+       "title": "Write a training needs analysis for a go-live",
+       "instructions": "For a made-up go-live of online booking changes in an outpatient clinic, write a TNA table for at least four roles: booking clerk, consultant, outpatients manager and superuser. Use the five steps and the columns in this lesson. Then write a one-paragraph superuser plan: how many, which shifts, and how they raise issues.",
+       "doneWhen": "Your table covers four roles with a clear gap, training and evaluation for each, and your plan is specific.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the Improvement Cymru Academy guide define a TNA?",
+       "kind": "choice",
+       "options": [
+        "The process to identify the gap between actual and desired knowledge, skills and abilities",
+        "A staff survey about pay",
+        "A system test",
+        "A budget review"
+       ],
+       "answer": "The process to identify the gap between actual and desired knowledge, skills and abilities",
+       "explain": "The guide defines it this way."
+      },
+      {
+       "question": "What is the first TNA step in the guide?",
+       "kind": "choice",
+       "options": [
+        "Define the Strategic and Operational Objectives",
+        "Evaluation",
+        "Identify Training Needs",
+        "Perform a Gap Analysis"
+       ],
+       "answer": "Define the Strategic and Operational Objectives",
+       "explain": "Step 1 is defining the strategic and operational objectives."
+      },
+      {
+       "question": "Which levels does the TNA guide describe?",
+       "kind": "choice",
+       "options": [
+        "Organisational, team and individual",
+        "Local, national and global",
+        "Bronze, silver and gold",
+        "Morning, afternoon and night"
+       ],
+       "answer": "Organisational, team and individual",
+       "explain": "The guide describes these three levels."
+      },
+      {
+       "question": "Which trainer task does Health Careers list?",
+       "kind": "choice",
+       "options": [
+        "Identifying learning needs",
+        "Prescribing medicines",
+        "Fixing servers",
+        "Approving budgets"
+       ],
+       "answer": "Identifying learning needs",
+       "explain": "Health Careers lists identifying learning needs."
+      },
+      {
+       "question": "Which alternative title does the National Careers Service give for a training officer?",
+       "kind": "choice",
+       "options": [
+        "IT trainer",
+        "Business analyst",
+        "Service desk manager",
+        "Architect"
+       ],
+       "answer": "IT trainer",
+       "explain": "The profile lists IT trainer."
+      },
+      {
+       "question": "What is the last TNA step in the guide?",
+       "kind": "choice",
+       "options": [
+        "Evaluation",
+        "Define the objectives",
+        "Gap analysis",
+        "Identify training needs"
+       ],
+       "answer": "Evaluation",
+       "explain": "Step 5 is evaluation."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "Describe how you would set up superuser support for the first two weeks after a made-up EPR go-live.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Digital careers and certification routes",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can name NHS and corporate roles in IT service and business analysis.",
+      "By the end you can explain FEDIP registration and its fees.",
+      "By the end you can compare ITIL 4 Foundation, BCS and IIBA entry routes with prices.",
+      "By the end you can plan your next step based on your background."
+     ],
+     "details": "## Roles in the NHS\n\nHealth Careers' [NHS IT operations](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it) page lists roles in NHS IT operations, including end user computing engineer, IT service manager, problem analyst, service desk analyst and service transition manager. It says: \"Service desk analysts start at band 4 with opportunities to progress, potentially up to band 9.\" Problem analysts start at \"band 6 or 7\".\n\nIts [Digital education, training and development](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/education-and-training-roles) page covers trainers and training managers. Its [Products and delivery](https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/products-and-delivery) page says product managers \"may start as associate product managers or move from related fields like software development or business analysis\".\n\n## FEDIP registration\n\nBCS's [Federation for Informatics Professionals - FEDIP](https://www.bcs.org/membership-and-registrations/get-registered/federation-for-informatics-professionals-fedip/) page says: \"BCS is a member of the Federation for Informatics Professionals (FEDIP), which maintains the national professional register for digital health and care professionals.\" Levels run from Associate Practitioner to Leading Practitioner.\n\nOn fees it says: \"Reduced fees for AfC Band 7 and below — join BCS for £50/year and take up FEDIP registration for £36/year using the codes below.\" It also says: \"Band 8 and above: standard BCS membership rate + £50 FEDIP fee per year.\" The page does not state whether VAT applies.\n\nIt says: \"A minimum of 10 hours of CPD per year is required\". On timing: \"The expectation of registration is being set in phased manner from March 2027 starting at the leadership DDaT roles within NHS organisations.\" On cost: \"There is no national mandate for employers to pay.\" On whether it is required: \"At present, NHS England describes this as an “expectation”.\"\n\n## Roles in government and companies\n\nThe GOV.UK [Application operations engineer](https://understand-digital-data-roles-skills.service.gov.uk/role/application-operations-engineer/) page says: \"An application operations engineer supports, manages and maintains a single application or a suite of applications.\" Other role pages in the same framework cover service desk, IT service, incident, problem, change and release, service transition and business analyst roles, each with levels and skills.\n\nThe National Careers Service gives average salaries of £24,000 to £36,000 for an IT support technician, £23,000 to £55,000 for a business analyst, and £24,000 to £40,000 for a training officer. For business analysts it mentions a \"Level 4 Higher Apprenticeship\".\n\n## Certification routes\n\nCourse note: none of these is required to start. Start with the BCS syllabus and specimen papers, which BCS says are free from BCS, and the GOV.UK framework pages.\n\n**ITIL 4 Foundation (PeopleCert).** The [ITIL 4 Foundation](https://www.peoplecert.org/ITIL-4-Foundation) page gives the exam as 40 questions in 60 minutes, with a minimum score to pass of 65%. Its exam bundle (exam voucher, official eBook and Learning Resource Kit) is £541.00 incl. VAT. The [ITIL Foundation (Version 5)](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154) page shows the same £541.00 incl. VAT bundle price. Both pages say: \"Prices may change when overridden from your detected geolocation. Final pricing is determined by the country set in your account registration.\" PeopleCert's FAQ says: \"PeopleCert has not mandated training for ITIL Foundation (Version 5), so you are able to self-study.\"\n\n**BCS Foundation Certificate in Business Analysis.** The [Foundation Certificate in Business Analysis](https://www.bcs.org/qualifications-and-certifications/certifications-for-professionals/business-analysis/foundation-certificate-in-business-analysis/) page says: \"There are no entry requirements for this certification.\" The exam is \"One hour ‘closed book’ with 40 multiple choice questions\" and the \"Pass mark is 65% (26/40)\". The BCS [Professional Certifications Price List 2026](https://www.bcs.org/media/yqhm4px0/professional-certifications-pricelist.pdf) gives the exam cost as £165.00 excl. VAT, with optional remote proctor fees of £35.00 excl. VAT. The certification page says: \"VAT is added at checkout.\"\n\n**IIBA ECBA.** The [Business Analysis Certification, ECBA™](https://www.iiba.org/business-analysis-certifications/ecba/) page says: \"There are no prerequisites.\" The [Certification Fees for Business Analysis](https://www.iiba.org/business-analysis-certifications/certification-fees/) page lists the exam fee as $395 and says \"First year of membership is included!\" It also says: \"*All amounts are in USD.\" The pages fetched do not state whether tax is added. The exam is online proctored.\n\n## Matching your background\n\nCourse suggestion:\n\n- If your background is ERP support, look at application support, application operations engineer and service desk roles first, and consider ITIL 4 Foundation.\n- If your background is EPR superuser work, look at digital trainer, service transition and junior business analyst roles, and consider the BCS or IIBA business analysis routes.\n- In either case, build a small portfolio from this course: a ticket, an escalation, a knowledge article, user stories, a UAT script and a TNA, all with made-up data.\n\nThe courses *NHS and HSC digital roles* and *Project coordinator and administrator* cover related roles.\n\n## Why it matters for jobs\n\nThe National Careers Service says: \"To become a business analyst, it might be useful to know about agile project management or other similar methods.\" Course suggestion: check current job adverts for the skills employers ask for, and match your portfolio to them.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Read the Health Careers pages for the roles that interest you.\n2. Check whether your role is a DDaT role and talk to your manager about FEDIP.\n3. Ask whether your trust funds membership or exams; the page says there is no national mandate.\n4. Log your learning as CPD.\n\n**In a corporate office:**\n\n1. Compare two or three target roles on the GOV.UK framework.\n2. Pick at most one paid certificate to start, if any.\n3. Ask your employer about study support before you pay.\n4. Update your CV with the portfolio pieces from this course.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "FEDIP",
+       "definition": "The Federation for Informatics Professionals, which maintains the national professional register for digital health and care professionals (BCS)."
+      },
+      {
+       "term": "CPD",
+       "definition": "Continuing professional development; FEDIP needs at least 10 hours a year (BCS)."
+      },
+      {
+       "term": "Agenda for Change band",
+       "definition": "In this course: the NHS pay band for a role, such as band 4 for starting service desk analysts (Health Careers)."
+      },
+      {
+       "term": "ECBA",
+       "definition": "IIBA's Entry Certificate in Business Analysis, with no prerequisites (IIBA)."
+      },
+      {
+       "term": "ITIL 4 Foundation",
+       "definition": "PeopleCert's entry ITIL certification: 40 questions, 60 minutes, 65% to pass (PeopleCert)."
+      },
+      {
+       "term": "Application operations engineer",
+       "definition": "A role that supports, manages and maintains a single application or a suite of applications (GOV.UK)."
+      }
+     ],
+     "example": "A made-up career plan for someone with ERP support experience.\n\n1. **Target role.** Application support analyst for a finance ERP. Why: GOV.UK describes application operations engineers supporting a suite of applications.\n2. **Free first.** Work through this course and build a portfolio with made-up data. Why: no certificate is required to start.\n3. **Optional certificate.** ITIL 4 Foundation exam bundle, £541.00 incl. VAT, only if the employer values it. Why: the PeopleCert page states this price.\n4. **Next step.** Ask the manager about study support before paying. Why: this is a course suggestion; check for employer support first.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "NHS IT operations",
+       "url": "https://www.healthcareers.nhs.uk/explore-roles/digital-data-and-informatics/roles-digital-data-informatics/nhs-it",
+       "source": "Health Careers (NHS)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "How much can I earn",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Federation for Informatics Professionals - FEDIP",
+       "url": "https://www.bcs.org/membership-and-registrations/get-registered/federation-for-informatics-professionals-fedip/",
+       "source": "BCS, The Chartered Institute for IT",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Maintaining your FEDIP registration",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Application operations engineer",
+       "url": "https://understand-digital-data-roles-skills.service.gov.uk/role/application-operations-engineer/",
+       "source": "Government Digital and Data Profession Capability Framework (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "What an application operations engineer does"
+      },
+      {
+       "type": "course",
+       "title": "ITIL 4 Foundation",
+       "url": "https://www.peoplecert.org/ITIL-4-Foundation",
+       "source": "PeopleCert (owner of ITIL)",
+       "cost": "Exam bundle £541.00 incl. VAT (PeopleCert page)",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Purchase options"
+      },
+      {
+       "type": "course",
+       "title": "Foundation Certificate in Business Analysis",
+       "url": "https://www.bcs.org/qualifications-and-certifications/certifications-for-professionals/business-analysis/foundation-certificate-in-business-analysis/",
+       "source": "BCS, The Chartered Institute for IT",
+       "cost": "Exam £165.00 excl. VAT; optional remote proctor £35.00 excl. VAT; VAT added at checkout (BCS price list)",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "What format is the exam?"
+      },
+      {
+       "type": "course",
+       "title": "Business Analysis Certification, ECBA™",
+       "url": "https://www.iiba.org/business-analysis-certifications/ecba/",
+       "source": "IIBA (International Institute of Business Analysis)",
+       "cost": "Exam fee $395 USD with first year of IIBA membership; tax not stated (IIBA fees page)",
+       "checked": "2026-12-17",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Plan your next step",
+       "instructions": "Write a one-page plan: two target roles (one NHS, one corporate), the skills each needs from the sources in this lesson, which portfolio pieces from this course you will show, and whether you will take a certificate and why. Then list the costs of any certificate you choose, with VAT or tax status as stated on the official page.",
+       "doneWhen": "Your plan names two roles, links skills to sources, lists portfolio pieces and states any costs with their VAT or tax status.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "At what band do service desk analysts start, according to Health Careers?",
+       "kind": "choice",
+       "options": [
+        "Band 4",
+        "Band 8a",
+        "Band 1",
+        "Band 9"
+       ],
+       "answer": "Band 4",
+       "explain": "Health Careers says band 4."
+      },
+      {
+       "question": "What is the reduced FEDIP fee for AfC Band 7 and below?",
+       "kind": "choice",
+       "options": [
+        "£36 a year",
+        "£500 a year",
+        "Free",
+        "£1 a year"
+       ],
+       "answer": "£36 a year",
+       "explain": "The BCS page says £36/year."
+      },
+      {
+       "question": "How many CPD hours a year does FEDIP require?",
+       "kind": "choice",
+       "options": [
+        "At least 10",
+        "None",
+        "At least 100",
+        "Exactly 2"
+       ],
+       "answer": "At least 10",
+       "explain": "The page says a minimum of 10 hours."
+      },
+      {
+       "question": "What is the ITIL 4 Foundation exam bundle price on PeopleCert's page?",
+       "kind": "choice",
+       "options": [
+        "£541.00 incl. VAT",
+        "£165.00 excl. VAT",
+        "$395 USD",
+        "Free"
+       ],
+       "answer": "£541.00 incl. VAT",
+       "explain": "The PeopleCert page states £541.00 incl. VAT."
+      },
+      {
+       "question": "What does the BCS page say about entry requirements for the Foundation Certificate in Business Analysis?",
+       "kind": "choice",
+       "options": [
+        "There are none",
+        "A degree is needed",
+        "Five years' experience",
+        "An ITIL certificate"
+       ],
+       "answer": "There are none",
+       "explain": "BCS says there are no entry requirements."
+      },
+      {
+       "question": "What does the IIBA fees page say is included with the ECBA exam fee?",
+       "kind": "choice",
+       "options": [
+        "First year of membership",
+        "A free laptop",
+        "A job offer",
+        "A BCS certificate"
+       ],
+       "answer": "First year of membership",
+       "explain": "The page says first year of membership is included."
+      },
+      {
+       "question": "What does the BCS FEDIP page say about employers paying?",
+       "kind": "choice",
+       "options": [
+        "There is no national mandate for employers to pay",
+        "Employers must always pay",
+        "The NHS pays for everyone",
+        "Patients pay"
+       ],
+       "answer": "There is no national mandate for employers to pay",
+       "explain": "The page says this."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "Compare the three certificate routes in this lesson in three sentences: cost and VAT or tax status, entry requirements, and exam format.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 25,
+     "details": "This test covers go-live testing and UAT, training needs analysis and superusers, and digital career and certification routes. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Go-live readiness pack",
+       "instructions": "For a made-up EPR or ERP go-live, produce two UAT test scripts, a TNA table for four roles, a superuser plan, and a one-paragraph note on which roles in this module this work prepares you for.",
+       "doneWhen": "All parts are complete, use only made-up data and link to the sources in this module.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does Health Careers say a service transition manager oversees?",
+       "kind": "choice",
+       "options": [
+        "The introduction of new or improved IT services from development to live operation",
+        "Hospital catering",
+        "Staff pay",
+        "Patient transport"
+       ],
+       "answer": "The introduction of new or improved IT services from development to live operation",
+       "explain": "Health Careers says this.",
+       "topic": "Supporting a go-live: testing and UAT"
+      },
+      {
+       "question": "Which testing items does the BCS syllabus list for the test stage?",
+       "kind": "choice",
+       "options": [
+        "Acceptance testing and test criteria",
+        "Pay and pensions",
+        "Marketing and sales",
+        "Parking and catering"
+       ],
+       "answer": "Acceptance testing and test criteria",
+       "explain": "BCS lists acceptance testing and test criteria.",
+       "topic": "Supporting a go-live: testing and UAT"
+      },
+      {
+       "question": "What does the GOV.UK trainee BA testing skill describe?",
+       "kind": "choice",
+       "options": [
+        "Creating business scenarios to validate needs are met",
+        "Writing code",
+        "Approving budgets",
+        "Hiring staff"
+       ],
+       "answer": "Creating business scenarios to validate needs are met",
+       "explain": "The role page says this.",
+       "topic": "Supporting a go-live: testing and UAT"
+      },
+      {
+       "question": "Which BCS transition approach switches everyone at once?",
+       "kind": "choice",
+       "options": [
+        "Direct changeover (big bang)",
+        "Pilot",
+        "Phased",
+        "Parallel"
+       ],
+       "answer": "Direct changeover (big bang)",
+       "explain": "BCS lists direct changeover (big bang).",
+       "topic": "Supporting a go-live: testing and UAT"
+      },
+      {
+       "question": "What should a defect record include in this course?",
+       "kind": "choice",
+       "options": [
+        "Steps, expected and actual results, severity",
+        "The tester's home address",
+        "A real patient's record",
+        "Nothing"
+       ],
+       "answer": "Steps, expected and actual results, severity",
+       "explain": "The lesson lists these.",
+       "topic": "Supporting a go-live: testing and UAT"
+      },
+      {
+       "question": "Who should hear about a defect that could affect patient care, in this course's suggestion?",
+       "kind": "choice",
+       "options": [
+        "The project's clinical safety lead",
+        "No one",
+        "The press",
+        "Only the supplier's sales team"
+       ],
+       "answer": "The project's clinical safety lead",
+       "explain": "The lesson suggests the clinical safety lead.",
+       "topic": "Supporting a go-live: testing and UAT"
+      },
+      {
+       "question": "What has NHS England started for DCB0129 and DCB0160?",
+       "kind": "choice",
+       "options": [
+        "A review",
+        "A ban",
+        "A sale",
+        "Nothing"
+       ],
+       "answer": "A review",
+       "explain": "The page says NHS England has started a review.",
+       "topic": "Supporting a go-live: testing and UAT"
+      },
+      {
+       "question": "What does Health Careers say NHS digital educators do?",
+       "kind": "choice",
+       "options": [
+        "Develop and deliver education and training that improves NHS staff's digital skills",
+        "Repair buildings",
+        "Run pharmacies",
+        "Audit accounts"
+       ],
+       "answer": "Develop and deliver education and training that improves NHS staff's digital skills",
+       "explain": "Health Careers says this.",
+       "topic": "Training users: superusers and training needs analysis"
+      },
+      {
+       "question": "What is the third TNA step in the guide?",
+       "kind": "choice",
+       "options": [
+        "Perform a Gap Analysis",
+        "Evaluation",
+        "Define the objectives",
+        "Identify training needs"
+       ],
+       "answer": "Perform a Gap Analysis",
+       "explain": "Step 3 is perform a gap analysis.",
+       "topic": "Training users: superusers and training needs analysis"
+      },
+      {
+       "question": "Which data collection method does the TNA guide list?",
+       "kind": "choice",
+       "options": [
+        "Focus groups",
+        "Lie detectors",
+        "Coin tosses",
+        "Horoscopes"
+       ],
+       "answer": "Focus groups",
+       "explain": "The guide lists focus groups.",
+       "topic": "Training users: superusers and training needs analysis"
+      },
+      {
+       "question": "What is a superuser in this course?",
+       "kind": "choice",
+       "options": [
+        "Staff with extra system training who help colleagues",
+        "The system administrator only",
+        "A supplier",
+        "A patient"
+       ],
+       "answer": "Staff with extra system training who help colleagues",
+       "explain": "The key term defines it this way.",
+       "topic": "Training users: superusers and training needs analysis"
+      },
+      {
+       "question": "Which National Careers Service task fits training officers?",
+       "kind": "choice",
+       "options": [
+        "Measure the effectiveness of courses and supply data to managers",
+        "Design hospitals",
+        "Manage pensions",
+        "Audit tax"
+       ],
+       "answer": "Measure the effectiveness of courses and supply data to managers",
+       "explain": "The profile lists this task.",
+       "topic": "Training users: superusers and training needs analysis"
+      },
+      {
+       "question": "When is the Improvement Cymru Academy TNA guide dated?",
+       "kind": "choice",
+       "options": [
+        "May 2024",
+        "May 2016",
+        "March 2027",
+        "December 2026"
+       ],
+       "answer": "May 2024",
+       "explain": "The guide is dated May 2024.",
+       "topic": "Training users: superusers and training needs analysis"
+      },
+      {
+       "question": "Which TNA step checks whether the individual is now competent?",
+       "kind": "choice",
+       "options": [
+        "Evaluation",
+        "Gap analysis",
+        "Define the objectives",
+        "Identify training needs"
+       ],
+       "answer": "Evaluation",
+       "explain": "Step 5, evaluation, asks this.",
+       "topic": "Training users: superusers and training needs analysis"
+      },
+      {
+       "question": "From when is the FEDIP expectation being phased in, according to the BCS page?",
+       "kind": "choice",
+       "options": [
+        "March 2027, starting with leadership DDaT roles",
+        "January 2020",
+        "Never",
+        "Already for all staff"
+       ],
+       "answer": "March 2027, starting with leadership DDaT roles",
+       "explain": "The page says this.",
+       "topic": "Digital careers and certification routes"
+      },
+      {
+       "question": "What does NHS England currently call FEDIP registration, according to the BCS page?",
+       "kind": "choice",
+       "options": [
+        "An expectation",
+        "A legal requirement",
+        "A ban",
+        "A reward"
+       ],
+       "answer": "An expectation",
+       "explain": "The page says NHS England describes it as an expectation.",
+       "topic": "Digital careers and certification routes"
+      },
+      {
+       "question": "What is the BCS Foundation Certificate in Business Analysis exam cost on the price list?",
+       "kind": "choice",
+       "options": [
+        "£165.00 excl. VAT",
+        "£541.00 incl. VAT",
+        "$395 USD",
+        "Free"
+       ],
+       "answer": "£165.00 excl. VAT",
+       "explain": "The price list gives £165.00 excl. VAT.",
+       "topic": "Digital careers and certification routes"
+      },
+      {
+       "question": "What pass mark does BCS give for the Foundation Certificate in Business Analysis?",
+       "kind": "choice",
+       "options": [
+        "65% (26/40)",
+        "50%",
+        "90%",
+        "100%"
+       ],
+       "answer": "65% (26/40)",
+       "explain": "BCS says 65% (26/40).",
+       "topic": "Digital careers and certification routes"
+      },
+      {
+       "question": "In what currency does IIBA give ECBA amounts?",
+       "kind": "choice",
+       "options": [
+        "USD",
+        "GBP",
+        "EUR",
+        "JPY"
+       ],
+       "answer": "USD",
+       "explain": "IIBA says all amounts are in USD.",
+       "topic": "Digital careers and certification routes"
+      },
+      {
+       "question": "What does PeopleCert say about training for ITIL Foundation (Version 5)?",
+       "kind": "choice",
+       "options": [
+        "It has not mandated training, so you can self-study",
+        "Training is mandatory",
+        "Only universities can teach it",
+        "It has no exam"
+       ],
+       "answer": "It has not mandated training, so you can self-study",
+       "explain": "The FAQ says this.",
+       "topic": "Digital careers and certification routes"
+      },
+      {
+       "question": "What average starter salary does the National Careers Service give for business analysts?",
+       "kind": "choice",
+       "options": [
+        "£23,000",
+        "£55,000",
+        "£80,000",
+        "£12,000"
+       ],
+       "answer": "£23,000",
+       "explain": "The profile gives £23,000 starter.",
+       "topic": "Digital careers and certification routes"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,843 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "IT service management and business analysis",
+  "goal": "Work well in IT support, systems and change roles: ITIL basics, clear tickets and knowledge articles, business analysis, testing and go-lives, and training users.",
+  "overview": {
+   "job": "Service desk analyst, application support, systems trainer, superuser or junior business analyst, in the NHS or elsewhere",
+   "personSpec": [
+    "Explains ITIL 4 basics: incidents, problems, changes, service desk and service levels",
+    "Writes clear tickets, escalations and knowledge articles",
+    "Gathers requirements as user stories with acceptance criteria and prioritises them with MoSCoW",
+    "Maps as-is and to-be processes and does a gap analysis",
+    "Supports go-lives with UAT and plans user training from a training needs analysis"
+   ],
+   "entryLevel": "No IT qualification needed. Experience as a superuser or with system support helps.",
+   "hours": 16.5,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4.5 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask to see your team's ticket and change processes, write one knowledge article for a common question, and offer to help test or train at the next system update.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Business analysis basics",
+   "kind": "course",
+   "hours": 4.5,
+   "summary": "This module covers business analysis basics: what business analysts do, stakeholder analysis with the power/interest grid and RACI, finding and writing requirements, user stories with acceptance criteria, MoSCoW prioritisation, process models (as-is and to-be) and gap analysis. Sources are IIBA, the BCS Foundation Certificate in Business Analysis syllabus, the GOV.UK Service Manual, the GOV.UK digital and data capability framework, the National Careers Service and the Agile Business Consortium, checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "What business analysts do and stakeholders",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can explain what business analysis is.",
+      "By the end you can describe what business analysts do day to day.",
+      "By the end you can map stakeholders on a power and interest grid.",
+      "By the end you can draw a simple RACI chart."
+     ],
+     "details": "## What business analysis is\n\nIIBA (International Institute of Business Analysis) defines it on its [What is Business Analysis? Definition and Standards](https://www.iiba.org/professional-development/career-centre/what-is-business-analysis/) page: \"Business Analysis is the practice of enabling change in an organizational context, by defining needs and recommending solutions that deliver value to stakeholders.\" The same page says: \"The Business Analyst is an agent of change.\"\n\nThe government's [Business analyst](https://understand-digital-data-roles-skills.service.gov.uk/role/business-analyst/) role page says business analysts help teams to:\n\n- \"analyse and understand a business problem or opportunity\"\n- \"undertake research and analysis to understand how a business or business area works, considering the people, organisation, processes, information, data and technology\"\n- \"identify areas for improvement, explore feasible options, analyse the effects of change and define success measures\"\n- \"ensure new products and services meet business and user needs, and are aligned with organisational goals\"\n\nThe National Careers Service [Business analyst](https://nationalcareers.service.gov.uk/job-profiles/business-analyst) profile says: \"Business analysts investigate situations and problems to find improvements for businesses.\" Day-to-day tasks it lists include \"speak to managers to learn what their business needs are\" and \"organise testing and quality checks\".\n\n## Principles from BCS\n\nThe BCS syllabus for the [Business Analysis BCS Foundation Certificate](https://www.bcs.org/media/e3fllbw3/ba-foundation-syllabus.pdf) lists key principles of business analysis, including \"Root causes, not symptoms.\" and \"Business improvement, not IT system change.\" It also lists \"Options, not solutions.\" and \"Negotiation, not avoidance.\"\n\nCourse note: these fit support work too. A recurring EPR or ERP fault is a symptom; the business analyst asks what the root cause is and whether the answer is a process change, a system change or both.\n\n## Stakeholders\n\nCourse note: a stakeholder is anyone affected by, or able to affect, a change. In a clinic booking change, that might include booking clerks, clinicians, patients, the IT team, the supplier and managers.\n\nThe BCS syllabus says: \"Identifying stakeholders is a key first step in stakeholder management, and the stakeholder wheel can be used to appropriately categorise them.\"\n\n**Power and interest.** The syllabus says: \"The power/interest grid is a stakeholder analysis technique, used to map stakeholders according their level of interest in a project and the amount of power or influence they have to support or block a project.\" The management strategies it lists are: watch, keep satisfied, constant active management, keep onside, keep informed, and ignore.\n\n**RACI.** The syllabus says: \"RACI charts may be used to understand how the level of involvement from a stakeholder differs at each project stage or for different project deliverables by categorising a stakeholder as responsible, accountable, consulted or informed during each activity.\"\n\nA made-up RACI for changing clinic booking letters:\n\n| Activity | Booking team lead | Clinical lead | EPR team | Patients' forum |\n|---|---|---|---|---|\n| Agree new letter wording | C | A | I | C |\n| Change the template in the EPR | I | I | R | — |\n| Test the new letter | R | C | A | I |\n\nCourse suggestion: give each activity only one A, so it is clear who signs off.\n\n## Why it matters for jobs\n\nThe government framework lists role levels from trainee to head of business analysis. It says a junior business analyst \"receives direction from more senior business analysts but is responsible for the output of specific tasks.\" The National Careers Service gives average salaries of £23,000 starter to £55,000 experienced. Course suggestion: if your background is ERP support or EPR superuser work, you will often have done parts of this already, such as gathering user problems and testing fixes. Name those tasks in BA terms on your CV.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. For a small change, list every group it touches, including patients and clinicians.\n2. Place them on a power and interest grid and agree how to involve each.\n3. Draw a simple RACI for the main activities, with one person accountable for each.\n4. Check the plan with your line manager or the project lead.\n\n**In a corporate office:**\n\n1. For an ERP change, list users, approvers, finance, IT, the supplier and auditors.\n2. Map their power and interest.\n3. Agree a RACI with the project manager.\n4. Book the people marked consulted into the right meetings early.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Business analysis",
+       "definition": "The practice of enabling change in an organizational context, by defining needs and recommending solutions that deliver value to stakeholders (IIBA)."
+      },
+      {
+       "term": "Stakeholder",
+       "definition": "In this course: anyone affected by, or able to affect, a change."
+      },
+      {
+       "term": "Stakeholder wheel",
+       "definition": "A tool to categorise stakeholders; BCS calls identifying stakeholders a key first step (BCS syllabus)."
+      },
+      {
+       "term": "Power/interest grid",
+       "definition": "A technique to map stakeholders by their interest and their power to support or block a project (BCS syllabus)."
+      },
+      {
+       "term": "RACI",
+       "definition": "A chart showing who is responsible, accountable, consulted or informed for each activity (BCS syllabus)."
+      },
+      {
+       "term": "Agent of change",
+       "definition": "IIBA's description of the business analyst (IIBA)."
+      }
+     ],
+     "example": "A made-up stakeholder map for moving a clinic's bookings from phone to online.\n\n1. **List.** Booking clerks, consultants, patients, the EPR team, the online booking supplier, the outpatients manager. Why: BCS calls identifying stakeholders a key first step.\n2. **Map.** The outpatients manager has high power and high interest; patients have high interest but less power. Why: the grid maps interest against power.\n3. **Plan involvement.** Patients' forum is kept informed and invited to test; the manager gets constant active management. Why: BCS lists these strategies.\n4. **RACI.** The outpatients manager is accountable for go-live; the EPR team is responsible for set-up. Why: RACI shows who does what for each activity.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "What is Business Analysis? Definition and Standards",
+       "url": "https://www.iiba.org/professional-development/career-centre/what-is-business-analysis/",
+       "source": "IIBA (International Institute of Business Analysis)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "What is Business Analysis?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Business analyst",
+       "url": "https://understand-digital-data-roles-skills.service.gov.uk/role/business-analyst/",
+       "source": "Government Digital and Data Profession Capability Framework (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "What a business analyst does",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Business analyst",
+       "url": "https://nationalcareers.service.gov.uk/job-profiles/business-analyst",
+       "source": "National Careers Service (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "What you'll do"
+      },
+      {
+       "type": "article",
+       "title": "Business Analysis BCS Foundation Certificate",
+       "url": "https://www.bcs.org/media/e3fllbw3/ba-foundation-syllabus.pdf",
+       "source": "BCS, The Chartered Institute for IT",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 30
+      },
+      {
+       "type": "practice task",
+       "title": "Map the stakeholders",
+       "instructions": "A made-up hospital plans to let patients rebook outpatient appointments online. List at least eight stakeholders, place them on a power and interest grid, and pick a strategy for each from the BCS list. Then draw a RACI for three activities: agree the rules, set up the system, and test it.",
+       "doneWhen": "Your grid has at least eight stakeholders with strategies, and your RACI has exactly one A per activity.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does IIBA define business analysis?",
+       "kind": "choice",
+       "options": [
+        "Enabling change by defining needs and recommending solutions that deliver value to stakeholders",
+        "Writing computer code",
+        "Auditing accounts",
+        "Selling software"
+       ],
+       "answer": "Enabling change by defining needs and recommending solutions that deliver value to stakeholders",
+       "explain": "This is IIBA's definition."
+      },
+      {
+       "question": "What does IIBA call the business analyst?",
+       "kind": "choice",
+       "options": [
+        "An agent of change",
+        "A project sponsor",
+        "A tester only",
+        "A supplier"
+       ],
+       "answer": "An agent of change",
+       "explain": "IIBA says the business analyst is an agent of change."
+      },
+      {
+       "question": "Which is a BCS key principle?",
+       "kind": "choice",
+       "options": [
+        "Root causes, not symptoms",
+        "Solutions before options",
+        "Avoid negotiation",
+        "IT change, not business improvement"
+       ],
+       "answer": "Root causes, not symptoms",
+       "explain": "BCS lists root causes, not symptoms."
+      },
+      {
+       "question": "What does the power/interest grid map?",
+       "kind": "choice",
+       "options": [
+        "Stakeholders' interest and their power to support or block",
+        "Server capacity",
+        "Staff pay",
+        "Office space"
+       ],
+       "answer": "Stakeholders' interest and their power to support or block",
+       "explain": "BCS describes the grid this way."
+      },
+      {
+       "question": "What do the letters in RACI stand for?",
+       "kind": "choice",
+       "options": [
+        "Responsible, accountable, consulted, informed",
+        "Ready, able, capable, involved",
+        "Risk, action, cost, impact",
+        "Request, approve, change, implement"
+       ],
+       "answer": "Responsible, accountable, consulted, informed",
+       "explain": "BCS lists these four."
+      },
+      {
+       "question": "Which task does the National Careers Service list for business analysts?",
+       "kind": "choice",
+       "options": [
+        "Organise testing and quality checks",
+        "Perform surgery",
+        "Drive ambulances",
+        "Set interest rates"
+       ],
+       "answer": "Organise testing and quality checks",
+       "explain": "The profile lists this task."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Explain in two sentences why a business analyst looks for root causes, using a made-up EPR or ERP example.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "Requirements, user stories and MoSCoW",
+     "minutes": 90,
+     "outcomes": [
+      "By the end you can name five ways to find requirements.",
+      "By the end you can check requirements against four filters.",
+      "By the end you can write user stories with acceptance criteria.",
+      "By the end you can prioritise requirements with MoSCoW."
+     ],
+     "details": "## Finding requirements\n\nThe BCS syllabus for the [Business Analysis BCS Foundation Certificate](https://www.bcs.org/media/e3fllbw3/ba-foundation-syllabus.pdf) lists elicitation techniques: workshops, scenario analysis, prototyping, interviews and document analysis. It explains: \"Tacit knowledge refers to knowledge that a stakeholder holds, but is unable to articulate or explain, often due to a level of unconscious competence.\"\n\nCourse note: this is why watching a booking clerk at work, or asking them to walk through a real (made-up for practice) case, often finds needs that an interview misses.\n\n## Good requirements\n\nThe syllabus lists requirements filters: clear, concise, consistent and relevant. It says: \"Requirements should be quality checked to minimise errors such as duplication, multiple requirements or inconsistencies.\" It also says: \"All requirements can be categorised as either business (general or technical) or solution (functional or non-functional).\"\n\nA requirements catalogue holds the details. Elements the syllabus lists include requirement identifier, stakeholders, requirement name, requirement description, acceptance criteria and source.\n\n## User stories\n\nGOV.UK's [Writing user stories](https://www.gov.uk/service-manual/agile-delivery/writing-user-stories) page says: \"User stories describe a user and the reason why they need to use the service you’re building.\" It says they should always include:\n\n- \"the person using the service (the actor)\"\n- \"what the user needs the service for (the narrative)\"\n- \"why the user needs it (the goal)\"\n\nThe usual format is: As a… I need/want/expect to… So that…. The page says: \"The most important part of a user story is the goal.\"\n\nThe BCS syllabus gives the format \"As a {user role} I want {feature} so that {reason}\" and says: \"User stories simply define the features actors require from a system.\"\n\n## Acceptance criteria\n\nGOV.UK says: \"Acceptance criteria are a list of outcomes that you use as a checklist to confirm that your service has done its job and is meeting that user need.\" It adds: \"They’re often written as a list that begins with ‘it’s done when…’.\"\n\nA made-up story with criteria:\n\n- As a booking clerk, I want to see all free slots for a clinic on one screen, so that I can offer patients a choice during one call.\n- It's done when free slots for the next 6 weeks show on one screen.\n- It's done when slots held for urgent referrals are marked and cannot be booked by clerks.\n- It's done when the screen loads in under 3 seconds in testing.\n\nGOV.UK also says: \"Large user stories (ones that would take more than a few weeks to develop and test) are typically called epics.\"\n\n## MoSCoW\n\nThe Agile Business Consortium's [What is MoSCoW Prioritization?](https://www.agilebusiness.org/resource/what-is-moscow-prioritization/) page says: \"MoSCoW is a prioritisation technique for helping to understand and manage priorities.\" The letters stand for Must Have, Should Have, Could Have and Won’t Have this time.\n\n- **Must Have:** \"These provide the Minimum Usable SubseT (MUST) of requirements which the project guarantees to deliver.\" Examples it gives include \"Not legal without it\" and \"Unsafe without it\".\n- **Should Have:** \"Important but not vital\".\n- **Could Have:** \"Wanted or desirable but less important\".\n- **Won’t Have this time:** \"These are requirements which the project team has agreed will not be delivered (as part of this timeframe).\"\n\nThe page suggests a test: \"Ask the question ‘what happens if this requirement is not met?’\" It also says: \"The safe percentage of Must Have requirements, in order to be confident of project success, is not to exceed 60% Must Have effort.\"\n\nThe Consortium's video on this lesson's list, about 5 minutes long, explains the method.\n\n## Why it matters for jobs\n\nThe government framework says business analysts \"identify and elaborate user and business needs to enable effective design, development and testing of services and business change\". Course suggestion: a short portfolio of made-up user stories with acceptance criteria is a simple way to show this skill.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Talk to the people who do the work, such as clerks, nurses and clinicians.\n2. Write each need as a user story with a clear goal.\n3. Add acceptance criteria starting with it's done when.\n4. Agree MoSCoW priorities with the service lead; safety and legal needs are Must Haves.\n\n**In a corporate office:**\n\n1. Collect needs from users, approvers and finance controllers.\n2. Check each requirement is clear, concise, consistent and relevant.\n3. Record them in a catalogue with an identifier and source.\n4. Agree MoSCoW priorities with the product owner or sponsor.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Requirement",
+       "definition": "In this course: a statement of something the business or users need from a change or system."
+      },
+      {
+       "term": "Tacit knowledge",
+       "definition": "Knowledge that a stakeholder holds but is unable to articulate or explain (BCS syllabus)."
+      },
+      {
+       "term": "User story",
+       "definition": "A description of a user and the reason why they need to use the service (GOV.UK Service Manual)."
+      },
+      {
+       "term": "Acceptance criteria",
+       "definition": "A list of outcomes used as a checklist to confirm the service meets the user need (GOV.UK Service Manual)."
+      },
+      {
+       "term": "Epic",
+       "definition": "A large user story that would take more than a few weeks to develop and test (GOV.UK Service Manual)."
+      },
+      {
+       "term": "MoSCoW",
+       "definition": "A prioritisation technique: Must Have, Should Have, Could Have, Won't Have this time (Agile Business Consortium)."
+      },
+      {
+       "term": "Must Have",
+       "definition": "The Minimum Usable SubseT of requirements which the project guarantees to deliver (Agile Business Consortium)."
+      }
+     ],
+     "example": "A made-up requirement for an ERP purchase approval change, worked through.\n\n1. **Elicit.** Interview three approvers and read the current approval policy. Why: BCS lists interviews and document analysis.\n2. **Write the story.** As a budget holder, I want to approve orders under £500 from my phone, so that orders are not delayed when I am away from my desk. Why: GOV.UK says to include actor, narrative and goal.\n3. **Add criteria.** It's done when the approval appears in the mobile app within 5 minutes; it's done when orders of £500 or more still need desktop approval. Why: GOV.UK suggests criteria that begin with it's done when.\n4. **Prioritise.** Should Have: important, but approvers can still use a desktop. Why: the Agile Business Consortium defines Should Have as important but not vital.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Writing user stories",
+       "url": "https://www.gov.uk/service-manual/agile-delivery/writing-user-stories",
+       "source": "GOV.UK Service Manual",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "How to write a user story",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What is MoSCoW Prioritization?",
+       "url": "https://www.agilebusiness.org/resource/what-is-moscow-prioritization/",
+       "source": "Agile Business Consortium",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "The MoSCoW Rules",
+       "required": true
+      },
+      {
+       "type": "video",
+       "title": "MoSCoW Prioritisation: How to Use It Effectively",
+       "url": "https://www.youtube.com/watch?v=aTWS_ANTCFs",
+       "source": "Agile Business Consortium",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "article",
+       "title": "Business Analysis BCS Foundation Certificate",
+       "url": "https://www.bcs.org/media/e3fllbw3/ba-foundation-syllabus.pdf",
+       "source": "BCS, The Chartered Institute for IT",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20
+      },
+      {
+       "type": "practice task",
+       "title": "Write five user stories for a clinic booking change",
+       "instructions": "A made-up hospital wants patients to be able to cancel or move outpatient appointments online, with booking clerks seeing the changes in the EPR. Write five user stories for different users: a patient, a booking clerk, a consultant, the outpatients manager and the EPR support team. Give each story two or three acceptance criteria starting with it's done when. Then give each story a MoSCoW priority with a one-line reason.",
+       "doneWhen": "You have five stories, each with actor, narrative and goal, at least two testable acceptance criteria and a MoSCoW priority with a reason.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does BCS mean by tacit knowledge?",
+       "kind": "choice",
+       "options": [
+        "Knowledge a stakeholder holds but cannot articulate",
+        "Knowledge written in a manual",
+        "Knowledge of tax law",
+        "Secret passwords"
+       ],
+       "answer": "Knowledge a stakeholder holds but cannot articulate",
+       "explain": "The BCS syllabus defines it this way."
+      },
+      {
+       "question": "Which is one of the BCS requirements filters?",
+       "kind": "choice",
+       "options": [
+        "Concise",
+        "Lengthy",
+        "Vague",
+        "Optional"
+       ],
+       "answer": "Concise",
+       "explain": "The filters are clear, concise, consistent and relevant."
+      },
+      {
+       "question": "What three things should a user story always include, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "Actor, narrative and goal",
+        "Cost, date and owner",
+        "Title, page and font",
+        "Risk, issue and action"
+       ],
+       "answer": "Actor, narrative and goal",
+       "explain": "GOV.UK says actor, narrative and goal."
+      },
+      {
+       "question": "Which part of a user story does GOV.UK call most important?",
+       "kind": "choice",
+       "options": [
+        "The goal",
+        "The title",
+        "The actor",
+        "The card colour"
+       ],
+       "answer": "The goal",
+       "explain": "GOV.UK says the goal is the most important part."
+      },
+      {
+       "question": "How do acceptance criteria often begin, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "It's done when",
+        "Once upon a time",
+        "Dear user",
+        "In summary"
+       ],
+       "answer": "It's done when",
+       "explain": "GOV.UK says they often begin with it's done when."
+      },
+      {
+       "question": "What does the Agile Business Consortium say Must Haves provide?",
+       "kind": "choice",
+       "options": [
+        "The Minimum Usable SubseT",
+        "Nice extras",
+        "Things never delivered",
+        "Optional reports"
+       ],
+       "answer": "The Minimum Usable SubseT",
+       "explain": "Must Haves provide the Minimum Usable SubseT."
+      },
+      {
+       "question": "What maximum share of Must Have effort does the Agile Business Consortium call safe?",
+       "kind": "choice",
+       "options": [
+        "60%",
+        "100%",
+        "90%",
+        "10%"
+       ],
+       "answer": "60%",
+       "explain": "It says not to exceed 60% Must Have effort."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Write one user story with two acceptance criteria for a made-up change to how staff request annual leave in an HR system.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Process models and gap analysis",
+     "minutes": 75,
+     "outcomes": [
+      "By the end you can explain the three levels of the process hierarchy.",
+      "By the end you can draw a simple as-is swimlane.",
+      "By the end you can choose improvement approaches for a to-be process.",
+      "By the end you can write a gap analysis table."
+     ],
+     "details": "## Why model processes\n\nThe BCS syllabus for the [Business Analysis BCS Foundation Certificate](https://www.bcs.org/media/e3fllbw3/ba-foundation-syllabus.pdf) says: \"A business process is triggered by a business event and provides the organisation’s response to the event. Business process models can be created to represent or document a current process, for training purposes or for process improvement.\"\n\nIt describes a process hierarchy with three levels: enterprise level, event-response level and actor-task level. At the enterprise level it lists SIPOC: supplier, input, process, output, customer. At the event-response level it lists business events (internal, external and time-based) and swimlane diagrams.\n\n## Swimlane diagrams\n\nCourse note: a swimlane diagram shows each role in its own lane, with the steps in order and arrows for hand-offs. Hand-offs between lanes are often where delays and errors happen.\n\nA made-up as-is swimlane for a GP referral to outpatients, written as text:\n\n| Step | Patient | GP practice | Referral team | Clinician | Booking team |\n|---|---|---|---|---|---|\n| 1 | Sees GP | | | | |\n| 2 | | Sends referral | | | |\n| 3 | | | Logs referral in EPR | | |\n| 4 | | | | Triages referral | |\n| 5 | | | | | Books appointment |\n| 6 | Gets letter | | | | |\n\n## As-is and to-be\n\nThe syllabus says: \"As-is process models are usually created in response to change or planned change. This is to understand and model the current reality of a process.\" Aspects it lists are identifying problems, analysing the hand-offs, and analysing the tasks and procedures.\n\nIt lists generic approaches to improving business processes: simplification, redesign, bottleneck removal, change task sequence, redefine boundary and automate processing. It says these \"may be applied individually or in combination for the best outcome.\"\n\nCourse note: the to-be model shows the process after the change. In the referral example, a to-be might let the booking team book routine referrals straight after triage, with the EPR sending the letter automatically. That uses change task sequence and automate processing.\n\nIf you have studied *Quality improvement and Lean*, process mapping and waste spotting from that course fit well here.\n\n## Gap analysis\n\nThe syllabus says: \"Gap analysis is a systematic process, whereby the existing situation is compared with the desired or target system in order to identify where there are differences and where changes need to be made.\"\n\nIt also says: \"The POPIT™ model supports a number of business analysis activities, including gap analysis. By considering the different categories within POPIT,™ a BA can make direct comparisons between current and target states in each area.\"\n\nThe government framework, in its role description, lists areas to consider: \"the people, organisation, processes, information, data and technology\".\n\nA made-up gap table for the referral change:\n\n| Area | As-is | To-be | Gap and action |\n|---|---|---|---|\n| People | Clerks book after a weekly list | Clerks book daily | Training and new rota |\n| Process | Triage, then list, then booking | Triage, then booking | Remove the weekly list step |\n| Information | Letters typed by hand | Letters from EPR template | Design and approve template |\n| Technology | No auto-letter | EPR auto-letter switched on | Change request to EPR team |\n\n## Why it matters for jobs\n\nThe government framework lists, among business analyst tasks, to \"identify areas for improvement, explore feasible options, analyse the effects of change and define success measures\". The National Careers Service lists \"write down what the business does and how\". Course suggestion: if your background is ERP support or EPR superuser work, you have probably seen hand-off problems first hand; a clear before-and-after model of one is a strong interview example.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Pick one process, such as referral to booking.\n2. Walk it with the people who do it and draw the as-is swimlane.\n3. Mark hand-offs, delays and rework.\n4. Draft a to-be and a gap table, and review them with the service lead.\n\n**In a corporate office:**\n\n1. Pick one ERP process, such as purchase-to-pay.\n2. Draw the as-is with a lane per team.\n3. Choose improvement approaches from the BCS list.\n4. Turn each gap into an action with an owner.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Business process",
+       "definition": "A process triggered by a business event that provides the organisation's response to the event (BCS syllabus)."
+      },
+      {
+       "term": "SIPOC",
+       "definition": "Supplier, input, process, output, customer: an enterprise-level modelling technique (BCS syllabus)."
+      },
+      {
+       "term": "Swimlane diagram",
+       "definition": "In this course: a process map with one lane per role, showing steps and hand-offs."
+      },
+      {
+       "term": "As-is model",
+       "definition": "A model of the current reality of a process, usually created in response to change (BCS syllabus)."
+      },
+      {
+       "term": "To-be model",
+       "definition": "In this course: a model of how a process will work after the change."
+      },
+      {
+       "term": "Gap analysis",
+       "definition": "Comparing the existing situation with the target to identify differences and needed changes (BCS syllabus)."
+      }
+     ],
+     "example": "A made-up ERP purchase-to-pay improvement.\n\n1. **As-is.** Requester emails a form; buyer types it into the ERP; approver signs on paper; buyer sends the order. Why: BCS says as-is models capture the current reality.\n2. **Problems.** Three hand-offs and retyping cause errors and a 5-day wait. Why: BCS lists analysing the hand-offs.\n3. **To-be.** Requester raises the request in the ERP; approval is in the system; the order is sent automatically. Why: this uses simplification and automate processing from the BCS list.\n4. **Gap table.** People need training; the approval workflow must be set up; the paper form is retired. Why: gap analysis compares current and target states.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Business Analysis BCS Foundation Certificate",
+       "url": "https://www.bcs.org/media/e3fllbw3/ba-foundation-syllabus.pdf",
+       "source": "BCS, The Chartered Institute for IT",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 30,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Business analyst",
+       "url": "https://understand-digital-data-roles-skills.service.gov.uk/role/business-analyst/",
+       "source": "Government Digital and Data Profession Capability Framework (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "What a business analyst does"
+      },
+      {
+       "type": "practice task",
+       "title": "As-is, to-be and gap table",
+       "instructions": "For a made-up outpatient booking process, draw an as-is swimlane with at least four lanes, mark the hand-offs, and draw a to-be using at least two BCS improvement approaches. Then write a gap table with at least four areas and an action for each.",
+       "doneWhen": "Your as-is and to-be differ clearly, each improvement approach is named, and every gap has an action.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What triggers a business process, according to BCS?",
+       "kind": "choice",
+       "options": [
+        "A business event",
+        "A computer restart",
+        "A pay rise",
+        "A holiday"
+       ],
+       "answer": "A business event",
+       "explain": "BCS says a process is triggered by a business event."
+      },
+      {
+       "question": "Which is a level of the BCS process hierarchy?",
+       "kind": "choice",
+       "options": [
+        "Actor-task level",
+        "Building level",
+        "Salary level",
+        "Network level"
+       ],
+       "answer": "Actor-task level",
+       "explain": "The levels are enterprise, event-response and actor-task."
+      },
+      {
+       "question": "What does SIPOC stand for?",
+       "kind": "choice",
+       "options": [
+        "Supplier, input, process, output, customer",
+        "Staff, invoice, payment, order, cost",
+        "System, interface, program, output, code",
+        "Start, iterate, plan, operate, close"
+       ],
+       "answer": "Supplier, input, process, output, customer",
+       "explain": "BCS lists these five."
+      },
+      {
+       "question": "Why are as-is models usually created, according to BCS?",
+       "kind": "choice",
+       "options": [
+        "In response to change or planned change",
+        "For marketing",
+        "To set pay",
+        "For legal disputes only"
+       ],
+       "answer": "In response to change or planned change",
+       "explain": "BCS says this."
+      },
+      {
+       "question": "Which is a BCS generic improvement approach?",
+       "kind": "choice",
+       "options": [
+        "Bottleneck removal",
+        "Add more forms",
+        "Double approvals",
+        "Hide the process"
+       ],
+       "answer": "Bottleneck removal",
+       "explain": "BCS lists bottleneck removal."
+      },
+      {
+       "question": "What does gap analysis compare?",
+       "kind": "choice",
+       "options": [
+        "The existing situation with the desired or target system",
+        "Two suppliers' prices",
+        "Staff holiday dates",
+        "Two versions of a logo"
+       ],
+       "answer": "The existing situation with the desired or target system",
+       "explain": "BCS defines gap analysis this way."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Name two BCS improvement approaches and explain how each could help a made-up slow invoice approval process.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers business analysis, stakeholders, requirements, user stories, MoSCoW, process models and gap analysis. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Mini business analysis pack",
+       "instructions": "For a made-up change to how patients book follow-up appointments, produce a stakeholder grid, five user stories with acceptance criteria and MoSCoW priorities, an as-is and to-be process, and a gap table.",
+       "doneWhen": "Every part is present, the stories trace to gaps in the table, and all data is made up.",
+       "minutes": 60,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which IIBA phrase describes business analysis?",
+       "kind": "choice",
+       "options": [
+        "Enabling change in an organizational context",
+        "Writing contracts",
+        "Running payroll",
+        "Hiring staff"
+       ],
+       "answer": "Enabling change in an organizational context",
+       "explain": "IIBA's definition begins this way.",
+       "topic": "What business analysts do and stakeholders"
+      },
+      {
+       "question": "Which areas does the GOV.UK framework say business analysts consider?",
+       "kind": "choice",
+       "options": [
+        "People, organisation, processes, information, data and technology",
+        "Only software",
+        "Only budgets",
+        "Only buildings"
+       ],
+       "answer": "People, organisation, processes, information, data and technology",
+       "explain": "The role page lists these.",
+       "topic": "What business analysts do and stakeholders"
+      },
+      {
+       "question": "Which is a BCS key principle?",
+       "kind": "choice",
+       "options": [
+        "Options, not solutions",
+        "Avoidance, not negotiation",
+        "Symptoms, not root causes",
+        "Meeting all requests"
+       ],
+       "answer": "Options, not solutions",
+       "explain": "BCS lists options, not solutions.",
+       "topic": "What business analysts do and stakeholders"
+      },
+      {
+       "question": "Which strategy appears in the BCS power/interest list?",
+       "kind": "choice",
+       "options": [
+        "Keep satisfied",
+        "Keep secret",
+        "Keep waiting",
+        "Keep billing"
+       ],
+       "answer": "Keep satisfied",
+       "explain": "BCS lists keep satisfied.",
+       "topic": "What business analysts do and stakeholders"
+      },
+      {
+       "question": "How many people should be accountable for each activity in this course's RACI advice?",
+       "kind": "choice",
+       "options": [
+        "One",
+        "Three",
+        "None",
+        "Everyone"
+       ],
+       "answer": "One",
+       "explain": "The course suggests one A per activity.",
+       "topic": "What business analysts do and stakeholders"
+      },
+      {
+       "question": "What is a junior business analyst responsible for, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "The output of specific tasks",
+        "The whole organisation's strategy",
+        "Signing the budget",
+        "Hiring the team"
+       ],
+       "answer": "The output of specific tasks",
+       "explain": "The role page says this.",
+       "topic": "What business analysts do and stakeholders"
+      },
+      {
+       "question": "What does the National Careers Service say business analysts investigate?",
+       "kind": "choice",
+       "options": [
+        "Situations and problems to find improvements for businesses",
+        "Crimes",
+        "Patients' symptoms",
+        "Weather"
+       ],
+       "answer": "Situations and problems to find improvements for businesses",
+       "explain": "The profile says this.",
+       "topic": "What business analysts do and stakeholders"
+      },
+      {
+       "question": "Which is a BCS elicitation technique?",
+       "kind": "choice",
+       "options": [
+        "Prototyping",
+        "Guessing",
+        "Voting off stakeholders",
+        "Copying a competitor"
+       ],
+       "answer": "Prototyping",
+       "explain": "BCS lists prototyping.",
+       "topic": "Requirements, user stories and MoSCoW"
+      },
+      {
+       "question": "How does BCS categorise all requirements?",
+       "kind": "choice",
+       "options": [
+        "Business or solution",
+        "Big or small",
+        "Cheap or expensive",
+        "Old or new"
+       ],
+       "answer": "Business or solution",
+       "explain": "BCS says business (general or technical) or solution (functional or non-functional).",
+       "topic": "Requirements, user stories and MoSCoW"
+      },
+      {
+       "question": "Which element is in the BCS requirements catalogue list?",
+       "kind": "choice",
+       "options": [
+        "Acceptance criteria",
+        "Staff photos",
+        "Supplier logo",
+        "Office address"
+       ],
+       "answer": "Acceptance criteria",
+       "explain": "BCS lists acceptance criteria.",
+       "topic": "Requirements, user stories and MoSCoW"
+      },
+      {
+       "question": "What does GOV.UK call a story that would take more than a few weeks?",
+       "kind": "choice",
+       "options": [
+        "An epic",
+        "A saga",
+        "A chapter",
+        "A fable"
+       ],
+       "answer": "An epic",
+       "explain": "GOV.UK calls these epics.",
+       "topic": "Requirements, user stories and MoSCoW"
+      },
+      {
+       "question": "How does the Agile Business Consortium define Could Have?",
+       "kind": "choice",
+       "options": [
+        "Wanted or desirable but less important",
+        "Important but not vital",
+        "Must be delivered",
+        "Never delivered"
+       ],
+       "answer": "Wanted or desirable but less important",
+       "explain": "The page defines it this way.",
+       "topic": "Requirements, user stories and MoSCoW"
+      },
+      {
+       "question": "What question does the Agile Business Consortium suggest for testing a Must Have?",
+       "kind": "choice",
+       "options": [
+        "What happens if this requirement is not met?",
+        "Who asked first?",
+        "How much does it cost?",
+        "Is it popular?"
+       ],
+       "answer": "What happens if this requirement is not met?",
+       "explain": "The page suggests this question.",
+       "topic": "Requirements, user stories and MoSCoW"
+      },
+      {
+       "question": "What are acceptance criteria used for, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "A checklist to confirm the service meets the user need",
+        "A list of staff",
+        "A budget",
+        "A risk log"
+       ],
+       "answer": "A checklist to confirm the service meets the user need",
+       "explain": "GOV.UK says this.",
+       "topic": "Requirements, user stories and MoSCoW"
+      },
+      {
+       "question": "What does BCS say about the user story format?",
+       "kind": "choice",
+       "options": [
+        "As a user role I want a feature so that a reason",
+        "Title, date, signature",
+        "Given, when, then only",
+        "Problem, cause, fix"
+       ],
+       "answer": "As a user role I want a feature so that a reason",
+       "explain": "BCS gives this format.",
+       "topic": "Requirements, user stories and MoSCoW"
+      },
+      {
+       "question": "At which level does BCS list swimlane diagrams?",
+       "kind": "choice",
+       "options": [
+        "Event-response level",
+        "Enterprise level",
+        "Actor-task level",
+        "Board level"
+       ],
+       "answer": "Event-response level",
+       "explain": "BCS lists UML activity models with partitions at the event-response level.",
+       "topic": "Process models and gap analysis"
+      },
+      {
+       "question": "Which is an aspect of the as-is model in the BCS syllabus?",
+       "kind": "choice",
+       "options": [
+        "Analysing the handoffs",
+        "Choosing a supplier",
+        "Setting salaries",
+        "Printing posters"
+       ],
+       "answer": "Analysing the handoffs",
+       "explain": "BCS lists analysing the handoffs.",
+       "topic": "Process models and gap analysis"
+      },
+      {
+       "question": "Which BCS improvement approach did the purchase-to-pay example use?",
+       "kind": "choice",
+       "options": [
+        "Automate processing",
+        "Redefine boundary only",
+        "Add a paper step",
+        "None"
+       ],
+       "answer": "Automate processing",
+       "explain": "The to-be used simplification and automate processing.",
+       "topic": "Process models and gap analysis"
+      },
+      {
+       "question": "What model does BCS say supports gap analysis?",
+       "kind": "choice",
+       "options": [
+        "POPIT",
+        "SWOT only",
+        "RACI",
+        "SIPOC only"
+       ],
+       "answer": "POPIT",
+       "explain": "BCS says the POPIT model supports gap analysis.",
+       "topic": "Process models and gap analysis"
+      },
+      {
+       "question": "In the made-up referral gap table, what was the technology action?",
+       "kind": "choice",
+       "options": [
+        "Change request to the EPR team",
+        "Buy new desks",
+        "Hire a consultant",
+        "Stop all referrals"
+       ],
+       "answer": "Change request to the EPR team",
+       "explain": "The table lists a change request to the EPR team.",
+       "topic": "Process models and gap analysis"
+      },
+      {
+       "question": "Which Vidya course covers process mapping and waste spotting?",
+       "kind": "choice",
+       "options": [
+        "Quality improvement and Lean",
+        "AI at work, safely",
+        "PRINCE2 and project qualifications",
+        "NHS and HSC digital roles"
+       ],
+       "answer": "Quality improvement and Lean",
+       "explain": "The lesson points to that course.",
+       "topic": "Process models and gap analysis"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
