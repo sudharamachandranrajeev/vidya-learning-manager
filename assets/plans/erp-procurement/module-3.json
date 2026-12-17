@@ -1,0 +1,838 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "ERP and procurement",
+  "goal": "Work confidently with ERP systems and buying processes: Oracle basics, purchase-to-pay, stock control, UK public procurement rules and fraud checks.",
+  "overview": {
+   "job": "Procurement, purchasing, finance, stores or ERP support roles in the NHS or elsewhere",
+   "personSpec": [
+    "Explains what ERP is and how Oracle E-Business Suite and Oracle Fusion Cloud are used",
+    "Follows purchase-to-pay: requisitions, purchase orders, goods receipt, invoices and three-way match",
+    "Applies approvals and segregation of duties",
+    "Manages stock with reorder points, min-max levels and stocktakes",
+    "Knows Procurement Act 2023 basics and checks supplier bank-detail changes against fraud"
+   ],
+   "entryLevel": "No procurement qualification needed. Ordering or ERP experience helps.",
+   "hours": 15,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 3 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Read your employer's financial procedures and scheme of delegation, learn who your local counter fraud specialist is, and ask for read-only access to see how orders flow in your ERP.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Inventory basics",
+   "kind": "course",
+   "hours": 3,
+   "summary": "This module covers inventory basics: min-max planning, reorder points and safety stock, stocktakes and cycle counts with variance and tolerance checks, and how NHS stock is ordered and managed through NHS Supply Chain, inventory management systems and PaLS in HSC Northern Ireland. Sources are the Oracle Inventory User's Guide (EBS 12.2), NHS Supply Chain, DHSC on GOV.UK, the NHS Counter Fraud Authority, CIPS and the Business Services Organisation, checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "Stock levels, min-max and reorder points",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain the two questions of inventory planning.",
+      "By the end you can work out a min-max order quantity.",
+      "By the end you can work out a reorder point from usage, lead time and safety stock.",
+      "By the end you can explain what safety stock is for."
+     ],
+     "details": "## Two questions\n\nThe EBS release 12.2 [Oracle Inventory User's Guide: Overview of Inventory Planning and Replenishment](https://docs.oracle.com/cd/E26401_01/doc.122/e48820/T291651T292324.htm) section says: \"Inventory planning involves answering two questions:\" They are: When should you place a new order? How much should you order?\n\nThe guide lists several ways to answer them, including min-max planning and reorder point planning. Course note: the arithmetic in this lesson works the same way on paper.\n\n## Min-max planning\n\nThe same guide says: \"With min-max planning, you specify minimum and maximum inventory levels for your items.\" It goes on: \"When the inventory level for an item (on-hand quantities plus quantities on order) drops below the minimum, Oracle Inventory suggests a new purchase requisition, internal requisition, move order, or job to bring the balance back up to the maximum.\"\n\nThe basic formula in the guide, when no demand is netted off, is:\n\n- Total available = nettable quantity on hand + on order\n- If total available is below the minimum, suggest an order.\n- Order quantity = maximum quantity - total available, adjusted for order quantity modifiers.\n\n**Oracle's own example.** The guide uses these figures: quantity on hand 25, open supply 50, minimum 100, maximum 500. Total available is 25 + 50 = 75. That is below the minimum of 100, so an order is planned. The order is 500 - 75 = 425.\n\nCourse note: order quantity modifiers are rules such as a minimum order or a pack size. The guide says the quantity is revised if needed to be a multiple of the fixed lot size multiplier.\n\n## Reorder point planning\n\nThe guide says: \"Reorder point planning uses demand forecasts to decide when to order a new quantity to avoid dipping into safety stock.\"\n\nIt explains the trigger: \"Reorder point planning suggests a new order for an item when the available quantity-on-hand quantity plus planned receipts drops below the item's safety stock level plus forecast demand for the item during its replenishment lead time.\"\n\nThe EBS [Oracle Inventory User's Guide: Reorder Point Report](https://docs.oracle.com/cd/E26401_01/doc.122/e48820/T291651T295121.htm) section puts it as a formula: \"The Reorder Point is the Safety Stock plus the Lead Time Demand.\" It adds: \"In this report, Lead Time is the sum of preprocessing, processing, and postprocessing lead times.\"\n\nThe planning section explains why this works: \"If the forecast is correct and the order arrives on time, the inventory level should be right at the safety stock level at the time of receipt.\"\n\n## Safety stock\n\nCourse note: safety stock is a buffer for when demand is higher than forecast or a delivery is late. The guide offers two methods: a percentage of forecast demand, or mean absolute deviation. Its percentage example: forecast demand of 120 units with a 10% buffer gives a safety stock of 12 units.\n\n## How much to order\n\nFor reorder point planning, the guide says the order size is the economic order quantity: \"Economic order quantity (EOQ) is a fixed order quantity calculated to minimize the combined costs of acquiring and carrying inventory.\" Course note: this course does not need the EOQ formula. In many offices, the order size is set by pack size, a contract or local rules.\n\n## A worked reorder point\n\nHere is a made-up example. A store uses an average of 30 boxes of wipes a day. The supplier's total lead time is 5 days. Safety stock is set at 20% of lead time demand.\n\n1. Lead time demand = 30 × 5 = 150 boxes.\n2. Safety stock = 20% × 150 = 30 boxes.\n3. Reorder point = 30 + 150 = 180 boxes.\n4. On hand is 160 boxes and nothing is on order, so available is 160. That is below 180, so it is time to order.\n\n## Why it matters for jobs\n\nCIPS's [Procurement Certificate](https://www.cips.org/qualifications/procurement-certificate) page lists a module called Inventory, Logistics and Expediting (L2M5) in its Level 2 certificate. Course suggestion: if your background is Oracle EBS inventory support, you have likely seen min-max and reorder point reports. Being able to explain the arithmetic behind them, as in this lesson, is useful in interviews for stock control and P2P roles.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. For each regular stock item, find out its minimum, maximum or reorder level.\n2. Check that the levels still match current use, for example after a ward changes its services.\n3. Count items that are on order as well as items on the shelf before you reorder.\n4. Tell the stock team when lead times change, so the levels can be updated.\n\n**In a corporate office:**\n\n1. List your top 10 items by use and note the planning method for each.\n2. Check the lead times held in the system against recent deliveries.\n3. Review safety stock after any stock-out.\n4. Keep a short note of how each level was worked out.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Min-max planning",
+       "definition": "Setting minimum and maximum inventory levels; when on-hand plus on-order drops below the minimum, an order is suggested to bring it back to the maximum (Oracle documentation, EBS)."
+      },
+      {
+       "term": "Total available",
+       "definition": "Nettable quantity on hand plus quantity on order, before any demand is netted off (Oracle documentation, EBS)."
+      },
+      {
+       "term": "Reorder point",
+       "definition": "Safety stock plus lead time demand (Oracle documentation, EBS)."
+      },
+      {
+       "term": "Lead time",
+       "definition": "The sum of preprocessing, processing and postprocessing lead times (Oracle documentation, EBS)."
+      },
+      {
+       "term": "Safety stock",
+       "definition": "In this course: a buffer of stock kept for higher than expected demand or late deliveries."
+      },
+      {
+       "term": "Economic order quantity (EOQ)",
+       "definition": "A fixed order quantity calculated to minimise the combined costs of acquiring and carrying inventory (Oracle documentation, EBS)."
+      }
+     ],
+     "example": "A made-up min-max check for a box of syringes:\n\n1. On hand is 40 boxes and 20 boxes are on order. Why: Oracle counts on-hand plus on-order as total available.\n2. Total available is 60, and the minimum is 80. Why: below the minimum, an order is suggested.\n3. The maximum is 300, so the order is 300 - 60 = 240 boxes. Why: Oracle's formula is maximum minus total available.\n4. The pack size is 50, so the buyer checks the rounding rule. Why: Oracle adjusts for order quantity modifiers such as a fixed lot size multiplier.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Oracle Inventory User's Guide",
+       "url": "https://docs.oracle.com/cd/E26401_01/doc.122/e48820/T291651T292324.htm",
+       "source": "Oracle documentation (E-Business Suite 12.2)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Min-Max Planning",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Oracle Inventory User's Guide",
+       "url": "https://docs.oracle.com/cd/E26401_01/doc.122/e48820/T291651T292324.htm",
+       "source": "Oracle documentation (E-Business Suite 12.2)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Reorder Point Planning",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Oracle Inventory User's Guide",
+       "url": "https://docs.oracle.com/cd/E26401_01/doc.122/e48820/T291651T295121.htm",
+       "source": "Oracle documentation (E-Business Suite 12.2)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Reorder Point Report",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Reorder point calculation",
+       "instructions": "Made-up data: a clinic uses an average of 12 packs of gauze a day. Lead time is 4 days. Safety stock is 25% of lead time demand. On hand is 50 packs and 10 packs are on order. Work out the lead time demand, the safety stock, the reorder point and whether you should order now. Then do a min-max check for the same item with a minimum of 70 and a maximum of 200.",
+       "doneWhen": "You found lead time demand 48, safety stock 12, reorder point 60, available 60 (at the reorder point, so not below it), and a min-max order of 140.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What two questions does inventory planning answer, according to Oracle?",
+       "kind": "choice",
+       "options": [
+        "When to order and how much to order",
+        "Who to hire and when",
+        "Where to store and who to pay",
+        "What to sell and to whom"
+       ],
+       "answer": "When to order and how much to order",
+       "explain": "The guide lists these two questions."
+      },
+      {
+       "question": "In Oracle's min-max example, what is total available?",
+       "kind": "choice",
+       "options": [
+        "75",
+        "25",
+        "100",
+        "425"
+       ],
+       "answer": "75",
+       "explain": "25 on hand plus 50 on order is 75."
+      },
+      {
+       "question": "In Oracle's min-max example, how many are ordered?",
+       "kind": "choice",
+       "options": [
+        "425",
+        "500",
+        "75",
+        "100"
+       ],
+       "answer": "425",
+       "explain": "500 minus 75 is 425."
+      },
+      {
+       "question": "What is the reorder point, according to the Reorder Point Report section?",
+       "kind": "choice",
+       "options": [
+        "Safety stock plus lead time demand",
+        "Maximum minus minimum",
+        "On hand times two",
+        "Order cost plus carrying cost"
+       ],
+       "answer": "Safety stock plus lead time demand",
+       "explain": "The report section says this."
+      },
+      {
+       "question": "Usage 30 a day, lead time 5 days, safety stock 30. What is the reorder point?",
+       "kind": "choice",
+       "options": [
+        "180",
+        "150",
+        "35",
+        "60"
+       ],
+       "answer": "180",
+       "explain": "150 plus 30 is 180."
+      },
+      {
+       "question": "What does Oracle's percentage example give for 120 units at 10%?",
+       "kind": "choice",
+       "options": [
+        "12 units",
+        "120 units",
+        "10 units",
+        "1.2 units"
+       ],
+       "answer": "12 units",
+       "explain": "The guide's example gives 12 units."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Explain to a new stock clerk, in three sentences, the difference between min-max planning and reorder point planning.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "Stocktakes and cycle counts",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain the difference between a full stocktake and cycle counting.",
+      "By the end you can explain how ABC analysis drives count frequency.",
+      "By the end you can work out a stocktake variance in units, percentage and value.",
+      "By the end you can explain approval tolerances for adjustments."
+     ],
+     "details": "## Why count stock\n\nCourse note: the system shows how much stock it thinks you hold. Real stock can differ because of unrecorded use, damage, theft, expiry or booking errors. Counting finds the gap.\n\nThe EBS release 12.2 [Oracle Inventory User's Guide: Overview of Physical Inventory](https://docs.oracle.com/cd/E26401_01/doc.122/e48820/T291651T292528.htm) section says Oracle Inventory has a physical inventory feature \"that you can use to reconcile system-maintained item on-hand balances with actual counts of inventory.\" It adds: \"Accurate system on-hand quantities are essential for managing supply and demand, maintaining high service levels, and planning production.\"\n\n## Two ways to count\n\n**Full stocktake (physical inventory).** You count everything in a store, or a selected part of it, at one time. The guide lists the steps: define a physical inventory, generate physical inventory tags, enter physical inventory information, and enter approval adjustment information. It also covers taking a snapshot of the system quantities, which are compared with the counts.\n\n**Cycle counting.** The [Oracle Inventory User's Guide: Overview of Cycle Counting](https://docs.oracle.com/cd/E26401_01/doc.122/e48820/T291651T292438.htm) section says: \"Cycle counting is the periodic counting of individual items throughout the course of the year to ensure the accuracy of inventory quantities and values.\" It adds: \"You can perform cycle counting instead of taking complete physical inventories, or you can use both techniques side-by-side to verify inventory quantities and values.\"\n\n## Choosing what to count most often\n\nThe [Oracle Inventory User's Guide: Overview of ABC Analysis](https://docs.oracle.com/cd/E26401_01/doc.122/e48820/T291651T292407.htm) section says: \"An ABC analysis determines the relative value of a group of inventory items based on a user-specified valuation criterion.\" It explains how this drives cycle counts: you \"might count items of high value (A items) very frequently, items of lower value less frequently, and items of lowest value very infrequently.\"\n\n## Variances and tolerances\n\nA variance is the difference between the count and the system quantity. Course note: it is usually shown as units, as a percentage of the system quantity, and as a value.\n\nThe physical inventory section lists three approval options for adjustments:\n\n- \"Always: Require approval of all physical inventory adjustments.\"\n- \"If out of tolerance: Hold for approval those counts that are outside the limits of the positive and negative quantity variance or value tolerances.\"\n- \"Never: Allow any adjustment to post without approval.\"\n\nThe cycle counting section has the same idea. Under If out of tolerance, it says: \"You must approve such adjustments before posting.\" It also lets an out-of-tolerance count be sent for an automatic recount, up to a maximum number of times.\n\nThe cycle count guide also describes a hit/miss measure. It says the hit/miss percentage \"is based on the first count of an item, not recounts.\" Course note: a high hit rate on first counts is a sign the stock records are reliable.\n\n## A worked stocktake variance\n\nHere is a made-up example. The system shows 240 boxes of gloves. The count finds 228. Each box costs £3.50. The tolerance is plus or minus 2%.\n\n1. Unit variance = 228 - 240 = minus 12 boxes.\n2. Percentage variance = 12 ÷ 240 = 5% short.\n3. Value variance = 12 × £3.50 = £42.00 short.\n4. 5% is outside the 2% tolerance, so the count is recounted, then sent for approval before any adjustment posts.\n\nCourse suggestion: before approving, look for causes. Were goods used but not booked out? Was a delivery booked but not put away? Was a box of 100 counted as single gloves? Module 1 covered how unit of measure errors cause this.\n\n## Why it matters for jobs\n\nThe physical inventory section says accurate on-hand quantities are essential for supply and demand, service levels and planning. Course suggestion: if your background is Oracle EBS inventory support, cycle count setup, approval tolerances and recount rules are practical skills to describe, using the terms from the guide.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Follow your local stocktake instructions and use the count sheets or scanner given.\n2. Count what is on the shelf, not what you expect to be there.\n3. Record expired or damaged items separately and report them.\n4. Help find the cause of large variances before adjustments are approved.\n\n**In a corporate office:**\n\n1. Agree the count date and freeze movements if the process requires it.\n2. Use blind counts where possible, so counters do not see the system quantity.\n3. Recount anything outside tolerance before anyone approves an adjustment.\n4. Keep the count sheets and approval records for audit.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Physical inventory",
+       "definition": "A count used to reconcile system on-hand balances with actual counts of inventory (Oracle documentation, EBS)."
+      },
+      {
+       "term": "Cycle counting",
+       "definition": "The periodic counting of individual items throughout the year to ensure accurate inventory quantities and values (Oracle documentation, EBS)."
+      },
+      {
+       "term": "ABC analysis",
+       "definition": "Ranking inventory items by relative value using a chosen valuation criterion (Oracle documentation, EBS)."
+      },
+      {
+       "term": "Variance",
+       "definition": "In this course: the difference between the counted quantity and the system quantity."
+      },
+      {
+       "term": "Approval tolerance",
+       "definition": "In this course: the positive and negative limit within which a count adjustment can post without extra approval."
+      },
+      {
+       "term": "Recount",
+       "definition": "In this course: a second count of an item whose first count was out of tolerance."
+      },
+      {
+       "term": "Snapshot",
+       "definition": "In this course: a copy of system on-hand quantities taken at the start of a physical inventory for comparison with counts."
+      }
+     ],
+     "example": "A made-up cycle count of an A item:\n\n1. A high-value item is counted monthly as an A item. Why: Oracle says A items might be counted very frequently.\n2. The system shows 50 units; the count finds 49. Why: a count compares real stock with the system.\n3. The variance is 1 unit, or 2%, within a 3% tolerance. Why: within tolerance, the adjustment can post under the If out of tolerance option.\n4. The count is recorded as a hit for hit/miss reporting. Why: hit/miss is based on the first count.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Oracle Inventory User's Guide",
+       "url": "https://docs.oracle.com/cd/E26401_01/doc.122/e48820/T291651T292438.htm",
+       "source": "Oracle documentation (E-Business Suite 12.2)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Overview of Cycle Counting",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Oracle Inventory User's Guide",
+       "url": "https://docs.oracle.com/cd/E26401_01/doc.122/e48820/T291651T292528.htm",
+       "source": "Oracle documentation (E-Business Suite 12.2)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Defining a Physical Inventory",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Oracle Inventory User's Guide",
+       "url": "https://docs.oracle.com/cd/E26401_01/doc.122/e48820/T291651T292407.htm",
+       "source": "Oracle documentation (E-Business Suite 12.2)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Overview of ABC Analysis",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Stocktake variance",
+       "instructions": "Made-up count results with a tolerance of plus or minus 3%: (1) aprons, system 500, counted 470, unit cost £0.20; (2) thermometers, system 40, counted 41, unit cost £15.00; (3) catheters, system 120, counted 120, unit cost £2.10. For each, work out the unit variance, percentage variance and value variance, and say whether it is in tolerance. For any item out of tolerance, list two likely causes to check before an adjustment is approved.",
+       "doneWhen": "You found aprons minus 30 (6%, £6.00, out of tolerance), thermometers plus 1 (2.5%, £15.00, in tolerance) and catheters zero, with causes listed for aprons.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does Oracle say cycle counting is?",
+       "kind": "choice",
+       "options": [
+        "The periodic counting of individual items throughout the year",
+        "Counting all items once every ten years",
+        "Counting only suppliers",
+        "Counting invoices"
+       ],
+       "answer": "The periodic counting of individual items throughout the year",
+       "explain": "The cycle counting overview says this."
+      },
+      {
+       "question": "Can cycle counting and full physical inventories be used together, according to Oracle?",
+       "kind": "choice",
+       "options": [
+        "Yes, side-by-side",
+        "No, never",
+        "Only in Fusion",
+        "Only for suppliers"
+       ],
+       "answer": "Yes, side-by-side",
+       "explain": "The guide says you can use both techniques side-by-side."
+      },
+      {
+       "question": "Which items does Oracle suggest counting very frequently?",
+       "kind": "choice",
+       "options": [
+        "High-value A items",
+        "Lowest-value items",
+        "Items with no value",
+        "Items not in stock"
+       ],
+       "answer": "High-value A items",
+       "explain": "The ABC overview says A items might be counted very frequently."
+      },
+      {
+       "question": "System 240, count 228. What is the percentage variance?",
+       "kind": "choice",
+       "options": [
+        "5% short",
+        "12% short",
+        "2% short",
+        "5% over"
+       ],
+       "answer": "5% short",
+       "explain": "12 divided by 240 is 5%."
+      },
+      {
+       "question": "Under the If out of tolerance option, what happens to an out-of-tolerance count?",
+       "kind": "choice",
+       "options": [
+        "It is held for approval",
+        "It posts at once",
+        "It is deleted",
+        "It is sent to the supplier"
+       ],
+       "answer": "It is held for approval",
+       "explain": "The guide says such counts are held for approval."
+      },
+      {
+       "question": "What is hit/miss based on, according to the cycle count guide?",
+       "kind": "choice",
+       "options": [
+        "The first count of an item, not recounts",
+        "Only recounts",
+        "Supplier invoices",
+        "Staff hours"
+       ],
+       "answer": "The first count of an item, not recounts",
+       "explain": "The guide says this."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "A count is 6% short on a cheap item. Explain the steps you would take before the adjustment is approved.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Inventory and stock ordering in NHS settings",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can describe the NHS Supply Chain IMS programme in plain words.",
+      "By the end you can explain stocked and direct supply routes.",
+      "By the end you can name the standards in the NHS e-procurement strategy.",
+      "By the end you can describe how HSC Northern Ireland stock ordering works through PaLS."
+     ],
+     "details": "## Why NHS stock matters\n\nNHS Supply Chain's [In-Trust Inventory Management Systems (IMS)](https://www.supplychain.nhs.uk/programmes/in-trust-inventory-management-systems-ims/) page says: \"Across the NHS, there is estimated to be over £1 billion of shelf stock.\" It describes a national programme to put inventory management systems (IMS) and point-of-care scanning into NHS trusts: \"As part of a national programme managed by NHS Supply Chain, advanced solutions for Inventory Management Systems (IMS) and Point of Care Scanning (PoC) are being deployed to NHS trusts.\"\n\nThe page's June 2026 update says: \"The first phase of our IMS partnership with NHS trusts has seen 19 trusts go live across 83 locations (with this number still growing).\" It continues: \"Key benefits include reducing stock wastage, obsolescence and overstock alongside improvements in patient safety, working efficiencies and service quality.\"\n\nCourse note: these are the problems Lessons 1 and 2 address. Good reorder levels reduce overstock. Regular counts find waste and expiry.\n\n## The Scan4Safety framework\n\nNHS Supply Chain's [Scan4Safety (IMS Direct Framework Agreement)](https://www.supplychain.nhs.uk/programmes/in-trust-inventory-management-systems-ims/scan-4-safety/) page describes a framework for buying these systems. It says: \"The framework starts on 26 June 2026 runs for 48 months and ends on 25 June 2030.\" It also says: \"Procurement completed in line with the Procurement Act 2023 (PA 2023).\" Module 4 covers that Act.\n\nThe page says there are 13 suppliers and 4 lots. Under How to purchase from the framework, it says: \"Further competition is available for all Lots and is the only option of procurement for Lots 1, 2 and 3.\"\n\n## Stocked and direct routes\n\nNHS Supply Chain's [Catering Consumables and Equipment](https://www.supplychain.nhs.uk/product-information/contract-launch-brief/catering-equipment-and-consumables/) page shows how one framework's goods reach trusts, through Direct, Stocked and eDirect routes. Products on the Stocked and eDirect routes can be bought through the NHS Supply Chain online catalogue or through a trust's own purchase-to-pay system. Course note: a trust then holds the goods in its own stores or ward stock, where min-max levels and counts apply.\n\n## Standards behind e-procurement\n\nThe Department of Health and Social Care's [NHS e-procurement strategy](https://www.gov.uk/government/publications/nhs-e-procurement-strategy) page, published 7 May 2014, lists actions including to \"define standards to ensure NHS e-procurement systems work together\" and to \"require the adoption of standards by the NHS (GS1 coding and PEPPOL messaging standards)\".\n\nCourse note: this strategy is old. It is still referred to: the NHSCFA quick guide [Buying goods and services: NHS fraud prevention quick guide](https://cfa.nhs.uk/resources/downloads/guidance/fraud-awareness/quick-reference-guides/Buying_goods-and-services.pdf?v=3.0) says: \"As part of the NHS eProcurement Strategy, NHS providers should adopt the latest approved P2P systems and digital invoice verification tools to strengthen fraud prevention and compliance.\" The IMS page also mentions GS1 standards adoption.\n\n## Northern Ireland\n\nIn HSC Northern Ireland, the Business Services Organisation's [Who We Are](https://bso.hscni.net/directorates/operations/procurement-and-logistics-service/c-about-us/i-who-we-are/) page says: \"Procurement and Logistics Service, commonly known as PaLS, is the sole provider of professional procurement and logistics services to all public Health and Social Care (HSC) organisations in Northern Ireland (NI).\"\n\nIts [Information for Customers](https://bso.hscni.net/directorates/operations/procurement-and-logistics-service/procurement/information-for-customers/) page covers stock ordering. Under EMM, it says: \"Should an item need to be added, deleted or the re-order quantity level amended, our customers can complete the EMM product amendment pro-forma which can be faxed or emailed to PaLS EMM department.\" Under E-Procurement (E-Proc), it says: \"Our customers should place orders for stock items from PaLS in line with their delivery day and corresponding deadline time for submission.\"\n\nCourse note: here the re-order quantity level is a set value you can ask to change. It is the same idea as the min-max and reorder levels in Lesson 1.\n\n## Why it matters for jobs\n\nThe IMS page says the programme aims to support all trusts over the next five years. Course suggestion: if your background is Oracle EBS inventory support, your knowledge of item data, reorder levels, counts and links to purchase-to-pay is worth naming when you apply for inventory roles. If you used NHS eProcurement during an Oracle Fusion rollout, you already know the requester side of this chain.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find out whether your ward or department stock is managed by an IMS, a stores team or by hand.\n2. Learn your local order day and cut-off time.\n3. Ask how to request a change to a re-order level and use the local form.\n4. Scan or record items at the point of use when your process asks you to.\n\n**In a corporate office:**\n\n1. Find out which items come from stock and which are ordered direct from suppliers.\n2. Check that product codes in your system match the supplier's barcodes.\n3. Use one request route for changing reorder levels, with a reason.\n4. Review overstock and expiry reports monthly.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Inventory management system (IMS)",
+       "definition": "In this course: a system that tracks stock in a hospital location. NHS Supply Chain runs a national programme to deploy them in trusts."
+      },
+      {
+       "term": "Point-of-care scanning",
+       "definition": "In this course: scanning products where they are used, such as in theatres. NHS Supply Chain deploys it alongside IMS."
+      },
+      {
+       "term": "Scan4Safety",
+       "definition": "An NHS programme named by NHS Supply Chain, and the name of its framework for inventory management and point-of-care scanning systems (NHS Supply Chain)."
+      },
+      {
+       "term": "GS1 coding",
+       "definition": "A coding standard the NHS e-procurement strategy requires the NHS to adopt (DHSC)."
+      },
+      {
+       "term": "PEPPOL messaging",
+       "definition": "A messaging standard the NHS e-procurement strategy requires the NHS to adopt (DHSC)."
+      },
+      {
+       "term": "PaLS",
+       "definition": "Procurement and Logistics Service, the sole provider of procurement and logistics services to HSC organisations in Northern Ireland (BSO)."
+      }
+     ],
+     "example": "A made-up ward asks to change a re-order level:\n\n1. The ward now does more day surgery, so it uses more dressing packs. Why: levels should match current use.\n2. The ward manager works out a new reorder point from usage and lead time. Why: Lesson 1 gives the method.\n3. She sends the request through the local route, such as a product amendment form. Why: BSO describes a form for amending a re-order quantity level.\n4. After the change, the stock team checks for overstock at the next count. Why: IMS aims to reduce overstock and waste.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "In-Trust Inventory Management Systems (IMS)",
+       "url": "https://www.supplychain.nhs.uk/programmes/in-trust-inventory-management-systems-ims/",
+       "source": "NHS Supply Chain",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Introduction to IMS",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Scan4Safety (IMS Direct Framework Agreement)",
+       "url": "https://www.supplychain.nhs.uk/programmes/in-trust-inventory-management-systems-ims/scan-4-safety/",
+       "source": "NHS Supply Chain",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Overview",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NHS e-procurement strategy",
+       "url": "https://www.gov.uk/government/publications/nhs-e-procurement-strategy",
+       "source": "Department of Health and Social Care (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Details",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Information for Customers",
+       "url": "https://bso.hscni.net/directorates/operations/procurement-and-logistics-service/procurement/information-for-customers/",
+       "source": "Business Services Organisation, Procurement and Logistics Service (HSC Northern Ireland)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Describe a stock route",
+       "instructions": "Using made-up details, describe how one stock item reaches a ward: the supply route (stocked or direct), who orders it, its re-order level, how often it is counted and how a level change is requested. Then name one standard or system from this lesson that would make the route safer or faster, and say why.",
+       "doneWhen": "Your description covers all five parts, uses made-up data only, and links one standard or system to a benefit named in a source.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How much shelf stock does NHS Supply Chain estimate there is across the NHS?",
+       "kind": "choice",
+       "options": [
+        "Over £1 billion",
+        "About £1 million",
+        "About £100",
+        "None"
+       ],
+       "answer": "Over £1 billion",
+       "explain": "The IMS page says over £1 billion."
+      },
+      {
+       "question": "How many trusts had gone live in the first IMS phase, according to the June 2026 update?",
+       "kind": "choice",
+       "options": [
+        "19",
+        "3",
+        "83",
+        "200"
+       ],
+       "answer": "19",
+       "explain": "The update says 19 trusts across 83 locations."
+      },
+      {
+       "question": "When does the Scan4Safety framework end?",
+       "kind": "choice",
+       "options": [
+        "25 June 2030",
+        "26 June 2026",
+        "1 January 2027",
+        "31 March 2028"
+       ],
+       "answer": "25 June 2030",
+       "explain": "The page says it ends on 25 June 2030."
+      },
+      {
+       "question": "Which standards does the NHS e-procurement strategy require?",
+       "kind": "choice",
+       "options": [
+        "GS1 coding and PEPPOL messaging",
+        "ITIL and PRINCE2",
+        "ISO 9001 only",
+        "None"
+       ],
+       "answer": "GS1 coding and PEPPOL messaging",
+       "explain": "The strategy page lists GS1 coding and PEPPOL messaging."
+      },
+      {
+       "question": "Who is the sole provider of procurement and logistics services to HSC organisations in Northern Ireland?",
+       "kind": "choice",
+       "options": [
+        "PaLS",
+        "NHS Supply Chain",
+        "Crown Commercial Service",
+        "DHSC"
+       ],
+       "answer": "PaLS",
+       "explain": "The BSO page says PaLS is the sole provider."
+      },
+      {
+       "question": "Which benefits does the IMS page list?",
+       "kind": "choice",
+       "options": [
+        "Reducing stock wastage, obsolescence and overstock",
+        "Higher prices",
+        "More paper forms",
+        "Fewer suppliers by law"
+       ],
+       "answer": "Reducing stock wastage, obsolescence and overstock",
+       "explain": "The June 2026 update lists these."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Explain in four sentences how an inventory management system could help a ward avoid running out of stock.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers stock levels, min-max and reorder points, stocktakes and cycle counts, and NHS stock ordering. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Plan and check one stock item",
+       "instructions": "Using only made-up data, set a reorder point for one item from its usage, lead time and safety stock. Then record a made-up count with a variance, work out the variance in units, percentage and value, and say whether it needs a recount under a tolerance you choose.",
+       "doneWhen": "Your plan shows the reorder point arithmetic, the count variance three ways and a clear tolerance decision.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does min-max planning suggest when stock drops below the minimum?",
+       "kind": "choice",
+       "options": [
+        "An order to bring the balance back up to the maximum",
+        "Closing the store",
+        "A stocktake",
+        "Paying the supplier"
+       ],
+       "answer": "An order to bring the balance back up to the maximum",
+       "explain": "The guide says an order is suggested to bring the balance back to the maximum.",
+       "topic": "Stock levels, min-max and reorder points"
+      },
+      {
+       "question": "Which quantities make up the inventory level in min-max planning?",
+       "kind": "choice",
+       "options": [
+        "On-hand plus on order",
+        "On-hand only",
+        "Sold plus returned",
+        "Damaged plus expired"
+       ],
+       "answer": "On-hand plus on order",
+       "explain": "The guide says on-hand quantities plus quantities on order.",
+       "topic": "Stock levels, min-max and reorder points"
+      },
+      {
+       "question": "Minimum 80, maximum 300, on hand 40, on order 20. What is the order?",
+       "kind": "choice",
+       "options": [
+        "240",
+        "260",
+        "300",
+        "80"
+       ],
+       "answer": "240",
+       "explain": "300 minus 60 is 240.",
+       "topic": "Stock levels, min-max and reorder points"
+      },
+      {
+       "question": "Which lead times make up lead time in the Reorder Point Report?",
+       "kind": "choice",
+       "options": [
+        "Preprocessing, processing and postprocessing",
+        "Ordering and paying",
+        "Counting and recounting",
+        "Approval and audit"
+       ],
+       "answer": "Preprocessing, processing and postprocessing",
+       "explain": "The report section says lead time is the sum of these three.",
+       "topic": "Stock levels, min-max and reorder points"
+      },
+      {
+       "question": "Usage 12 a day, lead time 4 days, safety stock 12. What is the reorder point?",
+       "kind": "choice",
+       "options": [
+        "60",
+        "48",
+        "16",
+        "72"
+       ],
+       "answer": "60",
+       "explain": "48 plus 12 is 60.",
+       "topic": "Stock levels, min-max and reorder points"
+      },
+      {
+       "question": "What does Oracle say happens to stock if the forecast is right and the order arrives on time?",
+       "kind": "choice",
+       "options": [
+        "It should be right at the safety stock level at receipt",
+        "It runs out",
+        "It doubles",
+        "It is zero"
+       ],
+       "answer": "It should be right at the safety stock level at receipt",
+       "explain": "The guide says this.",
+       "topic": "Stock levels, min-max and reorder points"
+      },
+      {
+       "question": "Which safety stock method does Oracle list besides a percentage of forecast?",
+       "kind": "choice",
+       "options": [
+        "Mean absolute deviation",
+        "Coin toss",
+        "Highest ever demand",
+        "Supplier's choice"
+       ],
+       "answer": "Mean absolute deviation",
+       "explain": "The guide lists mean absolute deviation.",
+       "topic": "Stock levels, min-max and reorder points"
+      },
+      {
+       "question": "What does a physical inventory reconcile, according to Oracle?",
+       "kind": "choice",
+       "options": [
+        "System on-hand balances with actual counts",
+        "Invoices with bank statements",
+        "Staff with rotas",
+        "Budgets with forecasts"
+       ],
+       "answer": "System on-hand balances with actual counts",
+       "explain": "The physical inventory overview says this.",
+       "topic": "Stocktakes and cycle counts"
+      },
+      {
+       "question": "Which physical inventory approval option lets every adjustment post without approval?",
+       "kind": "choice",
+       "options": [
+        "Never",
+        "Always",
+        "If out of tolerance",
+        "Recount"
+       ],
+       "answer": "Never",
+       "explain": "The guide says Never allows any adjustment to post without approval.",
+       "topic": "Stocktakes and cycle counts"
+      },
+      {
+       "question": "System 500, count 470, unit cost £0.20. What is the value variance?",
+       "kind": "choice",
+       "options": [
+        "£6.00",
+        "£30.00",
+        "£0.20",
+        "£94.00"
+       ],
+       "answer": "£6.00",
+       "explain": "30 units times 20p is £6.00.",
+       "topic": "Stocktakes and cycle counts"
+      },
+      {
+       "question": "What does ABC analysis determine?",
+       "kind": "choice",
+       "options": [
+        "The relative value of a group of inventory items",
+        "The order of suppliers by name",
+        "The alphabet order of items",
+        "Staff grades"
+       ],
+       "answer": "The relative value of a group of inventory items",
+       "explain": "The ABC overview says this.",
+       "topic": "Stocktakes and cycle counts"
+      },
+      {
+       "question": "What can Oracle do with an out-of-tolerance cycle count before approval?",
+       "kind": "choice",
+       "options": [
+        "Assign a recount automatically",
+        "Delete the item",
+        "Pay the supplier",
+        "Ignore it"
+       ],
+       "answer": "Assign a recount automatically",
+       "explain": "The guide lets out-of-tolerance counts get an automatic recount status.",
+       "topic": "Stocktakes and cycle counts"
+      },
+      {
+       "question": "Which step is part of a physical inventory in Oracle?",
+       "kind": "choice",
+       "options": [
+        "Generate physical inventory tags",
+        "Create a supplier",
+        "Approve a requisition",
+        "Run payroll"
+       ],
+       "answer": "Generate physical inventory tags",
+       "explain": "The guide lists generating tags.",
+       "topic": "Stocktakes and cycle counts"
+      },
+      {
+       "question": "In the worked glove count, why was a recount needed?",
+       "kind": "choice",
+       "options": [
+        "The 5% variance was outside the 2% tolerance",
+        "The count matched",
+        "The supplier asked",
+        "The item was new"
+       ],
+       "answer": "The 5% variance was outside the 2% tolerance",
+       "explain": "5% short is outside plus or minus 2%.",
+       "topic": "Stocktakes and cycle counts"
+      },
+      {
+       "question": "What does NHS Supply Chain say it is deploying with IMS?",
+       "kind": "choice",
+       "options": [
+        "Point of Care Scanning",
+        "Payroll",
+        "Patient records",
+        "Email"
+       ],
+       "answer": "Point of Care Scanning",
+       "explain": "The IMS page names Point of Care Scanning (PoC).",
+       "topic": "Inventory and stock ordering in NHS settings"
+      },
+      {
+       "question": "How long does the Scan4Safety framework run?",
+       "kind": "choice",
+       "options": [
+        "48 months",
+        "12 months",
+        "10 years",
+        "6 months"
+       ],
+       "answer": "48 months",
+       "explain": "The page says it runs for 48 months.",
+       "topic": "Inventory and stock ordering in NHS settings"
+      },
+      {
+       "question": "Which procurement option is the only one for Lots 1, 2 and 3 of the Scan4Safety framework?",
+       "kind": "choice",
+       "options": [
+        "Further competition",
+        "Direct award",
+        "Petty cash",
+        "Purchasing card"
+       ],
+       "answer": "Further competition",
+       "explain": "The page says further competition is the only option for Lots 1, 2 and 3.",
+       "topic": "Inventory and stock ordering in NHS settings"
+      },
+      {
+       "question": "When was the NHS e-procurement strategy published?",
+       "kind": "choice",
+       "options": [
+        "7 May 2014",
+        "24 February 2025",
+        "1 January 2026",
+        "26 June 2026"
+       ],
+       "answer": "7 May 2014",
+       "explain": "The GOV.UK page says 7 May 2014.",
+       "topic": "Inventory and stock ordering in NHS settings"
+      },
+      {
+       "question": "According to BSO, how can customers ask to change a re-order quantity level?",
+       "kind": "choice",
+       "options": [
+        "Complete the EMM product amendment pro-forma",
+        "Phone the supplier directly",
+        "Change it in the bank",
+        "Wait for the stocktake"
+       ],
+       "answer": "Complete the EMM product amendment pro-forma",
+       "explain": "The Information for Customers page says this.",
+       "topic": "Inventory and stock ordering in NHS settings"
+      },
+      {
+       "question": "What does the NHSCFA quick guide say NHS providers should adopt as part of the eProcurement Strategy?",
+       "kind": "choice",
+       "options": [
+        "The latest approved P2P systems and digital invoice verification tools",
+        "Paper order books",
+        "Cash payments",
+        "Personal email for orders"
+       ],
+       "answer": "The latest approved P2P systems and digital invoice verification tools",
+       "explain": "The quick guide says this.",
+       "topic": "Inventory and stock ordering in NHS settings"
+      },
+      {
+       "question": "In the made-up ward example, what did the ward manager use to work out a new level?",
+       "kind": "choice",
+       "options": [
+        "Usage and lead time",
+        "The supplier's advert",
+        "Last year's budget only",
+        "A coin toss"
+       ],
+       "answer": "Usage and lead time",
+       "explain": "The example uses the Lesson 1 method.",
+       "topic": "Inventory and stock ordering in NHS settings"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -132,6 +132,14 @@ void main() {
     test('costs: free, a price in pounds, or nothing', () {
       expect(costExtras('Free'), {'access': 'free'});
       expect(costExtras('£1,250.50'), {'access': 'paid', 'price': '£1,250.50'});
+      expect(costExtras('free (IHI account needed)'), {'access': 'free', 'price': '(IHI account needed)'});
+      expect(costExtras('£165 + VAT'), {'access': 'paid', 'price': '£165 + VAT'});
+      expect(costExtras('\$434 exam, \$234 retake'), {'access': 'paid', 'price': '\$434 exam, \$234 retake'});
+      expect(costExtras('Paid; see CIPS page (excl. VAT)'), {
+        'access': 'paid',
+        'price': 'see CIPS page (excl. VAT)',
+      });
+      expect(costExtras('See Microsoft page'), {'access': 'paid', 'price': 'See Microsoft page'});
       expect(costExtras('cheap'), isEmpty);
       expect(costExtras(null), isEmpty);
     });

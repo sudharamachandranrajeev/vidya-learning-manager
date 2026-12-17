@@ -169,6 +169,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/service-ba/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'ERP and procurement',
+    about: 'ERP and Oracle basics, purchase-to-pay and three-way match, stock control, the Procurement Act 2023 and fraud checks.',
+    modules: [
+      'assets/plans/erp-procurement/module-1.json',
+      'assets/plans/erp-procurement/module-2.json',
+      'assets/plans/erp-procurement/module-3.json',
+      'assets/plans/erp-procurement/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

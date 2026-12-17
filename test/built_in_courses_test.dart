@@ -92,4 +92,17 @@ void main() {
     }
     expect(aiCheckLine, contains('AI'));
   });
+
+  test('every cost in a built-in course is understood and fits', () async {
+    for (final c in builtInCourses) {
+      for (final m in c.modules) {
+        final text = await readAsset(m);
+        for (final hit in RegExp(r'"cost": "([^"]*)"').allMatches(text)) {
+          final cost = hit.group(1)!;
+          expect(cost.length, lessThanOrEqualTo(40), reason: '$m: $cost');
+          expect(costExtras(cost)['access'], isNotNull, reason: '$m: $cost');
+        }
+      }
+    }
+  });
 }

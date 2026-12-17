@@ -1,0 +1,850 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "ERP and procurement",
+  "goal": "Work confidently with ERP systems and buying processes: Oracle basics, purchase-to-pay, stock control, UK public procurement rules and fraud checks.",
+  "overview": {
+   "job": "Procurement, purchasing, finance, stores or ERP support roles in the NHS or elsewhere",
+   "personSpec": [
+    "Explains what ERP is and how Oracle E-Business Suite and Oracle Fusion Cloud are used",
+    "Follows purchase-to-pay: requisitions, purchase orders, goods receipt, invoices and three-way match",
+    "Applies approvals and segregation of duties",
+    "Manages stock with reorder points, min-max levels and stocktakes",
+    "Knows Procurement Act 2023 basics and checks supplier bank-detail changes against fraud"
+   ],
+   "entryLevel": "No procurement qualification needed. Ordering or ERP experience helps.",
+   "hours": 15,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 3 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Read your employer's financial procedures and scheme of delegation, learn who your local counter fraud specialist is, and ask for read-only access to see how orders flow in your ERP.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. ERP basics and Oracle",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module explains what enterprise resource planning (ERP) is and how finance, procurement, HR and inventory share one set of data. It compares Oracle E-Business Suite with Oracle Fusion Cloud, and it shows how supplier, item and cost centre records are kept clean. Sources are Oracle's own product pages and Oracle documentation (EBS 12.2 and Fusion Cloud), plus CIPS, checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "What ERP is",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain what ERP is in plain words.",
+      "By the end you can name the main ERP areas: finance, procurement, HR and inventory.",
+      "By the end you can explain why one shared set of data matters.",
+      "By the end you can describe the difference between on-premises and cloud ERP."
+     ],
+     "details": "## One system for many teams\n\nOracle's [What Is ERP?](https://www.oracle.com/erp/what-is-erp/) page gives this definition: \"Enterprise resource planning (ERP) refers to a type of software that organizations use to manage day-to-day business activities such as accounting, procurement, project management, risk management and compliance, and supply chain operations.\"\n\nThe same page says: \"ERP systems tie together a multitude of business processes and enable the flow of data between them.\" It adds that ERP systems \"eliminate data duplication and provide data integrity with a single source of truth.\"\n\nOracle's [Enterprise Resource Planning (ERP)](https://www.oracle.com/erp/) page puts it another way: \"An Enterprise Resource Planning (ERP) system acts as the central nervous system of an enterprise.\" It continues: \"It connects finance and accounting, HR, supply chain management (SCM), customer experience (CX), and other departments into a single unified system.\"\n\n## The four areas this course uses\n\nCourse description: this course looks at four ERP areas you meet in offices: finance, procurement, human resources (HR) and inventory. Oracle's [What Is ERP?](https://www.oracle.com/erp/what-is-erp/) page covers all four:\n\n- **Finance:** \"Financials refers to a subset of modules within ERP.\" The page also says: \"While financials handles one area of the business, ERP encompasses a wide range of business processes—including financials.\"\n- **HR and the wider business:** \"Furthermore, ERP systems support all aspects of financial management, human resources, supply chain management, and manufacturing with your core accounting function.\"\n- **Procurement and inventory:** \"ERP software can include capabilities for procurement, supply chain management, inventory, manufacturing, maintenance, order management, project management, logistics, product lifecycle management, risk management, enterprise performance management (EPM), human resources/human capital management.\"\n\nCourse note: in practice, one purchase touches several of these areas. Someone asks for goods (procurement). The goods arrive and go into stock (inventory). The supplier is paid (finance). The approver is found from the staff structure (HR). Module 2 walks through this chain, called purchase-to-pay.\n\n## Why shared data matters\n\nOracle gives a worked example from a car parts maker. When ERP is set up well, a part such as front brake pads is identified the same way everywhere, by part name, size, material, supplier part number, cost and more. If each system called the part something different, the page says it would be hard to work out how much is spent on it each year.\n\nThe page states the principle: \"A key ERP principle is the central collection of data for wide distribution.\" It also says: \"With a secure and centralized data repository, everyone in the organization can be confident that data is correct, up-to-date, and complete.\"\n\nLesson 3 of this module looks at this shared data, called master data.\n\n## What Oracle says ERP brings\n\nThe [What Is ERP?](https://www.oracle.com/erp/what-is-erp/) page lists business benefits. Three of them are close to procurement work:\n\n- \"Enhanced collaboration from users sharing data in contracts, requisitions, and purchase orders\"\n- \"Reduced risk through improved data integrity and financial controls\"\n- \"Lower operational costs through streamlined business processes and best practices\"\n\nCourse note: these are claims from a software seller's own page. Read them as what ERP aims to do, not as a promise for every system.\n\n## On-premises and cloud\n\nThe same page explains two ways to run ERP. In the older model, the system ran on company premises. The page says: \"The hardware required to run the software was typically on company premises, with big machines in a server room.\"\n\nIn the newer model: \"When ERP software is delivered as a service in the cloud, it runs on a network of remote servers instead of inside a company’s server room.\" The page adds that the cloud provider updates the software several times a year, rather than an expensive upgrade every 5 to 10 years with an on-premises system.\n\nCourse note: this matters to users because cloud updates arrive on a schedule. Screens and options can change a few times a year, so local guides need regular checks. Lesson 2 links these models to Oracle's two product families.\n\n## Why it matters for jobs\n\nOracle's [Procurement Cloud](https://www.oracle.com/erp/procurement/) page lists who uses its procurement software: \"Typical users include category managers, buyers, procurement operations managers, supplier managers, sourcing managers, contract administrators, legal administrators, approvers, self-service requesters, and supplier users working through the supplier portal.\" CIPS's [Procurement Certificate](https://www.cips.org/qualifications/procurement-certificate) page lists a module called Systems Technology (L2M4) in its Level 2 certificate.\n\nCourse suggestion: if you have worked with any ERP, as a user, a superuser or a support person, say which modules you used and what tasks you did. Employers can then see the link to their own system.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. List the systems you use to order goods, receive them, and check invoices.\n2. For each, note whether it is part of one ERP or a separate system.\n3. Ask your finance or procurement team which ERP modules your organisation uses.\n4. Note one place where the same data is typed twice. That is a possible quality issue to raise.\n\n**In a corporate office:**\n\n1. Draw the purchase chain in your team: request, approve, order, receive and pay.\n2. Mark which ERP module handles each step.\n3. Find out whether your ERP is on-premises or cloud, and when updates arrive.\n4. Keep a short list of screens that changed after the last update.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "ERP",
+       "definition": "Enterprise resource planning: software organisations use to manage day-to-day business activities such as accounting, procurement and supply chain operations (Oracle)."
+      },
+      {
+       "term": "Single source of truth",
+       "definition": "Shared data collected once from many sources so that it is not duplicated (Oracle)."
+      },
+      {
+       "term": "Financials",
+       "definition": "A subset of modules within ERP (Oracle)."
+      },
+      {
+       "term": "Module",
+       "definition": "In this course: one part of an ERP system that handles one business area, such as purchasing or payables."
+      },
+      {
+       "term": "Cloud ERP",
+       "definition": "ERP delivered as a service that runs on remote servers rather than in a company's own server room (Oracle)."
+      },
+      {
+       "term": "Purchase-to-pay",
+       "definition": "In this course: the chain from asking for goods or services to paying the supplier. Module 2 covers it."
+      }
+     ],
+     "example": "A made-up purchase of 200 boxes of gloves moves through one ERP:\n\n1. A ward clerk raises a request in the purchasing module. Why: procurement is one of the ERP areas Oracle names.\n2. The manager who approves it is found from the staff structure. Why: Oracle says ERP connects HR with other departments.\n3. The gloves arrive and are booked into stock. Why: inventory is one of the capabilities Oracle lists.\n4. The invoice is paid from the finance module. Why: financials is a subset of modules within ERP.\n5. Each step uses the same item and supplier records. Why: Oracle describes a single source of truth.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "What Is ERP?",
+       "url": "https://www.oracle.com/erp/what-is-erp/",
+       "source": "Oracle",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20,
+       "section": "Definition of enterprise resource planning (ERP)",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Enterprise Resource Planning (ERP)",
+       "url": "https://www.oracle.com/erp/",
+       "source": "Oracle",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Oracle Fusion ERP Explained: How Embedded AI is Transforming Finance",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What Is ERP?",
+       "url": "https://www.oracle.com/erp/what-is-erp/",
+       "source": "Oracle",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "The business value of ERP"
+      },
+      {
+       "type": "practice task",
+       "title": "Map one purchase across ERP areas",
+       "instructions": "Pick a made-up purchase, such as 50 printer cartridges for an office. Write one line for each ERP area it touches: procurement, inventory, finance and HR. Then note one piece of data, such as the item name, that every area must share.",
+       "doneWhen": "You have four lines, one per area, plus one shared data item, all made up.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does Oracle say ERP systems provide by collecting shared data?",
+       "kind": "choice",
+       "options": [
+        "A single source of truth",
+        "A separate spreadsheet for each team",
+        "Free hardware",
+        "Paper records"
+       ],
+       "answer": "A single source of truth",
+       "explain": "The page says ERP systems provide data integrity with a single source of truth."
+      },
+      {
+       "question": "What does Oracle say financials is?",
+       "kind": "choice",
+       "options": [
+        "A subset of modules within ERP",
+        "A separate law",
+        "A type of hardware",
+        "The same as HR"
+       ],
+       "answer": "A subset of modules within ERP",
+       "explain": "The page says financials refers to a subset of modules within ERP."
+      },
+      {
+       "question": "Which of these does Oracle list as an ERP capability?",
+       "kind": "choice",
+       "options": [
+        "Inventory",
+        "Television broadcasting",
+        "Patient diagnosis",
+        "Weather forecasting"
+       ],
+       "answer": "Inventory",
+       "explain": "Inventory is in Oracle's list of ERP capabilities."
+      },
+      {
+       "question": "According to Oracle, where does cloud ERP run?",
+       "kind": "choice",
+       "options": [
+        "On a network of remote servers",
+        "Only on one office laptop",
+        "On paper",
+        "In a server room at each office"
+       ],
+       "answer": "On a network of remote servers",
+       "explain": "The page says cloud ERP runs on a network of remote servers."
+      },
+      {
+       "question": "What is the key ERP principle Oracle names?",
+       "kind": "choice",
+       "options": [
+        "The central collection of data for wide distribution",
+        "Each team keeps its own data",
+        "Printing every record",
+        "Avoiding approvals"
+       ],
+       "answer": "The central collection of data for wide distribution",
+       "explain": "The page names central collection of data for wide distribution."
+      },
+      {
+       "question": "In Oracle's car parts example, what goes wrong if each system names a part differently?",
+       "kind": "choice",
+       "options": [
+        "It is hard to work out how much is spent on it",
+        "The part becomes free",
+        "The supplier is paid twice by law",
+        "Nothing changes"
+       ],
+       "answer": "It is hard to work out how much is spent on it",
+       "explain": "The page says it would be tough to figure out how much is spent annually on the part."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "In three sentences, explain to a new colleague what ERP is and why shared data matters.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Oracle E-Business Suite and Oracle Fusion Cloud",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can describe Oracle E-Business Suite and Oracle Fusion Cloud in plain words.",
+      "By the end you can name the Fusion products for procurement and inventory.",
+      "By the end you can tell EBS documentation apart from Fusion documentation.",
+      "By the end you can describe your own Oracle experience clearly."
+     ],
+     "details": "## Two Oracle product families\n\nOracle sells two ERP families that you may meet at work: Oracle E-Business Suite (often called EBS) and Oracle Fusion Cloud Applications.\n\n## Oracle E-Business Suite\n\nThe [Oracle E-Business Suite Applications](https://www.oracle.com/applications/ebusiness/) page says: \"Building on a 30-year history of innovation, Oracle E-Business Suite continues to deliver new application functionality and expand the capabilities of existing features while helping you gain all the benefits of Oracle Cloud.\"\n\nIt also says: \"Thousands of organizations around the world rely on Oracle E-Business Suite to run their key business operations.\" And: \"Oracle continues to invest in the suite with a focus on functional advances, mobility, UI modernization, and operational efficiency.\"\n\nUnder Explore Oracle E-Business Suite Products, the page lists product groups. Procurement includes iProcurement, Purchasing, iSupplier Portal, Sourcing and Supplier Lifecycle Management. Inventory sits with Logistics, and Payables sits with Financials.\n\nOracle's EBS manuals can be read on docs.oracle.com without signing in. This course uses the [Oracle Inventory User's Guide: Overview of Items](https://docs.oracle.com/cd/E26401_01/doc.122/e48820/T291651T298833.htm) and other sections of that guide for release 12.2.\n\n## Oracle Fusion Cloud\n\nThe [Enterprise Resource Planning (ERP)](https://www.oracle.com/erp/) page says: \"Oracle Fusion Cloud ERP is a complete, modern, cloud ERP suite that provides your teams with advanced capabilities, such as AI to automate the manual processes that slow them down, analytics to react to market shifts in real time, and automatic updates to stay current and gain a competitive advantage.\"\n\nThe same page lists the Fusion ERP applications, including Oracle Fusion Cloud Financial Management, Oracle Fusion Cloud Procurement and Oracle Fusion Cloud Risk Management and Compliance.\n\nProcurement: Oracle's [Procurement Cloud](https://www.oracle.com/erp/procurement/) page says: \"Oracle Fusion Cloud Procurement automates procure-to-pay, sourcing, and supplier management to improve supplier performance, reduce risk, and strengthen sustainability reporting.\" Its FAQ says it \"is used to govern how an organization sources, contracts, requests, purchases, receives, and settles goods and services.\"\n\nInventory: Oracle's [Supply Chain Management (SCM)](https://www.oracle.com/scm/) page covers Oracle Fusion Cloud Supply Chain and Manufacturing. Its FAQ says it supports inventory and warehouse operations \"through Inventory Management, Advanced Inventory Management, Mobile Inventory, Inventory Shortage Workbench, RFID for Replenishment, Warehouse Management, and warehouse operations workspaces.\"\n\n## Moving from EBS to Fusion\n\nThe [Oracle E-Business Suite Applications](https://www.oracle.com/applications/ebusiness/) page says: \"Oracle Cloud ERP provides one complete solution for Oracle E-Business Suite customers, empowering finance with the flexibility and innovation needed to rapidly adapt to change.\" The page links to a section called Move from Oracle E-Business Suite to Oracle Fusion Cloud ERP.\n\nCourse note: a move from one system to another is often called a rollout or migration. Data such as suppliers and items is moved across. Users learn new screens. Lesson 1 noted that cloud software is updated several times a year, so training never fully stops.\n\n## Two sets of manuals\n\nCourse note: Oracle's documentation for the two families sits in different places on docs.oracle.com. EBS 12.2 manuals use web addresses with cd/E26401_01. The Fusion Cloud pages this course uses have a release folder, 26d, in their web address. When you search, check which family and release a page belongs to before you follow it.\n\nSome ideas carry over. Both families talk about requisitions, purchase orders, receipts, invoice matching and supplier records. Module 2 uses pages from both families side by side, labelled EBS or Fusion.\n\n## If this is your background\n\nCourse suggestion: if your background is Oracle EBS inventory support, list the forms and reports you know, such as items, min-max planning and cycle counts. Module 3 uses the EBS Inventory guide, so you can check your knowledge against it. Then look up the Fusion page for the same task.\n\nCourse suggestion: if you used NHS eProcurement screens during an Oracle Fusion rollout, note the tasks you did as a user: raising requests, checking approvals and booking receipts. These map to the Fusion requisition and receipt pages in Module 2.\n\n## Why it matters for jobs\n\nOracle's [Oracle Certification](https://www.oracle.com/education/certification/) page lists certifications for both families. They include Oracle Fusion Cloud Procurement 2026 Implementation Professional and, under Oracle E-Business Suite, Oracle E-Business Suite R12.1 Purchasing Essentials and Oracle E-Business Suite R12.1 Inventory Essentials. Module 4 covers these routes.\n\nCourse suggestion: in a CV or interview, name the family (EBS or Fusion), the modules and your role. For example: EBS Inventory, support analyst; or Fusion Self-Service Procurement, end user.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find out which ERP family your organisation uses for purchasing and finance.\n2. Ask where the local user guides live, and check their dates against the last system update.\n3. If a change of system is planned, ask how you will be trained and who your superuser is.\n4. Keep a list of the tasks you do in the system. It helps with handovers and job applications.\n\n**In a corporate office:**\n\n1. Note the ERP family, release and modules your team uses.\n2. Bookmark the matching Oracle documentation pages, not pages for another release.\n3. During a migration, log any screen that works differently from the old system.\n4. Share that log with the project or support team.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Oracle E-Business Suite (EBS)",
+       "definition": "Oracle's long-running suite of business applications, which Oracle says builds on a 30-year history (Oracle)."
+      },
+      {
+       "term": "Oracle Fusion Cloud ERP",
+       "definition": "Oracle's cloud ERP suite with automatic updates (Oracle)."
+      },
+      {
+       "term": "Oracle Fusion Cloud Procurement",
+       "definition": "Oracle's cloud product that automates procure-to-pay, sourcing and supplier management (Oracle)."
+      },
+      {
+       "term": "Oracle Fusion Cloud Supply Chain and Manufacturing",
+       "definition": "Oracle's cloud suite of supply chain applications, which includes inventory and warehouse operations (Oracle)."
+      },
+      {
+       "term": "Rollout",
+       "definition": "In this course: putting a new system into use across an organisation, including moving data and training users."
+      },
+      {
+       "term": "Release",
+       "definition": "In this course: a version of the software and its manuals, such as EBS 12.2."
+      }
+     ],
+     "example": "A made-up support analyst looks up how to approve requisitions:\n\n1. She checks which system the user is on: Fusion Cloud, not EBS. Why: the two families have different manuals.\n2. She opens the Fusion page in the current release folder. Why: cloud software changes several times a year.\n3. She compares it with the EBS steps she knows. Why: both families use requisitions and approvals.\n4. She notes the differences in her team's guide. Why: shared notes help users during a rollout.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Oracle E-Business Suite Applications",
+       "url": "https://www.oracle.com/applications/ebusiness/",
+       "source": "Oracle",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Our Commitment to Oracle E-Business Suite Continues",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Procurement Cloud",
+       "url": "https://www.oracle.com/erp/procurement/",
+       "source": "Oracle",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Oracle Fusion Cloud Procurement FAQs",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Supply Chain Management (SCM)",
+       "url": "https://www.oracle.com/scm/",
+       "source": "Oracle",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10
+      },
+      {
+       "type": "practice task",
+       "title": "Compare EBS and Fusion",
+       "instructions": "Make a two-column table, one column for Oracle E-Business Suite and one for Oracle Fusion Cloud. Using the Oracle pages in this lesson, fill in rows for: where it runs, the procurement products named, the inventory products named and where its manuals live. Then add one row for what you already know from your own work, using made-up examples only.",
+       "doneWhen": "Your table has at least five rows and each fact links to the Oracle page it came from.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many years of history does Oracle say E-Business Suite builds on?",
+       "kind": "choice",
+       "options": [
+        "30",
+        "5",
+        "100",
+        "2"
+       ],
+       "answer": "30",
+       "explain": "The page says it builds on a 30-year history of innovation."
+      },
+      {
+       "question": "What does Oracle say Fusion Cloud Procurement automates?",
+       "kind": "choice",
+       "options": [
+        "Procure-to-pay, sourcing, and supplier management",
+        "Payroll only",
+        "Patient records",
+        "Building maintenance only"
+       ],
+       "answer": "Procure-to-pay, sourcing, and supplier management",
+       "explain": "The procurement page says it automates procure-to-pay, sourcing, and supplier management."
+      },
+      {
+       "question": "Which Fusion product family supports inventory and warehouse operations?",
+       "kind": "choice",
+       "options": [
+        "Oracle Fusion Cloud Supply Chain and Manufacturing",
+        "Oracle Fusion Cloud Risk Management",
+        "Oracle E-Business Suite Payables",
+        "Oracle Certification"
+       ],
+       "answer": "Oracle Fusion Cloud Supply Chain and Manufacturing",
+       "explain": "The SCM page FAQ says it supports inventory and warehouse operations."
+      },
+      {
+       "question": "Which group on the EBS page includes iProcurement and Purchasing?",
+       "kind": "choice",
+       "options": [
+        "Procurement",
+        "Human Capital Management",
+        "Service",
+        "Projects"
+       ],
+       "answer": "Procurement",
+       "explain": "The EBS products list puts them under Procurement."
+      },
+      {
+       "question": "Why should you check the release of an Oracle manual?",
+       "kind": "choice",
+       "options": [
+        "Different families and releases have different pages",
+        "Old manuals are illegal",
+        "Manuals are only for managers",
+        "Releases never change"
+       ],
+       "answer": "Different families and releases have different pages",
+       "explain": "Course note: EBS and Fusion manuals sit in different places, and cloud releases change."
+      },
+      {
+       "question": "Which certification is listed under Oracle E-Business Suite on the Oracle Certification page?",
+       "kind": "choice",
+       "options": [
+        "Oracle E-Business Suite R12.1 Inventory Essentials",
+        "CIPS Level 4 Diploma",
+        "ITIL 4 Foundation",
+        "PRINCE2 Foundation"
+       ],
+       "answer": "Oracle E-Business Suite R12.1 Inventory Essentials",
+       "explain": "The Oracle Certification page lists it."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Describe, in four sentences, the difference between Oracle E-Business Suite and Oracle Fusion Cloud, and say which one you know best.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Master data: suppliers, items and cost centres",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain what master data is.",
+      "By the end you can describe the checks Oracle Fusion runs on new suppliers.",
+      "By the end you can explain the difference between Master level and organisation level item attributes.",
+      "By the end you can explain what a cost centre is."
+     ],
+     "details": "## What master data is\n\nCourse note: master data is the shared reference data that every transaction uses. Examples are supplier records, item records and cost centres. A purchase order points to a supplier, lists items and charges a cost centre. If any of these records is wrong, every transaction that uses it is wrong too.\n\nOracle's [What Is ERP?](https://www.oracle.com/erp/what-is-erp/) page shows why this matters. In its car parts example, a part is identified the same way everywhere, by name, size, material, supplier part number, cost and specification. Without that, it would be hard to know how much is spent on the part.\n\n## Suppliers\n\nOracle Fusion Cloud's [Overview of Suppliers](https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview-of-suppliers.html) page describes a Supplier Administrator's work area. It says: \"Supplier Administrators use the Suppliers Work Area Overview page to perform day-to-day supplier maintenance and administration activities.\"\n\nThe page lists reports that highlight issues. One is Incomplete Suppliers, which lists suppliers created in the past 30, 60 or 90 days with no active addresses or contacts. The page says: \"An active address is required to procure from a supplier.\"\n\n**Duplicates.** The [Duplicate Supplier Check](https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/duplicate-supplier-check.html) page says: \"When a supplier is created, and during the supplier registration approval process, the application performs checks to avoid adding duplicate suppliers.\" It adds: \"During the supplier registration approval process, approvers also see probable supplier matches and reject requests that are found to be duplicates.\"\n\n**Audit history.** The [Overview of Supplier Audit History](https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview-of-supplier-audit-history.html) page says: \"Supplier Audit History allows tracking and reporting of changes made to supplier profile information to support internal audit controls and governance as well as external regulatory compliance such as SOX.\" Course note: the point for any office is that changes to supplier records should leave a trail.\n\nSupplier bank details are the most sensitive part of a supplier record. Module 4 covers bank-detail change fraud.\n\n## Items\n\nThe EBS release 12.2 [Oracle Inventory User's Guide: Overview of Items](https://docs.oracle.com/cd/E26401_01/doc.122/e48820/T291651T298833.htm) section says: \"You can define and control items that you stock in inventory. Once defined, you assign items to organizations.\"\n\nIts steps include: \"Use templates and existing items (copying items) to define items in the master organization.\" Then \"Enable the item in other organizations.\"\n\nThe guide explains two levels of control. It says: \"Attributes at the Master level are the same across all organizations, giving you centralized control over the values assigned.\" Its example is the unit of measure. If it is held at the Master level, the unit of measure is always the same for the item, in every organisation.\n\nCourse note: unit of measure errors cause real problems. If one site counts gloves in boxes and another counts single gloves, stock and spend reports stop making sense.\n\n## Cost centres\n\nOracle Fusion Cloud's [Cost Centers and Departments](https://docs.oracle.com/en/cloud/saas/applications-common/26d/faesc/cost-centers-and-departments.html) page says: \"A cost center represents the smallest segment of an organization for which you collect and report costs.\"\n\nIt adds: \"A cost center represents the destination or function of an expense rather than the nature of the expense which is represented by the natural account.\" Its example is a sales cost centre, which shows the expense goes to the sales department.\n\nCourse note: in plain words, the cost centre says who spent the money, and the natural account says what it was spent on. A requisition for paper from a ward might charge the ward's cost centre and a stationery account.\n\n## Keeping master data clean\n\nCourse suggestion: four habits help.\n\n1. Search before you create. A new supplier or item may already exist under a slightly different name.\n2. Use the agreed naming rules, such as full legal names for suppliers.\n3. Never change bank details without the proper check. Module 4 shows how.\n4. Review reports such as Incomplete Suppliers on a regular cycle.\n\n## Why it matters for jobs\n\nThe [Overview of Suppliers](https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview-of-suppliers.html) page names a Supplier Administrator role. The [Procurement Cloud](https://www.oracle.com/erp/procurement/) FAQ lists supplier managers among typical users. Course suggestion: if your background is Oracle EBS inventory support, item setup and attribute control are skills you can describe in an interview, using the terms from the guide.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Before asking for a new supplier, search the system for the name and any trading names.\n2. Check that catalogue items use the right unit of measure before you order.\n3. Check that each requisition charges the right cost centre for your ward or department.\n4. Report any duplicate or out-of-date record to the team that owns master data.\n\n**In a corporate office:**\n\n1. Find out who owns supplier, item and cost centre records.\n2. Follow the request form for new records rather than asking for a quick fix.\n3. Run or ask for an incomplete or duplicate records report once a month.\n4. Keep a log of master data issues and how they were fixed.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Master data",
+       "definition": "In this course: shared reference records, such as suppliers, items and cost centres, that transactions use."
+      },
+      {
+       "term": "Supplier Administrator",
+       "definition": "The Oracle Fusion user who carries out day-to-day supplier maintenance and administration (Oracle documentation)."
+      },
+      {
+       "term": "Duplicate supplier check",
+       "definition": "Checks run when a supplier is created, and during registration approval, to avoid adding duplicate suppliers (Oracle documentation)."
+      },
+      {
+       "term": "Supplier audit history",
+       "definition": "Tracking and reporting of changes made to supplier profile information (Oracle documentation)."
+      },
+      {
+       "term": "Master level attribute",
+       "definition": "An item attribute that is the same across all organisations (Oracle documentation, EBS)."
+      },
+      {
+       "term": "Cost centre",
+       "definition": "The smallest segment of an organisation for which you collect and report costs (Oracle documentation)."
+      },
+      {
+       "term": "Natural account",
+       "definition": "The part of the account code that shows the nature of an expense (Oracle documentation)."
+      }
+     ],
+     "example": "A made-up request to add a supplier called 'Sample Medical Supplies Ltd':\n\n1. The clerk searches for Sample Medical and finds 'Sample Medical Ltd' already set up. Why: Oracle runs duplicate checks because duplicates cause errors.\n2. She asks the master data team whether it is the same company. Why: approvers reject requests found to be duplicates.\n3. The team confirms it is a different company, so a new record is made with an active address. Why: Oracle says an active address is required to procure from a supplier.\n4. The change is visible in the audit history. Why: supplier audit history supports internal audit controls.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Overview of Suppliers",
+       "url": "https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview-of-suppliers.html",
+       "source": "Oracle documentation (Fusion Cloud, release 26D)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Duplicate Supplier Check",
+       "url": "https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/duplicate-supplier-check.html",
+       "source": "Oracle documentation (Fusion Cloud, release 26D)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "How it Works",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Overview of Supplier Audit History",
+       "url": "https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/overview-of-supplier-audit-history.html",
+       "source": "Oracle documentation (Fusion Cloud, release 26D)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Oracle Inventory User's Guide",
+       "url": "https://docs.oracle.com/cd/E26401_01/doc.122/e48820/T291651T298833.htm",
+       "source": "Oracle documentation (E-Business Suite 12.2)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Master Level vs. Organization Level",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Cost Centers and Departments",
+       "url": "https://docs.oracle.com/en/cloud/saas/applications-common/26d/faesc/cost-centers-and-departments.html",
+       "source": "Oracle documentation (Fusion Cloud, release 26D)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Cost Centers",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Check made-up master data",
+       "instructions": "You get this made-up list: (1) supplier 'Demo Catering Ltd', no address; (2) supplier 'Demo Catering Limited', active address; (3) item 'Gloves nitrile medium', unit of measure box of 100 at one site and each at another; (4) requisition for printer paper charged to the pharmacy cost centre by a ward clerk. For each line, write the issue and who you would ask to fix it.",
+       "doneWhen": "You have named a possible duplicate, a missing address, a unit of measure mismatch and a possible wrong cost centre.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does Oracle Fusion say is required to procure from a supplier?",
+       "kind": "choice",
+       "options": [
+        "An active address",
+        "A fax number",
+        "A paper contract",
+        "A second bank account"
+       ],
+       "answer": "An active address",
+       "explain": "The Overview of Suppliers page says an active address is required."
+      },
+      {
+       "question": "When does Oracle Fusion run duplicate supplier checks?",
+       "kind": "choice",
+       "options": [
+        "When a supplier is created and during registration approval",
+        "Only once a year",
+        "Only when paying invoices",
+        "Never"
+       ],
+       "answer": "When a supplier is created and during registration approval",
+       "explain": "The Duplicate Supplier Check page says this."
+      },
+      {
+       "question": "What does supplier audit history track?",
+       "kind": "choice",
+       "options": [
+        "Changes made to supplier profile information",
+        "Staff holidays",
+        "Stock levels",
+        "Exam results"
+       ],
+       "answer": "Changes made to supplier profile information",
+       "explain": "The page says it tracks and reports changes to supplier profile information."
+      },
+      {
+       "question": "In EBS, what happens to an attribute held at the Master level?",
+       "kind": "choice",
+       "options": [
+        "It is the same across all organisations",
+        "Each organisation sets its own value",
+        "It is deleted",
+        "It applies only to suppliers"
+       ],
+       "answer": "It is the same across all organisations",
+       "explain": "The guide says Master level attributes are the same across all organizations."
+      },
+      {
+       "question": "What does Oracle say a cost centre represents?",
+       "kind": "choice",
+       "options": [
+        "The smallest segment of an organisation for which you collect and report costs",
+        "The nature of an expense",
+        "A supplier's bank account",
+        "A stock location"
+       ],
+       "answer": "The smallest segment of an organisation for which you collect and report costs",
+       "explain": "The Cost Centers and Departments page says this."
+      },
+      {
+       "question": "What shows the nature of an expense, according to Oracle?",
+       "kind": "choice",
+       "options": [
+        "The natural account",
+        "The cost centre",
+        "The supplier site",
+        "The item number"
+       ],
+       "answer": "The natural account",
+       "explain": "The page says the nature of the expense is represented by the natural account."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Explain, with one made-up example, why a duplicate supplier record could cause problems.",
+       "criterion": ""
+      },
+      {
+       "id": "m1-d4",
+       "question": "Explain the difference between a cost centre and a natural account in two sentences.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers what ERP is, Oracle E-Business Suite and Oracle Fusion Cloud, and master data. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Describe an ERP you know",
+       "instructions": "Using only made-up details, describe one ERP setup: its family (EBS or Fusion Cloud), the modules used for buying, stock and paying, one supplier record, one item record and one cost centre.",
+       "doneWhen": "Your description covers all six parts and uses only made-up names and data.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which definition of ERP does Oracle give?",
+       "kind": "choice",
+       "options": [
+        "Software organisations use to manage day-to-day business activities",
+        "A UK procurement law",
+        "A type of stocktake",
+        "A payment card"
+       ],
+       "answer": "Software organisations use to manage day-to-day business activities",
+       "explain": "Oracle's What Is ERP page defines it this way.",
+       "topic": "What ERP is"
+      },
+      {
+       "question": "What does Oracle say ERP systems tie together?",
+       "kind": "choice",
+       "options": [
+        "A multitude of business processes",
+        "Only payroll and pensions",
+        "Websites and adverts",
+        "Printers and scanners"
+       ],
+       "answer": "A multitude of business processes",
+       "explain": "The page says ERP systems tie together a multitude of business processes.",
+       "topic": "What ERP is"
+      },
+      {
+       "question": "What does Oracle's ERP page compare ERP to?",
+       "kind": "choice",
+       "options": [
+        "The central nervous system of an enterprise",
+        "A filing cabinet",
+        "A single spreadsheet",
+        "A phone book"
+       ],
+       "answer": "The central nervous system of an enterprise",
+       "explain": "The ERP page says an ERP system acts as the central nervous system of an enterprise.",
+       "topic": "What ERP is"
+      },
+      {
+       "question": "Which benefit does Oracle list that links to controls?",
+       "kind": "choice",
+       "options": [
+        "Reduced risk through improved data integrity and financial controls",
+        "No need for approvals",
+        "Free suppliers",
+        "No audits"
+       ],
+       "answer": "Reduced risk through improved data integrity and financial controls",
+       "explain": "This benefit is in Oracle's list.",
+       "topic": "What ERP is"
+      },
+      {
+       "question": "Which business area does Oracle say ERP supports alongside finance?",
+       "kind": "choice",
+       "options": [
+        "Human resources",
+        "Weather forecasting",
+        "Broadcasting",
+        "Clinical diagnosis"
+       ],
+       "answer": "Human resources",
+       "explain": "Oracle says ERP systems support human resources.",
+       "topic": "What ERP is"
+      },
+      {
+       "question": "How often does Oracle say a cloud provider updates the software?",
+       "kind": "choice",
+       "options": [
+        "Several times a year",
+        "Every 20 years",
+        "Never",
+        "Only when asked"
+       ],
+       "answer": "Several times a year",
+       "explain": "The page says several times a year.",
+       "topic": "What ERP is"
+      },
+      {
+       "question": "In the made-up glove example, which ERP area booked the gloves into stock?",
+       "kind": "choice",
+       "options": [
+        "Inventory",
+        "HR",
+        "Sourcing",
+        "Payroll"
+       ],
+       "answer": "Inventory",
+       "explain": "Inventory handles stock.",
+       "topic": "What ERP is"
+      },
+      {
+       "question": "Which EBS product group includes Sourcing and Supplier Lifecycle Management?",
+       "kind": "choice",
+       "options": [
+        "Procurement",
+        "Service",
+        "Projects",
+        "Manufacturing"
+       ],
+       "answer": "Procurement",
+       "explain": "The EBS products list puts them under Procurement.",
+       "topic": "Oracle E-Business Suite and Oracle Fusion Cloud"
+      },
+      {
+       "question": "What does Oracle say Fusion Cloud ERP includes to stay current?",
+       "kind": "choice",
+       "options": [
+        "Automatic updates",
+        "Manual upgrades every 10 years",
+        "Paper forms",
+        "No updates"
+       ],
+       "answer": "Automatic updates",
+       "explain": "The ERP page says automatic updates to stay current.",
+       "topic": "Oracle E-Business Suite and Oracle Fusion Cloud"
+      },
+      {
+       "question": "What does Oracle say Fusion Cloud Procurement is used to govern?",
+       "kind": "choice",
+       "options": [
+        "How an organisation sources, contracts, requests, purchases, receives and settles goods and services",
+        "Staff rotas",
+        "Clinical audits",
+        "Building security"
+       ],
+       "answer": "How an organisation sources, contracts, requests, purchases, receives and settles goods and services",
+       "explain": "The procurement FAQ says this.",
+       "topic": "Oracle E-Business Suite and Oracle Fusion Cloud"
+      },
+      {
+       "question": "Which Oracle page links to a section on moving from EBS to Fusion Cloud ERP?",
+       "kind": "choice",
+       "options": [
+        "Oracle E-Business Suite Applications",
+        "Cost Centers and Departments",
+        "Duplicate Supplier Check",
+        "Overview of Suppliers"
+       ],
+       "answer": "Oracle E-Business Suite Applications",
+       "explain": "The EBS page links to Move from Oracle E-Business Suite to Oracle Fusion Cloud ERP.",
+       "topic": "Oracle E-Business Suite and Oracle Fusion Cloud"
+      },
+      {
+       "question": "Which release of the EBS Inventory guide does this course use?",
+       "kind": "choice",
+       "options": [
+        "12.2",
+        "26D",
+        "11i only",
+        "3.0"
+       ],
+       "answer": "12.2",
+       "explain": "The course uses the release 12.2 guide.",
+       "topic": "Oracle E-Business Suite and Oracle Fusion Cloud"
+      },
+      {
+       "question": "Which inventory capability does the Fusion SCM FAQ name?",
+       "kind": "choice",
+       "options": [
+        "Inventory Shortage Workbench",
+        "Patient Administration",
+        "Payroll Engine",
+        "Clinical Coding"
+       ],
+       "answer": "Inventory Shortage Workbench",
+       "explain": "The FAQ lists Inventory Shortage Workbench.",
+       "topic": "Oracle E-Business Suite and Oracle Fusion Cloud"
+      },
+      {
+       "question": "Which certification does the Oracle Certification page list for Fusion procurement?",
+       "kind": "choice",
+       "options": [
+        "Oracle Fusion Cloud Procurement 2026 Implementation Professional",
+        "CIPS Level 2 Certificate",
+        "ITIL 4 Foundation",
+        "Lean Six Sigma Green Belt"
+       ],
+       "answer": "Oracle Fusion Cloud Procurement 2026 Implementation Professional",
+       "explain": "The Oracle Certification page lists it.",
+       "topic": "Oracle E-Business Suite and Oracle Fusion Cloud"
+      },
+      {
+       "question": "Which report lists suppliers with no active addresses or contacts?",
+       "kind": "choice",
+       "options": [
+        "Incomplete Suppliers",
+        "Reorder Point Report",
+        "Cycle Count Report",
+        "Trial Balance"
+       ],
+       "answer": "Incomplete Suppliers",
+       "explain": "The Overview of Suppliers page names the Incomplete Suppliers report.",
+       "topic": "Master data: suppliers, items and cost centres"
+      },
+      {
+       "question": "Who sees probable supplier matches during registration approval?",
+       "kind": "choice",
+       "options": [
+        "Approvers",
+        "Suppliers only",
+        "Auditors only",
+        "Nobody"
+       ],
+       "answer": "Approvers",
+       "explain": "The Duplicate Supplier Check page says approvers see probable matches.",
+       "topic": "Master data: suppliers, items and cost centres"
+      },
+      {
+       "question": "Which item attribute does the EBS guide use as its example of Master level control?",
+       "kind": "choice",
+       "options": [
+        "Unit of measure",
+        "Supplier bank account",
+        "Cost centre",
+        "Approval limit"
+       ],
+       "answer": "Unit of measure",
+       "explain": "The guide uses unit of measure as the example.",
+       "topic": "Master data: suppliers, items and cost centres"
+      },
+      {
+       "question": "What does a cost centre show about an expense?",
+       "kind": "choice",
+       "options": [
+        "Its destination or function",
+        "Its nature",
+        "Its supplier",
+        "Its VAT rate"
+       ],
+       "answer": "Its destination or function",
+       "explain": "Oracle says a cost centre represents the destination or function of an expense.",
+       "topic": "Master data: suppliers, items and cost centres"
+      },
+      {
+       "question": "In EBS, where are items defined first?",
+       "kind": "choice",
+       "options": [
+        "In the master organisation",
+        "On the supplier's website",
+        "In the payroll module",
+        "In a spreadsheet"
+       ],
+       "answer": "In the master organisation",
+       "explain": "The guide says to define items in the master organization, then enable them in other organizations.",
+       "topic": "Master data: suppliers, items and cost centres"
+      },
+      {
+       "question": "What does supplier audit history support, according to Oracle?",
+       "kind": "choice",
+       "options": [
+        "Internal audit controls and governance",
+        "Faster stock deliveries",
+        "Lower prices",
+        "Staff training"
+       ],
+       "answer": "Internal audit controls and governance",
+       "explain": "The page says it supports internal audit controls and governance.",
+       "topic": "Master data: suppliers, items and cost centres"
+      },
+      {
+       "question": "In the made-up Sample Medical example, what did the clerk do first?",
+       "kind": "choice",
+       "options": [
+        "Searched for the supplier name",
+        "Created the supplier at once",
+        "Paid the invoice",
+        "Changed the bank details"
+       ],
+       "answer": "Searched for the supplier name",
+       "explain": "The example starts with a search.",
+       "topic": "Master data: suppliers, items and cost centres"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

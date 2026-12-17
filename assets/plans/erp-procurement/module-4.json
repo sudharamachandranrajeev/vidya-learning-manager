@@ -1,0 +1,1004 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "ERP and procurement",
+  "goal": "Work confidently with ERP systems and buying processes: Oracle basics, purchase-to-pay, stock control, UK public procurement rules and fraud checks.",
+  "overview": {
+   "job": "Procurement, purchasing, finance, stores or ERP support roles in the NHS or elsewhere",
+   "personSpec": [
+    "Explains what ERP is and how Oracle E-Business Suite and Oracle Fusion Cloud are used",
+    "Follows purchase-to-pay: requisitions, purchase orders, goods receipt, invoices and three-way match",
+    "Applies approvals and segregation of duties",
+    "Manages stock with reorder points, min-max levels and stocktakes",
+    "Knows Procurement Act 2023 basics and checks supplier bank-detail changes against fraud"
+   ],
+   "entryLevel": "No procurement qualification needed. Ordering or ERP experience helps.",
+   "hours": 15,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 3 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Read your employer's financial procedures and scheme of delegation, learn who your local counter fraud specialist is, and ask for read-only access to see how orders flow in your ERP.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. UK public procurement, fraud awareness and career routes",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers UK public procurement under the Procurement Act 2023 (in force since 24 February 2025), including thresholds, frameworks and how NHS England applies the rules. It explains mandate and invoice fraud using NHS Counter Fraud Authority guidance and videos. It ends with career routes: CIPS Levels 2 to 4 with official fees and VAT status, and Oracle certifications. Sources are GOV.UK, legislation.gov.uk, NHS England, the NHS Counter Fraud Authority, CIPS and Oracle, checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "The Procurement Act 2023 and thresholds",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can say when the Procurement Act 2023 came into force and where it applies.",
+      "By the end you can name the four objectives in section 12.",
+      "By the end you can read the current thresholds table.",
+      "By the end you can explain how NHS England uses frameworks and the Provider Selection Regime."
+     ],
+     "details": "## A new law for public buying\n\nGOV.UK's [Transforming Public Procurement](https://www.gov.uk/government/collections/transforming-public-procurement) page says: \"The Procurement Act 2023 came into force on 24 February 2025.\"\n\nThe Government Commercial Function's [The Procurement Act 2023: A short guide for suppliers (HTML)](https://www.gov.uk/government/publications/procurement-act-2023-short-guides/the-procurement-act-2023-a-short-guide-for-suppliers-html) says: \"On 24 February 2025, the rules that shape how public bodies buy goods and services changed.\" It says the changes matter to anyone supplying public bodies, and it lists the NHS among them, alongside government departments, local authorities, universities and schools.\n\nThe full text of the Act is on [Procurement Act 2023](https://www.legislation.gov.uk/ukpga/2023/54/contents). Module 1 of the official learning, [Module 1: Scope, definitions and general principles](https://www.gov.uk/government/publications/the-official-procurement-act-2023-e-learning/module-1-scope-definitions-and-general-principles), explains where it applies: \"The Procurement Act 2023 applies to contracting authorities in England, Wales, Northern Ireland and to contracting authorities with reserved functions carrying out procurement in Scotland.\" It adds: \"Scotland will maintain its own procurement legislation which will apply to devolved Scottish authorities.\"\n\n## What the Act asks buyers to keep in mind\n\nSection 12 of the Act, on legislation.gov.uk ([Procurement Act 2023](https://www.legislation.gov.uk/ukpga/2023/54/section/12)), says that in a covered procurement a contracting authority \"must have regard to the importance of\" four things:\n\n- delivering value for money;\n- maximising public benefit;\n- sharing information so suppliers and others can understand its procurement policies and decisions;\n- acting, and being seen to act, with integrity.\n\nIt also says a contracting authority \"must treat suppliers the same unless a difference between the suppliers justifies different treatment.\" And it must consider whether barriers faced by small and medium-sized enterprises (SMEs) can be removed or reduced.\n\n## Key changes for suppliers\n\nThe short guide lists changes, including:\n\n- a new competitive flexible procedure;\n- commercial frameworks that are more open, so suppliers are not shut out for long periods;\n- 30-day payment terms on a broader range of public sector contracts;\n- a new Procurement Review Unit (PRU) for oversight.\n\nOn Find a Tender, the central digital platform, the guide says: \"Yes. Find a Tender is free to use for everyone.\"\n\n## Thresholds\n\nMost of the Act applies to contracts at or above set values. GOV.UK's [Guidance: Thresholds (HTML)](https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-define-phase/guidance-thresholds-html) guidance says a contract is only a public contract where it is not exempted and \"has an estimated value (including VAT)\" of not less than the threshold amounts in Schedule 1.\n\nThe guidance lists the thresholds, including VAT. The first three rows below apply from 1 January 2026 to 31 December 2027. The light touch thresholds are not set by the GPA, and the guidance says they are not subject to change every two years. Examples:\n\n| Type of contract | Threshold (including VAT) |\n|---|---|\n| Goods or services to a central government authority | £135,018 |\n| Goods or services to a sub-central government authority | £207,720 |\n| Works contract | £5,193,000 |\n| All other light touch contracts | £663,540 |\n\nThe guidance explains: \"The revised threshold then takes effect from 1 January of every even year.\" The [PPN 023: 2026 Threshold Amounts (HTML)](https://www.gov.uk/government/publications/ppn-023-2026-threshold-amounts/ppn-023-2026-threshold-amounts-html) note says: \"The new threshold amounts do not affect any procurement commenced before 1 January 2026.\"\n\nCourse note: which row applies depends on the type of contract and the type of authority. Your procurement team decides this. Below the thresholds, the guidance says certain contracts are covered by the below-threshold provisions in Part 6.\n\n## Frameworks\n\nModule 5 of the official learning, [Module 5: Frameworks and dynamic markets](https://www.gov.uk/government/publications/the-official-procurement-act-2023-e-learning/module-5-frameworks-and-dynamic-markets), says frameworks have been retained in the Act. They are contracts between a contracting authority and one or more suppliers that provide for the future award of contracts, called call-offs. It also says: \"Open frameworks can run for a maximum duration of 8 years\".\n\n## NHS procurement\n\nNHS England's [Procurement](https://www.england.nhs.uk/nhs-commercial/nhs-england-procurement/) page explains how the rules apply to its own buying. It says: \"NHS England procurement activity commenced on or after 24 February 2025 is generally governed by the Procurement Act 2023 and the Procurement Regulations 2024.\"\n\nFor health care services there is a separate regime: \"The Provider Selection Regime (PSR) applies when relevant authorities arrange healthcare services in England.\" The page adds: \"The PSR does not apply to goods or non-healthcare services, except where the rules for a mixed procurement result in the PSR applying.\"\n\nOn frameworks, it says: \"Framework agreements are a commonly used route to market across the NHS.\" And: \"Since 1 April 2024, NHS trusts and foundation trusts have been required through the NHS Standard Contract to use nationally accredited frameworks, or frameworks hosted by accredited hosts pending framework accreditation, where the relevant requirement is covered.\"\n\nIt also names its system: \"Atamis is NHS England’s e-sourcing system.\"\n\n## Videos and learning\n\nThe Government Commercial Function's [The Official Transforming Public Procurement Knowledge Drops](https://www.gov.uk/guidance/the-official-transforming-public-procurement-knowledge-drops) page links short videos. They were published on 5 December 2023, before the Act came into force, so check later guidance for changes. The [The Official Procurement Act 2023 learning modules](https://www.gov.uk/government/publications/the-official-procurement-act-2023-e-learning) page says: \"The e-Learning modules are only available via registration with the Government Commercial College (GCC).\" The modules linked in this lesson are also published as web pages on GOV.UK that anyone can read.\n\n## Why it matters for jobs\n\nThe e-learning page says it is aimed at all operational procurement staff, including staff who run tenders, let contracts or manage suppliers. Course suggestion: if your background includes procurement filing, you already know the records a tender leaves behind. Link that to the Act's aims of sharing information and acting with integrity.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Before buying something new, ask procurement whether a framework or contract already covers it.\n2. Give procurement an honest estimate of total value, including VAT, over the life of the need.\n3. Never split one need into smaller orders to stay under a limit.\n4. Keep quotes and approvals with the requisition.\n\n**In a corporate office:**\n\n1. If you sell to public bodies, register on Find a Tender and set alerts.\n2. Read the short guide for suppliers before bidding.\n3. Note contract values, start dates and payment terms for each public contract.\n4. Check thresholds against the current GOV.UK guidance, not old notes.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Procurement Act 2023",
+       "definition": "The UK law on public procurement that came into force on 24 February 2025 (GOV.UK)."
+      },
+      {
+       "term": "Contracting authority",
+       "definition": "In this course: a public body that buys under the Act, such as an NHS trust or a government department."
+      },
+      {
+       "term": "Threshold",
+       "definition": "The estimated contract value, including VAT, at or above which a contract is a public contract, unless exempted (GOV.UK)."
+      },
+      {
+       "term": "Framework",
+       "definition": "A contract between a contracting authority and one or more suppliers that provides for the future award of contracts (GOV.UK)."
+      },
+      {
+       "term": "Find a Tender",
+       "definition": "The central digital platform, free to use for everyone (GOV.UK)."
+      },
+      {
+       "term": "Provider Selection Regime (PSR)",
+       "definition": "The regime that applies when relevant authorities arrange healthcare services in England (NHS England)."
+      },
+      {
+       "term": "Procurement Review Unit (PRU)",
+       "definition": "A unit established with responsibility for oversight of public procurement (GOV.UK)."
+      }
+     ],
+     "example": "A made-up trust needs new office chairs worth about £30,000 including VAT:\n\n1. The requester asks procurement whether a framework covers chairs. Why: NHS England says frameworks are a commonly used route to market.\n2. Procurement confirms the value is below the thresholds in the guidance. Why: the Act's standard rules apply at or above the thresholds.\n3. Procurement checks whether the below-threshold provisions in Part 6 apply, follows them and the trust's own rules, and records the decision. Why: the thresholds guidance says certain contracts below the thresholds are subject to Part 6.\n4. The order goes through the purchase-to-pay system. Why: Module 2 explains the PO route.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Transforming Public Procurement",
+       "url": "https://www.gov.uk/government/collections/transforming-public-procurement",
+       "source": "Government Commercial Function (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Procurement Act 2023: A short guide for suppliers (HTML)",
+       "url": "https://www.gov.uk/government/publications/procurement-act-2023-short-guides/the-procurement-act-2023-a-short-guide-for-suppliers-html",
+       "source": "Government Commercial Function (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "More flexibility",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Procurement Act 2023",
+       "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/12",
+       "source": "legislation.gov.uk",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Guidance: Thresholds (HTML)",
+       "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-define-phase/guidance-thresholds-html",
+       "source": "Cabinet Office (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "International agreements",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Procurement",
+       "url": "https://www.england.nhs.uk/nhs-commercial/nhs-england-procurement/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "How frameworks are used",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Module 1: Scope, definitions and general principles",
+       "url": "https://www.gov.uk/government/publications/the-official-procurement-act-2023-e-learning/module-1-scope-definitions-and-general-principles",
+       "source": "Government Commercial Function (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20
+      },
+      {
+       "type": "article",
+       "title": "Module 5: Frameworks and dynamic markets",
+       "url": "https://www.gov.uk/government/publications/the-official-procurement-act-2023-e-learning/module-5-frameworks-and-dynamic-markets",
+       "source": "Government Commercial Function (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20
+      },
+      {
+       "type": "article",
+       "title": "PPN 023: 2026 Threshold Amounts (HTML)",
+       "url": "https://www.gov.uk/government/publications/ppn-023-2026-threshold-amounts/ppn-023-2026-threshold-amounts-html",
+       "source": "Cabinet Office (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "The Official Transforming Public Procurement Knowledge Drops",
+       "url": "https://www.gov.uk/guidance/the-official-transforming-public-procurement-knowledge-drops",
+       "source": "Government Commercial Function (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "The Official Procurement Act 2023 learning modules",
+       "url": "https://www.gov.uk/government/publications/the-official-procurement-act-2023-e-learning",
+       "source": "Government Commercial Function (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "video",
+       "title": "Knowledge Drop for Contracting Authorities Part 1 of 6",
+       "url": "https://www.youtube.com/watch?v=UMln_FclCKM",
+       "source": "Government Commercial Function (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 14,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "video",
+       "title": "Knowledge Drop for Contracting Authorities Part 2 of 6 mp4",
+       "url": "https://www.youtube.com/watch?v=V5ow9FxibKE",
+       "source": "Government Commercial Function (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 8,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "video",
+       "title": "Knowledge Drop for Suppliers Part 1 of 3",
+       "url": "https://www.youtube.com/watch?v=7AqPVAKT-bg",
+       "source": "Government Commercial Function (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 18,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "practice task",
+       "title": "Read the thresholds",
+       "instructions": "Using the GOV.UK thresholds guidance, write down the threshold for: (1) goods to a central government authority, (2) goods to a sub-central government authority, (3) a works contract and (4) all other light touch contracts. Then for these made-up estimates say whether each is at or above the first threshold: £120,000, £135,018 and £150,000. Finally, write one sentence on why an honest total value matters.",
+       "doneWhen": "You listed £135,018, £207,720, £5,193,000 and £663,540, marked £120,000 below and the other two at or above, and wrote one sentence.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "When did the Procurement Act 2023 come into force?",
+       "kind": "choice",
+       "options": [
+        "24 February 2025",
+        "1 January 2023",
+        "1 April 2024",
+        "26 June 2026"
+       ],
+       "answer": "24 February 2025",
+       "explain": "GOV.UK says 24 February 2025."
+      },
+      {
+       "question": "Which is one of the section 12 objectives?",
+       "kind": "choice",
+       "options": [
+        "Delivering value for money",
+        "Choosing the nearest supplier",
+        "Paying in advance",
+        "Avoiding publication"
+       ],
+       "answer": "Delivering value for money",
+       "explain": "Section 12 lists delivering value for money."
+      },
+      {
+       "question": "What is the threshold for goods or services to a central government authority from 1 January 2026?",
+       "kind": "choice",
+       "options": [
+        "£135,018",
+        "£207,720",
+        "£5,193,000",
+        "£663,540"
+       ],
+       "answer": "£135,018",
+       "explain": "The thresholds guidance lists £135,018."
+      },
+      {
+       "question": "Do the thresholds include VAT?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No",
+        "Only for works",
+        "Only in Scotland"
+       ],
+       "answer": "Yes",
+       "explain": "The guidance gives thresholds including VAT."
+      },
+      {
+       "question": "Does the Provider Selection Regime apply to goods?",
+       "kind": "choice",
+       "options": [
+        "No, except where mixed procurement rules make it apply",
+        "Yes, always",
+        "Only for stationery",
+        "Only in Wales"
+       ],
+       "answer": "No, except where mixed procurement rules make it apply",
+       "explain": "NHS England says the PSR does not apply to goods or non-healthcare services, except in mixed procurements."
+      },
+      {
+       "question": "What does the short guide say about Find a Tender?",
+       "kind": "choice",
+       "options": [
+        "It is free to use for everyone",
+        "It costs £100 a year",
+        "It is only for NHS staff",
+        "It closed in 2025"
+       ],
+       "answer": "It is free to use for everyone",
+       "explain": "The guide says Find a Tender is free to use for everyone."
+      },
+      {
+       "question": "What is Atamis, according to NHS England?",
+       "kind": "choice",
+       "options": [
+        "NHS England's e-sourcing system",
+        "A law",
+        "A threshold",
+        "A CIPS exam"
+       ],
+       "answer": "NHS England's e-sourcing system",
+       "explain": "NHS England says Atamis is its e-sourcing system."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "Explain to a colleague in four sentences why splitting one need into several small orders is a problem.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Fraud awareness: mandate and invoice fraud",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain payment diversion, mandate and invoice fraud.",
+      "By the end you can spot red flags in a bank-detail change request.",
+      "By the end you can list the NHSCFA checks before changing bank details.",
+      "By the end you can describe what to do if you suspect fraud."
+     ],
+     "details": "## Payment diversion fraud\n\nThe NHS Counter Fraud Authority's guidance [Payment diversion fraud: Guidance for prevention and detection](https://cfa.nhs.uk/resources/downloads/guidance/fraud-awareness/quick-reference-guides/Payment-Diversion-Fraud.pdf) (July 2026, version 3.0) says: \"Payment diversion fraud is a term that encompasses several common fraud types, including mandate fraud, chief executive officer (CEO) fraud, business email compromise fraud, invoice fraud, and insider fraud.\"\n\nIt explains: \"Payment diversion fraud involves fraudsters creating false invoices, making requests for payment or altering payment instructions, to divert payments into their own bank accounts.\" It also says this guidance supersedes the earlier invoice and mandate fraud guidance.\n\nModule 2 covered insider fraud. This lesson covers mandate fraud and invoice fraud.\n\n## Mandate fraud\n\nThe guidance says: \"Mandate fraud is a common type of payment diversion fraud that occurs when someone attempts to get an organisation to change a direct debit, standing order, or bank transfer mandate, by claiming to be from a supplier they make regular payments to, to receive unauthorised payments.\"\n\nIt describes how it works. Fraudsters claim the supplier's bank details have changed. The request often stresses urgency, \"often during busy periods, for example yearend, or summer holidays to trigger quick compliance.\" Then: \"Once the bank mandate is updated, subsequent payments are diverted to the criminal’s bank account unnoticed.\"\n\n**Red flags** listed in the guidance include requests \"suggesting that there is an urgency in making the change of account details and processing payments due\", and emails where \"domain names may have been altered slightly to appear legitimate.\"\n\n**Prevention.** The guidance lists checks, including:\n\n- \"staff should always independently verify requests to change supplier details by using the established contact details already held on file.\"\n- \"if a call from an alleged supplier seems suspicious, staff should note the incoming number and call back using established contact details held on file\"\n- \"the supplier’s contact details should be taken from existing records held by the NHS organisation and not from information supplied in the change request\"\n- a bank account amendment form signed by the supplier's finance director or company secretary, as an extra layer depending on risk, with the details checked against existing records\n- \"to verify proposed new bank account details, use a Confirmation of Payee function, a real time check that makes sure the name on the bank account matches the intended payee.\"\n\n## Invoice fraud\n\nThe guidance says: \"Invoice fraud is a key component of payment diversion fraud, whereby a fraudster submits fake invoices to obtain payments that were not properly due.\" Its prevention list includes: \"payment systems that identify duplicate invoices should be a standard control\". It also says to check invoices for hidden fees, missed discounts, duplicate payments and VAT errors. Module 2 covered three-way matching, which is also listed: scrutinise purchase orders against goods received, and ensure they match invoices and payments.\n\n## If you suspect fraud\n\nThe guidance says: \"If payment diversion fraud is suspected, the NHS organisation’s escalation process must be followed.\" It adds: \"Immediate action is necessary to recover the NHS funds.\" It says the matter must be reported straight away to the Local Counter Fraud Specialist (LCFS) and the director of finance. Course note: use your organisation's reporting route, which your counter fraud pages will give.\n\n## How the system helps\n\nOracle Fusion Cloud's [Internal Supplier Profile Bank Account Change](https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/internal-supplier-profile-bank-account-change.html) page says: \"Approval is required for bank account changes made at the supplier, address, or site level.\" Changes made to bank accounts are routed for approval along with any supporting document. Course note: a system approval does not replace the call-back check. The approver should see evidence that the change was verified using contact details already on file.\n\n## Videos\n\nNHSCFA's [Videos and animations](https://cfa.nhs.uk/fraud-prevention/fraud-awareness-toolkit/videos-and-animations-toolkit) page lists short animations. Its text for Stop fraud in its tracks says: \"This animation shows an example of a mandate fraud (also known as payment diversion fraud) stopped by the quick thinking of an NHS employee, to support a wider message on fraud prevention.\" The page says its content is under the Open Government Licence v3.0, except where otherwise stated.\n\n## Why it matters for jobs\n\nThe guidance says organisations should make staff who change bank accounts, process or authorise invoices, or supervise these tasks aware of payment diversion fraud. Course suggestion: in any P2P, accounts payable or supplier master data role, knowing these checks is part of the job.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Never change supplier bank details from an email, letter or call alone.\n2. Call the supplier back using contact details already on file, not those in the request.\n3. Check for any recent change to the supplier's contact details.\n4. Report anything suspicious to your Local Counter Fraud Specialist through your local route.\n\n**In a corporate office:**\n\n1. Use a written procedure for every bank detail change, with a second person approving.\n2. Use Confirmation of Payee or a similar bank check where your bank offers it.\n3. Watch the first payment to new bank details closely.\n4. Train staff on urgent-request tactics before busy periods such as year-end.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Payment diversion fraud",
+       "definition": "Fraudsters creating false invoices, making payment requests or altering payment instructions to divert payments into their own bank accounts (NHSCFA)."
+      },
+      {
+       "term": "Mandate fraud",
+       "definition": "An attempt to get an organisation to change a direct debit, standing order or bank transfer mandate by claiming to be a regular supplier (NHSCFA)."
+      },
+      {
+       "term": "Invoice fraud",
+       "definition": "A fraudster submitting fake invoices to obtain payments that were not properly due (NHSCFA)."
+      },
+      {
+       "term": "Confirmation of Payee",
+       "definition": "A real-time check that the name on a bank account matches the intended payee (NHSCFA)."
+      },
+      {
+       "term": "Local Counter Fraud Specialist (LCFS)",
+       "definition": "In this course: the counter fraud contact in an NHS organisation, to whom NHSCFA says suspected payment diversion fraud must be reported."
+      },
+      {
+       "term": "Business email compromise",
+       "definition": "Cybercriminals taking over or spoofing a genuine employee or supplier email account to commit fraud (NHSCFA)."
+      }
+     ],
+     "example": "A made-up call that stops a fraud:\n\n1. A caller says he is from a regular supplier and asks to update bank details before tomorrow's payment run. Why: NHSCFA lists urgency as a red flag.\n2. The clerk notes the number and ends the call politely. Why: NHSCFA says to note the incoming number and call back using details on file.\n3. She calls the supplier on the number in the supplier record. The supplier says it has not changed banks. Why: the check uses established contact details, not those in the request.\n4. She reports the call through the local counter fraud route. Why: NHSCFA says suspected fraud must be escalated straight away.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Payment diversion fraud: Guidance for prevention and detection",
+       "url": "https://cfa.nhs.uk/resources/downloads/guidance/fraud-awareness/quick-reference-guides/Payment-Diversion-Fraud.pdf",
+       "source": "NHS Counter Fraud Authority",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20,
+       "section": "3. Mandate fraud",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Videos and animations",
+       "url": "https://cfa.nhs.uk/fraud-prevention/fraud-awareness-toolkit/videos-and-animations-toolkit",
+       "source": "NHS Counter Fraud Authority",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Stop fraud in its tracks",
+       "required": true
+      },
+      {
+       "type": "video",
+       "title": "Stop fraud in its tracks",
+       "url": "https://www.youtube.com/watch?v=cC_YHrWg374",
+       "source": "NHS Counter Fraud Authority (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 3,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "video",
+       "title": "Mandate fraud (short animation)",
+       "url": "https://www.youtube.com/watch?v=QL7UluZS2AY",
+       "source": "NHS Counter Fraud Authority (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 1,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "video",
+       "title": "Procurement fraud",
+       "url": "https://www.youtube.com/watch?v=9W6MVEi5G1Q",
+       "source": "NHS Counter Fraud Authority (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 1,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "video",
+       "title": "What is NHS fraud?",
+       "url": "https://www.youtube.com/watch?v=RMoykd6mmrw",
+       "source": "NHS Counter Fraud Authority (YouTube)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 3,
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "article",
+       "title": "Internal Supplier Profile Bank Account Change",
+       "url": "https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/internal-supplier-profile-bank-account-change.html",
+       "source": "Oracle documentation (Fusion Cloud, release 26D)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Check a supplier bank-detail change request",
+       "instructions": "This made-up organisation's financial year ends on 31 March. Made-up email received on 30 March: From accounts@demo-cateringltd.example (the supplier file shows demo-catering.example). Subject: URGENT bank change. Text: 'We have moved banks. Please update our details today so Friday's payment is not missed. New sort code 00-00-00, account 12345678. Call me on the number below to confirm.' List every red flag, then write the steps you would take, in order, before any change is made. Then write what you would record and who you would tell if the supplier says it did not send the email.",
+       "doneWhen": "You found at least four red flags (changed domain, urgency, year-end timing, call-back number in the request) and your steps start with calling back on the number already on file.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which fraud types does NHSCFA include in payment diversion fraud?",
+       "kind": "choice",
+       "options": [
+        "Mandate, CEO, business email compromise, invoice and insider fraud",
+        "Only payroll fraud",
+        "Only identity theft",
+        "Only tax fraud"
+       ],
+       "answer": "Mandate, CEO, business email compromise, invoice and insider fraud",
+       "explain": "The guidance lists these five types."
+      },
+      {
+       "question": "What contact details should staff use to verify a bank change?",
+       "kind": "choice",
+       "options": [
+        "The established details already held on file",
+        "The details in the change request",
+        "Any number found online",
+        "The caller's mobile"
+       ],
+       "answer": "The established details already held on file",
+       "explain": "NHSCFA says to use established contact details already held on file."
+      },
+      {
+       "question": "Which is a red flag NHSCFA lists?",
+       "kind": "choice",
+       "options": [
+        "Urgency in making the change",
+        "A request sent by post a month early",
+        "A supplier using its usual address",
+        "A call-back from your own team"
+       ],
+       "answer": "Urgency in making the change",
+       "explain": "NHSCFA lists urgency as a red flag."
+      },
+      {
+       "question": "What does Confirmation of Payee check?",
+       "kind": "choice",
+       "options": [
+        "That the name on the bank account matches the intended payee",
+        "That the invoice has VAT",
+        "That the goods arrived",
+        "That the supplier is cheap"
+       ],
+       "answer": "That the name on the bank account matches the intended payee",
+       "explain": "NHSCFA describes it this way."
+      },
+      {
+       "question": "When does NHSCFA say fraudsters often strike?",
+       "kind": "choice",
+       "options": [
+        "During busy periods such as year-end or summer holidays",
+        "Only at night",
+        "Only on Mondays",
+        "Never at year-end"
+       ],
+       "answer": "During busy periods such as year-end or summer holidays",
+       "explain": "The guidance says busy periods such as year-end or summer holidays."
+      },
+      {
+       "question": "In Oracle Fusion, which bank account changes need approval?",
+       "kind": "choice",
+       "options": [
+        "Changes at the supplier, address or site level",
+        "None",
+        "Only changes made by suppliers",
+        "Only deletions"
+       ],
+       "answer": "Changes at the supplier, address or site level",
+       "explain": "The Oracle page says approval is required at supplier, address or site level."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "A supplier emails asking to change bank details urgently. List, in order, the four things you would do first.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Career routes: CIPS and Oracle certifications",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can compare CIPS Levels 2, 3 and 4.",
+      "By the end you can read CIPS exam fees and their VAT status.",
+      "By the end you can name Oracle certifications for procurement and inventory.",
+      "By the end you can choose a next step that fits your background."
+     ],
+     "details": "## Two kinds of route\n\nCourse description: this lesson covers two routes. CIPS qualifications are about procurement and supply as a profession. Oracle certifications are about using or setting up Oracle software. Neither is required to use this course, and both have costs unless an official page says otherwise.\n\n## CIPS Level 2\n\nCIPS's [Procurement Certificate](https://www.cips.org/qualifications/procurement-certificate) page covers the CIPS Level 2 Certificate in Procurement and Supply Operations. It says: \"The qualification is worth 18 credits and you'll need to pass each exam to achieve the award.\" Its five core modules include Systems Technology (L2M4) and Inventory, Logistics and Expediting (L2M5). The page gives a Total Qualification Time of 180 hours.\n\nThe page also says: \"The last examination series for the current Level 2 Certificate in Procurement and Supply Operations syllabus will be in September 2027.\" And: \"From November 2027, examinations will be based on the updated syllabus.\"\n\n## CIPS Level 3\n\nThe [Procurement Certificate Advanced](https://www.cips.org/qualifications/procurement-certificate-advanced) page covers the CIPS Level 3 Advanced Certificate in Procurement and Supply Operations. It says: \"The qualification is worth 30 credits and you'll need to pass each exam to achieve the award.\" It has four core modules, including Contract Administration (L3M3), and one elective. The page gives a Total Qualification Time of 300 hours.\n\n## CIPS Level 4\n\nThe [Diploma In Procurement Supply](https://www.cips.org/qualifications/diploma-in-procurement-supply) page says: \"The Level 4 Diploma is the first step on your journey to achieving the recognised professional standard in procurement and supply, MCIPS Chartered Status.\" It adds: \"This Ofqual regulated qualification is equivalent to a first year of an undergraduate degree.\" On entry, it says: \"If you have over 2+ years of relevant experience in a business environment, our Level 4 Diploma will be for you.\" It has eight modules, and the page gives a Total Qualification Time of 600 hours.\n\n## CIPS costs\n\nCIPS's [Cost of Studying for Students](https://www.cips.org/students/cost-of-studying) page gives a budget example: \"Example: If you’re choosing to self-study you should budget around £1500 to £2000 depending on your study resources and exam choices at the diploma levels.\" It adds: \"This will be slightly less for the certificate levels.\" It says this budget includes the annual membership fee and exam fees.\n\nCIPS's [Membership and Exams Fees FY27](https://forms.cips.org/262662352967972) form shows exam fees. It says: \"Our fees vary by country and are based on the World Bank country classifications by income level.\" It also says: \"These fees exclude VAT.\" Choose your country on the form to see your own fees. Membership prices are on the CIPS membership page.\n\n## Oracle certifications\n\nOracle's [Oracle Certification](https://www.oracle.com/education/certification/) page lists certifications for both product families. For Fusion Cloud, they include Oracle Fusion Cloud Applications ERP Process Essentials Certified, Oracle Fusion Cloud Applications SCM Process Essentials Certified, Oracle Fusion Cloud Procurement 2026 Implementation Professional and Oracle Inventory Cloud 2026 Certified Implementation Professional. For E-Business Suite, they include Oracle E-Business Suite R12.1 Purchasing Essentials, Oracle E-Business Suite R12.1 Inventory Essentials and Oracle E-Business Suite R12.1 Payables Essentials.\n\nUnder New free Foundations training, the page says: \"Build essential Oracle and AI skills with free training and certifications across Oracle Cloud Infrastructure, Oracle Fusion Cloud Applications, and AI.\" The link goes to the [Oracle University Free Training](https://learn.oracle.com/ols/home/oracle-university-free-training/163512) page, which uses an Oracle sign-in.\n\nThe page says, under Schedule your exam: \"Buy an exam attempt, choose a date, and schedule your exam on Oracle MyLearn.\" It also says: \"You have six months to take your exam.\" For exam prices, see the Oracle University page. Oracle's certification FAQ, [Oracle CertView Related](https://docs.oracle.com/en/education/customer-success/digital-learning-kit/ml-cert-faq/topics/OracleCertViewRelated.html), says: \"The four Oracle Fusion Cloud Applications Process Essentials certifications and related training remain free.\" Check the price of any other exam on Oracle's own pages before you book.\n\n## Choosing a route\n\nCourse suggestion:\n\n- If your background is Oracle EBS inventory support, the EBS Inventory and Purchasing certifications match what you know. Check which product family and release the jobs you want ask for.\n- If you used NHS eProcurement during an Oracle Fusion rollout, Oracle's free Foundations training is a low-cost start. A Process Essentials certification could follow.\n- If you want a procurement career in the public sector, CIPS Level 2 or Level 3 builds the professional side. Level 4 suits those with over two years of relevant experience, as CIPS says.\n\n## Why it matters for jobs\n\nThe Oracle Certification page says Foundations exams are \"intended for candidates with technical and nontechnical backgrounds who want to validate their understanding of Oracle technologies.\" CIPS says Level 4 is the first step to MCIPS Chartered Status. Course suggestion: list your planned route, cost and dates in your development plan, and ask your employer whether it supports study.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask your manager or learning team whether procurement or finance study is funded.\n2. Check whether your organisation's procurement team expects CIPS for its roles.\n3. Start with free learning, such as this course and Oracle's free Foundations training.\n4. Note any study in your appraisal or development plan.\n\n**In a corporate office:**\n\n1. Check job adverts in your area for the qualifications they ask for.\n2. Price your route on the official CIPS and Oracle pages, including VAT where it applies.\n3. Plan exams around busy periods such as year-end.\n4. Keep certificates and dates in one place for applications.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "CIPS",
+       "definition": "The Chartered Institute of Procurement and Supply, which offers procurement qualifications (CIPS)."
+      },
+      {
+       "term": "Credit",
+       "definition": "A way of quantifying study hours; CIPS says to plan 10 hours of study per credit (CIPS)."
+      },
+      {
+       "term": "Total Qualification Time (TQT)",
+       "definition": "The overall number of guided learning hours, self-study and assessment time a qualification requires (CIPS)."
+      },
+      {
+       "term": "MCIPS Chartered Status",
+       "definition": "The recognised professional standard in procurement and supply; Level 4 is the first step towards it (CIPS)."
+      },
+      {
+       "term": "Objective Response (OR)",
+       "definition": "A CIPS exam format where you are given a choice of answers and determine the correct one (CIPS)."
+      },
+      {
+       "term": "Oracle Foundations",
+       "definition": "An Oracle certification level for candidates with technical and nontechnical backgrounds (Oracle)."
+      }
+     ],
+     "example": "A made-up learner plans a route:\n\n1. She has worked with Oracle Fusion as a requester for a year. Why: the route should fit her background.\n2. She starts with Oracle's free Foundations training, which needs an Oracle sign-in. Why: Oracle says it offers free training and certifications.\n3. She looks at CIPS Level 2 and chooses her country on the CIPS fees form. Why: CIPS fees vary by country.\n4. She notes that the fees shown exclude VAT before budgeting. Why: the form says these fees exclude VAT.",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "Procurement Certificate",
+       "url": "https://www.cips.org/qualifications/procurement-certificate",
+       "source": "CIPS (Chartered Institute of Procurement and Supply)",
+       "cost": "Paid; see CIPS page (excl. VAT)",
+       "checked": "2026-12-17",
+       "minutes": 10
+      },
+      {
+       "type": "course",
+       "title": "Procurement Certificate Advanced",
+       "url": "https://www.cips.org/qualifications/procurement-certificate-advanced",
+       "source": "CIPS (Chartered Institute of Procurement and Supply)",
+       "cost": "Paid; see CIPS page (excl. VAT)",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "course",
+       "title": "Diploma In Procurement Supply",
+       "url": "https://www.cips.org/qualifications/diploma-in-procurement-supply",
+       "source": "CIPS (Chartered Institute of Procurement and Supply)",
+       "cost": "Paid; see CIPS page (excl. VAT)",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Cost of Studying for Students",
+       "url": "https://www.cips.org/students/cost-of-studying",
+       "source": "CIPS (Chartered Institute of Procurement and Supply)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Membership and Exams Fees FY27",
+       "url": "https://forms.cips.org/262662352967972",
+       "source": "CIPS (Chartered Institute of Procurement and Supply)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Oracle Certification",
+       "url": "https://www.oracle.com/education/certification/",
+       "source": "Oracle University",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Browse Oracle Certifications"
+      },
+      {
+       "type": "course",
+       "title": "Oracle University Free Training",
+       "url": "https://learn.oracle.com/ols/home/oracle-university-free-training/163512",
+       "source": "Oracle University",
+       "cost": "free (Oracle account needed)",
+       "checked": "2026-12-17",
+       "minutes": 60
+      },
+      {
+       "type": "practice task",
+       "title": "Plan and price a route",
+       "instructions": "Pick one made-up learner: (a) an ex Oracle EBS inventory support consultant, or (b) an NHS requester who used Oracle Fusion. Choose one CIPS or Oracle step for them. Using only the official pages in this lesson, write the step, the time it takes, and its cost with VAT status, or write see the provider page where no price is shown. Then list one free step they could take first.",
+       "doneWhen": "Your plan names one step, quotes time and cost only from official pages (with VAT status), and lists one free first step.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many credits is CIPS Level 2 worth?",
+       "kind": "choice",
+       "options": [
+        "18",
+        "30",
+        "8",
+        "600"
+       ],
+       "answer": "18",
+       "explain": "The Level 2 page says 18 credits."
+      },
+      {
+       "question": "When is the last exam series on the current CIPS Level 2 syllabus?",
+       "kind": "choice",
+       "options": [
+        "September 2027",
+        "November 2027",
+        "January 2026",
+        "February 2025"
+       ],
+       "answer": "September 2027",
+       "explain": "The Level 2 page says September 2027."
+      },
+      {
+       "question": "What does CIPS say Level 4 is the first step towards?",
+       "kind": "choice",
+       "options": [
+        "MCIPS Chartered Status",
+        "Oracle Foundations",
+        "ITIL 4",
+        "A driving licence"
+       ],
+       "answer": "MCIPS Chartered Status",
+       "explain": "The Level 4 page says this."
+      },
+      {
+       "question": "Do the exam fees on the CIPS fees form include VAT?",
+       "kind": "choice",
+       "options": [
+        "No, they exclude VAT",
+        "Yes, they include VAT",
+        "VAT does not apply",
+        "Only for CR exams"
+       ],
+       "answer": "No, they exclude VAT",
+       "explain": "The form says these fees exclude VAT."
+      },
+      {
+       "question": "Which Oracle certification is listed for Fusion procurement?",
+       "kind": "choice",
+       "options": [
+        "Oracle Fusion Cloud Procurement 2026 Implementation Professional",
+        "CIPS Level 3",
+        "Oracle Database SQL",
+        "PRINCE2 Practitioner"
+       ],
+       "answer": "Oracle Fusion Cloud Procurement 2026 Implementation Professional",
+       "explain": "The Oracle Certification page lists it."
+      },
+      {
+       "question": "How long does Oracle say you have to take your exam after buying?",
+       "kind": "choice",
+       "options": [
+        "Six months",
+        "One week",
+        "Five years",
+        "No limit"
+       ],
+       "answer": "Six months",
+       "explain": "The Oracle Certification page says six months."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "Compare CIPS Level 2 and an Oracle certification for someone with your background, in four sentences.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 25,
+     "details": "This test covers the Procurement Act 2023 and thresholds, mandate and invoice fraud, and CIPS and Oracle routes. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Write a one-page procurement and fraud checklist",
+       "instructions": "Using only the sources in this module and made-up examples, write a one-page checklist for a new purchasing clerk. Include: when to ask procurement about thresholds or frameworks, three checks before changing supplier bank details, two invoice checks, and how to report suspected fraud.",
+       "doneWhen": "Your checklist covers all four parts, cites a source for each check and uses no real names or data.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which GOV.UK page states that the Act came into force on 24 February 2025?",
+       "kind": "choice",
+       "options": [
+        "Transforming Public Procurement",
+        "PPN 023",
+        "Cost Centers and Departments",
+        "Overview of Suppliers"
+       ],
+       "answer": "Transforming Public Procurement",
+       "explain": "The Transforming Public Procurement page says this.",
+       "topic": "The Procurement Act 2023 and thresholds"
+      },
+      {
+       "question": "Where does the Act apply, according to Module 1?",
+       "kind": "choice",
+       "options": [
+        "Contracting authorities in England, Wales and Northern Ireland, plus reserved functions in Scotland",
+        "Only England",
+        "Only Scotland",
+        "Only private companies"
+       ],
+       "answer": "Contracting authorities in England, Wales and Northern Ireland, plus reserved functions in Scotland",
+       "explain": "Module 1 states this.",
+       "topic": "The Procurement Act 2023 and thresholds"
+      },
+      {
+       "question": "What does section 12 say about treating suppliers?",
+       "kind": "choice",
+       "options": [
+        "Treat them the same unless a difference justifies different treatment",
+        "Always favour local suppliers",
+        "Treat large suppliers better",
+        "Treat suppliers randomly"
+       ],
+       "answer": "Treat them the same unless a difference justifies different treatment",
+       "explain": "Section 12(2) says this.",
+       "topic": "The Procurement Act 2023 and thresholds"
+      },
+      {
+       "question": "What is the threshold for goods or services to a sub-central government authority?",
+       "kind": "choice",
+       "options": [
+        "£207,720",
+        "£135,018",
+        "£415,440",
+        "£884,720"
+       ],
+       "answer": "£207,720",
+       "explain": "The thresholds guidance lists £207,720.",
+       "topic": "The Procurement Act 2023 and thresholds"
+      },
+      {
+       "question": "When do revised GPA-linked thresholds take effect?",
+       "kind": "choice",
+       "options": [
+        "From 1 January of every even year",
+        "Every April",
+        "Every month",
+        "Never"
+       ],
+       "answer": "From 1 January of every even year",
+       "explain": "The guidance says 1 January of every even year.",
+       "topic": "The Procurement Act 2023 and thresholds"
+      },
+      {
+       "question": "What is the maximum duration of an open framework, according to Module 5?",
+       "kind": "choice",
+       "options": [
+        "8 years",
+        "1 year",
+        "20 years",
+        "6 months"
+       ],
+       "answer": "8 years",
+       "explain": "Module 5 says open frameworks can run for a maximum of 8 years.",
+       "topic": "The Procurement Act 2023 and thresholds"
+      },
+      {
+       "question": "Since 1 April 2024, what must NHS trusts use where the requirement is covered?",
+       "kind": "choice",
+       "options": [
+        "Nationally accredited frameworks, or frameworks hosted by accredited hosts pending accreditation",
+        "Only local suppliers",
+        "Only paper orders",
+        "Any website"
+       ],
+       "answer": "Nationally accredited frameworks, or frameworks hosted by accredited hosts pending accreditation",
+       "explain": "NHS England says this is required through the NHS Standard Contract.",
+       "topic": "The Procurement Act 2023 and thresholds"
+      },
+      {
+       "question": "Which new body does the short guide name for oversight?",
+       "kind": "choice",
+       "options": [
+        "The Procurement Review Unit",
+        "The Payment Review Board",
+        "The Stock Control Office",
+        "The Oracle Council"
+       ],
+       "answer": "The Procurement Review Unit",
+       "explain": "The guide names the Procurement Review Unit (PRU).",
+       "topic": "The Procurement Act 2023 and thresholds"
+      },
+      {
+       "question": "What does the PPN 023 note say about procurements commenced before 1 January 2026?",
+       "kind": "choice",
+       "options": [
+        "The new thresholds do not affect them",
+        "They must restart",
+        "They are cancelled",
+        "They need new suppliers"
+       ],
+       "answer": "The new thresholds do not affect them",
+       "explain": "PPN 023 says this.",
+       "topic": "The Procurement Act 2023 and thresholds"
+      },
+      {
+       "question": "Which NHSCFA guidance superseded the earlier invoice and mandate fraud guidance?",
+       "kind": "choice",
+       "options": [
+        "Payment diversion fraud guidance",
+        "Buying goods and services quick guide",
+        "NHS e-procurement strategy",
+        "Procurement Act 2023"
+       ],
+       "answer": "Payment diversion fraud guidance",
+       "explain": "The payment diversion fraud guidance says it supersedes the earlier guidance.",
+       "topic": "Fraud awareness: mandate and invoice fraud"
+      },
+      {
+       "question": "What should staff never use to verify a bank change?",
+       "kind": "choice",
+       "options": [
+        "Contact details supplied in the change request",
+        "Details already held on file",
+        "The supplier's official website",
+        "The finance team's records"
+       ],
+       "answer": "Contact details supplied in the change request",
+       "explain": "NHSCFA says details should not come from the change request.",
+       "topic": "Fraud awareness: mandate and invoice fraud"
+      },
+      {
+       "question": "What does NHSCFA say happens once a bank mandate is updated by fraud?",
+       "kind": "choice",
+       "options": [
+        "Payments are diverted to the criminal's account unnoticed",
+        "Payments stop at once",
+        "The bank refunds automatically",
+        "Nothing happens"
+       ],
+       "answer": "Payments are diverted to the criminal's account unnoticed",
+       "explain": "The guidance says subsequent payments are diverted unnoticed.",
+       "topic": "Fraud awareness: mandate and invoice fraud"
+      },
+      {
+       "question": "Who must suspected payment diversion fraud be reported to straight away, according to NHSCFA?",
+       "kind": "choice",
+       "options": [
+        "The LCFS and the director of finance",
+        "The supplier only",
+        "Nobody",
+        "The press"
+       ],
+       "answer": "The LCFS and the director of finance",
+       "explain": "The guidance says the LCFS and the director of finance.",
+       "topic": "Fraud awareness: mandate and invoice fraud"
+      },
+      {
+       "question": "Which control does NHSCFA say should be standard against invoice fraud?",
+       "kind": "choice",
+       "options": [
+        "Payment systems that identify duplicate invoices",
+        "Paying all invoices on receipt",
+        "Removing purchase orders",
+        "Using personal email"
+       ],
+       "answer": "Payment systems that identify duplicate invoices",
+       "explain": "The guidance lists this.",
+       "topic": "Fraud awareness: mandate and invoice fraud"
+      },
+      {
+       "question": "Who signs the example bank account amendment form, according to NHSCFA?",
+       "kind": "choice",
+       "options": [
+        "The supplier's finance director or company secretary",
+        "The NHS ward clerk",
+        "The bank manager",
+        "Any supplier employee"
+       ],
+       "answer": "The supplier's finance director or company secretary",
+       "explain": "The guidance says it is signed by the finance director or company secretary.",
+       "topic": "Fraud awareness: mandate and invoice fraud"
+      },
+      {
+       "question": "In the made-up call example, what did the clerk do second?",
+       "kind": "choice",
+       "options": [
+        "Noted the number and ended the call",
+        "Changed the bank details",
+        "Paid the supplier",
+        "Emailed the caller"
+       ],
+       "answer": "Noted the number and ended the call",
+       "explain": "The example's second step is to note the number and end the call.",
+       "topic": "Fraud awareness: mandate and invoice fraud"
+      },
+      {
+       "question": "What Total Qualification Time does CIPS give for Level 3?",
+       "kind": "choice",
+       "options": [
+        "300 hours",
+        "180 hours",
+        "600 hours",
+        "30 hours"
+       ],
+       "answer": "300 hours",
+       "explain": "The Level 3 page gives 300 hours.",
+       "topic": "Career routes: CIPS and Oracle certifications"
+      },
+      {
+       "question": "What entry experience does CIPS mention for Level 4?",
+       "kind": "choice",
+       "options": [
+        "Over 2+ years of relevant experience",
+        "No experience at all",
+        "10 years in finance",
+        "A degree in law"
+       ],
+       "answer": "Over 2+ years of relevant experience",
+       "explain": "The Level 4 page says over 2+ years of relevant experience.",
+       "topic": "Career routes: CIPS and Oracle certifications"
+      },
+      {
+       "question": "What self-study budget does CIPS suggest at diploma levels?",
+       "kind": "choice",
+       "options": [
+        "Around £1500 to £2000",
+        "Around £50",
+        "Around £10,000",
+        "Nothing"
+       ],
+       "answer": "Around £1500 to £2000",
+       "explain": "The Cost of Studying page gives this example.",
+       "topic": "Career routes: CIPS and Oracle certifications"
+      },
+      {
+       "question": "What does Oracle offer under New free Foundations training?",
+       "kind": "choice",
+       "options": [
+        "Free training and certifications across OCI, Fusion Cloud Applications and AI",
+        "Free laptops",
+        "Free CIPS exams",
+        "Free Oracle licences"
+       ],
+       "answer": "Free training and certifications across OCI, Fusion Cloud Applications and AI",
+       "explain": "The Oracle Certification page says this.",
+       "topic": "Career routes: CIPS and Oracle certifications"
+      },
+      {
+       "question": "Which EBS certification matches inventory work?",
+       "kind": "choice",
+       "options": [
+        "Oracle E-Business Suite R12.1 Inventory Essentials",
+        "Oracle E-Business Suite R12.1 Payables Essentials",
+        "CIPS Level 2",
+        "ITIL 4 Foundation"
+       ],
+       "answer": "Oracle E-Business Suite R12.1 Inventory Essentials",
+       "explain": "The Oracle Certification page lists it under E-Business Suite.",
+       "topic": "Career routes: CIPS and Oracle certifications"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
