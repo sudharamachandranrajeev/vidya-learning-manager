@@ -1,0 +1,1158 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Workflow automation with Power Automate",
+  "goal": "Decide what is worth automating, build cloud flows, desktop flows and Office Scripts for admin work with made-up data, and run them safely with error handling, handover and data protection rules.",
+  "overview": {
+   "job": "Admin, operations or business support staff who want to automate trackers, forms, reminders and approvals, in the NHS or any office",
+   "personSpec": [
+    "Maps a process and picks automation candidates by value, cost and risk",
+    "Builds cloud flows with triggers, conditions and approvals",
+    "Connects Forms, Excel, SharePoint, Outlook and Teams",
+    "Writes simple Office Scripts and runs them from flows",
+    "Handles errors, run history, ownership and handover",
+    "Follows data policies and never automates patient data without IG approval"
+   ],
+   "entryLevel": "Comfortable with Excel and Outlook. No coding needed.",
+   "hours": 16.5,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4 hours\n- Module 4: about 4.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask your IT or digital team whether Power Automate is available to you and what the data policies are, then automate one small, low-risk task with their agreement.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. Running flows safely",
+   "kind": "course",
+   "hours": 4.5,
+   "summary": "This module covers errors, run history and runbooks, flow ownership, sharing and handover, governance with data policies and the rule on patient data, and Microsoft certifications and other automation tools. It uses Microsoft Learn documentation and guidance, ICO pages on DPIAs, NHS England and NHS England Digital information governance pages, Microsoft certification pages, and the Google Apps Script and n8n documentation. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "Errors, run history and runbooks",
+     "minutes": 75,
+     "outcomes": [
+      "Find a failed run in run history and read the failing step.",
+      "Fix common failures, such as a broken connection or a transient error.",
+      "Add error handling with Run after settings, scopes, retry policies and Terminate.",
+      "Write a one-page flow failure runbook."
+     ],
+     "keyTerms": [
+      {
+       "term": "Run history",
+       "definition": "In this course: the list of past runs of a flow. Microsoft's troubleshooting page refers to the 28-day run history section."
+      },
+      {
+       "term": "Repair tips email",
+       "definition": "An email sent to flow owners whenever a cloud flow fails, with specific, actionable feedback about certain errors (Microsoft Learn)."
+      },
+      {
+       "term": "Run after settings",
+       "definition": "Settings that specify what should happen if an action fails, times out, is skipped, or is successful (Microsoft Learn)."
+      },
+      {
+       "term": "Retry policy",
+       "definition": "A setting that helps workflows recover from transient failures caused by temporary or intermittent problems with a network or service (Microsoft Learn)."
+      },
+      {
+       "term": "Flow checker",
+       "definition": "A Power Automate tool that promotes higher quality flows by ensuring you follow best practices when you design flows (Microsoft Learn)."
+      },
+      {
+       "term": "Runbook",
+       "definition": "In this course: a short guide that tells whoever deals with a flow failure what to check and what to do."
+      }
+     ],
+     "details": "## Flows fail, so plan for it\n\nMicrosoft's guidance [Monitor your flows](https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/monitoring-and-alerting) says: \"Regular monitoring of your flows is vital to make sure that they run correctly, efficiently, and securely.\"\n\nCourse suggestion: decide before go-live who checks failures, how often, and what they do. This lesson gives you the parts of that plan.\n\n## How you find out a flow failed\n\nMicrosoft's page [Troubleshoot a cloud flow](https://learn.microsoft.com/en-us/power-automate/fix-flow-failures) says: \"Repair tips are sent to flow owners via email whenever a cloud flow fails.\"\n\nIt lists the parts of the email: the time the flow first failed, what happened, how to fix it, and troubleshooting tips. The page says the troubleshooting tips include \"the number of times the flow failed, and a link to retry the flow with the same input data\".\n\n## Reading run history\n\nThe same page explains how to find the error:\n\n1. Select My flows.\n2. Select the flow that failed.\n3. \"In the 28-day run history section, select the date of the failed run.\"\n\nIt then says: \"Details about the flow appear, and at least one step shows a red exclamation icon.\"\n\nThe page also explains how to choose the columns in your run history view: on the flow details page, select Edit columns.\n\n## Common causes and fixes\n\n### Sign-in problems\n\nThe page says: \"In many cases, flows fail because of an authentication error.\"\n\nIt explains that you \"can usually fix an authentication error by updating the connection\". You edit the connection, select your credentials, and resubmit.\n\n### Short outages\n\nThe page says: \"If the error code 500 (internal server error) or 502 (bad gateway) appears, the failure is temporary or transient.\"\n\nFor these, it says to select Resubmit to try the flow again.\n\n## Build error handling into the flow\n\nMicrosoft's guidance [Employ robust error handling](https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling) gives four main tools.\n\n- **Run after settings.** It says: \"Use Run after settings to specify what should happen if an action fails, times out, is skipped, or is successful.\"\n- **Scopes.** It says: \"Group related actions into scopes and use them to handle errors collectively using a try-catch pattern.\"\n- **Retry policies.** It says: \"A retry policy helps your workflows recover from transient failures that occur because of temporary or intermittent problems with a network or service.\" It adds: \"Exponential retry policies are preferred because they can extend the retry period over time and increase the chances of successfully completing the action.\"\n- **Terminate.** It says: \"Add the Terminate action when you need to stop the flow due to an error.\"\n\nIt also advises logging: \"Use actions to record error details in a SharePoint list or other storage solution and then send a notification to alert stakeholders.\"\n\n## Catch problems before they run\n\nThe page [Find and fix errors with flow checker in Power Automate](https://learn.microsoft.com/en-us/power-automate/error-checker) says: \"Flow checker in Power Automate promotes higher quality flows by ensuring you follow best practices when you design flows.\"\n\nMicrosoft's guidance [Test cloud flows](https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/test-cloud-flows) adds: \"Even if Flow Checker doesn't show any issues, it's a good idea to test your flow.\"\n\n## Write a runbook\n\nA runbook is a short guide for whoever deals with a failure. Course suggestion: keep it to one page, stored next to the flow's documentation. Include:\n\n1. What the flow does, in one sentence.\n2. Who owns it and who is the backup.\n3. How failures are reported, such as repair tips emails or a Teams alert.\n4. How to find the failed run in run history.\n5. Common errors and their fixes, such as updating a connection or resubmitting after a 500 or 502 error.\n6. What to do by hand while the flow is down, so the work still gets done.\n7. Who to tell if personal data may have gone to the wrong place.\n\nFor point 7, NHS England's guidance [Information governance and data protection](https://www.england.nhs.uk/long-read/information-governance-and-data-protection/) says: \"If you become aware of a personal data breach, you should follow your organisation's procedure for reporting such an event.\"\n\n## Why it matters for jobs\n\n- Microsoft says monitoring is \"vital to make sure that they run correctly, efficiently, and securely\". See [Monitor your flows](https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/monitoring-and-alerting).\n- Course suggestion: a runbook makes a flow easier to hand over and support.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Make sure at least two people receive failure alerts for each flow.\n2. Write a one-page runbook for each flow and store it in the team site.\n3. Include the manual fallback, so patients and staff are not affected when a flow stops.\n4. Include your trust's incident reporting route for possible data breaches.\n5. Review run history once a week for the first month after go-live.\n\n**In a corporate office:**\n\n1. Add a scope with error handling and a notification to each important flow.\n2. Set a retry policy on steps that call other services.\n3. Run flow checker and a test before every change goes live.\n4. Write a runbook using the seven points above.\n5. Test the runbook by asking a colleague to follow it on a made-up failure.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "example": "A made-up equipment request flow for Team Birch fails on a Monday morning.\n\n1. **Spot the failure.** The owner gets a repair tips email. Why: Microsoft says repair tips \"are sent to flow owners via email whenever a cloud flow fails\".\n2. **Find the run.** The owner opens run history and selects the failed run. Why: Microsoft says at least one step \"shows a red exclamation icon\".\n3. **Read the error.** The step shows an Unauthorized error. Why: Microsoft says \"In many cases, flows fail because of an authentication error.\"\n4. **Fix and resubmit.** The owner updates the connection and resubmits. Why: Microsoft says you \"can usually fix an authentication error by updating the connection\".\n5. **Update the runbook.** The owner adds this error and fix to the runbook. Why: course suggestion, so the backup can fix it next time.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Troubleshoot a cloud flow",
+       "url": "https://learn.microsoft.com/en-us/power-automate/fix-flow-failures",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Identify the error",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Employ robust error handling",
+       "url": "https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Implement a retry policy",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Monitor your flows",
+       "url": "https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/monitoring-and-alerting",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Key benefits of monitoring flows"
+      },
+      {
+       "type": "article",
+       "title": "Find and fix errors with flow checker in Power Automate",
+       "url": "https://learn.microsoft.com/en-us/power-automate/error-checker",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Resolve errors and warnings",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Test cloud flows",
+       "url": "https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/test-cloud-flows",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Design phase testing"
+      },
+      {
+       "type": "article",
+       "title": "Information governance and data protection",
+       "url": "https://www.england.nhs.uk/long-read/information-governance-and-data-protection/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "What to do if you think there has been a data breach",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Write a flow failure runbook",
+       "instructions": "Write a one-page runbook for one of the made-up flows you designed in Module 2 or 3. Cover: what the flow does in one sentence; the owner role and the backup role; how failures are reported; how to find the failed run in run history; at least three common errors and their fixes, using Microsoft's troubleshooting page; the manual fallback while the flow is down; and who to tell if personal data may have gone to the wrong place. Use roles, not real names.",
+       "doneWhen": "The runbook covers all seven points, cites Microsoft's troubleshooting guidance for the fixes, includes a manual fallback and a data breach route, and uses no real names.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "When are repair tips emails sent, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "Whenever a cloud flow fails",
+        "Only once a year",
+        "Only when a flow succeeds",
+        "Only when a licence expires"
+       ],
+       "answer": "Whenever a cloud flow fails",
+       "explain": "Microsoft says repair tips are sent to flow owners via email whenever a cloud flow fails."
+      },
+      {
+       "question": "How do you spot the failing step in a failed run?",
+       "kind": "choice",
+       "options": [
+        "At least one step shows a red exclamation icon",
+        "The flow name turns green",
+        "The flow is deleted",
+        "Every step shows a tick"
+       ],
+       "answer": "At least one step shows a red exclamation icon",
+       "explain": "Microsoft says details about the flow appear, and at least one step shows a red exclamation icon."
+      },
+      {
+       "question": "What does Microsoft say error codes 500 or 502 mean?",
+       "kind": "choice",
+       "options": [
+        "The failure is temporary or transient",
+        "The flow has been deleted",
+        "The licence has expired",
+        "The user has no mailbox"
+       ],
+       "answer": "The failure is temporary or transient",
+       "explain": "Microsoft says if the error code 500 or 502 appears, the failure is temporary or transient."
+      },
+      {
+       "question": "How can you usually fix an authentication error, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "Update the connection",
+        "Delete the flow",
+        "Change the flow's name",
+        "Turn off repair tips"
+       ],
+       "answer": "Update the connection",
+       "explain": "Microsoft says you can usually fix an authentication error by updating the connection."
+      },
+      {
+       "question": "Which setting specifies what happens if an action fails, times out, is skipped, or is successful?",
+       "kind": "choice",
+       "options": [
+        "Run after settings",
+        "Flow name",
+        "Recurrence",
+        "Get response details"
+       ],
+       "answer": "Run after settings",
+       "explain": "Microsoft says use Run after settings to specify what should happen in each of those cases."
+      },
+      {
+       "question": "Which action does Microsoft say to add when you need to stop the flow due to an error?",
+       "kind": "choice",
+       "options": [
+        "Terminate",
+        "Recurrence",
+        "Send an email (V2)",
+        "Get form details"
+       ],
+       "answer": "Terminate",
+       "explain": "Microsoft says add the Terminate action when you need to stop the flow due to an error."
+      },
+      {
+       "question": "What does Microsoft say even if Flow Checker shows no issues?",
+       "kind": "choice",
+       "options": [
+        "It's a good idea to test your flow",
+        "The flow never needs testing",
+        "The flow should be deleted",
+        "The flow should be shared with everyone"
+       ],
+       "answer": "It's a good idea to test your flow",
+       "explain": "Microsoft says even if Flow Checker doesn't show any issues, it's a good idea to test your flow."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "A made-up flow fails with an Unauthorized error. Write the steps you would take, in order, from finding the failed run to updating the runbook.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Ownership, sharing and handover",
+     "minutes": 70,
+     "outcomes": [
+      "Describe the flow owner's responsibilities.",
+      "Choose between adding an owner, run-only access and sharing a copy.",
+      "Explain what happens to flows and connections when someone leaves.",
+      "Prepare a handover pack for a flow."
+     ],
+     "keyTerms": [
+      {
+       "term": "Flow owner",
+       "definition": "The person with authority to make changes, assign permissions, monitor performance, and ensure the flow meets the organisation's requirements; the creator is automatically set as owner (Microsoft Learn)."
+      },
+      {
+       "term": "Co-owner",
+       "definition": "In this course: an extra owner of a flow. Microsoft says the most common way to share a cloud flow is by adding an owner."
+      },
+      {
+       "term": "Run-only access",
+       "definition": "In this course: permission to start a flow without editing it. Microsoft says run-only users can trigger the flow without editing its design."
+      },
+      {
+       "term": "Connection",
+       "definition": "In this course: the signed-in link between a flow and a service, which uses someone's account. Microsoft says changing the flow owner doesn't remove its connection dependencies."
+      },
+      {
+       "term": "Service principal",
+       "definition": "An application identity; Microsoft suggests a service principal application user for critical or long-running flows to separate ownership from individual employee accounts (Microsoft Learn)."
+      },
+      {
+       "term": "Handover pack",
+       "definition": "In this course: the documents a new owner needs to run and fix a flow."
+      }
+     ],
+     "details": "## Every flow has an owner\n\nMicrosoft's page [Change the owner of a cloud flow in Power Automate](https://learn.microsoft.com/en-us/power-automate/change-cloud-flow-owner) says: \"When a flow is created, the creator is automatically set as the flow owner.\"\n\nIt lists owner responsibilities, including: \"Monitoring and troubleshooting: Monitoring their flow's performance, reviewing run history, and addressing errors or exceptions.\"\n\nIt also says: \"Licensing: The licenses associated with the owner can affect the flow.\"\n\n## Three ways to share\n\nMicrosoft's page [Share a cloud flow](https://learn.microsoft.com/en-us/power-automate/create-team-flows) lists three primary ways to share a cloud flow:\n\n- \"Add an owner to a cloud flow.\"\n- \"Share a cloud flow with run-only privileges.\"\n- \"Share a copy of a cloud flow.\"\n\nIt sets a licence rule: \"The Power Automate Free license doesn't include flow sharing.\"\n\nIt also says: \"The most common way to share a cloud flow is by adding an owner.\"\n\nThe page says any owner can view the run history, manage and edit the flow, add or remove other owners (but not the flow's creator), and delete the flow.\n\n### Co-owner or run-only?\n\nThe same page advises: \"When an instant flow needs to be used by many people, especially outside the core team, prefer providing run-only access over making them co-owners.\"\n\nCourse suggestion: give co-ownership to the backup person who will fix the flow. Give run-only access to people who only need to start it.\n\n## When someone leaves\n\nThe sharing page's FAQ says: \"If the shared flow still has an active owner, the flow continues to run.\"\n\nBut it warns: \"If the flow uses any active or embedded connections that belong to the user who left the organization, those specific actions might fail.\"\n\nAnd: \"If there's no active owner for a flow, ask an administrator to restore access by adding a co-owner.\"\n\nMicrosoft's guidance [Understand flow ownership and access](https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/understand-access-to-flows) makes the same point: \"Changing the flow owner doesn't remove its connection dependencies.\"\n\nIt advises: \"Review connections during ownership changes and employee departures.\"\n\nFor important flows, it adds: \"For critical or long-running flows, consider using a service principal application user to separate ownership from individual employee accounts.\"\n\nA service principal is an application identity. Microsoft says it \"isn't tied to an individual employee account\". Course note: setting one up is an IT or admin task.\n\n### Licences can lapse too\n\nThe [Power Automate licensing FAQ](https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/faqs) covers a premium flow whose owner loses a Premium licence: \"The flow is downgraded to lower performance. The system notifies all flow owners, and the flow is turned off in 14 days if no action is taken.\"\n\n## Make flows easy to hand over\n\nMicrosoft's guidance [Use consistent naming for flow components](https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/use-consistent-naming-conventions) recommends: \"Create descriptive and meaningful names.\"\n\nIt also says: \"Add notes to actions to makes it easy to understand the flow logic, just as you would add comments to lines of code.\"\n\nAnd: \"Document your naming conventions.\"\n\n### A handover pack\n\nCourse suggestion: keep a handover pack for each flow. It should hold:\n\n1. The flow name, purpose and the process map it automates.\n2. The owner, the co-owner and who has run-only access.\n3. Every connection and whose account it uses.\n4. The licence it needs, standard or premium.\n5. The runbook from Lesson 1.\n6. Any Office Scripts or desktop flows it uses, and where they are stored.\n\n## Why it matters for jobs\n\n- Microsoft says the flow owner has authority \"to make changes, assign permissions, monitor performance, and ensure the flow meets the organization's requirements\". See [Change the owner of a cloud flow in Power Automate](https://learn.microsoft.com/en-us/power-automate/change-cloud-flow-owner).\n- Course suggestion: when you leave a role, a clean handover of your flows is part of leaving well.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Add a co-owner to every flow the team relies on.\n2. List every connection and whose account it uses.\n3. Before anyone leaves, move ownership and update connections.\n4. Ask IT about a service account for critical flows.\n5. Store the handover pack in the team site, not a personal folder.\n\n**In a corporate office:**\n\n1. Rename flows and actions so their purpose is clear.\n2. Add notes to complex actions.\n3. Use run-only access for people who only start the flow.\n4. Review owners and connections every quarter.\n5. Include flows in the leaver checklist.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "example": "A made-up admin officer, Priya, is moving to a new job in three weeks. She owns two team flows.\n\n1. **List the flows.** Priya lists both flows and their connections. Why: Microsoft says \"Review connections during ownership changes and employee departures.\"\n2. **Add a co-owner.** Priya adds the team's backup admin as co-owner of each flow. Why: Microsoft says if a shared flow \"still has an active owner, the flow continues to run\".\n3. **Move connections.** The new owner replaces Priya's connections with their own. Why: Microsoft warns actions using connections of a user who left \"might fail\".\n4. **Rename and comment.** Priya renames vague actions and adds notes. Why: Microsoft recommends you \"Create descriptive and meaningful names.\"\n5. **Hand over the pack.** Priya walks the new owner through the runbook. Why: course suggestion, so the new owner can fix the first failure alone.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Change the owner of a cloud flow in Power Automate",
+       "url": "https://learn.microsoft.com/en-us/power-automate/change-cloud-flow-owner",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Share a cloud flow",
+       "url": "https://learn.microsoft.com/en-us/power-automate/create-team-flows",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Manage flows when the user who created a shared flow leaves the organization",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Understand flow ownership and access",
+       "url": "https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/understand-access-to-flows",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Ownership best practices",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Use consistent naming for flow components",
+       "url": "https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/use-consistent-naming-conventions",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10
+      },
+      {
+       "type": "article",
+       "title": "Power Automate licensing FAQ",
+       "url": "https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/faqs",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "The owner of the flow no longer has a Premium license, but the flow is a premium flow. What happens?"
+      },
+      {
+       "type": "course",
+       "title": "Share and collaborate with Power Automate",
+       "url": "https://learn.microsoft.com/en-us/training/paths/share-collaborate-power-automate/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 60
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who is automatically set as the owner when a flow is created?",
+       "kind": "choice",
+       "options": [
+        "The creator",
+        "The IT department",
+        "Microsoft",
+        "Nobody"
+       ],
+       "answer": "The creator",
+       "explain": "Microsoft says when a flow is created, the creator is automatically set as the flow owner."
+      },
+      {
+       "question": "Which licence does Microsoft say doesn't include flow sharing?",
+       "kind": "choice",
+       "options": [
+        "The Power Automate Free license",
+        "Power Automate Premium",
+        "Power Automate Process",
+        "Every Microsoft 365 licence"
+       ],
+       "answer": "The Power Automate Free license",
+       "explain": "Microsoft says the Power Automate Free license doesn't include flow sharing."
+      },
+      {
+       "question": "What does Microsoft advise when an instant flow needs to be used by many people outside the core team?",
+       "kind": "choice",
+       "options": [
+        "Prefer run-only access over making them co-owners",
+        "Make everyone a co-owner",
+        "Send everyone a copy",
+        "Turn the flow off"
+       ],
+       "answer": "Prefer run-only access over making them co-owners",
+       "explain": "Microsoft says prefer providing run-only access over making them co-owners."
+      },
+      {
+       "question": "What happens to a shared flow when its creator leaves but it still has an active owner?",
+       "kind": "choice",
+       "options": [
+        "The flow continues to run",
+        "The flow is deleted immediately",
+        "The flow is moved to Microsoft",
+        "The flow runs twice as fast"
+       ],
+       "answer": "The flow continues to run",
+       "explain": "Microsoft says if the shared flow still has an active owner, the flow continues to run."
+      },
+      {
+       "question": "Which actions might fail after a user leaves?",
+       "kind": "choice",
+       "options": [
+        "Actions that use connections belonging to the user who left",
+        "Every action in every flow",
+        "Only Teams actions",
+        "None"
+       ],
+       "answer": "Actions that use connections belonging to the user who left",
+       "explain": "Microsoft says actions using active or embedded connections that belong to the user who left might fail."
+      },
+      {
+       "question": "What happens to a premium flow whose owner no longer has a Premium licence, if no action is taken?",
+       "kind": "choice",
+       "options": [
+        "It is downgraded and turned off in 14 days",
+        "It keeps running forever at full speed",
+        "It is deleted at once",
+        "It becomes a desktop flow"
+       ],
+       "answer": "It is downgraded and turned off in 14 days",
+       "explain": "The FAQ says the flow is downgraded to lower performance, owners are notified, and it is turned off in 14 days if no action is taken."
+      },
+      {
+       "question": "What does Microsoft say about changing a flow's owner and its connections?",
+       "kind": "choice",
+       "options": [
+        "Changing the flow owner doesn't remove its connection dependencies",
+        "Changing the owner fixes every connection",
+        "Connections are deleted when the owner changes",
+        "Connections do not use accounts"
+       ],
+       "answer": "Changing the flow owner doesn't remove its connection dependencies",
+       "explain": "Microsoft says changing the flow owner doesn't remove its connection dependencies."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "A made-up colleague who owns a team flow is leaving next month. List the steps, in order, to keep the flow running.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Governance, data policies and patient data",
+     "minutes": 75,
+     "outcomes": [
+      "Explain what data policies do and how the Business, Non-Business and Blocked groups work.",
+      "Protect sensitive data in a flow with secure inputs and outputs and no hard-coded passwords.",
+      "Decide when a flow needs a DPIA conversation, using the ICO guidance.",
+      "Apply the course rule: no automation of patient data without IG approval."
+     ],
+     "keyTerms": [
+      {
+       "term": "Data policy",
+       "definition": "A Power Platform admin policy that acts as a guardrail to help reduce the risk of users unintentionally exposing organisational data (Microsoft Learn)."
+      },
+      {
+       "term": "Data loss prevention (DLP)",
+       "definition": "A security solution that identifies and helps prevent unsafe or inappropriate sharing, transfer, or use of sensitive data (Microsoft Learn)."
+      },
+      {
+       "term": "Business data group",
+       "definition": "In this course: the data policy group for connectors that host business-use data. Microsoft says connectors in the same group can share data."
+      },
+      {
+       "term": "Blocked data group",
+       "definition": "In this course: the data policy group for connectors you want to keep from being used at all across one or more environments (Microsoft Learn, connector classification)."
+      },
+      {
+       "term": "Secure inputs and secure outputs",
+       "definition": "A Power Automate feature that ensures sensitive information isn't visible in the run history or audit logs (Microsoft Learn)."
+      },
+      {
+       "term": "DPIA",
+       "definition": "Data protection impact assessment: a process designed to help you systematically analyse, identify and minimise the data protection risks of a project or plan (ICO)."
+      },
+      {
+       "term": "Data Protection Officer (DPO)",
+       "definition": "An independent advisory role held by an expert in data protection, who advises you on how to comply with your data protection obligations (NHS England)."
+      }
+     ],
+     "details": "## Guardrails set by admins\n\nCourse note: flows move data between services, so they need guardrails. Microsoft's page [Data policies](https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention) says admins can \"Create data policies that act as guardrails to help reduce the risk of users unintentionally exposing organizational data.\"\n\nIt adds: \"Power Platform admin center data policies allow administrators to control access to these connectors in various ways to help reduce risk in your organization.\"\n\nMicrosoft's admin pages call these data policies. Its guidance [Prevent unauthorized transfer of data](https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/prevent-data-exfiltration) calls them data loss prevention (DLP) policies.\n\nThat guidance lists DLP best practices, including: \"Block or isolate nonbusiness connectors, especially in default environments.\"\n\n### Business, Non-Business and Blocked\n\nMicrosoft's page [Connector classification](https://learn.microsoft.com/en-us/power-platform/admin/dlp-connector-classification) says: \"The three data groups are the Business data group, the Non-Business data group, and the Blocked data group.\"\n\nIt explains the key rule: \"The key point is that connectors in the same group can share data in Microsoft Power Platform, whereas connectors in different groups can't share data.\"\n\nIt also says: \"When you create a new policy, all connectors are placed in the Non-Business group by default.\"\n\n### What you see as a maker\n\nThe data policies page explains what happens when a connector is blocked: \"If a data policy blocks the use of MSN Weather connector, a maker can't save their flow or app that uses this connector.\"\n\nCourse suggestion: if you see that error, do not look for a way around it. Ask the admin team why the connector is blocked.\n\n## Protect data inside the flow\n\nMicrosoft's guidance [Secure data used in cloud flows](https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/use-secure-inputs-outputs-triggers) says: \"Avoid embedding sensitive information, such as passwords or API keys, directly in your flow.\"\n\nIt explains why: \"Power Automate lets users view flow run history and dive into a trigger or action's inputs and outputs.\"\n\nIt also describes secure inputs and outputs. It says the feature \"ensures that sensitive information isn't visible in the run history or audit logs\".\n\n## Personal data and patient data\n\nCourse note: check every flow, script or desktop flow for personal data before you build it.\n\nThe ICO page [What is a DPIA?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/what-is-a-dpia/) says: \"A DPIA is a process designed to help you systematically analyse, identify and minimise the data protection risks of a project or plan.\"\n\nThe ICO page [When do we need to do a DPIA?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/when-do-we-need-to-do-a-dpia/) lists factors that may point to high risk. They include \"Innovative use or applying new technological or organisational solutions.\" and \"Data matching: combining, comparing or matching personal data obtained from multiple sources.\"\n\nIt also gives a clear tie-breaker: \"If in any doubt, we would always recommend that you do a DPIA to ensure compliance and encourage best practice.\"\n\nBoth ICO pages carry a notice: \"Due to changes made by the Data (Use and Access) Act, this guidance is under review and may be subject to change.\"\n\n### In the NHS\n\nNHS England's guidance [Information governance and data protection](https://www.england.nhs.uk/long-read/information-governance-and-data-protection/) says: \"Your organisation should have data protection policies in place.\" It says those policies should cover \"data protection by design, data protection impact assessments, transparency and data subject rights\".\n\nNHS England Digital's [Microsoft 365 Copilot information governance guidance](https://digital.nhs.uk/data-and-information/information-governance/guidance/microsoft-365-copilot) covers a different Microsoft 365 tool, Copilot, but its advice on who to ask is the same idea. It says: \"You should speak to your information governance (IG) team or your Data Protection Officer (DPO) if you need support relating to the use of information by Copilot.\"\n\nIt also says: \"Microsoft 365 is not deployed as a clinical system.\"\n\n### The course rule\n\nCourse rule: never build a flow, script or desktop flow that touches patient data, or other sensitive personal data, without approval from your information governance team or Data Protection Officer. Ask before you build, not after. This follows the ICO advice to do a DPIA if in any doubt.\n\nCourse note: the built-in course *Data protection, information governance and cyber awareness* covers information governance in more depth. The built-in course *AI at work, safely* covers AI tools, including AI features in Power Automate.\n\n## Why it matters for jobs\n\n- Microsoft says data policies are guardrails that \"help reduce the risk of users unintentionally exposing organizational data\". See [Data policies](https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention).\n- Course suggestion: raise data protection questions before you build, not after go-live.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Before building, list every piece of personal data the flow will touch.\n2. If any patient data is involved, stop and contact your IG team or DPO.\n3. Ask whether a DPIA is needed and follow your trust's process.\n4. Check which connectors your organisation's data policy allows.\n5. Keep passwords out of flows and turn on secure inputs and outputs for sensitive steps.\n\n**In a corporate office:**\n\n1. Ask IT which connectors are Business, Non-Business or Blocked.\n2. Keep customer and staff data inside approved services.\n3. Ask the data protection lead about any flow that matches or moves personal data.\n4. Use secure inputs and outputs where the run history would show personal data.\n5. Record the approvals in the flow's handover pack.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "example": "A made-up clinic admin team, Team Elm, wants a flow that emails appointment reminders to patients from a spreadsheet.\n\n1. **Spot the patient data.** The spreadsheet would hold patient names and email addresses. Why: course rule, patient data needs IG approval before any build.\n2. **Ask IG first.** The team lead contacts the IG team before building anything. Why: course rule; NHS England Digital's Copilot guidance also points staff to the IG team or DPO.\n3. **Check for a DPIA.** IG asks for a DPIA screening because the idea is new and combines two data sources. Why: the ICO says \"If in any doubt, we would always recommend that you do a DPIA\".\n4. **Check the connectors.** IT confirms which connectors the data policy allows. Why: Microsoft says connectors in different groups \"can't share data\".\n5. **Build only what is approved.** The team builds a practice version with made-up data while the review runs. Why: course suggestion, so nobody touches real patient data before approval.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Data policies",
+       "url": "https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Design-time versus runtime",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Connector classification",
+       "url": "https://learn.microsoft.com/en-us/power-platform/admin/dlp-connector-classification",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "How data is shared among data groups",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Secure data used in cloud flows",
+       "url": "https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/use-secure-inputs-outputs-triggers",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Use secure inputs and secure outputs",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Prevent unauthorized transfer of data",
+       "url": "https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/prevent-data-exfiltration",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Use data loss prevention policies"
+      },
+      {
+       "type": "article",
+       "title": "When do we need to do a DPIA?",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/when-do-we-need-to-do-a-dpia/",
+       "source": "Information Commissioner's Office (ICO)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "What other factors might indicate likely high risk?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What is a DPIA?",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/what-is-a-dpia/",
+       "source": "Information Commissioner's Office (ICO)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "What is a DPIA?"
+      },
+      {
+       "type": "article",
+       "title": "Information governance and data protection",
+       "url": "https://www.england.nhs.uk/long-read/information-governance-and-data-protection/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Data protection policies",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Microsoft 365 Copilot information governance guidance",
+       "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/microsoft-365-copilot",
+       "source": "NHS England Digital",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Further help"
+      },
+      {
+       "type": "course",
+       "title": "Use the Admin center to manage environments and data policies in Power Automate",
+       "url": "https://learn.microsoft.com/en-us/training/modules/administer-flows/",
+       "source": "Microsoft Learn",
+       "cost": "free (Power Automate account needed)",
+       "checked": "2026-12-17",
+       "minutes": 40
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does Microsoft say data policies act as?",
+       "kind": "choice",
+       "options": [
+        "Guardrails to help reduce the risk of users unintentionally exposing organisational data",
+        "A way to speed up flows",
+        "A replacement for licences",
+        "A backup of all data"
+       ],
+       "answer": "Guardrails to help reduce the risk of users unintentionally exposing organisational data",
+       "explain": "Microsoft says data policies act as guardrails to help reduce the risk of users unintentionally exposing organizational data."
+      },
+      {
+       "question": "Which are the three data groups in a data policy?",
+       "kind": "choice",
+       "options": [
+        "Business, Non-Business and Blocked",
+        "Public, Private and Secret",
+        "Free, Premium and Process",
+        "Red, Amber and Green"
+       ],
+       "answer": "Business, Non-Business and Blocked",
+       "explain": "Microsoft says the three data groups are Business, Non-Business and Blocked."
+      },
+      {
+       "question": "Can connectors in different data groups share data?",
+       "kind": "choice",
+       "options": [
+        "No; connectors in different groups can't share data",
+        "Yes, always",
+        "Only on weekends",
+        "Only in desktop flows"
+       ],
+       "answer": "No; connectors in different groups can't share data",
+       "explain": "Microsoft says connectors in the same group can share data, whereas connectors in different groups can't."
+      },
+      {
+       "question": "What happens when a maker tries to save a flow that uses a blocked connector?",
+       "kind": "choice",
+       "options": [
+        "The maker can't save the flow",
+        "The flow saves and runs anyway",
+        "The connector is unblocked automatically",
+        "The flow is shared with the admin"
+       ],
+       "answer": "The maker can't save the flow",
+       "explain": "Microsoft says if a data policy blocks a connector, a maker can't save their flow or app that uses it."
+      },
+      {
+       "question": "What does Microsoft's secure inputs and outputs feature do?",
+       "kind": "choice",
+       "options": [
+        "Ensures sensitive information isn't visible in the run history or audit logs",
+        "Encrypts the whole mailbox",
+        "Deletes the flow after each run",
+        "Blocks all connectors"
+       ],
+       "answer": "Ensures sensitive information isn't visible in the run history or audit logs",
+       "explain": "Microsoft says it ensures that sensitive information isn't visible in the run history or audit logs."
+      },
+      {
+       "question": "What does the ICO recommend if in any doubt about whether a DPIA is needed?",
+       "kind": "choice",
+       "options": [
+        "Do a DPIA",
+        "Skip it",
+        "Ask the software vendor",
+        "Wait for a complaint"
+       ],
+       "answer": "Do a DPIA",
+       "explain": "The ICO says if in any doubt, we would always recommend that you do a DPIA."
+      },
+      {
+       "question": "Under this course's rule, what must happen before you automate anything that touches patient data?",
+       "kind": "choice",
+       "options": [
+        "Get approval from your IG team or Data Protection Officer",
+        "Tell a colleague",
+        "Test it on real patients first",
+        "Nothing"
+       ],
+       "answer": "Get approval from your IG team or Data Protection Officer",
+       "explain": "The course rule is never to automate patient data without IG approval, following the ICO advice to do a DPIA if in any doubt."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "List the personal data a made-up automation would touch. Say whether you would ask IG or a DPO before building, and why, using the ICO factors.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l4",
+     "title": "Certifications and other automation tools",
+     "minutes": 55,
+     "outcomes": [
+      "Describe the PL-900 exam from Microsoft's official pages, including how its price is set.",
+      "Explain the status of the PL-500 exam.",
+      "Name two non-Microsoft automation tools and describe each from its own documentation.",
+      "Explain which skills from this course apply to any automation tool."
+     ],
+     "keyTerms": [
+      {
+       "term": "PL-900",
+       "definition": "The exam for Microsoft Certified: Power Platform Fundamentals, a Beginner-level certification (Microsoft Learn)."
+      },
+      {
+       "term": "PL-500",
+       "definition": "The exam for Microsoft Certified: Power Automate RPA Developer Associate; Microsoft says the exam was retired on June 30, 2026 (Microsoft Learn)."
+      },
+      {
+       "term": "Proctored exam",
+       "definition": "In this course: an exam that is supervised. Microsoft says the PL-900 price is based on the country or region in which the exam is proctored."
+      },
+      {
+       "term": "Google Apps Script",
+       "definition": "A rapid application development platform for creating business applications that integrate with Google Workspace (Google for Developers)."
+      },
+      {
+       "term": "n8n",
+       "definition": "A fair-code licensed workflow automation tool that combines AI features with business process automation (n8n documentation)."
+      }
+     ],
+     "details": "## Microsoft certifications\n\nCertifications are optional. Course note: this course does not require one.\n\n### PL-900: Power Platform Fundamentals\n\nMicrosoft's page [Microsoft Certified: Power Platform Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/) lists the level as Beginner.\n\nIt says: \"You can use this exam to prepare for role-based certifications, but it's not a prerequisite for any of them.\"\n\nIt says: \"You will have 45 minutes to complete this assessment.\"\n\nOn cost, the page says: \"Price based on the country or region in which the exam is proctored.\" It does not show a fixed price. See Microsoft's page for the current price in your country.\n\nThe [Study guide for Exam PL-900: Microsoft Power Platform Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900) says: \"A score of 700 or greater is required to pass.\" It lists the skills measured, including \"Demonstrate the capabilities of Power Automate (20–25%)\".\n\nIt describes the audience: \"The exam is intended for you if you're seeking to start your journey building solutions with Microsoft Power Platform.\"\n\nThe certification page also covers retakes: \"You can retake it 24 hours after the first attempt.\"\n\n### Free learning for PL-900\n\nMicrosoft Learn's path [Explore the Fundamentals of Microsoft Power Platform](https://learn.microsoft.com/en-us/training/paths/pl-900-power-platform-fundamentals/) covers the fundamentals of Power Platform. Course note: the course team read these pages without signing in.\n\n### PL-500: Power Automate RPA Developer\n\nMicrosoft's page [Microsoft Certified: Power Automate RPA Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/power-automate-rpa-developer-associate/) says: \"This certification and the renewal assessment are retired.\"\n\nThe [Study guide for Exam PL-500: Microsoft Power Automate RPA Developer](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-500) says: \"This exam was retired on June 30, 2026, at 11:59 PM Central Standard Time.\"\n\nCourse note: so PL-500 is no longer an option to take.\n\n## Other automation tools\n\nPower Automate is not the only tool. Course note: this course does not rank tools. Your employer chooses which tools are allowed, and the data protection and data policy rules in Lesson 3 apply to any tool.\n\n### Google Apps Script\n\nGoogle's page [Google Apps Script overview](https://developers.google.com/apps-script/overview) says: \"Google Apps Script is a rapid application development platform for creating business applications that integrate with Google Workspace, using modern JavaScript and built-in libraries for popular Google applications.\"\n\nIt adds: \"Apps Script is versatile and can be used to add custom features to Google Docs, Sheets, and Forms, build web apps, interact with other Google services, and create add-ons.\"\n\n### n8n\n\nThe [n8n Docs](https://docs.n8n.io/) say: \"n8n is a fair-code licensed workflow automation tool that combines AI features with business process automation.\"\n\nThe documentation describes a choice between n8n Cloud and self-hosting.\n\n### The same skills apply\n\nCourse suggestion: the skills in this course carry across tools. Map the process first, choose candidates by value and risk, test both branches, plan for failure, hand over cleanly and ask before touching personal data.\n\n## Why it matters for jobs\n\n- Microsoft says the PL-900 exam \"is intended for you if you're seeking to start your journey building solutions with Microsoft Power Platform\". See [Study guide for Exam PL-900: Microsoft Power Platform Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900).\n- Course suggestion: a portfolio of made-up flows, runbooks and handover packs from this course can show your skills, with or without a certificate.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask your manager or learning team whether they fund certifications.\n2. Use Microsoft Learn's free path before paying for an exam.\n3. Check the current exam price on Microsoft's page and ask finance how VAT is handled.\n4. Ask IT which automation tools are approved before trying any other tool.\n5. Keep your practice work free of real data so you can show it in an interview.\n\n**In a corporate office:**\n\n1. Check whether Power Platform skills appear in your job description or career framework.\n2. Work through the PL-900 study guide's Power Automate section first.\n3. Book the exam only after you can explain each skill in your own words.\n4. If your company uses another tool, apply the same process, risk and handover steps.\n5. Keep a short portfolio of your made-up flows and runbooks.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "example": "A made-up admin officer, Chris, wants to show automation skills for a promotion.\n\n1. **Check the exam.** Chris reads the PL-900 page. Why: it says \"You can use this exam to prepare for role-based certifications, but it's not a prerequisite for any of them.\"\n2. **Check the cost.** Chris looks up the price for the UK on Microsoft's page. Why: Microsoft says \"Price based on the country or region in which the exam is proctored.\"\n3. **Skip the retired exam.** Chris drops PL-500 from the plan. Why: Microsoft says \"This certification and the renewal assessment are retired.\"\n4. **Learn free first.** Chris works through the Microsoft Learn path. Why: course suggestion, so money is spent only when ready.\n5. **Build a portfolio.** Chris saves the made-up flow designs and runbooks from this course. Why: course suggestion, so the skills can be shown at interview.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Microsoft Certified: Power Platform Fundamentals",
+       "url": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/",
+       "source": "Microsoft Learn",
+       "cost": "exam fee: see Microsoft page",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Take the exam"
+      },
+      {
+       "type": "article",
+       "title": "Study guide for Exam PL-900: Microsoft Power Platform Fundamentals",
+       "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Audience profile",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Explore the Fundamentals of Microsoft Power Platform",
+       "url": "https://learn.microsoft.com/en-us/training/paths/pl-900-power-platform-fundamentals/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 180
+      },
+      {
+       "type": "article",
+       "title": "Microsoft Certified: Power Automate RPA Developer Associate",
+       "url": "https://learn.microsoft.com/en-us/credentials/certifications/power-automate-rpa-developer-associate/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Overview",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Study guide for Exam PL-500: Microsoft Power Automate RPA Developer",
+       "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-500",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Purpose of this document"
+      },
+      {
+       "type": "article",
+       "title": "Google Apps Script overview",
+       "url": "https://developers.google.com/apps-script/overview",
+       "source": "Google for Developers",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Page Summary"
+      },
+      {
+       "type": "article",
+       "title": "n8n Docs",
+       "url": "https://docs.n8n.io/",
+       "source": "n8n documentation",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "In this section"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What level does Microsoft list for the Power Platform Fundamentals certification?",
+       "kind": "choice",
+       "options": [
+        "Beginner",
+        "Expert",
+        "Advanced",
+        "Specialist"
+       ],
+       "answer": "Beginner",
+       "explain": "Microsoft's PL-900 page lists the level as Beginner."
+      },
+      {
+       "question": "How does Microsoft say the PL-900 exam price is set?",
+       "kind": "choice",
+       "options": [
+        "Based on the country or region in which the exam is proctored",
+        "It is the same everywhere",
+        "It is always free",
+        "It is set by your employer"
+       ],
+       "answer": "Based on the country or region in which the exam is proctored",
+       "explain": "Microsoft says the price is based on the country or region in which the exam is proctored."
+      },
+      {
+       "question": "How long do you have to complete the PL-900 assessment?",
+       "kind": "choice",
+       "options": [
+        "45 minutes",
+        "10 minutes",
+        "3 hours",
+        "One week"
+       ],
+       "answer": "45 minutes",
+       "explain": "Microsoft says you will have 45 minutes to complete this assessment."
+      },
+      {
+       "question": "What score is required to pass PL-900, according to the study guide?",
+       "kind": "choice",
+       "options": [
+        "700 or greater",
+        "50 or greater",
+        "1,000 exactly",
+        "No score is needed"
+       ],
+       "answer": "700 or greater",
+       "explain": "The study guide says a score of 700 or greater is required to pass."
+      },
+      {
+       "question": "What is the status of the PL-500 exam?",
+       "kind": "choice",
+       "options": [
+        "Retired on June 30, 2026",
+        "Launching next year",
+        "Free for everyone",
+        "Required for PL-900"
+       ],
+       "answer": "Retired on June 30, 2026",
+       "explain": "Microsoft's study guide says the exam was retired on June 30, 2026, at 11:59 PM Central Standard Time."
+      },
+      {
+       "question": "How does Google describe Google Apps Script?",
+       "kind": "choice",
+       "options": [
+        "A rapid application development platform for creating business applications that integrate with Google Workspace",
+        "A spreadsheet program only",
+        "A Microsoft product",
+        "A video editor"
+       ],
+       "answer": "A rapid application development platform for creating business applications that integrate with Google Workspace",
+       "explain": "Google says Apps Script is a rapid application development platform for creating business applications that integrate with Google Workspace."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d4",
+       "question": "Write a short learning plan: which free Microsoft Learn path you would take, whether you would sit PL-900, and what you would check about cost and VAT first.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 25,
+     "details": "This test covers errors, run history and runbooks, ownership, sharing and handover, governance, data policies and patient data, and certifications and other automation tools. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 4 capstone: a go-live pack",
+       "instructions": "Prepare a go-live pack for one made-up flow from this course. Include: the runbook; the handover pack with owner, co-owner, run-only users, connections and licence; the error handling you added (Run after, scopes, retry or Terminate); the connectors and which data policy group IT says they are in; a list of personal data the flow touches, and whether IG, a DPO or a DPIA is needed; and a one-line sign-off from a made-up process owner. Use roles and made-up data only.",
+       "doneWhen": "The pack covers all six parts, cites Microsoft, ICO or NHS England guidance for each, and uses no real names or data.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Where does Microsoft say you select the date of a failed run?",
+       "kind": "choice",
+       "options": [
+        "In the 28-day run history section",
+        "In the Excel ribbon",
+        "In Teams settings",
+        "In the licence page"
+       ],
+       "answer": "In the 28-day run history section",
+       "explain": "Microsoft says in the 28-day run history section, select the date of the failed run.",
+       "topic": "Errors, run history and runbooks"
+      },
+      {
+       "question": "What do Microsoft's repair tips troubleshooting tips include?",
+       "kind": "choice",
+       "options": [
+        "The number of times the flow failed, and a link to retry with the same input data",
+        "The owner's home address",
+        "A new licence key",
+        "A list of all flows in the company"
+       ],
+       "answer": "The number of times the flow failed, and a link to retry with the same input data",
+       "explain": "Microsoft says the troubleshooting tips include the number of times the flow failed and a link to retry the flow with the same input data.",
+       "topic": "Errors, run history and runbooks"
+      },
+      {
+       "question": "What does Microsoft say you can group related actions into for error handling?",
+       "kind": "choice",
+       "options": [
+        "Scopes, using a try-catch pattern",
+        "Forms",
+        "Licences",
+        "Templates"
+       ],
+       "answer": "Scopes, using a try-catch pattern",
+       "explain": "Microsoft says group related actions into scopes and use them to handle errors collectively using a try-catch pattern.",
+       "topic": "Errors, run history and runbooks"
+      },
+      {
+       "question": "Which kind of retry policy does Microsoft say is preferred?",
+       "kind": "choice",
+       "options": [
+        "Exponential",
+        "None",
+        "Random",
+        "Daily"
+       ],
+       "answer": "Exponential",
+       "explain": "Microsoft says exponential retry policies are preferred.",
+       "topic": "Errors, run history and runbooks"
+      },
+      {
+       "question": "Where does Microsoft suggest recording error details?",
+       "kind": "choice",
+       "options": [
+        "In a SharePoint list or other storage solution",
+        "On a sticky note",
+        "In a personal phone",
+        "Nowhere"
+       ],
+       "answer": "In a SharePoint list or other storage solution",
+       "explain": "Microsoft says use actions to record error details in a SharePoint list or other storage solution.",
+       "topic": "Errors, run history and runbooks"
+      },
+      {
+       "question": "What does NHS England say to do if you become aware of a personal data breach?",
+       "kind": "choice",
+       "options": [
+        "Follow your organisation's procedure for reporting such an event",
+        "Delete the flow and say nothing",
+        "Email the patient's family",
+        "Wait to see if anyone notices"
+       ],
+       "answer": "Follow your organisation's procedure for reporting such an event",
+       "explain": "NHS England says follow your organisation's procedure for reporting such an event.",
+       "topic": "Errors, run history and runbooks"
+      },
+      {
+       "question": "Which of these is a primary way to share a cloud flow, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "Share a cloud flow with run-only privileges",
+        "Print the flow",
+        "Email the password",
+        "Rename the flow"
+       ],
+       "answer": "Share a cloud flow with run-only privileges",
+       "explain": "Microsoft lists adding an owner, sharing with run-only privileges, and sharing a copy.",
+       "topic": "Ownership, sharing and handover"
+      },
+      {
+       "question": "What should you do if there's no active owner for a flow?",
+       "kind": "choice",
+       "options": [
+        "Ask an administrator to restore access by adding a co-owner",
+        "Create the flow again from memory",
+        "Contact Microsoft support only",
+        "Nothing; it will fix itself"
+       ],
+       "answer": "Ask an administrator to restore access by adding a co-owner",
+       "explain": "Microsoft says if there's no active owner, ask an administrator to restore access by adding a co-owner.",
+       "topic": "Ownership, sharing and handover"
+      },
+      {
+       "question": "What does Microsoft suggest for critical or long-running flows?",
+       "kind": "choice",
+       "options": [
+        "Consider a service principal application user to separate ownership from employee accounts",
+        "Give every employee ownership",
+        "Use a personal Microsoft account",
+        "Run them by hand"
+       ],
+       "answer": "Consider a service principal application user to separate ownership from employee accounts",
+       "explain": "Microsoft suggests considering a service principal application user for critical or long-running flows.",
+       "topic": "Ownership, sharing and handover"
+      },
+      {
+       "question": "What does Microsoft recommend about names in flows?",
+       "kind": "choice",
+       "options": [
+        "Create descriptive and meaningful names",
+        "Use Trigger1 and Action1",
+        "Use only numbers",
+        "Leave default names"
+       ],
+       "answer": "Create descriptive and meaningful names",
+       "explain": "Microsoft recommends you create descriptive and meaningful names.",
+       "topic": "Ownership, sharing and handover"
+      },
+      {
+       "question": "Which of these can any owner of a cloud flow do, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "View the run history",
+        "Change Microsoft's prices",
+        "Remove the flow's creator as owner",
+        "Edit another tenant's flows"
+       ],
+       "answer": "View the run history",
+       "explain": "Microsoft says any owner can view the run history, manage properties, edit the flow, add or remove other owners (but not the creator), and delete the flow.",
+       "topic": "Ownership, sharing and handover"
+      },
+      {
+       "question": "What does Microsoft say the owner's licences can do?",
+       "kind": "choice",
+       "options": [
+        "Affect the flow",
+        "Nothing",
+        "Change the flow's name",
+        "Delete the flow's history"
+       ],
+       "answer": "Affect the flow",
+       "explain": "Microsoft says the licenses associated with the owner can affect the flow.",
+       "topic": "Ownership, sharing and handover"
+      },
+      {
+       "question": "Which group are all connectors placed in by default when a new data policy is created?",
+       "kind": "choice",
+       "options": [
+        "Non-Business",
+        "Business",
+        "Blocked",
+        "Premium"
+       ],
+       "answer": "Non-Business",
+       "explain": "Microsoft says when you create a new policy, all connectors are placed in the Non-Business group by default.",
+       "topic": "Governance, data policies and patient data"
+      },
+      {
+       "question": "Why does Microsoft advise against hard-coding passwords in a flow?",
+       "kind": "choice",
+       "options": [
+        "Users can view run history and dive into inputs and outputs",
+        "It makes the flow slower",
+        "Passwords are not allowed in English",
+        "It breaks the Recurrence trigger"
+       ],
+       "answer": "Users can view run history and dive into inputs and outputs",
+       "explain": "Microsoft says Power Automate lets users view flow run history and dive into a trigger or action's inputs and outputs.",
+       "topic": "Governance, data policies and patient data"
+      },
+      {
+       "question": "Which DLP best practice does Microsoft list?",
+       "kind": "choice",
+       "options": [
+        "Block or isolate nonbusiness connectors, especially in default environments",
+        "Allow every connector everywhere",
+        "Turn off all flows",
+        "Share every flow with guests"
+       ],
+       "answer": "Block or isolate nonbusiness connectors, especially in default environments",
+       "explain": "Microsoft lists blocking or isolating nonbusiness connectors, especially in default environments.",
+       "topic": "Governance, data policies and patient data"
+      },
+      {
+       "question": "Which of these is a factor the ICO says may indicate likely high risk?",
+       "kind": "choice",
+       "options": [
+        "Innovative use or applying new technological or organisational solutions",
+        "Using a blue font",
+        "Working on a Monday",
+        "Using a laptop"
+       ],
+       "answer": "Innovative use or applying new technological or organisational solutions",
+       "explain": "The ICO lists innovative use or applying new technological or organisational solutions.",
+       "topic": "Governance, data policies and patient data"
+      },
+      {
+       "question": "What notice do the ICO DPIA pages carry?",
+       "kind": "choice",
+       "options": [
+        "The guidance is under review due to the Data (Use and Access) Act",
+        "DPIAs are banned",
+        "The pages are for Wales only",
+        "The guidance expired in 2010"
+       ],
+       "answer": "The guidance is under review due to the Data (Use and Access) Act",
+       "explain": "The ICO pages say due to changes made by the Data (Use and Access) Act, this guidance is under review.",
+       "topic": "Governance, data policies and patient data"
+      },
+      {
+       "question": "What does NHS England Digital's Copilot guidance say about Microsoft 365?",
+       "kind": "choice",
+       "options": [
+        "It is not deployed as a clinical system",
+        "It is the main patient record system",
+        "It replaces clinical judgement",
+        "It must hold all patient data"
+       ],
+       "answer": "It is not deployed as a clinical system",
+       "explain": "The guidance says Microsoft 365 is not deployed as a clinical system.",
+       "topic": "Governance, data policies and patient data"
+      },
+      {
+       "question": "What does Microsoft say about PL-900 and role-based certifications?",
+       "kind": "choice",
+       "options": [
+        "You can use it to prepare, but it's not a prerequisite for any of them",
+        "It is required for all of them",
+        "It replaces all of them",
+        "It is unrelated to Power Platform"
+       ],
+       "answer": "You can use it to prepare, but it's not a prerequisite for any of them",
+       "explain": "Microsoft says you can use this exam to prepare for role-based certifications, but it's not a prerequisite for any of them.",
+       "topic": "Certifications and other automation tools"
+      },
+      {
+       "question": "How soon can you retake a failed Microsoft certification exam the first time?",
+       "kind": "choice",
+       "options": [
+        "24 hours after the first attempt",
+        "One year later",
+        "Never",
+        "Immediately, in the same session"
+       ],
+       "answer": "24 hours after the first attempt",
+       "explain": "Microsoft says you can retake it 24 hours after the first attempt.",
+       "topic": "Certifications and other automation tools"
+      },
+      {
+       "question": "How does n8n describe itself in its documentation?",
+       "kind": "choice",
+       "options": [
+        "A fair-code licensed workflow automation tool that combines AI features with business process automation",
+        "A Microsoft certification",
+        "A spreadsheet",
+        "An email provider"
+       ],
+       "answer": "A fair-code licensed workflow automation tool that combines AI features with business process automation",
+       "explain": "The n8n documentation says n8n is a fair-code licensed workflow automation tool that combines AI features with business process automation.",
+       "topic": "Certifications and other automation tools"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

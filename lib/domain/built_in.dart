@@ -220,6 +220,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/team-leader/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Workflow automation with Power Automate',
+    about: 'Choose what to automate, build cloud flows, desktop flows and Office Scripts, and run them safely with error handling, handover and data rules.',
+    modules: [
+      'assets/plans/workflow-automation/module-1.json',
+      'assets/plans/workflow-automation/module-2.json',
+      'assets/plans/workflow-automation/module-3.json',
+      'assets/plans/workflow-automation/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

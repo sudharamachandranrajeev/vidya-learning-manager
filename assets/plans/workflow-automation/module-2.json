@@ -1,0 +1,1096 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Workflow automation with Power Automate",
+  "goal": "Decide what is worth automating, build cloud flows, desktop flows and Office Scripts for admin work with made-up data, and run them safely with error handling, handover and data protection rules.",
+  "overview": {
+   "job": "Admin, operations or business support staff who want to automate trackers, forms, reminders and approvals, in the NHS or any office",
+   "personSpec": [
+    "Maps a process and picks automation candidates by value, cost and risk",
+    "Builds cloud flows with triggers, conditions and approvals",
+    "Connects Forms, Excel, SharePoint, Outlook and Teams",
+    "Writes simple Office Scripts and runs them from flows",
+    "Handles errors, run history, ownership and handover",
+    "Follows data policies and never automates patient data without IG approval"
+   ],
+   "entryLevel": "Comfortable with Excel and Outlook. No coding needed.",
+   "hours": 16.5,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4 hours\n- Module 4: about 4.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask your IT or digital team whether Power Automate is available to you and what the data policies are, then automate one small, low-risk task with their agreement.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Building cloud flows",
+   "kind": "course",
+   "hours": 4.5,
+   "summary": "This module covers triggers, actions and connectors, collecting requests with Microsoft Forms and lists, conditions and approvals, and reminder flows with Outlook, Teams, Excel and SharePoint. It uses Microsoft Learn documentation and tutorials for Power Automate, the Microsoft Support guide to creating a form, and optional Microsoft Learn training modules. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Triggers, actions and connectors",
+     "minutes": 65,
+     "outcomes": [
+      "Explain what a trigger and an action are.",
+      "Choose a trigger that matches an automated, instant or scheduled flow.",
+      "Pick the right Outlook connector for a work or personal account.",
+      "Describe how to add actions in the cloud flows designer."
+     ],
+     "keyTerms": [
+      {
+       "term": "Trigger",
+       "definition": "An event that starts a Power Automate cloud flow (Microsoft Learn)."
+      },
+      {
+       "term": "Action",
+       "definition": "An event or operation you want the flow to do after the trigger event takes place (Microsoft Learn)."
+      },
+      {
+       "term": "Office 365 Outlook connector",
+       "definition": "The connector Microsoft says to use with a work or school email account (Microsoft Learn)."
+      },
+      {
+       "term": "Outlook.com connector",
+       "definition": "The connector Microsoft says to use with a personal account (Microsoft account) (Microsoft Learn)."
+      },
+      {
+       "term": "Built-in tools",
+       "definition": "Designer tools for storing values in a variable, looping over an array, adding conditional processing, working with dates and times, and more (Microsoft Learn)."
+      }
+     ],
+     "details": "## The two building blocks\n\nCourse note: a cloud flow is built from a trigger and actions.\n\nMicrosoft's page [Triggers](https://learn.microsoft.com/en-us/power-automate/triggers-introduction) says: \"A trigger is an event that starts a Power Automate cloud flow.\"\n\nIt gives an example: \"For example, you want to get a notification in Microsoft Teams when someone sends you an email. In this case, receiving an email is the trigger that starts this flow.\"\n\nThe page [Actions](https://learn.microsoft.com/en-us/power-automate/actions-introduction) says: \"Actions are the events or operations you want the flow to do after the trigger event takes place.\"\n\nIt adds: \"Examples of actions are: send emails, update records, or post messages.\"\n\nCourse note: on your process map from Module 1, the first box is usually the trigger. The boxes after it become actions.\n\n## Connectors\n\nThe triggers page says: \"Power Automate offers connectors to services such as SharePoint and Outlook.\"\n\nIt goes on: \"Most connectors offer prebuilt triggers that you can use to start your flows.\"\n\nThe actions page says a connector \"generally contains multiple actions you can select from\".\n\n### Outlook: pick the right connector\n\nMicrosoft's page [Overview of using Outlook and Power Automate](https://learn.microsoft.com/en-us/power-automate/email-overview) explains a common mix-up. It says: \"If you're using a work or school email account, use the Office 365 Outlook connector.\"\n\nIt continues: \"If you're using a personal account (Microsoft account), use the Outlook.com connector.\"\n\n## Choosing the trigger\n\nThe triggers page links each trigger to a flow type:\n\n- An automated flow starts after an event. The page gives the example of the When a new email arrives (V3) trigger from the Office 365 Outlook connector.\n- An instant flow starts by hand. The page says: \"An instant cloud flow starts manually, such as when you select a button in the Power Automate portal or in a canvas app.\"\n- A scheduled flow runs on a timetable. The page says: \"A scheduled cloud flow runs at a specific time or on a recurring schedule, such as every day at 10:00 AM or every Monday at 9:00 AM.\"\n\n## Adding actions\n\nThe actions page explains how to add a step: \"To add your first action to your flow, select the plus sign (+) below the trigger in the cloud flows designer.\"\n\nThe panel that opens has four sections. One of them is Built-in tools. The page says: \"These tools are the building blocks to your flow if you want to store values in a variable, loop over an array, add conditional processing, work with dates and times and format numbers, perform data operations, and more.\"\n\nIt also says: \"Most cloud flows need more than one action when your automation requires many tasks to complete either in sequence or in parallel.\"\n\n## Your first flow, step by step\n\nMicrosoft's [Tutorial: Get started with cloud flows](https://learn.microsoft.com/en-us/power-automate/get-started-with-cloud-flows) walks through a scheduled flow that sends a monthly newsletter by email. It says: \"In this article, you create a cloud flow, test it, and then run it.\"\n\nThe tutorial starts from blank. It picks Scheduled cloud flow, sets the flow to repeat every month, then adds the Send an email (V2) action. It sends the email to your own address. The page explains why: \"To give you the full experience, you send the email to your own address so you can receive the results of the cloud flow in your inbox.\"\n\nCourse suggestion: always test a new flow on yourself first, with made-up content. Never point a test flow at real customers or patients.\n\n### Learn by doing\n\nThe Microsoft Learn module [Get started with Power Automate](https://learn.microsoft.com/en-us/training/modules/get-started-flows/) covers triggers, actions and connections, with exercises. Course note: the exercises need access to Power Automate. The licence page in Module 1 explains that basic use is included for work or school accounts.\n\n## Why it matters for jobs\n\n- Microsoft says Power Automate actions can \"send emails, update records, or post messages\". See [Actions](https://learn.microsoft.com/en-us/power-automate/actions-introduction).\n- Course suggestion: if you can explain a flow as one trigger and a list of actions, you can explain it to a manager, an auditor or the person who takes it over.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Take one automation idea from Module 1 and write its trigger in one sentence.\n2. List the actions in order, one line each.\n3. Name the connector for each step, such as Office 365 Outlook or SharePoint.\n4. Check with IT that each connector is allowed in your environment.\n5. Build and test the flow with your own address and made-up data only.\n\n**In a corporate office:**\n\n1. Follow Microsoft's newsletter tutorial with a made-up message to yourself.\n2. Rename the flow so others can tell what it does.\n3. Write the trigger and actions on a single page next to the flow.\n4. Show a colleague the flow and ask them to explain it back to you.\n5. Turn the test flow off when you have finished.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "example": "A made-up team assistant, Jordan, wants a Teams message whenever an email arrives from the facilities team.\n\n1. **Name the trigger.** Jordan picks the Office 365 Outlook trigger for a new email. Why: Microsoft says \"A trigger is an event that starts a Power Automate cloud flow.\"\n2. **Pick the connector.** Jordan uses the Office 365 Outlook connector, not Outlook.com. Why: Microsoft says \"If you're using a work or school email account, use the Office 365 Outlook connector.\"\n3. **Add the action.** Jordan selects the plus sign below the trigger and adds a Teams message action. Why: Microsoft says actions are what the flow does \"after the trigger event takes place\".\n4. **Test on self.** Jordan sends a made-up email to the mailbox and checks the message arrives. Why: Microsoft's tutorial sends results to your own address first.\n5. **Write it down.** Jordan writes one line for the trigger and one per action. Why: course suggestion, so someone else can follow the flow.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Triggers",
+       "url": "https://learn.microsoft.com/en-us/power-automate/triggers-introduction",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Choose the right trigger",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Actions",
+       "url": "https://learn.microsoft.com/en-us/power-automate/actions-introduction",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Choose the right actions",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Overview of using Outlook and Power Automate",
+       "url": "https://learn.microsoft.com/en-us/power-automate/email-overview",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "When to use the Outlook.com or Office 365 Outlook connector",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Tutorial: Get started with cloud flows",
+       "url": "https://learn.microsoft.com/en-us/power-automate/get-started-with-cloud-flows",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20,
+       "section": "Create a cloud flow",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Get started with Power Automate",
+       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-flows/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 60
+      },
+      {
+       "type": "course",
+       "title": "Build a Microsoft Power Automate flow",
+       "url": "https://learn.microsoft.com/en-us/training/modules/build-microsoft-power-automate-flow/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 40
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does Microsoft define a trigger?",
+       "kind": "choice",
+       "options": [
+        "An event that starts a Power Automate cloud flow",
+        "The last step in a flow",
+        "A licence type",
+        "A type of Excel table"
+       ],
+       "answer": "An event that starts a Power Automate cloud flow",
+       "explain": "Microsoft says a trigger is an event that starts a Power Automate cloud flow."
+      },
+      {
+       "question": "Which of these does Microsoft give as examples of actions?",
+       "kind": "choice",
+       "options": [
+        "Send emails, update records, or post messages",
+        "Buy licences, hire staff, or close accounts",
+        "Restart the computer only",
+        "Change the screen colour"
+       ],
+       "answer": "Send emails, update records, or post messages",
+       "explain": "Microsoft lists send emails, update records, or post messages as examples of actions."
+      },
+      {
+       "question": "Which Outlook connector should you use with a work or school email account?",
+       "kind": "choice",
+       "options": [
+        "Office 365 Outlook connector",
+        "Outlook.com connector",
+        "Gmail connector",
+        "Any connector works the same"
+       ],
+       "answer": "Office 365 Outlook connector",
+       "explain": "Microsoft says if you're using a work or school email account, use the Office 365 Outlook connector."
+      },
+      {
+       "question": "How does Microsoft say you add your first action in the cloud flows designer?",
+       "kind": "choice",
+       "options": [
+        "Select the plus sign (+) below the trigger",
+        "Delete the trigger",
+        "Open Excel",
+        "Restart Power Automate"
+       ],
+       "answer": "Select the plus sign (+) below the trigger",
+       "explain": "Microsoft says to select the plus sign (+) below the trigger in the cloud flows designer."
+      },
+      {
+       "question": "Which kind of flow does Microsoft say runs at a specific time or on a recurring schedule?",
+       "kind": "choice",
+       "options": [
+        "A scheduled cloud flow",
+        "An instant cloud flow",
+        "An automated cloud flow",
+        "A desktop flow"
+       ],
+       "answer": "A scheduled cloud flow",
+       "explain": "Microsoft says a scheduled cloud flow runs at a specific time or on a recurring schedule."
+      },
+      {
+       "question": "In Microsoft's get-started tutorial, where is the test email sent?",
+       "kind": "choice",
+       "options": [
+        "To your own address",
+        "To every user in the company",
+        "To a public mailing list",
+        "Nowhere; it is never sent"
+       ],
+       "answer": "To your own address",
+       "explain": "The tutorial sends the email to your own address so you can receive the results in your inbox."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "For a made-up process, write the trigger in one sentence and list three actions in order, naming the connector for each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Collecting requests with Microsoft Forms and lists",
+     "minutes": 70,
+     "outcomes": [
+      "Design a request form with the right question types.",
+      "Explain the roles of the When a new response is submitted trigger and the Get response details action.",
+      "Explain the account rule for the Microsoft Forms connector.",
+      "Plan a flow that records each form response in a list."
+     ],
+     "keyTerms": [
+      {
+       "term": "Microsoft Forms",
+       "definition": "A tool to create surveys, quizzes, and polls, and easily see results as they come in (Microsoft Support)."
+      },
+      {
+       "term": "When a new response is submitted",
+       "definition": "The Microsoft Forms trigger used to start a flow when a response arrives (Microsoft Learn)."
+      },
+      {
+       "term": "Get response details",
+       "definition": "The Microsoft Forms action that retrieves the answers for a response (Microsoft Learn)."
+      },
+      {
+       "term": "Response ID",
+       "definition": "The value from the trigger that identifies which submission to retrieve; it is not the response content itself (Microsoft Learn)."
+      },
+      {
+       "term": "Template",
+       "definition": "In this course: a ready-made flow you can start from and then customise. Microsoft says it is the easiest way to add a form to a flow."
+      },
+      {
+       "term": "Microsoft Lists",
+       "definition": "In this course: a tool for building lists of items with columns, such as a request tracker. Power Automate can work with lists created with Microsoft Lists."
+      }
+     ],
+     "details": "## Why start with a form\n\nCourse note: many admin processes start with a request, such as a leave request, a room booking or an equipment order. A form gives every request the same fields, and a flow can pick up each answer.\n\nMicrosoft's page [Overview of using Microsoft Forms and Power Automate](https://learn.microsoft.com/en-us/power-automate/forms/overview) says forms with flows \"can eliminate manual data entry, simplify record keeping, and help you stay on top of your day\".\n\n## Design the form\n\nMicrosoft Support explains the basics in [Create a form with Microsoft Forms](https://support.microsoft.com/en-us/office/create-a-form-with-microsoft-forms-4ffb64cc-7d5d-402f-b82e-b1d49418fd9d). It says: \"With Microsoft Forms, you can create surveys, quizzes, and polls, and easily see results as they come in.\"\n\nTo start, you select New Form, then add a title and, if you want, a description. The page notes: \"Form titles can have up to 90 characters. Descriptions can have up to 1,000 characters.\"\n\nIt lists the question types: \"Choose what kind of question you want to add, such as Choice, Text, Rating, or Date question types.\"\n\nIt also warns: \"If you delete a question, it will be permanently deleted along with any response data that's been collected for it.\"\n\nAnd it reminds you to test: \"To test out your form, answer the questions in Preview mode, and then select Submit.\"\n\n### Course suggestions for a request form\n\n- Ask only for what the process needs. Each extra question is more data to protect.\n- Use Choice questions where you can, so the flow gets the same values every time.\n- Use a Date question for dates, so later steps can sort and compare them.\n- Never ask for patient details or other sensitive data in a form unless your information governance team has approved it.\n\n## Connect the form to a flow\n\nThe Forms overview page describes the two steps every Forms flow needs. It says: \"Use When a new response is submitted to start a flow, and Get response details to retrieve the answers for that response.\"\n\nIt explains why both are needed: \"The trigger's response ID identifies which submission to retrieve; it isn't the response content itself.\"\n\nThen you can use the answers. The page says: \"Use the outputs of Get response details in subsequent actions, such as an email or a step that records the answers.\"\n\n### Account rules\n\nThe same page says: \"The Microsoft Forms connector supports organizational accounts, not personal Microsoft accounts.\"\n\nCourse note: so you can create a form with a personal Microsoft account, but you need a work or school account to connect it to a flow.\n\nMicrosoft's connector reference [Microsoft Forms - Connectors](https://learn.microsoft.com/en-us/connectors/microsoftforms/) lists the Microsoft Forms connector class for Power Automate as Standard. Module 1 explained why standard connectors matter for licensing.\n\n### Start from a template\n\nMicrosoft's page [Get started using flows with Microsoft Forms](https://learn.microsoft.com/en-us/power-automate/forms/get-started) says: \"The easiest way to add a form to a flow is to start with a template.\"\n\nIt adds: \"If you find a template that's similar to what you want to do but it isn't exactly right for your scenario, you can still create a flow from the template and then customize it.\"\n\n## Record each request in a list\n\nCourse note: a list can track each request over time. Microsoft's page [Use SharePoint and Power Automate to build workflows](https://learn.microsoft.com/en-us/power-automate/sharepoint-overview) lists top scenarios, including to \"Work with files and lists created with Microsoft Lists\" and to \"Create an item in SharePoint when a new order is added in Salesforce.\"\n\nCourse suggestion: the same pattern works for a form. The flow takes each response and adds an item to a list with columns that match the form, plus a Status column. That list becomes the tracker for the rest of the process. Lesson 3 adds an approval to it.\n\n## Why it matters for jobs\n\n- Microsoft says using forms with flows \"can eliminate manual data entry, simplify record keeping, and help you stay on top of your day\". See [Overview of using Microsoft Forms and Power Automate](https://learn.microsoft.com/en-us/power-automate/forms/overview).\n- Course suggestion: a simple form and list replace many email chains. Being able to set one up is a practical admin skill.\n- Course note: the built-in course *Data skills at work: Excel, Power BI and SQL* covers how to analyse the data a form collects.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Pick a non-clinical request, such as a made-up stationery order.\n2. Draft the questions on paper first and remove any you do not need.\n3. Build the form with your work account and test it in Preview mode.\n4. Ask your information governance lead before the form collects any personal data.\n5. Add a flow from a Forms template that records each response.\n\n**In a corporate office:**\n\n1. Choose a request that now arrives by email in many formats.\n2. Build a form with Choice and Date questions where possible.\n3. Create a list with matching columns and a Status column.\n4. Use When a new response is submitted and Get response details, then add an item to the list.\n5. Submit three made-up responses and check each lands in the list.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "example": "A made-up office team, Team Birch, replaces equipment request emails with a form.\n\n1. **Design the questions.** The form asks for item (Choice), quantity, date needed (Date) and reason (Text). Why: Microsoft lists Choice, Text, Rating and Date among the question types.\n2. **Test the form.** The team answers in Preview mode and submits. Why: Microsoft says \"To test out your form, answer the questions in Preview mode, and then select Submit.\"\n3. **Start the flow.** The flow uses When a new response is submitted, then Get response details. Why: Microsoft says the trigger's response ID \"isn't the response content itself\".\n4. **Record the request.** The flow adds an item to a list called Equipment requests, with Status set to New. Why: course suggestion, so each request can be tracked.\n5. **Check the account.** The team builds the flow with a work account. Why: Microsoft says the connector \"supports organizational accounts, not personal Microsoft accounts\".",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Create a form with Microsoft Forms",
+       "url": "https://support.microsoft.com/en-us/office/create-a-form-with-microsoft-forms-4ffb64cc-7d5d-402f-b82e-b1d49418fd9d",
+       "source": "Microsoft Support",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Add questions",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Overview of using Microsoft Forms and Power Automate",
+       "url": "https://learn.microsoft.com/en-us/power-automate/forms/overview",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Retrieve answers after a form response",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Get started using flows with Microsoft Forms",
+       "url": "https://learn.microsoft.com/en-us/power-automate/forms/get-started",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Microsoft Forms - Connectors",
+       "url": "https://learn.microsoft.com/en-us/connectors/microsoftforms/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Known issues and limitations"
+      },
+      {
+       "type": "article",
+       "title": "Use SharePoint and Power Automate to build workflows",
+       "url": "https://learn.microsoft.com/en-us/power-automate/sharepoint-overview",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Top SharePoint workflow scenarios",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Design a request form",
+       "instructions": "Design a Microsoft Forms request form for a made-up admin process, such as a stationery or equipment request. Write a title under 90 characters and a short description. Add four to six questions and pick a question type for each, using Choice and Date where you can. For each question, write one line on why the process needs it. Then list the columns of a matching tracker list, including a Status column. If you have a work account with Forms, build it and test it in Preview mode with made-up answers.",
+       "doneWhen": "The form has a title under 90 characters, four to six questions with types and reasons, no question that asks for sensitive personal data, and a matching list of tracker columns.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which trigger starts a flow when someone submits a form?",
+       "kind": "choice",
+       "options": [
+        "When a new response is submitted",
+        "Get response details",
+        "Get form details",
+        "Send an email (V2)"
+       ],
+       "answer": "When a new response is submitted",
+       "explain": "Microsoft says use When a new response is submitted to start a flow."
+      },
+      {
+       "question": "Why does a Forms flow need the Get response details action?",
+       "kind": "choice",
+       "options": [
+        "The trigger's response ID identifies the submission but is not the response content itself",
+        "It deletes the response",
+        "It creates the form",
+        "It is needed only for quizzes"
+       ],
+       "answer": "The trigger's response ID identifies the submission but is not the response content itself",
+       "explain": "Microsoft says the trigger's response ID identifies which submission to retrieve; it isn't the response content itself."
+      },
+      {
+       "question": "Which accounts does the Microsoft Forms connector support?",
+       "kind": "choice",
+       "options": [
+        "Organizational accounts, not personal Microsoft accounts",
+        "Personal Microsoft accounts only",
+        "Any email account",
+        "Guest accounts only"
+       ],
+       "answer": "Organizational accounts, not personal Microsoft accounts",
+       "explain": "Microsoft says the Microsoft Forms connector supports organizational accounts, not personal Microsoft accounts."
+      },
+      {
+       "question": "How many characters can a Microsoft Forms title have?",
+       "kind": "choice",
+       "options": [
+        "Up to 90",
+        "Up to 10",
+        "Up to 1,000",
+        "Unlimited"
+       ],
+       "answer": "Up to 90",
+       "explain": "Microsoft Support says form titles can have up to 90 characters. Descriptions can have up to 1,000."
+      },
+      {
+       "question": "What happens if you delete a question from a form?",
+       "kind": "choice",
+       "options": [
+        "It is permanently deleted along with any response data collected for it",
+        "Nothing; it can always be restored",
+        "Only the title is deleted",
+        "It moves to the end of the form"
+       ],
+       "answer": "It is permanently deleted along with any response data collected for it",
+       "explain": "Microsoft Support warns that a deleted question is permanently deleted along with any response data collected for it."
+      },
+      {
+       "question": "What does Microsoft say is the easiest way to add a form to a flow?",
+       "kind": "choice",
+       "options": [
+        "Start with a template",
+        "Write code from scratch",
+        "Email Microsoft support",
+        "Use a desktop flow"
+       ],
+       "answer": "Start with a template",
+       "explain": "Microsoft says the easiest way to add a form to a flow is to start with a template."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "List five questions for a made-up equipment request form. Give each a question type and say whether the process really needs it.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Conditions and approvals",
+     "minutes": 75,
+     "outcomes": [
+      "Add a condition that sends a flow down a true or false branch.",
+      "Test both branches of a condition, including values at the limit.",
+      "Choose an approval type that matches a policy.",
+      "Plan a form, list and approval flow that writes the decision back."
+     ],
+     "keyTerms": [
+      {
+       "term": "Condition action",
+       "definition": "An action that runs different actions depending on whether a comparison is true or false (Microsoft Learn)."
+      },
+      {
+       "term": "Approvals",
+       "definition": "A Power Automate capability to automate sign-off requests and combine human decision-making for workflows (Microsoft Learn)."
+      },
+      {
+       "term": "Start and wait for an approval",
+       "definition": "An approval action; the flow starts and then waits for the approvers' response before it completes the run (Microsoft Learn)."
+      },
+      {
+       "term": "Approve/Reject - First to respond",
+       "definition": "An approval type where approval or rejection by any approver completes the request (Microsoft Learn)."
+      },
+      {
+       "term": "Approve/Reject - Everyone must approve",
+       "definition": "An approval type where a response is needed from each approver before the flow run is completed (Microsoft Learn)."
+      },
+      {
+       "term": "Sequential approval",
+       "definition": "An approval type where approvals are requested one at a time, in a specific order (Microsoft Learn)."
+      }
+     ],
+     "details": "## Conditions: one flow, two paths\n\nCourse note: many processes branch. For example, a small order may go straight through while a large one needs a manager. In Power Automate, a condition handles this.\n\nMicrosoft's page [Add a condition to a cloud flow in Power Automate](https://learn.microsoft.com/en-us/power-automate/add-condition) says: \"Use a Condition action to run different actions depending on whether a comparison is true or false.\"\n\nIts example sends an email when a quantity is 10 or more. You set a left value, a comparison such as is greater than or equal to, and a right value. Then you add actions to the true branch and, if you need them, the false branch.\n\nThe page says: \"The condition is true for 10 and larger values, and false for values below 10.\"\n\nCourse note: this is the diamond on your process map from Module 1.\n\n### Test both branches\n\nThe same page has a section called Test both branches. It tests with 9, 10 and 11, to check each side of the line. It warns: \"Saving a flow doesn't verify its connections or branch behavior.\"\n\nCourse suggestion: always test the value just below, at and just above your limit. That is where most mistakes hide.\n\n## Approvals: a person decides\n\nMicrosoft's page [Get started with Power Automate approvals](https://learn.microsoft.com/en-us/power-automate/get-started-approvals) says: \"With the approvals capability in Power Automate, you can automate sign-off requests and combine human decision-making for workflows.\"\n\nIt lists popular cases: \"Approving vacation time requests.\", \"Approving documents that need sign-off.\" and \"Approving expense reports.\"\n\nIt explains: \"When you submit an approval in a flow, approvers are notified and can review and act on the request.\"\n\n### Start and wait for an approval\n\nThe page says: \"If you want to quickly get started with approvals, use the Start and wait for an approval action.\"\n\nIt adds: \"When you use the Start and wait for an approval action, the flow starts and then waits for the approvers' response before it completes the run.\"\n\n### Approval types\n\nThe page lists approval types, including:\n\n- Approve/Reject - Everyone must approve. The page says: \"A response is needed from each approver before the flow run is completed.\"\n- Approve/Reject - First to respond. The page says: \"Approval or rejection by any approver completes the request.\"\n- Custom responses, where you define the options approvers can choose from.\n- Sequential approval. The page says: \"Approvals are requested one at a time, in a specific order.\"\n\nCourse suggestion: pick the type your policy needs. If your policy says one budget holder signs off, use First to respond with that person only. If two people must both agree, use Everyone must approve.\n\n### Where approvers respond\n\nMicrosoft's tutorial [Create and test an approval workflow with Power Automate](https://learn.microsoft.com/en-us/power-automate/modern-approvals) says: \"Approvers can respond to requests from their email inbox, the approvals center in Power Automate, or the Power Automate app.\"\n\nIts example flow starts when someone creates a vacation request in a SharePoint list, sends it for approval, emails the decision to the requester, and updates the list with the approver's comments.\n\n## From form to approval\n\nMicrosoft's tutorial [Trigger approvals from lists created with Microsoft Lists](https://learn.microsoft.com/en-us/power-automate/trigger-sharepoint-list) uses the template named Start approval when a new item is added. It describes a list of device requests. It says the flow is triggered when a new item is added, an approval request is sent, and the requester gets an email with the result.\n\nIt also covers failures: \"If for some reason the approval fails, you as the maker of this flow will get an email informing you that the approval failed.\"\n\nCourse suggestion: join this to Lesson 2. The form adds an item to the list. The list item starts the approval. The flow writes the decision back to the Status column.\n\n## Why it matters for jobs\n\n- Microsoft lists vacation requests, documents and expense reports as popular approval cases. See [Get started with Power Automate approvals](https://learn.microsoft.com/en-us/power-automate/get-started-approvals).\n- Course suggestion: approval flows leave a record of who decided what and when. That helps when someone asks later why a request was approved.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Find your local policy for the request, such as who can approve which amounts.\n2. Turn each rule into a condition, such as amount greater than or equal to a made-up limit.\n3. Pick the approval type that matches the policy.\n4. Test values below, at and above each limit with made-up requests.\n5. Keep personal and patient data out of approval messages unless information governance has approved it.\n\n**In a corporate office:**\n\n1. Write the approval rules in plain words before you build.\n2. Use the list template and assign yourself as approver while testing.\n3. Add a condition so small requests skip approval, if policy allows.\n4. Check the decision is written back to the list.\n5. Ask the process owner to approve the flow before it goes live.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "example": "A made-up admin officer, Priya, builds an equipment approval for Team Birch.\n\n1. **Check the rule.** The made-up policy says items under £50 need no approval, and items of £50 or more need the budget holder. Why: course suggestion, so the flow follows written policy.\n2. **Add the condition.** Priya checks whether the cost is greater than or equal to 50. Why: Microsoft says a Condition action runs \"different actions depending on whether a comparison is true or false\".\n3. **Add the approval.** In the true branch, Priya adds Start and wait for an approval with type First to respond. Why: Microsoft says the flow \"waits for the approvers' response before it completes the run\".\n4. **Write back the result.** The flow updates the Status column to Approved or Rejected. Why: Microsoft's tutorial updates the list with the approver's decision comments.\n5. **Test the edges.** Priya tests £49, £50 and £51 with made-up requests. Why: Microsoft says \"Saving a flow doesn't verify its connections or branch behavior.\"",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Add a condition to a cloud flow in Power Automate",
+       "url": "https://learn.microsoft.com/en-us/power-automate/add-condition",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Test both branches",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Get started with Power Automate approvals",
+       "url": "https://learn.microsoft.com/en-us/power-automate/get-started-approvals",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Approvals actions",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Create and test an approval workflow with Power Automate",
+       "url": "https://learn.microsoft.com/en-us/power-automate/modern-approvals",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Create an approval flow",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Trigger approvals from lists created with Microsoft Lists",
+       "url": "https://learn.microsoft.com/en-us/power-automate/trigger-sharepoint-list",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Build approval flows with Power Automate",
+       "url": "https://learn.microsoft.com/en-us/training/modules/build-approval-flows/",
+       "source": "Microsoft Learn",
+       "cost": "free (Power Automate account needed)",
+       "checked": "2026-12-17",
+       "minutes": 45
+      },
+      {
+       "type": "practice task",
+       "title": "Design a form, then a flow, then an approval",
+       "instructions": "Using your request form from Lesson 2, design the full flow on one page. Write: the trigger (When a new response is submitted); the Get response details action; the step that adds an item to a tracker list; one condition based on a made-up policy limit; the approval type and who approves; and the step that writes the decision back to the Status column. Then write a test plan with values below, at and above your limit, using made-up requests. If you have a work account with Power Automate, build it and run the tests.",
+       "doneWhen": "The design has a trigger, response details, a list step, a condition with a limit, an approval type that matches the made-up policy, a write-back step, and a three-value test plan. All data is made up.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does Microsoft say a Condition action does?",
+       "kind": "choice",
+       "options": [
+        "Runs different actions depending on whether a comparison is true or false",
+        "Deletes the flow",
+        "Sends every request for approval",
+        "Starts a desktop flow"
+       ],
+       "answer": "Runs different actions depending on whether a comparison is true or false",
+       "explain": "Microsoft says use a Condition action to run different actions depending on whether a comparison is true or false."
+      },
+      {
+       "question": "In Microsoft's condition example, which value is the condition false for?",
+       "kind": "choice",
+       "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+       ],
+       "answer": "9",
+       "explain": "The page says the condition is true for 10 and larger values, and false for values below 10."
+      },
+      {
+       "question": "What does Microsoft say saving a flow does not verify?",
+       "kind": "choice",
+       "options": [
+        "Its connections or branch behavior",
+        "Its name",
+        "Its owner",
+        "Its colour"
+       ],
+       "answer": "Its connections or branch behavior",
+       "explain": "Microsoft says saving a flow doesn't verify its connections or branch behavior."
+      },
+      {
+       "question": "Which approval type completes the request when any one approver responds?",
+       "kind": "choice",
+       "options": [
+        "Approve/Reject - First to respond",
+        "Approve/Reject - Everyone must approve",
+        "Sequential approval",
+        "Custom Responses - Wait for all responses"
+       ],
+       "answer": "Approve/Reject - First to respond",
+       "explain": "Microsoft says with First to respond, approval or rejection by any approver completes the request."
+      },
+      {
+       "question": "What does the Start and wait for an approval action do?",
+       "kind": "choice",
+       "options": [
+        "Starts the flow and waits for the approvers' response before it completes the run",
+        "Approves every request automatically",
+        "Sends a Teams message only",
+        "Deletes rejected items"
+       ],
+       "answer": "Starts the flow and waits for the approvers' response before it completes the run",
+       "explain": "Microsoft says the flow starts and then waits for the approvers' response before it completes the run."
+      },
+      {
+       "question": "Where can approvers respond to requests, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "Their email inbox, the approvals center in Power Automate, or the Power Automate app",
+        "Only on paper",
+        "Only in Excel",
+        "Only by phone"
+       ],
+       "answer": "Their email inbox, the approvals center in Power Automate, or the Power Automate app",
+       "explain": "Microsoft says approvers can respond from their email inbox, the approvals center, or the Power Automate app."
+      },
+      {
+       "question": "In Microsoft's list approval tutorial, who gets an email if the approval fails?",
+       "kind": "choice",
+       "options": [
+        "The maker of the flow",
+        "Every user in the tenant",
+        "Microsoft support",
+        "Nobody"
+       ],
+       "answer": "The maker of the flow",
+       "explain": "The tutorial says you as the maker of this flow will get an email informing you that the approval failed."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Write a made-up approval rule with one money limit. Turn it into a condition, pick the approval type, and list three test values.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l4",
+     "title": "Reminder flows with Outlook, Teams, Excel and SharePoint",
+     "minutes": 70,
+     "outcomes": [
+      "Build a scheduled flow with the Recurrence trigger and the right time zone.",
+      "Set a SharePoint or Lists reminder a set number of days before a date.",
+      "Post a reminder to a Teams channel as the Flow bot.",
+      "Describe how to start a flow from Excel and its limits."
+     ],
+     "keyTerms": [
+      {
+       "term": "Recurrence trigger",
+       "definition": "The trigger for a scheduled cloud flow, set with an Interval and a Frequency (Microsoft Learn)."
+      },
+      {
+       "term": "Reminder flow",
+       "definition": "A flow that sends a personal email alert a predetermined number of days in advance of a date on a document or item in SharePoint (Microsoft Learn)."
+      },
+      {
+       "term": "Flow bot",
+       "definition": "A sender option that posts a Teams message as the Flow bot instead of any individual user (Microsoft Learn)."
+      },
+      {
+       "term": "Default environment",
+       "definition": "In this course: the environment where Microsoft says all flows created from Excel are created."
+      },
+      {
+       "term": "Digest email",
+       "definition": "In this course: one email that lists several items. Microsoft lists sending a daily digest email with a table among popular email flows."
+      }
+     ],
+     "details": "## Why reminders are a good first flow\n\nCourse suggestion: reminder flows are a good first project. They read data, they rarely change it, and if one fails, people can still be reminded by hand. They also save the time spent chasing deadlines.\n\nThis lesson shows four ways to build reminders, one for each tool.\n\n## Scheduled reminders\n\nMicrosoft's page [Run a cloud flow on a schedule in Power Automate](https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks) says you can create a cloud flow that performs tasks \"Once a day, an hour, or a minute\", \"On a date that you specify.\" or \"After many days, hours, or minutes that you specify.\"\n\nA scheduled flow starts with the Recurrence trigger. The page explains: \"Enter the Interval and Frequency for the recurrence. For example to run the flow once a week, use Interval = 1 and Frequency = Week.\"\n\nIt also has a Time zone field. The page says you select a time zone \"to specify whether the Start time reflects a local time zone, Coordinated Universal Time (UTC), or other time zone\".\n\nCourse suggestion: check the time zone, so reminders arrive at the local time people expect.\n\n## SharePoint and Lists: remind me before a date\n\nMicrosoft's page [Create a reminder flow in Power Automate for SharePoint items](https://learn.microsoft.com/en-us/power-automate/create-sharepoint-reminder-flows) says: \"With reminder flows, you receive a personal email alert a predetermined number of days in advance of a date on any document or item in SharePoint.\"\n\nThe steps are short. In a list with a date column, you \"Select Automate > Set a reminder, and then select the date column you want to use.\" Then you give the flow a name and the number of days before the date.\n\nThe page adds a tip: \"Set a reminder appears when a Date and Time column is shown in the current view.\"\n\n## Teams messages\n\nMicrosoft's page [Send a message in Teams using Power Automate](https://learn.microsoft.com/en-us/power-automate/teams/send-a-message-in-teams) says: \"You can use Power Automate to set up a flow that sends messages to a Teams channel or group chat using the Microsoft Teams connector.\"\n\nThe action is called Post a message in a chat or channel. You can post as the Flow bot or as a user. The page says to post as the Flow bot \"if you don't want to tie the message to any specific user and want to use a generic sender instead\".\n\nOn cost, Microsoft's page [Use Power Automate flows in Microsoft Teams](https://learn.microsoft.com/en-us/power-automate/teams/overview) says: \"There are no additional licensing requirements when you use Power Automate with Microsoft Teams.\"\n\n## Outlook emails\n\nMicrosoft's page [Create flows for popular email scenarios in Power Automate](https://learn.microsoft.com/en-us/power-automate/email-top-scenarios) lists popular email flows. They include Send reminder email to approvers and Send a daily digest email with a table.\n\nCourse suggestion: a weekly digest is often kinder than one email per item. One email listing five overdue items is easier to act on than five separate emails.\n\n## Excel\n\nMicrosoft's page [Use flows with Excel](https://learn.microsoft.com/en-us/power-automate/flows-excel) explains how to start a flow from Excel: \"On the ribbon, on the Automate tab, select Automate Work.\"\n\nIt names limits. It says: \"All flows are created in the default environment.\"\n\nIt also says: \"The Power Automate pane is currently available only in Excel for the web and desktop, but not on Mac.\"\n\nModule 3 shows how Office Scripts can read a tracker in Excel and feed a reminder flow.\n\n## Why it matters for jobs\n\n- Microsoft says reminder flows send \"a personal email alert a predetermined number of days in advance of a date\". See [Create a reminder flow in Power Automate for SharePoint items](https://learn.microsoft.com/en-us/power-automate/create-sharepoint-reminder-flows).\n- Course suggestion: reminders for renewals, reviews and deadlines are common admin tasks. Automating them is an easy win to show a manager.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Pick a non-clinical deadline, such as made-up mandatory training renewal dates.\n2. Keep the dates in a list with a Date and Time column.\n3. Use Set a reminder to get an email a set number of days before each date.\n4. For a team view, build a weekly scheduled flow that posts a summary to a Teams channel.\n5. Keep personal details out of channel messages; link to the list instead.\n\n**In a corporate office:**\n\n1. List the deadlines the team chases by hand, such as made-up contract renewals.\n2. Choose the tool that already holds the dates: a list, Excel or Outlook.\n3. Build a weekly scheduled flow with the right time zone.\n4. Send one digest instead of many single emails.\n5. Ask the team after a month whether the reminders help, and adjust.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "example": "A made-up team manager, Chris, wants reminders before contract renewal dates in a list.\n\n1. **Check the column.** The list has a Renewal date column shown in the current view. Why: Microsoft says Set a reminder appears \"when a Date and Time column is shown in the current view\".\n2. **Set the reminder.** Chris selects Automate > Set a reminder and picks 30 days in advance. Why: Microsoft says you receive an alert \"a predetermined number of days in advance\".\n3. **Add a weekly summary.** Chris builds a scheduled flow with Interval 1 and Frequency Week. Why: Microsoft gives Interval = 1 and Frequency = Week as the weekly example.\n4. **Post to Teams.** The flow posts a summary as the Flow bot. Why: Microsoft says the Flow bot suits a generic sender.\n5. **Fix the time zone.** Chris sets the local time zone so the post arrives at 9am. Why: course suggestion, because the start time can reflect UTC or a local time zone.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Run a cloud flow on a schedule in Power Automate",
+       "url": "https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Create a scheduled cloud flow",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Create a reminder flow in Power Automate for SharePoint items",
+       "url": "https://learn.microsoft.com/en-us/power-automate/create-sharepoint-reminder-flows",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Create a reminder flow",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Send a message in Teams using Power Automate",
+       "url": "https://learn.microsoft.com/en-us/power-automate/teams/send-a-message-in-teams",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Message sender options",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Use Power Automate flows in Microsoft Teams",
+       "url": "https://learn.microsoft.com/en-us/power-automate/teams/overview",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Licensing"
+      },
+      {
+       "type": "article",
+       "title": "Create flows for popular email scenarios in Power Automate",
+       "url": "https://learn.microsoft.com/en-us/power-automate/email-top-scenarios",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Send a daily digest email with a table"
+      },
+      {
+       "type": "article",
+       "title": "Use flows with Excel",
+       "url": "https://learn.microsoft.com/en-us/power-automate/flows-excel",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Build a flow in Excel",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Build a reminder flow",
+       "instructions": "Create a made-up tracker of eight items with a name, an owner role (not a real person) and a due date. Plan a reminder flow for it: choose the tool (Lists Set a reminder, a scheduled flow, or both); set how many days in advance; choose the recurrence, time zone and where the reminder goes (email or Teams channel); and write the exact message text with no personal data. If you have a work account with Power Automate, build it and test it with dates in the next week.",
+       "doneWhen": "The plan names the tool, the days in advance, the recurrence and time zone, the destination and the message text. The tracker and message use made-up data only.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which trigger does a scheduled cloud flow start with?",
+       "kind": "choice",
+       "options": [
+        "Recurrence",
+        "When a new response is submitted",
+        "When a new email arrives (V3)",
+        "Manually trigger a flow"
+       ],
+       "answer": "Recurrence",
+       "explain": "Microsoft's schedule page says you search for and select the Recurrence trigger."
+      },
+      {
+       "question": "What does Microsoft give as the settings to run a flow once a week?",
+       "kind": "choice",
+       "options": [
+        "Interval = 1 and Frequency = Week",
+        "Interval = 7 and Frequency = Hour",
+        "Interval = 52 and Frequency = Year",
+        "Interval = 0 and Frequency = Day"
+       ],
+       "answer": "Interval = 1 and Frequency = Week",
+       "explain": "Microsoft says to run the flow once a week, use Interval = 1 and Frequency = Week."
+      },
+      {
+       "question": "In SharePoint or Lists, which command creates a reminder flow from a date column?",
+       "kind": "choice",
+       "options": [
+        "Automate > Set a reminder",
+        "File > Print",
+        "Share > Copy link",
+        "View > Gallery"
+       ],
+       "answer": "Automate > Set a reminder",
+       "explain": "Microsoft says to select Automate > Set a reminder, and then select the date column."
+      },
+      {
+       "question": "When should you post a Teams message as the Flow bot, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "When you don't want to tie the message to any specific user",
+        "When you want the message to look like it came from your manager",
+        "When the channel is private only",
+        "Never"
+       ],
+       "answer": "When you don't want to tie the message to any specific user",
+       "explain": "Microsoft says use the Flow bot if you don't want to tie the message to any specific user and want a generic sender."
+      },
+      {
+       "question": "What does Microsoft say about licensing for Power Automate with Microsoft Teams?",
+       "kind": "choice",
+       "options": [
+        "There are no additional licensing requirements",
+        "Every user needs a Process license",
+        "Teams flows need a Hosted Process licence",
+        "Teams cannot be used with Power Automate"
+       ],
+       "answer": "There are no additional licensing requirements",
+       "explain": "Microsoft says there are no additional licensing requirements when you use Power Automate with Microsoft Teams."
+      },
+      {
+       "question": "Where are all flows created from Excel's Automate Work created?",
+       "kind": "choice",
+       "options": [
+        "In the default environment",
+        "In a new environment for each workbook",
+        "On the local computer only",
+        "In Teams"
+       ],
+       "answer": "In the default environment",
+       "explain": "Microsoft says all flows are created in the default environment."
+      },
+      {
+       "question": "Where is the Power Automate pane in Excel not available, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "On Mac",
+        "In Excel for the web",
+        "In Excel desktop on Windows",
+        "In any version"
+       ],
+       "answer": "On Mac",
+       "explain": "Microsoft says the pane is available only in Excel for the web and desktop, but not on Mac."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d4",
+       "question": "Choose a made-up deadline your team chases. Say which tool holds the date, how many days in advance to remind, and where the reminder should go.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers triggers, actions and connectors, collecting requests with Microsoft Forms and lists, conditions and approvals, and reminder flows with Outlook, Teams, Excel and SharePoint. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 2 capstone: a request-to-reminder design",
+       "instructions": "Design one end-to-end cloud flow for a made-up admin request. Include: the request form and its questions; the trigger and Get response details; the list that records each request; a condition and approval that match a made-up policy; the write-back of the decision; and a weekly reminder for items still pending, with its recurrence, time zone and destination. Add a test plan with made-up requests that cover both branches of the condition.",
+       "doneWhen": "The design covers all six parts, names the trigger, actions and connectors for each, and has a test plan with made-up data only.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What starts a Power Automate cloud flow?",
+       "kind": "choice",
+       "options": [
+        "A trigger",
+        "An action",
+        "A licence",
+        "A template"
+       ],
+       "answer": "A trigger",
+       "explain": "Microsoft says a trigger is an event that starts a Power Automate cloud flow.",
+       "topic": "Triggers, actions and connectors"
+      },
+      {
+       "question": "What does Microsoft say actions are?",
+       "kind": "choice",
+       "options": [
+        "The events or operations the flow does after the trigger event takes place",
+        "The events that start a flow",
+        "The people who own a flow",
+        "The price of a flow"
+       ],
+       "answer": "The events or operations the flow does after the trigger event takes place",
+       "explain": "Microsoft says actions are the events or operations you want the flow to do after the trigger event takes place.",
+       "topic": "Triggers, actions and connectors"
+      },
+      {
+       "question": "Which connector should you use with a personal Microsoft account for email?",
+       "kind": "choice",
+       "options": [
+        "Outlook.com connector",
+        "Office 365 Outlook connector",
+        "SharePoint connector",
+        "Teams connector"
+       ],
+       "answer": "Outlook.com connector",
+       "explain": "Microsoft says if you're using a personal account (Microsoft account), use the Outlook.com connector.",
+       "topic": "Triggers, actions and connectors"
+      },
+      {
+       "question": "How does an instant cloud flow start, according to Microsoft's triggers page?",
+       "kind": "choice",
+       "options": [
+        "Manually, such as when you select a button",
+        "Only at midnight",
+        "When a licence expires",
+        "When Windows restarts"
+       ],
+       "answer": "Manually, such as when you select a button",
+       "explain": "Microsoft says an instant cloud flow starts manually, such as when you select a button.",
+       "topic": "Triggers, actions and connectors"
+      },
+      {
+       "question": "Which section of the actions panel holds tools for variables, loops and conditional processing?",
+       "kind": "choice",
+       "options": [
+        "Built-in tools",
+        "Favorites",
+        "AI capabilities",
+        "By connector"
+       ],
+       "answer": "Built-in tools",
+       "explain": "Microsoft describes Built-in tools as the building blocks for variables, loops, conditional processing and more.",
+       "topic": "Triggers, actions and connectors"
+      },
+      {
+       "question": "Which action retrieves the answers to a form response?",
+       "kind": "choice",
+       "options": [
+        "Get response details",
+        "Get form details",
+        "When a new response is submitted",
+        "Post a message in a chat or channel"
+       ],
+       "answer": "Get response details",
+       "explain": "Microsoft says use Get response details to retrieve the answers for that response.",
+       "topic": "Collecting requests with Microsoft Forms and lists"
+      },
+      {
+       "question": "What does the separate Get form details action retrieve?",
+       "kind": "choice",
+       "options": [
+        "Information about the form, not a respondent's answers",
+        "Every answer ever submitted",
+        "The respondent's password",
+        "The flow's run history"
+       ],
+       "answer": "Information about the form, not a respondent's answers",
+       "explain": "Microsoft says Get form details retrieves information about the form, not a respondent's answers.",
+       "topic": "Collecting requests with Microsoft Forms and lists"
+      },
+      {
+       "question": "How many characters can a Microsoft Forms description have?",
+       "kind": "choice",
+       "options": [
+        "Up to 1,000",
+        "Up to 90",
+        "Up to 10",
+        "Up to 100,000"
+       ],
+       "answer": "Up to 1,000",
+       "explain": "Microsoft Support says descriptions can have up to 1,000 characters.",
+       "topic": "Collecting requests with Microsoft Forms and lists"
+      },
+      {
+       "question": "Which of these is a Microsoft Forms question type named by Microsoft Support?",
+       "kind": "choice",
+       "options": [
+        "Date",
+        "Signature",
+        "Video call",
+        "Payment"
+       ],
+       "answer": "Date",
+       "explain": "Microsoft Support lists Choice, Text, Rating, or Date question types.",
+       "topic": "Collecting requests with Microsoft Forms and lists"
+      },
+      {
+       "question": "How should you test a form before sharing it, according to Microsoft Support?",
+       "kind": "choice",
+       "options": [
+        "Answer the questions in Preview mode, and then select Submit",
+        "Send it to all staff",
+        "Delete the questions and start again",
+        "Print it"
+       ],
+       "answer": "Answer the questions in Preview mode, and then select Submit",
+       "explain": "Microsoft Support says to test out your form, answer the questions in Preview mode, and then select Submit.",
+       "topic": "Collecting requests with Microsoft Forms and lists"
+      },
+      {
+       "question": "In Microsoft's condition example, which values make the condition true?",
+       "kind": "choice",
+       "options": [
+        "10 and larger",
+        "Below 10 only",
+        "Only 0",
+        "No values"
+       ],
+       "answer": "10 and larger",
+       "explain": "The page says the condition is true for 10 and larger values.",
+       "topic": "Conditions and approvals"
+      },
+      {
+       "question": "Which approval type requests approvals one at a time, in a specific order?",
+       "kind": "choice",
+       "options": [
+        "Sequential approval",
+        "Approve/Reject - First to respond",
+        "Approve/Reject - Everyone must approve",
+        "Custom Responses - Wait for one response"
+       ],
+       "answer": "Sequential approval",
+       "explain": "Microsoft says with sequential approval, approvals are requested one at a time, in a specific order.",
+       "topic": "Conditions and approvals"
+      },
+      {
+       "question": "Which approval type needs a response from each approver?",
+       "kind": "choice",
+       "options": [
+        "Approve/Reject - Everyone must approve",
+        "Approve/Reject - First to respond",
+        "Custom Responses - Wait for one response",
+        "No approval type"
+       ],
+       "answer": "Approve/Reject - Everyone must approve",
+       "explain": "Microsoft says with Everyone must approve, a response is needed from each approver.",
+       "topic": "Conditions and approvals"
+      },
+      {
+       "question": "Which of these does Microsoft list as a popular approval case?",
+       "kind": "choice",
+       "options": [
+        "Approving expense reports",
+        "Approving software updates on every PC",
+        "Approving weather forecasts",
+        "Approving password resets by email"
+       ],
+       "answer": "Approving expense reports",
+       "explain": "Microsoft lists approving vacation time requests, documents that need sign-off, and expense reports.",
+       "topic": "Conditions and approvals"
+      },
+      {
+       "question": "What does Microsoft's approval tutorial do after the approver decides?",
+       "kind": "choice",
+       "options": [
+        "Emails the decision to the requester and updates the list",
+        "Deletes the list",
+        "Starts a new trial licence",
+        "Nothing"
+       ],
+       "answer": "Emails the decision to the requester and updates the list",
+       "explain": "The tutorial emails the approver's decision to the requester and updates the SharePoint list with the decision comments.",
+       "topic": "Conditions and approvals"
+      },
+      {
+       "question": "Which template does Microsoft's Lists tutorial use for approvals?",
+       "kind": "choice",
+       "options": [
+        "Start approval when a new item is added",
+        "Send a monthly newsletter",
+        "Track Planner tasks in Excel",
+        "Set a reminder"
+       ],
+       "answer": "Start approval when a new item is added",
+       "explain": "The tutorial uses the Start approval when a new item is added template.",
+       "topic": "Conditions and approvals"
+      },
+      {
+       "question": "What must a list show for Set a reminder to appear?",
+       "kind": "choice",
+       "options": [
+        "A Date and Time column in the current view",
+        "At least 100 items",
+        "A Yes/No column only",
+        "A picture column"
+       ],
+       "answer": "A Date and Time column in the current view",
+       "explain": "Microsoft says Set a reminder appears when a Date and Time column is shown in the current view.",
+       "topic": "Reminder flows with Outlook, Teams, Excel and SharePoint"
+      },
+      {
+       "question": "Which time options does Microsoft list for scheduled flows?",
+       "kind": "choice",
+       "options": [
+        "Once a day, an hour, or a minute",
+        "Only once a year",
+        "Only when a user clicks a button",
+        "Only on weekends"
+       ],
+       "answer": "Once a day, an hour, or a minute",
+       "explain": "Microsoft says scheduled flows can run once a day, an hour, or a minute, on a date you specify, or after many days, hours, or minutes.",
+       "topic": "Reminder flows with Outlook, Teams, Excel and SharePoint"
+      },
+      {
+       "question": "How do you start a flow from Excel, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "On the Automate tab, select Automate Work",
+        "On the Home tab, select Paste",
+        "On the File tab, select Print",
+        "On the View tab, select Zoom"
+       ],
+       "answer": "On the Automate tab, select Automate Work",
+       "explain": "Microsoft says on the ribbon, on the Automate tab, select Automate Work.",
+       "topic": "Reminder flows with Outlook, Teams, Excel and SharePoint"
+      },
+      {
+       "question": "Which connector does Microsoft name for posting messages to a Teams channel?",
+       "kind": "choice",
+       "options": [
+        "Microsoft Teams connector",
+        "Outlook.com connector",
+        "Excel Online connector",
+        "Forms connector"
+       ],
+       "answer": "Microsoft Teams connector",
+       "explain": "Microsoft says flows send messages to a Teams channel or group chat using the Microsoft Teams connector.",
+       "topic": "Reminder flows with Outlook, Teams, Excel and SharePoint"
+      },
+      {
+       "question": "Which of these is a popular email flow listed by Microsoft?",
+       "kind": "choice",
+       "options": [
+        "Send reminder email to approvers",
+        "Delete all sent email",
+        "Forward every email to a personal address",
+        "Turn off the mailbox"
+       ],
+       "answer": "Send reminder email to approvers",
+       "explain": "Microsoft's popular email scenarios include sending reminder email to approvers.",
+       "topic": "Reminder flows with Outlook, Teams, Excel and SharePoint"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

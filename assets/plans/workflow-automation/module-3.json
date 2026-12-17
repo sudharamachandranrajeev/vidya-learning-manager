@@ -1,0 +1,867 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Workflow automation with Power Automate",
+  "goal": "Decide what is worth automating, build cloud flows, desktop flows and Office Scripts for admin work with made-up data, and run them safely with error handling, handover and data protection rules.",
+  "overview": {
+   "job": "Admin, operations or business support staff who want to automate trackers, forms, reminders and approvals, in the NHS or any office",
+   "personSpec": [
+    "Maps a process and picks automation candidates by value, cost and risk",
+    "Builds cloud flows with triggers, conditions and approvals",
+    "Connects Forms, Excel, SharePoint, Outlook and Teams",
+    "Writes simple Office Scripts and runs them from flows",
+    "Handles errors, run history, ownership and handover",
+    "Follows data policies and never automates patient data without IG approval"
+   ],
+   "entryLevel": "Comfortable with Excel and Outlook. No coding needed.",
+   "hours": 16.5,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4 hours\n- Module 4: about 4.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask your IT or digital team whether Power Automate is available to you and what the data policies are, then automate one small, low-risk task with their agreement.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Desktop flows and Office Scripts",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers Power Automate for desktop (RPA) basics, Office Scripts in Excel, and running Office Scripts from Power Automate flows. It uses Microsoft Learn documentation and tutorials for desktop flows and Office Scripts, and optional Microsoft Learn training. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "Power Automate for desktop (RPA) basics",
+     "minutes": 75,
+     "outcomes": [
+      "Explain what desktop flows are and when they fit better than cloud flows.",
+      "Describe what a work or school account includes for desktop flows, and what needs a premium account.",
+      "Compare the MSI and Microsoft Store ways to install Power Automate for desktop.",
+      "Tell design-time errors from run-time errors and name two error handling options."
+     ],
+     "keyTerms": [
+      {
+       "term": "Desktop flow",
+       "definition": "A Power Automate flow that automates repetitive desktop processes, broadening the robotic process automation (RPA) capabilities in Power Automate (Microsoft Learn)."
+      },
+      {
+       "term": "Robotic process automation (RPA)",
+       "definition": "In this course: software that works through a computer's screens like a person. Microsoft describes desktop flows as its RPA capability."
+      },
+      {
+       "term": "Attended",
+       "definition": "In this course: a desktop flow that a person starts and watches on their own computer. Microsoft's Free license covers running desktop flows locally (attended)."
+      },
+      {
+       "term": "Design-time error",
+       "definition": "An error associated with the configuration of the deployed actions; it appears during development and prevents desktop flows from running (Microsoft Learn)."
+      },
+      {
+       "term": "Run-time error",
+       "definition": "Also known as an exception: an error that occurs during execution and makes desktop flows fail (Microsoft Learn)."
+      },
+      {
+       "term": "On block error",
+       "definition": "A desktop flow action that sets a common error handling behaviour for all the actions inside a block (Microsoft Learn)."
+      }
+     ],
+     "details": "## What desktop flows are\n\nCourse note: cloud flows connect online services through connectors. Desktop flows work through the screens of a Windows computer.\n\nMicrosoft's page [Introduction to desktop flows](https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction) says: \"Desktop flows broaden the existing robotic process automation (RPA) capabilities in Power Automate and enable you to automate all repetitive desktop processes.\"\n\nIt says who they are for: \"Desktop flows are designed for everyone who performs simple or complex rule-based tasks on their workstations.\"\n\nAnd what they can reach: \"It allows you to automate both legacy applications, such as terminal emulators, modern web and desktop applications, Excel files, and folders.\"\n\nCourse suggestion: if a cloud connector exists for the system, use a cloud flow. Use a desktop flow when the only way into a system is through its screens.\n\n## What you can automate\n\nMicrosoft's page [Get started with a work or school account](https://learn.microsoft.com/en-us/power-automate/desktop-flows/getting-started-freeorg) says: \"Using the available actions and built-in recorder, you can automate any business procedure, such as filling forms, retrieving data from the web or desktop applications, and sending standardized emails.\"\n\nIt adds: \"Tasks like copying data across different systems are common in business environments, and Power Automate can entirely handle them.\"\n\nIts worked example backs up files. The flow gets the documents folder, gets the files in it, and uses a For each loop to copy each file and log where it came from.\n\n## Accounts and what they include\n\nThe same page says: \"Using Power Automate with a work or school account is available at no extra cost.\"\n\nIt also sets a limit: \"To unlock more RPA features, such as running flows automatically, premium cloud connectors, and flow sharing and monitoring, start a trial or upgrade to an Organization premium account.\"\n\nModule 1 quoted [Types of Power Automate licenses](https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/types): the Free license includes \"authoring and running desktop flows locally (attended)\". Course note: attended means a person starts the flow and is at the computer while it runs.\n\nThe page [Get started with a Microsoft account](https://learn.microsoft.com/en-us/power-automate/desktop-flows/getting-started-msa) covers personal use: \"Using Power Automate with a Microsoft account is available at no extra cost.\" It adds: \"Desktop flows built with Power Automate using a Microsoft account are stored automatically on your OneDrive.\"\n\nThe [Power Automate licensing FAQ](https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/faqs) adds a Windows note: \"Windows 11 users can try desktop flows in attended RPA for personal productivity in the default environment.\"\n\n## Installing\n\nMicrosoft's page [Install Power Automate](https://learn.microsoft.com/en-us/power-automate/desktop-flows/install) gives two ways to install. It says: \"If you're installing on your own device without admin rights, use Microsoft Store. If you need the machine-runtime app or manage enterprise devices, use the MSI installer.\"\n\nIt warns: \"You can't install both the MSI and Microsoft Store (MSIX) versions of Power Automate on your machine.\"\n\nCourse suggestion: on a work computer, ask IT. Do not install software yourself unless your IT policy allows it.\n\n## When desktop flows go wrong\n\nMicrosoft's page [Handle errors in desktop flows](https://learn.microsoft.com/en-us/power-automate/desktop-flows/errors) describes two kinds of error.\n\n- \"Design-time errors are associated with the configuration of the deployed actions.\"\n- \"Run-time errors, also known as exceptions, occur during execution and make desktop flows fail.\"\n\nIt gives an example of a run-time error: \"For example, an invalid file path can cause this kind of error.\"\n\n### Built-in error handling\n\nThe page describes a retry option for single actions: \"The first available option is the Retry action if an error occurs checkbox.\"\n\nIt says: \"The default value is one retrying with an interval of two seconds.\"\n\nFor a group of steps, it says: \"Instead of configuring each action separately, deploy the On block error action and configure a common error handling behavior for all the actions inside the block.\"\n\nCourse suggestion: write down what a person should do when the flow stops halfway. Module 4 turns this into a runbook.\n\n### Learn by doing\n\nThe Microsoft Learn module [Build your first Power Automate for desktop flow](https://learn.microsoft.com/en-us/training/modules/build-first-desktop-flow/) teaches you to record and test a first desktop flow. Its prerequisites include a basic understanding of Microsoft Power Automate. Course note: you need Power Automate for desktop installed to do its exercises.\n\n## Why it matters for jobs\n\n- Microsoft says desktop flows are designed for everyone who performs \"simple or complex rule-based tasks on their workstations\". See [Introduction to desktop flows](https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction).\n- Course suggestion: many offices still use older systems with no connectors. Knowing when a desktop flow fits, and its limits, helps you advise your team.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask IT whether Power Automate for desktop is approved and installed on your device.\n2. Never point a desktop flow at a clinical or patient record system unless your organisation has approved it.\n3. Start with a personal task, such as tidying made-up files in a test folder.\n4. Add retry and On block error to steps that may fail.\n5. Write down what to do if the flow stops halfway.\n\n**In a corporate office:**\n\n1. Check whether the target system has a cloud connector first.\n2. If not, record a desktop flow on a test copy of the system or file.\n3. Use a test folder and made-up data.\n4. Watch the flow run to check each step lands where you expect.\n5. Ask IT about premium features before you plan unattended runs.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "example": "A made-up admin assistant, Sam, copies weekly reports from a shared folder into a dated archive folder by hand.\n\n1. **Check for a connector.** The files live on a local drive, not in SharePoint, so a cloud flow cannot reach them. Why: Microsoft says desktop flows can automate \"Excel files, and folders\".\n2. **Ask IT.** IT confirms Power Automate for desktop is approved and installs it. Why: Microsoft says the MSI installer needs admin rights.\n3. **Build from the example.** Sam adapts Microsoft's backup example with Get files in folder and a For each loop, using a test folder. Why: Microsoft's example copies each file and logs where it came from.\n4. **Add retries.** Sam turns on Retry action if an error occurs for the copy step. Why: Microsoft says an invalid file path can cause a run-time error.\n5. **Run it attended.** Sam starts the flow each Friday and watches it finish. Why: the Free license includes running desktop flows locally \"(attended)\".",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Introduction to desktop flows",
+       "url": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Get started with a work or school account",
+       "url": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/getting-started-freeorg",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Flow example",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Get started with a Microsoft account",
+       "url": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/getting-started-msa",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Install Power Automate",
+       "url": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/install",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Install Power Automate by using the MSI installer"
+      },
+      {
+       "type": "article",
+       "title": "Handle errors in desktop flows",
+       "url": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/errors",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Configure error-handling functionality",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Build your first Power Automate for desktop flow",
+       "url": "https://learn.microsoft.com/en-us/training/modules/build-first-desktop-flow/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 50
+      },
+      {
+       "type": "course",
+       "title": "Get started with Power Automate desktop app",
+       "url": "https://learn.microsoft.com/en-us/training/paths/pad-get-started/",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 90
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who does Microsoft say desktop flows are designed for?",
+       "kind": "choice",
+       "options": [
+        "Everyone who performs simple or complex rule-based tasks on their workstations",
+        "Only professional developers",
+        "Only home users",
+        "Only IT administrators"
+       ],
+       "answer": "Everyone who performs simple or complex rule-based tasks on their workstations",
+       "explain": "Microsoft says desktop flows are designed for everyone who performs simple or complex rule-based tasks on their workstations."
+      },
+      {
+       "question": "Which of these can desktop flows automate, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "Legacy applications such as terminal emulators, web and desktop applications, Excel files, and folders",
+        "Only cloud services with connectors",
+        "Only Microsoft Teams chats",
+        "Nothing outside Excel"
+       ],
+       "answer": "Legacy applications such as terminal emulators, web and desktop applications, Excel files, and folders",
+       "explain": "Microsoft says desktop flows can automate legacy applications such as terminal emulators, modern web and desktop applications, Excel files, and folders."
+      },
+      {
+       "question": "Which install method does Microsoft suggest for your own device without admin rights?",
+       "kind": "choice",
+       "options": [
+        "Microsoft Store",
+        "MSI installer",
+        "Both at once",
+        "A USB stick from a colleague"
+       ],
+       "answer": "Microsoft Store",
+       "explain": "Microsoft says if you're installing on your own device without admin rights, use Microsoft Store."
+      },
+      {
+       "question": "Which feature does Microsoft list as needing a trial or an Organization premium account?",
+       "kind": "choice",
+       "options": [
+        "Running flows automatically",
+        "Recording a flow",
+        "Using the built-in recorder",
+        "Opening the flow designer"
+       ],
+       "answer": "Running flows automatically",
+       "explain": "Microsoft lists running flows automatically, premium cloud connectors, and flow sharing and monitoring as features to unlock with a trial or premium account."
+      },
+      {
+       "question": "Which kind of error does Microsoft say an invalid file path can cause?",
+       "kind": "choice",
+       "options": [
+        "A run-time error",
+        "A design-time error",
+        "A licence error",
+        "A warning only"
+       ],
+       "answer": "A run-time error",
+       "explain": "Microsoft gives an invalid file path as an example of a run-time error."
+      },
+      {
+       "question": "What is the default retry setting for a desktop flow action, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "One retry with an interval of two seconds",
+        "Ten retries with no interval",
+        "No retry is possible",
+        "Retry once a day"
+       ],
+       "answer": "One retry with an interval of two seconds",
+       "explain": "Microsoft says the default value is one retrying with an interval of two seconds."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Name one made-up desktop task you could automate. Say whether a cloud connector exists, which error is most likely, and which error handling option you would use.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "Office Scripts in Excel",
+     "minutes": 80,
+     "outcomes": [
+      "Explain when an Office Script is worth making.",
+      "Compare the action recorder and the code editor.",
+      "Describe the main function every script must contain.",
+      "Write or adapt a tidy-up script that checks the workbook first."
+     ],
+     "keyTerms": [
+      {
+       "term": "Office Scripts",
+       "definition": "A feature that lets you automate day-to-day tasks in Excel by recording, editing and running scripts (Microsoft Learn)."
+      },
+      {
+       "term": "Action recorder",
+       "definition": "A tool that tracks steps you take in Excel and saves them as a script (Microsoft Learn)."
+      },
+      {
+       "term": "Code editor",
+       "definition": "The tool used to edit scripts created with the action recorder, or make a brand new script (Microsoft Learn)."
+      },
+      {
+       "term": "TypeScript",
+       "definition": "The language Office Scripts are written in; Microsoft describes it as a superset of JavaScript (Microsoft Learn)."
+      },
+      {
+       "term": "main function",
+       "definition": "The starting point every Office Script must contain, with the ExcelScript.Workbook type as its first parameter (Microsoft Learn)."
+      }
+     ],
+     "details": "## What Office Scripts do\n\nMicrosoft's page [Office Scripts in Excel](https://learn.microsoft.com/en-us/office/dev/scripts/overview/excel) says: \"Office Scripts in Excel let you automate your day-to-day tasks.\"\n\nIt explains when to use them: \"If you find yourself doing the same things over and over again, you can turn all that work into an easy-to-run Office Script.\"\n\nIt gives an example of a daily file clean-up and the benefit: \"You'll not only remove the risk of forgetting steps, but be able to share your process with others without having to teach them anything.\"\n\nCourse note: the built-in course *Data skills at work: Excel, Power BI and SQL* covers Excel tables and formulas. Office Scripts build on those skills.\n\n## Two ways to make a script\n\n### The action recorder\n\nThe overview says: \"The action recorder tracks steps you take in Excel and saves them as a script.\"\n\nIt adds: \"The resulting script can be run on other worksheets and workbooks to recreate your original actions.\"\n\n### The code editor\n\nThe overview says: \"Use the code editor to edit scripts created with the action recorder, or make a brand new script.\"\n\nIt also says the code editor lets you \"add logic and functionality that is not directly accessible through the Excel UI, such as conditional statements (if/else) and loops\".\n\nThe tutorial [Tutorial: Clean and normalize Excel workbook data](https://learn.microsoft.com/en-us/office/dev/scripts/tutorials/excel-read-tutorial) explains one key difference: \"Scripts made with the Action Recorder can only write information to the workbook. With the Code Editor, you can edit and make scripts that also read data from a workbook.\"\n\n## The language\n\nMicrosoft's page [Fundamentals for Office Scripts in Excel](https://learn.microsoft.com/en-us/office/dev/scripts/develop/scripting-fundamentals) says: \"Office Scripts are written in TypeScript, which is a superset of JavaScript.\"\n\nIt also sets the starting point of every script: \"Each script must contain a main function with the ExcelScript.Workbook type as its first parameter.\"\n\nThe tutorials say they are for people with beginner to intermediate knowledge of JavaScript or TypeScript. Course suggestion: if you are new to code, start with the recorder, then read the code it makes.\n\n## Start with the tutorial\n\nMicrosoft's [Tutorial: Create and format an Excel table](https://learn.microsoft.com/en-us/office/dev/scripts/tutorials/excel-tutorial) uses a record-then-edit pattern. The page says: \"This record-then-edit pattern is an important tool to see what your Excel actions look like as code.\"\n\nYou go to the Automate tab, record some formatting, then edit the script to create and sort a table.\n\n## Write safe scripts\n\nMicrosoft's page [Best practices in Office Scripts](https://learn.microsoft.com/en-us/office/dev/scripts/develop/best-practices) gives advice that matters for any tidy-up script.\n\nUnder Verify an object is present, it says: \"By checking if those tables or worksheets exist before calling methods on them, you can make sure the script doesn't end abruptly.\"\n\nUnder Validate data and workbook state first, it says: \"Doing this before any data is written ensures your script doesn't leave the workbook in a partial state.\"\n\n### A sample tidy-up script\n\nCourse note: this sample was written for this course. It follows the patterns above but has not been run by the course team. Test it on a copy of a made-up workbook first.\n\nIt expects a table named Tracker with a column named Status. It trims spaces and fills blank statuses with New.\n\n```typescript\nfunction main(workbook: ExcelScript.Workbook) {\n  // Check the table exists before changing anything.\n  let table = workbook.getTable('Tracker');\n  if (!table) {\n    console.log('Table Tracker not found. Nothing was changed.');\n    return;\n  }\n  let status = table.getColumnByName('Status');\n  if (!status) {\n    console.log('Column Status not found. Nothing was changed.');\n    return;\n  }\n  // Read the Status values below the header.\n  let range = status.getRangeBetweenHeaderAndTotal();\n  let values = range.getValues();\n  for (let i = 0; i < values.length; i++) {\n    let text = values[i][0].toString().trim();\n    values[i][0] = text === '' ? 'New' : text;\n  }\n  // Write all the values back in one step.\n  range.setValues(values);\n  table.getRange().getFormat().autofitColumns();\n}\n```\n\n## Why it matters for jobs\n\n- Microsoft says Office Scripts remove \"the risk of forgetting steps\". See [Office Scripts in Excel](https://learn.microsoft.com/en-us/office/dev/scripts/overview/excel).\n- Course suggestion: a short script that tidies a shared tracker saves time every week and makes reports more reliable.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Make a copy of a tracker and replace all real data with made-up data.\n2. Record your usual clean-up steps with the action recorder.\n3. Open the script in the code editor and read what it does.\n4. Add a check that the table exists before anything changes.\n5. Ask your manager before running scripts on a shared workbook.\n\n**In a corporate office:**\n\n1. Follow Microsoft's create and format a table tutorial with its sample data.\n2. Pick one weekly clean-up task you repeat in a tracker.\n3. Record it, then edit the script to check the table first.\n4. Test on a copy and compare the result with the original.\n5. Add a short comment at the top of the script saying what it does and who owns it.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "example": "A made-up team coordinator, Alex, tidies a shared training tracker every Monday.\n\n1. **Record the steps.** Alex records trimming the Status column and fitting column widths. Why: Microsoft says the action recorder \"tracks steps you take in Excel and saves them as a script\".\n2. **Read the code.** Alex opens the script in the code editor. Why: Microsoft calls record-then-edit \"an important tool to see what your Excel actions look like as code\".\n3. **Add a check.** Alex adds a check that the Tracker table exists. Why: Microsoft says checking first means \"the script doesn't end abruptly\".\n4. **Fill blanks.** Alex adds a loop that sets blank statuses to New. Why: Microsoft says the code editor can add logic such as \"conditional statements (if/else) and loops\".\n5. **Test on a copy.** Alex runs it on a copy with made-up rows and compares the result. Why: course suggestion, so a mistake never touches the shared tracker.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Office Scripts in Excel",
+       "url": "https://learn.microsoft.com/en-us/office/dev/scripts/overview/excel",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "When to use Office Scripts",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Tutorial: Create and format an Excel table",
+       "url": "https://learn.microsoft.com/en-us/office/dev/scripts/tutorials/excel-tutorial",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 30,
+       "section": "Add data and record a basic script",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Tutorial: Clean and normalize Excel workbook data",
+       "url": "https://learn.microsoft.com/en-us/office/dev/scripts/tutorials/excel-read-tutorial",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 25,
+       "section": "Read a cell"
+      },
+      {
+       "type": "article",
+       "title": "Fundamentals for Office Scripts in Excel",
+       "url": "https://learn.microsoft.com/en-us/office/dev/scripts/develop/scripting-fundamentals",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "main function: The script's starting point"
+      },
+      {
+       "type": "article",
+       "title": "Best practices in Office Scripts",
+       "url": "https://learn.microsoft.com/en-us/office/dev/scripts/develop/best-practices",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Validate data and workbook state first",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Write an Office Script to tidy a tracker",
+       "instructions": "Make a made-up tracker in Excel with at least 10 rows: a task name, an owner role (not a real person), a due date and a Status column. Leave some Status cells blank and add extra spaces to some. Turn the data into a table named Tracker. Then record or write an Office Script that checks the table exists, trims spaces and fills blank statuses with New, and fits the column widths. You can start from the sample in the lesson. Run it on a copy and note what changed.",
+       "doneWhen": "The script checks the table exists before changing anything, trims and fills the Status column, and was tested on a copy with made-up data. A note lists what changed.",
+       "minutes": 45,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "When does Microsoft suggest using an Office Script?",
+       "kind": "choice",
+       "options": [
+        "When you find yourself doing the same things over and over again",
+        "Only for one-off tasks",
+        "Only for charts",
+        "Never in shared workbooks"
+       ],
+       "answer": "When you find yourself doing the same things over and over again",
+       "explain": "Microsoft says if you find yourself doing the same things over and over again, you can turn that work into an Office Script."
+      },
+      {
+       "question": "What does the action recorder do?",
+       "kind": "choice",
+       "options": [
+        "Tracks steps you take in Excel and saves them as a script",
+        "Records a video of your screen",
+        "Records phone calls",
+        "Saves a backup of the workbook"
+       ],
+       "answer": "Tracks steps you take in Excel and saves them as a script",
+       "explain": "Microsoft says the action recorder tracks steps you take in Excel and saves them as a script."
+      },
+      {
+       "question": "What can scripts made with the action recorder not do, according to Microsoft's tutorial?",
+       "kind": "choice",
+       "options": [
+        "Read data from a workbook",
+        "Write information to the workbook",
+        "Format cells",
+        "Create tables"
+       ],
+       "answer": "Read data from a workbook",
+       "explain": "The tutorial says scripts made with the Action Recorder can only write information to the workbook; the Code Editor can make scripts that also read data."
+      },
+      {
+       "question": "Which language are Office Scripts written in?",
+       "kind": "choice",
+       "options": [
+        "TypeScript",
+        "VBA",
+        "Python",
+        "SQL"
+       ],
+       "answer": "TypeScript",
+       "explain": "Microsoft says Office Scripts are written in TypeScript, which is a superset of JavaScript."
+      },
+      {
+       "question": "What must every Office Script contain?",
+       "kind": "choice",
+       "options": [
+        "A main function with the ExcelScript.Workbook type as its first parameter",
+        "A password",
+        "A chart",
+        "A Power Automate flow"
+       ],
+       "answer": "A main function with the ExcelScript.Workbook type as its first parameter",
+       "explain": "Microsoft says each script must contain a main function with the ExcelScript.Workbook type as its first parameter."
+      },
+      {
+       "question": "Why does Microsoft advise validating the workbook state before writing data?",
+       "kind": "choice",
+       "options": [
+        "So the script doesn't leave the workbook in a partial state",
+        "So the script runs faster",
+        "So nobody can see the script",
+        "So the file gets smaller"
+       ],
+       "answer": "So the script doesn't leave the workbook in a partial state",
+       "explain": "Microsoft says doing this before any data is written ensures your script doesn't leave the workbook in a partial state."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "List the steps of one weekly Excel clean-up task. Mark which steps the recorder can capture and which need the code editor.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Running Office Scripts from flows",
+     "minutes": 70,
+     "outcomes": [
+      "Choose between Run script and Run script from SharePoint library.",
+      "Plan a scheduled flow that runs a script and emails the result.",
+      "Use throw to stop a flow when a script finds a problem.",
+      "Explain where scripts are stored and why that matters for handover."
+     ],
+     "keyTerms": [
+      {
+       "term": "Excel Online (Business) connector",
+       "definition": "The connector that gives flows access to Excel workbooks, with two actions that call Office Scripts (Microsoft Learn)."
+      },
+      {
+       "term": "Run script",
+       "definition": "The action to use with scripts stored in the default location of your OneDrive (Microsoft Learn)."
+      },
+      {
+       "term": "Run script from SharePoint library",
+       "definition": "The action to use when scripts are stored in your team's SharePoint site (Microsoft Learn)."
+      },
+      {
+       "term": "throw statement",
+       "definition": "A statement that indicates an unexpected error has occurred; in a flow, it stops the script and tells the flow to stop as well (Microsoft Learn)."
+      },
+      {
+       "term": ".osts file",
+       "definition": "In this course: the file an Office Script is saved as. Microsoft says these files are found in the /Documents/Office Scripts/ folder of your OneDrive by default."
+      }
+     ],
+     "details": "## Scripts plus flows\n\nCourse note: an Office Script works inside a workbook. A flow can run it on a schedule and send the results somewhere else.\n\nMicrosoft's page [Run Office Scripts with Power Automate](https://learn.microsoft.com/en-us/office/dev/scripts/develop/power-automate-integration) says: \"Power Automate lets you add Office Scripts to a larger, automated workflow.\"\n\nIt sets a licence rule: \"To use Office Scripts in Power Automate, you must have a business license of Microsoft 365.\"\n\nThe overview page [Office Scripts in Excel](https://learn.microsoft.com/en-us/office/dev/scripts/overview/excel) also notes a current gap: \"Script scheduling is temporarily disabled within Office Scripts.\" It goes on: \"In the interim, use Power Automate to create a flow and schedule your scripts to run in that flow.\"\n\n## The two Run script actions\n\nThe integration page says: \"The Excel Online (Business) connector gives your flows access to Excel workbooks. There are two actions that call Office Scripts.\"\n\n- Run script. The page says: \"This is the action to use with scripts stored in the default location of your OneDrive.\"\n- Run script from SharePoint library. The page says: \"This is the action to use when scripts are stored in your team's SharePoint site.\"\n\nCourse suggestion: for a team process, keep the script and workbook in a team SharePoint site. Then the flow does not depend on one person's OneDrive.\n\n## A weekly reminder from a spreadsheet\n\nMicrosoft's [Tutorial: Send weekly email reminders based on spreadsheet data](https://learn.microsoft.com/en-us/office/dev/scripts/tutorials/excel-power-automate-returns) joins everything in this module and Module 2. It says: \"You'll make a script that looks through a schedule and works with a flow to send reminder emails.\"\n\nThe steps are:\n\n1. Write a script that reads a table and returns the email address of the person on call this week.\n2. Create a scheduled cloud flow that repeats every week.\n3. Add the Run script action from the Excel Online (Business) connector.\n4. Add Send an email (V2) and use the result returned by the script as the To address.\n\nThe tutorial asks you to add your own name and email to the sample workbook so the email comes to you. Course suggestion: do that only with your own work address and a made-up name, and never add other people's details for practice.\n\n## Stopping a flow when a script fails\n\nMicrosoft's [Best practices in Office Scripts](https://learn.microsoft.com/en-us/office/dev/scripts/develop/best-practices) explains how a script should stop a flow. It says: \"A throw statement indicates an unexpected error has occurred.\"\n\nIt goes on: \"However, if your script is running as part of a Power Automate flow, you may want to stop the flow from continuing. A throw statement stops the script and tells the flow to stop as well.\"\n\nCourse suggestion: in a flow, use throw when the table is missing. That way the flow does not send a wrong or empty reminder. Module 4 shows how to spot the failed run.\n\n## Data security and ownership\n\nThe integration page warns: \"The “Run script” action gives people who use the Excel connector significant access to your workbook and its data.\"\n\nIt also says admins can act if they are worried: \"If your admin is concerned with the exposure of highly sensitive data, they can either turn off the Excel Online connector or restrict access to Office Scripts through the Office Scripts administrator controls.\"\n\nMicrosoft's page [Office Scripts file storage and ownership](https://learn.microsoft.com/en-us/office/dev/scripts/overview/script-storage) explains where scripts live: \"Office Scripts are stored in your OneDrive by default.\"\n\nIt adds: \"Unless you share your personal scripts, no one else can access them.\"\n\nOn people leaving, it says: \"Office Scripts follow the retention and deletion policies specified by Microsoft OneDrive and Microsoft SharePoint.\"\n\nCourse suggestion: before you go on leave or change jobs, check where your scripts live and who else can open them. Module 4 covers handover.\n\n## Why it matters for jobs\n\n- Microsoft says Power Automate lets you add Office Scripts \"to a larger, automated workflow\". See [Run Office Scripts with Power Automate](https://learn.microsoft.com/en-us/office/dev/scripts/develop/power-automate-integration).\n- Course suggestion: a spreadsheet-driven reminder is a common, useful pattern in admin teams. Building one shows you can join Excel and Power Automate safely.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Check you have a business Microsoft 365 licence and that Office Scripts are allowed.\n2. Store the workbook and script in a team SharePoint site, not your own OneDrive.\n3. Use Run script from SharePoint library in a weekly scheduled flow.\n4. Add a throw in the script if the table is missing.\n5. Ask information governance before any script reads staff or patient data.\n\n**In a corporate office:**\n\n1. Follow Microsoft's weekly reminder tutorial with its sample workbook and made-up names.\n2. Move the script to a team site once it works.\n3. Add a check and a throw for missing tables.\n4. Test by renaming the table and checking the flow stops.\n5. Record who owns the script, the workbook and the flow.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.\n",
+     "example": "A made-up office manager, Jordan, wants a Monday email to whoever is on the room-check rota that week.\n\n1. **Write the script.** The script reads the Rota table and returns the email for this week. Why: Microsoft's tutorial makes \"a script that looks through a schedule\".\n2. **Store it for the team.** Jordan saves the workbook and script in the team SharePoint site. Why: Microsoft says Run script from SharePoint library is for scripts \"stored in your team's SharePoint site\".\n3. **Schedule the flow.** Jordan creates a scheduled cloud flow that repeats every week. Why: Microsoft says script scheduling is temporarily disabled and suggests a flow instead.\n4. **Send the email.** The flow uses the script's result as the To address in Send an email (V2). Why: Microsoft's tutorial uses the address returned by the script.\n5. **Stop on errors.** Jordan adds a throw if the Rota table is missing. Why: Microsoft says a throw statement \"stops the script and tells the flow to stop as well\".",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Run Office Scripts with Power Automate",
+       "url": "https://learn.microsoft.com/en-us/office/dev/scripts/develop/power-automate-integration",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Excel connector",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Tutorial: Send weekly email reminders based on spreadsheet data",
+       "url": "https://learn.microsoft.com/en-us/office/dev/scripts/tutorials/excel-power-automate-returns",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 40,
+       "section": "Create an automated workflow with Power Automate"
+      },
+      {
+       "type": "article",
+       "title": "Best practices in Office Scripts",
+       "url": "https://learn.microsoft.com/en-us/office/dev/scripts/develop/best-practices",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "When to use a throw statement",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Office Scripts file storage and ownership",
+       "url": "https://learn.microsoft.com/en-us/office/dev/scripts/overview/script-storage",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "File ownership and retention",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What licence does Microsoft say you need to use Office Scripts in Power Automate?",
+       "kind": "choice",
+       "options": [
+        "A business license of Microsoft 365",
+        "No licence at all",
+        "A personal Microsoft 365 Family licence only",
+        "A Process licence only"
+       ],
+       "answer": "A business license of Microsoft 365",
+       "explain": "Microsoft says to use Office Scripts in Power Automate, you must have a business license of Microsoft 365."
+      },
+      {
+       "question": "Which action should you use for a script stored in your team's SharePoint site?",
+       "kind": "choice",
+       "options": [
+        "Run script from SharePoint library",
+        "Run script",
+        "Get response details",
+        "Send an email (V2)"
+       ],
+       "answer": "Run script from SharePoint library",
+       "explain": "Microsoft says Run script from SharePoint library is the action to use when scripts are stored in your team's SharePoint site."
+      },
+      {
+       "question": "What does Microsoft suggest while Office Scripts scheduling is temporarily disabled?",
+       "kind": "choice",
+       "options": [
+        "Use Power Automate to create a flow and schedule your scripts in that flow",
+        "Stop using scripts",
+        "Run scripts by hand at midnight",
+        "Use a desktop flow only"
+       ],
+       "answer": "Use Power Automate to create a flow and schedule your scripts in that flow",
+       "explain": "Microsoft says in the interim, use Power Automate to create a flow and schedule your scripts to run in that flow."
+      },
+      {
+       "question": "What happens when a script running in a flow uses a throw statement?",
+       "kind": "choice",
+       "options": [
+        "It stops the script and tells the flow to stop as well",
+        "The flow skips to the next week",
+        "The workbook is deleted",
+        "The script runs again forever"
+       ],
+       "answer": "It stops the script and tells the flow to stop as well",
+       "explain": "Microsoft says a throw statement stops the script and tells the flow to stop as well."
+      },
+      {
+       "question": "Where are Office Scripts stored by default?",
+       "kind": "choice",
+       "options": [
+        "In your OneDrive",
+        "On the C: drive only",
+        "In Teams chat",
+        "Inside the flow"
+       ],
+       "answer": "In your OneDrive",
+       "explain": "Microsoft says Office Scripts are stored in your OneDrive by default."
+      },
+      {
+       "question": "What does Microsoft warn about the Run script action?",
+       "kind": "choice",
+       "options": [
+        "It gives people who use the Excel connector significant access to your workbook and its data",
+        "It cannot read any data",
+        "It only works on Mac",
+        "It deletes the workbook after running"
+       ],
+       "answer": "It gives people who use the Excel connector significant access to your workbook and its data",
+       "explain": "Microsoft says the Run script action gives people who use the Excel connector significant access to your workbook and its data."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Plan a made-up weekly reminder that reads a spreadsheet. Name where the script and workbook are stored, the Run script action you would use, and when the script should throw.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers Power Automate for desktop (RPA) basics, Office Scripts in Excel, and running Office Scripts from flows. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 3 capstone: a tracker that tidies itself",
+       "instructions": "Plan an automation for a made-up team tracker in Excel. Include: the Office Script that tidies it, with the checks it makes first; where the workbook and script are stored and why; the scheduled flow that runs it, with the Run script action you would use; what the script does when the table is missing; one reason you might need a desktop flow instead, or why you do not; and who owns each part. Use made-up data only.",
+       "doneWhen": "The plan covers all six parts, cites Microsoft guidance for each, and uses no real names or data.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What do desktop flows broaden in Power Automate?",
+       "kind": "choice",
+       "options": [
+        "The existing robotic process automation (RPA) capabilities",
+        "The email storage limit",
+        "The number of Teams channels",
+        "The Excel row limit"
+       ],
+       "answer": "The existing robotic process automation (RPA) capabilities",
+       "explain": "Microsoft says desktop flows broaden the existing robotic process automation (RPA) capabilities in Power Automate.",
+       "topic": "Power Automate for desktop (RPA) basics"
+      },
+      {
+       "question": "What does Microsoft say about using Power Automate for desktop with a work or school account?",
+       "kind": "choice",
+       "options": [
+        "It is available at no extra cost",
+        "It always needs a Process licence",
+        "It is not allowed",
+        "It only works on Mac"
+       ],
+       "answer": "It is available at no extra cost",
+       "explain": "Microsoft says using Power Automate with a work or school account is available at no extra cost.",
+       "topic": "Power Automate for desktop (RPA) basics"
+      },
+      {
+       "question": "Where are desktop flows built with a Microsoft account stored?",
+       "kind": "choice",
+       "options": [
+        "Automatically on your OneDrive",
+        "Only on a USB stick",
+        "In a Teams channel",
+        "In the Windows registry"
+       ],
+       "answer": "Automatically on your OneDrive",
+       "explain": "Microsoft says desktop flows built with a Microsoft account are stored automatically on your OneDrive.",
+       "topic": "Power Automate for desktop (RPA) basics"
+      },
+      {
+       "question": "What does Microsoft say about installing both the MSI and Microsoft Store versions?",
+       "kind": "choice",
+       "options": [
+        "You can't install both on your machine",
+        "You must install both",
+        "Both are needed for attended flows",
+        "The Store version needs admin rights"
+       ],
+       "answer": "You can't install both on your machine",
+       "explain": "Microsoft says you can't install both the MSI and Microsoft Store (MSIX) versions of Power Automate on your machine.",
+       "topic": "Power Automate for desktop (RPA) basics"
+      },
+      {
+       "question": "When do design-time errors appear in desktop flows?",
+       "kind": "choice",
+       "options": [
+        "During development, and they prevent desktop flows from running",
+        "Only after a flow has run for a year",
+        "Only on weekends",
+        "Never"
+       ],
+       "answer": "During development, and they prevent desktop flows from running",
+       "explain": "Microsoft says design-time errors appear during development and prevent desktop flows from running.",
+       "topic": "Power Automate for desktop (RPA) basics"
+      },
+      {
+       "question": "Which action sets a common error handling behaviour for a group of desktop flow actions?",
+       "kind": "choice",
+       "options": [
+        "On block error",
+        "Send an email (V2)",
+        "Get response details",
+        "Recurrence"
+       ],
+       "answer": "On block error",
+       "explain": "Microsoft says deploy the On block error action to configure a common error handling behavior for all the actions inside the block.",
+       "topic": "Power Automate for desktop (RPA) basics"
+      },
+      {
+       "question": "What can Windows 11 users try, according to the licensing FAQ?",
+       "kind": "choice",
+       "options": [
+        "Desktop flows in attended RPA for personal productivity in the default environment",
+        "Unlimited unattended robots",
+        "Premium connectors in every environment",
+        "Cloud flows with sharing"
+       ],
+       "answer": "Desktop flows in attended RPA for personal productivity in the default environment",
+       "explain": "The FAQ says Windows 11 users can try desktop flows in attended RPA for personal productivity in the default environment.",
+       "topic": "Power Automate for desktop (RPA) basics"
+      },
+      {
+       "question": "What does Microsoft say Office Scripts remove the risk of?",
+       "kind": "choice",
+       "options": [
+        "Forgetting steps",
+        "Power cuts",
+        "Losing your password",
+        "Network outages"
+       ],
+       "answer": "Forgetting steps",
+       "explain": "Microsoft says you'll remove the risk of forgetting steps.",
+       "topic": "Office Scripts in Excel"
+      },
+      {
+       "question": "What can you add with the code editor that is not directly accessible through the Excel UI?",
+       "kind": "choice",
+       "options": [
+        "Conditional statements (if/else) and loops",
+        "New fonts",
+        "Extra worksheets only",
+        "Comments on cells only"
+       ],
+       "answer": "Conditional statements (if/else) and loops",
+       "explain": "Microsoft says the code editor lets you add logic such as conditional statements (if/else) and loops.",
+       "topic": "Office Scripts in Excel"
+      },
+      {
+       "question": "What does Microsoft call the pattern used in the create and format a table tutorial?",
+       "kind": "choice",
+       "options": [
+        "Record-then-edit",
+        "Write-then-delete",
+        "Copy-then-paste",
+        "Print-then-scan"
+       ],
+       "answer": "Record-then-edit",
+       "explain": "The tutorial says this record-then-edit pattern is an important tool to see what your Excel actions look like as code.",
+       "topic": "Office Scripts in Excel"
+      },
+      {
+       "question": "Why check that tables or worksheets exist before calling methods on them?",
+       "kind": "choice",
+       "options": [
+        "So the script doesn't end abruptly",
+        "So Excel opens faster",
+        "So the file is encrypted",
+        "So the script can be printed"
+       ],
+       "answer": "So the script doesn't end abruptly",
+       "explain": "Microsoft says checking first means you can make sure the script doesn't end abruptly.",
+       "topic": "Office Scripts in Excel"
+      },
+      {
+       "question": "How does Microsoft describe TypeScript?",
+       "kind": "choice",
+       "options": [
+        "A superset of JavaScript",
+        "A version of VBA",
+        "A type of Excel formula",
+        "A database language"
+       ],
+       "answer": "A superset of JavaScript",
+       "explain": "Microsoft says Office Scripts are written in TypeScript, which is a superset of JavaScript.",
+       "topic": "Office Scripts in Excel"
+      },
+      {
+       "question": "Where can recorded scripts be run, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "On other worksheets and workbooks",
+        "Only on the original cell",
+        "Only in Word",
+        "Nowhere else"
+       ],
+       "answer": "On other worksheets and workbooks",
+       "explain": "Microsoft says the resulting script can be run on other worksheets and workbooks to recreate your original actions.",
+       "topic": "Office Scripts in Excel"
+      },
+      {
+       "question": "Which tool can make scripts that also read data from a workbook?",
+       "kind": "choice",
+       "options": [
+        "The Code Editor",
+        "The Action Recorder only",
+        "The Print preview",
+        "The Format Painter"
+       ],
+       "answer": "The Code Editor",
+       "explain": "The tutorial says with the Code Editor, you can make scripts that also read data from a workbook.",
+       "topic": "Office Scripts in Excel"
+      },
+      {
+       "question": "Which connector has the actions that call Office Scripts?",
+       "kind": "choice",
+       "options": [
+        "Excel Online (Business)",
+        "Microsoft Forms",
+        "Microsoft Teams",
+        "Office 365 Outlook"
+       ],
+       "answer": "Excel Online (Business)",
+       "explain": "Microsoft says the Excel Online (Business) connector has two actions that call Office Scripts.",
+       "topic": "Running Office Scripts from flows"
+      },
+      {
+       "question": "Which action does Microsoft say to use with scripts in the default location of your OneDrive?",
+       "kind": "choice",
+       "options": [
+        "Run script",
+        "Run script from SharePoint library",
+        "Get form details",
+        "Post a message in a chat or channel"
+       ],
+       "answer": "Run script",
+       "explain": "Microsoft says Run script is the action to use with scripts stored in the default location of your OneDrive.",
+       "topic": "Running Office Scripts from flows"
+      },
+      {
+       "question": "In Microsoft's weekly reminder tutorial, what does the flow use as the To address?",
+       "kind": "choice",
+       "options": [
+        "The email address returned by the script",
+        "A fixed address typed into the flow",
+        "Every address in the workbook",
+        "The flow owner's manager"
+       ],
+       "answer": "The email address returned by the script",
+       "explain": "The tutorial uses the email address returned by the script as the To value.",
+       "topic": "Running Office Scripts from flows"
+      },
+      {
+       "question": "What can an admin do if concerned about exposure of highly sensitive data through scripts?",
+       "kind": "choice",
+       "options": [
+        "Turn off the Excel Online connector or restrict access to Office Scripts",
+        "Nothing",
+        "Delete OneDrive",
+        "Make every script public"
+       ],
+       "answer": "Turn off the Excel Online connector or restrict access to Office Scripts",
+       "explain": "Microsoft says admins can turn off the Excel Online connector or restrict access through the Office Scripts administrator controls.",
+       "topic": "Running Office Scripts from flows"
+      },
+      {
+       "question": "Who can access your personal scripts unless you share them?",
+       "kind": "choice",
+       "options": [
+        "No one else",
+        "Everyone in the organisation",
+        "Everyone on the internet",
+        "Only Microsoft"
+       ],
+       "answer": "No one else",
+       "explain": "Microsoft says unless you share your personal scripts, no one else can access them.",
+       "topic": "Running Office Scripts from flows"
+      },
+      {
+       "question": "Which policies do Office Scripts follow for retention and deletion?",
+       "kind": "choice",
+       "options": [
+        "Those specified by Microsoft OneDrive and Microsoft SharePoint",
+        "Excel's own policy only",
+        "None",
+        "The flow's run history policy"
+       ],
+       "answer": "Those specified by Microsoft OneDrive and Microsoft SharePoint",
+       "explain": "Microsoft says Office Scripts follow the retention and deletion policies specified by OneDrive and SharePoint.",
+       "topic": "Running Office Scripts from flows"
+      },
+      {
+       "question": "What is the status of script scheduling within Office Scripts, according to Microsoft?",
+       "kind": "choice",
+       "options": [
+        "Temporarily disabled",
+        "Fully available to everyone",
+        "Permanently removed with no workaround",
+        "Only available on Mac"
+       ],
+       "answer": "Temporarily disabled",
+       "explain": "Microsoft says script scheduling is temporarily disabled within Office Scripts.",
+       "topic": "Running Office Scripts from flows"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
