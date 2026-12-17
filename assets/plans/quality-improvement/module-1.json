@@ -1,0 +1,874 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Quality improvement and Lean",
+  "goal": "Improve how work gets done: set aims, test changes with PDSA cycles, map processes, remove waste, find root causes, measure with run charts, and match capacity to demand.",
+  "overview": {
+   "job": "Admin, service improvement, project support or operations roles in the NHS or elsewhere that improve processes",
+   "personSpec": [
+    "Uses the Model for Improvement and PDSA cycles to test changes",
+    "Maps a process and finds waste and root causes",
+    "Measures improvement with run charts and SPC, and understands demand and capacity",
+    "Engages colleagues and sustains change, and knows the QSIR and Lean Six Sigma routes"
+   ],
+   "entryLevel": "No experience needed. Experience of fixing a work process helps.",
+   "hours": 14,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 4 hours\n- Module 3: about 3.5 hours\n- Module 4: about 3 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask who leads quality improvement in your organisation, join a small improvement project, and keep a short record of each change you test and what the data showed.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. Quality improvement and the Model for Improvement",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module explains what quality improvement is, using NHS England's NHS IMPACT definition, and introduces the NHS QSIR tools hosted by Aqua. You learn the Model for Improvement and how to write a clear aim, then test changes in small Plan-Do-Study-Act (PDSA) cycles, with a made-up PDSA on unused short-notice clinic slots. Sources are NHS England, Aqua (QSIR) and the Institute for Healthcare Improvement, checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "What quality improvement is",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can give NHS England's definition of quality improvement in your own words.",
+      "By the end you can list the five starting steps NHS England recommends.",
+      "By the end you can explain where the QSIR tools come from and what they cover.",
+      "By the end you can explain how Lean and the Model for Improvement relate."
+     ],
+     "details": "## A working definition\n\nNHS England's NHS IMPACT page [What is improvement?](https://www.england.nhs.uk/nhsimpact/what-is-improvement/) gives this definition: \"Quality improvement is a systematic approach to solving a simple or complex issue, involving those closest to the issue in understanding it deeply, developing ideas, and then testing these out using rapid cycles of testing, utilising data to learn and adapt.\"\n\nThree ideas in that sentence run through this whole course:\n\n- **Involve the people closest to the work.** They know how the process really runs.\n- **Test ideas in small, quick cycles.** Module 1 covers this.\n- **Use data to learn.** Module 3 covers this.\n\nThe same page says: \"Improvement can involve saving time, saving money or being more efficient.\" It adds that improvement \"can also be about simplifying a task, making the experience of something more positive or improving productivity.\"\n\n## Where to start\n\nThe page says: \"Crucially, the first step in improvement is noticing that there is an opportunity to make something better.\" It then recommends these steps to start improvement work:\n\n1. \"identify the issue you wish to improve, collaborate with those affected\"\n2. \"analyse the problem with your team to understand it and ensure you are addressing the root cause\"\n3. \"design your improvement, including defining your aim, measures and the change ideas you can test\"\n4. \"test ideas rapidly on small areas\"\n5. \"implement the ideas that have made a difference\"\n\nThis course follows a similar order. Module 1 covers aims and testing. Module 2 covers understanding the problem with process maps, waste and root causes. Module 3 covers measures and demand and capacity. Module 4 covers people, sustaining change and training routes.\n\n## The NHS toolkit used in this course\n\nMost tools in this course come from the Quality, Service Improvement and Redesign (QSIR) tools. The Advancing Quality Alliance (Aqua) hosts them on its [QSIR Tools](https://aqua.nhs.uk/qsir-tools/) page. The page describes them as \"a comprehensive collection of proven quality, service improvement and redesign tools, theories and techniques that can be applied to a wide variety of situations.\" Each tool is a short PDF with the title line \"NHS England and NHS Improvement\".\n\nAqua's [Quality, service improvement and redesign (QSIR)](https://aqua.nhs.uk/service/quality-service-improvement-and-redesign-qsir/) page explains the wider programme: \"The purpose of the QSIR Programme is to provide a platform for NHS organisations and systems to build improvement capability at scale.\" Module 4 covers the QSIR training programmes.\n\n## Quality improvement and Lean\n\nYou will meet two families of methods in this course:\n\n- **The Model for Improvement**, with its Plan-Do-Study-Act (PDSA) cycles, used widely by the Institute for Healthcare Improvement (IHI).\n- **Lean**, which focuses on value and waste. The QSIR tool [Lean – Ohno’s eight wastes](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-lean-ohnos-eight-wastes.pdf) says: \"The concepts of value and waste are central to the Lean methodology that has been adapted from its manufacturing origins and applied successfully to the context of healthcare improvement in a number of organisations.\"\n\nYou do not have to pick one. The IHI page [Comparing Lean and Quality Improvement](https://www.ihi.org/library/white-papers/comparing-lean-and-quality-improvement) describes a white paper that \"argues that because both methods are complementary ways of approaching improvement, it is not necessary to choose one over the other as a guide to action.\"\n\n## Free and low-cost learning alongside this course\n\n- The IHI page [IHI Open School](https://www.ihi.org/learn/courses/open-school) says the IHI Open School \"offers flexible, on-demand, online education that helps organizations, students and clinicians build essential skills in patient safety, quality, and quality improvement.\"\n- The IHI [Course Catalog](https://www.ihi.org/learn/courses/open-school/catalog) page says: \"TA 103, TA 104, and PFC 203 can be taken for free without an Open School subscription.\" TA 103 is \"Increasing Value and Reducing Waste at the Point of Care\". Other courses on the catalogue are listed at $10–20 USD each, or come with a subscription. Module 4 covers the details.\n\n## Why it matters for jobs\n\nNHS England's [NHS IMPACT Operational Improvement Training Programme](https://www.england.nhs.uk/nhsimpact/nhs-impact-operational-improvement-training-programme/) page reports that \"more than 6,200 learners from 130 healthcare organisations have completed the core module\". It also says: \"Learners have reported improvements in patient flow, waiting times, referral processes, clinic use and service efficiency\". Course suggestion: in an application or interview, describe one small improvement you tested, the data you used and what you learned.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask your line manager or your trust's improvement team whether there is a local quality improvement approach or training offer.\n2. Keep a short list of everyday frustrations in your team, such as repeated phone calls about the same issue.\n3. For one item, write down who is affected and who is closest to the work.\n4. Bookmark the QSIR tools page so you can find each tool in later modules.\n\n**In a corporate office:**\n\n1. Find out whether your company has a continuous improvement, Lean or operational excellence team.\n2. Note one repeated delay, such as invoices waiting for approval or new starters waiting for system access on their first day.\n3. Write down who does each part of that work.\n4. Agree with your manager that you will use this course's tools on that one problem.\n\nAll names, numbers and data in this lesson are made up for practice. Never use real patient, staff or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Quality improvement",
+       "definition": "A systematic approach to solving a simple or complex issue, involving those closest to the issue, testing ideas in rapid cycles and using data to learn (NHS England)."
+      },
+      {
+       "term": "QSIR",
+       "definition": "Quality, Service Improvement and Redesign: an NHS collection of improvement tools and a set of training programmes (Aqua)."
+      },
+      {
+       "term": "Lean",
+       "definition": "An improvement method in which the concepts of value and waste are central, adapted from manufacturing (QSIR eight wastes tool)."
+      },
+      {
+       "term": "Model for Improvement",
+       "definition": "A framework of three questions plus PDSA cycles for testing changes (IHI)."
+      },
+      {
+       "term": "Improvement capability",
+       "definition": "In this course: the skills and confidence of staff to improve their own work, which the QSIR Programme aims to build at scale."
+      }
+     ],
+     "example": "A made-up outpatient booking team in a made-up hospital notices that patients often phone twice to confirm the same appointment.\n\n1. **Notice the opportunity.** The team leader writes it down at the weekly huddle. Why: NHS England says the first step is noticing an opportunity to make something better.\n2. **Involve those affected.** She invites two booking clerks and one receptionist to look at it. Why: quality improvement involves those closest to the issue.\n3. **Plan to understand it before fixing it.** They agree to map the booking steps next week. Why: NHS England's second step is to analyse the problem and address the root cause.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "What is improvement?",
+       "url": "https://www.england.nhs.uk/nhsimpact/what-is-improvement/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Quality improvement",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "QSIR Tools",
+       "url": "https://aqua.nhs.uk/qsir-tools/",
+       "source": "Advancing Quality Alliance (Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Quality, service improvement and redesign (QSIR)",
+       "url": "https://aqua.nhs.uk/service/quality-service-improvement-and-redesign-qsir/",
+       "source": "Advancing Quality Alliance (Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Overview"
+      },
+      {
+       "type": "article",
+       "title": "Comparing Lean and Quality Improvement",
+       "url": "https://www.ihi.org/library/white-papers/comparing-lean-and-quality-improvement",
+       "source": "Institute for Healthcare Improvement (IHI)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Highlights"
+      },
+      {
+       "type": "course",
+       "title": "Course Catalog",
+       "url": "https://www.ihi.org/learn/courses/open-school/catalog",
+       "source": "Institute for Healthcare Improvement (IHI)",
+       "cost": "free (IHI account needed)",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Take Select Courses for Free"
+      },
+      {
+       "type": "practice task",
+       "title": "Start an improvement notebook",
+       "instructions": "Create a notebook or document called 'Improvement notebook'. Write down three made-up or general everyday frustrations from an office, for example repeated phone calls, forms sent back for missing details, or waiting for a signature. For each, note who is affected and who is closest to the work. Do not use real names or real patient details. Pick one frustration and write NHS England's five starting steps beside it, with one line on what you would do at each step.",
+       "doneWhen": "Your notebook has three frustrations, each with the people affected, and one has a line for all five steps.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to NHS England, who should be involved in quality improvement?",
+       "kind": "choice",
+       "options": [
+        "Those closest to the issue",
+        "Only senior managers",
+        "Only external consultants",
+        "Only data analysts"
+       ],
+       "answer": "Those closest to the issue",
+       "explain": "The definition says it involves those closest to the issue."
+      },
+      {
+       "question": "What does NHS England call the first step in improvement?",
+       "kind": "choice",
+       "options": [
+        "Noticing that there is an opportunity to make something better",
+        "Buying new software",
+        "Writing a business case",
+        "Hiring a consultant"
+       ],
+       "answer": "Noticing that there is an opportunity to make something better",
+       "explain": "The page says this is the first step."
+      },
+      {
+       "question": "Which of these is one of NHS England's recommended starting steps?",
+       "kind": "choice",
+       "options": [
+        "Test ideas rapidly on small areas",
+        "Change everything at once",
+        "Wait for a national directive",
+        "Skip measurement"
+       ],
+       "answer": "Test ideas rapidly on small areas",
+       "explain": "This is the fourth step listed."
+      },
+      {
+       "question": "Who hosts the QSIR tools used in this course?",
+       "kind": "choice",
+       "options": [
+        "Aqua (Advancing Quality Alliance)",
+        "A private bank",
+        "A software vendor",
+        "A newspaper"
+       ],
+       "answer": "Aqua (Advancing Quality Alliance)",
+       "explain": "The tools are on Aqua's QSIR Tools page."
+      },
+      {
+       "question": "What does the IHI white paper page say about Lean and the IHI approach?",
+       "kind": "choice",
+       "options": [
+        "They are complementary, so you do not have to choose one over the other",
+        "Lean is banned in healthcare",
+        "You must choose only one",
+        "They are the same thing"
+       ],
+       "answer": "They are complementary, so you do not have to choose one over the other",
+       "explain": "The page says both are complementary ways of approaching improvement."
+      },
+      {
+       "question": "Which IHI Open School courses does the catalogue say can be taken for free without a subscription?",
+       "kind": "choice",
+       "options": [
+        "TA 103, TA 104 and PFC 203",
+        "All 39 courses",
+        "None",
+        "Only QI 101"
+       ],
+       "answer": "TA 103, TA 104 and PFC 203",
+       "explain": "The catalogue names these three."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "In under a minute, explain what quality improvement is to a new colleague, using NHS England's definition.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "The Model for Improvement and aims",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can name the two parts of the Model for Improvement.",
+      "By the end you can state the three questions in the model.",
+      "By the end you can write an aim that says how much, by when and for whom.",
+      "By the end you can check an aim against SMART."
+     ],
+     "details": "## The model in two parts\n\nThe IHI page [Model for Improvement](https://www.ihi.org/library/model-for-improvement) calls the Model for Improvement \"a simple yet powerful framework for accelerating improvement.\" It says: \"The Model for Improvement has two parts:\" first, \"Three fundamental questions, which can be addressed in any order.\" Second, the Plan-Do-Study-Act (PDSA) cycle, used \"to test and adapt changes to ensure they result in the desired improvement.\"\n\n## The three questions\n\nThe IHI page lists the questions under separate headings:\n\n1. **Aim:** \"What are we trying to accomplish?\"\n2. **Measures:** \"How will we know that a change is an improvement?\"\n3. **Changes:** \"What change can we make that will result in improvement?\"\n\nThe page says the questions can be answered in any order, \"although teams typically start with the first question — What are we trying to accomplish? — to guide them in setting aims.\" It also says: \"Answering the model’s three questions is an iterative process\". In other words, the team moves back and forth between them as it learns.\n\nThe QSIR tool [Plan, Do, Study, Act (PDSA) cycles and the model for improvement](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-pdsa-cycles-model-for-improvement.pdf) says the model \"provides a framework for developing, testing and implementing changes leading to improvement.\" It adds that using PDSA cycles \"enables you to test out changes on a small scale, building on the learning from these test cycles in a structured way before wholesale implementation.\"\n\n## Forming the team\n\nThe IHI page says: \"Improvement work thrives with a team.\" It explains that people involved in the process \"bring diverse perspectives and expertise that can fuel more effective ideas for change\". In a clinic booking project, that could mean a booking clerk, a receptionist, a clinician and, where possible, a patient representative.\n\n## Writing an aim\n\nThe QSIR tool [Developing your aims statement](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-developing-your-aims-statement.pdf) says: \"An aims statement is a written documentation of what you want to achieve from your improvement project and a timeframe for achieving it.\"\n\nIts advice includes:\n\n- \"Include a numerical goal where possible.\"\n- \"Avoid the temptation of jumping to conclusions about what changes you need to make\"\n- Link the aim to benefits for patients or service users and staff, and to the organisation's strategic objectives.\n\nThe IHI page says a good aim:\n\n- \"Is time-bound and measurable (how much? by when?)\"\n- \"Defines the specific population whose lives will be affected by the improvement effort\"\n- \"Identifies where the improvement is taking place\"\n\nThe QSIR aims tool also suggests checking that your aim is SMART. It defines SMART as Specific, Measurable, Achievable, Relevant and Time-bound. For example: \"Measurable – has a numerical target that can be measured\".\n\n## A made-up example aim\n\nA weak aim: reduce wasted clinic slots.\n\nA stronger made-up aim: reduce the number of unused short-notice slots in the made-up Tuesday and Thursday physiotherapy clinics from about 12 a week to 6 a week by the end of March.\n\nThe stronger aim says how much, by when, where and which clinics. It does not say how, because the team has not yet tested any changes.\n\n## Why it matters for jobs\n\nThe IHI page says: \"The Model for Improvement has been used successfully in many industries, including thousands of healthcare organizations in numerous countries to improve countless different processes and outcomes.\" The IHI [Course Catalog](https://www.ihi.org/learn/courses/open-school/catalog) page lists a course called \"QI 102: How to Improve with the Model for Improvement\". Course suggestion: practise writing aims in the IHI style, because a clear aim is easy to explain in a team meeting or an interview.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Pick one problem from your improvement notebook, such as unused clinic slots.\n2. Write the three questions at the top of a page.\n3. Draft an aim with a number, a date and the clinic or team it covers.\n4. Check the aim with your manager and the people who do the work before you test anything.\n\n**In a corporate office:**\n\n1. Pick one problem, such as supplier invoices waiting too long for approval.\n2. Write an aim, for example: cut the made-up average approval time from 9 working days to 5 for one team's invoices by the end of the quarter.\n3. Agree one measure for the second question, such as working days from receipt to approval.\n4. List change ideas, but do not choose one yet.\n\nAll names, numbers and data in this lesson are made up for practice. Never use real patient, staff or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Aim",
+       "definition": "The answer to the first question, what are we trying to accomplish (IHI)."
+      },
+      {
+       "term": "Aims statement",
+       "definition": "A written documentation of what you want to achieve from your improvement project and a timeframe for achieving it (QSIR)."
+      },
+      {
+       "term": "Measure",
+       "definition": "Data that helps answer the second question, how will we know that a change is an improvement (IHI)."
+      },
+      {
+       "term": "Change idea",
+       "definition": "A possible change that answers the third question, what change can we make that will result in improvement (IHI)."
+      },
+      {
+       "term": "SMART",
+       "definition": "Specific, Measurable, Achievable, Relevant and Time-bound (QSIR aims tool)."
+      },
+      {
+       "term": "PDSA cycle",
+       "definition": "Plan-Do-Study-Act: the part of the model used to test and adapt changes (IHI)."
+      }
+     ],
+     "example": "A made-up admin team improves how quickly referral letters are scanned.\n\n1. **Aim.** Scan 90% of made-up referral letters within one working day of arrival by 30 June, in one outpatient office. Why: the IHI page says an aim is time-bound and measurable and says where the improvement is taking place.\n2. **Measure.** The share of letters scanned within one working day, counted weekly. Why: this answers how we will know a change is an improvement.\n3. **Change ideas.** A set scanning time each afternoon; a tray for urgent letters. Why: these answer the third question. They will be tested one at a time in PDSA cycles.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Model for Improvement",
+       "url": "https://www.ihi.org/library/model-for-improvement",
+       "source": "Institute for Healthcare Improvement (IHI)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Learn More about the Model for Improvement",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Plan, Do, Study, Act (PDSA) cycles and the model for improvement",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-pdsa-cycles-model-for-improvement.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "How to use it",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Developing your aims statement",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-developing-your-aims-statement.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "video",
+       "title": "Plan-Do-Study-Act (PDSA) Worksheet",
+       "url": "https://www.ihi.org/library/tools/plan-do-study-act-pdsa-worksheet",
+       "source": "Institute for Healthcare Improvement (IHI)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 6,
+       "section": "Model for Improvement, Parts 1 and 2",
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "practice task",
+       "title": "Write an aim for unused short-notice slots",
+       "instructions": "Use this made-up situation: a physiotherapy clinic has 40 appointment slots a week. Last month, an average of 12 slots a week were freed up by late cancellations and were not filled. Write an aims statement that says how much, by when, where and for which clinics. Then write one measure and three change ideas. Check your aim against SMART. Rewrite any part that is not specific, measurable or time-bound.",
+       "doneWhen": "Your aim has a number, a date and a place, does not say how the change will be made, and passes all five SMART letters.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What are the two parts of the Model for Improvement, according to IHI?",
+       "kind": "choice",
+       "options": [
+        "Three fundamental questions and the PDSA cycle",
+        "A budget and a business case",
+        "A survey and a report",
+        "A training course and an exam"
+       ],
+       "answer": "Three fundamental questions and the PDSA cycle",
+       "explain": "The IHI page lists these two parts."
+      },
+      {
+       "question": "Which question helps set the aim?",
+       "kind": "choice",
+       "options": [
+        "What are we trying to accomplish?",
+        "Who is to blame?",
+        "How much will it cost?",
+        "When is the next audit?"
+       ],
+       "answer": "What are we trying to accomplish?",
+       "explain": "This is the first question, which guides setting aims."
+      },
+      {
+       "question": "Which question is about measures?",
+       "kind": "choice",
+       "options": [
+        "How will we know that a change is an improvement?",
+        "What are we trying to accomplish?",
+        "Who signs the form?",
+        "Where is the meeting?"
+       ],
+       "answer": "How will we know that a change is an improvement?",
+       "explain": "IHI says measures help answer this second question."
+      },
+      {
+       "question": "According to IHI, in what order can the three questions be answered?",
+       "kind": "choice",
+       "options": [
+        "In any order, though teams typically start with the aim",
+        "Only in reverse order",
+        "Only the third question matters",
+        "They must never be revisited"
+       ],
+       "answer": "In any order, though teams typically start with the aim",
+       "explain": "The page says any order, and teams typically start with the first."
+      },
+      {
+       "question": "Which advice does the QSIR aims tool give?",
+       "kind": "choice",
+       "options": [
+        "Include a numerical goal where possible",
+        "Never use numbers",
+        "Decide the solution first",
+        "Keep the aim secret"
+       ],
+       "answer": "Include a numerical goal where possible",
+       "explain": "The tool says to include a numerical goal where possible."
+      },
+      {
+       "question": "What does the T in SMART stand for in the QSIR aims tool?",
+       "kind": "choice",
+       "options": [
+        "Time-bound",
+        "Technical",
+        "Tested",
+        "Tidy"
+       ],
+       "answer": "Time-bound",
+       "explain": "The tool defines T as time-bound."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Say the three questions of the Model for Improvement from memory, then give a made-up aim for an office problem.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "PDSA cycles: testing changes small",
+     "minutes": 70,
+     "outcomes": [
+      "By the end you can describe the four steps of a PDSA cycle.",
+      "By the end you can explain why you make a prediction before a test.",
+      "By the end you can scale a test down to one person, one clinic or one day.",
+      "By the end you can record a PDSA cycle and plan the next one."
+     ],
+     "details": "## What a PDSA cycle is\n\nThe IHI page [How to Improve: Model for Improvement: Testing Changes](https://www.ihi.org/library/model-for-improvement/testing-changes) says: \"The Plan-Do-Study-Act (PDSA) cycle is a method for learning how the change works in the local environment\". It adds: \"This is the scientific method, used for action-oriented learning.\"\n\nThe QSIR tool [Plan, Do, Study, Act (PDSA) cycles and the model for improvement](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-pdsa-cycles-model-for-improvement.pdf) explains why you test first: \"You may not get the results you expect so it is safer and more effective to test out improvements on a small scale before implementing them across the board.\"\n\n## The four steps\n\nThe IHI page sets out the steps under these headings:\n\n1. **Plan.** \"Plan the test or observation, including a plan for collecting data.\" This includes: \"Make predictions about what the results of the test will be\". The page also says: \"Early PDSA cycles should be scoped as small as possible.\"\n2. **Do.** \"Carry out the test as planned.\" Also: \"Document problems and unexpected observations.\"\n3. **Study.** \"Compare the data and result to your predictions.\" Then: \"Summarize and reflect on what was learned.\"\n4. **Act.** \"Refine the change, based on what was learned from the test.\" Then: \"Prepare a plan for the next test.\"\n\nThe prediction matters. Without one, the Study step has nothing to compare against.\n\n## Start small\n\nThe QSIR tool's tips say: \"Test on a really small scale.\" Its example is to \"start with one patient or one clinician at one afternoon clinic and increase the numbers as you refine the ideas.\" It also says: \"Test the proposed change with people who believe in the improvement.\"\n\nThe IHI page gives similar tips:\n\n- \"Scale down the size of the test.\"\n- \"Do not try to get consensus when testing as this may delay your efforts and learning.\"\n- \"Test over a wide range of conditions (day of the week, provider, etc.).\"\n\n## Cycles build on each other\n\nThe QSIR tool says: \"There may be several PDSA cycles running sequentially (figure 3), or even simultaneously (figure 4).\" It warns that with cycles running at the same time, \"a change in method in one cycle may alter the impact of another somewhere else.\"\n\nIt also says to record your PDSAs \"over time to capture the learning and to demonstrate the improvement journey, which is often lost or not recorded.\"\n\n## Recording a cycle\n\nThe IHI tool page [Plan-Do-Study-Act (PDSA) Worksheet](https://www.ihi.org/library/tools/plan-do-study-act-pdsa-worksheet) says: \"Fill out one PDSA Worksheet for each test you conduct.\" It also says: \"Keep a file (either electronic or hard copy) of all PDSA Worksheets for all changes your team tests.\" The page asks for your details before the worksheet download. The QSIR PDSA tool includes its own template that you can copy by hand instead.\n\n## A made-up PDSA on unused short-notice slots\n\n- **Plan.** Objective: learn whether a same-day call list fills slots freed by late cancellations. Prediction: at least 2 of the next 4 freed Tuesday slots will be filled. Who: one booking clerk. When: next Tuesday only. Data: freed slots, slots filled, calls made.\n- **Do.** The clerk calls patients on a short list of people who said they can come at short notice. She notes that two numbers were out of date.\n- **Study.** 3 of 4 freed slots were filled, better than predicted. Out-of-date numbers wasted time.\n- **Act.** Adapt: check numbers when patients join the list. Next cycle: run it on Tuesday and Thursday for one week.\n\n## Why it matters for jobs\n\nThe IHI [Course Catalog](https://www.ihi.org/learn/courses/open-school/catalog) page lists a course called \"QI 103: Testing and Measuring Changes with PDSA Cycles\". Course suggestion: keep your PDSA records, without personal data, as evidence of improvement work for appraisals and job applications.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Choose one change idea from your aim, such as a short-notice call list.\n2. Write a prediction before you start.\n3. Test it with one clerk on one clinic day.\n4. Record results on a PDSA template and plan the next cycle.\n\n**In a corporate office:**\n\n1. Choose one change idea, such as a checklist sent to new starters' managers one week before the start date.\n2. Predict the result, for example: 3 of the next 4 new starters will have system access on day one.\n3. Test it with the next 4 new starters in one team only.\n4. Study the results against the prediction, then adapt, adopt or abandon the idea.\n\nAll names, numbers and data in this lesson are made up for practice. Never use real patient, staff or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Plan",
+       "definition": "Plan the test or observation, including a plan for collecting data (IHI)."
+      },
+      {
+       "term": "Do",
+       "definition": "Carry out the test as planned and document problems and unexpected observations (IHI)."
+      },
+      {
+       "term": "Study",
+       "definition": "Compare the data and result to your predictions and reflect on what was learned (IHI)."
+      },
+      {
+       "term": "Act",
+       "definition": "Refine the change, based on what was learned, and prepare a plan for the next test (IHI)."
+      },
+      {
+       "term": "Prediction",
+       "definition": "What you expect the results of the test to be, written before the test (IHI)."
+      },
+      {
+       "term": "Sequential cycles",
+       "definition": "PDSA cycles run one after another, each building on the last (QSIR)."
+      },
+      {
+       "term": "Short-notice slot",
+       "definition": "In this course: an appointment slot freed by a late cancellation, close to the appointment time."
+      }
+     ],
+     "example": "A made-up onboarding team tests a change in an office.\n\n1. **Plan.** Predict that 3 of the next 4 new starters will have their laptop on day one if IT gets the request 10 working days ahead. Why: IHI says to make predictions in the Plan step.\n2. **Do.** Run it for 4 new starters in one team, and note that one request lacked a cost code. Why: IHI says to document problems and unexpected observations.\n3. **Study.** All 4 had laptops; the cost code gap caused a one-day delay in approval. Why: IHI says to compare the data to your predictions.\n4. **Act.** Add the cost code to the request form and test with two teams. Why: IHI says to refine the change and prepare the next test.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "How to Improve: Model for Improvement: Testing Changes",
+       "url": "https://www.ihi.org/library/model-for-improvement/testing-changes",
+       "source": "Institute for Healthcare Improvement (IHI)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Steps in the PDSA Cycle",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Plan, Do, Study, Act (PDSA) cycles and the model for improvement",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-pdsa-cycles-model-for-improvement.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "TIPS"
+      },
+      {
+       "type": "article",
+       "title": "Plan-Do-Study-Act (PDSA) Worksheet",
+       "url": "https://www.ihi.org/library/tools/plan-do-study-act-pdsa-worksheet",
+       "source": "Institute for Healthcare Improvement (IHI)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Directions",
+       "required": true
+      },
+      {
+       "type": "video",
+       "title": "Plan-Do-Study-Act (PDSA) Worksheet",
+       "url": "https://www.ihi.org/library/tools/plan-do-study-act-pdsa-worksheet",
+       "source": "Institute for Healthcare Improvement (IHI)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 9,
+       "section": "PDSA Cycles, Parts 1 and 2",
+       "licence": "YouTube terms"
+      },
+      {
+       "type": "practice task",
+       "title": "Run a paper PDSA on unused short-notice slots",
+       "instructions": "Use the made-up clinic from Lesson 2 (40 slots a week, about 12 short-notice slots unused). Pick one change idea, such as a same-day call list or a text message offer. Fill in a PDSA record: objective, prediction, who, what, when, where, and the data you will collect. Then invent plausible made-up results for one small test and complete Do, Study and Act. Plan a second cycle that builds on what you learned, and write how you would scale it up.",
+       "doneWhen": "Your record has a prediction, a test no bigger than one clinic day, results compared with the prediction, and a clear next cycle.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "In which PDSA step do you write your prediction?",
+       "kind": "choice",
+       "options": [
+        "Plan",
+        "Do",
+        "Study",
+        "Act"
+       ],
+       "answer": "Plan",
+       "explain": "IHI lists making predictions under Plan."
+      },
+      {
+       "question": "What does IHI say to do in the Do step?",
+       "kind": "choice",
+       "options": [
+        "Carry out the test as planned and document problems and unexpected observations",
+        "Roll out the change everywhere",
+        "Write the final report",
+        "Skip data collection"
+       ],
+       "answer": "Carry out the test as planned and document problems and unexpected observations",
+       "explain": "These are listed under Do."
+      },
+      {
+       "question": "What happens in the Study step?",
+       "kind": "choice",
+       "options": [
+        "Compare the data and result to your predictions",
+        "Buy equipment",
+        "Choose a new aim",
+        "Train all staff"
+       ],
+       "answer": "Compare the data and result to your predictions",
+       "explain": "IHI lists this under Study."
+      },
+      {
+       "question": "How small should early PDSA cycles be, according to IHI?",
+       "kind": "choice",
+       "options": [
+        "As small as possible",
+        "Organisation-wide",
+        "At least 200 people",
+        "Size does not matter"
+       ],
+       "answer": "As small as possible",
+       "explain": "The page says early cycles should be scoped as small as possible."
+      },
+      {
+       "question": "What does IHI say about getting consensus when testing?",
+       "kind": "choice",
+       "options": [
+        "Do not try to get consensus when testing, as this may delay learning",
+        "Always get full consensus first",
+        "Consensus is never needed",
+        "Only managers may test"
+       ],
+       "answer": "Do not try to get consensus when testing, as this may delay learning",
+       "explain": "The page says this about testing, not implementation."
+      },
+      {
+       "question": "Why does the QSIR tool say to test on a small scale first?",
+       "kind": "choice",
+       "options": [
+        "You may not get the results you expect",
+        "Small tests are always cheaper to report",
+        "It avoids collecting data",
+        "National rules require it"
+       ],
+       "answer": "You may not get the results you expect",
+       "explain": "The tool says this makes testing safer and more effective."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Describe a PDSA cycle for an office change you could test next week, in four sentences: one for each step.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers what quality improvement is, the Model for Improvement and aims, and PDSA cycles. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 1 capstone: one-page improvement plan",
+       "instructions": "Using only made-up details, write a one-page plan for reducing unused short-notice slots in a clinic, or for speeding up new starter set-up in an office. Include the problem, the aim, one measure, three change ideas and a first PDSA cycle with a prediction.",
+       "doneWhen": "Your plan has all five parts, the aim is SMART, and the first PDSA test is no bigger than one clinic day or one team.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which phrase is part of NHS England's definition of quality improvement?",
+       "kind": "choice",
+       "options": [
+        "Testing these out using rapid cycles of testing",
+        "Changing everything at once",
+        "Waiting for an inspection",
+        "Cutting staff"
+       ],
+       "answer": "Testing these out using rapid cycles of testing",
+       "explain": "The definition includes rapid cycles of testing.",
+       "topic": "What quality improvement is"
+      },
+      {
+       "question": "According to NHS England, what can improvement involve?",
+       "kind": "choice",
+       "options": [
+        "Saving time, saving money or being more efficient",
+        "Only buying new equipment",
+        "Only national projects",
+        "Only clinical research"
+       ],
+       "answer": "Saving time, saving money or being more efficient",
+       "explain": "The page says this.",
+       "topic": "What quality improvement is"
+      },
+      {
+       "question": "What is NHS England's second recommended starting step?",
+       "kind": "choice",
+       "options": [
+        "Analyse the problem with your team and address the root cause",
+        "Implement the change",
+        "Test ideas",
+        "Buy software"
+       ],
+       "answer": "Analyse the problem with your team and address the root cause",
+       "explain": "This is the second step listed.",
+       "topic": "What quality improvement is"
+      },
+      {
+       "question": "Which step comes last in NHS England's list?",
+       "kind": "choice",
+       "options": [
+        "Implement the ideas that have made a difference",
+        "Identify the issue",
+        "Test ideas",
+        "Design your improvement"
+       ],
+       "answer": "Implement the ideas that have made a difference",
+       "explain": "Implementation comes after testing.",
+       "topic": "What quality improvement is"
+      },
+      {
+       "question": "What does the QSIR Tools page describe its contents as?",
+       "kind": "choice",
+       "options": [
+        "A comprehensive collection of proven quality, service improvement and redesign tools",
+        "A list of job vacancies",
+        "A paid software licence",
+        "A law"
+       ],
+       "answer": "A comprehensive collection of proven quality, service improvement and redesign tools",
+       "explain": "This is the page's own description.",
+       "topic": "What quality improvement is"
+      },
+      {
+       "question": "What is the purpose of the QSIR Programme, according to Aqua?",
+       "kind": "choice",
+       "options": [
+        "To provide a platform for NHS organisations and systems to build improvement capability at scale",
+        "To sell equipment",
+        "To inspect hospitals",
+        "To set budgets"
+       ],
+       "answer": "To provide a platform for NHS organisations and systems to build improvement capability at scale",
+       "explain": "The Aqua page says this.",
+       "topic": "What quality improvement is"
+      },
+      {
+       "question": "Which concepts are central to Lean, according to the QSIR eight wastes tool?",
+       "kind": "choice",
+       "options": [
+        "Value and waste",
+        "Profit and loss",
+        "Speed and cost only",
+        "Rules and penalties"
+       ],
+       "answer": "Value and waste",
+       "explain": "The tool says value and waste are central.",
+       "topic": "What quality improvement is"
+      },
+      {
+       "question": "How many fundamental questions are in the Model for Improvement?",
+       "kind": "choice",
+       "options": [
+        "Three",
+        "Two",
+        "Five",
+        "Seven"
+       ],
+       "answer": "Three",
+       "explain": "IHI lists three questions.",
+       "topic": "The Model for Improvement and aims"
+      },
+      {
+       "question": "Which is the third question of the model?",
+       "kind": "choice",
+       "options": [
+        "What change can we make that will result in improvement?",
+        "What are we trying to accomplish?",
+        "Who is responsible?",
+        "What does it cost?"
+       ],
+       "answer": "What change can we make that will result in improvement?",
+       "explain": "This is the changes question.",
+       "topic": "The Model for Improvement and aims"
+      },
+      {
+       "question": "According to IHI, which question do teams typically start with?",
+       "kind": "choice",
+       "options": [
+        "What are we trying to accomplish?",
+        "How will we know that a change is an improvement?",
+        "What change can we make?",
+        "None"
+       ],
+       "answer": "What are we trying to accomplish?",
+       "explain": "IHI says teams typically start with the first question.",
+       "topic": "The Model for Improvement and aims"
+      },
+      {
+       "question": "Which is part of a good aim, according to IHI?",
+       "kind": "choice",
+       "options": [
+        "It is time-bound and measurable",
+        "It names the solution",
+        "It has no numbers",
+        "It is kept private"
+       ],
+       "answer": "It is time-bound and measurable",
+       "explain": "IHI says an aim is time-bound and measurable.",
+       "topic": "The Model for Improvement and aims"
+      },
+      {
+       "question": "What does the QSIR aims tool say an aims statement includes?",
+       "kind": "choice",
+       "options": [
+        "What you want to achieve and a timeframe for achieving it",
+        "A list of staff to blame",
+        "A budget only",
+        "A complaint log"
+       ],
+       "answer": "What you want to achieve and a timeframe for achieving it",
+       "explain": "This is the tool's definition.",
+       "topic": "The Model for Improvement and aims"
+      },
+      {
+       "question": "What does the QSIR aims tool warn against?",
+       "kind": "choice",
+       "options": [
+        "Jumping to conclusions about what changes you need to make",
+        "Using numbers",
+        "Involving stakeholders",
+        "Linking to strategy"
+       ],
+       "answer": "Jumping to conclusions about what changes you need to make",
+       "explain": "The tool says to avoid this temptation.",
+       "topic": "The Model for Improvement and aims"
+      },
+      {
+       "question": "According to IHI, what does improvement work thrive with?",
+       "kind": "choice",
+       "options": [
+        "A team",
+        "A large budget",
+        "One expert alone",
+        "A new building"
+       ],
+       "answer": "A team",
+       "explain": "The page says improvement work thrives with a team.",
+       "topic": "The Model for Improvement and aims"
+      },
+      {
+       "question": "What does the M in SMART stand for in the QSIR aims tool?",
+       "kind": "choice",
+       "options": [
+        "Measurable",
+        "Managed",
+        "Monthly",
+        "Minimal"
+       ],
+       "answer": "Measurable",
+       "explain": "The tool defines M as measurable.",
+       "topic": "The Model for Improvement and aims"
+      },
+      {
+       "question": "What does IHI call the PDSA cycle?",
+       "kind": "choice",
+       "options": [
+        "A method for learning how the change works in the local environment",
+        "A finance process",
+        "A disciplinary process",
+        "A software tool"
+       ],
+       "answer": "A method for learning how the change works in the local environment",
+       "explain": "This is IHI's description.",
+       "topic": "PDSA cycles: testing changes small"
+      },
+      {
+       "question": "In which step do you refine the change based on what was learned?",
+       "kind": "choice",
+       "options": [
+        "Act",
+        "Plan",
+        "Do",
+        "Study"
+       ],
+       "answer": "Act",
+       "explain": "IHI lists this under Act.",
+       "topic": "PDSA cycles: testing changes small"
+      },
+      {
+       "question": "In which step do you plan data collection?",
+       "kind": "choice",
+       "options": [
+        "Plan",
+        "Do",
+        "Study",
+        "Act"
+       ],
+       "answer": "Plan",
+       "explain": "IHI says plan the test including a plan for collecting data.",
+       "topic": "PDSA cycles: testing changes small"
+      },
+      {
+       "question": "What does the QSIR PDSA tool suggest as a first test scale?",
+       "kind": "choice",
+       "options": [
+        "One patient or one clinician at one afternoon clinic",
+        "Every clinic in the trust",
+        "A whole year",
+        "All patients nationally"
+       ],
+       "answer": "One patient or one clinician at one afternoon clinic",
+       "explain": "The tips give this example.",
+       "topic": "PDSA cycles: testing changes small"
+      },
+      {
+       "question": "Who does the QSIR tool suggest testing the change with first?",
+       "kind": "choice",
+       "options": [
+        "People who believe in the improvement",
+        "People who oppose it",
+        "Only the board",
+        "Nobody"
+       ],
+       "answer": "People who believe in the improvement",
+       "explain": "The tips say test with people who believe in the improvement.",
+       "topic": "PDSA cycles: testing changes small"
+      },
+      {
+       "question": "What does the IHI worksheet page say about worksheets?",
+       "kind": "choice",
+       "options": [
+        "Fill out one PDSA Worksheet for each test you conduct",
+        "Use one worksheet for all tests",
+        "Worksheets are optional for every team",
+        "Only managers complete them"
+       ],
+       "answer": "Fill out one PDSA Worksheet for each test you conduct",
+       "explain": "The Directions say one worksheet for each test.",
+       "topic": "PDSA cycles: testing changes small"
+      },
+      {
+       "question": "What risk does the QSIR tool note with simultaneous cycles?",
+       "kind": "choice",
+       "options": [
+        "A change in one cycle may alter the impact of another",
+        "They are always faster",
+        "They need no data",
+        "They cannot be recorded"
+       ],
+       "answer": "A change in one cycle may alter the impact of another",
+       "explain": "The tool warns about interactions between cycles.",
+       "topic": "PDSA cycles: testing changes small"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

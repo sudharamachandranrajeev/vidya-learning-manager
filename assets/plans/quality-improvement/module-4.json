@@ -1,0 +1,868 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Quality improvement and Lean",
+  "goal": "Improve how work gets done: set aims, test changes with PDSA cycles, map processes, remove waste, find root causes, measure with run charts, and match capacity to demand.",
+  "overview": {
+   "job": "Admin, service improvement, project support or operations roles in the NHS or elsewhere that improve processes",
+   "personSpec": [
+    "Uses the Model for Improvement and PDSA cycles to test changes",
+    "Maps a process and finds waste and root causes",
+    "Measures improvement with run charts and SPC, and understands demand and capacity",
+    "Engages colleagues and sustains change, and knows the QSIR and Lean Six Sigma routes"
+   ],
+   "entryLevel": "No experience needed. Experience of fixing a work process helps.",
+   "hours": 14,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 3.5 hours\n- Module 2: about 4 hours\n- Module 3: about 3.5 hours\n- Module 4: about 3 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask who leads quality improvement in your organisation, join a small improvement project, and keep a short record of each change you test and what the data showed.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. People, sustaining change and next steps",
+   "kind": "course",
+   "hours": 3,
+   "summary": "This module covers the people side of improvement and what comes next. You carry out a stakeholder analysis, use the QSIR Sustainability Model and plan how to keep and spread a change. You then compare training routes: QSIR Fundamentals and Practitioner, NHS England's NHS IMPACT materials, IHI Open School courses, and Six Sigma and Lean Six Sigma belts from ASQ, IASSC and CSSC, with prices only as the official pages state them. Sources are the NHS QSIR tools hosted by Aqua, NHS England, the Institute for Healthcare Improvement and the certification bodies' own pages, checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "Engaging people in change",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain why involving people makes change more likely to succeed.",
+      "By the end you can carry out a simple stakeholder analysis.",
+      "By the end you can place stakeholders in the four sector table.",
+      "By the end you can plan how to keep each group informed."
+     ],
+     "details": "## Change is about people\n\nThe QSIR tool [Supporting people through change – an overview](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-supporting-people-through-change-an-overview.pdf) says: \"Carrying out service improvement means doing something differently – which inevitably brings about change.\" It describes two kinds of tension. Creative tensions come from running today's service while redesigning tomorrow's. Emotional tensions come from the anxiety that change can bring.\n\nIt says: \"If people feel included, listened to and involved in owning, shaping and implementing the improvement, the emotional transition will be smoother and successful implementation will be more likely.\"\n\nNHS England's [What is improvement?](https://www.england.nhs.uk/nhsimpact/what-is-improvement/) page describes co-production: \"So that change is not 'done-to' people, but 'done with'.\" Its list of improvement mindset actions includes: \"Collaborate with people who deliver and receive services to make improvements together.\"\n\n## Stakeholder analysis\n\nThe QSIR tool [Stakeholder analysis](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-stakeholder-analysis.pdf) says: \"Actively engaging a wide variety of people such as clinicians, administrative staff, patients and user groups will help you deliver your change project.\" It adds: \"Carrying out stakeholder analysis as an early step in your change project can help you avoid conflict and delays caused by inadvertently failing to involve key people.\"\n\nIts steps are:\n\n1. **Identify your stakeholders.** \"Start by brainstorming a list of all the people and groups likely to be affected by the proposed change.\"\n2. **Prioritise your stakeholders.** Analyse the list \"in terms of power, influence and the extent to which they are affected by the project or change.\" Then place each name in a four or nine sector table.\n3. **Understand your key stakeholders.** Ask how they are likely to feel and react.\n4. **Building trust with your stakeholders.**\n5. **Working with your stakeholders.**\n\n## The four sector table\n\nThe tool's four sectors are:\n\n- **Satisfy:** \"Keep them satisfied with what is happening and review your analysis of their position regularly.\"\n- **Manage:** \"Key stakeholders who should be fully engaged through communication and consultation.\"\n- **Monitor:** \"This group may be ignored if time and resources are stretched.\"\n- **Inform:** \"Patients often fall into this category.\" The tool suggests it \"may be helpful to take steps to increase their influence by organising them into groups or taking active consultative work.\"\n\n## Questions to understand stakeholders\n\nThe tool's prompts include:\n\n- \"What motivates them most?\"\n- \"What information do they want from you?\"\n- \"How do they want to receive information from you?\"\n- \"What is their current opinion of your work?\"\n\n## Involving people in practice\n\nEarlier modules showed where involvement fits:\n\n- **Mapping:** invite the people who do each step, including admin staff (Module 2).\n- **Testing:** start small with people who believe in the change (Module 1).\n- **Measures:** listen to sceptics to find balancing measures (Module 3).\n\nThe QSIR DNA tool [Reducing did not attends (DNAs)](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-reducing-dnas.pdf) gives a list of people to keep informed at all stages of changes, including patients, administration staff and the person responsible for managing DNAs.\n\n## A made-up stakeholder list for short-notice slots\n\n- Booking clerks (do the calls; high impact).\n- Clinic manager (approves changes; high power).\n- Physiotherapists (see the patients; affected by late arrivals).\n- Patients on the short-notice list (affected; should be informed and asked for views).\n- IT team (needed if text messages are used).\n\n## Why it matters for jobs\n\nThe QSIR stakeholder tool says stakeholder analysis helps you \"identify everyone who needs to be involved and assess how much time and resource to give to maintaining their involvement and commitment.\" Course suggestion: in coordinator and project roles, a simple stakeholder table is a quick way to show you plan how to involve people.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Brainstorm everyone affected by your change, including patients and admin staff.\n2. Place each in the four sector table: Satisfy, Manage, Monitor or Inform.\n3. For each person or group you will manage, answer the tool's prompt questions.\n4. Agree how and when you will update each group, and who does it.\n\n**In a corporate office:**\n\n1. For an onboarding change, list HR, IT, hiring managers, new starters, facilities and payroll.\n2. Place each in the four sector table.\n3. Ask new starters what information they want before day one, and how.\n4. Share PDSA results with the people you manage before scaling up.\n\nAll names, numbers and data in this lesson are made up for practice. Never use real patient, staff or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Stakeholder",
+       "definition": "In this course: a person or group affected by, or able to influence, a change."
+      },
+      {
+       "term": "Stakeholder analysis",
+       "definition": "A way to identify everyone who needs to be involved and how much time and resource to give to their involvement (QSIR)."
+      },
+      {
+       "term": "Four sector table",
+       "definition": "A grid that sorts stakeholders into Satisfy, Manage, Monitor and Inform (QSIR)."
+      },
+      {
+       "term": "Co-production",
+       "definition": "Working so that change is not done to people, but done with them (NHS England)."
+      },
+      {
+       "term": "Emotional tension",
+       "definition": "Tension involved with the anxiety that improvement (change) can bring (QSIR)."
+      }
+     ],
+     "example": "A made-up finance team plans a change to invoice approval.\n\n1. **Identify.** They list accounts payable, budget holders, suppliers, the finance director and the IT team. Why: QSIR says to brainstorm everyone likely to be affected.\n2. **Prioritise.** Budget holders go in Manage, because they must approve invoices. Why: QSIR describes Manage as key stakeholders to fully engage.\n3. **Understand.** They ask budget holders how they want reminders: email or a weekly list. Why: QSIR asks how stakeholders want to receive information.\n4. **Involve.** Two budget holders help design the first PDSA test. Why: QSIR says people who feel involved make the transition smoother.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Stakeholder analysis",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-stakeholder-analysis.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Supporting people through change – an overview",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-supporting-people-through-change-an-overview.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What is improvement?",
+       "url": "https://www.england.nhs.uk/nhsimpact/what-is-improvement/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Glossary of terms and their definitions"
+      },
+      {
+       "type": "practice task",
+       "title": "Build a stakeholder table for short-notice slots",
+       "instructions": "Using the made-up stakeholder list in this lesson, add at least three more made-up groups. Place every group in the four sector table. For each group in Manage and Inform, write what information they want and how you will give it to them. Write a two-line message to booking clerks inviting them to help design the next PDSA test.",
+       "doneWhen": "Your table has at least eight groups in the right sectors, a communication plan for Manage and Inform, and an inviting, plain-English message.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to QSIR, what makes the emotional transition through change smoother?",
+       "kind": "choice",
+       "options": [
+        "People feeling included, listened to and involved",
+        "Keeping the change secret",
+        "Making changes quickly without telling anyone",
+        "Only involving managers"
+       ],
+       "answer": "People feeling included, listened to and involved",
+       "explain": "The QSIR change tool says this."
+      },
+      {
+       "question": "When does QSIR suggest doing stakeholder analysis?",
+       "kind": "choice",
+       "options": [
+        "As an early step in your change project",
+        "Only after the project ends",
+        "Never",
+        "Only if there is a complaint"
+       ],
+       "answer": "As an early step in your change project",
+       "explain": "The tool says early analysis helps avoid conflict and delays."
+      },
+      {
+       "question": "What is the first step of stakeholder analysis?",
+       "kind": "choice",
+       "options": [
+        "Identify your stakeholders",
+        "Building trust",
+        "Working with your stakeholders",
+        "Prioritise your stakeholders"
+       ],
+       "answer": "Identify your stakeholders",
+       "explain": "Step 1 is identifying stakeholders."
+      },
+      {
+       "question": "Which sector of the four sector table is for key stakeholders to fully engage?",
+       "kind": "choice",
+       "options": [
+        "Manage",
+        "Monitor",
+        "Inform",
+        "Satisfy"
+       ],
+       "answer": "Manage",
+       "explain": "QSIR describes Manage this way."
+      },
+      {
+       "question": "Which group does QSIR say often falls into the Inform sector?",
+       "kind": "choice",
+       "options": [
+        "Patients",
+        "Board members",
+        "Suppliers",
+        "Auditors"
+       ],
+       "answer": "Patients",
+       "explain": "The tool says patients often fall into this category."
+      },
+      {
+       "question": "What does NHS England's co-production description say?",
+       "kind": "choice",
+       "options": [
+        "Change is not done to people, but done with them",
+        "Change is decided by experts only",
+        "Change should be quick",
+        "Change must be national"
+       ],
+       "answer": "Change is not done to people, but done with them",
+       "explain": "The glossary says this."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "Name the four sectors of the QSIR four sector table and say who might go in each for an office change.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Sustaining and spreading change",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can explain the difference between testing, implementing and spreading a change.",
+      "By the end you can use the Sustainability Model to find weak spots.",
+      "By the end you can plan ongoing measurement after a change.",
+      "By the end you can write a short sustain plan."
+     ],
+     "details": "## From testing to implementing\n\nThe IHI page [Model for Improvement](https://www.ihi.org/library/model-for-improvement) says: \"After testing a change on a small scale, learning from each test, refining the change through multiple PDSA cycles, and testing under varying conditions (morning/night, holiday/non-holiday, etc.), the team will want to implement changes they are confident will result in improvement.\" It says implementing \"means making the changes permanent by establishing the infrastructure necessary to support and sustain those changes over time.\"\n\nThe QSIR PDSA tool [Plan, Do, Study, Act (PDSA) cycles and the model for improvement](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-pdsa-cycles-model-for-improvement.pdf) says: \"Having identified the changes with the greatest benefits, the next stage is to fully implement the change. This will require a stakeholder analysis.\"\n\n## The Sustainability Model\n\nThe QSIR tool [Sustainability Model](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-sustainability-model.pdf) says: \"The sustainability model is a diagnostic tool that has been developed to support health and care leaders to identify strengths and weaknesses in their implementation plans and predict the likelihood of sustainability for their improvement initiatives.\"\n\nIt says: \"The sustainability model should be used from the outset of your improvement initiative\". It should then be used regularly through the project.\n\nThe model's tables are grouped under process, staff and organisation. The factors named in its figure are:\n\n- Benefits beyond helping patients\n- Credibility of benefits\n- Adaptability\n- Monitoring progress\n- Training and involvement\n- Behaviours\n- Senior leaders\n- Clinical leaders\n- Fit with goals and culture\n- Infrastructure\n\nFor each factor, you choose the level closest to your situation. For example, one level in the staff section reads: \"Staff have been involved from the beginning of the change process.\" You then add up a total score.\n\n## Keep measuring\n\nThe QSIR seven steps tool [Seven steps to measurement for improvement](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-seven-steps-to-measurement-for-improvement.pdf) says: \"Measurement for improvement is not a one-off exercise: steps four to six need to be repeated frequently.\" It also says: \"Following improvement: reapplying the seven steps will help you to select a few measures that will support the sustainability of the improvement project\".\n\nThe QSIR SPC tool [Statistical process control](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-statistical-process-control.pdf) adds: \"Remember that when you change something in the process, the data points after the change will be from a new system.\" It says that when a run of points breaks a rule, you will need to recalculate the SPC control limits to show an improvement.\n\n## Standardise, but keep improving\n\nThe QSIR value stream mapping tool [Value stream mapping](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-value-stream-mapping.pdf) says: \"Standardised procedures create stability and consistency but do not mean that the process remains static.\" The eight wastes tool says: \"Ensure you design new services without inherently wasteful steps.\"\n\n## Spreading the change\n\nThe IHI page says: \"After successful implementation of a change or set of changes for one population or unit, the team can then spread the changes to other parts of the organization or to other organizations.\" IHI's [Course Catalog](https://www.ihi.org/learn/courses/open-school/catalog) page lists a course called \"QI 201: Planning for Spread: From Local Improvements to System-Wide Change\".\n\n## A made-up sustain plan for the short-notice call list\n\n- **Standard work:** a one-page procedure for the call list, kept with the booking guide.\n- **Training:** every new clerk learns the call list in their first week.\n- **Monitoring:** the weekly count of unused short-notice slots stays on the team run chart.\n- **Owner:** the clinic manager reviews the chart each month.\n- **Score:** the team scores the Sustainability Model at month 1, 3 and 6.\n\n## Why it matters for jobs\n\nNHS England's [NHS IMPACT Operational Improvement Training Programme](https://www.england.nhs.uk/nhsimpact/nhs-impact-operational-improvement-training-programme/) page reports that learner confidence \"in embedding and sustaining improvement\" rose \"from 50% to 82%\". Course suggestion: when you describe an improvement, say how it was sustained, not only what changed.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Score your change on the Sustainability Model at the start, not only at the end.\n2. Write the new way of working as a short procedure and agree who owns it.\n3. Keep the main measure on a run chart and review it monthly.\n4. When it holds, share what you learned with a similar team.\n\n**In a corporate office:**\n\n1. For a new invoice approval process, update the finance procedure and the training notes.\n2. Add the measure, such as the percentage paid within 30 days, to the monthly team report.\n3. Name an owner who checks the run chart for a shift back to the old level.\n4. Offer the change to another team, and test it there with a PDSA first.\n\nAll names, numbers and data in this lesson are made up for practice. Never use real patient, staff or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "Implementing",
+       "definition": "Making the changes permanent by establishing the infrastructure necessary to support and sustain them (IHI)."
+      },
+      {
+       "term": "Spreading",
+       "definition": "Taking a change that worked for one population or unit to other parts of the organisation or other organisations (IHI)."
+      },
+      {
+       "term": "Sustainability Model",
+       "definition": "A diagnostic tool to identify strengths and weaknesses in implementation plans and predict the likelihood of sustainability (QSIR)."
+      },
+      {
+       "term": "Standard work",
+       "definition": "In this course: the agreed, written way of doing a task after a change has been tested."
+      },
+      {
+       "term": "Sustain plan",
+       "definition": "In this course: a short plan saying who owns a change, how staff learn it and how it is monitored."
+      }
+     ],
+     "example": "A made-up onboarding team sustains a change.\n\n1. **Implement.** After four PDSA cycles, the IT request checklist becomes part of the HR procedure. Why: IHI says implementing makes the change permanent.\n2. **Score.** The team scores the Sustainability Model and finds clinical leaders are not relevant, but senior leaders are weak. Why: QSIR says the model identifies strengths and weaknesses.\n3. **Monitor.** The day-one access measure stays on the monthly report. Why: QSIR says measurement for improvement is not a one-off exercise.\n4. **Spread.** The checklist is tested in a second department. Why: IHI says changes can be spread after successful implementation.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Sustainability Model",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-sustainability-model.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Model for Improvement",
+       "url": "https://www.ihi.org/library/model-for-improvement",
+       "source": "Institute for Healthcare Improvement (IHI)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Learn More about the Model for Improvement",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Seven steps to measurement for improvement",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-seven-steps-to-measurement-for-improvement.pdf",
+       "source": "NHS England and NHS Improvement QSIR tools (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "practice task",
+       "title": "Write a sustain plan",
+       "instructions": "Pick the made-up short-notice call list, a made-up invoice approval change, or a made-up onboarding checklist. Write a sustain plan with five parts: standard work, training, monitoring, owner and review dates. Score your made-up change against three of the Sustainability Model factors and write one action for the weakest.",
+       "doneWhen": "Your plan has all five parts, and your three factor scores each lead to a clear action.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to IHI, what does implementing a change mean?",
+       "kind": "choice",
+       "options": [
+        "Making the changes permanent by establishing the infrastructure to sustain them",
+        "Testing on one patient",
+        "Writing an aim",
+        "Drawing a fishbone"
+       ],
+       "answer": "Making the changes permanent by establishing the infrastructure to sustain them",
+       "explain": "IHI defines implementing this way."
+      },
+      {
+       "question": "When should the Sustainability Model be used, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "From the outset of your improvement initiative",
+        "Only at the very end",
+        "Never",
+        "Only after a failure"
+       ],
+       "answer": "From the outset of your improvement initiative",
+       "explain": "QSIR says from the outset and regularly."
+      },
+      {
+       "question": "Which is a factor in the Sustainability Model?",
+       "kind": "choice",
+       "options": [
+        "Monitoring progress",
+        "Office decoration",
+        "Car parking",
+        "Coffee supplies"
+       ],
+       "answer": "Monitoring progress",
+       "explain": "Monitoring progress is one of the factors."
+      },
+      {
+       "question": "Which steps of the seven steps does QSIR say need repeating frequently?",
+       "kind": "choice",
+       "options": [
+        "Steps four to six",
+        "Step one only",
+        "None",
+        "Step seven only"
+       ],
+       "answer": "Steps four to six",
+       "explain": "The tool says steps four to six need to be repeated."
+      },
+      {
+       "question": "What does QSIR say about data points after a change?",
+       "kind": "choice",
+       "options": [
+        "They will be from a new system",
+        "They should be deleted",
+        "They are always wrong",
+        "They do not count"
+       ],
+       "answer": "They will be from a new system",
+       "explain": "The SPC tool says this."
+      },
+      {
+       "question": "When does IHI say a team can spread a change?",
+       "kind": "choice",
+       "options": [
+        "After successful implementation for one population or unit",
+        "Before any testing",
+        "Only with national approval",
+        "Never"
+       ],
+       "answer": "After successful implementation for one population or unit",
+       "explain": "The IHI page says this."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "In three sentences, explain how you would stop an office improvement from slipping back to the old way.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Training routes: QSIR and Lean Six Sigma",
+     "minutes": 60,
+     "outcomes": [
+      "By the end you can describe the three QSIR programmes.",
+      "By the end you can find free NHS and IHI improvement learning.",
+      "By the end you can compare Yellow Belt and Green Belt requirements from official pages.",
+      "By the end you can check prices and tax wording before paying."
+     ],
+     "details": "## No certificate is needed for this course\n\nEverything in this course uses free official materials. The training routes below are optional. Check the official page before you pay for anything.\n\n## QSIR programmes (NHS)\n\nAqua's [Quality, service improvement and redesign (QSIR)](https://aqua.nhs.uk/service/quality-service-improvement-and-redesign-qsir/) page says: \"All QSIR programmes are accredited by CPD and primarily delivered by accredited QSIR Associates within their organisations.\" Its subscription offer lists three programmes:\n\n- **QSIR Fundamentals:** \"This is a 1-day programme offering participants an introduction to a range of tried and tested service improvement tools and approaches\".\n- **QSIR Practitioner:** \"This is an 8-module programme that is typically delivered over 5 days, aimed at providing participants with the know-how to design and implement more efficient and productive services.\" It aims to help participants start and work towards completing an improvement project.\n- **QSIR College:** \"Individuals wishing to register for QSIR College will have executive sponsorship to establish a local QSIR teaching faculty, and will have successfully completed the QSIR Practitioner programme.\"\n\nNo price is shown on the page. Price and eligibility: see the Aqua page. Course suggestion: if you work in the NHS, ask your organisation's improvement or organisational development team whether it runs QSIR.\n\n## NHS IMPACT Operational Improvement Training Programme\n\nNHS England's [NHS IMPACT Operational Improvement Training Programme](https://www.england.nhs.uk/nhsimpact/nhs-impact-operational-improvement-training-programme/) page says: \"There is no required funding contribution for learners to access the materials.\" It says: \"The core module materials are designed to support approximately 1 full day of learning.\" The materials \"are available through the NHS Futures platform. Please note that NHS Futures requires a log-in.\" It also says: \"The platform is generally intended for NHS users and relevant partner organisations.\"\n\n## IHI Open School\n\n- The IHI [Course Catalog](https://www.ihi.org/learn/courses/open-school/catalog) page says: \"TA 103, TA 104, and PFC 203 can be taken for free without an Open School subscription.\"\n- The same page lists QI courses such as \"QI 101: Introduction to Healthcare Improvement\" and \"QI 104: Interpreting Data: Run Charts, Control Charts, and Other Measurement Tools\". Several course listings show $10–20 USD.\n- The [IHI Open School Subscription Plans](https://www.ihi.org/learn/courses/open-school/subscriptions) page offers a Quality Improvement Subscription: \"Get access to the 7 courses in our Quality Improvement catalog and earn Continuing Education credits.\" Subscription price: see the IHI page.\n- The [IHI Open School Frequently Asked Questions (FAQs)](https://www.ihi.org/learn/courses/open-school/frequently-asked-questions) page says: \"As of May 2025, IHI no longer offers free student accounts.\"\n\nVAT or tax: not stated on the IHI pages checked.\n\n## Lean Six Sigma and Six Sigma belts\n\nThe QSIR five whys tool says five whys \"is used in the 'analyse' phase of Six Sigma (define, measure, analyse, improve, control).\" ASQ says its Yellow Belt \"is aimed at candidates who have a small role, interest, or need to develop foundational knowledge.\" It says a Green Belt works \"alongside or under the guidance of a Six Sigma Black Belt.\" Course note: three certification bodies are shown here as examples, not recommendations.\n\n**ASQ.** ASQ calls its certifications Six Sigma, not Lean Six Sigma.\n\n- The [Six Sigma Yellow Belt (CSSYB) Certification](https://www.asq.org/cert/six-sigma-yellow-belt) page says: \"The Certified Six Sigma Yellow Belt has no experience or education requirements.\" Cost: Exam Fee $434, Retakes $234. ASQ members save $100 on the initial examination fee.\n- The ASQ Green Belt page [Six Sigma Green Belt Certification | Apply & Get CSSGB Certified](https://www.asq.org/cert/six-sigma-green-belt) says the certification \"is ideal for professionals with at least three years of work experience\". Its requirements say: \"Candidates must have worked in a full-time, paid role.\" Cost: Exam Fee $483, Retakes $283.\n- VAT or tax: not stated on the ASQ pages checked.\n\n**IASSC.** The [Lean Six Sigma Yellow Belt Certification](https://www.iassc.org/six-sigma-certification/yellow-belt-certification/) page says: \"There are no prerequisites required in order to sit for the IASSC Certified Lean Six Sigma Yellow Belt Exam.\" The IASSC [Green Belt Certification](https://www.iassc.org/six-sigma-certification/green-belt-certification/) page says the same for the Green Belt exam. The Yellow Belt page says: \"Purchase a Yellow Belt Exam Voucher for $250 USD through the link provided below.\" The Green Belt page says: \"Purchase a Green Belt Exam Voucher for $350 USD through the link provided below.\" VAT or tax: not stated on the IASSC pages checked.\n\n**The Council for Six Sigma Certification (CSSC).** The [Six Sigma Yellow Belt Certification](https://www.sixsigmacouncil.org/six-sigma-yellow-belt-certification/) page offers \"free Self-Study Guides\". It says: \"The current examination assessment fee is $99.00\". It also says: \"There are no prerequisites for taking the CSSC Six Sigma Yellow Belt Certification Exam.\" VAT or tax: not stated on the page.\n\n## Why it matters for jobs\n\nASQ's Green Belt page says a Green Belt \"plays a critical role in quality improvement projects\". Course suggestion: before paying for a belt, check job adverts you are interested in to see which, if any, they ask for, and ask your employer whether it funds or runs training.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Ask your improvement or organisational development team about QSIR Fundamentals or Practitioner places.\n2. Ask your line manager about access to NHS Futures for the NHS IMPACT materials.\n3. Take one free IHI course, such as TA 103, and note what you learned.\n4. Add your PDSA records and run charts to your appraisal evidence.\n\n**In a corporate office:**\n\n1. Ask whether your company has a Lean or Six Sigma programme, and which body it uses.\n2. Compare the official price, prerequisites and exam format on each body's page.\n3. Start with free self-study material before choosing a paid exam.\n4. Keep a short portfolio of one map, one fishbone and one run chart from your own made-up practice.\n\nAll names, numbers and data in this lesson are made up for practice. Never use real patient, staff or supplier details for practice.",
+     "keyTerms": [
+      {
+       "term": "QSIR Fundamentals",
+       "definition": "A 1-day programme introducing service improvement tools and approaches (Aqua)."
+      },
+      {
+       "term": "QSIR Practitioner",
+       "definition": "An 8-module programme typically delivered over 5 days (Aqua)."
+      },
+      {
+       "term": "QSIR Associate",
+       "definition": "An accredited person who delivers QSIR programmes within their organisation (Aqua)."
+      },
+      {
+       "term": "Yellow Belt",
+       "definition": "A Six Sigma certification aimed at candidates who have a small role, interest, or need to develop foundational knowledge (ASQ)."
+      },
+      {
+       "term": "Green Belt",
+       "definition": "A Six Sigma certification for people who play a critical role in quality improvement projects (ASQ)."
+      },
+      {
+       "term": "DMAIC",
+       "definition": "Define, measure, analyse, improve, control: the phases of Six Sigma named in the QSIR five whys tool."
+      }
+     ],
+     "example": "A made-up NHS booking coordinator plans her learning.\n\n1. **Free first.** She takes IHI's free TA 103 course. Why: the IHI catalogue says it can be taken for free without a subscription.\n2. **Ask locally.** She asks her trust's improvement team about QSIR Fundamentals. Why: Aqua says QSIR is mostly delivered by QSIR Associates within organisations.\n3. **Check access.** She asks her manager for NHS Futures access for the NHS IMPACT core module. Why: NHS England says NHS Futures requires a log-in.\n4. **Check paid options.** She reads the ASQ Yellow Belt page and notes the exam fee and that tax is not stated. Why: always check the official page before paying.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Quality, service improvement and redesign (QSIR)",
+       "url": "https://aqua.nhs.uk/service/quality-service-improvement-and-redesign-qsir/",
+       "source": "Advancing Quality Alliance (Aqua)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "QSIR Subscription Offer",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NHS IMPACT Operational Improvement Training Programme",
+       "url": "https://www.england.nhs.uk/nhsimpact/nhs-impact-operational-improvement-training-programme/",
+       "source": "NHS England",
+       "cost": "free (NHS Futures log-in needed)",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Frequently asked questions",
+       "required": false
+      },
+      {
+       "type": "course",
+       "title": "Course Catalog",
+       "url": "https://www.ihi.org/learn/courses/open-school/catalog",
+       "source": "Institute for Healthcare Improvement (IHI)",
+       "cost": "free (IHI account needed)",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Take Select Courses for Free"
+      },
+      {
+       "type": "course",
+       "title": "IHI Open School Subscription Plans",
+       "url": "https://www.ihi.org/learn/courses/open-school/subscriptions",
+       "source": "Institute for Healthcare Improvement (IHI)",
+       "cost": "see IHI page",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "course",
+       "title": "Six Sigma Yellow Belt (CSSYB) Certification",
+       "url": "https://www.asq.org/cert/six-sigma-yellow-belt",
+       "source": "ASQ (American Society for Quality)",
+       "cost": "Exam fee $434, retakes $234; ASQ members save $100 on the initial exam fee (ASQ page; tax not stated)",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Requirements"
+      },
+      {
+       "type": "course",
+       "title": "Six Sigma Green Belt Certification | Apply & Get CSSGB Certified",
+       "url": "https://www.asq.org/cert/six-sigma-green-belt",
+       "source": "ASQ (American Society for Quality)",
+       "cost": "Exam fee $483, retakes $283; ASQ members save $100 on the initial exam fee (ASQ page; tax not stated)",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Requirements"
+      },
+      {
+       "type": "course",
+       "title": "Lean Six Sigma Yellow Belt Certification",
+       "url": "https://www.iassc.org/six-sigma-certification/yellow-belt-certification/",
+       "source": "IASSC (International Association for Six Sigma Certification)",
+       "cost": "Exam voucher $250 USD (IASSC page; tax not stated)",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "course",
+       "title": "Six Sigma Yellow Belt Certification",
+       "url": "https://www.sixsigmacouncil.org/six-sigma-yellow-belt-certification/",
+       "source": "The Council for Six Sigma Certification (CSSC)",
+       "cost": "Exam fee $99.00; self-study guide free (CSSC page; tax not stated)",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Certification Requirements"
+      },
+      {
+       "type": "practice task",
+       "title": "Make a learning plan",
+       "instructions": "Write a one-page learning plan with three parts: free learning you will do this month (for example IHI TA 103 or the QSIR tools), training to ask your employer about (for example QSIR or NHS IMPACT), and one optional paid certification with its official price, prerequisites and tax wording copied from the official page. Add a date to each part, and one piece of evidence you will collect, such as a PDSA record.",
+       "doneWhen": "Your plan has all three parts, each with a date, the paid option shows the price exactly as the official page states it, and nothing paid is marked as required.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How long is QSIR Fundamentals, according to Aqua?",
+       "kind": "choice",
+       "options": [
+        "1 day",
+        "5 days",
+        "1 year",
+        "1 hour"
+       ],
+       "answer": "1 day",
+       "explain": "Aqua says it is a 1-day programme."
+      },
+      {
+       "question": "How is QSIR Practitioner typically delivered?",
+       "kind": "choice",
+       "options": [
+        "8 modules over 5 days",
+        "One webinar",
+        "Three years part-time",
+        "A single exam"
+       ],
+       "answer": "8 modules over 5 days",
+       "explain": "Aqua says 8 modules, typically over 5 days."
+      },
+      {
+       "question": "Who primarily delivers QSIR programmes?",
+       "kind": "choice",
+       "options": [
+        "Accredited QSIR Associates within their organisations",
+        "Universities only",
+        "Private banks",
+        "Patients"
+       ],
+       "answer": "Accredited QSIR Associates within their organisations",
+       "explain": "The Aqua page says this."
+      },
+      {
+       "question": "What does NHS England say about funding for the NHS IMPACT materials?",
+       "kind": "choice",
+       "options": [
+        "There is no required funding contribution for learners",
+        "Each learner pays $99",
+        "Only managers can access them",
+        "They cost £500"
+       ],
+       "answer": "There is no required funding contribution for learners",
+       "explain": "The FAQ says this."
+      },
+      {
+       "question": "What does the ASQ page say about Yellow Belt requirements?",
+       "kind": "choice",
+       "options": [
+        "No experience or education requirements",
+        "Three years of experience",
+        "A degree",
+        "A Green Belt first"
+       ],
+       "answer": "No experience or education requirements",
+       "explain": "ASQ says there are no experience or education requirements."
+      },
+      {
+       "question": "What experience does ASQ say its Green Belt is ideal for?",
+       "kind": "choice",
+       "options": [
+        "At least three years of work experience",
+        "No experience",
+        "Ten years as a manager",
+        "A PhD"
+       ],
+       "answer": "At least three years of work experience",
+       "explain": "The ASQ page says at least three years of work experience."
+      },
+      {
+       "question": "Which IHI courses can be taken for free without a subscription?",
+       "kind": "choice",
+       "options": [
+        "TA 103, TA 104 and PFC 203",
+        "All QI courses",
+        "None",
+        "QI 101 only"
+       ],
+       "answer": "TA 103, TA 104 and PFC 203",
+       "explain": "The catalogue names these three."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "Explain to a colleague, in under a minute, one free and one paid improvement training option and where to check the price.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 25,
+     "details": "This test covers engaging people, sustaining and spreading change, and training routes. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Course capstone: present an improvement story",
+       "instructions": "Using only made-up details, prepare a five-minute talk on one improvement: the aim and first PDSA (Module 1), the process map, wastes and root cause (Module 2), the run chart and any demand and capacity gap (Module 3), and the stakeholder table and sustain plan (Module 4).",
+       "doneWhen": "Your talk covers all four modules, uses only made-up data, and every method you name matches a source in this course.",
+       "minutes": 40,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does QSIR say service improvement inevitably brings?",
+       "kind": "choice",
+       "options": [
+        "Change",
+        "Extra budget",
+        "New buildings",
+        "Fewer staff"
+       ],
+       "answer": "Change",
+       "explain": "The tool says doing something differently brings about change.",
+       "topic": "Engaging people in change"
+      },
+      {
+       "question": "What does stakeholder analysis help you avoid, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "Conflict and delays from failing to involve key people",
+        "All measurement",
+        "Testing",
+        "Writing aims"
+       ],
+       "answer": "Conflict and delays from failing to involve key people",
+       "explain": "The tool says this.",
+       "topic": "Engaging people in change"
+      },
+      {
+       "question": "What do you analyse stakeholders by in step 2?",
+       "kind": "choice",
+       "options": [
+        "Power, influence and how much they are affected",
+        "Age and height",
+        "Salary only",
+        "Job title only"
+       ],
+       "answer": "Power, influence and how much they are affected",
+       "explain": "QSIR lists these.",
+       "topic": "Engaging people in change"
+      },
+      {
+       "question": "Which sector may be ignored if time and resources are stretched?",
+       "kind": "choice",
+       "options": [
+        "Monitor",
+        "Manage",
+        "Satisfy",
+        "Inform"
+       ],
+       "answer": "Monitor",
+       "explain": "QSIR says this about Monitor.",
+       "topic": "Engaging people in change"
+      },
+      {
+       "question": "Which is one of QSIR's prompts for understanding stakeholders?",
+       "kind": "choice",
+       "options": [
+        "What motivates them most?",
+        "What is their home address?",
+        "What car do they drive?",
+        "What is their salary?"
+       ],
+       "answer": "What motivates them most?",
+       "explain": "This is one of the prompts.",
+       "topic": "Engaging people in change"
+      },
+      {
+       "question": "Which groups does QSIR say actively engaging will help deliver your change?",
+       "kind": "choice",
+       "options": [
+        "Clinicians, administrative staff, patients and user groups",
+        "Only the board",
+        "Only suppliers",
+        "Only IT"
+       ],
+       "answer": "Clinicians, administrative staff, patients and user groups",
+       "explain": "The stakeholder tool lists these.",
+       "topic": "Engaging people in change"
+      },
+      {
+       "question": "What does the QSIR PDSA tool say full implementation will require?",
+       "kind": "choice",
+       "options": [
+        "A stakeholder analysis",
+        "A new building",
+        "No further work",
+        "A national law"
+       ],
+       "answer": "A stakeholder analysis",
+       "explain": "The tool says this in What next.",
+       "topic": "Sustaining and spreading change"
+      },
+      {
+       "question": "What does the Sustainability Model help predict?",
+       "kind": "choice",
+       "options": [
+        "The likelihood of sustainability for improvement initiatives",
+        "Staff salaries",
+        "Weather",
+        "Patient diagnoses"
+       ],
+       "answer": "The likelihood of sustainability for improvement initiatives",
+       "explain": "QSIR says this.",
+       "topic": "Sustaining and spreading change"
+      },
+      {
+       "question": "Which is a factor in the Sustainability Model?",
+       "kind": "choice",
+       "options": [
+        "Senior leaders",
+        "Car parking",
+        "Uniform colour",
+        "Lunch breaks"
+       ],
+       "answer": "Senior leaders",
+       "explain": "Senior leaders is one of the factors.",
+       "topic": "Sustaining and spreading change"
+      },
+      {
+       "question": "What does QSIR say about standardised procedures?",
+       "kind": "choice",
+       "options": [
+        "They create stability but do not mean the process remains static",
+        "They stop all improvement",
+        "They are never needed",
+        "They replace measurement"
+       ],
+       "answer": "They create stability but do not mean the process remains static",
+       "explain": "The value stream mapping tool says this.",
+       "topic": "Sustaining and spreading change"
+      },
+      {
+       "question": "What does IHI say a team tests under before implementing?",
+       "kind": "choice",
+       "options": [
+        "Varying conditions, such as morning and night",
+        "One condition only",
+        "No conditions",
+        "Only weekends"
+       ],
+       "answer": "Varying conditions, such as morning and night",
+       "explain": "The IHI page mentions varying conditions.",
+       "topic": "Sustaining and spreading change"
+      },
+      {
+       "question": "Which IHI course is about spread?",
+       "kind": "choice",
+       "options": [
+        "QI 201: Planning for Spread",
+        "TA 103",
+        "PS 201",
+        "QI 101"
+       ],
+       "answer": "QI 201: Planning for Spread",
+       "explain": "QI 201 is about planning for spread.",
+       "topic": "Sustaining and spreading change"
+      },
+      {
+       "question": "Is measurement for improvement a one-off exercise, according to QSIR?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes",
+        "Only for audits",
+        "Only in year one"
+       ],
+       "answer": "No",
+       "explain": "QSIR says it is not a one-off exercise.",
+       "topic": "Sustaining and spreading change"
+      },
+      {
+       "question": "What must people who register for QSIR College have completed?",
+       "kind": "choice",
+       "options": [
+        "The QSIR Practitioner programme",
+        "A Black Belt",
+        "A university degree",
+        "Nothing"
+       ],
+       "answer": "The QSIR Practitioner programme",
+       "explain": "Aqua says they will have completed QSIR Practitioner.",
+       "topic": "Training routes: QSIR and Lean Six Sigma"
+      },
+      {
+       "question": "Where are the NHS IMPACT materials available?",
+       "kind": "choice",
+       "options": [
+        "NHS Futures, which requires a log-in",
+        "Only on paper",
+        "On a public social media site",
+        "Only in London"
+       ],
+       "answer": "NHS Futures, which requires a log-in",
+       "explain": "The FAQ says this.",
+       "topic": "Training routes: QSIR and Lean Six Sigma"
+      },
+      {
+       "question": "About how long are the NHS IMPACT core module materials designed for?",
+       "kind": "choice",
+       "options": [
+        "Approximately 1 full day of learning",
+        "One hour",
+        "One year",
+        "Ten days"
+       ],
+       "answer": "Approximately 1 full day of learning",
+       "explain": "The FAQ says approximately 1 full day.",
+       "topic": "Training routes: QSIR and Lean Six Sigma"
+      },
+      {
+       "question": "What did IHI stop offering as of May 2025?",
+       "kind": "choice",
+       "options": [
+        "Free student accounts",
+        "All courses",
+        "Its catalogue",
+        "Its website"
+       ],
+       "answer": "Free student accounts",
+       "explain": "The FAQ says IHI no longer offers free student accounts.",
+       "topic": "Training routes: QSIR and Lean Six Sigma"
+      },
+      {
+       "question": "What is the ASQ Six Sigma Yellow Belt exam fee on the ASQ page?",
+       "kind": "choice",
+       "options": [
+        "$434",
+        "$99",
+        "Free",
+        "$1,000"
+       ],
+       "answer": "$434",
+       "explain": "The ASQ page shows Exam Fee $434.",
+       "topic": "Training routes: QSIR and Lean Six Sigma"
+      },
+      {
+       "question": "What does IASSC say about prerequisites for its Yellow Belt exam?",
+       "kind": "choice",
+       "options": [
+        "There are no prerequisites",
+        "Three years of experience",
+        "A Green Belt",
+        "A degree"
+       ],
+       "answer": "There are no prerequisites",
+       "explain": "The IASSC page says there are no prerequisites.",
+       "topic": "Training routes: QSIR and Lean Six Sigma"
+      },
+      {
+       "question": "What does CSSC offer alongside its exam?",
+       "kind": "choice",
+       "options": [
+        "Free Self-Study Guides",
+        "A free laptop",
+        "A job guarantee",
+        "A university degree"
+       ],
+       "answer": "Free Self-Study Guides",
+       "explain": "The CSSC page mentions free Self-Study Guides.",
+       "topic": "Training routes: QSIR and Lean Six Sigma"
+      },
+      {
+       "question": "Which phases of Six Sigma does the QSIR five whys tool name?",
+       "kind": "choice",
+       "options": [
+        "Define, measure, analyse, improve, control",
+        "Plan, do, study, act",
+        "Red, amber, green",
+        "Satisfy, manage, monitor, inform"
+       ],
+       "answer": "Define, measure, analyse, improve, control",
+       "explain": "The tool names these phases.",
+       "topic": "Training routes: QSIR and Lean Six Sigma"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
