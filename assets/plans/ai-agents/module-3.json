@@ -1,0 +1,806 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Working alongside AI agents and new systems",
+  "goal": "Work safely, critically and confidently alongside AI agents and new workplace systems: distinguish agents from chatbots, keep meaningful human oversight, guard against prompt injection and over-privileged tools, follow UK, NHS and Germany/EU workplace rules, and guide colleagues through phased rollouts and change.",
+  "overview": {
+   "job": "Anyone working with or rolling out AI agents and new digital systems, in the NHS, HSC, public sector or a company",
+   "personSpec": [
+    "Distinguishes rule-based automation, RAG chatbots and AI agents, and decides what to delegate safely",
+    "Keeps meaningful human oversight, escalation paths and stop controls so humans stay accountable",
+    "Spots prompt injection risks and applies least privilege, instruction hygiene and audit-trail checks",
+    "Applies UK AI Playbook, ICO automated decision-making and DPIA rules, and NHS DTAC and ambient scribing assurance",
+    "Explains EU AI Act literacy, transparency and deployer duties plus German works council rights for AI at work",
+    "Supports phased rollouts, dual running, team adoption, outcome measurement and clean retirement of systems"
+   ],
+   "entryLevel": "Builds on AI at work, safely (or basic familiarity with Copilot Chat, prompting and keeping personal data out of public AI tools). No coding needed.",
+   "hours": 16.5,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4.5 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Offer to join a small pilot for a new workflow or agent, help draft its escalation rules and quick checks, or support colleagues during dual running and early live operation.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Law, assurance and workplace rules: UK, NHS and Germany/EU",
+   "kind": "course",
+   "hours": 4.5,
+   "summary": "This module translates the live legal and assurance rules affecting AI agents and new systems in the UK, NHS and Germany/EU into plain workplace steps. It covers the consolidated EU AI Act (AI literacy, transparency, high-risk Annex III areas, deployer obligations and Digital Omnibus timelines), UK GDPR automated decision-making and DPIAs, NHS DTAC (including the 2026 update) and ambient scribing controls, and German works council rights under the Works Constitution Act (BetrVG). It builds on AI at work, safely without repeating basic data rules. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "EU AI Act: literacy, transparency and high-risk timelines",
+     "minutes": 60,
+     "outcomes": [
+      "State what amended EU AI Act Article 4 says about AI literacy.",
+      "Describe transparency obligations for interactive AI and synthetic content under Article 50.",
+      "Identify employment and essential-service systems listed as high-risk in Annex III.",
+      "Recall the consolidated Digital Omnibus timelines in Article 113 as checked on 2026-12-18."
+     ],
+     "keyTerms": [
+      {
+       "term": "AI literacy (Article 4)",
+       "definition": "Under the amended EU AI Act text, providers and deployers must take measures to support the development of AI literacy of staff and operators, without being required to guarantee a specific level for any individual."
+      },
+      {
+       "term": "Deployer",
+       "definition": "In this course: an organisation or employer using an AI system under its authority (distinct from the provider who builds or supplies it)."
+      },
+      {
+       "term": "Annex III high-risk AI",
+       "definition": "AI systems in listed sensitive areas — including employment, workers' management and essential public services/healthcare triage — subject to strict compliance duties."
+      },
+      {
+       "term": "Digital Omnibus on AI",
+       "definition": "EU amendments reflected on the AI Act Service Desk that adjust Article 4 and postpone high-risk application dates in Article 113."
+      }
+     ],
+     "details": "## What applies now and what moved to 2027–2028\n\nIf you apply for roles with EU operations — for example in Nuremberg, Germany — knowing the **current** consolidated EU AI Act avoids citing outdated 2024 deadlines. All quotes below come from the official European Commission [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113) checked on 2026-12-18, which includes the **Digital Omnibus on AI** amendments.\n\nIn [Article 113: Entry into force and application](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113), the amended timetable includes:\n\n- **General application:** \"It shall apply from 2 August 2026.\"\n- **Chapters I and II** (with exceptions): \"Chapters I and II shall apply from 2 February 2025, with the exception of Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b) which shall apply from 2 December 2026;\"\n- **Governance, GPAI rules and penalties** (Chapter III Section 4, Chapter V, Chapter VII, Chapter XII and Article 78): \"shall apply from 2 August 2025, with the exception of Article 101;\"\n- **High-risk AI systems under Article 6(2) and Annex III**: \"2 December 2027\"\n- **High-risk AI systems under Article 6(1) and Annex I** (regulated products): \"2 August 2028\"\n- **Articles 102 to 110**: \"shall apply from 27 July 2026.\"\n\n## AI literacy (Article 4, amended)\n\nUnder the consolidated text of [Article 4: AI literacy](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4) (marked *AMENDED* by the Digital Omnibus on AI):\n\n- \"Providers and deployers of AI systems shall take measures to support the development of AI literacy of their staff and other persons dealing with the operation and use of AI systems on their behalf, taking into account their technical knowledge, experience, education and training and the context the AI systems are to be used in, and considering the persons or groups of persons on whom the AI systems are to be used.\"\n- \"This obligation does not require providers or deployers to guarantee any specific level of AI literacy of any individual.\"\n\n## Transparency duties (Article 50)\n\nWhen people talk to an AI agent or read AI-generated content, [Article 50](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50) sets clear disclosure rules:\n\n- **Direct interaction:** \"Providers shall ensure that AI systems intended to interact directly with natural persons are designed and developed in such a way that the natural persons concerned are informed that they are interacting with an AI system, unless this is obvious from the point of view of a natural person who is reasonably well-informed, observant and circumspect\"\n- **Machine-readable marking:** Providers generating synthetic audio, image, video or text must ensure outputs \"are marked in a machine-readable format and detectable as artificially generated or manipulated.\" (With exceptions for standard assistive editing that does not substantially alter semantics.)\n- **Public-interest text:** \"Deployers of an AI system that generates or manipulates text which is published with the purpose of informing the public on matters of public interest shall disclose that the text has been artificially generated or manipulated.\" (Unless human-reviewed with editorial responsibility.)\n\n## Workplace and public-service high-risk uses (Annex III)\n\n[ANNEX III](https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3) lists two areas directly relevant to office, HR and health admin careers:\n\n- **Point 4 — Employment, workers' management and access to self-employment:** systems for \"recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates\", and systems used \"to make decisions affecting terms of work-related relationships, the promotion or termination of work-related contractual relationships, to allocate tasks based on individual behaviour or personal traits or characteristics or to monitor and evaluate the performance and behaviour of persons in such relationships.\"\n- **Point 5 — Essential public services:** including systems used by public authorities \"to evaluate the eligibility of natural persons for essential public assistance benefits and services, including healthcare services\" and \"emergency healthcare patient triage systems.\"\n\n## Why it matters for jobs\n\n- Under amended Article 4, employers deploying AI in the EU must support staff AI literacy — courses like this one help you stay ahead. See [Article 4: AI literacy](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4).\n- Course suggestion: knowing that Annex III workplace deadlines sit at 2 December 2027 (not 2026) shows you read primary sources rather than stale blog posts.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Remember the EU AI Act is EU law, not UK law — but suppliers selling across the UK and EU often design to it.\n2. Keep transparent labelling habits anyway: tell service users clearly when they are chatting with an automated bot or reading unedited AI-generated material.\n\n**In a corporate office:**\n\n1. Ask whether any UK-based team serves EU customers or EU staff — EU AI Act duties can reach non-EU organisations operating into the EU.\n2. Flag HR, recruitment, task-allocation or performance-monitoring AI tools early as likely Annex III high-risk systems ahead of the 2 December 2027 deadline.\n\n**German/EU angle:**\n\n1. Check whether your employer in Germany offers AI literacy training supporting Article 4, tailored to your actual daily tasks.\n2. Verify that internal or customer-facing chatbots disclose they are AI unless completely obvious.\n",
+     "example": "A made-up Nuremberg logistics firm plans three tools for 2027.\n\n1. **External customer chat agent:** Answers delivery queries directly. Check Article 50: must inform customers they are interacting with an AI system unless obvious.\n2. **CV-filtering agent for warehouse hiring:** Ranks applications automatically. Check Annex III point 4(a): falls under high-risk employment/recruitment systems, with high-risk Chapter III obligations applying from **2 December 2027** under amended Article 113.\n3. **Internal staff AI training:** Team leaders complete short role-based workshops. Check amended Article 4: supports AI literacy for staff dealing with AI operation and use, without guaranteeing an identical test score for every person.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Article 113: Entry into force and application",
+       "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113",
+       "source": "European Commission (AI Act Service Desk)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Article 113: Entry into force and application",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Article 4: AI literacy",
+       "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4",
+       "source": "European Commission (AI Act Service Desk)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Article 4: AI literacy",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Article 50: Transparency obligations for providers and deployers of certain AI systems",
+       "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+       "source": "European Commission (AI Act Service Desk)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Article 50: Transparency obligations for providers and deployers of certain AI systems",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "ANNEX III",
+       "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3",
+       "source": "European Commission (AI Act Service Desk)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "ANNEX III"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under the amended EU AI Act Article 113 checked on 2026-12-18, from when do obligations for Annex III high-risk AI systems apply?",
+       "kind": "choice",
+       "options": [
+        "2 December 2027",
+        "2 February 2025",
+        "1 January 2024",
+        "2 August 2030"
+       ],
+       "answer": "2 December 2027",
+       "explain": "The consolidated text amended by the Digital Omnibus postpones Annex III high-risk obligations to 2 December 2027."
+      },
+      {
+       "question": "What does the amended EU AI Act Article 4 clarify about AI literacy?",
+       "kind": "choice",
+       "options": [
+        "It does not require providers or deployers to guarantee any specific level of AI literacy of any individual",
+        "Every worker must hold a PhD in computer science",
+        "Only software engineers need AI literacy",
+        "Training is banned for deployers"
+       ],
+       "answer": "It does not require providers or deployers to guarantee any specific level of AI literacy of any individual",
+       "explain": "Amended Article 4 obliges measures to support development of AI literacy without guaranteeing a specific individual level."
+      },
+      {
+       "question": "Under Article 50(1), what must users generally be informed of when interacting directly with an AI system?",
+       "kind": "choice",
+       "options": [
+        "That they are interacting with an AI system, unless this is obvious",
+        "The developer's home address",
+        "The cost of the server hardware",
+        "Nothing at all"
+       ],
+       "answer": "That they are interacting with an AI system, unless this is obvious",
+       "explain": "Article 50(1) requires clear notice when people interact directly with an AI system, unless obvious."
+      },
+      {
+       "question": "Which workplace tool is explicitly listed as high-risk in Annex III point 4?",
+       "kind": "choice",
+       "options": [
+        "AI systems to analyse and filter job applications and evaluate candidates",
+        "A basic spell-checker in Word",
+        "A calculator app",
+        "A meeting-room booking calendar with no AI"
+       ],
+       "answer": "AI systems to analyse and filter job applications and evaluate candidates",
+       "explain": "Annex III point 4(a) explicitly covers recruitment/selection, filtering applications and evaluating candidates."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "A German employer plans a CV-filtering agent and a public-facing chatbot. Name the EU AI Act rules and key date that apply to each.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "EU deployer duties and UK data protection rules",
+     "minutes": 60,
+     "outcomes": [
+      "List the main obligations of deployers of high-risk AI systems under EU AI Act Article 26.",
+      "Apply the ICO's three-question test for UK GDPR automated decision-making (Articles 22A–D).",
+      "Explain when a Data Protection Impact Assessment (DPIA) is legally required for AI.",
+      "Explain why accountability for AI cannot simply be delegated to engineers or data scientists."
+     ],
+     "keyTerms": [
+      {
+       "term": "Log retention (Article 26(6))",
+       "definition": "EU AI Act duty requiring deployers of high-risk AI systems to keep automatically generated logs under their control for at least six months, unless other law provides otherwise."
+      },
+      {
+       "term": "ADM (Articles 22A–D)",
+       "definition": "UK GDPR automated decision-making rules updated by the Data (Use and Access) Act 2025, covering significant solely automated decisions about people (ICO, 9 December 2026)."
+      },
+      {
+       "term": "DPIA",
+       "definition": "Data Protection Impact Assessment — required under UK GDPR Article 35(3)(a) for high-risk processing, including the vast majority of AI uses (ICO)."
+      }
+     ],
+     "details": "## EU AI Act duties for employers using high-risk AI (Article 26)\n\nMost offices are **deployers**, not model builders. [Article 26: Obligations of deployers of high-risk AI systems](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26) spells out practical duties:\n\n- **Instructions for use:** take appropriate technical and organisational measures to use the system in line with its instructions.\n- **Human oversight:** \"Deployers shall assign human oversight to natural persons who have the necessary competence, training and authority, as well as the necessary support.\"\n- **Input data:** where the deployer controls input data, ensure it is \"relevant and sufficiently representative in view of the intended purpose\".\n- **Monitoring and incidents:** monitor operation, suspend use and report risks or serious incidents without undue delay.\n- **Keep logs:** \"keep the logs automatically generated by that high-risk AI system to the extent such logs are under their control, for a period appropriate to the intended purpose of the high-risk AI system, of at least six months, unless provided otherwise in applicable Union or national law, in particular in Union law on the protection of personal data.\"\n- **Tell workers:** \"Before putting into service or using a high-risk AI system at the workplace, deployers who are employers shall inform workers’ representatives and the affected workers that they will be subject to the use of the high-risk AI system.\"\n\n## UK GDPR automated decision-making (ICO, December 2026)\n\nOn **9 December 2026**, the ICO published a news alert — [Organisations urged to check whether they are making automated decisions](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/organisations-urged-to-check-whether-they-are-making-automated-decisions/) — alongside final guidance reflecting the Data (Use and Access) Act 2025. It gives a simple three-question test for when Articles 22A–D apply:\n\n- \"Are you using a system to make decisions about people?\"\n- \"Are those decisions significant, meaning they have a legal or similarly significant effect on the person?\"\n- \"Are the decisions solely automated, meaning there is no meaningful human involvement?\"\n\nOn its companion guidance page [What does the UK GDPR say about ADM?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/what-does-the-uk-gdpr-say-about-adm/), the ICO notes that \"decision\" is broad — covering eligibility checks, assigning risk levels, ranking or prioritising people, and generating recommendations about how someone should be treated.\n\n## Accountability and DPIAs for AI\n\nIn [What are the accountability and governance implications of AI?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/), the ICO is blunt about who owns compliance: \"You cannot delegate these issues to data scientists or engineering teams. Your senior management, including DPOs, are also accountable for understanding and addressing them appropriately and promptly\"\n\nOn DPIAs, it says: \"In the vast majority of cases, the use of AI will involve a type of processing likely to result in a high risk to individuals’ rights and freedoms, and will therefore trigger the legal requirement for you to undertake a DPIA.\" Even when you decide a use is *not* high risk, \"you still need to document how you have made this assessment.\" And if high risk cannot be sufficiently reduced, \"you must consult with the ICO prior to starting the processing.\"\n\nCourse note: for broader UK GDPR basics, see *Data protection, information governance and cyber awareness* and Module 3 of *Conscious decision-making at work*.\n\n## Why it matters for jobs\n\n- EU AI Act Article 26 requires informing affected workers and workers' representatives *before* using high-risk AI at work. See [Article 26](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26).\n- Course suggestion: coordinators who check logs, DPIA completion and worker-notice steps before launch prevent expensive stop-work orders later.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Check with your IG lead whether a DPIA is completed and approved *before* piloting any new AI tool touching staff or patient data.\n2. Run the ICO three-question test if an agent ranks, prioritises or recommends actions affecting patients or applicants.\n3. Confirm how long system logs are kept and who checks them.\n\n**In a corporate office:**\n\n1. Never accept \"IT handled data protection\" as a complete answer — accountability stays with the organisation and senior management.\n2. Keep a documented reason even if a team concludes a low-risk AI tool does not need a full DPIA.\n3. Ensure escalation exists if a DPIA reveals residual high risk that cannot be mitigated internally.\n\n**German/EU angle:**\n\n1. For high-risk EU workplace AI, build Article 26 steps into the rollout checklist: instructions for use, competent human overseers, input-data checks, 6-month minimum log retention, and advance notice to workers and representatives.\n2. Coordinate EU AI Act log retention with GDPR data-minimisation rules so logs do not keep unnecessary personal data.\n",
+     "example": "A made-up housing support team in the UK wants to switch on an agent that scores applications and routes urgent ones.\n\n1. **Run the ICO three-question test:** (1) Decisions about people? Yes — prioritising housing support. (2) Significant effect? Yes — affects access to an essential service. (3) Solely automated? Currently yes if low scores auto-reject. All three = YES, so ADM rules apply.\n2. **Check the DPIA:** Because it evaluates personal aspects affecting service access, a DPIA is legally triggered under UK GDPR Article 35(3)(a) before launch. If residual high risk remains, the organisation must consult the ICO before starting.\n3. **If run in the EU:** Under EU AI Act Article 26, the team would also assign competent overseers, monitor operation, retain logs for at least six months, and inform affected staff and representatives before go-live.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Article 26: Obligations of deployers of high-risk AI systems",
+       "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26",
+       "source": "European Commission (AI Act Service Desk)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Article 26: Obligations of deployers of high-risk AI systems",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Organisations urged to check whether they are making automated decisions",
+       "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/organisations-urged-to-check-whether-they-are-making-automated-decisions/",
+       "source": "Information Commissioner's Office (ICO)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "How to check if your business is making automated decisions",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What are the accountability and governance implications of AI?",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/",
+       "source": "Information Commissioner's Office (ICO)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Why are DPIAs required under the data protection law?",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under EU AI Act Article 26(6), for at least how long must deployers of high-risk AI systems keep automatically generated logs under their control (unless other law says otherwise)?",
+       "kind": "choice",
+       "options": [
+        "At least six months",
+        "24 hours",
+        "Seven days",
+        "One month"
+       ],
+       "answer": "At least six months",
+       "explain": "Article 26(6) sets a minimum period of at least six months, subject to applicable EU or national law."
+      },
+      {
+       "question": "Who must employers inform BEFORE using a high-risk AI system at the workplace under Article 26(7)?",
+       "kind": "choice",
+       "options": [
+        "Workers' representatives and the affected workers",
+        "Only the software supplier's sales team",
+        "Nobody until after year-end",
+        "Only external shareholders"
+       ],
+       "answer": "Workers' representatives and the affected workers",
+       "explain": "Article 26(7) requires informing workers' representatives and affected workers before putting it into service or using it."
+      },
+      {
+       "question": "In the ICO's AI accountability guidance, what happens if an assessment shows residual high risk you cannot sufficiently reduce before using AI?",
+       "kind": "choice",
+       "options": [
+        "You must consult with the ICO prior to starting the processing",
+        "You launch anyway and fix it next year",
+        "You delegate legal blame to data scientists",
+        "You skip documenting the decision"
+       ],
+       "answer": "You must consult with the ICO prior to starting the processing",
+       "explain": "In its AI accountability guidance, the ICO states prior consultation is mandatory when residual high risk cannot be sufficiently reduced."
+      },
+      {
+       "question": "Who does the ICO say cannot simply have AI data-protection accountability delegated away from senior management and DPOs?",
+       "kind": "choice",
+       "options": [
+        "Data scientists or engineering teams",
+        "Receptionists only",
+        "The UK Post Office",
+        "Building cleaners"
+       ],
+       "answer": "Data scientists or engineering teams",
+       "explain": "The ICO explicitly states you cannot delegate these issues to data scientists or engineering teams."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "A manager says 'Our AI tool only ranks requests, so we don't need a DPIA or ADM check.' Reply concisely using the ICO guidance.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "NHS and care assurance: DTAC and ambient scribing",
+     "minutes": 60,
+     "outcomes": [
+      "Explain what the NHS Digital Technology Assessment Criteria (DTAC) covers and summarise the February 2026 changes.",
+      "Note when the previous DTAC form was retired.",
+      "List the five steps of the NHS England ambient scribing quick implementation guide.",
+      "Explain why unauthorised personal AI tools fall outside NHS ambient scribing guidance."
+     ],
+     "keyTerms": [
+      {
+       "term": "DTAC",
+       "definition": "Digital Technology Assessment Criteria — NHS England's baseline assurance framework for digital health technologies, revised in February 2026 with a 25% reduction in questions (NHS England)."
+      },
+      {
+       "term": "AVT Supplier Registry",
+       "definition": "NHS England's national self-certified registry for ambient voice technology (ambient scribing) suppliers, holding an accepted list and supporting evidence for local assurance (NHS England)."
+      },
+      {
+       "term": "DCB0160",
+       "definition": "Clinical risk management standard required by NHS England's ambient scribing quick implementation guide (safety case, hazard log and monitoring framework)."
+      },
+      {
+       "term": "Clinical Safety Officer (CSO)",
+       "definition": "The designated safety role assigned under step 1.1 of NHS England's ambient scribing implementation guide to identify key clinical and technical risks."
+      }
+     ],
+     "details": "## NHS DTAC: streamlined in February 2026\n\nWhen NHS and adult social care organisations buy or adopt software-based digital health technologies, they use the [Digital Technology Assessment Criteria (DTAC)](https://digital.nhs.uk/services/digital-technology-assessment-criteria-dtac) (page last edited 21 September 2026).\n\nFollowing a 2024 review and industry engagement, NHS England introduced these changes **as of February 2026**:\n\n- \"a new DTAC form with a 25% reduction in questions, de-duplicated with processes such as the data security and protection toolkit and the preacquisition questionnaire\"\n- \"clearer guidance explaining DTAC’s purpose, scope and how to complete assessments\"\n- \"confirmed scope alignment with NICE, focusing DTAC on software-based digital health technologies\"\n\nOne practical procurement detail to watch: \"The previous version of the DTAC form should not be used from 6 April 2026 onwards.\" And NHS England warns buyers to \"Download the form rather than opening in your browser\" at the point of use to get the latest version.\n\n## NHS England ambient scribing guidance (updated November 2026)\n\nAI ambient scribes are one of the fastest-growing agentic/generative tools in healthcare. NHS England's [Guidance on the use of AI-enabled ambient scribing products in health and care settings](https://www.england.nhs.uk/long-read/guidance-on-the-use-of-ai-enabled-ambient-scribing-products-in-health-and-care-settings/) (updated 18 November 2026) makes its scope crystal clear: \"It is not meant for individuals seeking to use tools outside the supervision of their setting, such as through unauthorised applications.\"\n\nIt pairs with the **AVT Supplier Registry** — \"a national self-certified registry for ambient scribing product suppliers\" — and lays out a five-step **Quick implementation guide**:\n\n1. **1.1 Assign a Clinical Safety Officer and identify key risks:** notes technical risks (\"output errors, system unavailability, integration failures or data loss\") and clinical hazards (\"missing critical information, incorrect information or context, or delayed outputs\"), and warns that LLMs \"may introduce new functions unintentionally or through user-provided instructions\".\n2. **1.2 Complete the DCB0160 documentation and a Data Protection Impact Assessment (DPIA):** \"develop a safety case, hazard log, and monitoring framework.\"\n3. **1.3 Plan for appropriate integration:** e.g. with the principal electronic patient record system.\n4. **1.4 Ensure appropriate controls:** DTAC assessment and MHRA registration as applicable, \"ensure users review and approve any product outputs prior to further actions\", and \"train staff on the appropriate and approved use of your ambient scribing products\".\n5. **1.5 Implement your monitoring framework:** \"ensure output accuracy, including through ongoing audits of clinical documentation, and reviews of incident reports and system performance\".\n\nCourse note: *EPR systems and becoming a digital trainer* covers DCB0129 and DCB0160 basics in depth; here the focus is how those standards connect directly to AI procurement, registries and user review.\n\n## Why it matters for jobs\n\n- Knowing the February 2026 DTAC update and the retirement of the old form from 6 April 2026 shows current NHS digital procurement awareness. See [DTAC guidance](https://digital.nhs.uk/services/digital-technology-assessment-criteria-dtac).\n- Course suggestion: whether you work in England or Northern Ireland (HSC), ask your local digital team which regional assurance checklist mirrors DTAC, DCB0160 and DPIA before bringing any AI tool into a clinic.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Before procuring or piloting a digital health AI tool, download the current DTAC form at the point of use (never reuse an old saved copy from before April 2026).\n2. For ambient voice/scribing tools, check whether the supplier sits on the NHS England AVT Supplier Registry and confirm MHRA registration status where applicable.\n3. Verify that staff review and approve every AI-generated note *before* it triggers referrals, letters or prescriptions.\n4. Never use unauthorised phone apps to record or transcribe patient conversations.\n\n**In a corporate office:**\n\n1. Copy the same five-step logic when evaluating a new AI vendor: named safety/risk owner, impact assessment + hazard log, system integration check, mandatory human sign-off and ongoing accuracy audit.\n2. Keep supplier self-certification evidence stored centrally, not just inside email threads.\n\n**German/EU angle:**\n\n1. In Germany/EU, medical-device and product-safety AI rules also apply to regulated healthcare software (with EU AI Act Annex I high-risk obligations from 2 August 2028 under amended Article 113).\n2. Treat NHS DTAC and AVT guidance as UK-specific health assurance — always check equivalent German/EU regulatory requirements locally.\n",
+     "example": "A made-up outpatient clinic manager receives a sales email promoting an AI ambient scribe, along with a supplier-filled 2024 DTAC spreadsheet.\n\n1. **Check the form date.** The manager flags that the supplier sent an old DTAC form. Why: NHS England says \"The previous version of the DTAC form should not be used from 6 April 2026 onwards.\"\n2. **Check the registry and approvals.** The team checks the NHS England AVT Supplier Registry, confirms MHRA status, and asks IT to lead integration checks with the EPR.\n3. **Set local controls.** Before any pilot, the trust assigns a Clinical Safety Officer, completes DCB0160 (safety case and hazard log) and a DPIA, trains staff, requires clinicians to review and approve every note prior to further action, and schedules ongoing accuracy audits.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Digital Technology Assessment Criteria (DTAC) guidance for buyers and suppliers",
+       "url": "https://digital.nhs.uk/services/digital-technology-assessment-criteria-dtac",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Digital Technology Assessment Criteria (DTAC) guidance for buyers and suppliers",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Guidance on the use of AI-enabled ambient scribing products in health and care settings",
+       "url": "https://www.england.nhs.uk/long-read/guidance-on-the-use-of-ai-enabled-ambient-scribing-products-in-health-and-care-settings/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "1. Quick implementation guide",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "By roughly how much did the February 2026 DTAC update reduce the number of questions in the new form?",
+       "kind": "choice",
+       "options": [
+        "25%",
+        "5%",
+        "90%",
+        "0% — it doubled them"
+       ],
+       "answer": "25%",
+       "explain": "NHS England reports a 25% reduction in questions, de-duplicated with DSPT and the preacquisition questionnaire."
+      },
+      {
+       "question": "From what date should the previous version of the DTAC form NOT be used?",
+       "kind": "choice",
+       "options": [
+        "6 April 2026",
+        "1 January 2030",
+        "25 December 2020",
+        "1 March 2023"
+       ],
+       "answer": "6 April 2026",
+       "explain": "NHS England explicitly states the previous DTAC form should not be used from 6 April 2026 onwards."
+      },
+      {
+       "question": "Under step 1.4 of NHS England's ambient scribing guidance, what must users do with product outputs prior to further actions?",
+       "kind": "choice",
+       "options": [
+        "Review and approve any product outputs",
+        "Send them straight to patients unread",
+        "Post them on social media",
+        "Delete the source recording without checking"
+       ],
+       "answer": "Review and approve any product outputs",
+       "explain": "Step 1.4 requires ensuring users review and approve any product outputs prior to further actions."
+      },
+      {
+       "question": "What does NHS England say about using ambient scribing guidance for unauthorised personal apps?",
+       "kind": "choice",
+       "options": [
+        "It is not meant for individuals using tools outside the supervision of their setting",
+        "It encourages downloading any free phone app",
+        "Unauthorised apps skip DPIA requirements",
+        "Personal apps are automatically registered on the AVT Registry"
+       ],
+       "answer": "It is not meant for individuals using tools outside the supervision of their setting",
+       "explain": "The Purpose section states it is not meant for individuals seeking to use tools outside their setting's supervision."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "A clinic supplier hands you a DTAC form saved in 2024 and asks to start a trial next week. List four checks you must complete first.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l4",
+     "title": "Germany and EU workplaces: works councils and AI",
+     "minutes": 60,
+     "outcomes": [
+      "Explain the works council's co-determination right under German BetrVG Section 87(1)(6) for monitoring technology.",
+      "Quote how BetrVG Section 90 explicitly covers artificial intelligence.",
+      "Describe when a German works council is deemed necessary to call on an external expert on AI (Section 80(3)).",
+      "Explain how Section 91 protects employees from ergonomic burdens caused by new systems."
+     ],
+     "keyTerms": [
+      {
+       "term": "Works council (Betriebsrat)",
+       "definition": "The elected employee representative body in German private-sector establishments with co-determination, information and consultation rights under the Works Constitution Act (BetrVG)."
+      },
+      {
+       "term": "Co-determination (Mitbestimmung)",
+       "definition": "A right under BetrVG Section 87 where the employer cannot unilaterally introduce covered measures — if no agreement is reached, a conciliation committee decides."
+      },
+      {
+       "term": "Section 87(1)(6)",
+       "definition": "The BetrVG provision granting co-determination over technical devices designed to monitor the behaviour or performance of employees."
+      },
+      {
+       "term": "Section 90",
+       "definition": "The BetrVG provision requiring employers to inform and consult the works council in due time on plans including working procedures and operations involving artificial intelligence."
+      }
+     ],
+     "details": "## Why German AI rollouts involve employee representatives early\n\nIf you move to a role in **Nuremberg or elsewhere in Germany**, rolling out an AI agent or monitoring software is not purely an IT decision. Germany's **Works Constitution Act (*Betriebsverfassungsgesetz* – BetrVG)** — read here in the official English translation published by the Federal Ministry of Labour and Social Affairs at [gesetze-im-internet.de](https://www.gesetze-im-internet.de/englisch_betrvg/englisch_betrvg.html) — gives works councils (*Betriebsräte*) four key hooks on AI and new systems.\n\n## 1. Co-determination on monitoring tools — Section 87(1)(6)\n\nUnder **Section 87**, the works council has a binding right of co-determination (where not prescribed by law or collective agreement) over:\n\n- \"the introduction and use of technical devices designed to monitor the behaviour or performance of the employees;\"\n\nCourse note: many modern AI agents, Copilot usage dashboards, call analytics and workflow logs record activity linked to named employees. If no agreement is reached, the conciliation committee (*Einigungsstelle*) decides instead.\n\n## 2. Information and consultation on AI — Section 90\n\n**Section 90(1)** explicitly names artificial intelligence. The employer has to inform the works council *in due time* (and submit necessary documents) of any plans concerning:\n\n- \"technical plants;\"\n- \"working procedures and operations including the use of artificial intelligence, or\"\n- \"jobs\"\n\nUnder **Section 90(2)**, the employer must consult the works council \"in good time on the action envisaged and its effects on the employees, taking particular account of its impact on the nature of their work and the resultant demands on the employees so that suggestions and objections on the part of the works council can be taken into account in the plans. In their consultations, the employer and the works council are to bear in mind the established findings of ergonomics relating to the tailoring of jobs to meet human requirements.\"\n\n## 3. External expert advice on AI — Section 80(3)\n\nWorks councils do not have to rely only on vendor slide decks. **Section 80(3)** states:\n\n- \"Insofar as the works council has to assess the introduction or application of artificial intelligence in order to carry out its tasks, it is deemed necessary to call on the advice of an expert in this regard.\"\n\nCourse note: that wording (*deemed necessary*) is a major practical protection — it removes argument over whether the works council actually needs specialist AI advice.\n\n## 4. Ergonomics and relief from special burdens — Section 91\n\nIf a new system causes severe strain that clashes with established ergonomics, **Section 91** gives a co-determination right:\n\n- \"Where a special burden is imposed on the employees as a result of changes in jobs, operations or the working environment that are in obvious contradiction to the established findings of ergonomics relating to the tailoring of jobs to meet human requirements, the works council may request appropriate action to obviate, relieve or compensate for the additional stress thus imposed. If no agreement is reached the matter is decided by the conciliation committee.\"\n\n## Comparing UK and Germany\n\nCourse note: in the UK, Acas advises consulting staff and trade unions early (Module 4), and UK GDPR / ADM rules govern automated decisions about individuals. In Germany, a works council adds statutory co-determination (*BetrVG*) alongside the EU AI Act (Article 26(7) notice to workers' representatives).\n\n## Why it matters for jobs\n\n- Section 90(1)(3) explicitly lists \"working procedures and operations including the use of artificial intelligence\". See [BetrVG (English translation)](https://www.gesetze-im-internet.de/englisch_betrvg/englisch_betrvg.html).\n- Course suggestion: for a project coordinator, analyst or trainer moving to Germany, mentioning *Betriebsrat*, *Section 87(1)(6)* and *Section 90* in plain English shows you understand how real German IT rollouts succeed without stalling.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Even though BetrVG does not apply in the UK, mirror its good habit: bring staff side / union representatives into digital system changes early rather than presenting a finished rollout.\n\n**In a corporate office:**\n\n1. When rolling out a global tool that touches German sites, factor works council consultation timelines into your project plan from day one.\n2. Prepare a clear plain-language dossier: what data is collected, whether individual performance can be tracked, what AI does and does not do, and how staff are trained.\n\n**German/EU angle:**\n\n1. Expect a German *Betriebsvereinbarung* (works agreement) before live use of AI tools that can monitor employee activity or log individual metrics.\n2. Check whether EU AI Act Article 26(7) worker-notice rules apply alongside BetrVG Sections 80(3), 87(1)(6), 90 and 91.\n",
+     "example": "A made-up Nuremberg manufacturing company plans to roll out an AI ticket assistant that logs response times per clerk and suggests priority scores.\n\n1. **Inform early (Section 90):** Before signing the vendor contract, HR and IT brief the works council on plans affecting working procedures involving artificial intelligence, sharing workflow diagrams and vendor specs.\n2. **Expert review (Section 80(3)):** Because the works council must assess AI introduction, it brings in an external AI expert — deemed necessary under Section 80(3) — to examine bias, accuracy and logging.\n3. **Monitoring check (Section 87(1)(6)):** Because per-clerk response-time logs can monitor employee performance, the company cannot switch them on unilaterally; both sides negotiate safeguards (such as aggregating stats by team rather than individual ranking) in a works agreement.\n4. **Ergonomics check (Section 91):** If the tool creates constant alert fatigue, the works council can request adjustments to relieve the burden.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Works Constitution Act (Betriebsverfassungsgesetz – BetrVG)",
+       "url": "https://www.gesetze-im-internet.de/englisch_betrvg/englisch_betrvg.html",
+       "source": "Federal Ministry of Labour and Social Affairs / gesetze-im-internet.de",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 25,
+       "section": "Section 87",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Works Constitution Act (Betriebsverfassungsgesetz – BetrVG) — Section 90 & 80(3)",
+       "url": "https://www.gesetze-im-internet.de/englisch_betrvg/englisch_betrvg.html",
+       "source": "Federal Ministry of Labour and Social Affairs / gesetze-im-internet.de",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Section 90",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which section of Germany's BetrVG gives the works council a right of co-determination over technical devices designed to monitor employee behaviour or performance?",
+       "kind": "choice",
+       "options": [
+        "Section 87(1)(6)",
+        "Section 12",
+        "Article 50",
+        "Annex III"
+       ],
+       "answer": "Section 87(1)(6)",
+       "explain": "BetrVG Section 87(1)(6) covers technical devices designed to monitor the behaviour or performance of employees."
+      },
+      {
+       "question": "What does BetrVG Section 80(3) say when a works council must assess the introduction or application of artificial intelligence?",
+       "kind": "choice",
+       "options": [
+        "It is deemed necessary to call on the advice of an expert in this regard",
+        "External experts are strictly forbidden",
+        "Only the software vendor may advise the works council",
+        "The works council must vote within 24 hours"
+       ],
+       "answer": "It is deemed necessary to call on the advice of an expert in this regard",
+       "explain": "Section 80(3) explicitly states it is deemed necessary to call on the advice of an expert when assessing AI."
+      },
+      {
+       "question": "Which BetrVG section requires informing the works council in due time about working procedures and operations including the use of artificial intelligence?",
+       "kind": "choice",
+       "options": [
+        "Section 90",
+        "Section 1",
+        "Article 113",
+        "DCB0160"
+       ],
+       "answer": "Section 90",
+       "explain": "Section 90(1)(3) specifically lists working procedures and operations including the use of artificial intelligence."
+      },
+      {
+       "question": "Who decides if no agreement is reached between employer and works council on a Section 91 ergonomic-burden request?",
+       "kind": "choice",
+       "options": [
+        "The conciliation committee",
+        "The AI vendor's helpdesk",
+        "The UK ICO",
+        "The individual clerk alone"
+       ],
+       "answer": "The conciliation committee",
+       "explain": "Section 91 states that if no agreement is reached, the matter is decided by the conciliation committee."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d4",
+       "question": "A UK manager asks why the Nuremberg office cannot silently switch on a new AI workflow tool with individual speed dashboards next Monday. Explain using BetrVG.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 30,
+     "outcomes": [
+      "Pass the Module 3 quiz at 70% or higher.",
+      "Complete the Module 3 cross-border compliance checklist."
+     ],
+     "keyTerms": [],
+     "details": "## Module 3 review and capstone\n\nThis test checks what you learned in Module 3: the consolidated EU AI Act (AI literacy, transparency, Annex III and 2027/2028 timelines), EU deployer duties and UK ICO ADM/DPIA rules, NHS DTAC (2026 update) and ambient scribing controls, and German BetrVG works council rights.\n\nPass mark: **70%**. You have **25 minutes** for 15 questions drawn from the pool of 20. Wait **2 days** between attempts if you need to retake.\n\nComplete the practice task below first using made-up data only.",
+     "example": "",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Build a UK / NHS / Germany governance checklist for one AI system",
+       "instructions": "Pick one made-up workplace AI tool (for example an HR CV screener, an outpatient ambient scribe, or a ticket assistant tracking response times). Write a one-page table with three columns — NHS/UK, Corporate UK, and Germany/EU — listing the key legal/assurance checks needed before launch: DPIA/ADM test, DTAC/DCB0160 if health, EU AI Act Article 4/26/50/Annex III date, and BetrVG Sections 80(3)/87(1)(6)/90/91.",
+       "doneWhen": "All three columns cite the exact frameworks covered in Module 3 using made-up data only.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under amended EU AI Act Article 113, when do obligations for Annex I product-embedded high-risk AI systems apply?",
+       "kind": "choice",
+       "options": [
+        "2 August 2028",
+        "2 February 2025",
+        "1 August 2024",
+        "6 April 2026"
+       ],
+       "answer": "2 August 2028",
+       "explain": "Amended Article 113(c)(ii) sets 2 August 2028 for Annex I high-risk AI systems.",
+       "topic": "EU AI Act: literacy, transparency and high-risk timelines"
+      },
+      {
+       "question": "Under amended EU AI Act Article 113, when do obligations for Annex III high-risk AI systems apply?",
+       "kind": "choice",
+       "options": [
+        "2 December 2027",
+        "2 August 2025",
+        "1 June 2024",
+        "1 January 2026"
+       ],
+       "answer": "2 December 2027",
+       "explain": "Amended Article 113(c)(i) sets 2 December 2027 for Annex III high-risk AI systems.",
+       "topic": "EU AI Act: literacy, transparency and high-risk timelines"
+      },
+      {
+       "question": "What does amended Article 4 NOT require providers or deployers to guarantee?",
+       "kind": "choice",
+       "options": [
+        "Any specific level of AI literacy of any individual",
+        "Taking measures to support AI literacy",
+        "Considering the context in which AI systems are used",
+        "Considering the persons on whom AI systems are used"
+       ],
+       "answer": "Any specific level of AI literacy of any individual",
+       "explain": "Amended Article 4 explicitly says it does not require guaranteeing any specific individual level.",
+       "topic": "EU AI Act: literacy, transparency and high-risk timelines"
+      },
+      {
+       "question": "Which Article 50 obligation applies to AI systems intended to interact directly with natural persons?",
+       "kind": "choice",
+       "options": [
+        "Informing them they are interacting with an AI system, unless obvious",
+        "Publishing source code publicly",
+        "Disabling all logs",
+        "Reporting weekly to the NHS"
+       ],
+       "answer": "Informing them they are interacting with an AI system, unless obvious",
+       "explain": "Article 50(1) covers informing users directly interacting with AI systems.",
+       "topic": "EU AI Act: literacy, transparency and high-risk timelines"
+      },
+      {
+       "question": "Which healthcare use appears in Annex III point 5(d) of the EU AI Act?",
+       "kind": "choice",
+       "options": [
+        "Emergency healthcare patient triage systems",
+        "Hospital car-park ticket printers",
+        "Canteen lunch menus",
+        "Non-AI paper clipboards"
+       ],
+       "answer": "Emergency healthcare patient triage systems",
+       "explain": "Annex III point 5(d) lists emergency call evaluation/dispatch and emergency healthcare patient triage systems.",
+       "topic": "EU AI Act: literacy, transparency and high-risk timelines"
+      },
+      {
+       "question": "Under EU AI Act Article 26(6), what is the minimum log-retention period for deployers of high-risk AI systems?",
+       "kind": "choice",
+       "options": [
+        "At least six months",
+        "At least 48 hours",
+        "At least two weeks",
+        "No retention is required"
+       ],
+       "answer": "At least six months",
+       "explain": "Article 26(6) specifies at least six months unless other applicable law provides otherwise.",
+       "topic": "EU deployer duties and UK data protection rules"
+      },
+      {
+       "question": "Which of these is one of the ICO's three questions to check if UK GDPR ADM rules (Articles 22A–D) apply?",
+       "kind": "choice",
+       "options": [
+        "Are the decisions solely automated, meaning there is no meaningful human involvement?",
+        "Was the software built in London?",
+        "Does the office use Microsoft Excel?",
+        "Is the tool free to download?"
+       ],
+       "answer": "Are the decisions solely automated, meaning there is no meaningful human involvement?",
+       "explain": "The three questions ask: decisions about people, significant effect, and solely automated.",
+       "topic": "EU deployer duties and UK data protection rules"
+      },
+      {
+       "question": "When a team decides a particular use of AI is NOT high risk for a DPIA, what does the ICO say it still must do?",
+       "kind": "choice",
+       "options": [
+        "Document how it made that assessment",
+        "Delete all emails about the tool",
+        "Skip telling senior management",
+        "Stop monitoring the tool forever"
+       ],
+       "answer": "Document how it made that assessment",
+       "explain": "The ICO accountability guidance requires documenting how you concluded a use is not high risk.",
+       "topic": "EU deployer duties and UK data protection rules"
+      },
+      {
+       "question": "Which UK law updated the ADM rules reflected in the ICO's December 2026 guidance?",
+       "kind": "choice",
+       "options": [
+        "Data (Use and Access) Act 2025",
+        "Road Traffic Act 1988",
+        "Works Constitution Act",
+        "Digital Omnibus on AI"
+       ],
+       "answer": "Data (Use and Access) Act 2025",
+       "explain": "The ICO's 9 December 2026 alert explicitly cites changes introduced by the Data (Use and Access) Act 2025.",
+       "topic": "EU deployer duties and UK data protection rules"
+      },
+      {
+       "question": "Before putting a high-risk AI system into use at the workplace under EU AI Act Article 26(7), who must employers inform?",
+       "kind": "choice",
+       "options": [
+        "Workers' representatives and the affected workers",
+        "Only competitors",
+        "Only suppliers",
+        "No one"
+       ],
+       "answer": "Workers' representatives and the affected workers",
+       "explain": "Article 26(7) sets an advance information duty to workers' representatives and affected workers.",
+       "topic": "EU deployer duties and UK data protection rules"
+      },
+      {
+       "question": "What happened to the previous version of the NHS DTAC form from 6 April 2026 onwards?",
+       "kind": "choice",
+       "options": [
+        "It should not be used",
+        "It became mandatory for 10 more years",
+        "It replaced the UK GDPR",
+        "It doubled in length"
+       ],
+       "answer": "It should not be used",
+       "explain": "NHS England's DTAC page says the previous form should not be used from 6 April 2026 onwards.",
+       "topic": "NHS and care assurance: DTAC and ambient scribing"
+      },
+      {
+       "question": "Which clinical risk management documentation does step 1.2 of NHS England's ambient scribing guide specify alongside a DPIA?",
+       "kind": "choice",
+       "options": [
+        "DCB0160 documentation (safety case, hazard log and monitoring framework)",
+        "A social media post",
+        "An annual holiday rota",
+        "A verbal promise from the vendor"
+       ],
+       "answer": "DCB0160 documentation (safety case, hazard log and monitoring framework)",
+       "explain": "Step 1.2 calls for DCB0160 documentation and a DPIA.",
+       "topic": "NHS and care assurance: DTAC and ambient scribing"
+      },
+      {
+       "question": "What does the NHS England DTAC update of February 2026 align its scope with?",
+       "kind": "choice",
+       "options": [
+        "NICE, focusing DTAC on software-based digital health technologies",
+        "Only printed paper leaflets",
+        "Hospital catering menus",
+        "Building heating systems only"
+       ],
+       "answer": "NICE, focusing DTAC on software-based digital health technologies",
+       "explain": "NHS England confirmed scope alignment with NICE for software-based digital health technologies.",
+       "topic": "NHS and care assurance: DTAC and ambient scribing"
+      },
+      {
+       "question": "What role does step 1.1 of the NHS ambient scribing guide instruct settings to assign first?",
+       "kind": "choice",
+       "options": [
+        "A Clinical Safety Officer",
+        "A marketing influencer",
+        "An external PR agency",
+        "A car-park attendant"
+       ],
+       "answer": "A Clinical Safety Officer",
+       "explain": "Step 1.1 is 'Assign a Clinical Safety Officer and identify key risks'.",
+       "topic": "NHS and care assurance: DTAC and ambient scribing"
+      },
+      {
+       "question": "How does NHS England advise getting the DTAC form?",
+       "kind": "choice",
+       "options": [
+        "Download the form at the point of use rather than opening in your browser",
+        "Reuse a saved copy from 2022",
+        "Ask a vendor to invent questions",
+        "Skip the form for all AI products"
+       ],
+       "answer": "Download the form at the point of use rather than opening in your browser",
+       "explain": "Downloading at the point of use ensures you have the latest version.",
+       "topic": "NHS and care assurance: DTAC and ambient scribing"
+      },
+      {
+       "question": "Under German BetrVG Section 87(1)(6), the works council has a right of co-determination over:",
+       "kind": "choice",
+       "options": [
+        "Technical devices designed to monitor the behaviour or performance of employees",
+        "The colour of company stationery",
+        "UK NHS Band 3 pay scales",
+        "Supplier cafeteria pricing"
+       ],
+       "answer": "Technical devices designed to monitor the behaviour or performance of employees",
+       "explain": "Section 87(1)(6) is a core co-determination hook for workplace software and AI logs.",
+       "topic": "Germany and EU workplaces: works councils and AI"
+      },
+      {
+       "question": "Which BetrVG provision deems an external expert necessary when the works council assesses AI introduction or application?",
+       "kind": "choice",
+       "options": [
+        "Section 80(3)",
+        "Section 113",
+        "Section 2",
+        "Annex I"
+       ],
+       "answer": "Section 80(3)",
+       "explain": "Section 80(3) explicitly states calling on an expert is deemed necessary to assess AI.",
+       "topic": "Germany and EU workplaces: works councils and AI"
+      },
+      {
+       "question": "Under BetrVG Section 90(1)(3), what must the employer inform the works council about in due time?",
+       "kind": "choice",
+       "options": [
+        "Plans concerning working procedures and operations including the use of artificial intelligence",
+        "Only completed rollouts five years later",
+        "Only CEO travel schedules",
+        "Only marketing slogans"
+       ],
+       "answer": "Plans concerning working procedures and operations including the use of artificial intelligence",
+       "explain": "Section 90(1)(3) explicitly names artificial intelligence.",
+       "topic": "Germany and EU workplaces: works councils and AI"
+      },
+      {
+       "question": "What does BetrVG Section 90(2) require employer and works council to bear in mind during consultations?",
+       "kind": "choice",
+       "options": [
+        "Established findings of ergonomics relating to tailoring jobs to meet human requirements",
+        "Maximising uninterrupted overtime",
+        "Hiding system impacts from staff",
+        "Avoiding all suggestions from the works council"
+       ],
+       "answer": "Established findings of ergonomics relating to tailoring jobs to meet human requirements",
+       "explain": "Section 90(2) references human-centred established findings of ergonomics.",
+       "topic": "Germany and EU workplaces: works councils and AI"
+      },
+      {
+       "question": "What can the works council request under BetrVG Section 91 if changes create a special burden contradicting ergonomics?",
+       "kind": "choice",
+       "options": [
+        "Appropriate action to obviate, relieve or compensate for the additional stress imposed",
+        "Immediate shutdown of all German law",
+        "Double vendor licence fees",
+        "Removal of health and safety rules"
+       ],
+       "answer": "Appropriate action to obviate, relieve or compensate for the additional stress imposed",
+       "explain": "Section 91 backs this request with conciliation committee resolution if no agreement is reached.",
+       "topic": "Germany and EU workplaces: works councils and AI"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

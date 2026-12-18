@@ -260,6 +260,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/market-signals/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Working alongside AI agents and new systems',
+    about: 'Tell AI agents apart from chatbots, keep humans in control, check outputs and security risks, apply UK, NHS and EU/German rules, and guide teams through new systems.',
+    modules: [
+      'assets/plans/ai-agents/module-1.json',
+      'assets/plans/ai-agents/module-2.json',
+      'assets/plans/ai-agents/module-3.json',
+      'assets/plans/ai-agents/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,
