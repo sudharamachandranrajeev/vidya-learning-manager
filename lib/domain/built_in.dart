@@ -320,6 +320,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/working-germany/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'German for work: first steps',
+    about: 'Build practical A1–A2 German for working life: greetings, formal and informal register, numbers, dates and scheduling, office, IT and healthcare vocabulary, reading job adverts and free study tools.',
+    modules: [
+      'assets/plans/german-for-work/module-1.json',
+      'assets/plans/german-for-work/module-2.json',
+      'assets/plans/german-for-work/module-3.json',
+      'assets/plans/german-for-work/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

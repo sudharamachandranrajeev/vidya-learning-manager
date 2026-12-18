@@ -1,0 +1,971 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "German for work: first steps",
+  "goal": "Build practical beginner A1–A2 German for working life: understand CEFR levels, spell clearly, use polite workplace greetings and Sie vs du, handle numbers, dates, times and appointments, learn core office, IT, health and public-office vocabulary, read common job-advert terms, and plan ongoing free study using official German resources.",
+  "overview": {
+   "job": "Any office, admin, IT, operations or healthcare support role in Germany, or preparing to apply for German-speaking roles from the UK",
+   "personSpec": [
+    "Checks current level against official CEFR A1–A2 descriptors and DW placement tests",
+    "Spells names, codes and email addresses accurately using the German phonetic alphabet, umlauts and ß",
+    "Uses formal Sie and informal du, greetings and goodbyes appropriately with colleagues, managers and officials",
+    "Reads numbers, dates, 12- and 24-hour times, and books, moves or cancels appointments politely",
+    "Recognises core office, IT, healthcare, public-office and working-conditions terms with accurate articles",
+    "Decodes key job-advert (Stellenanzeigen) terms and maps out a free daily A1–A2 study plan using DW, vhs-Lernportal, deutsch.info and BAMF guidance"
+   ],
+   "entryLevel": "No prior German needed. Useful if you want practical beginner German for work or plan to study alongside the companion course Working in Germany.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 3.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Continue daily practice on DW Nicos Weg A1 and A2, Deutschtrainer and vhs-Lernportal, and if you move to Germany check whether you qualify for a BAMF integration course or Berufssprachkurs (BSK).",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. Reading job adverts and planning free A1–A2 study",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module shows how to decode German job adverts (Stellenanzeigen) and -ung nouns, handle application terms and interview indirect questions, understand official BAMF integration and Berufssprachkurse (BSK / Job-BSK) pathways and DW exam preparation, and build a free daily A1–A2 study plan using DW, vhs-Lernportal, deutsch.info, deutsch-am-arbeitsplatz.de and Handbook Germany. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "Reading Stellenanzeigen and decoding -ung nouns",
+     "minutes": 55,
+     "outcomes": [
+      "Recognise core German job-advert terms (Stellenanzeige, Vollzeit, Teilzeit, befristet, Gehalt, Kenntnisse, Berufserfahrung, Schicht, Arbeitszeugnis).",
+      "Apply the rule that German nouns ending in -ung are always feminine (die).",
+      "Distinguish core application outcomes (Absage vs Zusage) and employer vs applicant terms."
+     ],
+     "keyTerms": [
+      {
+       "term": "-ung nouns (always feminine!)",
+       "definition": "DW Bewerbung: nouns formed from verbs with -ung (die Bewerbung, die Ausbildung, die Stellenausschreibung, die Erfahrung, die Rechnung) are ALWAYS feminine (die)."
+      },
+      {
+       "term": "die Stellenanzeige / die Stellenausschreibung",
+       "definition": "DW Bewerbung / Deutschtrainer 75: job ad / job posting."
+      },
+      {
+       "term": "die Kenntnis, die Kenntnisse",
+       "definition": "DW Bewerbung: knowledge (plural Kenntnisse appears in almost every advert, e.g. Excel-Kenntnisse)."
+      },
+      {
+       "term": "das Arbeitszeugnis, die Arbeitszeugnisse",
+       "definition": "DW Deutschtrainer 75: reference letter (also general das Zeugnis = certificate/report). EURES notes you are entitled to a reference when employment ends."
+      },
+      {
+       "term": "befristet",
+       "definition": "DW Bewerbungsgespräch: temporary; limited (fixed-term)."
+      }
+     ],
+     "details": "## One grammar shortcut that unlocks job adverts: -ung\n\nDW's A2 lesson [Bewerbung](https://learngerman.dw.com/en/bewerbung/l-38227164) teaches one of the best gender rules in German: \"Nouns ending in -ung are usually made from a verb, so a lot of verbs have a corresponding noun that ends in -ung. These nouns are always feminine.\"\n\n| Verb | Feminine noun (DW) | Meaning |\n|---|---|---|\n| `bewerben` | `die Bewerbung` | application |\n| `ausbilden` | `die Ausbildung` | vocational training |\n| `umschulen` | `die Umschulung` | retraining |\n| `beraten` | `die Beratung` | counselling / consulting |\n| `erfahren` | `die Erfahrung` | experience |\n| `eine Stelle ausschreiben` | `die Stellenausschreibung` | job posting |\n| `bestellen` | `die Bestellung` | order |\n| `rechnen` | `die Rechnung` | invoice / bill |\n\n## Core *Stellenanzeigen* vocabulary decoded\n\nFrom DW [Bewerbung](https://learngerman.dw.com/en/bewerbung/l-38227164), [Bewerbungsgespräch](https://learngerman.dw.com/en/bewerbungsgespr%C3%A4ch/l-38224991) and Deutschtrainer [75 Applying for a job](https://learngerman.dw.com/en/75-applying-for-a-job/l-57134545):\n\n| German term (DW) | English | What to look for |\n|---|---|---|\n| `die Stellenanzeige, die Stellenanzeigen` | job ad; job posting | Ad title / heading |\n| `der Arbeitgeber` / `die Arbeitgeberin` | employer (m / f) | Who is hiring |\n| `der Arbeitnehmer` / `die Arbeitnehmerin` | employee; worker (m / f) | Contract party |\n| `die Vollzeit` / `die Teilzeit` | full-time / part-time | Hours model |\n| `befristet` | temporary; limited | Fixed-term vs permanent |\n| `die Schicht` / `der Schichtdienst` | shift / shift work | Early/late/night shifts |\n| `das Gehalt` (`Bruttogehalt` / `Nettogehalt`) | salary (gross / net) | Pay section |\n| `die Zulage, die Zulagen` | allowance; bonus | Extras on top of pay |\n| `die Kenntnis, die Kenntnisse` | knowledge | Skills/tools required |\n| `die Fähigkeit, die Fähigkeiten` | ability; skill | What you can do |\n| `die Berufserfahrung, die Berufserfahrungen` | professional experience | Years/history |\n| `teamfähig` / `belastbar` / `motiviert` | team-minded / resilient / motivated | Soft-skill adjectives |\n| `das Anschreiben, die Anschreiben` | cover letter | Application pack |\n| `der Lebenslauf, die Lebensläufe` | CV; résumé | Application pack |\n| `das Bewerbungsfoto, die Bewerbungsfotos` | application photo | Application pack |\n| `das Arbeitszeugnis, die Arbeitszeugnisse` | reference letter | Past employers |\n| `das Sprachzertifikat, die Sprachzertifikate` | language certificate | Proof of CEFR level |\n| `der Anhang, die Anhänge` | attachment | Email PDF upload |\n| `die Personalabteilung, die Personalabteilungen` | HR department | Contact address |\n| `das Vorstellungsgespräch` / `das Bewerbungsgespräch` | job interview | Next step |\n| `die Absage` / `die Zusage` | rejection / acceptance | Outcome |\n\n## Why it matters for jobs\n\n- Even if an advert is mostly in German, spotting `Vollzeit`, `Teilzeit`, `befristet`, `Gehalt`, `Kenntnisse`, `Berufserfahrung`, `Schichtdienst` and `Arbeitszeugnis` lets you decide in 60 seconds whether it fits you.\n- Note from EURES: when an employment relationship ends in Germany, you are entitled to a reference (`Arbeitszeugnis`).\n- Course suggestion: if you see a job advert in German, highlight all `-ung` words—you instantly know they are `die` nouns and can often spot the verb inside them.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**From a UK public-sector or corporate role:**\n\n1. Compare a UK person specification (`Essential`, `Desirable`, `Salary`, `Fixed-term`, `Full-time`) with `Kenntnisse`, `Berufserfahrung`, `Gehalt`, `befristet`, `Vollzeit`.\n2. Notice that German adverts often list two synonyms for interview: `Vorstellungsgespräch` and `Bewerbungsgespräch`.\n\n**Scanning German adverts (including Nuremberg):**\n\n1. First scan 4 facts: `Vollzeit/Teilzeit`, `befristet` (or permanent), `Schichtdienst`, and `Sprachzertifikat` level.\n2. Highlight `Kenntnisse` and `Fähigkeiten` to match your own Oracle/Excel/EPR/admin experience.\n3. Keep your `Lebenslauf`, `Anschreiben` and `Zeugnisse` ready as clean PDF attachments (`Anhang`).\n\n**Daily study habit (10 minutes):**\n\n1. Save one real public German job advert and circle 8 words from this lesson's table without translating the whole page.\n",
+     "example": "A made-up German advert excerpt reads: *IT-Support (Vollzeit, befristet auf 1 Jahr), Schichtdienst möglich. Wir bieten gutes Bruttogehalt und Zulagen. Ihre Kenntnisse: gute Berufserfahrung, teamfähig und belastbar. Bitte senden Sie Anschreiben, Lebenslauf und Arbeitszeugnis als Anhang an unsere Personalabteilung.*\n\n1. **Type of contract.** `Vollzeit, befristet auf 1 Jahr` = full-time, fixed-term (temporary) for 1 year, with `Schichtdienst möglich` (shift work possible).\n2. **Pay.** `Bruttogehalt und Zulagen` = gross salary plus allowances/bonuses.\n3. **Requirements.** `Kenntnisse`, `Berufserfahrung`, `teamfähig`, `belastbar` = knowledge, professional experience, team-minded, resilient.\n4. **What to send.** Cover letter (`Anschreiben`), CV (`Lebenslauf`) and reference letter (`Arbeitszeugnis`) as email attachment (`Anhang`) to HR (`Personalabteilung`).\n5. **Check `-ung` nouns.** `Berufserfahrung` and `Personalabteilung` both end in `-ung`, so both take `die`!",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "Bewerbung (Nicos Weg A2)",
+       "url": "https://learngerman.dw.com/en/bewerbung/l-38227164",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 25,
+       "section": "Nouns ending in -ung; job-ad vocabulary",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Bewerbungsgespräch (Nicos Weg A2)",
+       "url": "https://learngerman.dw.com/en/bewerbungsgespr%C3%A4ch/l-38224991",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Salary, contract and interview vocabulary",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "75 Applying for a job (Deutschtrainer)",
+       "url": "https://learngerman.dw.com/en/75-applying-for-a-job/l-57134545",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Application vocabulary",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What grammatical gender are ALL German nouns ending in -ung, according to DW?",
+       "kind": "choice",
+       "options": [
+        "Feminine (die)",
+        "Masculine (der)",
+        "Neuter (das)",
+        "It varies randomly"
+       ],
+       "answer": "Feminine (die)",
+       "explain": "DW Bewerbung explicitly states: These nouns are always feminine."
+      },
+      {
+       "question": "What does 'befristet' mean in a German job advert?",
+       "kind": "choice",
+       "options": [
+        "Temporary / limited (fixed-term)",
+        "Permanent",
+        "Full-time",
+        "Paid overtime"
+       ],
+       "answer": "Temporary / limited (fixed-term)",
+       "explain": "DW Bewerbungsgespräch defines befristet as temporary; limited."
+      },
+      {
+       "question": "What is 'die Absage' after applying for a job?",
+       "kind": "choice",
+       "options": [
+        "Rejection",
+        "Acceptance / job offer",
+        "Cover letter",
+        "Interview"
+       ],
+       "answer": "Rejection",
+       "explain": "DW Deutschtrainer 75 gives die Absage (rejection) and die Zusage (acceptance)."
+      },
+      {
+       "question": "What does 'belastbar' mean in a job advert's person spec?",
+       "kind": "choice",
+       "options": [
+        "Resilient / able to handle pressure",
+        "Part-time",
+        "Self-employed",
+        "Temporary"
+       ],
+       "answer": "Resilient / able to handle pressure",
+       "explain": "DW Bewerbung translates belastbar as resilient."
+      },
+      {
+       "question": "What is 'der Anhang' when emailing your application?",
+       "kind": "choice",
+       "options": [
+        "Attachment",
+        "Reference letter",
+        "Salary bonus",
+        "Application photo"
+       ],
+       "answer": "Attachment",
+       "explain": "DW Bewerbung defines der Anhang, die Anhänge as attachment."
+      },
+      {
+       "question": "What does 'die Zulage' mean in an advert?",
+       "kind": "choice",
+       "options": [
+        "Allowance; bonus",
+        "Rejection",
+        "Shift work",
+        "Driving licence"
+       ],
+       "answer": "Allowance; bonus",
+       "explain": "DW Bewerbung defines die Zulage, die Zulagen as allowance; bonus."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "Write a 5-line summary in plain English decoding this fictional German advert snippet: 'Teilzeit, Bruttogehalt, Berufserfahrung, teamfähig, Vorstellungsgespräch, Arbeitszeugnis, Anhang'. Also mark which nouns are feminine because of -ung.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Calling about a job, applications and interviews",
+     "minutes": 50,
+     "outcomes": [
+      "List the standard components of German Bewerbungsunterlagen from DW Mein Beruf.",
+      "Name common places to look for German job vacancies from DW Ist die Stelle noch frei?.",
+      "Turn yes/no questions into indirect ob questions and W-questions into polite indirect questions."
+     ],
+     "keyTerms": [
+      {
+       "term": "die Bewerbungsunterlagen",
+       "definition": "DW Mein Beruf: application documents—typically cover letter, chronological tabular CV (with photo and signature, though always check current employer guidance), training certificates and employer references."
+      },
+      {
+       "term": "Indirect question with ob",
+       "definition": "DW Ist die Stelle noch frei?: converts a yes/no question into a subordinate clause starting with ob ('whether/if'), moving the conjugated verb to the end."
+      },
+      {
+       "term": "Indirect W-question",
+       "definition": "DW Bewerbungsgespräch: converts a W-question into a subordinate clause introduced by the W-word, moving the conjugated verb to the end."
+      },
+      {
+       "term": "die Stärke / die Schwäche",
+       "definition": "DW Bewerbungsgespräch: strength / weakness (common interview topic)."
+      }
+     ],
+     "details": "## What goes into German *Bewerbungsunterlagen*\n\nDW's [Mein Beruf](https://learngerman.dw.com/en/mein-beruf/l-37475138) gives a concise overview: \"These days, you usually send your application for a job via email. You rarely send your application in paper form. Whichever way you send it though, the documents should include a cover letter, a résumé, and copies of your training certificate(s) and references.\"\n\nIt describes each part:\n\n- **Cover letter (`Anschreiben`):** \"refers to the job ad. You explain why you are interested in working for the company and summarize your qualifications\".\n- **CV (`Lebenslauf`):** \"a table in which you list your educational and work history chronologically.\" (DW adds it traditionally includes a photo and signature—course note: check each employer's current preference before adding a photo.)\n- **Certificates & references (`Zeugnisse`):** \"official documents in which your former employer confirms your educational or work credentials. You may need to have these documents translated.\"\n- **Final check:** \"You should also let someone look over your application to ensure there are no mistakes.\"\n\n## Where to look for vacancies\n\nDW's [Ist die Stelle noch frei?](https://learngerman.dw.com/en/ist-die-stelle-noch-frei/l-38228687) lists: \"regional and national newspapers, especially in the Saturday papers\", the employment agency, online job portals, sector newsletters, contacts, trade fairs, careers networks like LinkedIn, internships and temp agencies. Useful phone phrases from the same lesson: `sich verbinden lassen` (transfer a call), `jemandem etwas ausrichten` (pass on a message), `jemanden zurückrufen` (call back), `Es geht um …` (it is about …), `dringend` (urgent).\n\n## Interview grammar: indirect *ob* and *W-*questions\n\nIn [Ist die Stelle noch frei?](https://learngerman.dw.com/en/ist-die-stelle-noch-frei/l-38228687), DW converts a **yes/no** interview question using `ob` (if/whether):\n\n- Direct: `„Sind Sie zeitlich flexibel?“`\n- Indirect: `Frau Jansen fragt Ibrahim, ob er zeitlich flexibel ist.` (verb `ist` moves to the end!)\n\nIn [Bewerbungsgespräch](https://learngerman.dw.com/en/bewerbungsgespr%C3%A4ch/l-38224991), DW converts a **W-question** using the W-word:\n\n- Direct: `„Was haben Sie bisher beruflich gemacht?“`\n- Indirect: `Frau Jansen möchte wissen, was Erika bisher beruflich gemacht hat.` (verb `hat` moves to the end!)\n\nAlso remember from *Bewerbungsgespräch*: `die Stärke, die Stärken` (strength), `die Schwäche, die Schwächen` (weakness), `selbstbewusst` (confident), `sich auf etwas vorbereiten` (prepare for something), `jemanden einstellen` (to hire someone).\n\n## Why it matters for jobs\n\n- Even for a quick call asking `Ist die Stelle noch frei?` (Is the position still vacant?), polite German structure stands out immediately.\n- Indirect questions let you report interview questions accurately in notes and follow-ups.\n- Course note: for UK NHS interview prep see built-in *NHS interview skills*, and for personal branding/LinkedIn see reviewed *Networking and personal brand*.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**From a UK public-sector or corporate role:**\n\n1. Build a clean master folder holding copies of your degrees, training certificates and references—German `Bewerbungsunterlagen` expect evidence up front rather than references only after offer.\n2. Prepare two short German bullets for `Stärken` (strengths) and one honest learning point for `Schwäche`.\n\n**Calling about a German role:**\n\n1. Keep a 4-line script: `Guten Tag, hier spricht …`, `Es geht um die Stelle als …`, `Ist die Stelle noch frei?`, `Vielen Dank für Ihre Mühe. Auf Wiederhören!`\n2. Practise answering `Haben Sie Erfahrung im Büro?` and `Sind Sie zeitlich flexibel?` slowly and clearly.\n\n**Daily study habit (10 minutes):**\n\n1. Turn 3 direct interview questions into indirect questions (`Frau Weber möchte wissen, ob / was …`) with the verb at the end.\n",
+     "example": "A made-up candidate, Noor, calls a fictional company to ask if a vacancy is still open, then logs the call.\n\n1. **Opening & reason for call.** `Guten Tag, hier spricht Noor Ali. Es geht um die Stelle als IT-Support. Könnte ich bitte mit Frau Klein sprechen?` Why: exact DW phrases (`Es geht um …`, `Könnte ich bitte …`).\n2. **Check vacancy.** `Ist die Stelle noch frei?` / leave a message (`eine Nachricht hinterlassen`) if unavailable.\n3. **Write down the follow-up note.** `Frau Klein möchte wissen, ob ich Erfahrung im Büro habe und welche Zertifikate ich habe.` Why: `ob` for yes/no question, `welche` for W-question, conjugated verbs (`habe`, `habe`) at the end!",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "Mein Beruf (Nicos Weg A1)",
+       "url": "https://learngerman.dw.com/en/mein-beruf/l-37475138",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "The application",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Ist die Stelle noch frei? (Nicos Weg A2)",
+       "url": "https://learngerman.dw.com/en/ist-die-stelle-noch-frei/l-38228687",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Finding job offers; Indirect questions: ob",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Bewerbungsgespräch (Nicos Weg A2)",
+       "url": "https://learngerman.dw.com/en/bewerbungsgespr%C3%A4ch/l-38224991",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Indirect questions (2)",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How do you turn a direct yes/no question like 'Sind Sie zeitlich flexibel?' into an indirect question?",
+       "kind": "choice",
+       "options": [
+        "Introduce it with ob and move the conjugated verb to the end",
+        "Delete the verb",
+        "Keep the verb in position 2 with no comma",
+        "Put a question mark after the comma"
+       ],
+       "answer": "Introduce it with ob and move the conjugated verb to the end",
+       "explain": "DW Ist die Stelle noch frei? teaches indirect yes/no questions use ob and push the conjugated verb to the end."
+      },
+      {
+       "question": "How does DW describe a German CV (Lebenslauf)?",
+       "kind": "choice",
+       "options": [
+        "A table listing educational and work history chronologically",
+        "An essay of 5 pages",
+        "A list of references only",
+        "A social media profile only"
+       ],
+       "answer": "A table listing educational and work history chronologically",
+       "explain": "DW Mein Beruf says your résumé is a table listing educational and work history chronologically."
+      },
+      {
+       "question": "What does 'jemanden einstellen' mean?",
+       "kind": "choice",
+       "options": [
+        "To hire someone",
+        "To call back",
+        "To transfer a call",
+        "To cancel a meeting"
+       ],
+       "answer": "To hire someone",
+       "explain": "DW Bewerbungsgespräch defines jemanden einstellen as to hire someone; to give someone a job."
+      },
+      {
+       "question": "What does 'die Stärke' mean in a job interview context?",
+       "kind": "choice",
+       "options": [
+        "Strength",
+        "Weakness",
+        "Salary",
+        "Shift"
+       ],
+       "answer": "Strength",
+       "explain": "DW lists die Stärke (strength) and die Schwäche (weakness)."
+      },
+      {
+       "question": "What does 'Es geht um …' mean on a phone call?",
+       "kind": "choice",
+       "options": [
+        "It is about …",
+        "I am late.",
+        "Please repeat.",
+        "Call me back."
+       ],
+       "answer": "It is about …",
+       "explain": "DW Ist die Stelle noch frei? defines Es geht um ... as It is about..."
+      },
+      {
+       "question": "What final check does DW Mein Beruf recommend before sending an application?",
+       "kind": "choice",
+       "options": [
+        "Let someone look over it to ensure there are no mistakes",
+        "Send it without reading",
+        "Always post it by fax",
+        "Leave out certificates"
+       ],
+       "answer": "Let someone look over it to ensure there are no mistakes",
+       "explain": "DW says you should let someone look over your application to ensure there are no mistakes."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "Write a 4-line phone call script asking whether a fictional job is still open (Ist die Stelle noch frei?), and rewrite 'Haben Sie Berufserfahrung?' as an indirect question starting with 'Herr Weber fragt ...'",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Official German course pathways: Integration, BSK and exams",
+     "minutes": 55,
+     "outcomes": [
+      "Explain the structure of a BAMF Integration Course and the DTZ final language test.",
+      "Explain BAMF Berufssprachkurse (BSK) and Job-BSK entry levels, fees (where officially stated), and Nuremberg's regional office.",
+      "Name the recognised A1 and A2 German exams listed on DW's Deine Deutschprüfung pages without guessing unverified prices."
+     ],
+     "keyTerms": [
+      {
+       "term": "Integrationskurs (IK)",
+       "definition": "BAMF integration course combining a language course (600 lesson units in the general course) and an orientation course (100 units), ending with the DTZ and 'Life in Germany' test."
+      },
+      {
+       "term": "DTZ (Deutsch-Test für Zuwanderer)",
+       "definition": "BAMF final language test for integration courses, certifying A2 or B1 overall (100-minute written test + ~15-minute oral test)."
+      },
+      {
+       "term": "Berufssprachkurs (BSK)",
+       "definition": "BAMF vocational language course under Section 45a of the Residence Act, building on integration courses. Basic certificate courses cover A2, B1, B2, C1 and C2."
+      },
+      {
+       "term": "Job-BSK",
+       "definition": "BAMF workplace-tailored occupational language course (100–150 learning sessions of 45 min) for adults at least at A2 who are employed, have a job offer, or are in a job-linked programme."
+      },
+      {
+       "term": "DTB A2 (Deutsch-Test für den Beruf)",
+       "definition": "DW Deine Deutschprüfung A2: final examination of BAMF's A2 special vocational language course."
+      }
+     ],
+     "details": "## BAMF Integration courses (*Integrationskurse*)\n\nFrom BAMF's [Content and stages of the procedure](https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/InhaltAblauf/inhaltablauf-node.html) and [The final examination](https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/Abschlusspruefung/abschlusspruefung-node.html):\n\n- **Total length:** \"The general integration course comprises 700 lesson units\" (600 language + 100 orientation). Fast-track is 500 units (400 language + 100 orientation); special courses may run up to 1,000 lessons (up to 900 language + 100 orientation).\n- **What the language course covers:** work and career, training, health, shopping, media, housing, writing letters and emails, filling in forms, making phone calls and applying for jobs.\n- **DTZ exam format:** \"The written test lasts 100 minutes and consists of listening and reading exercises. You must also write a short letter. The oral part of the test lasts approximately 15 minutes.\" It documents overall skills at **B1 or A2** (to get A2 or B1, you must hit that level in Speaking plus at least one of Hearing/Reading or Writing).\n- Course note: the BAMF exam page also contains older wording about naturalisation residence years; check current German law before relying on naturalisation timelines.\n\n## BAMF Vocational Language Courses (*Berufssprachkurse*, BSK)\n\nFrom BAMF's [Vocational Language Courses](https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/DeutschBeruf/deutsch-beruf-node.html) (dated 13/10/2026) and [Job-BSK](https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/JobBSK/job-bsk-node.html):\n\n- **Who they are for:** \"immigrants from non-EU countries, EU citizens and Germans with a migration background\" who need work-related German.\n- **Certificate levels:** `BSK with target level A2`, `B1`, `B2`, `C1` and `C2`.\n- **Lower entry examples:** BAMF states \"proficiency level A1 for a BSK with the objective of level A2\" and \"proficiency level A2 for a Job-BSK\" (note: A2 and B1 certificate BSKs have specific eligibility rules, such as not having reached B1 despite attending an integration course).\n- **Job-BSK details:** introduced in late January 2024; `100 to 150 learning sessions (1 learning session = 45 minutes)`; includes workplace-specific training and at least 5 individual coaching sessions. No additional final test—completed with a certificate of attendance.\n- **Official BAMF BSK fees (as stated on the BAMF pages):**\n  - \"Employed persons may be exempted from the fee if their gross earnings do not exceed 33% of the annual income threshold of the general statutory pension insurance scheme. The amount increases by 10% each for the first and second eligible child.\"\n  - \"If their income is higher than this, a fee of EUR 2.56 per teaching unit (TU) must be paid. This corresponds to 50% of the refund rate. For a course with 400 TU, this would amount to a fee of EUR 1,024 per participant. The fee may also be paid by the employer.\"\n  - \"If the examination is passed successfully, a refund of 50% of the fee paid may be requested\" (for exam-based BSKs).\n- **Eligibility certificate & Bavaria:** You need a certificate of eligibility (*Teilnahmeberechtigung*) from the employment agency/job centre (if jobseeker/receiving benefits) or a BAMF main office (if employed, in training or in recognition). **Main office Nuremberg** handles the Land of Bavaria!\n\n## Recognised A1 and A2 exams (DW overview)\n\nFrom DW's [Deine Deutschprüfung A1](https://learngerman.dw.com/en/deine-deutschpr%C3%BCfung-a1/s-68305685) and [A2](https://learngerman.dw.com/en/deine-deutschpr%C3%BCfung-a2/s-68305728):\n\n- **A1 adult exams:** `Start Deutsch 1: Goethe-Zertifikat A1 / telc Deutsch A1`, `ÖSD Zertifikat A1` (ages 14+), Switzerland's `fide test`.\n- **A2 adult exams:** `Goethe-Zertifikat A2`, `Start Deutsch 2: telc Deutsch A2`, `ÖSD Zertifikat A2`, `Deutsch-Test für Zuwanderer (DTZ)` (A2/B1), `Deutsch-Test für den Beruf (DTB) A2`.\n- **Course honesty note:** Goethe-Institut exam fee pages returned HTTP 403 during research, so this course does **not** state Goethe, telc or ÖSD exam fees or pass marks. Check the provider's own website directly when you are ready to book.\n\n## Why it matters for jobs\n\n- Official certificates (A2, B1, B2) matter for professional recognition and many German roles.\n- If you are employed in Germany and need work German, asking your employer to check Job-BSK eligibility or pay the EUR 2.56/TU fee can be far cheaper than private classes.\n- Course note: Nuremberg is specifically listed as BAMF's BSK main office for Bavaria—handy if you move there!\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**While still in the UK:**\n\n1. Use DW's free *Deine Deutschprüfung A1* and *A2* practice exercises to get familiar with exam task shapes.\n2. Check directly on Goethe-Institut, telc or ÖSD websites for current local test dates, fees and pass rules before booking.\n\n**After arriving in Germany / Nuremberg:**\n\n1. Check with your local employment agency, job centre or BAMF main office whether you qualify for an Integration Course, BSK or Job-BSK.\n2. Keep any passing exam certificate so you can claim the 50% fee refund if you paid the BSK employee contribution.\n3. Ask a future employer whether they can co-fund or allow release time for a part-time Job-BSK.\n\n**Daily study habit (10 minutes):**\n\n1. Try one practice item from DW *Deine Deutschprüfung A1* once a week so exam formats feel familiar.\n",
+     "example": "A made-up employee, Priya, moves to Nuremberg on a job contract and wants to progress from A2 to better workplace German.\n\n1. **Check eligibility.** Since Priya is already employed with A2 German and not receiving benefits, she asks HR and contacts BAMF's **Main office Nuremberg** (which covers Bavaria) about a certificate of eligibility. Why: exact BAMF rule.\n2. **Compare course type.** A `Job-BSK` runs 100–150 sessions of 45 minutes alongside work, tailored to her actual workplace, with at least 5 coaching sessions. Why: exact BAMF Job-BSK facts.\n3. **Check fee rules.** Priya checks whether her gross earnings are under 33% of the pension threshold; if above, the BSK fee is `EUR 2.56 per teaching unit`, which her employer may pay. Why: exact BAMF fee rule (with 50% refund available on passing exam-based BSKs).",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Vocational Language Courses (BSK)",
+       "url": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/DeutschBeruf/deutsch-beruf-node.html",
+       "source": "BAMF",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Types and Content; Costs; Contact",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Job-BSK: Tailored Language Acquisition in the Workplace",
+       "url": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/JobBSK/job-bsk-node.html",
+       "source": "BAMF",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Scope and Course Size; Registration",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Integration courses: content and stages",
+       "url": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/InhaltAblauf/inhaltablauf-node.html",
+       "source": "BAMF",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "The language course; The orientation course",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Integration courses: the final examination (DTZ)",
+       "url": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/Abschlusspruefung/abschlusspruefung-node.html",
+       "source": "BAMF",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "What can I expect the DTZ to be like?"
+      },
+      {
+       "type": "course",
+       "title": "Deine Deutschprüfung A1",
+       "url": "https://learngerman.dw.com/en/deine-deutschpr%C3%BCfung-a1/s-68305685",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Practice and Information"
+      },
+      {
+       "type": "course",
+       "title": "Deine Deutschprüfung A2",
+       "url": "https://learngerman.dw.com/en/deine-deutschpr%C3%BCfung-a2/s-68305728",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Practice and Information"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many lesson units make up the general BAMF integration course?",
+       "kind": "choice",
+       "options": [
+        "700 lesson units (600 language + 100 orientation)",
+        "400 lesson units total",
+        "1,500 lesson units total",
+        "100 lesson units total"
+       ],
+       "answer": "700 lesson units (600 language + 100 orientation)",
+       "explain": "BAMF says the general integration course comprises 700 lesson units: 600 language + 100 orientation."
+      },
+      {
+       "question": "How long is the written part of the DTZ exam (BAMF)?",
+       "kind": "choice",
+       "options": [
+        "100 minutes",
+        "30 minutes",
+        "240 minutes",
+        "45 minutes"
+       ],
+       "answer": "100 minutes",
+       "explain": "BAMF says the DTZ written test lasts 100 minutes (plus about 15 minutes oral)."
+      },
+      {
+       "question": "What employee fee per teaching unit (TU) does BAMF state for BSK when income exceeds the exemption threshold?",
+       "kind": "choice",
+       "options": [
+        "EUR 2.56 per TU",
+        "EUR 10.00 per TU",
+        "EUR 0.50 per TU",
+        "EUR 5.12 per TU"
+       ],
+       "answer": "EUR 2.56 per TU",
+       "explain": "BAMF states EUR 2.56 per TU (EUR 1,024 for a 400 TU course)."
+      },
+      {
+       "question": "What share of the paid fee can be refunded if a participant passes an exam-based BSK?",
+       "kind": "choice",
+       "options": [
+        "50%",
+        "100%",
+        "10%",
+        "0%"
+       ],
+       "answer": "50%",
+       "explain": "BAMF states a refund of 50% of the fee paid may be requested on passing."
+      },
+      {
+       "question": "Which minimum CEFR level does BAMF require for a Job-BSK?",
+       "kind": "choice",
+       "options": [
+        "A2",
+        "C1",
+        "B2",
+        "None"
+       ],
+       "answer": "A2",
+       "explain": "BAMF says Job-BSK requires at least language level A2 (CEFR)."
+      },
+      {
+       "question": "Which BAMF main office handles BSK eligibility queries for the Land of Bavaria (where Nuremberg is located)?",
+       "kind": "choice",
+       "options": [
+        "Main office Nuremberg",
+        "Main office Hamburg",
+        "Main office Berlin",
+        "Main office Stuttgart"
+       ],
+       "answer": "Main office Nuremberg",
+       "explain": "BAMF lists Main office Nuremberg for the Land of Bavaria."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "Compare the DTZ, BSK (certificate course) and Job-BSK in 3 short sentences: who each is for, how long it is (where stated), and what exam/certificate ends it.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l4",
+     "title": "Your free daily A1–A2 study plan",
+     "minutes": 55,
+     "outcomes": [
+      "Combine free official platforms (DW Learn German, vhs-Lernportal, deutsch.info, deutsch-am-arbeitsplatz.de) into a sustainable weekly routine.",
+      "Know which resources require no sign-in vs an optional free account for tracking progress.",
+      "Use Handbook Germany's practical speaking options (language cafés, tandem partners, public libraries) when practising aloud."
+     ],
+     "keyTerms": [
+      {
+       "term": "vhs-Lernportal",
+       "definition": "Free online learning platform of Germany's adult education centres (Volkshochschulen). Offers free German courses, mobile/PC learning, and Tagesschau in einfacher Sprache (easy-language daily news with NDR)."
+      },
+      {
+       "term": "deutsch.info",
+       "definition": "Multilingual EU-funded free online platform with A1–B2 courses, grammar explanations, media library and practical living/working info for Germany and Austria."
+      },
+      {
+       "term": "Fachstelle berufsbezogenes Deutsch",
+       "definition": "Specialist centre hosting deutsch-am-arbeitsplatz.de, focusing on workplace German, coaching and healthcare/nursing materials (including Fachsprachenprüfung B2 Pflege info and App Ein Tag Deutsch)."
+      },
+      {
+       "term": "Tandem / Sprachcafé",
+       "definition": "Handbook Germany: a tandem partner swaps languages cost-free; a Sprachcafé (language café) is a volunteer-run meetup where beginners and advanced learners practise speaking."
+      }
+     ],
+     "details": "## Your free official toolkit (no paid subscription needed)\n\nEvery resource below was fetched and checked on 2026-12-18:\n\n| Platform | What it gives you | Cost & account note |\n|---|---|---|\n| [DW Nicos Weg A1](https://learngerman.dw.com/en/nicos-weg/c-36519789) & [A2](https://learngerman.dw.com/en/nicos-weg/c-36519797) | Story-based video course, 18 units per level, grammar, vocab, transcripts, final tests (A1 includes *Working life*, *Appointments*, *Health*; A2 includes *Working world*) | `free` (lessons open directly; login optional to save progress) |\n| [DW Deutschtrainer](https://learngerman.dw.com/en/deutschtrainer/c-56705009) | 100 everyday bilingual audio topics (work, phone, email, computers, hospital, public office, applications) | `free` |\n| [DW Artikeltrainer](https://learngerman.dw.com/en/artikeltrainer) | Quick `der/die/das` drill tool | `free` |\n| [DW Profis gesucht – Deutsch im Job](https://learngerman.dw.com/de/profis-gesucht-deutsch-im-job/s-40003247) | Workplace German next step (level B1, in German only) | `free` |\n| [vhs-Lernportal](https://www.vhs-lernportal.de/wws/deutsch.php) | Free courses on phone/tablet/PC, feedback, and *Tagesschau in einfacher Sprache* (Mon–Fri easy-language news with NDR) | `free (account for progress)` (optional!) |\n| [deutsch.info](https://deutsch.info/?hl=en) | EU-funded multilingual A1–B2 courses, grammar, media library and practical Germany/Austria info | `free (free account)` (optional!) |\n| [deutsch-am-arbeitsplatz.de](https://www.deutsch-am-arbeitsplatz.de/) | Specialist workplace German hub (mostly German; strong Pflege/healthcare section and *App Ein Tag Deutsch*) | `free` |\n| [Handbook Germany – Learning German](https://handbookgermany.de/en/learning-german) | Practical guide to free volunteer courses, *Sprachcafés*, tandem partners, mentoring and public libraries | `free` |\n\n## Speaking practice beyond apps\n\nHandbook Germany's [Learning German](https://handbookgermany.de/en/learning-german) highlights low-cost real-world speaking habits:\n\n- **Language cafés (`Sprachcafés`):** \"Here, it does not matter if you are a beginner or an advanced-learner; everyone can take part in these often small groups and speak German with others.\"\n- **Tandem partners:** \"a win-win situation: you learn German, and the other person can learn your language cost-free.\"\n- **Public libraries:** dictionaries, quiet study space and low-priced or free membership.\n- **Core advice:** \"The most important thing when learning a new language is practising. So: Dare to speak German! It is completely normal to make a lot of mistakes at the beginning. But you will still be understood and eventually become more fluent.\"\n\n## Course suggestion: a 20–30 minute daily A1–A2 plan (no burnout)\n\nCourse suggestion tailored to an 8–10 h/week learner balancing a full-time job:\n\n| Day | Focus (20–30 min) | Tool |\n|---|---|---|\n| Mon | 1 *Nicos Weg* lesson (video + grammar + vocab) | DW Nicos Weg A1 (then A2) |\n| Tue | 1 *Deutschtrainer* work topic + 5 min articles | DW Deutschtrainer + Artikeltrainer |\n| Wed | 1 *Nicos Weg* lesson + write 3 sentences using your own made-up office examples | DW Nicos Weg A1/A2 |\n| Thu | Listening: 1 short *Tagesschau in einfacher Sprache* clip or re-listen to Mon/Tue audio | vhs-Lernportal / DW |\n| Fri | Reading & review: decode 1 short advert or review Vidya flashcards | Vidya flashcards + module tables |\n| Sat | Longer session (45–60 min): speak aloud, role-play a call, or try a tandem chat / *Sprachcafé* | Handbook Germany ideas / own script |\n| Sun | Light review (10 min) or rest day | Vidya flashcards |\n\n## Why it matters for jobs\n\n- Short daily exposure beats cramming once a month, especially when preparing for a move or interview while working full time.\n- Note that DW says its *Profis gesucht – Deutsch im Job* starts at **B1**—so finishing *Nicos Weg* A1 and A2 first sets up a smooth bridge into work-specific B1.\n- Course note: also pair your study routine with the companion course *Working in Germany* if you plan to move.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**From a UK NHS/HSC or office role:**\n\n1. Use lunch breaks or commutes for 10 minutes of *Deutschtrainer* audio (no laptop needed).\n2. Keep a tiny A5 notebook or Vidya deck with `article + noun + plural` from every lesson.\n\n**Once in Germany (or preparing for Nuremberg):**\n\n1. Check local public libraries (`bibliotheksportal.de`, mentioned by Handbook Germany) and volunteer *Sprachcafés* for free speaking practice.\n2. Once you finish *Nicos Weg* A1 and A2, take DW's Placement Test and explore *Profis gesucht – Deutsch im Job* (B1) or BAMF's Job-BSK.\n\n**Today's first step (5 minutes):**\n\n1. Bookmark `learngerman.dw.com` and schedule your first 20-minute slot on tomorrow's calendar.\n",
+     "example": "A made-up Band 3 admin, Sam, works 37.5 hours a week and can spare ~3 hours a week for German alongside other Vidya courses.\n\n1. **Keep the core free and open.** Sam uses DW *Nicos Weg* A1 (Mon/Wed) and *Deutschtrainer* audio (Tue/Thu) with zero login required. Why: DW courses are free and open.\n2. **Add one optional tracking portal.** On Saturday, Sam checks *vhs-Lernportal* for *Tagesschau in einfacher Sprache* (easy-language news). Why: vhs-Lernportal states all its courses are free.\n3. **Practise speaking imperfectly.** Sam reads aloud the phone script from Module 2 once a week and looks up online tandem options. Why: Handbook Germany urges \"Dare to speak German!\"—mistakes are normal at the start.\n4. **Review checkpoint.** After 12 weeks, Sam plans to retake DW's Placement Test to see if A1 is solid before jumping to A2.",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "Nicos Weg A1 (course hub)",
+       "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Units 0, 1, 2, 7, 8, 9, 10, 17",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Nicos Weg A2 (course hub)",
+       "url": "https://learngerman.dw.com/en/nicos-weg/c-36519797",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Units 7 and 12 (Working world)",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Deutschtrainer (100 topics)",
+       "url": "https://learngerman.dw.com/en/deutschtrainer/c-56705009",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Work, IT, hospital and public-office topics",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Learning German",
+       "url": "https://handbookgermany.de/en/learning-german",
+       "source": "Handbook Germany",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Language cafes; tandem; online; libraries",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "vhs-Lernportal Deutsch",
+       "url": "https://www.vhs-lernportal.de/wws/deutsch.php",
+       "source": "Deutscher Volkshochschul-Verband",
+       "cost": "free (account for progress)",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Free courses & Tagesschau in einfacher Sprache"
+      },
+      {
+       "type": "course",
+       "title": "deutsch.info (A1–B2)",
+       "url": "https://deutsch.info/?hl=en",
+       "source": "deutsch.info (EU-funded)",
+       "cost": "free (free account)",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Courses, grammar and practical info"
+      },
+      {
+       "type": "article",
+       "title": "Fachstelle berufsbezogenes Deutsch",
+       "url": "https://www.deutsch-am-arbeitsplatz.de/",
+       "source": "Deutsch am Arbeitsplatz",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Workplace and nursing/care resources"
+      },
+      {
+       "type": "course",
+       "title": "Profis gesucht – Deutsch im Job (B1)",
+       "url": "https://learngerman.dw.com/de/profis-gesucht-deutsch-im-job/s-40003247",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Next step after A2 (in German)"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is 'Tagesschau in einfacher Sprache' on vhs-Lernportal?",
+       "kind": "choice",
+       "options": [
+        "Easy-language daily news (Monday to Friday) made with NDR",
+        "A paid B2 exam",
+        "A grammar textbook",
+        "A job board"
+       ],
+       "answer": "Easy-language daily news (Monday to Friday) made with NDR",
+       "explain": "vhs-Lernportal says it shows a new episode Mon–Fri explaining the day's news in simple sentences."
+      },
+      {
+       "question": "Which CEFR level is DW's 'Profis gesucht – Deutsch im Job' aimed at?",
+       "kind": "choice",
+       "options": [
+        "B1 (in German only)",
+        "A1 (in English)",
+        "C2 only",
+        "Below A1"
+       ],
+       "answer": "B1 (in German only)",
+       "explain": "DW's Learn German main page labels Profis gesucht – Deutsch im Job as B1 under offers in German only."
+      },
+      {
+       "question": "Which levels do deutsch.info's four comprehensive online courses cover?",
+       "kind": "choice",
+       "options": [
+        "A1, A2, B1 and B2",
+        "A1 only",
+        "B2 and C1 only",
+        "C1 and C2 only"
+       ],
+       "answer": "A1, A2, B1 and B2",
+       "explain": "deutsch.info states it offers four comprehensive language courses at levels A1, A2, B1 and B2."
+      },
+      {
+       "question": "What is a 'tandem partner' according to Handbook Germany?",
+       "kind": "choice",
+       "options": [
+        "Someone who speaks German well and exchanges language practice with you cost-free",
+        "A paid private tutor",
+        "A government caseworker",
+        "An exam invigilator"
+       ],
+       "answer": "Someone who speaks German well and exchanges language practice with you cost-free",
+       "explain": "Handbook Germany calls it a win-win cost-free language exchange."
+      },
+      {
+       "question": "How many everyday topics does DW's Deutschtrainer cover?",
+       "kind": "choice",
+       "options": [
+        "100",
+        "25",
+        "50",
+        "200"
+       ],
+       "answer": "100",
+       "explain": "DW describes Deutschtrainer as vocabulary and short sentences on 100 everyday topics."
+      },
+      {
+       "question": "What is Handbook Germany's 'Important' advice at the end of its Learning German page?",
+       "kind": "choice",
+       "options": [
+        "Dare to speak German — making mistakes at the beginning is completely normal",
+        "Never speak until you reach C1",
+        "Memorise the dictionary first",
+        "Pay for an intensive course before starting"
+       ],
+       "answer": "Dare to speak German — making mistakes at the beginning is completely normal",
+       "explain": "Handbook Germany says Dare to speak German! It is completely normal to make a lot of mistakes at the beginning."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d4",
+       "question": "Write your own 7-day study schedule (15–30 min/day) mixing DW Nicos Weg, Deutschtrainer, Artikeltrainer, vhs-Lernportal and speaking practice, plus one milestone check date.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 25,
+     "details": "This test covers reading German job adverts (Stellenanzeigen) and -ung nouns, applications and indirect interview questions, BAMF integration/BSK/Job-BSK pathways and exams, and planning free A1–A2 study. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 4 capstone: advert decode + 12-week German-for-work plan",
+       "instructions": "Write a concise one-page capstone with two parts: (1) decode a made-up 6-line German job advert containing Vollzeit or Teilzeit, befristet, Bruttogehalt, Kenntnisse, Berufserfahrung, Anschreiben, Lebenslauf, Arbeitszeugnis and two -ung nouns; (2) write a realistic 12-week free A1–A2 study plan using DW (Nicos Weg, Deutschtrainer, Artikeltrainer), one optional portal (vhs-Lernportal or deutsch.info), speaking practice ideas from Handbook Germany, and when you would look into BAMF BSK/Job-BSK or official exams. Use made-up data only.",
+       "doneWhen": "Both parts are accurate, include umlauts/ß and exact articles, cite real free resources checked in this course, and invent no exam fees or study-hour promises.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which noun in this list is ALWAYS feminine because of its -ung ending?",
+       "kind": "choice",
+       "options": [
+        "die Stellenausschreibung",
+        "der Lebenslauf",
+        "das Arbeitszeugnis",
+        "der Anhang"
+       ],
+       "answer": "die Stellenausschreibung",
+       "explain": "DW teaches all nouns ending in -ung are feminine.",
+       "topic": "Reading Stellenanzeigen and decoding -ung nouns"
+      },
+      {
+       "question": "What is 'die Zusage' in job applications?",
+       "kind": "choice",
+       "options": [
+        "Acceptance / offer",
+        "Rejection",
+        "Cover letter",
+        "Interview"
+       ],
+       "answer": "Acceptance / offer",
+       "explain": "DW Deutschtrainer 75 translates die Zusage as acceptance.",
+       "topic": "Reading Stellenanzeigen and decoding -ung nouns"
+      },
+      {
+       "question": "What does 'die Schicht' / 'der Schichtdienst' mean?",
+       "kind": "choice",
+       "options": [
+        "Shift / shift work",
+        "Part-time",
+        "Holiday pay",
+        "Reference letter"
+       ],
+       "answer": "Shift / shift work",
+       "explain": "DW lists die Schicht (shift) and der Schichtdienst (shift work).",
+       "topic": "Reading Stellenanzeigen and decoding -ung nouns"
+      },
+      {
+       "question": "What is 'der Arbeitgeber'?",
+       "kind": "choice",
+       "options": [
+        "Employer",
+        "Employee",
+        "Applicant",
+        "HR department"
+       ],
+       "answer": "Employer",
+       "explain": "DW Bewerbung gives der Arbeitgeber (employer) and der Arbeitnehmer (employee).",
+       "topic": "Reading Stellenanzeigen and decoding -ung nouns"
+      },
+      {
+       "question": "What does 'teamfähig' mean?",
+       "kind": "choice",
+       "options": [
+        "Team-minded",
+        "Resilient",
+        "Temporary",
+        "Current"
+       ],
+       "answer": "Team-minded",
+       "explain": "DW Bewerbung translates teamfähig as team-minded.",
+       "topic": "Reading Stellenanzeigen and decoding -ung nouns"
+      },
+      {
+       "question": "In 'Frau Jansen möchte wissen, was Erika bisher beruflich gemacht hat.', what type of clause is introduced by 'was'?",
+       "kind": "choice",
+       "options": [
+        "An indirect W-question",
+        "A yes/no ob-question",
+        "A formal greeting",
+        "A modal sentence"
+       ],
+       "answer": "An indirect W-question",
+       "explain": "DW Bewerbungsgespräch teaches indirect W-questions push the conjugated verb to the end.",
+       "topic": "Calling about a job, applications and interviews"
+      },
+      {
+       "question": "Which word means 'to call someone back / return a call'?",
+       "kind": "choice",
+       "options": [
+        "jemanden zurückrufen",
+        "jemanden unterbrechen",
+        "sich verabschieden",
+        "etwas bestehen"
+       ],
+       "answer": "jemanden zurückrufen",
+       "explain": "DW Ist die Stelle noch frei? defines jemanden zurückrufen as to call someone back.",
+       "topic": "Calling about a job, applications and interviews"
+      },
+      {
+       "question": "What does 'die Schwäche' mean in interview prep?",
+       "kind": "choice",
+       "options": [
+        "Weakness",
+        "Strength",
+        "Qualification",
+        "Salary"
+       ],
+       "answer": "Weakness",
+       "explain": "DW Bewerbungsgespräch translates die Schwäche as weakness.",
+       "topic": "Calling about a job, applications and interviews"
+      },
+      {
+       "question": "What does 'die Sprachprüfung' mean?",
+       "kind": "choice",
+       "options": [
+        "Language exam",
+        "Job interview",
+        "Cover letter",
+        "Employment contract"
+       ],
+       "answer": "Language exam",
+       "explain": "DW Ist die Stelle noch frei? defines die Sprachprüfung as language exam.",
+       "topic": "Calling about a job, applications and interviews"
+      },
+      {
+       "question": "Which levels can the DTZ language test certify?",
+       "kind": "choice",
+       "options": [
+        "A2 or B1",
+        "A1 only",
+        "B2 or C1",
+        "C2 only"
+       ],
+       "answer": "A2 or B1",
+       "explain": "BAMF states DTZ documents overall language skills at B1 or A2.",
+       "topic": "Official German course pathways: Integration, BSK and exams"
+      },
+      {
+       "question": "About how long is the oral part of the DTZ exam?",
+       "kind": "choice",
+       "options": [
+        "Approximately 15 minutes",
+        "Approximately 60 minutes",
+        "Approximately 5 minutes",
+        "Approximately 90 minutes"
+       ],
+       "answer": "Approximately 15 minutes",
+       "explain": "BAMF says the oral part lasts approximately 15 minutes.",
+       "topic": "Official German course pathways: Integration, BSK and exams"
+      },
+      {
+       "question": "How many learning sessions (45 min each) does a BAMF Job-BSK comprise?",
+       "kind": "choice",
+       "options": [
+        "100 to 150 learning sessions",
+        "600 learning sessions",
+        "20 learning sessions",
+        "400 learning sessions"
+       ],
+       "answer": "100 to 150 learning sessions",
+       "explain": "BAMF's Job-BSK page states 100 to 150 learning sessions (1 session = 45 minutes).",
+       "topic": "Official German course pathways: Integration, BSK and exams"
+      },
+      {
+       "question": "What total fee does BAMF give as the example for a 400 TU BSK course at EUR 2.56 per TU?",
+       "kind": "choice",
+       "options": [
+        "EUR 1,024",
+        "EUR 256",
+        "EUR 512",
+        "EUR 2,048"
+       ],
+       "answer": "EUR 1,024",
+       "explain": "BAMF states: For a course with 400 TU, this would amount to a fee of EUR 1,024 per participant.",
+       "topic": "Official German course pathways: Integration, BSK and exams"
+      },
+      {
+       "question": "Which exam is the final exam of BAMF's A2 special vocational language course?",
+       "kind": "choice",
+       "options": [
+        "Deutsch-Test für den Beruf (DTB) A2",
+        "Start Deutsch 1",
+        "ÖSD Zertifikat A1",
+        "Fit in Deutsch 1"
+       ],
+       "answer": "Deutsch-Test für den Beruf (DTB) A2",
+       "explain": "DW Deine Deutschprüfung A2 identifies DTB A2 as the final exam of BAMF's A2 special vocational language course.",
+       "topic": "Official German course pathways: Integration, BSK and exams"
+      },
+      {
+       "question": "Does a Job-BSK have an additional final test?",
+       "kind": "choice",
+       "options": [
+        "No — it ends with a detailed certificate of attendance",
+        "Yes — a 3-hour exam",
+        "Yes — DTZ",
+        "Yes — Start Deutsch 2"
+       ],
+       "answer": "No — it ends with a detailed certificate of attendance",
+       "explain": "BAMF's Job-BSK page says there is no additional final test.",
+       "topic": "Official German course pathways: Integration, BSK and exams"
+      },
+      {
+       "question": "Who funds deutsch.info according to its homepage footer?",
+       "kind": "choice",
+       "options": [
+        "The European Union",
+        "A private commercial bank",
+        "The UK government",
+        "A paid subscription club"
+       ],
+       "answer": "The European Union",
+       "explain": "deutsch.info's footer states Funded by the European Union.",
+       "topic": "Your free daily A1–A2 study plan"
+      },
+      {
+       "question": "What do DW's Nicos Weg A1 and A2 each include at the end of their 18 units?",
+       "kind": "choice",
+       "options": [
+        "A Final Test (Final Test A1 / Final Test A2)",
+        "No test",
+        "A paid exam voucher",
+        "Only a podcast"
+       ],
+       "answer": "A Final Test (Final Test A1 / Final Test A2)",
+       "explain": "Both DW Nicos Weg course hubs list 18 units plus Final Test A1 / Final Test A2.",
+       "topic": "Your free daily A1–A2 study plan"
+      },
+      {
+       "question": "What cost does vhs-Lernportal state for its online courses?",
+       "kind": "choice",
+       "options": [
+        "All courses are free (kostenlos)",
+        "EUR 2.56 per lesson",
+        "Paid monthly plan",
+        "Free for 7 days only"
+       ],
+       "answer": "All courses are free (kostenlos)",
+       "explain": "vhs-Lernportal states: Alle unsere Kurse sind kostenlos.",
+       "topic": "Your free daily A1–A2 study plan"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
