@@ -300,6 +300,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/budget-finance/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Networking and personal brand',
+    about: 'Build a confidential work portfolio, protect privacy online, prepare informational chats and mentoring, and tailor your bio, CV and follow-ups for UK and German/EU employers.',
+    modules: [
+      'assets/plans/networking-brand/module-1.json',
+      'assets/plans/networking-brand/module-2.json',
+      'assets/plans/networking-brand/module-3.json',
+      'assets/plans/networking-brand/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,
