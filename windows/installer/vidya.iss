@@ -31,7 +31,9 @@ ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 PrivilegesRequired=lowest
 PrivilegesRequiredOverridesAllowed=dialog
-CloseApplications=yes
+CloseApplications=force
+RestartApplications=no
+CloseApplicationsFilter=*.exe,*.dll
 ; Windows 10 1809 or later (and Windows 11)
 MinVersion=10.0.17763
 
@@ -77,10 +79,31 @@ begin
   end;
 end;
 
+procedure StopRunningVidya;
+var
+  Code: Integer;
+begin
+  if Exec(ExpandConstant('{sys}\cmd.exe'),
+          '/C tasklist /FI "IMAGENAME eq vidya.exe" /NH | find /I "vidya.exe" >nul',
+          '', SW_HIDE, ewWaitUntilTerminated, Code) and (Code = 0) then
+  begin
+    Exec(ExpandConstant('{sys}\taskkill.exe'), '/F /IM vidya.exe',
+         '', SW_HIDE, ewWaitUntilTerminated, Code);
+    Sleep(500);
+  end;
+end;
+
+function PrepareToInstall(var NeedsRestart: Boolean): String;
+begin
+  StopRunningVidya;
+  Result := '';
+end;
+
 procedure CurStepChanged(CurStep: TSetupStep);
 begin
   if CurStep = ssInstall then
   begin
+    StopRunningVidya;
     RemoveOld(HKCU);
     if IsAdminInstallMode then RemoveOld(HKLM);
   end;

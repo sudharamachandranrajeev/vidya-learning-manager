@@ -3,6 +3,7 @@
 ## Unreleased
 
 - **New course: Conscious decision-making at work** (16.5 hours, 4 modules). Spot bias and noise, compare options with options appraisal, weighted criteria and pre-mortems, check data and AI output before relying on it, and choose a career path with a clear head. Every fact is sourced and was checked by a second reviewer.
+- Fixed: the Windows installer now closes any running copy of Vidya (including processes holding its DLLs) before replacing files, avoiding the "DeleteFile failed; code 5" error on `camera_desktop_plugin.dll`.
 
 ## 0.11.0 (2026-12-17)
 
