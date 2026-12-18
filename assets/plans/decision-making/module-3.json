@@ -1,0 +1,773 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Conscious decision-making at work",
+  "goal": "Make decisions on purpose: spot the biases and noise that bend judgement, use simple tools such as options appraisal, weighted criteria and pre-mortems, check data and AI output before you rely on it, and make career choices in the UK or Germany with a clear head.",
+  "overview": {
+   "job": "Anyone who makes or supports decisions at work, in the NHS, HSC, public sector or a company",
+   "personSpec": [
+    "Spots common biases, noise and groupthink, and uses simple decision hygiene",
+    "Writes a SMART objective and a longlist of options that includes business as usual",
+    "Builds a weighted scoring matrix and tests how close the result is",
+    "Runs a pre-mortem and small PDSA tests before big changes",
+    "Checks data, models and AI output, and knows when a human must decide",
+    "Compares job offers and locations on clear criteria and keeps a decision journal"
+   ],
+   "entryLevel": "No experience needed. Helpful if you can use a spreadsheet.",
+   "hours": 16.5,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Offer to write the options section of your team's next business case or lead a pre-mortem before a go-live, and keep your decision journal going.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Deciding with AI and data",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module shows how to decide well with numbers, models and AI. It covers quality analysis from the AQuA Book, reading performance data with NHS England's Making data count, checking AI output with the UK government's AI Playbook and NHS England's ambient scribing guidance, automation bias and AI literacy under the EU AI Act, and the ICO's final guidance on automated decision-making. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "When to trust a model or a number",
+     "minutes": 70,
+     "outcomes": [
+      "Explain verification and validation using the AQuA Book.",
+      "Use the RIGOUR mnemonic to question a piece of analysis.",
+      "Explain why AI models are often black boxes and what that means for trust.",
+      "Read a performance figure without overreacting to natural variation."
+     ],
+     "keyTerms": [
+      {
+       "term": "Verification",
+       "definition": "Checking the analysis meets its specified design requirements (AQuA Book)."
+      },
+      {
+       "term": "Validation",
+       "definition": "Checking the analysis meets the needs of its intended users and the intended use environment (AQuA Book)."
+      },
+      {
+       "term": "RIGOUR",
+       "definition": "A mnemonic in the AQuA Book: Repeatable, Independent, Grounded in reality, Objective, Uncertainty-managed, Robust."
+      },
+      {
+       "term": "Black box model",
+       "definition": "A model whose internal workings are not visible, easily understood or succinctly explained (AQuA Book). AI models are usually considered black box models."
+      },
+      {
+       "term": "Uncertainty",
+       "definition": "The assumptions made in an appraisal that are not fully known (Green Book)."
+      }
+     ],
+     "details": "## Good analysis is fit for purpose\n\nThe UK government's [AQuA Book](https://www.gov.uk/guidance/the-aqua-book) (2025 edition, published 30 July 2025) is guidance on quality analysis. It says: \"The AQuA Book is Government guidance about how to produce robust, fit for purpose analysis. It's for all analysts, analytical managers and commissioners.\"\n\nIts test of quality is simple: \"Quality analysis is fit for the purpose it was commissioned to meet.\"\n\n### Verification and validation\n\nThe AQuA Book separates two checks:\n\n- Verification: \"Verification ensures the analysis meets it specified design requirements.\" In other words, is it built right?\n- Validation: \"Validation ensures the analysis meets the needs of its intended users and the intended use environment.\" In other words, is it the right thing for this use?\n\nCourse note: a spreadsheet can be error-free (verified) and still answer the wrong question (not validated).\n\n### Ask RIGOUR questions\n\nThe AQuA Book offers the mnemonic RIGOUR: Repeatable, Independent, Grounded in reality, Objective, Uncertainty-managed and Robust. For example:\n\n- Repeatable means \"if an approach is repeated the results should be as expected.\"\n- Independent: \"Analysis should be (as far as possible) free of prejudice or bias.\"\n- Uncertainty-managed: \"Uncertainty is identified, managed and communicated throughout the analytical process.\"\n\n### Black boxes\n\nThe AQuA Book says: \"Black box models’ internal workings are not visible, easily understood, or succinctly explained.\" It adds: \"AI models are usually considered black box models.\"\n\n### The decision maker's job\n\nThe AQuA Book is clear that decision makers have a role too: \"It is the responsibility of decision makers to challenge analysts, as well as other members of a project team, on whether uncertainties have been considered, treated appropriately and communicated.\"\n\nThe [Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) defines the terms. Uncertainty: \"The assumptions that are made in an appraisal that are not fully known.\" Risk: \"The effect of uncertainty on objectives.\"\n\n## Reading a performance number\n\nNHS England's [Making data count: strengthening your decisions](https://www.england.nhs.uk/wp-content/uploads/2019/12/making-data-count-strengthening-your-decisions.pdf) shows how a single number can mislead.\n\nOn targets: \"If your target line is in between the process limits be cautious about reacting to success (green) and failure (red) when natural variation may be causing the target to be passed or failed.\"\n\nIt describes a grey assurance icon: \"A grey icon tells you that sometimes the target will be met and sometimes missed due to random variation - in a RAG report this indicator would flip between red and green.\"\n\nOn rolling averages: \"The problem is that it's hard to spot change in a 12-month rolling average.\"\n\n## Five questions before you trust a number\n\nCourse suggestion, built from the sources above:\n\n1. What question was this built to answer, and is that my question? (validation)\n2. Has someone other than the author checked it? (verification and independence)\n3. What are the main assumptions, and how uncertain are they?\n4. Is this a run of data or a single point? Could it be normal variation?\n5. If it is a model or AI, can anyone explain how it reached the answer?\n\n## Why it matters for jobs\n\n- The AQuA Book says it covers \"open-source software, machine learning and Artificial Intelligence (AI)\" as well as spreadsheets. See [The AQuA Book](https://www.gov.uk/guidance/the-aqua-book).\n- Making data count aims to \"strengthen your confidence in using SPC for analysis and effective decision-making\". See [Making data count](https://www.england.nhs.uk/wp-content/uploads/2019/12/making-data-count-strengthening-your-decisions.pdf).\n- Course suggestion: people who can ask good questions of analysis are valuable in any data-rich role, even if they do not build the models themselves. The built-in course *Data skills at work: Excel, Power BI and SQL* covers the building side.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. When a report or model is used for a decision, ask the five questions above.\n2. Ask whether anyone independent has checked the spreadsheet or model.\n3. Ask to see a run chart before reacting to a red or green figure.\n4. Write down the main assumptions in the decision note.\n\n**In a corporate office or start-up:**\n\n1. Treat any dashboard figure as a starting point for questions, not an answer.\n2. Ask for the range or uncertainty, not just a single forecast.\n3. Keep a simple assumptions log for big decisions.\n4. If a model cannot be explained, use it only where an error would be low-impact, or add a human check.\n",
+     "example": "A made-up planning analyst gives a team lead, Priya, a model forecasting next quarter's outpatient demand at 12,400 appointments.\n\n1. **Validate.** Priya checks the model was built to forecast total demand, but she needs demand by specialty. Why: the AQuA Book says validation checks the analysis meets the needs of its intended users.\n2. **Verify independently.** She asks a second analyst to check the formulas. Why: RIGOUR includes Independent, and verification checks the analysis meets its design.\n3. **Ask about uncertainty.** The analyst says the range is 11,000 to 13,800. Priya plans staffing for the range, not one number. Why: the AQuA Book says decision makers should challenge analysts on whether uncertainties were communicated.\n4. **Check the history.** Priya looks at 24 months of demand on an SPC chart, not last month versus this month. Why: Making data count warns that targets between process limits can flip between red and green by chance.\n5. **Record the assumptions.** She notes that the forecast assumes no new clinics open. Why: course suggestion, so the decision can be reviewed if that changes.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "The AQuA Book",
+       "url": "https://www.gov.uk/guidance/the-aqua-book",
+       "source": "Government Analysis Function",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 30,
+       "section": "Chapters 1 and 2",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Making data count: strengthening your decisions",
+       "url": "https://www.england.nhs.uk/wp-content/uploads/2019/12/making-data-count-strengthening-your-decisions.pdf",
+       "source": "NHS England and NHS Improvement",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Using summary icons; Seasonality and rolling averages",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Green Book (2026)",
+       "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+       "source": "HM Treasury",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Chapter 6: Risk and uncertainty"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the AQuA Book's test of quality analysis?",
+       "kind": "choice",
+       "options": [
+        "It is fit for the purpose it was commissioned to meet",
+        "It uses the newest software",
+        "It has no assumptions",
+        "It is long"
+       ],
+       "answer": "It is fit for the purpose it was commissioned to meet",
+       "explain": "The AQuA Book says quality analysis is fit for its commissioned purpose."
+      },
+      {
+       "question": "What does validation check, according to the AQuA Book?",
+       "kind": "choice",
+       "options": [
+        "The analysis meets the needs of its intended users and use environment",
+        "The formulas have no typos",
+        "The file is saved",
+        "The model is cheap"
+       ],
+       "answer": "The analysis meets the needs of its intended users and use environment",
+       "explain": "Verification checks design requirements; validation checks fitness for users and use."
+      },
+      {
+       "question": "What does the U in RIGOUR stand for?",
+       "kind": "choice",
+       "options": [
+        "Uncertainty-managed",
+        "Useful",
+        "Unbiased",
+        "Updated"
+       ],
+       "answer": "Uncertainty-managed",
+       "explain": "Uncertainty is identified, managed and communicated throughout."
+      },
+      {
+       "question": "How does the AQuA Book usually classify AI models?",
+       "kind": "choice",
+       "options": [
+        "As black box models",
+        "As white box models",
+        "As spreadsheets",
+        "As verified by default"
+       ],
+       "answer": "As black box models",
+       "explain": "It says AI models are usually considered black box models."
+      },
+      {
+       "question": "Whose responsibility is it to challenge analysts on uncertainties, according to the AQuA Book?",
+       "kind": "choice",
+       "options": [
+        "Decision makers",
+        "Only auditors",
+        "Only the analysts",
+        "Nobody"
+       ],
+       "answer": "Decision makers",
+       "explain": "It says it is the responsibility of decision makers to challenge analysts."
+      },
+      {
+       "question": "What does a grey assurance icon mean in Making data count?",
+       "kind": "choice",
+       "options": [
+        "The target will sometimes be met and sometimes missed due to random variation",
+        "The target is always met",
+        "The data is missing",
+        "Special cause variation"
+       ],
+       "answer": "The target will sometimes be met and sometimes missed due to random variation",
+       "explain": "In a RAG report this would flip between red and green."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Take one figure from a report you use at work (or a made-up one). Ask the five questions from this lesson and write one line for each answer.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "Checking AI output and avoiding automation bias",
+     "minutes": 70,
+     "outcomes": [
+      "Explain hallucination and why generative AI output must be checked.",
+      "Describe automation bias and the right to override, using the EU AI Act.",
+      "Apply the AI Playbook's idea of meaningful human control.",
+      "Use a five-step routine to check AI output before it is used."
+     ],
+     "keyTerms": [
+      {
+       "term": "Hallucination",
+       "definition": "When a generative AI model responds with information that appears truthful but is actually false (AI Playbook)."
+      },
+      {
+       "term": "Automation bias",
+       "definition": "The tendency to automatically rely or over-rely on the output of an AI system (EU AI Act, Article 14)."
+      },
+      {
+       "term": "Meaningful human control",
+       "definition": "AI Playbook Principle 4: humans validate high-risk decisions influenced by AI and have strategies for meaningful intervention."
+      },
+      {
+       "term": "Statistically informed guess",
+       "definition": "How the AI Playbook says AI outputs should be treated, rather than as facts."
+      }
+     ],
+     "details": "## What generative AI does, and does not, do\n\nThe UK government's [AI Playbook for the UK Government](https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html) (published 10 February 2025) sets out ten principles for using AI safely. It explains why AI output needs checking.\n\nIt says: \"Hallucinations are when the generative AI model responds with information that appears to be truthful but is actually false.\"\n\nIt explains why: \"The models are therefore very good at generating plausible predictions that look correct but may not actually be correct.\" And it warns: \"Fundamentally, generative AI models cannot be trusted to produce factual content.\"\n\nThe Playbook names the human risk too: \"The risk is that overreliance by human operators on the outputs of generative AI models results in misinformation, miscommunication, legal issues and security vulnerabilities.\"\n\n### Treat outputs as guesses\n\nThe Playbook advises: \"You should not treat AI outputs as factual information about the individual, but instead consider these as a ‘statistically informed guess’.\"\n\nAmong its steps: \"Test AI outputs against existing knowledge and expertise during training and testing.\"\n\n## Meaningful human control\n\nThe Playbook's Principle 4 is: \"You have meaningful human control at the right stages\". It explains: \"This includes ensuring that humans validate any high-risk decisions influenced by AI and that you have strategies for meaningful intervention.\"\n\nIt also says: \"Where these risks are too high, you must reconsider if AI should be used at all.\"\n\nPrinciple 6 is about choosing the right tool. You should \"be open to the conclusion that, sometimes, AI is not the best solution for your problem: it may be more easily solved with more established technologies.\"\n\n## Automation bias: the EU view\n\nThe EU AI Act sets rules for high-risk AI systems used in the EU, including Germany. [Article 14 (human oversight)](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14) says people overseeing high-risk AI must be enabled:\n\n- \"to remain aware of the possible tendency of automatically relying or over-relying on the output produced by a high-risk AI system (automation bias), in particular for high-risk AI systems used to provide information or recommendations for decisions to be taken by natural persons;\"\n- \"to decide, in any particular situation, not to use the high-risk AI system or to otherwise disregard, override or reverse the output of the high-risk AI system;\"\n\nCourse note: the EU AI Act Service Desk is run by the European Commission. Its plain-language summaries \"are meant to provide helpful explanation but are not legal binding.\" Always read the article text itself.\n\n## An NHS example: AI scribes\n\nNHS England's [guidance on AI-enabled ambient scribing products](https://www.england.nhs.uk/long-read/guidance-on-the-use-of-ai-enabled-ambient-scribing-products-in-health-and-care-settings/) covers tools that turn consultations into notes. It tells organisations to \"ensure users review and approve any product outputs prior to further actions\". It also asks them to keep \"reinforcing ongoing responsibility for practitioners to review and revise the outputs\".\n\nCourse note: this is NHS England guidance. HSC organisations in Northern Ireland may have their own rules, so check local policy.\n\n## A simple checking routine\n\nCourse suggestion, built from the sources above:\n\n1. Is AI the right tool for this, or is there a simpler, established way?\n2. Check every fact, figure, name and reference against a trusted source.\n3. Ask: would I sign this if I had written it myself?\n4. If the output feeds a decision about a person, a human must review it before it is used.\n5. Note what you checked and what you changed.\n\n## Why it matters for jobs\n\n- The Playbook says it will help \"government departments and public sector organisations harness the power of a wider range of AI technologies safely, effectively, and responsibly.\" See the [AI Playbook](https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html).\n- Under the EU AI Act, organisations using AI must \"take measures to support the development of AI literacy of their staff\". See [Article 4](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4).\n- Course suggestion: being the person who checks AI output carefully, and can explain why, is a strong AI-readiness skill in both the UK and Germany. The built-in course *AI at work, safely* covers safe everyday use.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Use only AI tools your organisation has approved, and never enter patient data into unapproved tools.\n2. Check every AI draft against the source policy or record before it is used.\n3. Never let an AI suggestion decide something about a patient or colleague without a human review.\n4. Report errors you find, so the tool can be improved.\n\n**In a corporate office or start-up:**\n\n1. Write down where AI is used in a process and who checks its output.\n2. Test AI outputs on cases where you already know the answer.\n3. Make it normal to override AI suggestions, and record why.\n4. In Germany and the EU, expect AI literacy training under Article 4 of the EU AI Act.\n",
+     "example": "A made-up admin officer, Tom, uses an approved AI assistant to draft a summary of a new referral policy for the team.\n\n1. **Right tool?** Tom judges a summary draft is a good use, but the final rules must come from the policy itself. Why: the AI Playbook says sometimes AI is not the best solution.\n2. **Check every fact.** Tom compares each line with the policy. One waiting time in the draft is wrong. Why: the Playbook says generative AI cannot be trusted to produce factual content.\n3. **Watch for automation bias.** The draft looks polished, so Tom slows down rather than trusting it. Why: Article 14 of the EU AI Act names automation bias as a risk to stay aware of.\n4. **Override.** Tom corrects the figure and removes a section the AI added that is not in the policy. Why: Article 14 says people must be able to disregard, override or reverse the output.\n5. **Record.** Tom notes at the bottom that the summary was AI-drafted and checked against the policy. Why: course suggestion, so others know what was checked.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Artificial Intelligence Playbook for the UK Government",
+       "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+       "source": "Government Digital Service",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 30,
+       "section": "Principles 4 and 6; hallucinations",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "EU AI Act, Article 14: Human oversight",
+       "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14",
+       "source": "European Commission AI Act Service Desk",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Guidance on the use of AI-enabled ambient scribing products",
+       "url": "https://www.england.nhs.uk/long-read/guidance-on-the-use-of-ai-enabled-ambient-scribing-products-in-health-and-care-settings/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "1.4 Ensure appropriate controls; A2.9 User training; A2.10 Liability"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the AI Playbook say generative AI models cannot be trusted to produce?",
+       "kind": "choice",
+       "options": [
+        "Factual content",
+        "Creative content",
+        "Any text at all",
+        "Summaries"
+       ],
+       "answer": "Factual content",
+       "explain": "It says fundamentally, generative AI models cannot be trusted to produce factual content."
+      },
+      {
+       "question": "How should AI outputs about individuals be treated, according to the AI Playbook?",
+       "kind": "choice",
+       "options": [
+        "As a statistically informed guess",
+        "As verified facts",
+        "As legal decisions",
+        "As confidential secrets"
+       ],
+       "answer": "As a statistically informed guess",
+       "explain": "The Playbook says not to treat them as factual information."
+      },
+      {
+       "question": "What is the AI Playbook's Principle 4?",
+       "kind": "choice",
+       "options": [
+        "You have meaningful human control at the right stages",
+        "You use AI for every task",
+        "You remove humans from decisions",
+        "You buy the cheapest tool"
+       ],
+       "answer": "You have meaningful human control at the right stages",
+       "explain": "That is Principle 4."
+      },
+      {
+       "question": "What does Article 14 of the EU AI Act call the tendency to over-rely on AI output?",
+       "kind": "choice",
+       "options": [
+        "Automation bias",
+        "Anchoring",
+        "Groupthink",
+        "Hallucination"
+       ],
+       "answer": "Automation bias",
+       "explain": "Article 14(4)(b) names automation bias."
+      },
+      {
+       "question": "Under Article 14(4)(d), what must people overseeing high-risk AI be able to do?",
+       "kind": "choice",
+       "options": [
+        "Disregard, override or reverse the output",
+        "Only accept the output",
+        "Change the law",
+        "Delete the system"
+       ],
+       "answer": "Disregard, override or reverse the output",
+       "explain": "They must be able to decide not to use the system or to override its output."
+      },
+      {
+       "question": "What does NHS England's ambient scribing guidance say users should do with outputs?",
+       "kind": "choice",
+       "options": [
+        "Review and approve them prior to further actions",
+        "Send them straight to patients",
+        "Ignore them",
+        "Delete them after a week"
+       ],
+       "answer": "Review and approve them prior to further actions",
+       "explain": "It says to ensure users review and approve any product outputs prior to further actions."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Ask an approved AI tool to summarise a public policy page you know well. Check every fact against the page and list what was wrong, missing or added.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Accountability and the law on automated decisions",
+     "minutes": 70,
+     "outcomes": [
+      "Use the ICO's three questions to spot automated decision-making.",
+      "List what meaningful human involvement needs.",
+      "Keep a decisions log with the AQuA Book fields.",
+      "Explain who stays accountable when AI is used, in the NHS and under the EU AI Act."
+     ],
+     "keyTerms": [
+      {
+       "term": "Automated decision-making (ADM)",
+       "definition": "In the ICO's guidance: a decision based solely on automated processing, with no meaningful human involvement, that has a legal or similarly significant effect on a person."
+      },
+      {
+       "term": "Meaningful human involvement",
+       "definition": "Human involvement that is active, not a token gesture, where the human exercises genuine judgement about the outcome (ICO)."
+      },
+      {
+       "term": "Decisions log",
+       "definition": "A register of decisions that records what, when, why and who made and signed off each one (AQuA Book)."
+      },
+      {
+       "term": "Non-delegable duty of care",
+       "definition": "A duty that stays with the NHS organisation even when it uses a supplier's AI product (NHS England ambient scribing guidance)."
+      },
+      {
+       "term": "AI literacy",
+       "definition": "In this course: the knowledge staff need to use AI systems well. Article 4 of the EU AI Act requires providers and deployers to take measures to support it."
+      }
+     ],
+     "details": "## Who is accountable when a computer helps decide?\n\nCourse note: tools can support decisions, but organisations and people stay accountable. This lesson looks at the UK law on automated decisions, records, and the EU angle.\n\n## UK law: automated decision-making (ADM)\n\nOn 9 December 2026 the Information Commissioner's Office (ICO) published [final guidance on automated decision-making](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/organisations-urged-to-check-whether-they-are-making-automated-decisions/). It said: \"Changes to UK data protection law have made it more straightforward for organisations to innovate responsibly, including by using automation to make decisions without meaningful human involvement.\"\n\nBut: \"If they are using ADM, organisations must have robust safeguards in place to protect people’s rights, including ensuring that people are able to understand and challenge automated decisions.\"\n\n### Three questions\n\nThe ICO says Article 22A-D of the UK GDPR applies if the answer to all three of these is yes:\n\n1. \"Are you using a system to make decisions about people?\"\n2. \"Are those decisions significant, meaning they have a legal or similarly significant effect on the person?\"\n3. \"Are the decisions solely automated, meaning there is no meaningful human involvement?\"\n\nIt warns that \"organisations may be using ADM without realising it, for example to score, rank or prioritise people, decide their eligibility for services or determine how they are treated.\"\n\n### What meaningful human involvement means\n\nThe ICO's page [What does the UK GDPR say about ADM?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/what-does-the-uk-gdpr-say-about-adm/) says that, for meaningful human involvement, a human should:\n\n- \"assess the decision before it is applied to a person;\"\n- \"have the ability to influence the outcome;\"\n- \"have discretion and authority to alter the decision;\"\n- \"have sufficient understanding of the system’s outputs, limitations, and risks in order to exercise their own judgement; and\"\n- \"take into account the relevant information and factors on which the decision is based.\"\n\nIt is firm: \"Ad hoc spot-checking, sample review or system-level quality assurance cannot make unchecked individual decisions non-automated.\"\n\nAnd: \"Meaningful human involvement is unlikely where the human routinely accepts automated outputs without critical assessment, or where practical constraints make departing from automated decisions unrealistic.\"\n\n### Keep a record\n\n\"You should keep a record of how the human was involved in the decision. You should record the information presented to the human decision-maker, the action they took and whether they departed from the automated recommendation.\"\n\nCourse note: the ICO says its guidance \"will inform elements of our upcoming statutory code of practice on AI and ADM, which will be out for consultation in 2027.\" The government's AI Playbook (February 2025) describes the older Article 22 rules, written before the Data (Use and Access) Act 2025. Use the ICO's [current guidance](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/) for the law as it stands.\n\n## Logging decisions\n\nThe [AQuA Book](https://www.gov.uk/guidance/the-aqua-book) describes a decisions log. It says decisions logs should:\n\n- \"describe each decision\"\n- \"set out when it was made\"\n- \"explain why it was made\"\n- \"explain who made the decision and who signed it off\"\n\n## Liability in the NHS\n\nNHS England's [ambient scribing guidance](https://www.england.nhs.uk/long-read/guidance-on-the-use-of-ai-enabled-ambient-scribing-products-in-health-and-care-settings/) warns: \"NHS organisations may still be liable for any claims arising out of the use of AI products particularly if it concerns a non-delegable duty of care between the practitioner and the patient.\"\n\nIt says processes should be \"designed with transparency and traceability in mind to aid in establishing accountability and liability when required\".\n\n## The EU and German angle: AI literacy\n\n[Article 4 of the EU AI Act](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4) says: \"Providers and deployers of AI systems shall take measures to support the development of AI literacy of their staff and other persons dealing with the operation and use of AI systems on their behalf\". It also says: \"This obligation does not require providers or deployers to guarantee any specific level of AI literacy of any individual.\"\n\nCourse note: the Service Desk marks Article 4 as amended. The EU AI Act applies across EU member states, including Germany.\n\n## Why it matters for jobs\n\n- The ICO says ADM is used in \"healthcare, education, financial services and recruitment\". See the [ICO news release](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/organisations-urged-to-check-whether-they-are-making-automated-decisions/).\n- Course suggestion: knowing the three ICO questions lets you spot when a new system needs a data protection review. That is useful in digital, information governance and admin roles. The built-in course *Data protection, information governance and cyber awareness* covers the wider law.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. When a system scores, ranks or flags patients or staff, ask the three ICO questions.\n2. If the answer could be yes, raise it with your information governance team before go-live.\n3. Make sure the person who reviews each output has time, information and authority to change it.\n4. Record what the system suggested, what the human decided and why.\n\n**In a corporate office or start-up:**\n\n1. Keep a simple register of where automated tools make or support decisions about people.\n2. Keep a decisions log for important decisions: what, when, why, who.\n3. Check supplier contracts set out who is responsible if an AI tool is wrong.\n4. In Germany or elsewhere in the EU, check AI literacy training plans under Article 4.\n",
+     "example": "A made-up booking team plans to use a system that flags patients on a waiting list who may no longer need their appointment.\n\n1. **Ask the three questions.** Is it making decisions about people? Yes. Are they significant? Removing someone from a waiting list could be. Are they solely automated? Only if no one reviews them. Why: the ICO says the ADM rules apply if all three answers are yes.\n2. **Design meaningful review.** A validation clerk reviews each flagged patient, can see the full record, has time set aside, and can keep them on the list. Why: the ICO lists assessing before the decision is applied and authority to alter it.\n3. **Avoid rubber-stamping.** The team tracks how often clerks disagree with the flag. If they never do, the team checks whether reviews are real. Why: the ICO says involvement is unlikely to be meaningful if outputs are routinely accepted without critical assessment.\n4. **Keep records.** Each review records what the system suggested, what the clerk decided and why. Why: the ICO says you should record whether the human departed from the automated recommendation.\n5. **Log the go-live decision.** The manager writes a decisions log entry: what was decided, when, why, and who signed it off. Why: the AQuA Book's decisions log fields.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "ICO: Organisations urged to check whether they are making automated decisions",
+       "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/organisations-urged-to-check-whether-they-are-making-automated-decisions/",
+       "source": "Information Commissioner's Office",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "ICO: What does the UK GDPR say about ADM?",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/what-does-the-uk-gdpr-say-about-adm/",
+       "source": "Information Commissioner's Office",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 25,
+       "section": "Meaningful human involvement",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "ICO guidance on automated decision-making",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/",
+       "source": "Information Commissioner's Office",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10
+      },
+      {
+       "type": "article",
+       "title": "EU AI Act, Article 4: AI literacy",
+       "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4",
+       "source": "European Commission AI Act Service Desk",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The AQuA Book",
+       "url": "https://www.gov.uk/guidance/the-aqua-book",
+       "source": "Government Analysis Function",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "Decisions log"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "When does the ICO say Article 22A-D of the UK GDPR applies?",
+       "kind": "choice",
+       "options": [
+        "When the answer to all three of its questions is yes",
+        "Whenever a computer is used",
+        "Only in the private sector",
+        "Only for children"
+       ],
+       "answer": "When the answer to all three of its questions is yes",
+       "explain": "The three questions cover decisions about people, significance and whether they are solely automated."
+      },
+      {
+       "question": "Which activity does the ICO say cannot make unchecked individual decisions non-automated?",
+       "kind": "choice",
+       "options": [
+        "Ad hoc spot-checking",
+        "Assessing each decision before it is applied",
+        "Having authority to alter the decision",
+        "Considering the relevant information"
+       ],
+       "answer": "Ad hoc spot-checking",
+       "explain": "Spot-checking, sample review or system-level QA do not replace meaningful involvement."
+      },
+      {
+       "question": "When does the ICO say meaningful human involvement is unlikely?",
+       "kind": "choice",
+       "options": [
+        "When the human routinely accepts automated outputs without critical assessment",
+        "When the human has authority to change the decision",
+        "When the human sees the full record",
+        "When the human has time to assess"
+       ],
+       "answer": "When the human routinely accepts automated outputs without critical assessment",
+       "explain": "Rubber-stamping is not meaningful involvement."
+      },
+      {
+       "question": "What should be recorded about human involvement, according to the ICO?",
+       "kind": "choice",
+       "options": [
+        "The information presented, the action taken and whether they departed from the recommendation",
+        "Only the final outcome",
+        "Nothing",
+        "Only the system version"
+       ],
+       "answer": "The information presented, the action taken and whether they departed from the recommendation",
+       "explain": "The ICO lists these records."
+      },
+      {
+       "question": "Which is one of the AQuA Book's decisions log fields?",
+       "kind": "choice",
+       "options": [
+        "Who made the decision and who signed it off",
+        "The weather that day",
+        "The software licence cost",
+        "The analyst's salary"
+       ],
+       "answer": "Who made the decision and who signed it off",
+       "explain": "The fields are what, when, why and who."
+      },
+      {
+       "question": "What does Article 4 of the EU AI Act say about AI literacy levels?",
+       "kind": "choice",
+       "options": [
+        "It does not require a guarantee of any specific level for any individual",
+        "Every worker must pass an exam",
+        "It applies only to programmers",
+        "It has been repealed"
+       ],
+       "answer": "It does not require a guarantee of any specific level for any individual",
+       "explain": "The obligation is to take measures to support AI literacy."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Think of a system at work that scores, ranks or flags people (or use a made-up one). Answer the ICO's three questions and write what a meaningful human review would need.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 30,
+     "details": "This test covers trusting models and numbers, checking AI output and automation bias, and accountability and the law on automated decisions. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 3 capstone: an AI and data decision check",
+       "instructions": "Choose a process at work where a report, model or AI tool helps make a decision (or use a made-up one, such as a tool that flags patients for waiting list validation). On one page: answer the five questions for trusting a number; list three checks you would run on the tool's output; answer the ICO's three questions and say whether the ADM rules could apply; describe what a meaningful human review would look like, using the ICO's criteria; and write a decisions log entry (what, when, why, who). Use made-up names and data only.",
+       "doneWhen": "The page covers all five parts, cites a source for each, and includes no real personal data.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who is the AQuA Book for?",
+       "kind": "choice",
+       "options": [
+        "Analysts, analytical managers and commissioners",
+        "Only economists",
+        "Only ministers",
+        "Only auditors"
+       ],
+       "answer": "Analysts, analytical managers and commissioners",
+       "explain": "It says it is for all analysts, analytical managers and commissioners.",
+       "topic": "When to trust a model or a number"
+      },
+      {
+       "question": "What does verification check, according to the AQuA Book?",
+       "kind": "choice",
+       "options": [
+        "That the analysis meets its specified design requirements",
+        "That users like the analysis",
+        "That the budget is approved",
+        "That AI was used"
+       ],
+       "answer": "That the analysis meets its specified design requirements",
+       "explain": "That is verification. Validation checks fitness for users.",
+       "topic": "When to trust a model or a number"
+      },
+      {
+       "question": "What does Independent mean in RIGOUR?",
+       "kind": "choice",
+       "options": [
+        "Analysis should be as far as possible free of prejudice or bias",
+        "The analyst works alone",
+        "The analysis is unpaid",
+        "Nobody checks it"
+       ],
+       "answer": "Analysis should be as far as possible free of prejudice or bias",
+       "explain": "That is the AQuA Book's description.",
+       "topic": "When to trust a model or a number"
+      },
+      {
+       "question": "How does the Green Book define risk?",
+       "kind": "choice",
+       "options": [
+        "The effect of uncertainty on objectives",
+        "Any cost",
+        "A legal penalty",
+        "An unknown supplier"
+       ],
+       "answer": "The effect of uncertainty on objectives",
+       "explain": "That is the Green Book's definition, in the Chapter 6 section on risk and uncertainty.",
+       "topic": "When to trust a model or a number"
+      },
+      {
+       "question": "Why does Making data count warn about 12-month rolling averages?",
+       "kind": "choice",
+       "options": [
+        "It is hard to spot change in them",
+        "They are always wrong",
+        "They are illegal",
+        "They are too volatile"
+       ],
+       "answer": "It is hard to spot change in them",
+       "explain": "11 of 12 data points stay the same from month to month.",
+       "topic": "When to trust a model or a number"
+      },
+      {
+       "question": "If a target line sits between the process limits, what does Making data count advise?",
+       "kind": "choice",
+       "options": [
+        "Be cautious about reacting to success or failure",
+        "Celebrate every green month",
+        "Discipline staff for red months",
+        "Remove the target"
+       ],
+       "answer": "Be cautious about reacting to success or failure",
+       "explain": "Natural variation may cause the target to be passed or failed.",
+       "topic": "When to trust a model or a number"
+      },
+      {
+       "question": "What is a hallucination, according to the AI Playbook?",
+       "kind": "choice",
+       "options": [
+        "Information that appears truthful but is actually false",
+        "A slow response",
+        "A security patch",
+        "A type of chart"
+       ],
+       "answer": "Information that appears truthful but is actually false",
+       "explain": "That is the Playbook's definition.",
+       "topic": "Checking AI output and avoiding automation bias"
+      },
+      {
+       "question": "What does the AI Playbook say overreliance on generative AI can lead to?",
+       "kind": "choice",
+       "options": [
+        "Misinformation, miscommunication, legal issues and security vulnerabilities",
+        "Faster promotions",
+        "Lower costs only",
+        "Nothing"
+       ],
+       "answer": "Misinformation, miscommunication, legal issues and security vulnerabilities",
+       "explain": "The Playbook lists these risks.",
+       "topic": "Checking AI output and avoiding automation bias"
+      },
+      {
+       "question": "What does the Playbook say you must do if AI risks are too high?",
+       "kind": "choice",
+       "options": [
+        "Reconsider if AI should be used at all",
+        "Use more AI",
+        "Hide the risks",
+        "Ask the AI to check itself"
+       ],
+       "answer": "Reconsider if AI should be used at all",
+       "explain": "It says you must reconsider if AI should be used at all.",
+       "topic": "Checking AI output and avoiding automation bias"
+      },
+      {
+       "question": "What does Principle 6 of the AI Playbook say you should be open to?",
+       "kind": "choice",
+       "options": [
+        "That sometimes AI is not the best solution",
+        "That AI is always best",
+        "That humans are not needed",
+        "That cost does not matter"
+       ],
+       "answer": "That sometimes AI is not the best solution",
+       "explain": "A problem may be more easily solved with established technologies.",
+       "topic": "Checking AI output and avoiding automation bias"
+      },
+      {
+       "question": "Why should you read the EU AI Act article text, not just the Service Desk summary?",
+       "kind": "choice",
+       "options": [
+        "The summaries say they are not legal binding",
+        "The summaries are secret",
+        "The text is shorter",
+        "The summaries are in German only"
+       ],
+       "answer": "The summaries say they are not legal binding",
+       "explain": "The Service Desk notes summaries are not legal binding.",
+       "topic": "Checking AI output and avoiding automation bias"
+      },
+      {
+       "question": "What does the AI Playbook suggest testing AI outputs against?",
+       "kind": "choice",
+       "options": [
+        "Existing knowledge and expertise",
+        "Other AI outputs only",
+        "Nothing",
+        "Social media"
+       ],
+       "answer": "Existing knowledge and expertise",
+       "explain": "It says to test outputs against existing knowledge and expertise.",
+       "topic": "Checking AI output and avoiding automation bias"
+      },
+      {
+       "question": "Which is one of the ICO's three questions?",
+       "kind": "choice",
+       "options": [
+        "Are the decisions solely automated?",
+        "Is the system expensive?",
+        "Is the supplier British?",
+        "Does the system use the cloud?"
+       ],
+       "answer": "Are the decisions solely automated?",
+       "explain": "The three are about decisions about people, significance and solely automated.",
+       "topic": "Accountability and the law on automated decisions"
+      },
+      {
+       "question": "Which is a criterion the ICO lists for meaningful human involvement?",
+       "kind": "choice",
+       "options": [
+        "Have discretion and authority to alter the decision",
+        "Approve every output quickly",
+        "Check one case in a hundred",
+        "Have designed the system"
+       ],
+       "answer": "Have discretion and authority to alter the decision",
+       "explain": "Authority to alter is one of the criteria.",
+       "topic": "Accountability and the law on automated decisions"
+      },
+      {
+       "question": "When must human involvement happen, according to the ICO?",
+       "kind": "choice",
+       "options": [
+        "Before the decision is applied to a person",
+        "Only after a complaint",
+        "Once a year",
+        "It does not matter"
+       ],
+       "answer": "Before the decision is applied to a person",
+       "explain": "The ICO says this ensures the human can still influence the outcome.",
+       "topic": "Accountability and the law on automated decisions"
+      },
+      {
+       "question": "What will the ICO's ADM guidance inform?",
+       "kind": "choice",
+       "options": [
+        "A statutory code of practice on AI and ADM, out for consultation in 2027",
+        "A new tax",
+        "The Green Book",
+        "EU law"
+       ],
+       "answer": "A statutory code of practice on AI and ADM, out for consultation in 2027",
+       "explain": "The ICO news release says so.",
+       "topic": "Accountability and the law on automated decisions"
+      },
+      {
+       "question": "What does NHS England say about liability when AI products are used?",
+       "kind": "choice",
+       "options": [
+        "NHS organisations may still be liable, especially for a non-delegable duty of care",
+        "Only the supplier is ever liable",
+        "Nobody is liable",
+        "Patients are liable"
+       ],
+       "answer": "NHS organisations may still be liable, especially for a non-delegable duty of care",
+       "explain": "That is the ambient scribing guidance's warning.",
+       "topic": "Accountability and the law on automated decisions"
+      },
+      {
+       "question": "What does Article 4 of the EU AI Act require providers and deployers to do?",
+       "kind": "choice",
+       "options": [
+        "Take measures to support the AI literacy of their staff",
+        "Ban AI at work",
+        "Test every employee",
+        "Use only EU software"
+       ],
+       "answer": "Take measures to support the AI literacy of their staff",
+       "explain": "Article 4 is about AI literacy.",
+       "topic": "Accountability and the law on automated decisions"
+      },
+      {
+       "question": "Why is the AI Playbook's description of Article 22 out of date?",
+       "kind": "choice",
+       "options": [
+        "It was written before the Data (Use and Access) Act 2025 changes",
+        "It was never correct",
+        "It is about EU law",
+        "It was withdrawn"
+       ],
+       "answer": "It was written before the Data (Use and Access) Act 2025 changes",
+       "explain": "The ICO's guidance reflects the updated rules after the DUAA.",
+       "topic": "Accountability and the law on automated decisions"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,816 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Conscious decision-making at work",
+  "goal": "Make decisions on purpose: spot the biases and noise that bend judgement, use simple tools such as options appraisal, weighted criteria and pre-mortems, check data and AI output before you rely on it, and make career choices in the UK or Germany with a clear head.",
+  "overview": {
+   "job": "Anyone who makes or supports decisions at work, in the NHS, HSC, public sector or a company",
+   "personSpec": [
+    "Spots common biases, noise and groupthink, and uses simple decision hygiene",
+    "Writes a SMART objective and a longlist of options that includes business as usual",
+    "Builds a weighted scoring matrix and tests how close the result is",
+    "Runs a pre-mortem and small PDSA tests before big changes",
+    "Checks data, models and AI output, and knows when a human must decide",
+    "Compares job offers and locations on clear criteria and keeps a decision journal"
+   ],
+   "entryLevel": "No experience needed. Helpful if you can use a spreadsheet.",
+   "hours": 16.5,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Offer to write the options section of your team's next business case or lead a pre-mortem before a go-live, and keep your decision journal going.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. Career decisions",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module applies the course to your own career. It covers knowing yourself and the job market with nidirect, the National Careers Service and the UK Industrial Strategy; weighing offers and locations with Acas, nidirect and the EU's EURES guide to working in Germany; and keeping a decision journal and review habit using the AQuA Book, NHS England's After Action Review questions and the Red Teaming Handbook. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "Know yourself and the market",
+     "minutes": 70,
+     "outcomes": [
+      "Describe your interests, skills, values and preferences using nidirect's approach.",
+      "Use the free National Careers Service skills assessment.",
+      "Explain where demand is higher in Northern Ireland and name the UK's IS-8 sectors.",
+      "Write a list of essential and desirable features for your next job."
+     ],
+     "keyTerms": [
+      {
+       "term": "Career confidence",
+       "definition": "The ability to weigh up the risks and rewards of your choices and make the right decision for you (nidirect)."
+      },
+      {
+       "term": "Transferable skills",
+       "definition": "Abilities, aptitudes and qualities that can be transferred from one job or activity to another (nidirect)."
+      },
+      {
+       "term": "Labour market information",
+       "definition": "Information that highlights trends in employment, such as jobs in demand and jobs with surplus supply (nidirect)."
+      },
+      {
+       "term": "IS-8 sectors",
+       "definition": "The eight growth-driving sectors in the UK Industrial Strategy, from Advanced Manufacturing to Professional and Business Services."
+      }
+     ],
+     "details": "## Career decisions are decisions too\n\nEverything in this course applies to your own career. The Northern Ireland government site nidirect, in [Choosing or changing career](https://www.nidirect.gov.uk/articles/choosing-or-changing-career), puts it this way: \"Career confidence allows you to weigh up the risks and rewards of your choices and make the right decision for you.\"\n\n## Know yourself\n\nnidirect says: \"The first step in making confident decisions is to think about what type of person you are and what you want from work and life.\"\n\nIt suggests you think about your:\n\n- interests\n- skills\n- values\n- preferences\n\nIt adds: \"Finding a career in an environment that suits your interests and fits with your values can help you feel more satisfied in your work.\"\n\nOn skills: \"Don’t limit yourself to just looking for jobs in your skillset as you may miss out on wider options.\" Transferable skills \"are abilities, aptitudes and qualities that can be transferred from one job or activity to another.\"\n\n### A free skills assessment\n\nThe National Careers Service offers [Discover your skills and careers](https://nationalcareers.service.gov.uk/discover-your-skills-and-careers). The assessment \"contains 40 multiple-choice questions\" and \"takes 5 to 10 minutes to complete\". It can help you \"find out what motivates you\".\n\nCourse note: the National Careers Service is England's service. In Northern Ireland, nidirect says the Careers Service provides \"an impartial, all-age careers information, advice and guidance service throughout Northern Ireland.\"\n\n## Know the market\n\nnidirect says: \"Labour market information may help you make decisions by highlighting trends in employment such as jobs that are currently in demand and jobs that have surplus supplies of qualified people.\"\n\n### Where Northern Ireland sees demand\n\nnidirect's [Skills in demand](https://www.nidirect.gov.uk/articles/skills-demand) page says: \"There are job opportunities across all occupational areas in Northern Ireland, but there is higher demand in occupations which include Science, Technology, Engineering and Maths (STEM).\"\n\nIt lists areas that are \"extremely important to the Northern Ireland economy\", including ICT, business and financial services, advanced manufacturing and engineering, and health and life sciences. On engineering it says: \"Mechanical engineers are at the forefront of designing everything from better forms of green energy and zero emission engines to the latest breed of nuclear power stations.\"\n\nIt also points to the Skills Barometer, which \"has information about trends in employment and predicted growth areas in Northern Ireland.\"\n\n### Where UK investment is going\n\nThe UK government's [Industrial Strategy](https://www.gov.uk/government/publications/industrial-strategy) (published 23 June 2025) is \"the 10-year plan to significantly increase business investment in 8 growth-driving sectors\". Its [sector definitions list](https://www.gov.uk/government/publications/industrial-strategy/industrial-strategy-sector-definitions-list) names the 'IS-8' sectors:\n\n- Advanced Manufacturing\n- Clean Energy Industries\n- Creative Industries\n- Defence\n- Digital and Technologies\n- Financial Services\n- Life Sciences\n- Professional and Business Services\n\nCourse suggestion: look for roles where your strengths meet a growing sector. For example, health systems experience overlaps with Life Sciences and Digital and Technologies, and engineering with Advanced Manufacturing and Clean Energy.\n\n## Why it matters for jobs\n\n- nidirect says: \"To fully explore all of your options you should know where the jobs are now and where they are likely to be in the future.\" See [Skills in demand](https://www.nidirect.gov.uk/articles/skills-demand).\n- The Industrial Strategy aims to give businesses \"the certainty and stability needed for long-term investment decisions\". See [Industrial Strategy](https://www.gov.uk/government/publications/industrial-strategy).\n- Course note: the built-in course *Future-proof career roadmap* goes deeper into planning a career path.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In the NHS or HSC:**\n\n1. Use your appraisal to discuss your interests, skills and values with your manager.\n2. Ask about secondments or project work in areas that interest you, such as digital, data or procurement.\n3. Book a free session with the Careers Service in Northern Ireland.\n\n**In a corporate setting or start-up:**\n\n1. Map your skills to the IS-8 sectors and note which ones are growing.\n2. Read job adverts in two sectors and list the skills that appear most often.\n3. Talk to two people already working in a sector before you decide to move into it.\n",
+     "example": "A made-up admin officer, Lena, has an engineering degree, ERP experience and NHS system training experience. She wants to choose a direction for the next five years.\n\n1. **List what matters.** Lena writes down her interests (systems, training people), skills (spreadsheets, procurement, system testing) and values (public service, fairness). Why: nidirect lists interests, skills, values and preferences as the starting point.\n2. **Take the assessment.** She completes the free 40-question skills assessment and notes the career suggestions. Why: the National Careers Service says it helps you find out what motivates you.\n3. **Check demand.** She reads nidirect's Skills in demand page and sees ICT, engineering and health and life sciences listed as important to the Northern Ireland economy. Why: labour market information highlights jobs in demand.\n4. **Check investment.** She matches her skills to the IS-8 sectors: Digital and Technologies, Life Sciences and Advanced Manufacturing. Why: the Industrial Strategy is a 10-year plan to raise investment in those sectors.\n5. **Write essential and desirable features.** Essential: uses systems skills, pays at least her current salary. Desirable: international work. Why: nidirect suggests listing the essential and desirable features of your ideal job.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Choosing or changing career",
+       "url": "https://www.nidirect.gov.uk/articles/choosing-or-changing-career",
+       "source": "nidirect (Northern Ireland government)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Skills in demand",
+       "url": "https://www.nidirect.gov.uk/articles/skills-demand",
+       "source": "nidirect (Northern Ireland government)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Discover your skills and careers",
+       "url": "https://nationalcareers.service.gov.uk/discover-your-skills-and-careers",
+       "source": "National Careers Service",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Industrial Strategy sector definitions list",
+       "url": "https://www.gov.uk/government/publications/industrial-strategy/industrial-strategy-sector-definitions-list",
+       "source": "Department for Business and Trade",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Overview",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Industrial Strategy",
+       "url": "https://www.gov.uk/government/publications/industrial-strategy",
+       "source": "Department for Business and Trade",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Careers (nidirect campaign)",
+       "url": "https://www.nidirect.gov.uk/campaigns/careers",
+       "source": "nidirect (Northern Ireland government)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to nidirect, what does career confidence allow you to do?",
+       "kind": "choice",
+       "options": [
+        "Weigh up the risks and rewards of your choices",
+        "Avoid all risk",
+        "Get promoted automatically",
+        "Skip interviews"
+       ],
+       "answer": "Weigh up the risks and rewards of your choices",
+       "explain": "nidirect says career confidence allows you to weigh up risks and rewards and make the right decision for you."
+      },
+      {
+       "question": "Which four things does nidirect suggest thinking about before looking at specific careers?",
+       "kind": "choice",
+       "options": [
+        "Interests, skills, values and preferences",
+        "Salary, car, house and holidays",
+        "Grades, age, height and hobbies",
+        "Boss, team, office and desk"
+       ],
+       "answer": "Interests, skills, values and preferences",
+       "explain": "These help build a picture of your ideal job."
+      },
+      {
+       "question": "How many questions does the National Careers Service skills assessment contain?",
+       "kind": "choice",
+       "options": [
+        "40",
+        "10",
+        "100",
+        "5"
+       ],
+       "answer": "40",
+       "explain": "It contains 40 multiple-choice questions and takes 5 to 10 minutes."
+      },
+      {
+       "question": "Where does nidirect say there is higher demand in Northern Ireland?",
+       "kind": "choice",
+       "options": [
+        "Occupations which include STEM",
+        "Only retail",
+        "Only hospitality",
+        "Nowhere"
+       ],
+       "answer": "Occupations which include STEM",
+       "explain": "It says there is higher demand in occupations which include Science, Technology, Engineering and Maths."
+      },
+      {
+       "question": "What is the Industrial Strategy?",
+       "kind": "choice",
+       "options": [
+        "A 10-year plan to significantly increase business investment in 8 growth-driving sectors",
+        "A tax on businesses",
+        "An NHS workforce plan",
+        "An EU law"
+       ],
+       "answer": "A 10-year plan to significantly increase business investment in 8 growth-driving sectors",
+       "explain": "That is how the government describes it."
+      },
+      {
+       "question": "Which of these is one of the IS-8 sectors?",
+       "kind": "choice",
+       "options": [
+        "Life Sciences",
+        "Tourism",
+        "Retail",
+        "Agriculture"
+       ],
+       "answer": "Life Sciences",
+       "explain": "The IS-8 include Life Sciences, Digital and Technologies, Advanced Manufacturing and others."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "Write your interests, skills, values and preferences (three each). Then match your skills to two IS-8 sectors and two Northern Ireland demand areas.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Weighing offers and locations: UK or Germany",
+     "minutes": 70,
+     "outcomes": [
+      "Compare job offers with a weighted matrix that includes staying put.",
+      "Check a UK offer letter against the Acas list.",
+      "Explain how written terms timing differs between Great Britain and Northern Ireland.",
+      "Name the key German rules on right to work, recognition, pay, hours and leave from EURES."
+     ],
+     "keyTerms": [
+      {
+       "term": "Conditional job offer",
+       "definition": "An offer with conditions the person must meet before employment, for example suitable references or a health check (Acas)."
+      },
+      {
+       "term": "Unconditional job offer",
+       "definition": "An offer with no conditions. Acas says withdrawing it could be against the law."
+      },
+      {
+       "term": "Written statement of employment particulars",
+       "definition": "A written statement of the main terms of a job. In Northern Ireland, nidirect says you are entitled to it within two months of starting work."
+      },
+      {
+       "term": "Skilled Immigration Act",
+       "definition": "German law that opens the labour market to skilled workers from outside the EU (EURES). Its new rules came into force in stages between November 2023 and 1 June 2024 (BMAS)."
+      },
+      {
+       "term": "Recognition of qualifications",
+       "definition": "Official acceptance of a foreign qualification; EURES says it can play a vital role in the decision to work in another EU country."
+      }
+     ],
+     "details": "## Compare offers on the same footing\n\nCourse note: a job offer is an options appraisal. Use Module 2's tools: include staying where you are (business as usual), agree criteria and weights before you look at the offers, and score each option.\n\n[Choosing or changing career](https://www.nidirect.gov.uk/articles/choosing-or-changing-career) on nidirect lists things to consider: \"location\", \"salary\", \"the job market\", \"work enjoyment\" and \"work-life balance\". It also warns about career changes: think about \"a decrease in income\", \"a change of status/ responsibility/ prestige\" and \"a change in lifestyle and location\".\n\n## What a UK job offer should contain\n\nAcas says in [Offering someone a job](https://www.acas.org.uk/recruitment/offering-someone-a-job): \"You can make a job offer verbally, but it's better in writing to avoid misunderstandings later on.\"\n\nIt says an offer letter should include:\n\n- \"the job title\"\n- \"whether it's a 'conditional job offer' – if you have any conditions they must meet before you employ them, for example suitable references or a health check\"\n- \"the terms – including salary, hours, benefits, pension arrangements, holiday entitlement and the location of work\"\n- \"start date and any probationary period\"\n\nOn withdrawal: \"If you did not include any conditions as part of the job offer, it's known as an unconditional job offer. Withdrawing it could be against the law.\"\n\n### Written terms: Great Britain and Northern Ireland differ\n\nAcas says employers in its guidance \"must provide this on or before the person's first day of work\" (the written statement of employment particulars).\n\nnidirect's [Employment contracts](https://www.nidirect.gov.uk/articles/employment-contracts) page for Northern Ireland says you are \"entitled to a written statement of the main terms within two months of starting work.\"\n\nCourse suggestion: before you resign from your current job, get the new offer in writing and check every item on the Acas list.\n\n## Working in Germany: what to know\n\nEURES (European Employment Services), which describes itself as the \"European Job Mobility portal\", publishes [Living and working conditions: Germany](https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en). Key points it states:\n\n### Right to work\n\n- \"Nationals of countries outside the EU, EEA or Switzerland, referred to as third-country nationals, need a residence document (visa, residence permit, EU Blue Card, settlement permit, EU permanent residence permit) in order to enter Germany and remain there for the purposes of taking up employment.\"\n- EURES says the Skilled Immigration Act \"has been in force in Germany since 1 November 2023.\" Course note: Germany's Federal Ministry of Labour and Social Affairs (BMAS) says the changes came into force in stages, in November 2023 and on 1 March and 1 June 2024. See [Fachkräfteeinwanderungsgesetz](https://www.bmas.de/DE/Arbeit/Migration-und-Arbeit/Rechtliches-zu-Einreise-Arbeitsmarktzugang-und-Absicherung/Fachkraefteeinwanderungsgesetz/fachkraefteeinwanderungsgesetz.html) (in German).\n- \"An equivalent qualification and a firm job offer are necessary in order to grant a residence document for the purpose of taking up employment.\"\n- \"It is also possible to obtain a visa for a limited period of time, for the purpose of obtaining full professional recognition or to look for a job or training position.\"\n\n### Recognition of qualifications\n\n\"The possibility of obtaining recognition of one’s qualifications and competences can play a vital role in the decision to take up work in another EU country.\" EURES says the Federal Employment Agency's Service Center for Professional Recognition (ZSBA) gives advice \"to foreign nationals hoping to obtain recognition of their professional qualifications\".\n\n### Pay, hours and leave\n\n- The statutory minimum wage is \"EUR 13.90 gross per hour as of 1 January 2026\". Course note: the German federal government says it rises to EUR 14.60 gross per hour on 1 January 2027. See [Mindestlohn steigt 2027 auf 14,60 Euro](https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010) (in German).\n- \"At present, the average set working week for full-time employment varies between 38 and 40 hours, depending on the collective wage agreement.\"\n- \"The statutory minimum entitlement to leave is 24 working days per year\". Also: \"Collective agreements stipulate leave of 30 working days for most employees.\"\n- If there is no written contract, the employer must set out the main working conditions in writing \"no later than one month after the agreed start of employment\".\n\nCourse note: EURES gives national rules. For a city such as Nuremberg, check local factors yourself, such as rent, commuting and the language used at work. Course suggestion: put language and recognition risk in your criteria, not just pay.\n\n## Why it matters for jobs\n\n- EURES says the Skilled Immigration Act \"opens up the labour market to skilled workers from countries outside the European Union (EU).\" See [Living and working conditions: Germany](https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en).\n- Acas says you \"should ask the applicant to confirm in writing they've accepted the job.\" See [Offering someone a job](https://www.acas.org.uk/recruitment/offering-someone-a-job).\n- Course suggestion: people who compare offers on clear criteria negotiate better, because they know what matters most to them.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**Moving within the NHS or HSC:**\n\n1. Compare the new role with your current one, including pension, leave and flexible working.\n2. Check any conditions in the offer (references, checks) before you resign.\n3. Ask HR when you will receive your written statement.\n\n**Moving to a company or to Germany:**\n\n1. Build a weighted matrix with five criteria and agree weights before scoring.\n2. For Germany, check your right to work, recognition of your qualifications and the language needed.\n3. Compare net pay after rent and travel, not just gross salary.\n4. Run a pre-mortem: imagine the move went wrong a year from now and list why.\n",
+     "example": "A made-up professional, Sam, has two offers and the option to stay. All figures are made up.\n\n1. **Include business as usual.** Options: stay in the current Belfast role, a digital trainer role in Belfast, or an ERP analyst role in Nuremberg. Why: the Green Book keeps BAU as a benchmark, and Module 2 applies the same idea.\n2. **Set weights first.** Pay after living costs 25%, career growth 25%, family and support 20%, language and recognition risk 15% (higher score means lower risk), work-life balance 15%. Why: weights are agreed before looking at scores, so the favourite offer does not shape them.\n3. **Score 0 to 100.** Stay: 55, 40, 90, 100, 70. Belfast trainer: 50, 60, 90, 90, 70. Nuremberg analyst: 75, 85, 40, 40, 80. Why: a performance matrix scores each option on each criterion.\n4. **Calculate.** Stay = 13.75 + 10 + 18 + 15 + 10.5 = 67.25. Belfast trainer = 12.5 + 15 + 18 + 13.5 + 10.5 = 69.5. Nuremberg analyst = 18.75 + 21.25 + 8 + 6 + 12 = 66. Why: a simple weighted average.\n5. **Notice it is close.** A small change in weights could flip the result, so Sam gathers more evidence: checks recognition of the qualification and the language used at work, and asks for both offers in writing. Why: EURES says recognition can play a vital role in the decision, and Acas says offers are better in writing.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Offering someone a job",
+       "url": "https://www.acas.org.uk/recruitment/offering-someone-a-job",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Employment contracts",
+       "url": "https://www.nidirect.gov.uk/articles/employment-contracts",
+       "source": "nidirect (Northern Ireland government)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Written statements",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Living and working conditions: Germany",
+       "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en",
+       "source": "EURES (European Commission)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 30,
+       "section": "Moving to another country; Working conditions",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Why does Acas say a job offer is better in writing?",
+       "kind": "choice",
+       "options": [
+        "To avoid misunderstandings later on",
+        "Because verbal offers are illegal",
+        "To save money",
+        "Because email is faster"
+       ],
+       "answer": "To avoid misunderstandings later on",
+       "explain": "Acas says you can offer verbally, but writing avoids misunderstandings."
+      },
+      {
+       "question": "Which of these should a job offer letter include, according to Acas?",
+       "kind": "choice",
+       "options": [
+        "Start date and any probationary period",
+        "The manager's home address",
+        "The other candidates' names",
+        "The company's share price"
+       ],
+       "answer": "Start date and any probationary period",
+       "explain": "Acas lists start date and probationary period among the contents."
+      },
+      {
+       "question": "In Northern Ireland, when does nidirect say you are entitled to a written statement of the main terms?",
+       "kind": "choice",
+       "options": [
+        "Within two months of starting work",
+        "Before you apply",
+        "After one year",
+        "Never"
+       ],
+       "answer": "Within two months of starting work",
+       "explain": "nidirect says within two months. Acas's guidance for its area says on or before the first day."
+      },
+      {
+       "question": "What does EURES say Germany's Skilled Immigration Act does?",
+       "kind": "choice",
+       "options": [
+        "It opens up the labour market to skilled workers from countries outside the EU",
+        "It sets the statutory minimum wage",
+        "It sets the statutory minimum leave",
+        "It sets the length of the working week"
+       ],
+       "answer": "It opens up the labour market to skilled workers from countries outside the EU",
+       "explain": "EURES says the Act \"opens up the labour market to skilled workers from countries outside the European Union (EU).\""
+      },
+      {
+       "question": "What does EURES say is necessary to grant a residence document for employment?",
+       "kind": "choice",
+       "options": [
+        "An equivalent qualification and a firm job offer",
+        "Fluent German only",
+        "A UK passport",
+        "A degree from an EU university"
+       ],
+       "answer": "An equivalent qualification and a firm job offer",
+       "explain": "That is what EURES states for third-country nationals."
+      },
+      {
+       "question": "What is the statutory minimum leave in Germany, according to EURES?",
+       "kind": "choice",
+       "options": [
+        "24 working days per year",
+        "10 working days",
+        "40 working days",
+        "No minimum"
+       ],
+       "answer": "24 working days per year",
+       "explain": "EURES also says collective agreements give 30 working days for most employees."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "Build a weighted matrix for two real or made-up offers plus staying put, with five criteria. Show the weighted averages and say what extra evidence you would need if the result is close.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Your decision journal and review habit",
+     "minutes": 70,
+     "outcomes": [
+      "Keep a decision journal using the AQuA Book decisions log fields.",
+      "Review a decision with the four After Action Review questions.",
+      "Set up a personal board of advisers to avoid groupthink.",
+      "Write a career action plan with a back-up plan."
+     ],
+     "keyTerms": [
+      {
+       "term": "Decision journal",
+       "definition": "In this course: a private record of big decisions made at the time, reviewed later to learn from them."
+      },
+      {
+       "term": "After Action Review (AAR)",
+       "definition": "A structured facilitated discussion of an event to understand why the outcome differed from that expected and what the learning is (NHS England PSIRF guidance)."
+      },
+      {
+       "term": "Evaluation",
+       "definition": "Assessing an intervention after it has been approved and implemented (Green Book)."
+      },
+      {
+       "term": "Personal board",
+       "definition": "In this course: three to five trusted people outside your usual group whom you ask for honest views before big decisions."
+      },
+      {
+       "term": "Career action plan",
+       "definition": "A plan that details your specific goal and the tasks needed to reach it (nidirect)."
+      }
+     ],
+     "details": "## Keep a decision journal\n\nCourse note: a decision journal is a private notebook where you record big decisions when you make them, then review them later. It helps you learn from your own decisions instead of relying on memory.\n\nThe [AQuA Book](https://www.gov.uk/guidance/the-aqua-book) describes a decisions log for analysis. Its fields work well for personal decisions too. Decisions logs should:\n\n- \"describe each decision\"\n- \"set out when it was made\"\n- \"explain why it was made\"\n- \"explain who made the decision and who signed it off\"\n\nIts assumptions log adds that you should \"quantify its effect and reliability\" for each assumption.\n\nCourse suggestion: for each big career decision, write one page with these headings:\n\n1. The decision and the date.\n2. The options I considered, including staying put.\n3. Why I chose this one, and what I assumed.\n4. What I expect to happen in 6 and 12 months.\n5. Who I talked to.\n\n## Review: compare what happened with what you expected\n\nNHS England's patient safety guidance [Guide to responding proportionately to patient safety incidents](https://www.england.nhs.uk/wp-content/uploads/2022/08/b1465-3-guide-to-responding-proportionately-to-patient-safety-incidents-v1.3.pdf) describes After Action Review (AAR): \"AAR is a structured facilitated discussion of an event, the outcome of which gives individuals involved in the event understanding of why the outcome differed from that expected and the learning to assist improvement.\"\n\nIt uses four questions:\n\n1. \"What was the expected outcome/expected to happen?\"\n2. \"What was the actual outcome/what actually happened?\"\n3. \"What was the difference between the expected outcome and the event?\"\n4. \"What is the learning?\"\n\nCourse note: AAR was designed for teams, but the four questions work for a personal review of a decision too.\n\nThe [Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) makes the same split for public projects: \"Appraisal is concerned with assessing a proposal as it is developed, before it is approved and implemented. Evaluation involves assessing an intervention after it has been approved and implemented.\"\n\nCourse suggestion: judge a decision by the quality of your thinking at the time, not only by the outcome. A good decision can have a bad outcome through bad luck, and the other way round.\n\n## A personal board of advisers\n\nModule 1 showed how groups can fall into groupthink. The [Red Teaming Handbook](https://www.gov.uk/government/publications/a-guide-to-red-teaming) advises: \"Team members should be encouraged to discuss ideas with trusted people outside of the group.\" And: \"Where possible, outside experts should be included in meetings.\"\n\nCourse suggestion: build a small personal board of three to five people you trust, from different backgrounds, for example a former manager, a peer in another sector, a careers adviser and a friend who will challenge you. Ask them for honest views before big decisions.\n\nnidirect suggests: \"Talk through your ideas with your family and friends.\" In Northern Ireland, the Careers Service offers impartial advice.\n\n## Plan, with a back-up\n\nnidirect says: \"A good career action plan will detail your specific goal, along with the tasks to be completed, such as job-shadowing, training requirements and drafting a CV, to achieve that goal.\"\n\nIt also says: \"Having a back-up plan means you’ll have some ideas for what to do if your first job choice doesn’t work out.\"\n\n## Why it matters for jobs\n\n- nidirect says: \"With confidence comes resilience, so even if things do go wrong, you won’t feel like giving up.\" See [Choosing or changing career](https://www.nidirect.gov.uk/articles/choosing-or-changing-career).\n- Course suggestion: a decision journal gives you ready-made stories for interviews about judgement, learning and change.\n- Course note: the built-in course *NHS interview skills* helps you turn these stories into interview answers.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In the NHS or HSC:**\n\n1. Keep a short decision log for work decisions you own, using the AQuA Book fields.\n2. After a go-live or change, run a 20-minute review with the four AAR questions.\n3. Bring your career action plan to your appraisal.\n\n**In a corporate setting or start-up:**\n\n1. Keep a decisions log for each project, so new team members can see why choices were made.\n2. Review big decisions after 3 and 12 months against what you expected.\n3. Ask a mentor outside your team to challenge your plans.\n4. Keep a back-up option open until the new path is secure.\n",
+     "example": "A made-up professional, Ravi, decided six months ago to take a project support role instead of staying in a booking team.\n\n1. **Read the journal entry.** Six months ago Ravi wrote: decision, date, options (stay, project role, retrain), reasons, and the assumption that the role would include system testing. Why: the AQuA Book says a decisions log should describe each decision, when, why and who.\n2. **Ask what was expected.** Ravi expected to lead testing on one system within six months. Why: AAR question 1 is what was expected to happen.\n3. **Ask what happened.** Ravi led testing on two small changes but not a whole system. Why: AAR question 2 is what actually happened.\n4. **Find the difference and the learning.** The assumption about system testing was only half right. Next time Ravi will ask at interview for examples of recent work in the role. Why: AAR questions 3 and 4 are the difference and the learning.\n5. **Check with the board.** Ravi shares the review with a former manager and a friend in another sector. They agree the move was sound and suggest a testing qualification. Why: the Red Teaming Handbook says to discuss ideas with trusted people outside the group.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Guide to responding proportionately to patient safety incidents",
+       "url": "https://www.england.nhs.uk/wp-content/uploads/2022/08/b1465-3-guide-to-responding-proportionately-to-patient-safety-incidents-v1.3.pdf",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "After action review (AAR)",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Patient safety learning response toolkit",
+       "url": "https://www.england.nhs.uk/publication/patient-safety-learning-response-toolkit/",
+       "source": "NHS England",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "The AQuA Book",
+       "url": "https://www.gov.uk/guidance/the-aqua-book",
+       "source": "Government Analysis Function",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Assumptions log and decisions log",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Choosing or changing career",
+       "url": "https://www.nidirect.gov.uk/articles/choosing-or-changing-career",
+       "source": "nidirect (Northern Ireland government)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Develop a career action plan",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Red Teaming Handbook (3rd Edition)",
+       "url": "https://assets.publishing.service.gov.uk/media/61702155e90e07197867eb93/20210625-Red_Teaming_Handbook.pdf",
+       "source": "Ministry of Defence (Development, Concepts and Doctrine Centre)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 5,
+       "section": "5.38 Mindguarding"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which is one of the AQuA Book's decisions log fields?",
+       "kind": "choice",
+       "options": [
+        "Explain why it was made",
+        "The colour of the file",
+        "The weather",
+        "The room number"
+       ],
+       "answer": "Explain why it was made",
+       "explain": "The fields are describe, when, why, and who made and signed off."
+      },
+      {
+       "question": "What is the first AAR question?",
+       "kind": "choice",
+       "options": [
+        "What was the expected outcome?",
+        "Who is to blame?",
+        "How much did it cost?",
+        "What is the learning?"
+       ],
+       "answer": "What was the expected outcome?",
+       "explain": "The AAR starts with what was expected to happen."
+      },
+      {
+       "question": "What is the last AAR question?",
+       "kind": "choice",
+       "options": [
+        "What is the learning?",
+        "Who should be disciplined?",
+        "What was expected?",
+        "What happened?"
+       ],
+       "answer": "What is the learning?",
+       "explain": "AAR ends with the learning."
+      },
+      {
+       "question": "How does the Green Book define evaluation?",
+       "kind": "choice",
+       "options": [
+        "Assessing an intervention after it has been approved and implemented",
+        "Assessing a proposal before approval",
+        "Setting objectives",
+        "Writing a business case"
+       ],
+       "answer": "Assessing an intervention after it has been approved and implemented",
+       "explain": "Appraisal is before; evaluation is after."
+      },
+      {
+       "question": "What does the Red Teaming Handbook advise team members to do with ideas?",
+       "kind": "choice",
+       "options": [
+        "Discuss them with trusted people outside of the group",
+        "Keep them secret",
+        "Only share them with the leader",
+        "Post them online"
+       ],
+       "answer": "Discuss them with trusted people outside of the group",
+       "explain": "This is one of its mindguarding steps."
+      },
+      {
+       "question": "Why does nidirect suggest having a back-up plan?",
+       "kind": "choice",
+       "options": [
+        "So you have ideas if your first job choice doesn't work out",
+        "To confuse employers",
+        "To avoid making any decision",
+        "Because it is the law"
+       ],
+       "answer": "So you have ideas if your first job choice doesn't work out",
+       "explain": "That is nidirect's reason."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "Write a decision journal entry for a real or made-up career decision using the five headings. Name three people for your personal board and write one back-up option.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 30,
+     "details": "This test covers knowing yourself and the market, weighing offers and locations in the UK and Germany, and keeping a decision journal and review habit. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 4 capstone: a conscious career decision pack",
+       "instructions": "Pick a real or made-up career choice, such as staying in your current role, moving to a digital role in Northern Ireland, or moving to a role in Nuremberg. Write: your interests, skills, values and preferences; a weighted matrix with at least three options (including staying put), five criteria and the weighted averages; a check of one offer letter against the Acas list (use a made-up offer); the German right-to-work, recognition and working-conditions points that apply, from EURES; a decision journal entry with the five headings; and the names of roles (not real people) for a personal board. Use made-up figures only.",
+       "doneWhen": "The pack has all six parts, the arithmetic is correct, staying put is included, and every rule cited has a source.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to nidirect, what is the first step in making confident decisions?",
+       "kind": "choice",
+       "options": [
+        "Think about what type of person you are and what you want from work and life",
+        "Apply for every job",
+        "Ask for a pay rise",
+        "Move abroad"
+       ],
+       "answer": "Think about what type of person you are and what you want from work and life",
+       "explain": "nidirect says this is the first step.",
+       "topic": "Know yourself and the market"
+      },
+      {
+       "question": "What does nidirect warn about limiting yourself to jobs in your skillset?",
+       "kind": "choice",
+       "options": [
+        "You may miss out on wider options",
+        "It is always best",
+        "It is illegal",
+        "It guarantees success"
+       ],
+       "answer": "You may miss out on wider options",
+       "explain": "It suggests looking into new sectors which might suit you.",
+       "topic": "Know yourself and the market"
+      },
+      {
+       "question": "How long does the National Careers Service skills assessment take?",
+       "kind": "choice",
+       "options": [
+        "5 to 10 minutes",
+        "2 hours",
+        "1 day",
+        "1 week"
+       ],
+       "answer": "5 to 10 minutes",
+       "explain": "It may take longer with a screen reader.",
+       "topic": "Know yourself and the market"
+      },
+      {
+       "question": "Who provides impartial, all-age careers guidance in Northern Ireland, according to nidirect?",
+       "kind": "choice",
+       "options": [
+        "The Careers Service",
+        "The Industrial Strategy",
+        "Acas",
+        "EURES"
+       ],
+       "answer": "The Careers Service",
+       "explain": "nidirect describes the Careers Service this way.",
+       "topic": "Know yourself and the market"
+      },
+      {
+       "question": "Which of these is NOT one of the IS-8 sectors?",
+       "kind": "choice",
+       "options": [
+        "Hospitality",
+        "Clean Energy Industries",
+        "Creative Industries",
+        "Defence"
+       ],
+       "answer": "Hospitality",
+       "explain": "The IS-8 are Advanced Manufacturing, Clean Energy Industries, Creative Industries, Defence, Digital and Technologies, Financial Services, Life Sciences, and Professional and Business Services.",
+       "topic": "Know yourself and the market"
+      },
+      {
+       "question": "What does nidirect suggest you list about your ideal job?",
+       "kind": "choice",
+       "options": [
+        "Its essential and desirable features",
+        "Its office furniture",
+        "Your colleagues' salaries",
+        "Nothing"
+       ],
+       "answer": "Its essential and desirable features",
+       "explain": "nidirect suggests a list of essential and desirable features.",
+       "topic": "Know yourself and the market"
+      },
+      {
+       "question": "Which item does Acas say an offer letter should include?",
+       "kind": "choice",
+       "options": [
+        "Whether it is a conditional job offer",
+        "The interview scores of other candidates",
+        "Your bank details",
+        "The employer's tax return"
+       ],
+       "answer": "Whether it is a conditional job offer",
+       "explain": "Acas lists this, with examples such as references or a health check.",
+       "topic": "Weighing offers and locations: UK or Germany"
+      },
+      {
+       "question": "What does Acas say about withdrawing an unconditional job offer?",
+       "kind": "choice",
+       "options": [
+        "It could be against the law",
+        "It is always allowed",
+        "It needs a doctor's note",
+        "It must be done by phone"
+       ],
+       "answer": "It could be against the law",
+       "explain": "Acas says this and suggests contacting its helpline if unsure.",
+       "topic": "Weighing offers and locations: UK or Germany"
+      },
+      {
+       "question": "When does Acas say the written statement must be given?",
+       "kind": "choice",
+       "options": [
+        "On or before the person's first day of work",
+        "Within one year",
+        "After probation",
+        "Only on request"
+       ],
+       "answer": "On or before the person's first day of work",
+       "explain": "That is Acas's guidance. nidirect gives two months for Northern Ireland.",
+       "topic": "Weighing offers and locations: UK or Germany"
+      },
+      {
+       "question": "What can a limited-period German visa be used for, according to EURES?",
+       "kind": "choice",
+       "options": [
+        "Obtaining full professional recognition or looking for a job",
+        "Tourism only",
+        "Studying only",
+        "Nothing"
+       ],
+       "answer": "Obtaining full professional recognition or looking for a job",
+       "explain": "EURES describes this option.",
+       "topic": "Weighing offers and locations: UK or Germany"
+      },
+      {
+       "question": "What is Germany's statutory minimum wage as of 1 January 2026, according to EURES?",
+       "kind": "choice",
+       "options": [
+        "EUR 13.90 gross per hour",
+        "EUR 10.00 gross per hour",
+        "EUR 20.00 gross per hour",
+        "There is none"
+       ],
+       "answer": "EUR 13.90 gross per hour",
+       "explain": "EURES states this figure. The German federal government says it rises to EUR 14.60 gross per hour on 1 January 2027.",
+       "topic": "Weighing offers and locations: UK or Germany"
+      },
+      {
+       "question": "What is the average set full-time working week in Germany, according to EURES?",
+       "kind": "choice",
+       "options": [
+        "Between 38 and 40 hours",
+        "Between 30 and 32 hours",
+        "Between 45 and 50 hours",
+        "Exactly 35 hours"
+       ],
+       "answer": "Between 38 and 40 hours",
+       "explain": "It depends on the collective wage agreement.",
+       "topic": "Weighing offers and locations: UK or Germany"
+      },
+      {
+       "question": "Which German body gives advice on recognition of foreign professional qualifications?",
+       "kind": "choice",
+       "options": [
+        "The Service Center for Professional Recognition (ZSBA)",
+        "The Industrial Strategy Council",
+        "Acas",
+        "The ICO"
+       ],
+       "answer": "The Service Center for Professional Recognition (ZSBA)",
+       "explain": "EURES says the ZSBA is at the Federal Employment Agency.",
+       "topic": "Weighing offers and locations: UK or Germany"
+      },
+      {
+       "question": "When two offers score close in a weighted matrix, what should you do?",
+       "kind": "choice",
+       "options": [
+        "Gather more evidence and use judgement",
+        "Pick the higher number without thinking",
+        "Reject both",
+        "Ask the employers to decide"
+       ],
+       "answer": "Gather more evidence and use judgement",
+       "explain": "A small change in weights could flip a close result.",
+       "topic": "Weighing offers and locations: UK or Germany"
+      },
+      {
+       "question": "Which AAR question asks about the gap?",
+       "kind": "choice",
+       "options": [
+        "What was the difference between the expected outcome and the event?",
+        "What is the learning?",
+        "Who was there?",
+        "What did it cost?"
+       ],
+       "answer": "What was the difference between the expected outcome and the event?",
+       "explain": "That is the third AAR question.",
+       "topic": "Your decision journal and review habit"
+      },
+      {
+       "question": "What does the AQuA Book say an assumptions log should quantify?",
+       "kind": "choice",
+       "options": [
+        "The assumption's effect and reliability",
+        "The analyst's hours",
+        "The number of pages",
+        "The cost of software"
+       ],
+       "answer": "The assumption's effect and reliability",
+       "explain": "Assumption logs should quantify effect and reliability.",
+       "topic": "Your decision journal and review habit"
+      },
+      {
+       "question": "How does the Green Book describe appraisal compared with evaluation?",
+       "kind": "choice",
+       "options": [
+        "Appraisal is before approval; evaluation is after implementation",
+        "They are the same",
+        "Evaluation comes first",
+        "Appraisal is only for private companies"
+       ],
+       "answer": "Appraisal is before approval; evaluation is after implementation",
+       "explain": "The Green Book separates them this way.",
+       "topic": "Your decision journal and review habit"
+      },
+      {
+       "question": "What does the Red Teaming Handbook suggest about outside experts?",
+       "kind": "choice",
+       "options": [
+        "Where possible, they should be included in meetings",
+        "They should never be consulted",
+        "They should replace the team",
+        "They should only be emailed"
+       ],
+       "answer": "Where possible, they should be included in meetings",
+       "explain": "This is one of its mindguarding steps.",
+       "topic": "Your decision journal and review habit"
+      },
+      {
+       "question": "What does nidirect say a good career action plan details?",
+       "kind": "choice",
+       "options": [
+        "Your specific goal and the tasks to achieve it",
+        "Only your salary",
+        "Only your CV",
+        "Your manager's goals"
+       ],
+       "answer": "Your specific goal and the tasks to achieve it",
+       "explain": "Tasks can include job-shadowing, training and drafting a CV.",
+       "topic": "Your decision journal and review habit"
+      },
+      {
+       "question": "In this course, how should you judge a past decision?",
+       "kind": "choice",
+       "options": [
+        "By the quality of the thinking at the time, not only the outcome",
+        "Only by the outcome",
+        "By how others reacted",
+        "By how fast it was made"
+       ],
+       "answer": "By the quality of the thinking at the time, not only the outcome",
+       "explain": "A good decision can have a bad outcome through bad luck.",
+       "topic": "Your decision journal and review habit"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

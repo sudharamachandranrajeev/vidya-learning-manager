@@ -1,0 +1,899 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Conscious decision-making at work",
+  "goal": "Make decisions on purpose: spot the biases and noise that bend judgement, use simple tools such as options appraisal, weighted criteria and pre-mortems, check data and AI output before you rely on it, and make career choices in the UK or Germany with a clear head.",
+  "overview": {
+   "job": "Anyone who makes or supports decisions at work, in the NHS, HSC, public sector or a company",
+   "personSpec": [
+    "Spots common biases, noise and groupthink, and uses simple decision hygiene",
+    "Writes a SMART objective and a longlist of options that includes business as usual",
+    "Builds a weighted scoring matrix and tests how close the result is",
+    "Runs a pre-mortem and small PDSA tests before big changes",
+    "Checks data, models and AI output, and knows when a human must decide",
+    "Compares job offers and locations on clear criteria and keeps a decision journal"
+   ],
+   "entryLevel": "No experience needed. Helpful if you can use a spreadsheet.",
+   "hours": 16.5,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Offer to write the options section of your team's next business case or lead a pre-mortem before a go-live, and keep your decision journal going.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Tools for better decisions",
+   "kind": "course",
+   "hours": 4.5,
+   "summary": "This module gives you practical decision tools: options appraisal and business cases from HM Treasury's Green Book and Better Business Cases NI, weighted criteria from the government's multi-criteria analysis manual, expected value and switching values, pre-mortems and devil's advocacy from the Red Teaming Handbook, and small tests and evidence from the NHS PDSA guide and the CIPD. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Options appraisal and business cases",
+     "minutes": 60,
+     "outcomes": [
+      "Describe the four stages of appraisal in the Green Book.",
+      "Write a SMART objective and a longlist that includes business as usual and a do minimum.",
+      "Rate option choices green, amber or red with recorded reasons.",
+      "Name the five cases of the Five Case Model and say what Better Business Cases NI is."
+     ],
+     "keyTerms": [
+      {
+       "term": "Appraisal",
+       "definition": "The process of assessing the costs, benefits and risks of different options for achieving government objectives (Green Book)."
+      },
+      {
+       "term": "Business as usual (BAU)",
+       "definition": "The outcome expected if current arrangements continue and the proposal is not implemented (Green Book). It is always kept as a benchmark."
+      },
+      {
+       "term": "Do minimum",
+       "definition": "The option that just achieves the proposal's objectives and goes no further (Green Book)."
+      },
+      {
+       "term": "Critical success factors",
+       "definition": "The attributes that any potential option must have to deliver the objectives successfully (Green Book)."
+      },
+      {
+       "term": "Five Case Model",
+       "definition": "A framework for business cases with five cases: strategic, economic, commercial, financial and management (Green Book)."
+      }
+     ],
+     "details": "## What options appraisal is\n\nHM Treasury's [The Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) says: \"The Green Book is the UK government’s guidance on appraisal, the process of assessing the costs, benefits and risks of different options for achieving government objectives.\"\n\nIt is clear about its limits: \"The Green Book does not set these objectives or make policy decisions.\" It gives advice to the people who decide. Course note: the same habits work for any team choosing between options, in the public sector or in a company.\n\nThe Green Book applies across the UK: \"The Green Book has been adopted by the devolved governments in Scotland, Wales and Northern Ireland.\"\n\n## The four stages\n\nThe Green Book sets out four stages of appraisal:\n\n1. Rationale and objectives\n2. Generating options and longlist appraisal\n3. Shortlist appraisal\n4. Identifying the preferred option\n\n### Objectives first\n\nObjectives \"must be specific, measurable, achievable, realistic and time-limited (SMART).\"\n\n### Business as usual is always an option\n\nThe Green Book defines business as usual (BAU) as \"the outcome that is expected if current arrangements continue and the proposal is not implemented.\"\n\nBAU always stays in the comparison: \"The exception is the ‘business as usual’, which must always be taken forward to shortlist appraisal. It acts as a benchmark against which other options are compared.\"\n\nIt also describes a do minimum, \"the option that just achieves the proposal’s objectives and goes no further in generating additional benefits.\" This shows whether other options add real value or \"simply add unnecessary features\".\n\n### Think wide, then narrow\n\n\"A sufficiently broad longlist helps to avoid thinking too narrowly and reduces the risk of overlooking better options for achieving those objectives.\"\n\nCritical success factors are \"the attributes that any potential option must have in order to deliver the objectives successfully.\"\n\n## The options framework filter\n\nThe Green Book recommends, but does not mandate, a tool called the options framework filter. It works through five categories in turn: scope, solution, delivery, implementation and funding. For example, implementation choices \"might include an initial pilot, a phased rollout or a rapid implementation approach.\"\n\nEach option choice is rated:\n\n- \"Green: The option choice in its category that best meets the critical success factors.\"\n- \"Amber: An option choice that meets the critical success factors, but not as well as the green-rated option choice.\"\n- \"Red: An option choice that does not meet the critical success factors. Red option choices are rejected and not given further consideration.\"\n\n\"Practitioners must record the reason for each rating in a brief paragraph, explaining the underlying evidence, assumptions and sources.\"\n\n## The Five Case Model\n\nThe Green Book says a business case \"is the information needed to make a decision on a public sector spending proposal.\" Business cases use the Five Case Model:\n\n| Case | What it asks (from the Green Book's Table 2) |\n|---|---|\n| Strategic | The rationale and objectives |\n| Economic | The longlist and shortlist, and the option with best value for money |\n| Commercial | How the inputs will be sourced, and who manages the risks |\n| Financial | Whether the proposal is affordable |\n| Management | The practical arrangements for delivery |\n\n## Proportionate effort\n\n\"Green Book guidance should be used proportionately.\" It adds: \"The effort involved in developing a proposal should correlate to its scale, cost, complexity and risk.\"\n\n## The Northern Ireland angle\n\nIn Northern Ireland, the Department of Finance publishes [Better Business Cases NI](https://www.finance-ni.gov.uk/topics/better-business-cases-ni). It says: \"It is the primary guidance for NI Departments on the development and review of business cases.\"\n\nThe principles apply to all proposals that involve spending or saving public money. \"There are no exceptions to this general requirement.\" But: \"It is always vital to apply proportionate effort.\"\n\n## Why it matters for jobs\n\n- The Green Book says it \"is not just for economists but for all those involved in spending proposals\". See [The Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026).\n- Better Business Cases NI says business cases support \"objective, evidence-based decisions\". See [Better Business Cases NI](https://www.finance-ni.gov.uk/topics/better-business-cases-ni).\n- Course suggestion: having helped write the options section of a business case is useful for project, procurement and digital roles. The built-in course *ERP and procurement* covers buying, and *PRINCE2 and project qualifications* covers delivery.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Before proposing a change, write the problem and one SMART objective.\n2. List at least five options, including business as usual and a do minimum.\n3. Rate each option green, amber or red against two or three critical success factors, with one sentence of reasons each.\n4. Ask your manager whether a business case template applies (for HSC bodies, the Better Business Cases NI pro formas).\n\n**In a corporate office or start-up:**\n\n1. Use the five cases as a checklist for any proposal: why, which option, how we buy it, can we afford it, who delivers it.\n2. Always show what happens if you do nothing.\n3. Keep the effort proportionate: one page for a small change, a full case for a big one.\n4. Record the reasons for each rating so the decision can be reviewed later.\n",
+     "example": "A made-up HSC admin team wants to cut the time patients wait on the phone to book appointments.\n\n1. **Set a SMART objective.** Cut the average phone wait from 9 minutes to 4 minutes by 30 June. Why: the Green Book says objectives must be SMART.\n2. **Write a longlist.** Business as usual, a do minimum (move one staff member to phones at peak times), online booking, a call-back service, and extended phone hours. Why: a broad longlist avoids thinking too narrowly.\n3. **Rate the options.** Against the critical success factors (meets the objective, affordable, deliverable by June), extended hours is rated red because no budget exists. Why: red option choices do not meet the critical success factors.\n4. **Record reasons.** The team writes one sentence on the evidence for each rating. Why: the Green Book says practitioners must record the reason for each rating.\n5. **Keep BAU on the shortlist.** The shortlist is BAU, do minimum, call-back and online booking. Why: BAU acts as a benchmark for comparison.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "The Green Book (2026)",
+       "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+       "source": "HM Treasury",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 25,
+       "section": "Chapters 2, 3 and 5",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Better Business Cases NI",
+       "url": "https://www.finance-ni.gov.uk/topics/better-business-cases-ni",
+       "source": "Department of Finance (Northern Ireland)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the Green Book say it does NOT do?",
+       "kind": "choice",
+       "options": [
+        "Set objectives or make policy decisions",
+        "Give guidance on appraisal",
+        "Describe the Five Case Model",
+        "Explain optimism bias"
+       ],
+       "answer": "Set objectives or make policy decisions",
+       "explain": "The Green Book does not set objectives or make policy decisions. It supports advice to decision makers."
+      },
+      {
+       "question": "Which option must always be taken forward to shortlist appraisal?",
+       "kind": "choice",
+       "options": [
+        "Business as usual",
+        "The cheapest option",
+        "The do maximum",
+        "The option the manager prefers"
+       ],
+       "answer": "Business as usual",
+       "explain": "BAU must always be taken forward. It acts as a benchmark."
+      },
+      {
+       "question": "What does a sufficiently broad longlist help to avoid?",
+       "kind": "choice",
+       "options": [
+        "Thinking too narrowly",
+        "Spending money",
+        "Recording reasons",
+        "Talking to stakeholders"
+       ],
+       "answer": "Thinking too narrowly",
+       "explain": "The Green Book says a broad longlist helps avoid thinking too narrowly and overlooking better options."
+      },
+      {
+       "question": "In the options framework filter, what happens to an option choice rated red?",
+       "kind": "choice",
+       "options": [
+        "It is rejected and not given further consideration",
+        "It becomes the preferred option",
+        "It is kept as a benchmark",
+        "It is scored again later"
+       ],
+       "answer": "It is rejected and not given further consideration",
+       "explain": "The Green Book says: \"Red option choices are rejected and not given further consideration.\" Red means the option choice does not meet the critical success factors."
+      },
+      {
+       "question": "Which case in the Five Case Model is concerned with affordability?",
+       "kind": "choice",
+       "options": [
+        "The financial case",
+        "The commercial case",
+        "The strategic case",
+        "The management case"
+       ],
+       "answer": "The financial case",
+       "explain": "The Green Book says the financial case is concerned with the affordability of the proposal."
+      },
+      {
+       "question": "What does Better Business Cases NI say about effort?",
+       "kind": "choice",
+       "options": [
+        "It is always vital to apply proportionate effort",
+        "Every case needs the same effort",
+        "Small cases need no evidence",
+        "Effort is optional"
+       ],
+       "answer": "It is always vital to apply proportionate effort",
+       "explain": "The page says effort for a small expenditure is very much less than for a major programme."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Pick a small problem at work. Write one SMART objective and a longlist of five options, including business as usual and a do minimum.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Weighted criteria and expected value",
+     "minutes": 60,
+     "outcomes": [
+      "Build a performance matrix and spot dominated options.",
+      "Score options 0 to 100 and combine them with weights into a weighted average.",
+      "Calculate a simple expected value and explain its limits.",
+      "Use sensitivity analysis and a switching value to test a result."
+     ],
+     "keyTerms": [
+      {
+       "term": "Performance matrix",
+       "definition": "A table in which each row describes an option and each column describes performance against a criterion (Multi-criteria analysis manual)."
+      },
+      {
+       "term": "Dominance",
+       "definition": "When one option performs at least as well as another on all criteria and strictly better on at least one (Multi-criteria analysis manual)."
+      },
+      {
+       "term": "Weighted average",
+       "definition": "Scores multiplied by criterion weights and added up; the most common way to combine scores (Multi-criteria analysis manual)."
+      },
+      {
+       "term": "Expected value",
+       "definition": "Each possible value multiplied by its probability, with the results summed (Green Book)."
+      },
+      {
+       "term": "Switching value",
+       "definition": "The value a key variable would need to change to for an option to stop representing value for money (Green Book)."
+      }
+     ],
+     "details": "## When there is more than one thing that matters\n\nMost real decisions involve trade-offs: cost against quality, speed against risk. The UK government manual [Multi-criteria analysis: a manual](https://www.gov.uk/government/publications/multi-criteria-analysis-manual-for-making-government-policy) (published January 2009) explains a simple, open way to handle this.\n\nIt makes a striking point: \"Nearly all decisions imply some form of weighting system, though perhaps implicit, and not necessarily consistent.\" Course note: writing the weights down makes them visible and open to challenge.\n\n## The performance matrix\n\nThe manual says a performance matrix is a table \"in which each row describes an option and each column describes the performance of the options against each criterion.\"\n\n### Dominance: a quick first check\n\n\"Dominance occurs when one option performs at least as well as another on all criteria and strictly better than the other on at least one criterion.\" Dominated options can usually be dropped.\n\n## Scoring and weighting\n\nThe manual describes two stages:\n\n1. Scoring. \"In practice, scales extending from 0 to 100 are often used, where 0 represents a real or hypothetical least preferred option, and 100 is associated with a real or hypothetical most preferred option.\"\n2. Weighting. Weights show how much each criterion matters compared with the others.\n\nThen: \"The most common way to combine scores on criteria, and relevant weights between criteria, is to calculate a simple weighted average of scores.\"\n\nThese are called \"compensatory MCA techniques, since low scores on one criterion may be compensated by high scores on another.\"\n\nCourse note: you can build this in a spreadsheet. Put options in rows, criteria in columns, weights in a row at the top, and use a SUMPRODUCT formula. The built-in course *Data skills at work: Excel, Power BI and SQL* covers the formulas.\n\n## Expected value: putting a number on uncertainty\n\nThe [Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) explains expected value. You list the values a cost or benefit might take and give each a probability. \"Each value is then multiplied by its associated probability, and those resulting figures are then summed together.\"\n\nIt warns: \"The calculation of expected values means estimating probabilities. This is often challenging and subjective.\" It suggests using evidence: probabilities \"could be predicted by looking at historical data.\"\n\n## Testing the answer: sensitivity and switching values\n\nThe Green Book says: \"Sensitivity analysis tests how changes in key assumptions might affect the results of a proposal.\"\n\n\"A switching value is the value that a key variable would need to change to such that an option stops representing value for money.\"\n\nCourse suggestion: for weighted criteria, ask how far a weight would have to move before the winner changes. If a small change flips the result, the decision is close and needs more evidence or judgement.\n\n### Do not hide behind one number\n\nThe Green Book says: \"Practitioners should not make judgements on value for money using BCR thresholds.\" (BCR means benefit-cost ratio.) It also notes that \"A high-reward but high-risk option may not offer the best value for money if decision makers are particularly risk-averse.\"\n\n## Why it matters for jobs\n\n- The manual says it \"provides guidance for Government officials and other practitioners\" and that its techniques \"are increasingly being used in the UK and in other countries.\" See [Multi-criteria analysis: a manual](https://www.gov.uk/government/publications/multi-criteria-analysis-manual-for-making-government-policy).\n- Course suggestion: a clear scoring matrix is a common tool in tender evaluation, supplier selection and shortlisting. It helps in procurement, project and analyst roles, and is easy to explain at interview.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Agree criteria and weights with the team before anyone scores options.\n2. Score each option 0 to 100 on each criterion, with a one-line reason.\n3. Remove dominated options first.\n4. Show how much a weight would need to change to flip the result.\n5. In procurement, follow your organisation's tender evaluation rules, which take priority.\n\n**In a corporate office or start-up:**\n\n1. Use a shared spreadsheet matrix for vendor, tool or hire decisions.\n2. Use expected value for uncertain savings or sales, and write down where the probabilities came from.\n3. Present the range, not just the central number.\n4. Say plainly if the decision is close.\n",
+     "example": "A made-up outpatient team compares three ways to remind patients of appointments. All numbers are made up.\n\n1. **Set weights.** Cost 30%, reach (how many patients get the reminder) 40%, staff time saved 30%. Why: the manual says nearly all decisions imply some weighting, so make it explicit.\n2. **Score 0 to 100.** Text reminders: cost 60, reach 90, staff time 80. Phone calls: cost 30, reach 80, staff time 20. Letters (business as usual): cost 90, reach 50, staff time 60. Why: the manual describes 0 to 100 scales.\n3. **Check dominance.** Text reminders score higher than phone calls on every criterion, so phone calls are dominated and dropped. Why: the manual's definition of dominance.\n4. **Calculate weighted averages.** Text: 0.3×60 + 0.4×90 + 0.3×80 = 78. Letters: 0.3×90 + 0.4×50 + 0.3×60 = 65. Why: the manual says a simple weighted average is the most common way to combine scores.\n5. **Find the switching point.** Keeping reach and staff time in the same 4:3 ratio, the cost weight would have to rise from 30% to just over 51% before letters win. Why: the Green Book uses switching values to ask what would make the preferred option less attractive than another shortlisted option.\n6. **Add expected value.** The team thinks text reminders could cut missed appointments by 200 a year (probability 0.6), 50 (0.3) or 0 (0.1). Expected value = 120 + 15 + 0 = 135 fewer missed appointments. Why: the Green Book's method multiplies each value by its probability and sums them.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Multi-criteria analysis: a manual",
+       "url": "https://assets.publishing.service.gov.uk/media/5a790545e5274a2acd18b975/1132618.pdf",
+       "source": "Department for Communities and Local Government",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 30,
+       "section": "Chapter 4",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Green Book (2026)",
+       "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+       "source": "HM Treasury",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Chapter 6: risk, uncertainty, sensitivity analysis",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Multi-criteria analysis manual (publication page)",
+       "url": "https://www.gov.uk/government/publications/multi-criteria-analysis-manual-for-making-government-policy",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 2
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the manual say about nearly all decisions?",
+       "kind": "choice",
+       "options": [
+        "They imply some form of weighting system",
+        "They need no weights",
+        "They should be made by computers",
+        "They always have one right answer"
+       ],
+       "answer": "They imply some form of weighting system",
+       "explain": "The manual says nearly all decisions imply some form of weighting, though perhaps implicit."
+      },
+      {
+       "question": "What is the most common way to combine scores and weights, according to the manual?",
+       "kind": "choice",
+       "options": [
+        "A simple weighted average of scores",
+        "Picking the highest single score",
+        "A coin toss",
+        "A majority vote"
+       ],
+       "answer": "A simple weighted average of scores",
+       "explain": "The manual says this is the most common way."
+      },
+      {
+       "question": "Why are these called compensatory techniques?",
+       "kind": "choice",
+       "options": [
+        "Low scores on one criterion may be compensated by high scores on another",
+        "They pay people to score",
+        "They ignore weights",
+        "They only use money values"
+       ],
+       "answer": "Low scores on one criterion may be compensated by high scores on another",
+       "explain": "That is the manual's explanation."
+      },
+      {
+       "question": "Option A scores 70 on cost and 80 on quality. Option B scores 60 on cost and 80 on quality. What is true?",
+       "kind": "choice",
+       "options": [
+        "A dominates B",
+        "B dominates A",
+        "Neither dominates",
+        "They are equal"
+       ],
+       "answer": "A dominates B",
+       "explain": "A is at least as good on all criteria and strictly better on one."
+      },
+      {
+       "question": "A saving could be £10,000 (probability 0.5) or £2,000 (probability 0.5). What is the expected value?",
+       "kind": "choice",
+       "options": [
+        "£6,000",
+        "£12,000",
+        "£10,000",
+        "£5,000"
+       ],
+       "answer": "£6,000",
+       "explain": "0.5 × 10,000 + 0.5 × 2,000 = 6,000. Figures are made up."
+      },
+      {
+       "question": "What does the Green Book say about BCR thresholds?",
+       "kind": "choice",
+       "options": [
+        "Practitioners should not judge value for money using them",
+        "A BCR below two means reject",
+        "They replace all other analysis",
+        "They are required for every case"
+       ],
+       "answer": "Practitioners should not judge value for money using them",
+       "explain": "The Green Book says rejecting proposals on BCR thresholds wrongly assumes that a BCR on its own can give a comprehensive assessment of value for money."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Build a three-option, three-criterion matrix for a real or made-up choice. Set weights, score 0 to 100, compute weighted averages and say how much one weight must change to flip the winner.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Pre-mortems, devil's advocacy and hard-to-reverse decisions",
+     "minutes": 60,
+     "outcomes": [
+      "Run a seven-step pre-mortem on a plan.",
+      "Explain devil's advocacy and how to keep it useful.",
+      "Sort decisions by cost of error and ease of reversal.",
+      "Name Green Book tools for hard-to-reverse decisions: decision trees, real options and scenarios."
+     ],
+     "keyTerms": [
+      {
+       "term": "Pre-mortem analysis",
+       "definition": "A red teaming technique for identifying potential problems and points of failure in a plan before it happens (Red Teaming Handbook)."
+      },
+      {
+       "term": "Devil's advocacy",
+       "definition": "A technique where someone argues a plan will fail and identifies why, to challenge confidence and find weak points (Red Teaming Handbook)."
+      },
+      {
+       "term": "Root cause of failure",
+       "definition": "The starting point under the decision-maker's control that might lead to project failure (Red Teaming Handbook)."
+      },
+      {
+       "term": "Real options analysis",
+       "definition": "A technique to build flexibility into a proposal that can be used later as new information emerges (Green Book)."
+      },
+      {
+       "term": "Hard-to-reverse decision",
+       "definition": "In this course: a decision that is costly or slow to undo once made, which deserves slower, more careful tools."
+      }
+     ],
+     "details": "## Challenge a plan before it fails\n\nThe Ministry of Defence [Red Teaming Handbook](https://www.gov.uk/government/publications/a-guide-to-red-teaming) offers simple techniques for testing a plan. Two of them work well in any office.\n\n### The pre-mortem\n\nThe handbook says: \"Pre-mortem analysis is a red teaming technique that is very effective at identifying any potential problems and points of failure in a plan.\"\n\nIt explains: \"The basic concept is like a post-mortem but whereas this procedure is conducted after death has occurred to identify the causes, a premortem is conducted beforehand to identify potentially fatal causes and therefore prevent ‘death’ or failure of the plan.\"\n\nIts seven steps, in summary:\n\n1. \"Assume that the plan has failed spectacularly (death).\"\n2. Define what failure looks like.\n3. Define the immediate causes of failure. \"Between two and six causes or factors is a good number, but there is no limit.\"\n4. For each cause, work backwards through the chain of events that would lead to it.\n5. Stop when you reach an action or decision point in the plan. \"This is a root cause of failure, the starting point that is under the decision-maker's control that might ultimately lead to project failure.\"\n6. Repeat for each cause.\n7. \"Identify what actions can then be taken to mitigate or address this problem, such as changing the plan or direction of the decision.\"\n\n### Devil's advocacy\n\n\"Devil's advocacy is a simple red teaming technique that can be used to challenge the confidence in a plan and identify any weak points that might exist.\"\n\n\"Once the plan has been developed, the devil's advocate argues that it will fail and more importantly identifies the reasons why.\"\n\nThe handbook advises that someone \"who has not been too involved in developing the plan\" should take the role, and that it should rotate. It warns that if the challenge is only paid lip service, \"the flawed process can instil more confidence in the plan because it has apparently been tested, when in reality it has not.\"\n\n## Hard-to-reverse decisions\n\nCourse suggestion: ask two questions of any decision. How costly would it be to get wrong? How easy would it be to undo? A choice that is cheap and easy to undo can be made quickly and tested. A choice that is costly and hard to undo deserves the slow tools in this module.\n\nThe [Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) gives tools for the hard cases:\n\n- Decision trees: \"They can also be used to clarify alternatives where decisions taken are either irrevocable or expensive to reverse.\"\n- Real options analysis, which builds in flexibility to be used later as new information emerges. \"It is a useful technique for projects that exhibit significant uncertainty, or are difficult to reverse following initial investment.\"\n- Scenario analysis. \"For low-cost and low-risk proposals, practitioners may consider simple what-if questions about the assumptions that underpin the appraisal.\"\n\nCourse note: a pilot or phased rollout is one way to keep a big decision reversible. The Green Book lists \"an initial pilot, a phased rollout or a rapid implementation approach\" as implementation choices.\n\n## Why it matters for jobs\n\n- The Red Teaming Handbook says its techniques can be used \"across a range of situations and levels within an organisation\". See [Red Teaming Handbook](https://www.gov.uk/government/publications/a-guide-to-red-teaming).\n- Course suggestion: running a 30-minute pre-mortem before a go-live is a practical, low-cost habit that managers notice. It fits well with system training and go-live support work.\n- Course note: the built-in course *Quality improvement and Lean* covers wider improvement methods.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Before a go-live or process change, book 30 minutes for a pre-mortem.\n2. Ask the team to imagine it is three months from now and the change has failed, then list what went wrong.\n3. Trace each cause back to a decision you control, and add an action to the plan.\n4. Name a devil's advocate who was not involved in writing the plan.\n5. For hard-to-reverse changes, propose a pilot first.\n\n**In a corporate office or start-up:**\n\n1. Sort decisions into easy to undo and hard to undo. Move fast on the first group.\n2. For hard-to-undo decisions, run a pre-mortem and keep the notes.\n3. Rotate the devil's advocate role so challenge is normal, not personal.\n4. Build in options, such as a break clause or a phased contract, where uncertainty is high.\n",
+     "example": "A made-up digital training lead, Dev, plans the go-live of a new referral screen for 300 staff.\n\n1. **Assume failure.** Dev asks the team to imagine it is two months after go-live and the screen has been switched off. Why: the handbook's first step is to assume the plan has failed spectacularly.\n2. **Name the causes.** The team lists four: staff not trained in time, a missing referral type, slow screens at peak times, and no floor-walkers on night shift. Why: the handbook says two to six causes is a good number.\n3. **Work backwards.** For the training cause, the chain leads back to a training plan that relies on staff booking themselves. Why: step 5 stops at a decision point under the decision-maker's control.\n4. **Act.** Dev changes the plan so managers book staff onto training, and adds night floor-walkers. Why: step 7 is to identify actions to address each problem.\n5. **Keep it reversible.** The team agrees to go live in two wards first. Why: the Green Book lists an initial pilot or a phased rollout as implementation choices.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Red Teaming Handbook (3rd Edition)",
+       "url": "https://assets.publishing.service.gov.uk/media/61702155e90e07197867eb93/20210625-Red_Teaming_Handbook.pdf",
+       "source": "Ministry of Defence (Development, Concepts and Doctrine Centre)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20,
+       "section": "6.8-6.10 and 11.2",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Green Book (2026)",
+       "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+       "source": "HM Treasury",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Chapter 6: scenario analysis, decision trees, real options",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the first step of the handbook's pre-mortem?",
+       "kind": "choice",
+       "options": [
+        "Assume that the plan has failed spectacularly",
+        "Write the plan",
+        "Hire a consultant",
+        "Ask for more budget"
+       ],
+       "answer": "Assume that the plan has failed spectacularly",
+       "explain": "The pre-mortem starts by assuming failure."
+      },
+      {
+       "question": "How many immediate causes of failure does the handbook call a good number?",
+       "kind": "choice",
+       "options": [
+        "Between two and six",
+        "Exactly one",
+        "At least twenty",
+        "None"
+       ],
+       "answer": "Between two and six",
+       "explain": "It says two to six is a good number, but there is no limit."
+      },
+      {
+       "question": "Who does the handbook suggest should be the devil's advocate?",
+       "kind": "choice",
+       "options": [
+        "Someone who has not been too involved in developing the plan",
+        "The plan's author only",
+        "The most senior person",
+        "An AI tool"
+       ],
+       "answer": "Someone who has not been too involved in developing the plan",
+       "explain": "It is better for a team member not too involved in the plan, rotating the role."
+      },
+      {
+       "question": "What risk does the handbook name if devil's advocacy is only paid lip service?",
+       "kind": "choice",
+       "options": [
+        "It can instil more confidence in a flawed plan",
+        "It costs too much",
+        "It takes too long",
+        "It breaks the law"
+       ],
+       "answer": "It can instil more confidence in a flawed plan",
+       "explain": "The plan appears tested when in reality it has not been."
+      },
+      {
+       "question": "Which Green Book tool can clarify alternatives where decisions are irrevocable or expensive to reverse?",
+       "kind": "choice",
+       "options": [
+        "Decision trees",
+        "BCR thresholds",
+        "Optimism bias tables",
+        "The Five Case Model"
+       ],
+       "answer": "Decision trees",
+       "explain": "The Green Book says decision trees can clarify such alternatives."
+      },
+      {
+       "question": "For low-cost, low-risk proposals, what does the Green Book suggest instead of complex analysis?",
+       "kind": "choice",
+       "options": [
+        "Simple what-if questions",
+        "Full real options analysis",
+        "No analysis at all",
+        "An external audit"
+       ],
+       "answer": "Simple what-if questions",
+       "explain": "Practitioners may consider simple what-if questions about the assumptions."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Run a pre-mortem on a plan you know (or a made-up go-live). List three causes of failure, trace one back to a decision you control, and write one action.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l4",
+     "title": "Test small and use evidence: PDSA and the four sources",
+     "minutes": 60,
+     "outcomes": [
+      "Use the three questions of the model for improvement.",
+      "Run and record a small PDSA cycle with one measure.",
+      "Name the four sources of evidence and the six steps in the CIPD factsheet.",
+      "Explain why small tests make big decisions safer."
+     ],
+     "keyTerms": [
+      {
+       "term": "PDSA cycle",
+       "definition": "Plan, Do, Study, Act: a way to test a change on a small scale before wholesale implementation (QSIR PDSA guide)."
+      },
+      {
+       "term": "Model for improvement",
+       "definition": "A framework of three key questions and PDSA cycles for developing, testing and implementing changes (QSIR PDSA guide)."
+      },
+      {
+       "term": "Evidence-based practice",
+       "definition": "Making decisions through the conscientious, explicit and judicious use of the best available evidence from multiple sources (CEBMa definition quoted by the CIPD)."
+      },
+      {
+       "term": "Four sources of evidence",
+       "definition": "Scientific literature, organisational data, practitioner expertise and judgement, and stakeholders (CIPD)."
+      }
+     ],
+     "details": "## Test a change on a small scale\n\nThe NHS improvement guide [Plan, Do, Study, Act (PDSA) cycles and the model for improvement](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-pdsa-cycles-model-for-improvement.pdf) is part of the Quality, Service Improvement and Redesign (QSIR) tools. It says the model for improvement \"moderates the impulse to take immediate action with the wisdom of careful study.\"\n\n### Three questions to ask first\n\n1. \"What are we trying to accomplish?\"\n2. \"How will we know if the change is an improvement?\"\n3. \"What changes can we make that will result in improvement?\"\n\n### The four stages\n\nThe guide describes them as:\n\n- \"Plan - the change to be tested or implemented\"\n- \"Do - carry out the test or change\"\n- \"Study - based on the measurable outcomes agreed before starting out, collect data before and after the change and reflect on the impact of the change and what was learned\"\n- \"Act - plan the next change cycle or full implementation.\"\n\nIts tips include: \"Test on a really small scale.\" For example, start with one patient or one clinician at one afternoon clinic.\n\nIt adds: \"The measures in this model are tools for learning and demonstrating improvement, not for judgement.\"\n\nCourse note: PDSA is a good way to make a decision reversible. You test, learn and then decide whether to scale up.\n\n## Use the best available evidence\n\nThe CIPD (the professional body for HR and people development) [evidence-based practice factsheet](https://www.cipd.org/uk/knowledge/factsheets/evidence-based-practice-factsheet/) quotes this definition: \"Evidence-based practice is about making decisions through the conscientious, explicit and judicious use of the best available evidence from multiple sources\".\n\n### Four sources of evidence\n\nThe factsheet says that, as a minimum, people professionals \"should consider four sources of evidence\". Course note: the same four sources help anyone who makes decisions at work. The four are:\n\n1. Scientific literature (published research).\n2. Organisational data, such as satisfaction scores, turnover and productivity.\n3. The expertise and judgement of practitioners, managers and leaders.\n4. Stakeholders, both internal and external.\n\n### Six steps\n\nThe factsheet lists six steps:\n\n- \"Asking – translating a practical issue or problem into an answerable question.\"\n- \"Acquiring – systematically searching for and retrieving evidence.\"\n- \"Appraising – critically judging the trustworthiness and relevance of the evidence.\"\n- \"Aggregating – weighing and pulling together the evidence.\"\n- \"Applying – incorporating the evidence into a decision-making process.\"\n- \"Assessing – evaluating the outcome of the decision taken to increase the likelihood.\"\n\nIt also says: \"Being evidence-based is not a question of looking for ‘proof’ but about finding the most trustworthy evidence available.\"\n\n## Why it matters for jobs\n\n- The CIPD says evidence-based practice helps people \"make better, more effective decisions by choosing reliable, trustworthy solutions and being less reliant on potentially outdated received wisdom, fads or superficial quick fixes.\" See the [evidence-based practice factsheet](https://www.cipd.org/uk/knowledge/factsheets/evidence-based-practice-factsheet/).\n- The PDSA guide says testing first means \"the process of change is safer and less disruptive for patients and staff.\" See [PDSA cycles and the model for improvement](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-pdsa-cycles-model-for-improvement.pdf).\n- Course suggestion: a short PDSA log with before-and-after data is strong evidence for an interview or an appraisal.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Write the three model-for-improvement questions at the top of any change idea.\n2. Agree one measure before you start, and collect a baseline.\n3. Test with one clinic, one afternoon, or one person first.\n4. Record each cycle, including what did not work.\n5. Before asking for a full rollout, gather the four sources of evidence.\n\n**In a corporate office or start-up:**\n\n1. Turn opinions into a question you can answer with data.\n2. Run small tests before a full launch, with a clear measure.\n3. Check where evidence comes from and whether it fits your setting.\n4. Ask the people affected (stakeholders) as well as the experts.\n",
+     "example": "A made-up booking office wants to reduce errors in referral data entry.\n\n1. **Answer the three questions.** Aim: cut entry errors from 8 per 100 referrals to 3 per 100 by March. Measure: errors found in a weekly sample. Change idea: a one-page checklist beside each screen. Why: the PDSA guide's three key questions come before testing.\n2. **Gather evidence.** The team checks its own error data (organisational data), asks two experienced clerks (practitioner expertise) and asks the clinic what errors hurt them most (stakeholders). Why: the CIPD lists four sources of evidence.\n3. **Plan and Do small.** One clerk uses the checklist for one week. Why: the guide says \"Test on a really small scale.\"\n4. **Study.** Errors in that clerk's sample fall from 8 to 4 per 100 (made-up figures). The clerk says one checklist line is confusing. Why: the Study stage compares data before and after.\n5. **Act.** The team fixes the line and tests with three clerks next. Why: the Act stage plans the next cycle or full implementation.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Plan, Do, Study, Act (PDSA) cycles and the model for improvement",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-pdsa-cycles-model-for-improvement.pdf",
+       "source": "NHS England (QSIR tools, hosted by AQuA)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Evidence-based practice factsheet",
+       "url": "https://www.cipd.org/uk/knowledge/factsheets/evidence-based-practice-factsheet/",
+       "source": "CIPD",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which is one of the three key questions in the model for improvement?",
+       "kind": "choice",
+       "options": [
+        "What are we trying to accomplish?",
+        "Who is to blame?",
+        "How much will it cost?",
+        "Who approved this?"
+       ],
+       "answer": "What are we trying to accomplish?",
+       "explain": "The three questions cover the aim, the measures and the change ideas."
+      },
+      {
+       "question": "What happens in the Study stage of PDSA?",
+       "kind": "choice",
+       "options": [
+        "Collect data before and after the change and reflect on what was learned",
+        "Carry out the change",
+        "Plan the next cycle",
+        "Write the business case"
+       ],
+       "answer": "Collect data before and after the change and reflect on what was learned",
+       "explain": "That is the guide's description of Study."
+      },
+      {
+       "question": "What scale does the PDSA guide recommend for tests?",
+       "kind": "choice",
+       "options": [
+        "A really small scale",
+        "Organisation-wide",
+        "Regional",
+        "National"
+       ],
+       "answer": "A really small scale",
+       "explain": "Its tip is to test on a really small scale, such as one clinic afternoon."
+      },
+      {
+       "question": "What does the PDSA guide say measures are for?",
+       "kind": "choice",
+       "options": [
+        "Learning and demonstrating improvement, not judgement",
+        "Ranking staff",
+        "Setting pay",
+        "Disciplinary action"
+       ],
+       "answer": "Learning and demonstrating improvement, not judgement",
+       "explain": "The guide says measures are tools for learning, not for judgement."
+      },
+      {
+       "question": "Which of these is one of the CIPD's four sources of evidence?",
+       "kind": "choice",
+       "options": [
+        "Organisational data",
+        "Social media trends",
+        "Gut feeling only",
+        "The loudest voice"
+       ],
+       "answer": "Organisational data",
+       "explain": "The four are scientific literature, organisational data, practitioner expertise and stakeholders."
+      },
+      {
+       "question": "In the CIPD's six steps, what is 'Appraising'?",
+       "kind": "choice",
+       "options": [
+        "Critically judging the trustworthiness and relevance of the evidence",
+        "Searching for evidence",
+        "Weighing and pulling the evidence together",
+        "Evaluating the outcome"
+       ],
+       "answer": "Critically judging the trustworthiness and relevance of the evidence",
+       "explain": "Appraising means judging trustworthiness and relevance."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d4",
+       "question": "Design one PDSA cycle for a small change at work. Write the three questions, one measure, the smallest test you could run, and one source of evidence from each of the four CIPD sources.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 30,
+     "details": "This test covers options appraisal and business cases, weighted criteria and expected value, pre-mortems and hard-to-reverse decisions, and PDSA and evidence. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 2 capstone: a one-page options appraisal",
+       "instructions": "Choose a real or made-up decision at work, such as how to handle a rise in referrals. On one page: write a SMART objective; list five options including business as usual and a do minimum; rate them green, amber or red with one-line reasons; score the shortlist on three weighted criteria and show the weighted averages; state how much one weight would need to change to flip the result; list three pre-mortem causes of failure with one action each; and describe the smallest PDSA test you could run first. Use made-up names and figures only.",
+       "doneWhen": "The page has all seven parts, the arithmetic is correct, and every rating has a reason.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the Green Book's definition of appraisal?",
+       "kind": "choice",
+       "options": [
+        "Assessing the costs, benefits and risks of different options",
+        "Checking staff performance",
+        "Auditing accounts after a project",
+        "Setting government policy"
+       ],
+       "answer": "Assessing the costs, benefits and risks of different options",
+       "explain": "The Green Book defines appraisal this way.",
+       "topic": "Options appraisal and business cases"
+      },
+      {
+       "question": "What must Green Book objectives be?",
+       "kind": "choice",
+       "options": [
+        "SMART",
+        "Vague",
+        "Unlimited",
+        "Secret"
+       ],
+       "answer": "SMART",
+       "explain": "Objectives must be specific, measurable, achievable, realistic and time-limited.",
+       "topic": "Options appraisal and business cases"
+      },
+      {
+       "question": "What is a do minimum option?",
+       "kind": "choice",
+       "options": [
+        "The option that just achieves the objectives and goes no further",
+        "Doing nothing at all",
+        "The most ambitious option",
+        "The cheapest option regardless of objectives"
+       ],
+       "answer": "The option that just achieves the objectives and goes no further",
+       "explain": "That is the Green Book definition.",
+       "topic": "Options appraisal and business cases"
+      },
+      {
+       "question": "Which is one of the five categories in the options framework filter?",
+       "kind": "choice",
+       "options": [
+        "Implementation",
+        "Branding",
+        "Marketing",
+        "Recruitment"
+       ],
+       "answer": "Implementation",
+       "explain": "The five are scope, solution, delivery, implementation and funding.",
+       "topic": "Options appraisal and business cases"
+      },
+      {
+       "question": "Which case in the Five Case Model describes how inputs will be sourced?",
+       "kind": "choice",
+       "options": [
+        "Commercial",
+        "Strategic",
+        "Economic",
+        "Management"
+       ],
+       "answer": "Commercial",
+       "explain": "The commercial case covers sourcing the inputs and risk allocation.",
+       "topic": "Options appraisal and business cases"
+      },
+      {
+       "question": "What is the primary guidance for NI Departments on business cases?",
+       "kind": "choice",
+       "options": [
+        "Better Business Cases NI",
+        "The Aqua Book",
+        "The Red Teaming Handbook",
+        "The Teal Book"
+       ],
+       "answer": "Better Business Cases NI",
+       "explain": "The Department of Finance page says so.",
+       "topic": "Options appraisal and business cases"
+      },
+      {
+       "question": "In a performance matrix, what does each row describe?",
+       "kind": "choice",
+       "options": [
+        "An option",
+        "A criterion",
+        "A weight",
+        "A stakeholder"
+       ],
+       "answer": "An option",
+       "explain": "Each row is an option and each column a criterion.",
+       "topic": "Weighted criteria and expected value"
+      },
+      {
+       "question": "On the manual's 0 to 100 scale, what does 100 represent?",
+       "kind": "choice",
+       "options": [
+        "A real or hypothetical most preferred option",
+        "The cheapest option",
+        "The average option",
+        "An error"
+       ],
+       "answer": "A real or hypothetical most preferred option",
+       "explain": "0 is the least preferred and 100 the most preferred.",
+       "topic": "Weighted criteria and expected value"
+      },
+      {
+       "question": "Weights 0.5 and 0.5. Option scores 80 and 40. What is its weighted average?",
+       "kind": "choice",
+       "options": [
+        "60",
+        "120",
+        "40",
+        "80"
+       ],
+       "answer": "60",
+       "explain": "0.5 × 80 + 0.5 × 40 = 60.",
+       "topic": "Weighted criteria and expected value"
+      },
+      {
+       "question": "What does the Green Book say about estimating probabilities for expected value?",
+       "kind": "choice",
+       "options": [
+        "It is often challenging and subjective",
+        "It is always easy",
+        "It is never needed",
+        "It must use a computer model"
+       ],
+       "answer": "It is often challenging and subjective",
+       "explain": "The Green Book warns about this and suggests using historical data.",
+       "topic": "Weighted criteria and expected value"
+      },
+      {
+       "question": "What does sensitivity analysis test?",
+       "kind": "choice",
+       "options": [
+        "How changes in key assumptions might affect the results",
+        "Whether staff are sensitive",
+        "Only the final cost",
+        "The legal risk only"
+       ],
+       "answer": "How changes in key assumptions might affect the results",
+       "explain": "That is the Green Book definition.",
+       "topic": "Weighted criteria and expected value"
+      },
+      {
+       "question": "What does the Red Teaming Handbook call the decision point reached when tracing back a cause of failure?",
+       "kind": "choice",
+       "options": [
+        "A root cause of failure",
+        "A sunk cost",
+        "A switching value",
+        "A critical success factor"
+       ],
+       "answer": "A root cause of failure",
+       "explain": "It is the starting point under the decision-maker's control.",
+       "topic": "Pre-mortems, devil's advocacy and hard-to-reverse decisions"
+      },
+      {
+       "question": "What is the final step of the pre-mortem?",
+       "kind": "choice",
+       "options": [
+        "Identify actions to mitigate or address the problem",
+        "Assume the plan has failed",
+        "Blame the team",
+        "Cancel the plan"
+       ],
+       "answer": "Identify actions to mitigate or address the problem",
+       "explain": "Step 7 identifies actions such as changing the plan.",
+       "topic": "Pre-mortems, devil's advocacy and hard-to-reverse decisions"
+      },
+      {
+       "question": "What does the devil's advocate argue?",
+       "kind": "choice",
+       "options": [
+        "That the plan will fail, and why",
+        "That the plan is perfect",
+        "That the budget should double",
+        "That nobody should decide"
+       ],
+       "answer": "That the plan will fail, and why",
+       "explain": "The handbook says the devil's advocate argues the plan will fail and identifies the reasons.",
+       "topic": "Pre-mortems, devil's advocacy and hard-to-reverse decisions"
+      },
+      {
+       "question": "When is real options analysis useful, according to the Green Book?",
+       "kind": "choice",
+       "options": [
+        "For projects with significant uncertainty or that are difficult to reverse",
+        "Only for small purchases",
+        "Only after a project ends",
+        "Never in the public sector"
+       ],
+       "answer": "For projects with significant uncertainty or that are difficult to reverse",
+       "explain": "That is the Green Book's description.",
+       "topic": "Pre-mortems, devil's advocacy and hard-to-reverse decisions"
+      },
+      {
+       "question": "Which implementation choice can keep a big decision more reversible?",
+       "kind": "choice",
+       "options": [
+        "An initial pilot or phased rollout",
+        "A rapid big-bang launch",
+        "Skipping the test",
+        "Ignoring the BAU"
+       ],
+       "answer": "An initial pilot or phased rollout",
+       "explain": "The Green Book lists a pilot and phased rollout as implementation choices.",
+       "topic": "Pre-mortems, devil's advocacy and hard-to-reverse decisions"
+      },
+      {
+       "question": "What does the PDSA guide say the model for improvement moderates?",
+       "kind": "choice",
+       "options": [
+        "The impulse to take immediate action",
+        "The budget",
+        "The number of meetings",
+        "The need for data"
+       ],
+       "answer": "The impulse to take immediate action",
+       "explain": "It moderates the impulse to act immediately with careful study.",
+       "topic": "Test small and use evidence: PDSA and the four sources"
+      },
+      {
+       "question": "What happens in the Act stage of PDSA?",
+       "kind": "choice",
+       "options": [
+        "Plan the next change cycle or full implementation",
+        "Collect the baseline",
+        "Write the aim",
+        "Stop all work"
+       ],
+       "answer": "Plan the next change cycle or full implementation",
+       "explain": "That is the guide's description of Act.",
+       "topic": "Test small and use evidence: PDSA and the four sources"
+      },
+      {
+       "question": "Which of these is NOT one of the CIPD's four sources of evidence?",
+       "kind": "choice",
+       "options": [
+        "Rumours",
+        "Scientific literature",
+        "Stakeholders",
+        "Practitioner expertise"
+       ],
+       "answer": "Rumours",
+       "explain": "The four are scientific literature, organisational data, practitioner expertise and stakeholders.",
+       "topic": "Test small and use evidence: PDSA and the four sources"
+      },
+      {
+       "question": "In the CIPD's six steps, what is 'Asking'?",
+       "kind": "choice",
+       "options": [
+        "Translating a practical issue into an answerable question",
+        "Asking the boss to decide",
+        "Running a survey only",
+        "Asking for budget"
+       ],
+       "answer": "Translating a practical issue into an answerable question",
+       "explain": "That is the factsheet's definition.",
+       "topic": "Test small and use evidence: PDSA and the four sources"
+      },
+      {
+       "question": "What does the CIPD say being evidence-based is not about?",
+       "kind": "choice",
+       "options": [
+        "Looking for proof",
+        "Using data",
+        "Asking questions",
+        "Judging evidence"
+       ],
+       "answer": "Looking for proof",
+       "explain": "It says it is about finding the most trustworthy evidence available, not proof.",
+       "topic": "Test small and use evidence: PDSA and the four sources"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
