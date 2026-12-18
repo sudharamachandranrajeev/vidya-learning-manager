@@ -1,0 +1,796 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Working alongside AI agents and new systems",
+  "goal": "Work safely, critically and confidently alongside AI agents and new workplace systems: distinguish agents from chatbots, keep meaningful human oversight, guard against prompt injection and over-privileged tools, follow UK, NHS and Germany/EU workplace rules, and guide colleagues through phased rollouts and change.",
+  "overview": {
+   "job": "Anyone working with or rolling out AI agents and new digital systems, in the NHS, HSC, public sector or a company",
+   "personSpec": [
+    "Distinguishes rule-based automation, RAG chatbots and AI agents, and decides what to delegate safely",
+    "Keeps meaningful human oversight, escalation paths and stop controls so humans stay accountable",
+    "Spots prompt injection risks and applies least privilege, instruction hygiene and audit-trail checks",
+    "Applies UK AI Playbook, ICO automated decision-making and DPIA rules, and NHS DTAC and ambient scribing assurance",
+    "Explains EU AI Act literacy, transparency and deployer duties plus German works council rights for AI at work",
+    "Supports phased rollouts, dual running, team adoption, outcome measurement and clean retirement of systems"
+   ],
+   "entryLevel": "Builds on AI at work, safely (or basic familiarity with Copilot Chat, prompting and keeping personal data out of public AI tools). No coding needed.",
+   "hours": 16.5,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4.5 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Offer to join a small pilot for a new workflow or agent, help draft its escalation rules and quick checks, or support colleagues during dual running and early live operation.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. Adopting new systems and guiding your team",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers the people and rollout side of working alongside AI agents and new workplace systems. It explains why change triggers resistance and how to consult staff early, how to run private/public betas with dual running and support, how to help colleagues build real AI skills and evaluate tools before publishing, and how to set honest performance metrics and retire old systems cleanly. It builds on EPR systems and becoming a digital trainer without repeating ADDIE or Kirkpatrick. It uses Acas, CIPD (public summary only), GOV.UK Service Manual, Microsoft Learn, the UK AI Playbook, NHS England and NCSC guidance. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "Why people resist change and consulting early",
+     "minutes": 55,
+     "outcomes": [
+      "Explain what poorly managed organisational change can do to staff and performance.",
+      "Summarise the Acas/YouGov 2025 survey findings on UK employer views of AI.",
+      "List Acas's practical tips on consulting staff, setting policies and reassuring human involvement.",
+      "Connect UK early consultation habits with German works council duties."
+     ],
+     "keyTerms": [
+      {
+       "term": "Early consultation",
+       "definition": "Proactive early discussions with staff, trade unions and worker representatives about AI implications before rollout (Acas)."
+      },
+      {
+       "term": "Change management",
+       "definition": "In this course: planning, communicating and supporting people through small incremental or transformational changes in ways of working so performance, engagement and wellbeing are protected (CIPD public summary)."
+      },
+      {
+       "term": "Organizational readiness",
+       "definition": "The first phase of Microsoft's AI agent adoption process: clear ownership, workforce preparation, financial management and use-case prioritisation (Microsoft Learn)."
+      }
+     ],
+     "details": "## Change succeeds or fails on people, not software\n\nEven a well-engineered AI agent stalls if staff feel blindsided, worried about their jobs or rushed without training. In the public summary of its [Change management factsheet](https://www.cipd.org/uk/knowledge/factsheets/change-management-factsheet/) (14 October 2026; full factsheet requires CIPD member login), the CIPD states: \"Research shows that change initiatives are often unsuccessful. When change is not managed effectively, it can have a negative impact on performance, employee engagement, and lead to unmanageable job stress.\"\n\nMicrosoft's [AI agent adoption strategy](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/executive-strategy) puts **Organizational readiness** first among its three adoption phases: \"Learn how to plan AI agent adoption through clear ownership, workforce preparation, financial management, and use-case prioritization.\"\n\n## What UK employers think — and what Acas advises\n\nIn a [news announcement published on 15 May 2025](https://www.acas.org.uk/one-third-of-employers-think-ai-will-increase-productivity), Acas reported a YouGov survey of 1,015 senior decision makers in Great Britain (fieldwork 24 March to 2 April 2025) asking the most important benefit AI can bring to the workplace:\n\n- **35%** thought \"increased productivity\"\n- **12%** thought AI would give a competitive edge\n- **11%** thought it would increase knowledge\n- **11%** thought \"more work would be done with fewer staff\"\n- **11%** thought there would be no benefit\n\nCourse note: notice that 11% of employers explicitly linked AI with doing more work with fewer staff — so when colleagues worry about job security, that anxiety is understandable and should be answered honestly rather than brushed aside.\n\nAcas Chief Executive Niall Mackenzie advised: \"Businesses should be proactive in having early discussions about AI with staff, trade unions, and other worker representatives to understand the potential implications and ensure its adoption is well-informed. A good, clear policy will help businesses stay safe, transparent and reassure staff that they are valued.\"\n\nAcas's top tips for introducing AI at work include:\n\n- \"Employers should develop clear policies regarding the use of AI at work and should consult workers and any representatives on its introduction. If there is an expectation that certain roles begin using AI, that could mean a change of terms and conditions.\"\n- \"Employers investing in AI should highlight how it can improve workers' roles and reassure staff that human involvement will still be needed.\"\n- \"Organisations should remember that AI is not perfect, so outputs should be checked for accuracy, tone and bias. AI should be cited when used and staff may require training on how to get the best outputs.\"\n- \"An organisation's data privacy policies will apply for the use of AI, and it is wise to check with IT teams for approved platforms. Workers should be careful entering any information that is business sensitive or personal into public tools.\"\n\n## Why it matters for jobs\n\n- Acas warns that expecting certain roles to use AI \"could mean a change of terms and conditions\", which requires consultation. See [Acas news (15 May 2025)](https://www.acas.org.uk/one-third-of-employers-think-ai-will-increase-productivity).\n- Course suggestion: super-users and team coordinators who listen to staff worries early — instead of dismissing resistance as 'being anti-tech' — often uncover real process flaws before go-live.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Bring frontline admin staff and staff-side representatives into demos *before* workflows are locked in.\n2. Share plainly what the new tool changes, what stays manual, and how accuracy checks protect both staff and patients.\n3. Check your trust's AI and acceptable-use policy so nobody feels forced to guess which tool is approved.\n\n**In a corporate office:**\n\n1. Raise ownership, workforce preparation and job-impact questions during discovery — not the week of launch.\n2. Capture common objections (workload during learning, trust in outputs, fear of surveillance, skill gaps) and answer each one openly.\n3. Flag to HR if a rollout changes core duties enough that consultation on role terms is needed.\n\n**German/EU angle:**\n\n1. In Germany, early consultation is not just good practice — BetrVG Section 90 requires informing and consulting the works council *in due time* on AI-related working procedures, and EU AI Act Article 26(7) requires advance notice for high-risk workplace systems.\n2. Pair honest conversation about workload and training with written works-agreement safeguards where monitoring is possible.\n",
+     "example": "A made-up corporate customer-operations team plans to introduce an AI email-drafting agent. Rumours spread that half the team will be cut.\n\n1. **Pause and consult early.** Instead of launching silently, the manager holds an open team session plus a briefing with worker representatives. Why: Acas advises early discussions with staff, unions and worker representatives to build trust and well-informed adoption.\n2. **Address fears honestly.** The manager explains which repetitive drafting steps the agent assists with, confirms where human judgement stays essential (complex complaints, goodwill refunds, tone checks), and shares the written AI policy. Why: addresses the real anxiety around job cuts and unapproved tool use.\n3. **Name readiness actions.** Two volunteers join a small pilot to test real cases and report friction, and HR checks whether role descriptions or training hours need updating. Why: matches Microsoft's organizational readiness phase (ownership, workforce preparation, use-case prioritisation).",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "One third of employers think AI will increase productivity",
+       "url": "https://www.acas.org.uk/one-third-of-employers-think-ai-will-increase-productivity",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "One third of employers think AI will increase productivity",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "AI agent adoption strategy",
+       "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/executive-strategy",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "5. How to adopt AI agents",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Change management factsheet (public summary; member login for full text)",
+       "url": "https://www.cipd.org/uk/knowledge/factsheets/change-management-factsheet/",
+       "source": "CIPD",
+       "cost": "free (summary only)",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Change management"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "In the 2025 Acas/YouGov survey of 1,015 GB senior decision makers, what share said 'increased productivity' was the most important benefit of AI?",
+       "kind": "choice",
+       "options": [
+        "35%",
+        "90%",
+        "5%",
+        "62%"
+       ],
+       "answer": "35%",
+       "explain": "More than a third (35%) selected increased productivity; 11% cited doing more work with fewer staff."
+      },
+      {
+       "question": "What does Acas say employers should do before rolling out AI at work?",
+       "kind": "choice",
+       "options": [
+        "Have early discussions with staff, trade unions and other worker representatives, and create a clear policy",
+        "Keep AI plans secret until after redundancy notices go out",
+        "Let staff use any public tool with personal data",
+        "Promise AI outputs never need checking"
+       ],
+       "answer": "Have early discussions with staff, trade unions and other worker representatives, and create a clear policy",
+       "explain": "Acas emphasises early consultation, clear policies and reassuring staff about human involvement."
+      },
+      {
+       "question": "What does the public summary of CIPD's change management factsheet warn can happen when change is NOT managed effectively?",
+       "kind": "choice",
+       "options": [
+        "Negative impact on performance and employee engagement, and unmanageable job stress",
+        "Instant doubling of salaries",
+        "Guaranteed higher staff retention",
+        "Zero workload impact"
+       ],
+       "answer": "Negative impact on performance and employee engagement, and unmanageable job stress",
+       "explain": "CIPD notes change initiatives are often unsuccessful and poor management harms performance, engagement and stress."
+      },
+      {
+       "question": "What is the first phase listed in Microsoft's AI agent adoption strategy?",
+       "kind": "choice",
+       "options": [
+        "Organizational readiness",
+        "Retiring the service",
+        "Deleting old logs",
+        "Buying unlimited licences"
+       ],
+       "answer": "Organizational readiness",
+       "explain": "The three phases are Organizational readiness, Architecture and governance, and Operational standards."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "A colleague says 'This new AI agent is just here to cut our jobs.' Write a short, honest, respectful response based on Acas guidance.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Phased rollouts: private beta, dual running and support",
+     "minutes": 55,
+     "outcomes": [
+      "Explain the difference between private beta and public beta in the GOV.UK Service Manual.",
+      "Describe why legacy systems should stay running until a new service reaches live.",
+      "List what support capacity teams need during beta and early live operation.",
+      "Plan a phased rollout with feedback loops and safe offline/manual continuity."
+     ],
+     "keyTerms": [
+      {
+       "term": "Private beta",
+       "definition": "The first stage of beta where a limited number of users try the new service so the team can gather feedback and fix issues at manageable scale (GOV.UK Service Manual)."
+      },
+      {
+       "term": "Public beta",
+       "definition": "Opening the improved service to anyone who needs it after proving readiness to run at scale, while continuing to iterate (GOV.UK Service Manual)."
+      },
+      {
+       "term": "Dual running (keeping legacy live)",
+       "definition": "Keeping the existing legacy service running until the new service moves into its live phase so users are never stranded (GOV.UK Service Manual)."
+      },
+      {
+       "term": "Live phase",
+       "definition": "Supporting the service sustainably, continuing to iterate based on user research, accessibility testing and quality assurance (GOV.UK Service Manual)."
+      }
+     ],
+     "details": "## Roll out in stages: private beta to public beta\n\nBoth NCSC and GOV.UK converge on the same lesson: never jump straight from prototype to full workforce switch-on. NCSC tells teams in [Thinking carefully before adopting agentic AI](https://www.ncsc.gov.uk/blogs/thinking-carefully-before-adopting-agentic-ai) to deploy agentic AI \"incrementally, starting with tightly bounded pilots\" (Module 1).\n\nThe GOV.UK Service Manual guide [How the beta phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-beta-phase-works) breaks safe rollout into two stages:\n\n- **Private beta:** \"You’ll start in private beta by inviting a limited number of people to use your service. This is so you can get feedback and make improvements.\"\n- **Public beta:** \"Once you’ve improved the service and you’re confident you can run it at scale, you take a beta assessment to move into public beta. This involves opening up your service to anyone who needs it.\"\n\nNotice its golden safety rule for replacing existing systems: \"If you’re replacing a legacy service, keep the legacy service running until your new service moves into its live phase.\"\n\n## Capacity and support during rollout\n\nToo many pilots fail because the team ships a tool on Monday and disappears on Tuesday. During beta, the Service Manual says to make sure:\n\n- \"the service team has the capacity to sustain that learning and iteration throughout the beta period\"\n- \"support staff can cope with new users who might struggle to use the service, including in ways you have not foreseen\"\n\n## Moving cleanly into live\n\nOnce a system passes into live, [How the live phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-live-phase-works) notes that continuous improvement \"does not necessarily mean having an agile team on the service 100% of the time.\" Every live improvement should still be:\n\n- \"based on user research\"\n- \"tested to make sure they work with different browsers and devices\"\n- \"tested for accessibility\"\n- \"quality assured\"\n\nAnd never ignore offline or related workflows: \"You should also make sure you are clear on the effects that changes will have on offline channels, or any related services - and make sure none of your changes will have a negative impact.\"\n\nCourse note: for NHS cutover weekends and super-user floorwalking tactics, pair this lesson with *EPR systems and becoming a digital trainer*.\n\n## Why it matters for jobs\n\n- Keeping a legacy process running during beta protects operations when real users find unforeseen bugs. See [How the beta phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-beta-phase-works).\n- Course suggestion: super-users and coordinators who guard support capacity and offline/manual fallbacks stop a rocky pilot from turning into a service outage.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Start any new AI workflow or digital form with one small team (private beta) before expanding across clinics.\n2. Keep the old spreadsheet, mailbox or phone route active until the new process proves stable in live.\n3. Schedule protected floorwalking or inbox-triage support during week one so staff are not left struggling alone.\n4. Check accessibility and offline alternatives (paper/phone) for patients who cannot use digital channels.\n\n**In a corporate office:**\n\n1. Write down clear entry criteria to move from private beta to wider rollout (error rate, support tickets, user feedback, security sign-off).\n2. Ring-fence time for the project team to fix issues spotted by pilot users before adding more departments.\n3. Test updates on common browsers/devices and confirm related downstream systems still receive clean data.\n\n**German/EU angle:**\n\n1. Agree pilot scope and exit rules with the works council upfront — a small, reversible private beta builds confidence on both sides before a wider works agreement.\n",
+     "example": "A made-up hospital estates desk replaces a manual request spreadsheet with an AI-assisted intake form.\n\n1. **Private beta (weeks 1–3):** Only one ward admin group (8 staff) tries the new form. Why: GOV.UK says private beta lets a limited group test and give feedback.\n2. **Keep legacy running:** The old email/spreadsheet route stays open for every other ward and as fallback for the pilot group. Why: GOV.UK advises keeping the legacy service running until the new service enters live.\n3. **Support capacity:** Two super-users hold a 20-minute daily drop-in and log unexpected user problems (for example mobile browsers cropping the attachment button). Why: beta requires support staff ready for unforeseen struggles.\n4. **Before live:** Fix accessibility issues, confirm offline phone requests still reach the desk, and agree reduced ongoing support hours once the backlog stabilises.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "How the beta phase works",
+       "url": "https://www.gov.uk/service-manual/agile-delivery/how-the-beta-phase-works",
+       "source": "GOV.UK Service Manual",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "The stages of beta",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "How the live phase works",
+       "url": "https://www.gov.uk/service-manual/agile-delivery/how-the-live-phase-works",
+       "source": "GOV.UK Service Manual",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Running your service during live",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What should you do with a legacy service when rolling out a replacement during beta, according to the GOV.UK Service Manual?",
+       "kind": "choice",
+       "options": [
+        "Keep the legacy service running until your new service moves into its live phase",
+        "Switch off the legacy service the day before private beta begins",
+        "Delete all historical records immediately",
+        "Tell users not to contact support"
+       ],
+       "answer": "Keep the legacy service running until your new service moves into its live phase",
+       "explain": "Keeping the legacy service running protects users until the replacement proves ready for live."
+      },
+      {
+       "question": "What is the main purpose of starting in private beta?",
+       "kind": "choice",
+       "options": [
+        "Invite a limited number of people to use the service so you can get feedback and make improvements",
+        "Force 100% of users onto an untested tool overnight",
+        "Skip quality assurance completely",
+        "Avoid speaking to support staff"
+       ],
+       "answer": "Invite a limited number of people to use the service so you can get feedback and make improvements",
+       "explain": "Private beta limits scale while the team learns and fixes bugs."
+      },
+      {
+       "question": "Which of these checks should every improvement made during the live phase pass, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "Based on user research, tested across browsers/devices, tested for accessibility and quality assured",
+        "Approved solely by an automated chatbot",
+        "Pushed live late on Friday with zero testing",
+        "Hidden from offline channel teams"
+       ],
+       "answer": "Based on user research, tested across browsers/devices, tested for accessibility and quality assured",
+       "explain": "The Service Manual lists all four checks for live improvements."
+      },
+      {
+       "question": "What does the GOV.UK Service Manual say about the effect of live changes on offline channels?",
+       "kind": "choice",
+       "options": [
+        "Make sure you are clear on the effects and ensure none of your changes have a negative impact",
+        "Ignore offline channels entirely",
+        "Close all phone lines immediately",
+        "Never tell related teams"
+       ],
+       "answer": "Make sure you are clear on the effects and ensure none of your changes have a negative impact",
+       "explain": "Teams must check how changes affect offline channels and related services."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "Your manager wants to turn off the old request spreadsheet on Friday and force 60 staff onto a brand-new AI intake agent on Monday. Give three reasons to run a private beta with dual running instead.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Helping colleagues work well with new AI systems",
+     "minutes": 50,
+     "outcomes": [
+      "Explain the difference between prebuilt agents and custom agents when choosing tools for colleagues.",
+      "List the built-in management features Microsoft Copilot Studio highlights for production agents (analytics and evaluations).",
+      "Describe why Principle 9 of the UK AI Playbook treats bespoke builds and pre-trained API tools as requiring different skills.",
+      "Use a peer-support approach (like communities of practice) to sustain safe AI habits."
+     ],
+     "keyTerms": [
+      {
+       "term": "Prebuilt agents",
+       "definition": "Ready-made AI agents inside existing workplace tools (such as Microsoft 365 Copilot or Dynamics 365) that reduce development effort but offer less customisation (Microsoft Learn)."
+      },
+      {
+       "term": "Evaluations",
+       "definition": "Validating agent quality using test sets before and during production operation (Microsoft Learn, Copilot Studio)."
+      },
+      {
+       "term": "Community of practice",
+       "definition": "A peer group that shares insights and guides how new AI tools are piloted, implemented and evaluated — such as NHS England's AVID community for ambient voice technology."
+      }
+     ],
+     "details": "## Right-size the tool and keep complexity down\n\nWhen teams rush into AI, they often build ten overlapping tools nobody can maintain. In [AI agent adoption strategy](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/executive-strategy), Microsoft advises starting simple:\n\n- **Prebuilt agents:** \"Start with existing solutions when they meet business requirements.\" They \"reduce development effort but offer less customization than purpose-built agents.\"\n- **Custom agents:** Build only when prebuilt tools cannot meet the need, matching the platform to your team's skills — for example low-code (Copilot Studio) vs code-first engineering.\n- \"The goal is to provide enough choice without creating unnecessary platform complexity.\"\n\n## Match training to real roles\n\nPrinciple 9 of the UK [AI Playbook](https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html) stresses building the right skills across the whole team: \"You and your team should gain the skills needed to use, design, build and maintain AI solutions, keeping in mind that developing bespoke AI solutions and training your own models require different specialist skills to using pre-trained models accessible through application programming interfaces (APIs).\"\n\nIt also singles out managers and leaders: \"Decision makers, policy professionals and senior responsible owners (SROs) should gain the skills they need to understand the risks and opportunities of AI, including its potential impact on organisational culture, governance, ethics and strategy.\"\n\n## Test before publish and learn together\n\nOn its [Copilot Studio overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio), Microsoft highlights two operational tools that help non-coders keep agents trustworthy in production:\n\n- \"Analytics: monitor performance, track custom metrics, and analyze session outcomes.\"\n- \"Evaluations: validate quality with test sets\"\n\nIn the NHS, peer learning has become an explicit part of AI rollout. NHS England's [ambient scribing guidance](https://www.england.nhs.uk/long-read/guidance-on-the-use-of-ai-enabled-ambient-scribing-products-in-health-and-care-settings/) notes that AVID (Ambient Voice Technology Innovation and Development) is \"Run independently by THIS Institute in partnership with The Health Foundation,\" and describes it as \"a space to collaborate, share insights, and help guide how AVT is developed, piloted, implemented, and evaluated across the NHS.\"\n\nCourse note: for structuring formal classroom sessions, quick reference guides and Kirkpatrick evaluation, use *EPR systems and becoming a digital trainer*.\n\n## Why it matters for jobs\n\n- Microsoft stresses balancing choice without unnecessary platform complexity, and Principle 9 highlights role-appropriate AI skills. See [AI agent adoption strategy](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/executive-strategy) and [UK AI Playbook](https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html).\n- Course suggestion: becoming the calm peer who shares a 5-line quick-check card, collects real test cases and runs a fortnightly drop-in builds credibility far faster than hyping AI.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Check whether an existing approved NHS or M365 tool already solves the problem before requesting a custom build.\n2. Keep a shared one-page cheat sheet of approved uses, known mistakes and who to ask — including how to report a wrong AI output.\n3. Join or start a short monthly peer huddle (modeled on a community of practice) to share what actually worked and what failed.\n\n**In a corporate office:**\n\n1. Build a small golden test set (10–20 made-up realistic queries with expected answers) to evaluate any new agent before publishing.\n2. Tailor short training by role: front-line users need verification habits; managers need risk, governance and oversight skills.\n3. Retire duplicate ad-hoc agents so colleagues know one trusted place to go.\n\n**German/EU angle:**\n\n1. Role-based peer training and shared test sets directly support your employer's EU AI Act Article 4 literacy efforts.\n2. Document attendance and practical scenarios covered so training records are easy to show during audits or works council reviews.\n",
+     "example": "A made-up admin team wants to adopt a Microsoft 365 agent to draft meeting summaries and track actions.\n\n1. **Choose prebuilt first.** They check whether the built-in meeting recap already meets 90% of needs before asking IT for a custom agent. Why: Microsoft advises starting with existing prebuilt solutions to reduce effort and complexity.\n2. **Build a quick test set.** Two volunteers run 12 made-up meeting transcripts (including one with two speakers talking over each other and one with a cancelled action) and check whether the agent gets owners and dates right. Why: applies Copilot Studio's evaluation habit before live use.\n3. **Host peer learning.** Instead of a generic 2-hour webinar, they run a 25-minute hands-on session showing real errors caught during testing and start a fortnightly 15-minute drop-in channel. Why: mirrors peer communities of practice such as NHS England's AVID.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "AI agent adoption strategy",
+       "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/executive-strategy",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "3. What AI solutions do we make available?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Artificial Intelligence Playbook for the UK Government (HTML)",
+       "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Principle 9: You have the skills and expertise needed to implement and use AI solutions",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Overview - Microsoft Copilot Studio",
+       "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Manage and operate your solutions"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "When choosing between prebuilt agents and custom agents, what does Microsoft's AI agent adoption strategy advise?",
+       "kind": "choice",
+       "options": [
+        "Start with existing prebuilt solutions when they meet business requirements",
+        "Always build from scratch to increase complexity",
+        "Allow every employee to pick a completely different platform",
+        "Avoid evaluating business requirements"
+       ],
+       "answer": "Start with existing prebuilt solutions when they meet business requirements",
+       "explain": "Prebuilt agents reduce development effort; custom agents are for needs prebuilt solutions cannot meet."
+      },
+      {
+       "question": "What distinction does Principle 9 of the UK AI Playbook highlight regarding skills?",
+       "kind": "choice",
+       "options": [
+        "Developing bespoke AI solutions and training models requires different specialist skills from using pre-trained models via APIs",
+        "Only CEOs should ever learn about AI",
+        "Using an API is identical to training a foundation model from scratch",
+        "No team needs ethical awareness"
+       ],
+       "answer": "Developing bespoke AI solutions and training models requires different specialist skills from using pre-trained models via APIs",
+       "explain": "Principle 9 encourages right-sized skills matched to each role."
+      },
+      {
+       "question": "In Copilot Studio, what are 'Evaluations' used for as you move to production?",
+       "kind": "choice",
+       "options": [
+        "Validate quality with test sets",
+        "Delete all analytics dashboards",
+        "Bypass user permissions",
+        "Share passwords automatically"
+       ],
+       "answer": "Validate quality with test sets",
+       "explain": "Microsoft describes Analytics (monitoring metrics/outcomes) and Evaluations (validating quality with test sets)."
+      },
+      {
+       "question": "What is AVID, mentioned in NHS England's ambient scribing guidance?",
+       "kind": "choice",
+       "options": [
+        "A community of practice to collaborate, share insights and guide how AVT is piloted, implemented and evaluated across the NHS",
+        "A mandatory software licence fee",
+        "A replacement for the UK GDPR",
+        "A brand of smartphone"
+       ],
+       "answer": "A community of practice to collaborate, share insights and guide how AVT is piloted, implemented and evaluated across the NHS",
+       "explain": "AVID (run by THIS Institute with The Health Foundation) supports shared learning across the NHS."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "Design a 25-minute peer-learning session for six office colleagues starting to use an approved AI drafting agent for the first time.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l4",
+     "title": "Measuring real outcomes and retiring systems cleanly",
+     "minutes": 50,
+     "outcomes": [
+      "Use the GOV.UK Service Manual hypothesis format to link an AI change to a measurable user benefit.",
+      "Explain why quantitative KPIs must always be combined with user research.",
+      "List the main user-need and data-protection steps when retiring an outdated AI tool or pilot.",
+      "Connect decommissioning directly to reducing AI technical debt."
+     ],
+     "keyTerms": [
+      {
+       "term": "Hypothesis statement",
+       "definition": "A GOV.UK Service Manual template linking a change to a benefit and assumption: 'Doing or changing [something]… Will lead to [benefit]… Because of [assumption, logic or strategy]…'"
+      },
+      {
+       "term": "Retiring a service",
+       "definition": "Safely shutting down a tool or service whose user need no longer exists or has moved elsewhere, while telling users, redirecting traffic and protecting stored data (GOV.UK Service Manual)."
+      },
+      {
+       "term": "Value proposition statement",
+       "definition": "A single line summing up why a service exists, combining user needs and intended policy outcomes (GOV.UK Service Manual)."
+      }
+     ],
+     "details": "## Measure real benefits, not hype\n\nCounting logins alone does not prove an AI agent works. The GOV.UK Service Manual guide [How to set performance metrics for your service](https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service) says: \"Work out your measurements as you build the service, not afterwards.\" And: \"You should always combine your metrics with user research and iterate your service based on insight from both to make sure it’s always improving.\"\n\nIt recommends writing a **hypothesis** before you roll out:\n\n- \"Doing or changing [something]…\"\n- \"Will lead to [benefit]…\"\n- \"Because of [assumption, logic or strategy]…\"\n\nCourse suggestion: for an AI agent, pair time saved with **safety and rework metrics** — for example error rate, human override rate, escalated cases, completion time *including* review, and staff confidence — so speed never hides poor quality.\n\n## Retiring failed pilots and old systems cleanly\n\nSome pilots do not earn permanent rollout — and older tools eventually get replaced. NCSC's [Secure development guideline](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development/guidelines/secure-development) reminds teams: \"You ensure your life cycle plans (including processes to decommission AI systems) assess, acknowledge and mitigate risks to future similar systems.\"\n\nThe GOV.UK Service Manual guide [Retiring your service](https://www.gov.uk/service-manual/agile-delivery/retiring-your-service) sets out four practical steps:\n\n1. **Consider user needs:** decide whether \"the user need no longer exists\", \"a new government service will meet the user need\" or \"the user need will no longer be met by government\".\n2. **Tell your users:** share findings and transition plans clearly so people are not stranded.\n3. **Redirect traffic:** send users cleanly to the replacement or fallback route.\n4. **Protect information:** \"You should have a plan for securing the information you’ve got about your users.\" Include retention periods, and if handing data to a new service owner, \"do so in line with your organisation’s data protection policies\" and \"tell your users\".\n\nCourse note: remember to revoke the retired agent's credentials, remove unused API connections and archive its documentation on your AI systems inventory — otherwise an abandoned pilot becomes an unmonitored security hole.\n\n## Keeping your own skills current\n\nCourse suggestion: AI guidance evolves fast (as this course saw with NIST draft 2.0, DTAC February 2026, EU Digital Omnibus and ICO December 2026 ADM updates). Pick one habit: check NCSC, ICO, NHS England and EU AI Act Service Desk summaries once a quarter, and keep notes on what changed. The built-in course *Future-proof career roadmap* can help you turn those updates into concrete career steps.\n\n## Why it matters for jobs\n\n- GOV.UK says well-designed metrics and user research tell you \"whether your service is doing what it should\". See [How to set performance metrics](https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service).\n- Course suggestion: managers love people who can honestly call time on a weak pilot, archive its lessons cleanly and protect data on exit — not just champion shiny launches.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Before piloting an AI tool, write one hypothesis line stating the expected benefit and how you will measure *both* time saved and errors/rework.\n2. Pair dashboard numbers with a quick 10-minute chat with staff actually using the tool.\n3. When retiring a pilot, archive its hazard log/lessons learned, revoke access keys and follow trust records-retention rules for any saved data.\n\n**In a corporate office:**\n\n1. Include a *retire/kill* threshold in every pilot plan (for instance: \"stop if rework wipes out time saved after 4 weeks\").\n2. Maintain one inventory line per agent (owner, data access, review date, status: pilot/live/retired).\n3. Redirect bookmarks and close mailboxes/API tokens promptly when shutting down an old tool.\n\n**German/EU angle:**\n\n1. Keep logs and documentation for retired high-risk EU AI Act systems for the required retention window (Article 26(6) — at least six months for logs under deployer control, subject to GDPR limits).\n2. Notify affected employees and works council representatives when a tool is replaced or retired, updating any works agreement.\n",
+     "example": "A made-up admin team tests an AI invoice-query helper for six weeks.\n\n1. **Hypothesis before launch:** *Using an AI draft helper on non-personal supplier queries will cut average reply time by 20% because staff start from a ready draft instead of a blank email.*\n2. **Measure + user research:** Logs show drafts appear in 10 seconds, *but* staff spend longer fixing invented invoice references — total handling time went **up** 8%, and 4 of 6 testers said they stopped trusting it.\n3. **Retire cleanly:** Rather than keeping a fragile tool alive, the team shuts it down: posts a notice redirecting staff to the standard template, revokes the mailbox connector and API token, deletes temporary test files in line with retention policy, notes the lessons learned on the AI inventory, and revisits the idea only after supplier PO data is cleaned up.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "How to set performance metrics for your service",
+       "url": "https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service",
+       "source": "GOV.UK Service Manual",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Develop hypotheses based on your benefits",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Retiring your service",
+       "url": "https://www.gov.uk/service-manual/agile-delivery/retiring-your-service",
+       "source": "GOV.UK Service Manual",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Protecting information",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Guidelines for secure AI system development: Secure development",
+       "url": "https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development/guidelines/secure-development",
+       "source": "National Cyber Security Centre (NCSC)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Manage your technical debt"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "When should you work out performance measurements for a service, according to the GOV.UK Service Manual?",
+       "kind": "choice",
+       "options": [
+        "As you build the service, not afterwards",
+        "Two years after launch",
+        "Only if a newspaper asks",
+        "Never"
+       ],
+       "answer": "As you build the service, not afterwards",
+       "explain": "The Service Manual recommends involving a performance analyst from discovery and designing metrics as you build."
+      },
+      {
+       "question": "What does the GOV.UK Service Manual say you should always combine performance metrics with?",
+       "kind": "choice",
+       "options": [
+        "User research",
+        "Guesswork",
+        "Unverified rumours",
+        "Vendor slogans"
+       ],
+       "answer": "User research",
+       "explain": "Combine metrics with user research and iterate based on insight from both."
+      },
+      {
+       "question": "If you transfer stored user data to a new service owner when retiring a service, what two things must you do according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "Do so in line with data protection policies, and tell your users",
+        "Email it unencrypted to a public forum, and stay silent",
+        "Delete your retention policy, and skip notifying anyone",
+        "Sell the data to a third party"
+       ],
+       "answer": "Do so in line with data protection policies, and tell your users",
+       "explain": "GOV.UK explicitly lists following data protection policies and telling your users."
+      },
+      {
+       "question": "Why does NCSC mention decommissioning AI systems inside Secure development?",
+       "kind": "choice",
+       "options": [
+        "So lifecycle plans assess, acknowledge and mitigate risks (and technical debt) to future similar systems",
+        "Because AI systems never get replaced",
+        "To encourage abandoning old agents with active passwords",
+        "To avoid writing handover documentation"
+       ],
+       "answer": "So lifecycle plans assess, acknowledge and mitigate risks (and technical debt) to future similar systems",
+       "explain": "NCSC links lifecycle decommissioning plans directly to managing technical debt and future risks."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d4",
+       "question": "Write one GOV.UK-style hypothesis statement for a small AI admin pilot, and name two rework/safety metrics plus one retirement trigger.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 30,
+     "outcomes": [
+      "Pass the Module 4 quiz at 70% or higher.",
+      "Complete the Module 4 rollout and adoption capstone plan."
+     ],
+     "keyTerms": [],
+     "details": "## Module 4 review and capstone\n\nThis test checks what you learned in Module 4: handling change resistance and consulting early, phased rollouts (private/public beta and dual running), helping colleagues use and evaluate agents well, and measuring real outcomes and retiring systems cleanly.\n\nPass mark: **70%**. You have **25 minutes** for 15 questions drawn from the pool of 20. Wait **2 days** between attempts if you need to retake.\n\nComplete the practice task below first using made-up data only.",
+     "example": "",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Write a one-page adoption, rollout and retirement plan",
+       "instructions": "Choose one made-up AI agent or new system rollout for a 15-person team. Write a one-page plan covering: (1) early consultation with staff/representatives (including the German BetrVG angle if applicable); (2) a private-beta scope with legacy dual running and week-one support; (3) one 25-minute peer training outline and small test set; (4) one GOV.UK-style hypothesis with both speed and safety/rework metrics; and (5) clean retirement steps if the pilot fails.",
+       "doneWhen": "All five sections are concrete, realistic and use made-up data only.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "In the 2025 Acas/YouGov survey, what percentage of employers thought AI would let more work be done with fewer staff?",
+       "kind": "choice",
+       "options": [
+        "11%",
+        "35%",
+        "78%",
+        "0%"
+       ],
+       "answer": "11%",
+       "explain": "35% cited increased productivity, 12% competitive edge, 11% knowledge, 11% more work with fewer staff and 11% no benefit.",
+       "topic": "Why people resist change and consulting early"
+      },
+      {
+       "question": "What does Acas say might count as a change of terms and conditions?",
+       "kind": "choice",
+       "options": [
+        "Expecting certain roles to begin using AI",
+        "Updating the office tea rota",
+        "Buying a new stapler",
+        "Printing a meeting agenda"
+       ],
+       "answer": "Expecting certain roles to begin using AI",
+       "explain": "Acas warns that expecting certain roles to start using AI could mean a change of terms and conditions.",
+       "topic": "Why people resist change and consulting early"
+      },
+      {
+       "question": "According to Acas, what should employers highlight when investing in AI?",
+       "kind": "choice",
+       "options": [
+        "How it can improve workers' roles and reassure staff that human involvement will still be needed",
+        "That humans are no longer needed for anything",
+        "That outputs never contain errors",
+        "That data privacy policies no longer apply"
+       ],
+       "answer": "How it can improve workers' roles and reassure staff that human involvement will still be needed",
+       "explain": "That is one of Acas's core employer tips published on 15 May 2025.",
+       "topic": "Why people resist change and consulting early"
+      },
+      {
+       "question": "According to CIPD's public summary of its change management factsheet, what can poorly managed change cause?",
+       "kind": "choice",
+       "options": [
+        "Negative impacts on performance, engagement and unmanageable job stress",
+        "Instant elimination of all project risk",
+        "Automatic staff promotion",
+        "Lower legal obligations"
+       ],
+       "answer": "Negative impacts on performance, engagement and unmanageable job stress",
+       "explain": "The factsheet summary highlights performance, engagement and job stress risks.",
+       "topic": "Why people resist change and consulting early"
+      },
+      {
+       "question": "Which items belong to Microsoft's 'Organizational readiness' phase of AI agent adoption?",
+       "kind": "choice",
+       "options": [
+        "Clear ownership, workforce preparation, financial management and use-case prioritization",
+        "Skipping ownership and buying tools first",
+        "Disabling all governance",
+        "Hiding pilots from managers"
+       ],
+       "answer": "Clear ownership, workforce preparation, financial management and use-case prioritization",
+       "explain": "Microsoft defines those four elements under Organizational readiness.",
+       "topic": "Why people resist change and consulting early"
+      },
+      {
+       "question": "What are the two stages of beta in the GOV.UK Service Manual?",
+       "kind": "choice",
+       "options": [
+        "Private beta and public beta",
+        "Secret beta and final deletion",
+        "Draft beta and untested beta",
+        "Paid beta and free beta"
+       ],
+       "answer": "Private beta and public beta",
+       "explain": "Teams start in private beta with limited users before moving to public beta.",
+       "topic": "Phased rollouts: private beta, dual running and support"
+      },
+      {
+       "question": "If you are replacing a legacy service, how long should you keep it running according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "Until your new service moves into its live phase",
+        "Only until the first wireframe is drawn",
+        "Turn it off before private beta",
+        "Never keep a legacy service running"
+       ],
+       "answer": "Until your new service moves into its live phase",
+       "explain": "Keeping the legacy service running prevents users from being stranded during rollout.",
+       "topic": "Phased rollouts: private beta, dual running and support"
+      },
+      {
+       "question": "What must beta support staff be prepared for, according to the GOV.UK Service Manual?",
+       "kind": "choice",
+       "options": [
+        "Coping with new users who might struggle, including in ways you have not foreseen",
+        "Telling users to fix bugs themselves",
+        "Taking two months off immediately after launch",
+        "Refusing all user feedback"
+       ],
+       "answer": "Coping with new users who might struggle, including in ways you have not foreseen",
+       "explain": "Beta plans must reserve capacity for learning, iteration and user support.",
+       "topic": "Phased rollouts: private beta, dual running and support"
+      },
+      {
+       "question": "During the live phase, what does GOV.UK say about keeping a full agile team on the service 100% of the time?",
+       "kind": "choice",
+       "options": [
+        "It does not necessarily mean having an agile team on the service 100% of the time",
+        "It is legally mandatory to double the team every week",
+        "Zero support is allowed in live",
+        "All live services must pause on Tuesdays"
+       ],
+       "answer": "It does not necessarily mean having an agile team on the service 100% of the time",
+       "explain": "Teams decide the sustainable level of continuous improvement and support needed during live.",
+       "topic": "Phased rollouts: private beta, dual running and support"
+      },
+      {
+       "question": "Which testing check is explicitly required for live-phase improvements in GOV.UK's guide?",
+       "kind": "choice",
+       "options": [
+        "Tested for accessibility",
+        "Tested only on one developer's phone",
+        "Skip quality assurance if small",
+        "Ignore different browsers"
+       ],
+       "answer": "Tested for accessibility",
+       "explain": "Live improvements should be user-research led, cross-browser/device tested, accessibility tested and quality assured.",
+       "topic": "Phased rollouts: private beta, dual running and support"
+      },
+      {
+       "question": "Which Microsoft platform suits low-code agent development with managed capabilities for business users and developers?",
+       "kind": "choice",
+       "options": [
+        "Microsoft Copilot Studio",
+        "Windows Notepad",
+        "Paint",
+        "Calculator"
+       ],
+       "answer": "Microsoft Copilot Studio",
+       "explain": "Microsoft positions Copilot Studio for low-code agent development with managed platform capabilities.",
+       "topic": "Helping colleagues work well with new AI systems"
+      },
+      {
+       "question": "What does Microsoft say the goal of supporting multiple AI platforms is?",
+       "kind": "choice",
+       "options": [
+        "Provide enough choice without creating unnecessary platform complexity",
+        "Buy every tool on the market",
+        "Prevent any standardisation",
+        "Force all users to write machine-learning code"
+       ],
+       "answer": "Provide enough choice without creating unnecessary platform complexity",
+       "explain": "Balanced choice prevents sprawl and shadow AI.",
+       "topic": "Helping colleagues work well with new AI systems"
+      },
+      {
+       "question": "In Copilot Studio, which feature lets teams monitor performance, track custom metrics and analyse session outcomes?",
+       "kind": "choice",
+       "options": [
+        "Analytics",
+        "Spellcheck",
+        "Wallpaper settings",
+        "Dark mode"
+       ],
+       "answer": "Analytics",
+       "explain": "Analytics monitors performance/outcomes; Evaluations validates quality with test sets.",
+       "topic": "Helping colleagues work well with new AI systems"
+      },
+      {
+       "question": "Who else besides developers does Principle 9 of the UK AI Playbook say should gain skills on AI risks and opportunities?",
+       "kind": "choice",
+       "options": [
+        "Decision makers, policy professionals and senior responsible owners (SROs)",
+        "Only external journalists",
+        "Only software vendors",
+        "Nobody else"
+       ],
+       "answer": "Decision makers, policy professionals and senior responsible owners (SROs)",
+       "explain": "Leaders need skills covering culture, governance, ethics and strategy impacts of AI.",
+       "topic": "Helping colleagues work well with new AI systems"
+      },
+      {
+       "question": "Who runs the NHS AVID community of practice independently with The Health Foundation?",
+       "kind": "choice",
+       "options": [
+        "THIS Institute",
+        "Acas",
+        "NIST",
+        "CIPD"
+       ],
+       "answer": "THIS Institute",
+       "explain": "NHS England's ambient scribing guidance states AVID is run independently by THIS Institute in partnership with The Health Foundation.",
+       "topic": "Helping colleagues work well with new AI systems"
+      },
+      {
+       "question": "Which template does GOV.UK suggest for writing a benefit hypothesis?",
+       "kind": "choice",
+       "options": [
+        "Doing or changing [something]… Will lead to [benefit]… Because of [assumption, logic or strategy]…",
+        "Buy [tool]… Hope for [miracle]… Ignore [errors]…",
+        "Skip [pilot]… Force [rollout]… Blame [users]…",
+        "Copy [rumour]… Post [tweet]… Forget [logs]…"
+       ],
+       "answer": "Doing or changing [something]… Will lead to [benefit]… Because of [assumption, logic or strategy]…",
+       "explain": "Clear hypotheses tie changes to measurable benefits and testable assumptions.",
+       "topic": "Measuring real outcomes and retiring systems cleanly"
+      },
+      {
+       "question": "Why should teams pair quantitative metrics with user research?",
+       "kind": "choice",
+       "options": [
+        "To iterate based on insight from both so the service keeps improving",
+        "Because metrics never count numbers accurately",
+        "To hide bad dashboard scores",
+        "To replace testing altogether"
+       ],
+       "answer": "To iterate based on insight from both so the service keeps improving",
+       "explain": "Numbers show what changed; user research explains why and whether it actually helped.",
+       "topic": "Measuring real outcomes and retiring systems cleanly"
+      },
+      {
+       "question": "When retiring a service, what should you consider in the same way you did when building it?",
+       "kind": "choice",
+       "options": [
+        "User needs",
+        "Only office paint colours",
+        "Supplier holiday parties",
+        "Unrelated browser bookmarks"
+       ],
+       "answer": "User needs",
+       "explain": "GOV.UK advises considering how user needs will be met after retirement.",
+       "topic": "Measuring real outcomes and retiring systems cleanly"
+      },
+      {
+       "question": "What should a retirement plan include for stored user data?",
+       "kind": "choice",
+       "options": [
+        "Securing the information and specifying how long it will be retained",
+        "Posting it publicly for transparency",
+        "Keeping it forever on personal laptops",
+        "Handing it to any company that asks"
+       ],
+       "answer": "Securing the information and specifying how long it will be retained",
+       "explain": "GOV.UK requires securing information and following retention policies during retirement.",
+       "topic": "Measuring real outcomes and retiring systems cleanly"
+      },
+      {
+       "question": "Which governance practice in the UK AI Playbook helps track deployed tools through pilot, live and retired states?",
+       "kind": "choice",
+       "options": [
+        "An AI/ML systems inventory",
+        "A verbal announcement in a corridor",
+        "A sticky note on a monitor",
+        "Deleting all historical records"
+       ],
+       "answer": "An AI/ML systems inventory",
+       "explain": "Keeping a central inventory gives visibility across deployed systems throughout their lifecycle.",
+       "topic": "Measuring real outcomes and retiring systems cleanly"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

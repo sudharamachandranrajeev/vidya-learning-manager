@@ -1,0 +1,875 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Working alongside AI agents and new systems",
+  "goal": "Work safely, critically and confidently alongside AI agents and new workplace systems: distinguish agents from chatbots, keep meaningful human oversight, guard against prompt injection and over-privileged tools, follow UK, NHS and Germany/EU workplace rules, and guide colleagues through phased rollouts and change.",
+  "overview": {
+   "job": "Anyone working with or rolling out AI agents and new digital systems, in the NHS, HSC, public sector or a company",
+   "personSpec": [
+    "Distinguishes rule-based automation, RAG chatbots and AI agents, and decides what to delegate safely",
+    "Keeps meaningful human oversight, escalation paths and stop controls so humans stay accountable",
+    "Spots prompt injection risks and applies least privilege, instruction hygiene and audit-trail checks",
+    "Applies UK AI Playbook, ICO automated decision-making and DPIA rules, and NHS DTAC and ambient scribing assurance",
+    "Explains EU AI Act literacy, transparency and deployer duties plus German works council rights for AI at work",
+    "Supports phased rollouts, dual running, team adoption, outcome measurement and clean retirement of systems"
+   ],
+   "entryLevel": "Builds on AI at work, safely (or basic familiarity with Copilot Chat, prompting and keeping personal data out of public AI tools). No coding needed.",
+   "hours": 16.5,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4.5 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Offer to join a small pilot for a new workflow or agent, help draft its escalation rules and quick checks, or support colleagues during dual running and early live operation.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. AI agents vs chatbots and human oversight",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module builds on the basics in AI at work, safely. It explains how agentic AI differs from chatbots and rule-based automation, why humans remain accountable with meaningful oversight, how to design escalation paths and safe stop controls, and how to pilot agents cautiously using established risk frameworks. It uses NCSC guidance on adopting agentic AI, Microsoft Learn, the UK AI Playbook, ICO ADM guidance, the EU AI Act, NIST AI RMF resources and GOV.UK AI assurance guidance. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "How AI agents differ from chatbots and automation",
+     "minutes": 55,
+     "outcomes": [
+      "Explain the difference between rule-based automation, RAG chatbots and AI agents.",
+      "Describe why agentic AI increases risk compared with a chat-only tool.",
+      "Name the four additional risks of agentic AI highlighted by the NCSC.",
+      "Decide whether a workplace task needs an AI agent or a simpler tool."
+     ],
+     "keyTerms": [
+      {
+       "term": "Agentic AI",
+       "definition": "Autonomous AI systems that can access data sources, remember context, make decisions, use tools and take actions in pursuit of a goal, with minimal or no continuous human intervention (NCSC; UK AI Playbook)."
+      },
+      {
+       "term": "AI agent",
+       "definition": "An AI assistant that follows instructions, draws on connected knowledge sources and uses tools to take action, reasoning through a request and deciding the best next step (Microsoft Learn)."
+      },
+      {
+       "term": "Workflow",
+       "definition": "An automation built step by step where logic, tools and optional AI steps are combined so you get the predictability of automation with the flexibility of AI (Microsoft Learn)."
+      },
+      {
+       "term": "Attack surface",
+       "definition": "In this course: the set of ways a system can be misused, manipulated or compromised. NCSC says the extra autonomy and complexity of agentic systems can increase it."
+      },
+      {
+       "term": "Frontier AI",
+       "definition": "The term NCSC uses for the most advanced generative AI models, of which agentic AI represents the next step."
+      }
+     ],
+     "details": "## Moving beyond chat\n\nIf you have completed *AI at work, safely*, you already know how generative AI chatbots draft text, summarise documents and sometimes hallucinate. This course starts where chat stops: systems that do not just answer a question, but **take actions** in connected workplace tools.\n\nIn its blog post [Thinking carefully before adopting agentic AI](https://www.ncsc.gov.uk/blogs/thinking-carefully-before-adopting-agentic-ai) (published 15 May 2026), the National Cyber Security Centre (NCSC) draws a sharp line: \"These tools don’t just generate content or predictions; they can plan, make decisions and take actions on your behalf.\"\n\nIt defines the shift clearly: \"Rather than outputting a prediction or new content, agentic systems can access data sources, remember context, make decisions, use tools, and take actions in pursuit of a goal. They can operate without continuous human intervention and even create sub-agents to complete specific tasks.\"\n\nThe UK government's [Artificial Intelligence Playbook for the UK Government](https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html) (published 10 February 2025) describes agentic AI in similar terms: \"Agentic AI refers to autonomous AI systems that can make decisions and perform actions with minimal human intervention.\"\n\n## Three options for a workplace task\n\nMicrosoft's [AI agent adoption strategy](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/executive-strategy) (last updated 14 November 2026) helps teams separate chatbots from agents when choosing a tool:\n\n- **RAG and chatbots** retrieve content and reply in text. Microsoft notes that a typical HR policy assistant \"generates a response. It doesn't select or execute actions.\"\n- **AI agents** fit tasks where the system must choose steps dynamically. Microsoft says: \"Agents can recommend actions for human approval. They can also execute actions within defined permissions.\"\n- **Workflows and standard automation** suit predictable, repeatable steps. On its [Copilot Studio overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio), Microsoft explains that a workflow combines agents, tools and logic in one flow \"so you get the predictability of automation with the flexibility of AI.\"\n\nCourse note: if your task follows fixed rules every time, the built-in course *Workflow automation with Power Automate* is usually safer and easier to check than giving an AI agent open-ended freedom.\n\n## Why agentic AI increases risk\n\nThe NCSC warns that extra autonomy makes behaviour harder to predict, test and govern. It lists four additional risks on top of existing AI risks such as jailbreaking and prompt injection:\n\n- \"broader access – agents can be permitted to access external systems, data and tools in ways that non-agentic AI systems are not\"\n- \"unpredictable behaviour – especially when goals can be interpreted in ways that a human would not expect\"\n- \"harder to spot problems – particularly when actions occur faster than humans can meaningfully review them\"\n- \"challenging to explain – while the workings of non-agentic frontier AI systems are notoriously difficult to interpret, the range of behaviours and tools available to agents make it even more challenging to explain a particular course of action\"\n\nBefore saying yes to an agent, NCSC advises you to \"reflect on whether AI is really needed, or whether a process could be simplified, removed or automated in a lower-risk way\".\n\n## Why it matters for jobs\n\n- Microsoft says agents are increasingly used to handle tasks across Teams, Copilot, websites and shared business processes such as onboarding or scheduling. See [Copilot Studio overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio).\n- Course suggestion: employers value staff who can spot the difference between a chatbot answer, a fixed workflow and an autonomous agent, and recommend the lowest-risk option that solves the problem.\n- Course suggestion: as an admin user, super-user or coordinator, you are often the first person to see where an agent could save time — and where a mistake would touch real people.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Before asking for an AI agent, write down whether the task only needs text (chatbot), fixed steps (workflow) or multi-step tool actions (agent).\n2. Ask if simplifying the spreadsheet, form or template fixes the bottleneck without AI.\n3. Check whether the tool would touch patient records, clinic bookings or external emails — broader access means higher risk.\n4. Log the request with your IT or digital lead rather than connecting any personal or unauthorised tool.\n\n**In a corporate office:**\n\n1. Compare prebuilt agents (for example inside Microsoft 365 Copilot) with custom agents before proposing a build.\n2. Map every system the agent would read from or write to (email, CRM, HR, ticketing, finance).\n3. Keep the first version in recommendation mode (drafting an action for a person to approve) rather than direct execution.\n4. Record why AI was chosen over simpler automation, so reviewers can check your reasoning later.\n\n**German/EU angle:**\n\n1. Under the EU AI Act and German workplace rules (covered in Module 3), classify early whether a proposed agent only answers questions or supports decisions about staff or service users.\n2. Document its connected systems before any pilot, because wider tool access also triggers stronger oversight and consultation duties.\n",
+     "example": "A made-up outpatient admin coordinator, Maya, receives three improvement ideas in a week.\n\n1. **Policy Q&A:** Staff keep asking how to claim mileage. Decision: use an approved FAQ page or a read-only RAG assistant that only generates a response and does not execute actions. Why: Microsoft notes that a policy assistant \"doesn't select or execute actions\".\n2. **Weekly clinic reminder:** Send the same checklist email every Thursday at 09:00 to the same shared mailbox. Decision: use a simple scheduled workflow, not an AI agent. Why: NCSC says to \"reflect on whether AI is really needed, or whether a process could be simplified, removed or automated in a lower-risk way\".\n3. **Triage incoming inbox requests:** Sort 80 non-clinical supplier queries a day into five categories and draft replies for approval. Decision: pilot an agent in recommendation mode only, with no permission to send emails itself. Why: it keeps human review in place and limits NCSC's risk of \"broader access\".",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Thinking carefully before adopting agentic AI",
+       "url": "https://www.ncsc.gov.uk/blogs/thinking-carefully-before-adopting-agentic-ai",
+       "source": "National Cyber Security Centre (NCSC)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "What is agentic AI?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "AI agent adoption strategy",
+       "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/executive-strategy",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "What about risks?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Overview - Microsoft Copilot Studio",
+       "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "What you can build",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Artificial Intelligence Playbook for the UK Government (HTML)",
+       "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Agentic AI"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the NCSC say agentic AI systems can do beyond outputting a prediction or new content?",
+       "kind": "choice",
+       "options": [
+        "Access data sources, remember context, make decisions, use tools and take actions",
+        "Guarantee zero errors on every business process",
+        "Replace human accountability for incidents",
+        "Prevent prompt injection completely by design"
+       ],
+       "answer": "Access data sources, remember context, make decisions, use tools and take actions",
+       "explain": "NCSC explains that agentic systems can access data sources, remember context, make decisions, use tools and take actions in pursuit of a goal."
+      },
+      {
+       "question": "According to Microsoft's AI agent adoption strategy, how does an HR policy RAG assistant differ from an AI agent?",
+       "kind": "choice",
+       "options": [
+        "It generates a response and does not select or execute actions",
+        "It automatically updates payroll and HR records",
+        "It always spawns sub-agents to finish tasks",
+        "It does not read any organisational content"
+       ],
+       "answer": "It generates a response and does not select or execute actions",
+       "explain": "Microsoft notes that a typical RAG policy assistant generates a response and does not select or execute actions."
+      },
+      {
+       "question": "Which of these is one of the four additional risks of agentic AI listed by the NCSC?",
+       "kind": "choice",
+       "options": [
+        "Broader access to external systems, data and tools",
+        "Slower typing speed for office staff",
+        "Guaranteed compliance with GDPR",
+        "Complete removal of supply chain risks"
+       ],
+       "answer": "Broader access to external systems, data and tools",
+       "explain": "NCSC lists broader access, unpredictable behaviour, harder to spot problems and challenging to explain."
+      },
+      {
+       "question": "What does NCSC advise reflecting on before adopting agentic AI?",
+       "kind": "choice",
+       "options": [
+        "Whether AI is really needed, or if a process could be simplified, removed or automated in a lower-risk way",
+        "Whether competitors have bought more licences",
+        "Whether the agent can be given unrestricted admin access immediately",
+        "Whether staff training can be skipped during a pilot"
+       ],
+       "answer": "Whether AI is really needed, or if a process could be simplified, removed or automated in a lower-risk way",
+       "explain": "NCSC advises considering whether a simpler, lower-risk approach solves the problem first."
+      },
+      {
+       "question": "Why does Microsoft say workflows in Copilot Studio can help automate an end-to-end process?",
+       "kind": "choice",
+       "options": [
+        "They combine agents, tools and logic for the predictability of automation with the flexibility of AI",
+        "They run with no testing or human controls",
+        "They remove all need to connect data sources",
+        "They only work for single-turn chat questions"
+       ],
+       "answer": "They combine agents, tools and logic for the predictability of automation with the flexibility of AI",
+       "explain": "Microsoft explains that workflows combine agents, tools and logic so teams get predictable automation plus AI flexibility."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "A manager asks to deploy an AI agent to send weekly reminders and answer policy FAQs. Explain which parts need an agent, a workflow or a RAG chatbot, and why.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Human accountability and meaningful oversight",
+     "minutes": 55,
+     "outcomes": [
+      "List the four things NCSC says humans remain accountable for when deploying an agent.",
+      "Explain the difference between token review and meaningful human involvement under UK GDPR.",
+      "Describe how EU AI Act Article 14 addresses automation bias.",
+      "Design a real human review step for a made-up workplace process."
+     ],
+     "keyTerms": [
+      {
+       "term": "Human accountability",
+       "definition": "The principle that even when an AI system takes an action, humans remain accountable for deploying it, its access, its safeguards and the consequences of its operation (NCSC)."
+      },
+      {
+       "term": "Meaningful human involvement",
+       "definition": "Active human review before a decision is applied, where a person can influence and alter the outcome using genuine judgement rather than a token gesture (ICO)."
+      },
+      {
+       "term": "Automation bias",
+       "definition": "The possible tendency of automatically relying or over-relying on the output produced by a high-risk AI system (EU AI Act, Article 14)."
+      },
+      {
+       "term": "Solely automated decision",
+       "definition": "Under UK GDPR, a decision based solely on automated processing if there is no meaningful human involvement in taking the decision (ICO)."
+      }
+     ],
+     "details": "## Machines act, humans stay accountable\n\nWhen an AI agent sends a wrong email, deletes a file or rejects an application, the agent cannot be held responsible. The NCSC guidance [Thinking carefully before adopting agentic AI](https://www.ncsc.gov.uk/blogs/thinking-carefully-before-adopting-agentic-ai) puts it plainly: \"A system may take an action, but humans remain accountable for:\"\n\n- \"the decision to deploy it\"\n- \"the access it was granted\"\n- \"the safeguards around it\"\n- \"the consequences of its operation\"\n\nIt adds that roles must be settled before go-live: \"You should be clear about who owns an agentic system, who approves its access, who monitors its behaviour, who reviews incidents, and ultimately who can stop it. These responsibilities should be defined before the agent is connected to real systems or data\"\n\n## What meaningful human involvement actually means\n\nHaving a person click *Approve* fifty times a minute is not oversight. The UK Information Commissioner's Office (ICO) explains this in [What does the UK GDPR say about ADM?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/what-does-the-uk-gdpr-say-about-adm/):\n\n- \"ensure that human involvement is active, not just a token gesture; and\"\n- \"be able to demonstrate that humans exercise genuine judgement about the outcome affecting the person.\"\n\nAccording to the ICO, a human reviewer should:\n\n- \"assess the decision before it is applied to a person;\"\n- \"have the ability to influence the outcome;\"\n- \"have discretion and authority to alter the decision;\"\n- \"have sufficient understanding of the system’s outputs, limitations, and risks in order to exercise their own judgement; and\"\n- \"take into account the relevant information and factors on which the decision is based.\"\n\nThe ICO also stresses that checking a sample afterwards is not enough: \"Ad hoc spot-checking, sample review or system-level quality assurance cannot make unchecked individual decisions non-automated.\"\n\n## UK AI Playbook and EU AI Act on oversight\n\nThe UK [AI Playbook](https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html) Principle 4 states: \"You need to monitor the AI’s behaviour and have plans in place to prevent any harmful effects on users. This includes ensuring that humans validate any high-risk decisions influenced by AI and that you have strategies for meaningful intervention.\"\n\nThe EU AI Act takes a matching view for high-risk systems. In [Article 14: Human oversight](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14), persons assigned oversight must be enabled:\n\n- \"to properly understand the relevant capacities and limitations of the high-risk AI system and be able to duly monitor its operation, including in view of detecting and addressing anomalies, dysfunctions and unexpected performance;\"\n- \"to remain aware of the possible tendency of automatically relying or over-relying on the output produced by a high-risk AI system (automation bias), in particular for high-risk AI systems used to provide information or recommendations for decisions to be taken by natural persons;\"\n- \"to correctly interpret the high-risk AI system’s output, taking into account, for example, the interpretation tools and methods available;\"\n- \"to decide, in any particular situation, not to use the high-risk AI system or to otherwise disregard, override or reverse the output of the high-risk AI system;\"\n\nCourse note: the built-in course *Conscious decision-making at work* covers cognitive biases in general. Here, the focus is making sure your team's workflow actually gives human reviewers the time, information and authority to disagree with an agent.\n\n## Why it matters for jobs\n\n- NCSC says responsible individuals \"should be empowered and incentivised to intervene if necessary\". See [Thinking carefully before adopting agentic AI](https://www.ncsc.gov.uk/blogs/thinking-carefully-before-adopting-agentic-ai).\n- Course suggestion: reviewers who rubber-stamp AI outputs create legal and safety risk. Being able to explain *why* you accepted, edited or rejected an agent recommendation is a practical workplace skill.\n- Course suggestion: when job adverts mention AI governance or super-user support, naming concrete oversight duties (owner, access approver, monitor, incident reviewer, stop authority) shows practical maturity.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. For any AI-assisted draft letter, booking recommendation or triage output, confirm who checks it before it reaches a patient.\n2. Check that your team has time to review properly — rushed queues invite rubber-stamping and automation bias.\n3. Note down the five NCSC owner roles (deploy owner, access approver, behaviour monitor, incident reviewer, stop owner) for any pilot tool.\n4. Challenge any output that looks unusual and record your reason when you override it.\n\n**In a corporate office:**\n\n1. Verify whether a workflow involving AI affects people significantly (recruitment, promotions, credit, access to services).\n2. Do not rely on monthly spot-checks to claim a decision has meaningful human involvement.\n3. Confirm that reviewers have authority to overturn the AI's recommendation without needing executive approval.\n4. Ask for short training on the tool's known failure modes before becoming an approver.\n\n**German/EU angle:**\n\n1. If your organisation operates in the EU (such as Germany), check whether a system falls under EU AI Act Article 14 oversight expectations — especially in HR, recruitment or worker evaluation.\n2. Make sure reviewers are trained to watch for automation bias and know how to disregard or reverse an output.\n",
+     "example": "A made-up HR operations team tests an AI agent that ranks supplier-vetting forms and also proposes shortlisting notes for temporary admin roles.\n\n1. **Check the stakes.** Ranking temporary-staff candidates affects who gets a job offer, so it is a significant decision about people. Why: ICO says ADM rules apply to significant, solely automated decisions.\n2. **Test the current review step.** Right now, one coordinator only checks 5% of rejections at the end of the week. Why that fails: ICO states \"Ad hoc spot-checking, sample review or system-level quality assurance cannot make unchecked individual decisions non-automated.\"\n3. **Assign accountability.** The team names five roles before piloting: HR operations lead (owner), IT security (access approver), recruiting lead (monitor), DPO/HR compliance (incident reviewer) and department head (can stop the system). Why: NCSC says these responsibilities should be defined before connection to real data.\n4. **Redesign the review.** Every candidate file reaches a trained recruiter *before* any rejection goes out, with the original CV alongside the agent's summary and full authority to override it. Why: satisfies active judgement and EU AI Act Article 14(4)(d).",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Thinking carefully before adopting agentic AI",
+       "url": "https://www.ncsc.gov.uk/blogs/thinking-carefully-before-adopting-agentic-ai",
+       "source": "National Cyber Security Centre (NCSC)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Insist on human accountability",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "What does the UK GDPR say about ADM?",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/what-does-the-uk-gdpr-say-about-adm/",
+       "source": "Information Commissioner's Office (ICO)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "What is a ‘solely’ automated decision?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Article 14: Human oversight",
+       "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14",
+       "source": "European Commission (AI Act Service Desk)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Article 14: Human oversight",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Artificial Intelligence Playbook for the UK Government (HTML)",
+       "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Principle 4: You have meaningful human control at the right stages"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to NCSC, when should ownership and stop authority for an agentic AI system be defined?",
+       "kind": "choice",
+       "options": [
+        "Before the agent is connected to real systems or data",
+        "Only after the first major incident",
+        "Six months after full company rollout",
+        "Only if a supplier asks for it"
+       ],
+       "answer": "Before the agent is connected to real systems or data",
+       "explain": "NCSC states these responsibilities should be defined before the agent is connected to real systems or data."
+      },
+      {
+       "question": "What does the ICO say about ad hoc spot-checking or sample reviews of automated decisions?",
+       "kind": "choice",
+       "options": [
+        "They cannot make unchecked individual decisions non-automated",
+        "They automatically count as meaningful human involvement",
+        "They replace the need to inform affected people",
+        "They are only needed for paper forms"
+       ],
+       "answer": "They cannot make unchecked individual decisions non-automated",
+       "explain": "ICO explains that sample review may support monitoring, but cannot replace meaningful human involvement in taking the individual decision."
+      },
+      {
+       "question": "Which condition is required for meaningful human involvement according to the ICO?",
+       "kind": "choice",
+       "options": [
+        "The human has discretion and authority to alter the decision",
+        "The human clicks approve as fast as possible",
+        "The human checks only after the decision is sent out",
+        "The human ignores the system's limitations"
+       ],
+       "answer": "The human has discretion and authority to alter the decision",
+       "explain": "ICO lists assessing before applying, influencing the outcome, having discretion and authority to alter it, and understanding limitations and risks."
+      },
+      {
+       "question": "How does EU AI Act Article 14 describe automation bias?",
+       "kind": "choice",
+       "options": [
+        "The possible tendency of automatically relying or over-relying on the output of a high-risk AI system",
+        "A software bug that slows down databases",
+        "A preference for manual paper records",
+        "A licensing restriction on AI vendors"
+       ],
+       "answer": "The possible tendency of automatically relying or over-relying on the output of a high-risk AI system",
+       "explain": "Article 14(4)(b) explicitly warns oversight staff about automatically relying or over-relying on high-risk AI output."
+      },
+      {
+       "question": "Which of these is NOT one of the four things NCSC says humans remain accountable for?",
+       "kind": "choice",
+       "options": [
+        "Guaranteeing the supplier's share price",
+        "The decision to deploy the system",
+        "The access it was granted",
+        "The safeguards around it"
+       ],
+       "answer": "Guaranteeing the supplier's share price",
+       "explain": "NCSC names four areas: decision to deploy, access granted, safeguards around it, and consequences of its operation."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Your team uses an agent to score incoming requests and only spot-checks 1 in 20 outcomes weekly. Explain why this may fail meaningful human oversight and how you would fix it.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Workflows, escalation paths and safe stop controls",
+     "minutes": 55,
+     "outcomes": [
+      "Explain how combining agents with structured flows keeps high-risk steps under control.",
+      "Describe what a defined escalation path does when an agent cannot resolve a request.",
+      "Explain the 'stop' button and safe-state requirement in EU AI Act Article 14.",
+      "Write clear boundaries and handoff rules for a workplace agent workflow."
+     ],
+     "keyTerms": [
+      {
+       "term": "Agent flow",
+       "definition": "A structured automation format in Copilot Studio that can run prompts, call agents and include human review steps (Microsoft Learn)."
+      },
+      {
+       "term": "Escalation path",
+       "definition": "In this course: the pre-defined route that hands a request from an AI agent to a human representative when the agent cannot resolve it or hits a boundary."
+      },
+      {
+       "term": "Safe state",
+       "definition": "The halted condition described in EU AI Act Article 14(4)(e), reached via a stop button or similar procedure that interrupts the system safely."
+      },
+      {
+       "term": "Multi-agent architecture",
+       "definition": "A design where a primary agent works with specialised sub-agents to keep responses predictable for defined topics while supporting natural conversation (Microsoft Learn)."
+      }
+     ],
+     "details": "## Putting guardrails around multi-step work\n\nChatbots answer one prompt at a time. Agents run across several steps, which means mistakes can compound if nothing stops them. One practical safeguard is mixing flexible AI reasoning with structured workflow gates.\n\nOn its [Copilot Studio overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio), Microsoft separates three building blocks that can work together:\n\n- **Agents** reason through requests using instructions, knowledge and tools.\n- **Workflows** combine agents, tools and logic and \"include built-in testing and human-in-the-loop controls for enterprise-ready automation.\"\n- **Agent flows** are structured automations that \"can run prompts, call agents, and include human review steps.\"\n\n## Designing clear escalation paths\n\nNo agent should guess its way through an unfamiliar, urgent or sensitive request. Microsoft describes how customer-facing agents handle this on the Customer Conversation harness: \"If the agent can't resolve a request, it can escalate the conversation to a human representative through a defined path.\"\n\nCourse suggestion: apply that same rule to internal office agents. Give every agent a short list of **must-escalate triggers** — for example, complaints, safeguarding concerns, unusual payment requests, missing records, or conflicting policies — plus a named human queue and response time.\n\n## Stop controls and safe states\n\nWhen something goes wrong in real time, a team must be able to pause the agent without breaking the wider workplace process. EU AI Act [Article 14: Human oversight](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14) requires that oversight staff be enabled:\n\n- \"to intervene in the operation of the high-risk AI system or interrupt the system through a ‘stop’ button or a similar procedure that allows the system to come to a halt in a safe state.\"\n\nNCSC echoes this operational test in [Thinking carefully before adopting agentic AI](https://www.ncsc.gov.uk/blogs/thinking-carefully-before-adopting-agentic-ai): \"If you cannot understand, monitor or contain an agent’s actions, it is not ready for deployment\".\n\nCourse note: pausing an agent cleanly also depends on having a working manual fallback. The built-in course *EPR systems and becoming a digital trainer* covers downtime procedures for clinical systems; the same habit applies when an AI workflow stops.\n\n## Knowing the limits of instant decisions\n\nIn its [AI Playbook](https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html) Principle 4, the UK government emphasises planning ahead for intervention: \"You need to monitor the AI’s behaviour and have plans in place to prevent any harmful effects on users.\"\n\nCourse suggestion: treat *pause*, *roll back* and *manual takeover* as three parts of every workflow handover note before a pilot leaves test mode.\n\n## Why it matters for jobs\n\n- Microsoft highlights that organisations look for solutions combining predictability, human review steps and defined escalation paths. See [Copilot Studio overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio).\n- Course suggestion: documenting boundaries, escalation triggers and how to halt a process safely mirrors core skills in *Project coordinator and administrator* and *IT service management and business analysis*.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. For any AI-supported workflow, agree a written stop procedure: who can pause it, which button or mailbox switches it off, and where queued work goes.\n2. List urgent triggers (clinical concern, complaint, data breach, angry caller) that must go straight to a person.\n3. Keep the manual paper or standard EPR/spreadsheet route tested so work keeps moving if the agent pauses.\n4. Log every escalation so the team can see where the agent struggles.\n\n**In a corporate office:**\n\n1. Put human review steps before irreversible actions such as sending external emails, approving spend or closing tickets.\n2. Define escalation SLAs so handed-off items do not sit unread in a shared queue.\n3. Test the stop button or disable switch before launch — do not assume it works during an incident.\n4. Share a one-page handoff sheet with the service desk showing how to recognise and pause the agent.\n\n**German/EU angle:**\n\n1. When evaluating high-risk AI systems under the EU AI Act, verify that a tested stop or safe-halt procedure exists for operators.\n2. Document escalation paths clearly so works council or compliance reviewers can see where humans take over.\n",
+     "example": "A made-up facilities helpdesk tests an agent that reads maintenance emails and drafts work orders.\n\n1. **Split the steps.** The agent extracts the room number, fault and urgency, then passes the draft to a structured workflow with a human review step before a contractor is dispatched. Why: Microsoft notes workflows include \"built-in testing and human-in-the-loop controls\".\n2. **Set escalation triggers.** Emails mentioning gas leaks, fire alarms, lifts or injury bypass the agent immediately and route to the urgent duty desk. Why: mirrors Microsoft's \"defined path\" to a human when an agent cannot safely resolve a request.\n3. **Define the safe stop.** The helpdesk manager can flip a single flow toggle to pause the agent; incoming emails continue landing in the normal shared inbox. Why: meets the spirit of EU AI Act Article 14(4)(e) — halting in a safe state.\n4. **Check readiness.** Because the team can see every draft, halt the flow in ten seconds and run manually, it meets NCSC's test that you must be able to \"understand, monitor or contain an agent’s actions\".",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Overview - Microsoft Copilot Studio",
+       "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+       "source": "Microsoft Learn",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "How agents and workflows handle a request",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Article 14: Human oversight",
+       "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14",
+       "source": "European Commission (AI Act Service Desk)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Article 14: Human oversight",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Thinking carefully before adopting agentic AI",
+       "url": "https://www.ncsc.gov.uk/blogs/thinking-carefully-before-adopting-agentic-ai",
+       "source": "National Cyber Security Centre (NCSC)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Develop and adopt agentic AI with security in mind"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does EU AI Act Article 14(4)(e) require oversight staff to be able to do with a high-risk AI system?",
+       "kind": "choice",
+       "options": [
+        "Intervene or interrupt the system through a stop button or similar procedure to halt in a safe state",
+        "Reprogram the underlying AI model weights live",
+        "Delete all logs immediately after an error",
+        "Turn off monitoring during busy weeks"
+       ],
+       "answer": "Intervene or interrupt the system through a stop button or similar procedure to halt in a safe state",
+       "explain": "Article 14(4)(e) requires a stop button or similar procedure that allows the system to come to a halt in a safe state."
+      },
+      {
+       "question": "What does NCSC say if you cannot understand, monitor or contain an agent's actions?",
+       "kind": "choice",
+       "options": [
+        "It is not ready for deployment",
+        "Deploy it widely to collect faster feedback",
+        "Hide its error logs from end users",
+        "Give it broader permissions so it gets fewer errors"
+       ],
+       "answer": "It is not ready for deployment",
+       "explain": "NCSC states clearly that if you cannot understand, monitor or contain an agent's actions, it is not ready for deployment."
+      },
+      {
+       "question": "According to Microsoft Learn, what can agent flows in Copilot Studio do?",
+       "kind": "choice",
+       "options": [
+        "Run prompts, call agents and include human review steps",
+        "Operate only outside all workplace governance",
+        "Skip authentication on connected systems",
+        "Only display static web pages"
+       ],
+       "answer": "Run prompts, call agents and include human review steps",
+       "explain": "Microsoft notes agent flows can run prompts, call agents and include human review steps."
+      },
+      {
+       "question": "What happens on Microsoft's Customer Conversation harness when an agent cannot resolve a request?",
+       "kind": "choice",
+       "options": [
+        "It can escalate the conversation to a human representative through a defined path",
+        "It silently deletes the user's request",
+        "It retries indefinitely with broader permissions",
+        "It invents a new policy answer"
+       ],
+       "answer": "It can escalate the conversation to a human representative through a defined path",
+       "explain": "Microsoft explains that defined escalation paths hand unresolved conversations to a human representative."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Write a 4-line escalation and safe-stop note for an agent that drafts replies to incoming booking or supplier enquiries.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l4",
+     "title": "Piloting agents and managing risk with a framework",
+     "minutes": 45,
+     "outcomes": [
+      "Explain why NCSC recommends tightly bounded pilots before expanding scope.",
+      "Name the four core functions of the NIST AI RMF Playbook.",
+      "Note the draft status of NIST's updated Framework 2.0 as checked on 2026-12-18.",
+      "Explain what AI assurance means in UK government guidance."
+     ],
+     "keyTerms": [
+      {
+       "term": "Tightly bounded pilot",
+       "definition": "An incremental first deployment using clearly defined, low-risk tasks to build confidence before expanding scope (NCSC)."
+      },
+      {
+       "term": "AI RMF functions",
+       "definition": "The four core functions of the NIST AI Risk Management Framework 1.0: Govern, Map, Measure and Manage (NIST AI RMF Playbook)."
+      },
+      {
+       "term": "AI assurance",
+       "definition": "An important aspect of broader AI governance that helps organisations operationalise regulatory principles and give people confidence that products work as intended (DSIT, GOV.UK)."
+      }
+     ],
+     "details": "## Start small and bound the pilot\n\nBig-bang AI launches fail loudly. In [Thinking carefully before adopting agentic AI](https://www.ncsc.gov.uk/blogs/thinking-carefully-before-adopting-agentic-ai), the NCSC subtitle sums up the posture: \"When it comes to using agentic AI, make sure you can walk before you run.\" It advises teams to \"deploy agentic AI incrementally, starting with tightly bounded pilots using clearly defined tasks, and build confidence in the system before you expand the scope\".\n\nBefore starting even a small pilot, NCSC says you should \"consider what could go wrong and how failures or misuse could affect operations\".\n\n## Organising risk work: the NIST AI RMF Playbook\n\nOutside the UK and EU, many corporate employers refer to the voluntary **NIST AI Risk Management Framework (AI RMF)**. Its [Playbook](https://airc.nist.gov/airmf-resources/playbook/) organises suggested voluntary actions around four functions:\n\n- **Govern**\n- **Map**\n- **Measure**\n- **Manage**\n\nThe Playbook stresses it is practical rather than rigid: \"The Playbook is neither a checklist nor set of steps to be followed in its entirety. Playbook suggestions are voluntary.\"\n\nNote on currency: on the [NIST framework overview page](https://www.nist.gov/itl/ai-risk-management-framework) checked on 2026-12-18, NIST describes a draft update — \"the Super Intelligence Risk Management Framework (SI RMF 2.0, or Framework 2.0)\" — and states that \"NIST is soliciting public comments on the new draft until February 8, 2027.\" Course note: keep using the four core AI RMF 1.0 functions (*Govern, Map, Measure, Manage*) until any final update is published, and check the NIST page if your employer cites US standards.\n\n## What AI assurance adds\n\nIn the UK, the Department for Science, Innovation and Technology (DSIT) explains assurance in [Introduction to AI assurance](https://www.gov.uk/government/publications/introduction-to-ai-assurance/introduction-to-ai-assurance) (published 12 February 2024): \"AI assurance is an important aspect of broader AI governance, and a key pillar of support for organisations to operationalise and implement our five cross-cutting regulatory principles in practice.\"\n\nIt adds: \"AI assurance can help to provide the basis for consumers to trust the products they buy will work as intended\".\n\nCourse note: in practice, assurance is how you *prove* to a risk board, manager or buyer that your pilot was tested, reviewed and bounded — not just promised to be safe.\n\n## Why it matters for jobs\n\n- NCSC advises adopting agentic AI where tasks are \"repetitive, well-understood and low risk\" first. See [Thinking carefully before adopting agentic AI](https://www.ncsc.gov.uk/blogs/thinking-carefully-before-adopting-agentic-ai).\n- Course suggestion: global corporate employers often blend UK, EU and NIST language in risk registers. Recognising *Govern, Map, Measure, Manage* lets you join cross-border AI discussions confidently.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS office:**\n\n1. Propose pilots on non-clinical, repetitive, low-risk tasks first (for example drafting internal agendas or sorting non-sensitive queries).\n2. Keep a simple four-box risk note using *Govern* (who owns it), *Map* (who is affected), *Measure* (how we check errors) and *Manage* (how we pause or fix it).\n3. Ask your digital or IG team what local assurance sign-off is needed before testing with real data.\n\n**In a corporate office:**\n\n1. Write down pilot entry and exit rules: exact task scope, test data, maximum user group and what triggers a pause.\n2. Share the four AI RMF headings if your team lacks a simple template for comparing pilots.\n3. Collect concrete evidence during the pilot (error counts, escalations, time saved) so governance reviewers have facts rather than opinions.\n\n**German/EU angle:**\n\n1. Multinational companies in Germany often map NIST AI RMF controls alongside EU AI Act obligations; treat NIST as voluntary good practice, not a substitute for EU law.\n2. Keep pilot documentation dated and versioned so you can show what was tested before wider rollout.\n",
+     "example": "A made-up procurement support team wants to pilot an agent that flags missing PO numbers in non-personal supplier invoices.\n\n1. **Govern:** The procurement manager signs off the pilot scope and names a stop owner. Why: NIST Playbook puts governance first; NCSC requires clear ownership before connecting to real data.\n2. **Map:** The team lists what the agent touches (one test mailbox, read-only invoice PDFs) and what could go wrong (missing a valid PO or misreading a decimal). Why: NCSC asks you to \"consider what could go wrong and how failures or misuse could affect operations\".\n3. **Measure:** For two weeks, staff compare 50 agent flags against manual checks and count false flags and missed items. Why: builds assurance evidence that the tool works as intended.\n4. **Manage:** The agent stays read-only (flagging, never paying or rejecting), with a written rule to pause the pilot if missed items exceed the team's agreed threshold. Why: keeps the pilot \"tightly bounded\" as NCSC advises.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Thinking carefully before adopting agentic AI",
+       "url": "https://www.ncsc.gov.uk/blogs/thinking-carefully-before-adopting-agentic-ai",
+       "source": "National Cyber Security Centre (NCSC)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Approach adoption very carefully",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NIST AI RMF Playbook",
+       "url": "https://airc.nist.gov/airmf-resources/playbook/",
+       "source": "NIST (AI Resource Center)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "NIST AI RMF Playbook",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Introduction to AI assurance",
+       "url": "https://www.gov.uk/government/publications/introduction-to-ai-assurance/introduction-to-ai-assurance",
+       "source": "Department for Science, Innovation and Technology (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "3. AI assurance in context",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "SI Risk Management Framework",
+       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+       "source": "NIST",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Overview of the SI RMF"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What are the four functions of the NIST AI RMF Playbook?",
+       "kind": "choice",
+       "options": [
+        "Govern, Map, Measure, Manage",
+        "Plan, Buy, Launch, Ignore",
+        "Prompt, Generate, Copy, Send",
+        "Design, Hire, Bill, Close"
+       ],
+       "answer": "Govern, Map, Measure, Manage",
+       "explain": "The NIST AI RMF Playbook aligns suggested actions to Govern, Map, Measure and Manage."
+      },
+      {
+       "question": "How does the NCSC recommend starting with agentic AI?",
+       "kind": "choice",
+       "options": [
+        "Incrementally, with tightly bounded pilots using clearly defined tasks",
+        "With unrestricted access to every critical system from day one",
+        "By replacing all manual processes before testing",
+        "Without documenting what could go wrong"
+       ],
+       "answer": "Incrementally, with tightly bounded pilots using clearly defined tasks",
+       "explain": "NCSC recommends starting small with tightly bounded pilots and building confidence before expanding scope."
+      },
+      {
+       "question": "What does the NIST AI RMF Playbook say about whether its suggestions are mandatory?",
+       "kind": "choice",
+       "options": [
+        "It is neither a checklist nor set of steps to be followed in its entirety; suggestions are voluntary",
+        "It is legally binding criminal law in the UK and EU",
+        "Every single item must be passed before using any spreadsheet",
+        "Only hospitals are allowed to read it"
+       ],
+       "answer": "It is neither a checklist nor set of steps to be followed in its entirety; suggestions are voluntary",
+       "explain": "NIST explicitly describes the Playbook as voluntary and not a mandatory checklist."
+      },
+      {
+       "question": "What types of tasks does NCSC say are especially likely to offer benefits when adopting agentic AI cautiously?",
+       "kind": "choice",
+       "options": [
+        "Tasks that are repetitive, well-understood and low risk",
+        "Unpredictable, high-stakes tasks with no human review",
+        "Sensitive tasks where actions cannot be logged",
+        "One-off emergencies with no fallback"
+       ],
+       "answer": "Tasks that are repetitive, well-understood and low risk",
+       "explain": "NCSC notes agentic AI is likely to offer significant benefits where tasks are repetitive, well-understood and low risk."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d4",
+       "question": "Using Govern, Map, Measure and Manage, outline a two-week tightly bounded pilot for a low-risk admin agent using made-up data.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 30,
+     "outcomes": [
+      "Pass the Module 1 quiz at 70% or higher.",
+      "Complete the Module 1 capstone oversight brief."
+     ],
+     "keyTerms": [],
+     "details": "## Module 1 review and capstone\n\nThis test checks what you learned in Module 1: how AI agents differ from chatbots and automation, human accountability and meaningful oversight, workflows with escalation paths and safe stop controls, and tightly bounded pilots.\n\nPass mark: **70%**. You have **25 minutes** for 15 questions drawn from the pool of 20. Wait **2 days** between attempts if you need to retake.\n\nComplete the practice task below first using made-up data only.",
+     "example": "",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Write a one-page agent oversight and pilot brief",
+       "instructions": "Pick one made-up office task (for example sorting non-clinical inbox queries or flagging missing PO numbers). Write a one-page brief that includes: (1) why you chose a RAG chatbot, workflow or AI agent; (2) the five NCSC owner roles (owner, access approver, monitor, incident reviewer, stop authority); (3) how human review avoids token rubber-stamping; (4) three escalation triggers and a safe-stop procedure; and (5) a four-line Govern/Map/Measure/Manage pilot plan.",
+       "doneWhen": "All five sections are filled in clearly using made-up data only, with no personal or patient details.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What distinguishes agentic AI from a non-agentic chatbot, according to the NCSC?",
+       "kind": "choice",
+       "options": [
+        "It can access data sources, make decisions, use tools and take actions in pursuit of a goal",
+        "It only produces shorter sentences",
+        "It never inherits prompt injection risks",
+        "It cannot run without constant clicking"
+       ],
+       "answer": "It can access data sources, make decisions, use tools and take actions in pursuit of a goal",
+       "explain": "NCSC highlights tool use, context memory, decision-making and action-taking as what makes agentic AI different.",
+       "topic": "How AI agents differ from chatbots and automation"
+      },
+      {
+       "question": "Which statement matches Microsoft's description of a RAG HR policy assistant?",
+       "kind": "choice",
+       "options": [
+        "It generates a response and does not select or execute actions",
+        "It approves annual leave automatically",
+        "It signs employment contracts without human review",
+        "It modifies payroll settings autonomously"
+       ],
+       "answer": "It generates a response and does not select or execute actions",
+       "explain": "Microsoft contrasts RAG assistants (which generate responses) with AI agents (which can decide or execute actions).",
+       "topic": "How AI agents differ from chatbots and automation"
+      },
+      {
+       "question": "Which of these is one of NCSC's four additional risks of agentic AI?",
+       "kind": "choice",
+       "options": [
+        "Harder to spot problems when actions occur faster than humans can review them",
+        "Lower electricity costs",
+        "Simpler legal audits",
+        "Fewer connected tools"
+       ],
+       "answer": "Harder to spot problems when actions occur faster than humans can review them",
+       "explain": "NCSC warns that actions occurring faster than humans can meaningfully review them make problems harder to spot.",
+       "topic": "How AI agents differ from chatbots and automation"
+      },
+      {
+       "question": "In the UK AI Playbook, how is agentic AI described?",
+       "kind": "choice",
+       "options": [
+        "Autonomous AI systems that can make decisions and perform actions with minimal human intervention",
+        "Any static spreadsheet with formulas",
+        "A government website FAQ page",
+        "A printed office manual"
+       ],
+       "answer": "Autonomous AI systems that can make decisions and perform actions with minimal human intervention",
+       "explain": "That is the opening description in the Agentic AI section of the UK AI Playbook.",
+       "topic": "How AI agents differ from chatbots and automation"
+      },
+      {
+       "question": "What should teams reflect on before deploying agentic AI, according to the NCSC?",
+       "kind": "choice",
+       "options": [
+        "Whether AI is really needed or a simpler lower-risk option works",
+        "Whether the agent has the largest possible tool list",
+        "Whether monitoring can be added next year",
+        "Whether staff will notice the change"
+       ],
+       "answer": "Whether AI is really needed or a simpler lower-risk option works",
+       "explain": "NCSC recommends checking if a process can be simplified, removed or automated in a lower-risk way.",
+       "topic": "How AI agents differ from chatbots and automation"
+      },
+      {
+       "question": "Even when an AI agent takes an action, who remains accountable according to NCSC?",
+       "kind": "choice",
+       "options": [
+        "Humans",
+        "The AI model itself",
+        "The browser software",
+        "No one"
+       ],
+       "answer": "Humans",
+       "explain": "NCSC says humans remain accountable for deploying it, its access, its safeguards and its consequences.",
+       "topic": "Human accountability and meaningful oversight"
+      },
+      {
+       "question": "Which of these does NCSC say must be clear before an agent connects to real systems?",
+       "kind": "choice",
+       "options": [
+        "Who owns it, approves access, monitors behaviour, reviews incidents and can stop it",
+        "Which office font the report uses",
+        "Only the supplier's marketing slogan",
+        "Only the annual licence renewal date"
+       ],
+       "answer": "Who owns it, approves access, monitors behaviour, reviews incidents and can stop it",
+       "explain": "NCSC lists all five responsibilities as prerequisites before connecting to real systems or data.",
+       "topic": "Human accountability and meaningful oversight"
+      },
+      {
+       "question": "According to the ICO, what makes human involvement meaningful rather than a token gesture?",
+       "kind": "choice",
+       "options": [
+        "Exercising genuine judgement with authority to alter the decision before it is applied",
+        "Receiving a monthly summary spreadsheet after decisions are sent",
+        "Checking 1% of outcomes at random once a quarter",
+        "Having a human's name printed at the bottom of an automated letter"
+       ],
+       "answer": "Exercising genuine judgement with authority to alter the decision before it is applied",
+       "explain": "ICO requires active review before the decision is applied, with discretion and authority to change it.",
+       "topic": "Human accountability and meaningful oversight"
+      },
+      {
+       "question": "Which EU AI Act article highlights awareness of automation bias for high-risk AI oversight?",
+       "kind": "choice",
+       "options": [
+        "Article 14",
+        "Article 50",
+        "Article 4",
+        "Article 113"
+       ],
+       "answer": "Article 14",
+       "explain": "Article 14(4)(b) covers remaining aware of the tendency to over-rely on high-risk AI output (automation bias).",
+       "topic": "Human accountability and meaningful oversight"
+      },
+      {
+       "question": "What does Principle 4 of the UK AI Playbook require for high-risk decisions influenced by AI?",
+       "kind": "choice",
+       "options": [
+        "Ensuring humans validate them and having strategies for meaningful intervention",
+        "Speeding up automation by removing human checks",
+        "Keeping the AI's behaviour hidden from staff",
+        "Avoiding any monitoring after release"
+       ],
+       "answer": "Ensuring humans validate them and having strategies for meaningful intervention",
+       "explain": "Principle 4 calls for meaningful human control, monitoring, validation of high-risk decisions and intervention strategies.",
+       "topic": "Human accountability and meaningful oversight"
+      },
+      {
+       "question": "Why does Microsoft recommend combining agents with workflows in Copilot Studio?",
+       "kind": "choice",
+       "options": [
+        "To get the predictability of automation with the flexibility of AI, plus human-in-the-loop controls",
+        "To bypass all testing requirements",
+        "To allow unlimited autonomous spending",
+        "To prevent human representatives from receiving escalations"
+       ],
+       "answer": "To get the predictability of automation with the flexibility of AI, plus human-in-the-loop controls",
+       "explain": "Microsoft notes workflows provide predictability, flexibility, built-in testing and human-in-the-loop controls.",
+       "topic": "Workflows, escalation paths and safe stop controls"
+      },
+      {
+       "question": "What is the purpose of a stop button or similar procedure under EU AI Act Article 14(4)(e)?",
+       "kind": "choice",
+       "options": [
+        "To interrupt the system and let it come to a halt in a safe state",
+        "To increase the agent's execution speed",
+        "To erase audit trails automatically",
+        "To transfer personal data to a public chatbot"
+       ],
+       "answer": "To interrupt the system and let it come to a halt in a safe state",
+       "explain": "Article 14(4)(e) specifies interrupting the system so it halts in a safe state.",
+       "topic": "Workflows, escalation paths and safe stop controls"
+      },
+      {
+       "question": "When is an agent NOT ready for deployment, according to the NCSC?",
+       "kind": "choice",
+       "options": [
+        "When you cannot understand, monitor or contain its actions",
+        "When it only handles one low-risk task",
+        "When it asks for human confirmation before sending emails",
+        "When it has a documented manual fallback"
+       ],
+       "answer": "When you cannot understand, monitor or contain its actions",
+       "explain": "That is NCSC's exact readiness rule in Thinking carefully before adopting agentic AI.",
+       "topic": "Workflows, escalation paths and safe stop controls"
+      },
+      {
+       "question": "In Microsoft's Customer Conversation harness, what happens when an agent cannot resolve a request?",
+       "kind": "choice",
+       "options": [
+        "It can escalate to a human representative through a defined path",
+        "It terminates the user's account",
+        "It permanently turns off the website",
+        "It searches the open internet without limits"
+       ],
+       "answer": "It can escalate to a human representative through a defined path",
+       "explain": "Defined escalation paths route unresolved requests safely to human representatives.",
+       "topic": "Workflows, escalation paths and safe stop controls"
+      },
+      {
+       "question": "What can an agent flow in Copilot Studio include alongside prompts and agent calls?",
+       "kind": "choice",
+       "options": [
+        "Human review steps",
+        "Unlogged admin overrides",
+        "Random password sharing",
+        "Hidden prompt changes"
+       ],
+       "answer": "Human review steps",
+       "explain": "Microsoft says agent flows can run prompts, call agents and include human review steps.",
+       "topic": "Workflows, escalation paths and safe stop controls"
+      },
+      {
+       "question": "What does NCSC mean by saying 'make sure you can walk before you run' with agentic AI?",
+       "kind": "choice",
+       "options": [
+        "Start with tightly bounded pilots on clearly defined tasks before expanding scope",
+        "Ban all digital tools permanently",
+        "Deploy across every team simultaneously",
+        "Give agents unrestricted access to speed up learning"
+       ],
+       "answer": "Start with tightly bounded pilots on clearly defined tasks before expanding scope",
+       "explain": "NCSC recommends incremental adoption starting with tightly bounded, low-risk pilots.",
+       "topic": "Piloting agents and managing risk with a framework"
+      },
+      {
+       "question": "Which four functions structure the NIST AI RMF Playbook?",
+       "kind": "choice",
+       "options": [
+        "Govern, Map, Measure, Manage",
+        "Build, Ship, Market, Scale",
+        "Ask, Copy, Paste, Trust",
+        "Audit, Fine, Close, Restart"
+       ],
+       "answer": "Govern, Map, Measure, Manage",
+       "explain": "Those are the four core functions aligned to sub-categories in the NIST AI RMF Playbook.",
+       "topic": "Piloting agents and managing risk with a framework"
+      },
+      {
+       "question": "What status does NIST give to the SI RMF 2.0 update on its framework page checked on 2026-12-18?",
+       "kind": "choice",
+       "options": [
+        "A draft open for public comment until February 8, 2027",
+        "A final EU regulation in force since 2020",
+        "A cancelled project with no public feedback",
+        "A mandatory UK NHS standard"
+       ],
+       "answer": "A draft open for public comment until February 8, 2027",
+       "explain": "The NIST page states it is a draft update with public comments invited until February 8, 2027.",
+       "topic": "Piloting agents and managing risk with a framework"
+      },
+      {
+       "question": "What does DSIT say AI assurance helps provide a basis for?",
+       "kind": "choice",
+       "options": [
+        "Consumers trusting that the products they buy will work as intended",
+        "Eliminating all testing before launch",
+        "Replacing data protection law",
+        "Automating incident response with no humans"
+       ],
+       "answer": "Consumers trusting that the products they buy will work as intended",
+       "explain": "DSIT notes AI assurance helps provide trust that products work as intended and supports regulatory principles.",
+       "topic": "Piloting agents and managing risk with a framework"
+      },
+      {
+       "question": "Which type of task does NCSC suggest is well suited to cautious early agentic AI use?",
+       "kind": "choice",
+       "options": [
+        "Repetitive, well-understood and low-risk tasks",
+        "Ambiguous high-stakes decisions with irreversible effects",
+        "Tasks with no clear owner or monitoring",
+        "Tasks that require long-lived admin credentials"
+       ],
+       "answer": "Repetitive, well-understood and low-risk tasks",
+       "explain": "NCSC highlights repetitive, well-understood and low-risk tasks for early adoption.",
+       "topic": "Piloting agents and managing risk with a framework"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

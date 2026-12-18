@@ -4,6 +4,7 @@
 
 - **New course: Conscious decision-making at work** (16.5 hours, 4 modules). Spot bias and noise, compare options with options appraisal, weighted criteria and pre-mortems, check data and AI output before relying on it, and choose a career path with a clear head. Every fact is sourced and was checked by a second reviewer.
 - **New course: Reading where money and jobs are going** (16 hours, 4 modules). Read UK, Northern Ireland, German and EU jobs data, follow public spending and company annual reports, and turn labour-market signals into a practical career plan. Every fact is sourced and was checked by a second reviewer.
+- **New course: Working alongside AI agents and new systems** (16.5 hours, 4 modules). Understand how AI agents differ from chatbots, keep human oversight and prompt hygiene, apply UK, NHS and EU/German workplace rules, and help teams adopt new systems safely. Every fact is sourced and was checked by a second reviewer (one optional CIPD link could not be re-fetched due to a Cloudflare check and is marked UNVERIFIED).
 - Fixed: the Windows installer now closes any running copy of Vidya (including processes holding its DLLs) before replacing files, avoiding the "DeleteFile failed; code 5" error on `camera_desktop_plugin.dll`.
 
 ## 0.11.0 (2026-12-17)
