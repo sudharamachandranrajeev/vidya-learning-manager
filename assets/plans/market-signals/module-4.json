@@ -1,0 +1,726 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Reading where money and jobs are going",
+  "goal": "Read the official signals of where investment and hiring are moving: UK and Northern Ireland jobs and pay data, business investment, the Industrial Strategy, public contracts, company reports, and EU and German shortage data, then check them and turn them into a clear career plan for the UK or Germany.",
+  "overview": {
+   "job": "Anyone planning their next career move or supporting workforce and supplier decisions, in the NHS, HSC, public sector, a company or a start-up",
+   "personSpec": [
+    "Reads the ONS and NISRA monthly jobs figures and quotes them with measure, period and source",
+    "Uses vacancies by industry, pay by occupation and the NI Skills Barometer to spot growing and shrinking roles",
+    "Follows money through business investment, the Industrial Strategy and Sector Plans, and public contract notices",
+    "Reads a company's strategic report and Companies House record, and a German Lagebericht",
+    "Uses Eurostat and Germany's bottleneck analysis, and finds local data for Bavaria and Nuremberg",
+    "Checks a number for revisions, error margins and coverage before acting, and keeps a sector map and watchlist"
+   ],
+   "entryLevel": "No experience needed. Helpful if you can use a spreadsheet. Some German pages are used, with course translations.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Keep your sector map and watchlist up to date every three months, bring them to your appraisal, and use them to time applications, choose training and prepare for interviews.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. From signals to a career decision",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module turns signals into decisions. It covers how to check a number before you trust it (revisions, sampling error, data problems, coverage, and plans versus facts), how to build your own sector map that combines strategy, investment, contracts, vacancies, shortages, forecasts, pay and job quality, and how to turn signals into a watchlist and concrete career actions in the UK or Germany. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "Is this signal reliable? Checks before you trust a number",
+     "minutes": 60,
+     "outcomes": [
+      "Spot provisional figures and expect revisions.",
+      "Judge a change against sampling error.",
+      "Explain how data problems or changes in the mix of jobs can move a number.",
+      "Use a six-question check before acting on a signal."
+     ],
+     "keyTerms": [
+      {
+       "term": "Revision",
+       "definition": "A change to a published figure when more data arrive or methods improve; provisional figures are often revised."
+      },
+      {
+       "term": "Composition effect",
+       "definition": "A change in an average caused by a change in who is counted, such as more high-paid jobs, rather than by pay rises."
+      },
+      {
+       "term": "Reweighting",
+       "definition": "Adjusting survey results to match updated population estimates; the ONS is reweighting the LFS back to 2011."
+      },
+      {
+       "term": "Coverage",
+       "definition": "What a data source includes and leaves out, for example jobs that are rarely advertised online."
+      }
+     ],
+     "details": "## Every signal has a weakness\n\nModules 1 to 3 used surveys, payroll data, online adverts, plans and company reports. Each one can mislead. This lesson collects the warnings the sources themselves give, so you can check a number before you act on it.\n\n## 1. Is it provisional?\n\nMany first figures change later:\n\n- Payroll: the ONS says the newest month's figures \"should be treated as provisional estimates and are likely to be revised when more data are received next month.\" See [Labour market overview, UK: December 2026](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026).\n- Claimant Count: \"Revisions in recent months have tended to be made downwards\".\n- Pay: for ASHE, \"All estimates for 2026 are provisional. The final 2026 data will be published in October 2027\". See [Employee earnings in the UK: 2026](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/annualsurveyofhoursandearnings/2026).\n- Investment: large spending is often reported late, which \"can result in upward revisions in the later estimates for business investment and GFCF.\" See [Business investment in the UK](https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/businessinvestment/julytoseptember2026provisionalresults).\n\n## 2. Is it a sample, with a margin of error?\n\nThe ONS says vacancy figures \"are estimates based on samples, not precise figures.\" See [Vacancies and jobs in the UK: December 2026](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/december2026). The Labour Force Survey also has known weaknesses. The ONS says \"some volatility remains, particularly for estimates for mid-2023 and throughout 2024, and for granular breakdowns, where sample sizes are smaller.\" It is also being reweighted: \"An exercise to reweight LFS data back to 2011, using more up-to-date population estimates and projections, is under way.\"\n\n## 3. Can something other than real change move the number?\n\nA real case from December 2026. The ONS found a problem in a data feed: \"We have identified an issue with the payroll data feed supplied by HM Revenue and Customs (HMRC) for use in the Inter-Departmental Business Register (IDBR).\" It explained: \"A change in the IDBR can therefore affect the estimates without a change in what people were actually paid.\" Its first estimate for Average Weekly Earnings (AWE) was that the issue \"may have made whole-economy pay growth using the AWE estimates around 0.2 percentage points lower than they would otherwise have been since the start of this year.\" But: \"The issue does not affect the separate PAYE RTI data used to produce HMRC's published payrolled employment and earnings statistics.\"\n\nChanges in who is employed can move averages too. Average weekly earnings \"are not just a measure of pay rises, because they also reflect, for example, changes in the overall structure of the workforce.\"\n\n## 4. Does the source cover everything?\n\n- Eurostat says healthcare workers and teachers may be missing from online advert data because \"these positions are often not advertised online\", while \"IT related occupations may be over-represented\". See [Job vacancy statistics](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Job_vacancy_statistics).\n- NISRA says vacancies notified to the Department for Communities \"do not represent the total unsatisfied demand for staff by employers in Northern Ireland\". See [Job Vacancies](https://www.nisra.gov.uk/statistics/work-pay-and-benefits/job-vacancies).\n- Companies House: \"Companies House does not check the accuracy of the information filed\". See [Find and update company information](https://find-and-update.company-information.service.gov.uk/).\n\n## 5. Is it a plan, a forecast or a fact?\n\n- A pipeline notice is a plan: \"contracting authorities are not bound by the information in the notice\". See [Guidance: Pipeline notice](https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-plan-phase/guidance-pipeline-notice-html).\n- The NI Skills Barometer is a forecast from an economic model.\n- Statistics in development are still being tested. The ONS says they \"will potentially have a wider degree of uncertainty\". See [Guide to official statistics in development](https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/guidetoofficialstatisticsindevelopment).\n\n## A six-question check (course suggestion)\n\nBefore you act on a number, ask:\n\n1. Who published it, and is it official?\n2. Which measure, which period, which place?\n3. Is it a survey, payroll or admin data, adverts, a plan or a forecast?\n4. Is it provisional or likely to be revised?\n5. Is the change bigger than the margin of error?\n6. Does a second, different source point the same way?\n\n## Why it matters for jobs\n\n- The ONS advises users \"to focus on long-term movements in the data\" rather than short-term changes in the LFS. See [Labour market overview, UK: December 2026](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026).\n- Course suggestion: a career decision based on one noisy number is a gamble. Two or three independent signals pointing the same way are much stronger evidence.\n- Course note: the built-in course *Conscious decision-making at work* covers bias and how to check data and models before you rely on them.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In the NHS, HSC or public sector:**\n\n1. When a paper quotes a labour market or cost figure, ask the six questions before you agree with its conclusion.\n2. Flag provisional figures in your own reports and update them when final figures arrive.\n3. Treat supplier filings as the supplier's own account, alongside your organisation's checks.\n\n**In a corporate setting or start-up:**\n\n1. Ask for the source and date of any market number in a pitch or plan.\n2. Keep a note when your team relies on provisional data, and check it again after revision.\n3. Look for a second source before acting on online advert counts.\n\n**German angle:** the BA itself warns that high exit rates from unemployment can reflect seasonal turnover, not shortage. Every source, in every country, has limits.\n",
+     "example": "A made-up admin officer, Grace, reads a made-up news headline: *Pay in health is surging*. She checks it before acting. All figures are made up.\n\n1. **Who and what?** The story uses the ONS Annual Survey of Hours and Earnings, health and social work, full-time median. Why: question 1 and 2 of the check.\n2. **Provisional?** Yes, the latest year is provisional until next October. Why: the ONS says ASHE estimates are provisional for a year.\n3. **Real change or mix?** The ONS says much of the rise came from more highly paid professionals in the sector, not bigger pay rises for everyone. Why: composition can move averages.\n4. **Second source?** Grace checks the made-up payroll median pay for health: up 3.0%, not 7%. Why: question 6 asks for a different source.\n5. **Conclusion.** Grace decides the headline overstates pay growth for admin roles and does not change her plans on that basis. Why: two sources disagreed, so the signal is weak.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Labour market overview, UK: December 2026",
+       "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+       "source": "Office for National Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Current quality considerations",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Guide to official statistics in development",
+       "url": "https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/guidetoofficialstatisticsindevelopment",
+       "source": "Office for National Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Job vacancy statistics",
+       "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Job_vacancy_statistics",
+       "source": "Eurostat (European Commission)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Data sources"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which way have recent Claimant Count revisions tended to go?",
+       "kind": "choice",
+       "options": [
+        "Downwards",
+        "Upwards",
+        "No revisions are made",
+        "Randomly by 50%"
+       ],
+       "answer": "Downwards",
+       "explain": "The ONS says revisions in recent months have tended to be made downwards."
+      },
+      {
+       "question": "Why can a change in the business register affect average weekly earnings?",
+       "kind": "choice",
+       "options": [
+        "It changes the estimates without a change in what people were actually paid",
+        "It changes everyone's pay",
+        "It deletes payroll data",
+        "It only affects Germany"
+       ],
+       "answer": "It changes the estimates without a change in what people were actually paid",
+       "explain": "The ONS explained this in December 2026."
+      },
+      {
+       "question": "Did the December 2026 data feed issue affect HMRC's PAYE RTI payroll statistics?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, completely",
+        "Only in Northern Ireland",
+        "Only for the public sector"
+       ],
+       "answer": "No",
+       "explain": "The ONS says the issue does not affect the separate PAYE RTI data."
+      },
+      {
+       "question": "Besides pay rises, what else does the ONS say average weekly earnings reflect?",
+       "kind": "choice",
+       "options": [
+        "Changes in the overall structure of the workforce",
+        "Changes in house prices",
+        "Changes in exchange rates",
+        "Nothing else"
+       ],
+       "answer": "Changes in the overall structure of the workforce",
+       "explain": "More high-paid jobs push the average up."
+      },
+      {
+       "question": "Which kind of source is a pipeline notice?",
+       "kind": "choice",
+       "options": [
+        "A plan that can change",
+        "A final count of contracts awarded",
+        "A survey of workers",
+        "A tax record"
+       ],
+       "answer": "A plan that can change",
+       "explain": "Contracting authorities are not bound by the information in the notice."
+      },
+      {
+       "question": "Which question is part of the course's six-question check?",
+       "kind": "choice",
+       "options": [
+        "Does a second, different source point the same way?",
+        "Is the number round?",
+        "Was it on social media?",
+        "Does it agree with what I hoped?"
+       ],
+       "answer": "Does a second, different source point the same way?",
+       "explain": "A second independent source makes a signal stronger."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "Take one number you have seen recently in the news about jobs or pay. Answer the six questions for it and write one sentence on how far you would trust it.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Building your own sector map",
+     "minutes": 60,
+     "outcomes": [
+      "Build a one-page sector map with several types of signal.",
+      "Link sources with different definitions using SIC and SOC codes.",
+      "Score options, including staying put, on a simple scale.",
+      "Use the map to choose skills that serve more than one option."
+     ],
+     "keyTerms": [
+      {
+       "term": "Sector map",
+       "definition": "In this course: a one-page table of options against signal types, used to see where several signals agree."
+      },
+      {
+       "term": "Signal",
+       "definition": "In this course: a piece of evidence about where money or jobs are moving, such as vacancies, investment, contracts or forecasts."
+      },
+      {
+       "term": "SIC and SOC",
+       "definition": "The UK's industry (SIC) and occupation (SOC) classifications, used to link sources to sectors and roles."
+      }
+     ],
+     "details": "## What a sector map is\n\nCourse suggestion: a sector map is a one-page table. Each row is a sector or occupation you might work in. Each column is a type of signal from this course. It shows at a glance where several signals point the same way.\n\n## The signal columns\n\n| Signal | Source used in this course | What it tells you |\n|---|---|---|\n| Strategy | Industrial Strategy and Sector Plans; DfE priorities | Where government wants growth |\n| Investment | ONS business investment and GFCF by industry | Where firms are spending now |\n| Public contracts | Find a Tender, Contracts Finder, pipeline notices | Where public money is going next |\n| Vacancies | ONS vacancies by industry; Eurostat by sector | Where employers are hiring now |\n| Shortage | BA bottleneck analysis (Germany) | Where employers struggle to fill posts |\n| Forecast | NI Skills Barometer | Where demand may grow to 2033 |\n| Pay and quality | ASHE; NISRA Good Jobs | Whether the jobs pay well and are good jobs |\n\n## Matching sources that use different definitions\n\nDifferent sources group work differently. The Industrial Strategy's [Sector Definitions List](https://www.gov.uk/government/publications/industrial-strategy/industrial-strategy-sector-definitions-list) says: \"The most appropriate data sources for sectors will often depend on the method by which the sector is defined, and will vary across sectors.\" It also says: \"Sector definitions may overlap. Companies may belong to more than one sector.\"\n\nCourse suggestion: use industry codes (SIC) to link sectors to ONS vacancy tables and to companies, and occupation codes (SOC) to link roles to pay and forecasts. Write down which code you used for each cell.\n\n## Reading the map\n\nLook for rows where several columns agree. Examples of signals from this course:\n\n- **Health and digital.** The 10 Year Health Plan includes a shift from \"analogue to digital\". See [10 Year Health Plan for England](https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future). The NI Skills Barometer forecasts that data analysts and cyber security professionals will grow fastest. See the [summary report](https://www.economy-ni.gov.uk/sites/default/files/2025-02/NI%20Skills%20Barometer_Summary%20Report_2023-33_Final_With%20accessibility%20checks%20%2831.01.25%29.pdf).\n- **Administration.** The same report says \"administrative and secretarial occupations are also expected to continue their decline due to the growing implementation of automation.\"\n- **Job quality.** NISRA says all reportable DfE priority sectors \"have a higher rate of good jobs compared to the Northern Ireland average.\" See [Good Jobs in Northern Ireland](https://www.nisra.gov.uk/statistics/work-pay-and-benefits/good-jobs-northern-ireland).\n- **Germany.** The BA says shortages are mainly in care, medical and construction trades, and that software development is no longer a bottleneck occupation. See the [online short version](https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Fachkraeftebedarf/Fachkraefteengpassanalyse/Fachkraefteengpassanalyse.html?nn=20876).\n\n## Keep it flexible\n\nThe Skills Barometer advises: \"it is prudent to plan skill development with a degree of flexibility, ensuring that the supply of skills accommodates unforeseen needs and mismatches.\" Course suggestion: aim for a skill that is useful in two or three rows of your map, not just one.\n\n## Why it matters for jobs\n\n- NISRA's Good Jobs figures show that job quality differs a lot by sector and occupation; for example, managers have the highest good jobs rate and sales and customer service the lowest. See [Good Jobs in Northern Ireland](https://www.nisra.gov.uk/statistics/work-pay-and-benefits/good-jobs-northern-ireland).\n- Course suggestion: a sector with strong growth but low job quality may not be where you want to build a career. The map shows both.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In the NHS, HSC or public sector:**\n\n1. Build a small map for your own service area: which roles are growing, which are hard to fill, and which are changing because of new systems.\n2. Use it in your appraisal to agree development goals.\n3. Share it with your team as a learning resource, with sources and dates.\n\n**In a corporate setting or start-up:**\n\n1. Use a sector map when choosing which markets to sell into or recruit in.\n2. Update it every quarter when new investment and vacancy figures are out.\n3. Keep plans, forecasts and facts in different colours so nobody confuses them.\n\n**German angle:** add a column for the BA bottleneck status of each occupation if you are considering Germany.\n",
+     "example": "A made-up HSC administrator, Kim, builds a sector map for three options. All scores are made up and use a simple course scale: +1 means the signal points to growth, 0 means flat or unclear, -1 means decline.\n\n1. **Choose the rows.** (a) Stay in general administration, (b) clinical systems trainer, (c) data analyst. Why: always include staying where you are as an option.\n2. **Score each column for (a) general administration.** Strategy 0, investment 0, contracts 0, vacancies 0, forecast -1, pay and quality 0. Total = 0 + 0 + 0 + 0 - 1 + 0 = -1. Why: the Skills Barometer expects administrative roles to decline.\n3. **Score (b) clinical systems trainer.** Strategy +1, investment +1, contracts +1, vacancies 0, forecast 0, pay and quality +1. Total = 1 + 1 + 1 + 0 + 0 + 1 = 4. Why: the health plan's digital shift and made-up contract notices for system training point up.\n4. **Score (c) data analyst.** Strategy +1, investment +1, contracts 0, vacancies 0, forecast +1, pay and quality +1. Total = 1 + 1 + 0 + 0 + 1 + 1 = 4. Why: the Barometer forecasts data analysts to grow fastest.\n5. **Read the result.** (b) and (c) tie on 4; (a) scores -1. Kim chooses a path that builds both: system testing and reporting work on the next go-live. Why: the Barometer advises flexibility, and one skill set serves two rows.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Industrial Strategy Sector Definitions List",
+       "url": "https://www.gov.uk/government/publications/industrial-strategy/industrial-strategy-sector-definitions-list",
+       "source": "Department for Business and Trade; Department for Business, Innovation, Science and Trade",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Overview",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NI Skills Barometer summary report 2023-33",
+       "url": "https://www.economy-ni.gov.uk/sites/default/files/2025-02/NI%20Skills%20Barometer_Summary%20Report_2023-33_Final_With%20accessibility%20checks%20%2831.01.25%29.pdf",
+       "source": "Department for the Economy (UUEPC)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Summary, policy remarks and further research",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Good Jobs in Northern Ireland",
+       "url": "https://www.nisra.gov.uk/statistics/work-pay-and-benefits/good-jobs-northern-ireland",
+       "source": "Northern Ireland Statistics and Research Agency",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Fachkräfteengpassanalyse: Online-Kurzversion (in German)",
+       "url": "https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Fachkraeftebedarf/Fachkraefteengpassanalyse/Fachkraefteengpassanalyse.html?nn=20876",
+       "source": "Bundesagentur für Arbeit (Statistik)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the Industrial Strategy say the most appropriate data sources for sectors depend on?",
+       "kind": "choice",
+       "options": [
+        "The method by which the sector is defined",
+        "The size of the newspaper",
+        "The weather",
+        "The day of the week"
+       ],
+       "answer": "The method by which the sector is defined",
+       "explain": "It says they will vary across sectors."
+      },
+      {
+       "question": "Which classification links occupations to pay and forecasts in UK statistics?",
+       "kind": "choice",
+       "options": [
+        "SOC",
+        "SIC only",
+        "NACE only",
+        "VAT codes"
+       ],
+       "answer": "SOC",
+       "explain": "SOC 2020 is the current Standard Occupational Classification."
+      },
+      {
+       "question": "What does the Skills Barometer advise about planning skill development?",
+       "kind": "choice",
+       "options": [
+        "Plan with a degree of flexibility",
+        "Plan for one exact job only",
+        "Avoid planning",
+        "Plan only for low growth"
+       ],
+       "answer": "Plan with a degree of flexibility",
+       "explain": "It says supply should accommodate unforeseen needs and mismatches."
+      },
+      {
+       "question": "How do DfE priority sectors compare with the Northern Ireland average on good jobs?",
+       "kind": "choice",
+       "options": [
+        "All reportable priority sectors have a higher rate of good jobs",
+        "They all have a lower rate",
+        "They are exactly the same",
+        "They are not measured"
+       ],
+       "answer": "All reportable priority sectors have a higher rate of good jobs",
+       "explain": "NISRA's Good Jobs page says this."
+      },
+      {
+       "question": "In Kim's worked example, what did general administration score?",
+       "kind": "choice",
+       "options": [
+        "-1",
+        "4",
+        "0",
+        "6"
+       ],
+       "answer": "-1",
+       "explain": "Only the forecast column was -1; all others were 0."
+      },
+      {
+       "question": "Why should a sector map include staying where you are?",
+       "kind": "choice",
+       "options": [
+        "It gives a fair benchmark for the other options",
+        "It always wins",
+        "It is required by law",
+        "It makes the table longer"
+       ],
+       "answer": "It gives a fair benchmark for the other options",
+       "explain": "In the worked example it was scored on the same columns."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "Build a sector map for three options, including staying put. Use at least five signal columns, score each cell +1, 0 or -1 with a source, and add up each row. Write which skill would help in two rows.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "From signals to a career move",
+     "minutes": 60,
+     "outcomes": [
+      "Set up a watchlist of signals with their publishing rhythm.",
+      "Turn a strong signal into a concrete career action.",
+      "Look for evidence against your own plan.",
+      "Review and adjust your plan on a set date."
+     ],
+     "keyTerms": [
+      {
+       "term": "Watchlist",
+       "definition": "In this course: a short list of signals you follow, each with its source and next publication date."
+      },
+      {
+       "term": "Publishing rhythm",
+       "definition": "How often a source is published, for example monthly, quarterly or yearly."
+      },
+      {
+       "term": "Disconfirming evidence",
+       "definition": "In this course: a signal that points against your preferred option; looking for it avoids seeing only what you want."
+      }
+     ],
+     "details": "## Make a watchlist\n\nCourse suggestion: pick five signals from your sector map and note when each is next published. Then check them on those dates instead of reacting to news stories.\n\nExamples of publishing rhythms from this course:\n\n- **UK labour market:** monthly. The December 2026 [Labour market overview](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026) gave the next release as 19 January 2027. The [ONS release calendar](https://www.ons.gov.uk/releasecalendar) lists future dates.\n- **Northern Ireland labour market:** NISRA's [Labour Market Report](https://www.nisra.gov.uk/publications/labour-market-report-december-2026) is monthly.\n- **Pay (ASHE):** yearly, with provisional figures first.\n- **Business investment:** quarterly, with provisional and revised estimates.\n- **Pipeline notices:** the Act requires them \"within 56 days of the first day of the relevant financial year\". See [Guidance: Pipeline notice](https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-plan-phase/guidance-pipeline-notice-html).\n- **German bottleneck analysis:** yearly. The BA assesses the skilled-worker situation \"einmal jährlich\" (once a year). See [Engpassanalyse](https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Interaktive-Statistiken/Fachkraeftebedarf/Engpassanalyse-Nav.html).\n\n## From signal to action\n\nCourse suggestion: turn each strong signal into one concrete action.\n\n| If you see | You could |\n|---|---|\n| Rising contract notices for system implementation | Ask for a role in your next go-live, and list implementation suppliers in your job alerts |\n| An occupation forecast to grow, such as data analyst | Start a free course and build one small piece of work to show |\n| Your current occupation forecast to decline | Build a next-door skill while openings from replacement demand continue |\n| An occupation on Germany's bottleneck list | Check the right to work and recognition of your qualifications, then target employers in that field |\n| A company's strategic report naming staff shortages as a risk | Mention how you would help with that risk in your application |\n\n## Search where the jobs are posted\n\n- In Germany, the BA's [Jobsuche](https://www.arbeitsagentur.de/jobsuche/) lets you choose an occupational field and a place. It says: \"Wählen Sie ein Berufsfeld und einen Ort.\" (Choose an occupational field and a place.)\n- In the UK, use the suppliers you found on Find a Tender and the companies you followed on Companies House.\n\n## Avoid two traps\n\n- **Seeing only what you want.** Course suggestion: for each option, write down one signal that points against it. If you cannot find one, look harder.\n- **Following the crowd.** The NI Skills Barometer says replacement demand is \"over three times as much labour demand relative to expansion demand.\" Course note: in plain words, many openings are in steady occupations where people retire or move on, not only in fashionable growth areas.\n\n## Review and adjust\n\nCourse suggestion: every three months, update your sector map and watchlist, note what changed, and decide whether your plan still holds. Keep the notes; they make strong interview stories about judgement and learning.\n\n## Why it matters for jobs\n\n- The Skills Barometer forecasts that data analysts and cyber security professionals will grow fastest in Northern Ireland, while administrative and secretarial roles decline. See the [summary report](https://www.economy-ni.gov.uk/sites/default/files/2025-02/NI%20Skills%20Barometer_Summary%20Report_2023-33_Final_With%20accessibility%20checks%20%2831.01.25%29.pdf).\n- Course suggestion: people who can show they track their market and act on it come across as more confident and better prepared in interviews and appraisals.\n- Course note: the built-in courses *Conscious decision-making at work*, *Future-proof career roadmap* and *NHS interview skills* help you weigh options, plan the route and present your story.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In the NHS, HSC or public sector:**\n\n1. Bring your sector map and watchlist to your appraisal and agree one development step.\n2. Volunteer for project work that matches a strong signal, such as a system upgrade.\n3. Share useful signals with colleagues and your manager, with sources.\n\n**In a corporate setting or start-up:**\n\n1. Use your watchlist to time job applications and salary conversations.\n2. Follow the companies that are winning contracts in your field.\n3. Revisit your plan each quarter.\n\n**German angle:** add the BA bottleneck analysis and the Nuremberg agency's monthly releases to your watchlist, and set a BA Jobsuche search for your occupational field and Nuremberg.\n",
+     "example": "A made-up Band 3 administrator, Jordan, turns signals into a 90-day plan. All details are made up.\n\n1. **Watchlist.** Jordan lists: the ONS monthly release, NISRA's monthly report, Find a Tender searches for patient record training, the BA bottleneck analysis, and two companies' strategic reports. Why: each has a known publishing rhythm.\n2. **Pick the strongest signal.** Contract notices for patient record training and the health plan's digital shift both point up. Why: two independent signals agree.\n3. **Write one signal against.** Software development is no longer a bottleneck occupation in Germany. Why: looking for evidence against your plan avoids seeing only what you want.\n4. **Act.** Jordan asks to join the next system upgrade as a trainer, starts a free data course, and sets a BA Jobsuche search for IT training roles in Nuremberg. Why: each action links to a signal.\n5. **Review.** In 90 days, Jordan will update the sector map and decide whether to apply for trainer roles. Why: signals change, so the plan is reviewed on a set date.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Release calendar",
+       "url": "https://www.ons.gov.uk/releasecalendar",
+       "source": "Office for National Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Labour Market Report - December 2026",
+       "url": "https://www.nisra.gov.uk/publications/labour-market-report-december-2026",
+       "source": "Northern Ireland Statistics and Research Agency",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Jobsuche der BA (in German)",
+       "url": "https://www.arbeitsagentur.de/jobsuche/",
+       "source": "Bundesagentur für Arbeit",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10
+      },
+      {
+       "type": "article",
+       "title": "10 Year Health Plan for England: fit for the future",
+       "url": "https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future",
+       "source": "Department of Health and Social Care; Prime Minister's Office, No 10",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Details"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "When was the next UK labour market overview due after the December 2026 release?",
+       "kind": "choice",
+       "options": [
+        "19 January 2027",
+        "15 December 2026",
+        "1 April 2027",
+        "October 2027"
+       ],
+       "answer": "19 January 2027",
+       "explain": "The December 2026 release gave this date."
+      },
+      {
+       "question": "How often does NISRA publish its Labour Market Report?",
+       "kind": "choice",
+       "options": [
+        "Monthly",
+        "Every five years",
+        "Only once",
+        "Daily"
+       ],
+       "answer": "Monthly",
+       "explain": "NISRA calls it a monthly overview."
+      },
+      {
+       "question": "How often does the BA assess Germany's skilled-worker situation?",
+       "kind": "choice",
+       "options": [
+        "Once a year",
+        "Every week",
+        "Every month",
+        "Every decade"
+       ],
+       "answer": "Once a year",
+       "explain": "The BA says einmal jährlich."
+      },
+      {
+       "question": "Within how many days of the start of the financial year must a pipeline notice be published?",
+       "kind": "choice",
+       "options": [
+        "56 days",
+        "7 days",
+        "365 days",
+        "18 days"
+       ],
+       "answer": "56 days",
+       "explain": "The guidance says within 56 days of the first day of the relevant financial year."
+      },
+      {
+       "question": "What does the course suggest doing to avoid seeing only what you want?",
+       "kind": "choice",
+       "options": [
+        "Write down one signal that points against each option",
+        "Only read sources that agree",
+        "Ignore forecasts",
+        "Ask only friends"
+       ],
+       "answer": "Write down one signal that points against each option",
+       "explain": "If you cannot find one, look harder."
+      },
+      {
+       "question": "What can you choose in the BA Jobsuche to find suitable jobs?",
+       "kind": "choice",
+       "options": [
+        "An occupational field and a place",
+        "A company's tax number",
+        "A UK postcode only",
+        "Nothing; it shows all jobs"
+       ],
+       "answer": "An occupational field and a place",
+       "explain": "The page says Wählen Sie ein Berufsfeld und einen Ort."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "Write a watchlist of five signals with the source, rhythm and next date for each. Then write one action for your strongest signal and one signal that points against your plan.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 30,
+     "details": "This test covers checking signals, building a sector map, and turning signals into career actions. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 4 capstone: your personal market-signals plan",
+       "instructions": "Write a two-page plan. Include: a sector map with three options (including staying put), at least five signal columns, each cell scored +1, 0 or -1 with its source, and row totals; the six-question check applied to your two most important numbers; a watchlist of five signals with source, rhythm and next date; one action for each of your two strongest signals; one signal that points against your preferred option; and a review date. If you are considering Germany, include one German signal. Use made-up figures where you have no real ones and label them.",
+       "doneWhen": "All parts are present, sums are correct, staying put is scored, every signal names its source and date, made-up figures are labelled, and the plan has a review date.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Why should the newest month of payroll data be treated with care?",
+       "kind": "choice",
+       "options": [
+        "It is provisional and likely to be revised",
+        "It is always wrong",
+        "It is a forecast",
+        "It comes from adverts"
+       ],
+       "answer": "It is provisional and likely to be revised",
+       "explain": "The ONS says this every month.",
+       "topic": "Is this signal reliable? Checks before you trust a number"
+      },
+      {
+       "question": "Where does the ONS say LFS volatility remains greatest?",
+       "kind": "choice",
+       "options": [
+        "Mid-2023 and 2024 estimates, and granular breakdowns with small samples",
+        "Only in 2010",
+        "Only in the vacancy survey",
+        "Nowhere"
+       ],
+       "answer": "Mid-2023 and 2024 estimates, and granular breakdowns with small samples",
+       "explain": "It advises focusing on long-term movements.",
+       "topic": "Is this signal reliable? Checks before you trust a number"
+      },
+      {
+       "question": "Back to which year is the ONS reweighting LFS data?",
+       "kind": "choice",
+       "options": [
+        "2011",
+        "1990",
+        "2024",
+        "2026"
+       ],
+       "answer": "2011",
+       "explain": "It uses more up-to-date population estimates and projections.",
+       "topic": "Is this signal reliable? Checks before you trust a number"
+      },
+      {
+       "question": "By about how much did the ONS first estimate the data feed issue lowered AWE pay growth in 2026?",
+       "kind": "choice",
+       "options": [
+        "0.2 percentage points",
+        "5 percentage points",
+        "20 percentage points",
+        "It had no effect"
+       ],
+       "answer": "0.2 percentage points",
+       "explain": "It was a preliminary estimate, with further work under way.",
+       "topic": "Is this signal reliable? Checks before you trust a number"
+      },
+      {
+       "question": "Which statement about Companies House filings is correct?",
+       "kind": "choice",
+       "options": [
+        "Companies House does not check their accuracy",
+        "Every filing is audited by Companies House",
+        "Filings are forecasts",
+        "Filings are secret"
+       ],
+       "answer": "Companies House does not check their accuracy",
+       "explain": "The service says this on its search page.",
+       "topic": "Is this signal reliable? Checks before you trust a number"
+      },
+      {
+       "question": "What kind of evidence is the NI Skills Barometer?",
+       "kind": "choice",
+       "options": [
+        "A forecast from an economic model",
+        "A monthly count of vacancies",
+        "A list of contracts",
+        "A company report"
+       ],
+       "answer": "A forecast from an economic model",
+       "explain": "Use forecasts for direction, and check them against current data.",
+       "topic": "Is this signal reliable? Checks before you trust a number"
+      },
+      {
+       "question": "Which signal column in the course's sector map tells you where public money is going next?",
+       "kind": "choice",
+       "options": [
+        "Public contracts",
+        "Pay and quality",
+        "Shortage",
+        "Forecast"
+       ],
+       "answer": "Public contracts",
+       "explain": "Find a Tender, Contracts Finder and pipeline notices.",
+       "topic": "Building your own sector map"
+      },
+      {
+       "question": "What does the Industrial Strategy say about sector definitions?",
+       "kind": "choice",
+       "options": [
+        "They may overlap, and companies may belong to more than one sector",
+        "They never overlap",
+        "They are secret",
+        "They are set by the EU"
+       ],
+       "answer": "They may overlap, and companies may belong to more than one sector",
+       "explain": "This is stated in the Sector Definitions List.",
+       "topic": "Building your own sector map"
+      },
+      {
+       "question": "Which shift in the 10 Year Health Plan for England is a signal for digital health skills?",
+       "kind": "choice",
+       "options": [
+        "Analogue to digital",
+        "Community to hospital",
+        "Prevention to sickness",
+        "Digital to analogue"
+       ],
+       "answer": "Analogue to digital",
+       "explain": "It is one of the plan's 3 radical shifts.",
+       "topic": "Building your own sector map"
+      },
+      {
+       "question": "In Kim's worked example, which options tied for the highest score?",
+       "kind": "choice",
+       "options": [
+        "Clinical systems trainer and data analyst",
+        "General administration and data analyst",
+        "All three",
+        "General administration only"
+       ],
+       "answer": "Clinical systems trainer and data analyst",
+       "explain": "Both scored 4; general administration scored -1.",
+       "topic": "Building your own sector map"
+      },
+      {
+       "question": "Why does the course suggest choosing a skill useful in two or three rows of your map?",
+       "kind": "choice",
+       "options": [
+        "It keeps your plan flexible if one option weakens",
+        "It avoids all risk",
+        "It guarantees a job",
+        "It is required by employers"
+       ],
+       "answer": "It keeps your plan flexible if one option weakens",
+       "explain": "The Skills Barometer also advises planning with flexibility.",
+       "topic": "Building your own sector map"
+      },
+      {
+       "question": "In Germany's 2025 bottleneck analysis, which area was mainly short of skilled workers?",
+       "kind": "choice",
+       "options": [
+        "Care and nursing",
+        "Software development",
+        "IT sales",
+        "Machining"
+       ],
+       "answer": "Care and nursing",
+       "explain": "Medical occupations and construction trades were also short.",
+       "topic": "Building your own sector map"
+      },
+      {
+       "question": "What does the course suggest doing with a watchlist?",
+       "kind": "choice",
+       "options": [
+        "Check each signal on its publication date rather than reacting to news stories",
+        "Check it once and forget it",
+        "Share it on social media",
+        "Only check it when anxious"
+       ],
+       "answer": "Check each signal on its publication date rather than reacting to news stories",
+       "explain": "Each signal has a publishing rhythm.",
+       "topic": "From signals to a career move"
+      },
+      {
+       "question": "How much larger than expansion demand is replacement demand, according to the Skills Barometer?",
+       "kind": "choice",
+       "options": [
+        "Over three times",
+        "Half",
+        "Exactly the same",
+        "Ten times smaller"
+       ],
+       "answer": "Over three times",
+       "explain": "Many openings come from people leaving existing jobs.",
+       "topic": "From signals to a career move"
+      },
+      {
+       "question": "Which action fits a company strategic report that names staff shortages as a risk?",
+       "kind": "choice",
+       "options": [
+        "Mention how you would help with that risk in your application",
+        "Avoid the company",
+        "Ignore the report",
+        "Ask for its tax records"
+       ],
+       "answer": "Mention how you would help with that risk in your application",
+       "explain": "Link your skills to the company's own stated risks.",
+       "topic": "From signals to a career move"
+      },
+      {
+       "question": "If your target occupation is on Germany's bottleneck list, what should you also check?",
+       "kind": "choice",
+       "options": [
+        "The right to work and recognition of your qualifications",
+        "Nothing else",
+        "The UK vacancy rate only",
+        "The euro exchange rate only"
+       ],
+       "answer": "The right to work and recognition of your qualifications",
+       "explain": "A shortage does not by itself give you the right to work.",
+       "topic": "From signals to a career move"
+      },
+      {
+       "question": "How often does the course suggest reviewing your sector map and plan?",
+       "kind": "choice",
+       "options": [
+        "Every three months",
+        "Every ten years",
+        "Never",
+        "Every day"
+       ],
+       "answer": "Every three months",
+       "explain": "Signals change, so review on a set date.",
+       "topic": "From signals to a career move"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

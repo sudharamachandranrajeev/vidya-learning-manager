@@ -1,0 +1,766 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Reading where money and jobs are going",
+  "goal": "Read the official signals of where investment and hiring are moving: UK and Northern Ireland jobs and pay data, business investment, the Industrial Strategy, public contracts, company reports, and EU and German shortage data, then check them and turn them into a clear career plan for the UK or Germany.",
+  "overview": {
+   "job": "Anyone planning their next career move or supporting workforce and supplier decisions, in the NHS, HSC, public sector, a company or a start-up",
+   "personSpec": [
+    "Reads the ONS and NISRA monthly jobs figures and quotes them with measure, period and source",
+    "Uses vacancies by industry, pay by occupation and the NI Skills Barometer to spot growing and shrinking roles",
+    "Follows money through business investment, the Industrial Strategy and Sector Plans, and public contract notices",
+    "Reads a company's strategic report and Companies House record, and a German Lagebericht",
+    "Uses Eurostat and Germany's bottleneck analysis, and finds local data for Bavaria and Nuremberg",
+    "Checks a number for revisions, error margins and coverage before acting, and keeps a sector map and watchlist"
+   ],
+   "entryLevel": "No experience needed. Helpful if you can use a spreadsheet. Some German pages are used, with course translations.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Keep your sector map and watchlist up to date every three months, bring them to your appraisal, and use them to time applications, choose training and prepare for interviews.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Germany and Europe: where jobs are going",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module looks beyond the UK. It covers Eurostat's job vacancy statistics for the EU and their limits; the Federal Employment Agency's yearly bottleneck analysis of skilled-worker shortages in Germany, how it scores occupations and what the 2025 results show; and how to find official local data for Bavaria and Nuremberg, plus a first look at the right to work. German pages are explained with course translations. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "Europe's vacancy picture",
+     "minutes": 70,
+     "outcomes": [
+      "Read Eurostat's job vacancy rate for the EU, euro area and individual countries.",
+      "Compare vacancy rates by sector.",
+      "Explain the limits of occupation figures based on online job adverts.",
+      "Compare countries' figures with care."
+     ],
+     "keyTerms": [
+      {
+       "term": "Job vacancy rate (JVR)",
+       "definition": "The share of jobs that are vacant; Eurostat publishes it quarterly for the EU, Iceland, Norway and Switzerland."
+      },
+      {
+       "term": "Euro area",
+       "definition": "The EU countries that use the euro; from 1 January 2026 it also includes Bulgaria (Eurostat)."
+      },
+      {
+       "term": "Online job advertisements (OJA)",
+       "definition": "Job adverts collected from the web that Eurostat uses for experimental occupation estimates; some occupations are under- or over-represented."
+      },
+      {
+       "term": "Experimental statistics",
+       "definition": "Statistics Eurostat publishes while their methods are still being developed, such as vacancy rates by occupation and region."
+      }
+     ],
+     "details": "## The EU's vacancy statistics\n\nEurostat, the EU's statistical office, publishes [Job vacancy statistics](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Job_vacancy_statistics). The article covers the EU, Iceland, Norway and Switzerland. Course note: the UK is not in these figures; use the ONS for the UK (Module 1).\n\nEurostat explains why the numbers matter: \"Job vacancy statistics provide information on the level and structure of labour demand.\" It adds: \"The job vacancy rate may, in part, reflect the unmet demand for labour, as well as potential mismatches between the skills and availability of those who are unemployed and those sought by employers.\"\n\n## The latest picture\n\n- \"2.0% of jobs in the euro area and 1.9% of jobs in the EU were vacant in Q3 2026.\"\n- \"With 4.0%, the Netherlands had the highest job vacancy rate in the EU in Q3 2026.\"\n- \"The lowest rates were observed in Romania (0.5%), Bulgaria (0.7%) and Poland (0.8%)\".\n- Over time: \"In the euro area and the EU, job vacancy rates slightly declined in 2023, sizeably more in 2024 and 2025.\"\n\n### By sector\n\nAmong the highest rates in Q3 2026, Eurostat lists:\n\n- \"Section F: ‘Construction’ (2.9% in the euro area, 2.6% in the EU)\"\n- \"Section K: ‘Telecommunication, computer programming, consulting, computing infrastructure and other information service activities’ (2.5% in the euro area, 2.4% in the EU)\"\n- \"Section N: ‘Professional, scientific and technical activities’ (2.3% in the euro area, 2.2% in the EU)\"\n\n### By occupation: experimental figures from online adverts\n\nEurostat also estimates vacancy rates by occupation, using online job adverts. These are labelled experimental statistics. It says: \"In the EU, in 2024, 'Sales, marketing, and development managers' recorded the highest job vacancy rate (8.4%)\".\n\nRead the warning that comes with them: \"Some occupations such as healthcare workers and teachers are not shown on the chart although they may also face recruitment difficulties. This could be because these positions are often not advertised online.\" And: \"On the contrary, IT related occupations may be over-represented in OJA data.\" (OJA means online job advertisements.)\n\n## Comparing countries with care\n\nEurostat says: \"Some of the data provided by the EU countries fail to match common criteria and there may be differences in the coverage between countries.\"\n\nCourse note: the UK vacancy rate (2.2% in September to November 2026, from the ONS) and EU rates are produced by different bodies with different methods. Use them to compare direction, not to rank countries exactly.\n\n## Why it matters for jobs\n\n- Eurostat says vacancy rates may reflect \"potential mismatches between the skills and availability of those who are unemployed and those sought by employers.\" A high rate in your field abroad can mean employers are struggling to find your skills. See [Job vacancy statistics](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Job_vacancy_statistics).\n- Course suggestion: if you are thinking of moving, look at your sector's vacancy rate in that country and how it has changed over two or three years, not only at the latest quarter.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In the NHS, HSC or public sector:**\n\n1. If your organisation recruits from the EU, check the sector vacancy rate in the countries you recruit from. High rates there mean more competition for the same staff.\n2. Remember that healthcare roles are under-represented in online advert data.\n\n**In a corporate setting or start-up:**\n\n1. Before opening an office or team in another EU country, compare vacancy rates in your sector.\n2. Treat online-advert figures for IT roles with care, because Eurostat says IT may be over-represented.\n\n**German angle:** Germany is in the euro area figures. Lesson 2 shows Germany's own, more detailed measure of skilled-worker shortages.\n",
+     "example": "A made-up data officer, Lena, is comparing three countries for a possible move. All figures are made up.\n\n1. **Use one source for all three.** Lena takes the job vacancy rate for her sector from Eurostat for Germany (2.6%), the Netherlands (3.4%) and Austria (2.9%). Why: Eurostat publishes comparable quarterly rates for EU countries.\n2. **Look at the trend.** In all three, the rate fell over two years. Why: Eurostat says EU rates declined in 2023, 2024 and 2025, so a fall is the norm, not a local warning sign.\n3. **Check her occupation.** Her occupation's online advert-based rate is high. But she notes IT roles may be over-represented in advert data. Why: Eurostat gives this warning.\n4. **Check coverage.** She reads Eurostat's note that coverage differs between countries. Why: small differences may come from method, not reality.\n5. **Decide what to do next.** Lena shortlists Germany and the Netherlands and plans to check Germany's own shortage data next. Why: national sources are more detailed than EU-wide figures.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Job vacancy statistics",
+       "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Job_vacancy_statistics",
+       "source": "Eurostat (European Commission)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 30,
+       "section": "Job vacancy rate by occupation and NUTS 1 region – experimental statistics; Data sources",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Vacancies and jobs in the UK: December 2026",
+       "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/december2026",
+       "source": "Office for National Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Main points"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What share of jobs in the EU were vacant in Q3 2026?",
+       "kind": "choice",
+       "options": [
+        "1.9%",
+        "4.0%",
+        "0.5%",
+        "19%"
+       ],
+       "answer": "1.9%",
+       "explain": "It was 2.0% in the euro area."
+      },
+      {
+       "question": "Which EU country had the highest job vacancy rate in Q3 2026?",
+       "kind": "choice",
+       "options": [
+        "The Netherlands",
+        "Germany",
+        "Romania",
+        "Poland"
+       ],
+       "answer": "The Netherlands",
+       "explain": "Its rate was 4.0%."
+      },
+      {
+       "question": "How did EU job vacancy rates change from 2023 to 2025?",
+       "kind": "choice",
+       "options": [
+        "They declined, more sizeably in 2024 and 2025",
+        "They rose every year",
+        "They stayed exactly the same",
+        "They doubled"
+       ],
+       "answer": "They declined, more sizeably in 2024 and 2025",
+       "explain": "Eurostat says rates slightly declined in 2023 and more in 2024 and 2025."
+      },
+      {
+       "question": "Which section had the highest euro area vacancy rate in Q3 2026?",
+       "kind": "choice",
+       "options": [
+        "Construction",
+        "Accommodation and food",
+        "Mining",
+        "Public administration"
+       ],
+       "answer": "Construction",
+       "explain": "Section F, Construction, was 2.9% in the euro area."
+      },
+      {
+       "question": "Why may healthcare workers not appear in Eurostat's online-advert occupation chart?",
+       "kind": "choice",
+       "options": [
+        "These positions are often not advertised online",
+        "There is no demand for them",
+        "They are counted as teachers",
+        "The EU bans health adverts"
+       ],
+       "answer": "These positions are often not advertised online",
+       "explain": "Eurostat gives this reason."
+      },
+      {
+       "question": "What does Eurostat say about IT occupations in online advert data?",
+       "kind": "choice",
+       "options": [
+        "They may be over-represented",
+        "They are excluded",
+        "They are always under-counted",
+        "They are only counted in Germany"
+       ],
+       "answer": "They may be over-represented",
+       "explain": "So treat IT figures from adverts with care."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "In Eurostat's job vacancy statistics, find the rate for Germany and two other countries you might consider. Write the latest rate and the direction over the last year, and one reason the comparison could mislead.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "Germany's bottleneck analysis: where skilled workers are short",
+     "minutes": 70,
+     "outcomes": [
+      "Explain how the BA decides that an occupation is a bottleneck occupation.",
+      "Interpret vacancy duration and job seekers per vacancy.",
+      "Summarise the 2025 bottleneck results, including what came off the list.",
+      "Use the Fachkräfteradar to look at a region."
+     ],
+     "keyTerms": [
+      {
+       "term": "Fachkräfteengpassanalyse",
+       "definition": "The Federal Employment Agency's yearly analysis of skilled-worker shortages by occupation."
+      },
+      {
+       "term": "Engpassberuf",
+       "definition": "Bottleneck occupation: an occupation with a BA score of 2.0 or more on the six bottleneck indicators."
+      },
+      {
+       "term": "Vakanzzeit",
+       "definition": "Vacancy duration: the average number of days notified jobs stay open from the desired start date until filled (BA)."
+      },
+      {
+       "term": "Arbeitsuchenden-Stellen-Relation",
+       "definition": "Job seekers per notified vacancy in an occupation (BA)."
+      },
+      {
+       "term": "Fachkräfteradar",
+       "definition": "A BA tool to analyse the skilled-worker situation for Germany, the federal states and labour market regions."
+      }
+     ],
+     "details": "## What the Federal Employment Agency measures\n\nGermany's Federal Employment Agency, the Bundesagentur für Arbeit (BA), publishes a yearly bottleneck analysis, the Fachkräfteengpassanalyse. The pages are in German. Translations in brackets are course translations.\n\nThe [Engpassanalyse](https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Interaktive-Statistiken/Fachkraeftebedarf/Engpassanalyse-Nav.html) page says: \"Die Statistik der Bundesagentur für Arbeit bewertet einmal jährlich die Fachkräftesituation am Arbeitsmarkt.\" (The BA's statistics service assesses the skilled-worker situation in the labour market once a year.)\n\n### How an occupation becomes a bottleneck occupation\n\n- \"In der Fachkräfteengpassanalyse werden insgesamt 14 Indikatoren bewertet.\" (14 indicators are assessed in total.)\n- \"Sechs davon, die sog. Engpassindikatoren, werden verwendet, um zu entscheiden, ob ein Beruf ein Engpassberuf ist oder nicht.\" (Six of them, the bottleneck indicators, decide whether an occupation is a bottleneck occupation.)\n- Each occupation gets a score. \"Ist dieser größer gleich 2,0 handelt es sich um einen Engpassberuf.\" (If it is 2.0 or more, it is a bottleneck occupation.)\n- \"Liegt der Punktwert unter 1,5, ist es kein Engpassberuf.\" (Below 1.5 it is not.)\n- \"Liegt der Wert dazwischen, wird die Entwicklung des Berufs weiter beobachtet.\" (In between, the occupation is watched.)\n\n### Two indicators worth knowing\n\n- **Vacancy duration (Vakanzzeit).** How long notified vacancies stay open, in days. \"Eine Vakanzzeit von 100 bedeutet, dass die gemeldeten Arbeitsstellen im betrachteten Beruf ab dem gewünschten Besetzungstermin im Mittel 100 Tage zur Vermittlung gemeldet waren\" (a vacancy duration of 100 means notified jobs in that occupation stayed open for 100 days on average from the desired start date).\n- **Job seekers per vacancy (Arbeitsuchenden-Stellen-Relation).** \"Eine Arbeitsuchenden-Stellen-Relation von 3 bedeutet, dass in einem Beruf rechnerisch drei arbeitsuchende Bewerber auf eine gemeldete Arbeitsstelle kommen.\" (A value of 3 means there are, on paper, three job seekers for each notified vacancy.) Course note: this is like the ONS's unemployed people per vacancy, but it uses BA job seekers and BA-notified vacancies, so the numbers are not directly comparable.\n\nThe page also explains why foreign hiring is one of the indicators: \"Arbeitgeber, die im Inland nur noch bedingt geeignete Fachkräfte finden weiten ihre Rekrutierungsaktivitäten oft auf das Ausland aus.\" (Employers who can find only partly suitable skilled workers in Germany often extend their recruitment abroad.)\n\n## The 2025 results\n\nThe BA's [online short version](https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Fachkraeftebedarf/Fachkraefteengpassanalyse/Fachkraefteengpassanalyse.html?nn=20876) says:\n\n- \"Die Fachkräfteengpassanalyse 2025 zeigt, dass es in Deutschland im vergangenen Jahr einen Fachkräftemangel in 157 Engpassberufen gab, was einem Rückgang im Vergleich zu den Vorjahren entspricht (2024: 163 Engpassberufe; 2023: 183).\" (157 bottleneck occupations, down from 163 in 2024 and 183 in 2023.)\n- \"Es gibt Engpässe vor allem in Pflegeberufen, im Bereich der medizinischen Berufe und in Bau- und Handwerksberufen.\" (Shortages are mainly in care and nursing, medical occupations, and construction and skilled trades.)\n- \"Aber auch Köchinnen und Köche, Berufskraftfahrerinnen und Berufskraftfahrer sowie Erzieherinnen und Erzieher werden stark nachgefragt.\" (Cooks, professional drivers and early-years educators are also in high demand.)\n- \"Im Vergleich zum Vorjahr gibt es keine Engpässe mehr in der spanenden Metallbearbeitung, im IT-Vertrieb oder in der Softwareentwicklung.\" (Compared with last year, there are no longer shortages in machining, IT sales or software development.)\n- \"Darüber hinaus stehen 161 Berufsgattungen unter Beobachtung\" (161 more occupation types are being watched).\n- \"Derzeit gibt es keine Belege für einen allgemeinen Arbeitskräftemangel; das verfügbare Arbeitskräfteangebot übersteigt die Nachfrage nach Arbeitskräften in etlichen Berufen deutlich.\" (There is currently no evidence of a general labour shortage; in a fair number of occupations the supply of workers clearly exceeds demand.)\n\n## Regional detail: the Fachkräfteradar\n\nThe [Fachkräftebedarf](https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Themen-im-Fokus/Fachkraeftebedarf/Fachkraeftebedarf-Nav.html) page says: \"Der Fachkräfteradar ermöglicht es, die Fachkräftesituation in Deutschland, den Bundesländern und den Arbeitsmarktregionen anhand von Engpassindikatoren sowie von Daten zu Beschäftigungsstruktur, Entgelt und Berufswechseln zu analysieren.\" (The skilled-worker radar lets you analyse the situation for Germany, the federal states and labour market regions, using bottleneck indicators and data on employment, pay and job changes.)\n\n## Why it matters for jobs\n\n- The BA says software development and IT sales are no longer bottleneck occupations, while care, medical and construction trades are. See the [online short version](https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Fachkraeftebedarf/Fachkraefteengpassanalyse/Fachkraefteengpassanalyse.html?nn=20876).\n- Course suggestion: do not rely on general claims such as *Germany needs IT workers*. Check your exact occupation's score and the region, then decide.\n- The BA also says there is no evidence of a general labour shortage. A shortage in some occupations does not mean jobs are easy to get in all of them.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In the NHS, HSC or public sector:**\n\n1. If you recruit staff from Germany, check whether the occupation is a bottleneck occupation there too. If it is, recruitment will be harder.\n2. Use the BA's method as a model: several indicators, a clear threshold and a watch list, rather than one headline number.\n\n**In a corporate setting or start-up:**\n\n1. Before planning hires in Germany, check the occupation in the bottleneck list and the Fachkräfteradar for the region.\n2. Track whether an occupation moves onto or off the list from year to year.\n\n**German angle (for your own move):** look up the occupation closest to your target role, its score and the trend for Bavaria. Note: bottleneck status is a labour market signal. Whether you may work in Germany depends on immigration rules, which Lesson 3 touches on.\n",
+     "example": "A made-up ERP consultant, Sam, wants to know whether ERP and business IT roles are in demand in Germany. All scores below are made up.\n\n1. **Find the occupation.** Sam picks the BA occupation closest to his work, an IT application and business process role. Why: the analysis scores each occupation type separately.\n2. **Read the score.** The made-up score is 1.7. Why: the BA treats 2.0 or more as a bottleneck, below 1.5 as no bottleneck, and in between as watched. So 1.7 means watched, not short.\n3. **Check two indicators.** The made-up vacancy duration is 95 days and there are 2.5 job seekers per notified vacancy. Why: these are two of the six bottleneck indicators.\n4. **Check the trend.** The BA says software development is no longer a bottleneck occupation in 2025. Sam notes the same may apply nearby. Why: shortage lists change from year to year.\n5. **Decide.** Sam concludes that his ERP skills will face competition, so he plans to stress his health systems and training experience, which is rarer. Why: this is his own judgement, built on the BA's data.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Engpassanalyse (in German)",
+       "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Interaktive-Statistiken/Fachkraeftebedarf/Engpassanalyse-Nav.html",
+       "source": "Bundesagentur für Arbeit (Statistik)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 25,
+       "section": "Beschreibung für das Indikatorenset der Fachkräfteengpassanalyse",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Fachkräfteengpassanalyse: Online-Kurzversion (in German)",
+       "url": "https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Fachkraeftebedarf/Fachkraefteengpassanalyse/Fachkraefteengpassanalyse.html?nn=20876",
+       "source": "Bundesagentur für Arbeit (Statistik)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Fachkräftebedarf (in German)",
+       "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Themen-im-Fokus/Fachkraeftebedarf/Fachkraeftebedarf-Nav.html",
+       "source": "Bundesagentur für Arbeit (Statistik)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How often does the BA assess the skilled-worker situation?",
+       "kind": "choice",
+       "options": [
+        "Once a year",
+        "Every week",
+        "Every ten years",
+        "Only on request"
+       ],
+       "answer": "Once a year",
+       "explain": "The page says einmal jährlich (once a year)."
+      },
+      {
+       "question": "What BA score makes an occupation a bottleneck occupation?",
+       "kind": "choice",
+       "options": [
+        "2.0 or more",
+        "Below 1.5",
+        "Exactly 1.0",
+        "Any score above 0"
+       ],
+       "answer": "2.0 or more",
+       "explain": "Below 1.5 is not a bottleneck; between the two, the occupation is watched."
+      },
+      {
+       "question": "How many indicators decide whether an occupation is a bottleneck occupation?",
+       "kind": "choice",
+       "options": [
+        "Six",
+        "Fourteen",
+        "One",
+        "Twenty"
+       ],
+       "answer": "Six",
+       "explain": "Fourteen are assessed in total; six are the bottleneck indicators."
+      },
+      {
+       "question": "How many bottleneck occupations did the 2025 analysis find?",
+       "kind": "choice",
+       "options": [
+        "157",
+        "183",
+        "163",
+        "161"
+       ],
+       "answer": "157",
+       "explain": "183 was 2023, 163 was 2024, and 161 occupation types are being watched."
+      },
+      {
+       "question": "Which of these was no longer a bottleneck occupation in 2025?",
+       "kind": "choice",
+       "options": [
+        "Software development",
+        "Nursing and care",
+        "Medical occupations",
+        "Construction trades"
+       ],
+       "answer": "Software development",
+       "explain": "The BA lists machining, IT sales and software development as no longer short."
+      },
+      {
+       "question": "What does the BA say about a general labour shortage?",
+       "kind": "choice",
+       "options": [
+        "There is currently no evidence of one",
+        "It affects every occupation",
+        "It is the worst on record",
+        "It applies only to Bavaria"
+       ],
+       "answer": "There is currently no evidence of one",
+       "explain": "It says supply clearly exceeds demand in many occupations."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Find the occupation closest to your target role in the BA bottleneck analysis. Write its score band (bottleneck, watched or not), two indicator values if shown, and what this means for your plans.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Bavaria and Nuremberg: finding local official data",
+     "minutes": 70,
+     "outcomes": [
+      "Use national, state and city sources to build a picture of one German region.",
+      "Find the Nuremberg employment agency's monthly releases.",
+      "Find Bavarian and Nuremberg official statistics, including English material.",
+      "Explain why the right to work must be checked alongside market signals."
+     ],
+     "keyTerms": [
+      {
+       "term": "Agenturbezirk",
+       "definition": "The district covered by a local employment agency, such as the Nuremberg agency district."
+      },
+      {
+       "term": "Bayerisches Landesamt für Statistik",
+       "definition": "The Bavarian State Office for Statistics, based in Fürth, which publishes official statistics for Bavaria."
+      },
+      {
+       "term": "Amt für Stadtforschung und Statistik",
+       "definition": "Nuremberg's Office of Urban Research and Statistics, which serves both Nuremberg and Fürth."
+      },
+      {
+       "term": "Entgeltatlas",
+       "definition": "The BA's pay atlas showing earnings for occupations by region or across Germany."
+      },
+      {
+       "term": "EU Blue Card",
+       "definition": "A residence permit for graduates and certain experienced professionals from non-EU countries to work in Germany (BAMF)."
+      }
+     ],
+     "details": "## Three layers of official data\n\nFor a city such as Nuremberg, use three layers of official data:\n\n1. **The Federal Employment Agency (BA) for the local agency district.**\n2. **The Bavarian State Office for Statistics** for the state of Bavaria.\n3. **The city's statistics office** for Nuremberg and its neighbour Fürth.\n\n## The local employment agency\n\nThe Nuremberg employment agency's [press page](https://www.arbeitsagentur.de/vor-ort/nuernberg/presse) says: \"Hier finden Sie aktuelle Pressemitteilungen und News aus der Region Nürnberg\" (here you will find current press releases and news from the Nuremberg region). When fetched on 2026-12-18, its latest release (27 November 2026, *Arbeitsmarktbericht November 2026*) carried the headline \"Herbstbelebung bleibt schwach – Arbeitslosigkeit im Agenturbezirk weiter über Vorjahresniveau\" (the autumn upturn remains weak; unemployment in the agency district is still above last year's level).\n\nThe page also links to \"Analysen und Statistiken zum Arbeitsmarkt in der Region Nürnberg\" (analyses and statistics on the labour market in the Nuremberg region). Course note: the headline will change each month. Read the latest release, not this one.\n\nThe BA's job search also points to pay data: \"Informieren Sie sich im Entgeltatlas über Verdienstmöglichkeiten diverser Berufe in Ihrer Region oder im gesamten Bundesgebiet.\" (Use the pay atlas, Entgeltatlas, to find out what various occupations earn in your region or across Germany.) See [Jobsuche](https://www.arbeitsagentur.de/jobsuche/).\n\n## The Bavarian State Office for Statistics\n\nThe [Bayerisches Landesamt für Statistik](https://www.statistik.bayern.de/) is based in Fürth. It says: \"Das Statistische Jahrbuch für Bayern ist das Standardwerk der amtlichen Statistik in Bayern seit 1894.\" (The Statistical Yearbook for Bavaria has been the standard work of official statistics in Bavaria since 1894.) Its home page carries recent press releases (for example, on construction prices when checked on 2026-12-18).\n\n## The city statistics office for Nuremberg and Fürth\n\nThe city's [Amt für Stadtforschung und Statistik](https://www.nuernberg.de/internet/statistik/) (Office of Urban Research and Statistics) serves both cities: it is \"für die Nachbarstädte Nürnberg und Fürth gleichermaßen zuständig\" (responsible equally for the neighbouring cities of Nuremberg and Fürth).\n\nIts [English guide](https://www.nuernberg.de/imperia/md/statistik/dokumente/veroeffentlichungen/internet_auftritt_english.pdf) says: \"Located in Nuremberg, we are the main provider of statistics and analyses for the cities Nuremberg, Fürth and the Nuremberg Metropolitan Area.\" The guide lists unemployment data, including \"Monthly figures on job vacancies and unemployment\", and employment data by place of residence and workplace. Course note: the sample table in the English guide is dated 2016, so use the guide to find your way and take current figures from the German pages.\n\nThe office's [Nürnberg / Fürth in Zahlen](https://www.nuernberg.de/internet/statistik/nuernberg_in_zahlen.html) page offers a yearly fact booklet, with an English version, Nuremberg Facts and Figures. It says: \"Die Veröffentlichungen liegen online als Download im PDF-Format vor und können in gedruckter Form kostenlos beim Amt für Stadtforschung und Statistik bezogen werden.\" (The publications are online as PDFs and can be ordered in print free of charge.)\n\n## A note on the right to work\n\nLabour market signals are only half the picture. The Federal Office for Migration and Refugees (BAMF) explains the [EU Blue Card](https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/BlaueKarteEU/blauekarteeu-node.html): \"The EU Blue Card is a residence permit for University graduates and third-party nationals with specific professional experience, which facilitates and promotes the permanent immigration of highly-qualified workers to Germany from non-EU countries.\" It also says: \"If you live outside the EU, you will generally require a visa for the purpose of gainful employment which will be issued by the competent German diplomatic mission.\" Course note: the rules depend on your nationality and situation. Check BAMF's page and the German mission before you plan a move.\n\n## Why it matters for jobs\n\n- The Nuremberg agency's latest headline (fetched 2026-12-18) said unemployment in the district was still above last year's level. Local conditions can differ from the national picture. See the [press page](https://www.arbeitsagentur.de/vor-ort/nuernberg/presse).\n- Course suggestion: for any city you consider, read the local agency's last three monthly releases and the city's fact booklet before you apply. You will write better applications and ask better interview questions.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In the NHS, HSC or public sector:**\n\n1. If you work on international recruitment, use local agency data to understand the market candidates are coming from.\n2. Use the three-layer approach (national, state, city) for any region you report on, in the UK too: ONS, NISRA, then council data.\n\n**In a corporate setting or start-up:**\n\n1. Before opening a site in a German city, read the local agency's monthly releases and the Fachkräfteradar for that labour market region.\n2. Use the Entgeltatlas to set realistic pay ranges.\n\n**German angle (for your own move):** build a one-page profile of the Nuremberg area: the latest local unemployment headline, two bottleneck occupations close to your field, pay from the Entgeltatlas, and the right-to-work route that fits you.\n",
+     "example": "A made-up HSC trainer, Ravi, is weighing a move to the Nuremberg area. All figures below are made up.\n\n1. **Start national.** Ravi checks the BA bottleneck analysis: his target occupation scores 1.6, so it is watched, not short. Why: the BA's thresholds are 2.0 and 1.5.\n2. **Go to the agency district.** The made-up latest Nuremberg release says local unemployment is 6.1%, up 0.3 points on the year. Why: the Nuremberg agency publishes monthly releases for its district.\n3. **Check the state.** Ravi notes a made-up figure from the Bavarian statistics office on employment growth in the region. Why: the state office publishes official statistics for Bavaria.\n4. **Check the city.** He downloads the English Nuremberg Facts and Figures booklet. Why: the city's statistics office publishes it yearly, free of charge.\n5. **Check the right to work.** He reads the BAMF Blue Card page and notes he must check visa rules for his nationality. Why: a job offer is not enough without the right residence permit.\n6. **Decide what to do next.** Market signals are mixed, so Ravi applies only to roles that use his rarer mix of clinical systems and training skills. Why: this is his judgement, based on the signals.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Presse & News: Agentur für Arbeit Nürnberg (in German)",
+       "url": "https://www.arbeitsagentur.de/vor-ort/nuernberg/presse",
+       "source": "Bundesagentur für Arbeit",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Nuremberg's English Guide for Urban Research and Statistics",
+       "url": "https://www.nuernberg.de/imperia/md/statistik/dokumente/veroeffentlichungen/internet_auftritt_english.pdf",
+       "source": "City of Nuremberg, Office of Urban Research and Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Facts about Nuremberg",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Bayerisches Landesamt für Statistik (in German)",
+       "url": "https://www.statistik.bayern.de/",
+       "source": "Bavarian State Office for Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The EU Blue Card",
+       "url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/BlaueKarteEU/blauekarteeu-node.html",
+       "source": "Federal Office for Migration and Refugees (BAMF)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Nürnberg / Fürth in Zahlen (in German, English booklet available)",
+       "url": "https://www.nuernberg.de/internet/statistik/nuernberg_in_zahlen.html",
+       "source": "City of Nuremberg, Office of Urban Research and Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10
+      },
+      {
+       "type": "article",
+       "title": "Amt für Stadtforschung und Statistik (in German)",
+       "url": "https://www.nuernberg.de/internet/statistik/",
+       "source": "City of Nuremberg, Office of Urban Research and Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Jobsuche der BA (in German)",
+       "url": "https://www.arbeitsagentur.de/jobsuche/",
+       "source": "Bundesagentur für Arbeit",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which office provides statistics for both Nuremberg and Fürth?",
+       "kind": "choice",
+       "options": [
+        "The Amt für Stadtforschung und Statistik",
+        "Eurostat",
+        "The ONS",
+        "NISRA"
+       ],
+       "answer": "The Amt für Stadtforschung und Statistik",
+       "explain": "It is responsible equally for both neighbouring cities."
+      },
+      {
+       "question": "Since when has the Statistical Yearbook for Bavaria been published?",
+       "kind": "choice",
+       "options": [
+        "1894",
+        "1994",
+        "2005",
+        "2025"
+       ],
+       "answer": "1894",
+       "explain": "The Bavarian State Office calls it the standard work of official statistics in Bavaria since 1894."
+      },
+      {
+       "question": "Where is the Bavarian State Office for Statistics based?",
+       "kind": "choice",
+       "options": [
+        "Fürth",
+        "Munich only",
+        "Berlin",
+        "Frankfurt"
+       ],
+       "answer": "Fürth",
+       "explain": "Its address is Nürnberger Str. 95 in Fürth."
+      },
+      {
+       "question": "What does the BA's Entgeltatlas show?",
+       "kind": "choice",
+       "options": [
+        "What various occupations earn in a region or across Germany",
+        "Train timetables",
+        "Company accounts",
+        "Visa rules"
+       ],
+       "answer": "What various occupations earn in a region or across Germany",
+       "explain": "The BA job search points to it."
+      },
+      {
+       "question": "Why does the course say to use the English city guide only to find your way?",
+       "kind": "choice",
+       "options": [
+        "Its sample table is dated 2016",
+        "It is not official",
+        "It costs money",
+        "It covers only Fürth"
+       ],
+       "answer": "Its sample table is dated 2016",
+       "explain": "Take current figures from the German pages."
+      },
+      {
+       "question": "What does BAMF say people living outside the EU will generally need to take up work in Germany?",
+       "kind": "choice",
+       "options": [
+        "A visa for the purpose of gainful employment",
+        "Nothing at all",
+        "Only a job advert",
+        "A UK passport"
+       ],
+       "answer": "A visa for the purpose of gainful employment",
+       "explain": "It is issued by the competent German diplomatic mission."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Build a one-page profile of the Nuremberg area: the latest local agency headline (translated), one figure from the Bavarian statistics office, one item from the city's fact booklet, and the right-to-work route you would need to check.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 30,
+     "details": "This test covers Europe's vacancy picture, Germany's bottleneck analysis, and local official data for Bavaria and Nuremberg. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 3 capstone: a Germany signal sheet",
+       "instructions": "Choose one occupation you could do in Germany. Write a signal sheet with: the latest Eurostat job vacancy rate for Germany and for your sector, with the trend; the occupation's BA bottleneck status (bottleneck, watched or not) and two indicators if shown; the latest Nuremberg agency headline, translated; one figure from the Bavarian or Nuremberg statistics offices; pay information from the Entgeltatlas if available; and the right-to-work route you would need to check. End with your own view, labelled as such.",
+       "doneWhen": "All six parts are present, each figure names its source and date, German text is translated, and the conclusion is labelled as your own view.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does Eurostat say job vacancy statistics provide information on?",
+       "kind": "choice",
+       "options": [
+        "The level and structure of labour demand",
+        "Household incomes",
+        "Company profits",
+        "Migration only"
+       ],
+       "answer": "The level and structure of labour demand",
+       "explain": "Eurostat says this in its context section.",
+       "topic": "Europe's vacancy picture"
+      },
+      {
+       "question": "What was the euro area job vacancy rate in Q3 2026?",
+       "kind": "choice",
+       "options": [
+        "2.0%",
+        "1.9%",
+        "4.0%",
+        "2.9%"
+       ],
+       "answer": "2.0%",
+       "explain": "The EU rate was 1.9%; 4.0% was the Netherlands; 2.9% was euro area construction.",
+       "topic": "Europe's vacancy picture"
+      },
+      {
+       "question": "Which countries had the lowest job vacancy rates in Q3 2026?",
+       "kind": "choice",
+       "options": [
+        "Romania, Bulgaria and Poland",
+        "The Netherlands, Malta and Austria",
+        "Germany, France and Italy",
+        "Ireland, Spain and Portugal"
+       ],
+       "answer": "Romania, Bulgaria and Poland",
+       "explain": "Their rates were 0.5%, 0.7% and 0.8%.",
+       "topic": "Europe's vacancy picture"
+      },
+      {
+       "question": "Which occupation had the highest experimental EU job vacancy rate in 2024?",
+       "kind": "choice",
+       "options": [
+        "Sales, marketing, and development managers",
+        "Nurses",
+        "Teachers",
+        "Software developers"
+       ],
+       "answer": "Sales, marketing, and development managers",
+       "explain": "Its rate was 8.4%.",
+       "topic": "Europe's vacancy picture"
+      },
+      {
+       "question": "Why should you compare countries' vacancy rates with care?",
+       "kind": "choice",
+       "options": [
+        "Data may not match common criteria and coverage may differ",
+        "All countries use identical methods",
+        "Rates are made up",
+        "Only the UK is included"
+       ],
+       "answer": "Data may not match common criteria and coverage may differ",
+       "explain": "Eurostat warns about coverage differences.",
+       "topic": "Europe's vacancy picture"
+      },
+      {
+       "question": "Which UK body should you use for UK vacancy figures?",
+       "kind": "choice",
+       "options": [
+        "The ONS",
+        "Eurostat",
+        "The BA",
+        "BAMF"
+       ],
+       "answer": "The ONS",
+       "explain": "The UK is not in Eurostat's job vacancy figures.",
+       "topic": "Europe's vacancy picture"
+      },
+      {
+       "question": "How many indicators are assessed in total in the BA bottleneck analysis?",
+       "kind": "choice",
+       "options": [
+        "14",
+        "6",
+        "157",
+        "2"
+       ],
+       "answer": "14",
+       "explain": "Six of them decide bottleneck status.",
+       "topic": "Germany's bottleneck analysis: where skilled workers are short"
+      },
+      {
+       "question": "What happens to an occupation with a BA score between 1.5 and 2.0?",
+       "kind": "choice",
+       "options": [
+        "It is watched",
+        "It is a bottleneck occupation",
+        "It is removed from statistics",
+        "It is banned from adverts"
+       ],
+       "answer": "It is watched",
+       "explain": "The BA says the development of the occupation is observed further.",
+       "topic": "Germany's bottleneck analysis: where skilled workers are short"
+      },
+      {
+       "question": "What does a job seekers per vacancy value of 3 mean in the BA analysis?",
+       "kind": "choice",
+       "options": [
+        "Three job seekers for each notified vacancy",
+        "Three vacancies for each job seeker",
+        "A vacancy open for 3 days",
+        "A score of 3 out of 10"
+       ],
+       "answer": "Three job seekers for each notified vacancy",
+       "explain": "It is the Arbeitsuchenden-Stellen-Relation.",
+       "topic": "Germany's bottleneck analysis: where skilled workers are short"
+      },
+      {
+       "question": "What does a vacancy duration of 100 mean?",
+       "kind": "choice",
+       "options": [
+        "Notified jobs stayed open 100 days on average from the desired start date",
+        "100 vacancies in the region",
+        "100 applicants per job",
+        "A score of 100%"
+       ],
+       "answer": "Notified jobs stayed open 100 days on average from the desired start date",
+       "explain": "That is the BA's own example.",
+       "topic": "Germany's bottleneck analysis: where skilled workers are short"
+      },
+      {
+       "question": "Where are German skill shortages mainly found, according to the 2025 analysis?",
+       "kind": "choice",
+       "options": [
+        "Care and nursing, medical occupations, and construction and trades",
+        "Software development and IT sales",
+        "Machining only",
+        "Nowhere"
+       ],
+       "answer": "Care and nursing, medical occupations, and construction and trades",
+       "explain": "Cooks, professional drivers and educators are also in high demand.",
+       "topic": "Germany's bottleneck analysis: where skilled workers are short"
+      },
+      {
+       "question": "Why is a rise in foreign employees one of the BA indicators?",
+       "kind": "choice",
+       "options": [
+        "Employers who cannot find suitable staff in Germany often recruit abroad",
+        "Foreign staff are always cheaper",
+        "It is required by EU law",
+        "It measures tourism"
+       ],
+       "answer": "Employers who cannot find suitable staff in Germany often recruit abroad",
+       "explain": "The BA explains this on its indicator page.",
+       "topic": "Germany's bottleneck analysis: where skilled workers are short"
+      },
+      {
+       "question": "Which BA tool lets you analyse skilled-worker shortages by labour market region?",
+       "kind": "choice",
+       "options": [
+        "The Fachkräfteradar",
+        "Find a Tender",
+        "Companies House",
+        "The Unternehmensregister"
+       ],
+       "answer": "The Fachkräfteradar",
+       "explain": "It covers Germany, the federal states and labour market regions.",
+       "topic": "Germany's bottleneck analysis: where skilled workers are short"
+      },
+      {
+       "question": "What did the Nuremberg employment agency's November 2026 labour market report headline say (fetched on 2026-12-18)?",
+       "kind": "choice",
+       "options": [
+        "The autumn upturn remains weak and unemployment is still above last year's level",
+        "Unemployment has fallen to a record low",
+        "There are no jobs in Nuremberg",
+        "All bottlenecks have ended"
+       ],
+       "answer": "The autumn upturn remains weak and unemployment is still above last year's level",
+       "explain": "Headlines change monthly, so always read the latest.",
+       "topic": "Bavaria and Nuremberg: finding local official data"
+      },
+      {
+       "question": "Which three layers of official data does the course suggest for a German city?",
+       "kind": "choice",
+       "options": [
+        "Local employment agency, state statistics office, city statistics office",
+        "Social media, news, rumours",
+        "Eurostat only",
+        "Company adverts only"
+       ],
+       "answer": "Local employment agency, state statistics office, city statistics office",
+       "explain": "For Nuremberg: the BA agency, the Bavarian State Office and the city's statistics office.",
+       "topic": "Bavaria and Nuremberg: finding local official data"
+      },
+      {
+       "question": "What does the city statistics office say about its printed publications?",
+       "kind": "choice",
+       "options": [
+        "They can be ordered in print free of charge",
+        "They cost EUR 50",
+        "They are only for residents",
+        "They are not available"
+       ],
+       "answer": "They can be ordered in print free of charge",
+       "explain": "They are also online as PDFs.",
+       "topic": "Bavaria and Nuremberg: finding local official data"
+      },
+      {
+       "question": "Who is the EU Blue Card for, according to BAMF?",
+       "kind": "choice",
+       "options": [
+        "University graduates and third-party nationals with specific professional experience",
+        "EU citizens only",
+        "Tourists",
+        "Students under 18"
+       ],
+       "answer": "University graduates and third-party nationals with specific professional experience",
+       "explain": "It promotes immigration of highly qualified workers from non-EU countries.",
+       "topic": "Bavaria and Nuremberg: finding local official data"
+      },
+      {
+       "question": "Which English booklet does the Nuremberg statistics office publish?",
+       "kind": "choice",
+       "options": [
+        "Nuremberg Facts and Figures",
+        "The Green Book",
+        "The Skills Barometer",
+        "The Blue Book"
+       ],
+       "answer": "Nuremberg Facts and Figures",
+       "explain": "It is the English version of Nürnberg in Zahlen.",
+       "topic": "Bavaria and Nuremberg: finding local official data"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

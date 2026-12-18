@@ -1,0 +1,963 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Reading where money and jobs are going",
+  "goal": "Read the official signals of where investment and hiring are moving: UK and Northern Ireland jobs and pay data, business investment, the Industrial Strategy, public contracts, company reports, and EU and German shortage data, then check them and turn them into a clear career plan for the UK or Germany.",
+  "overview": {
+   "job": "Anyone planning their next career move or supporting workforce and supplier decisions, in the NHS, HSC, public sector, a company or a start-up",
+   "personSpec": [
+    "Reads the ONS and NISRA monthly jobs figures and quotes them with measure, period and source",
+    "Uses vacancies by industry, pay by occupation and the NI Skills Barometer to spot growing and shrinking roles",
+    "Follows money through business investment, the Industrial Strategy and Sector Plans, and public contract notices",
+    "Reads a company's strategic report and Companies House record, and a German Lagebericht",
+    "Uses Eurostat and Germany's bottleneck analysis, and finds local data for Bavaria and Nuremberg",
+    "Checks a number for revisions, error margins and coverage before acting, and keeps a sector map and watchlist"
+   ],
+   "entryLevel": "No experience needed. Helpful if you can use a spreadsheet. Some German pages are used, with course translations.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Keep your sector map and watchlist up to date every three months, bring them to your appraisal, and use them to time applications, choose training and prepare for interviews.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Following the money",
+   "kind": "course",
+   "hours": 4.5,
+   "summary": "This module follows money as an early sign of jobs. It covers ONS business investment figures and what they measure; the UK Industrial Strategy, its eight sectors and Sector Plans, and Northern Ireland's economic priorities; public spending plans and contract notices on Contracts Finder and Find a Tender, including pipeline notices; and reading company filings on Companies House, the strategic report, and the German Lagebericht. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Business investment: where firms are spending",
+     "minutes": 60,
+     "outcomes": [
+      "Explain gross fixed capital formation and business investment and how they differ.",
+      "Read the latest ONS business investment figures in real terms.",
+      "Explain why provisional investment figures are often revised upwards.",
+      "Link investment in software and equipment to future skills demand."
+     ],
+     "keyTerms": [
+      {
+       "term": "Gross fixed capital formation (GFCF)",
+       "definition": "An estimate of net capital expenditure by both the public and private sectors, such as plant, machinery, software and buildings (ONS)."
+      },
+      {
+       "term": "Business investment",
+       "definition": "The part of GFCF made by businesses; it excludes dwellings and government capital spending (ONS)."
+      },
+      {
+       "term": "Chained volume measure",
+       "definition": "A real-terms measure with the effect of price changes removed (ONS)."
+      },
+      {
+       "term": "Bias adjustment",
+       "definition": "An amount the ONS adds to provisional business investment estimates because large spending is often reported late."
+      }
+     ],
+     "details": "## Why investment is a jobs signal\n\nWhen firms buy machines, software or buildings, they are betting on future work. Course note: investment is one of the earliest signs of where jobs may grow, because people are needed to install, run and support new assets.\n\n## What the ONS measures\n\nThe ONS article [A short guide to gross fixed capital formation and business investment](https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/ashortguidetogrossfixedcapitalformationandbusinessinvestment/2017-05-25) explains the two main measures.\n\n- **Gross fixed capital formation (GFCF).** \"It is an estimate of net capital expenditure by both the public and private sectors.\" The guide adds: \"Examples of capital expenditure include spending on plant and machinery, transport equipment, software, new dwellings and other buildings, and major improvements to existing buildings and structures, such as roads.\"\n- **Business investment.** \"Business investment is one component of GFCF.\" It leaves some things out: \"Business investment estimates exclude expenditure on dwellings and the costs associated with the transfer of ownership of non-produced assets, and capital expenditure by local and central government.\"\n\nThe guide says: \"Business investment in the UK accounts for over half of total gross fixed capital formation (GFCF).\"\n\n## Reading the latest figures\n\nThe ONS bulletin [Business investment in the UK: July to September 2026 provisional results](https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/businessinvestment/julytoseptember2026provisionalresults) was released on 12 November 2026. Its main point: \"UK business investment increased by 0.4% in Quarter 3 (July to Sept) 2026 and is 3.0% above the level seen in the same quarter in 2025.\"\n\nThree things help you read it:\n\n- **Real, not cash.** The figures are chained volume measures. \"This means the effect of price changes has been removed (in other words, the data are deflated).\" The guide recommends: \"When making comparisons it is recommended that you focus on chained volume, seasonally adjusted estimates as these show underlying movements rather than seasonal movements, and have the effect of changes in prices removed.\"\n- **Provisional, and likely to move.** \"Large capital expenditure is often reported later in the data collection period than smaller capital expenditure.\" The ONS says this \"can result in upward revisions in the later estimates for business investment and GFCF.\" So it adds an adjustment: \"The bias adjustment for this provisional release is £2.8 billion.\"\n- **By industry and asset.** The bulletin links to annual data: \"Annual estimates of gross fixed capital formation (investment) by industry and asset, in current prices and chained volume measures, consistent with the UK National Accounts.\"\n\n## A warning for international comparisons\n\n\"Business investment is not an internationally defined concept, and the UK’s estimates cannot be compared with those of other countries due to definitional differences.\" The guide points to Eurostat for European figures.\n\n## Why it matters for jobs\n\n- The ONS guide says business investment figures are used by the Bank of England and HM Treasury \"to monitor economic performance and to inform monetary and fiscal policy decisions.\" See [A short guide to gross fixed capital formation and business investment](https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/ashortguidetogrossfixedcapitalformationandbusinessinvestment/2017-05-25).\n- Course suggestion: investment in software and equipment in a sector often comes before demand for people who can implement, train and support it. That is where system and go-live skills are useful.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In the NHS, HSC or public sector:**\n\n1. When your organisation invests in a new system, note which skills the project will need: testing, training, data migration and support.\n2. Read the capital investment section of your organisation's annual plan and ask which teams will grow.\n3. Remember that public capital spending is in GFCF but not in business investment.\n\n**In a corporate setting or start-up:**\n\n1. Check whether business investment is rising or falling before planning a big hire for a new product.\n2. Use the annual data by industry and asset to see which industries are investing in software.\n3. Treat the provisional quarter as likely to change, especially upwards for large projects.\n",
+     "example": "A made-up analyst, Kim, is asked whether her company's sector is investing. All figures are made up.\n\n1. **Pick the right measure.** Kim uses business investment, not GFCF, because her sector is private. Why: the ONS says business investment excludes government capital spending and dwellings.\n2. **Use real figures.** She uses chained volume, seasonally adjusted figures: up 1.2% on the quarter. Why: the ONS guide recommends these for comparisons because price and seasonal effects are removed.\n3. **Look at the year, not just the quarter.** Investment is 4.0% above the same quarter last year. Why: one quarter can be noisy; the year-on-year change shows direction.\n4. **Allow for revisions.** She notes that the figure is provisional and that big projects are often reported late. Why: the ONS says this can lead to upward revisions.\n5. **Link to people.** In the made-up annual data, software investment in her industry grew for three years. Kim recommends building in-house system support skills. Why: this is her judgement, based on the data, and she labels it as such.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "A short guide to gross fixed capital formation and business investment",
+       "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/ashortguidetogrossfixedcapitalformationandbusinessinvestment/2017-05-25",
+       "source": "Office for National Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Business investment in the UK: July to September 2026 provisional results",
+       "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/businessinvestment/julytoseptember2026provisionalresults",
+       "source": "Office for National Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Main points; Data sources and quality",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is gross fixed capital formation?",
+       "kind": "choice",
+       "options": [
+        "An estimate of net capital expenditure by the public and private sectors",
+        "The number of new jobs created",
+        "Household spending on food",
+        "Government tax receipts"
+       ],
+       "answer": "An estimate of net capital expenditure by the public and private sectors",
+       "explain": "That is how the ONS guide describes it."
+      },
+      {
+       "question": "Which of these does business investment exclude?",
+       "kind": "choice",
+       "options": [
+        "Capital expenditure by local and central government",
+        "Spending on machinery by firms",
+        "Business spending on software",
+        "Business spending on buildings"
+       ],
+       "answer": "Capital expenditure by local and central government",
+       "explain": "It also excludes dwellings."
+      },
+      {
+       "question": "How much did UK business investment change in July to September 2026?",
+       "kind": "choice",
+       "options": [
+        "Up 0.4%",
+        "Down 3.0%",
+        "Up 12%",
+        "No change"
+       ],
+       "answer": "Up 0.4%",
+       "explain": "It was also 3.0% above the same quarter in 2025."
+      },
+      {
+       "question": "What does a chained volume measure remove?",
+       "kind": "choice",
+       "options": [
+        "The effect of price changes",
+        "All seasonal jobs",
+        "Government spending",
+        "Small businesses"
+       ],
+       "answer": "The effect of price changes",
+       "explain": "The ONS says the data are deflated."
+      },
+      {
+       "question": "Why are provisional business investment figures often revised upwards?",
+       "kind": "choice",
+       "options": [
+        "Large capital expenditure is often reported later",
+        "Firms always exaggerate",
+        "The ONS adds a fixed 10%",
+        "Prices always rise"
+       ],
+       "answer": "Large capital expenditure is often reported later",
+       "explain": "So the ONS applies a bias adjustment to provisional figures."
+      },
+      {
+       "question": "Can UK business investment be compared directly with other countries' figures?",
+       "kind": "choice",
+       "options": [
+        "No, because of definitional differences",
+        "Yes, always",
+        "Only with Germany",
+        "Only in cash terms"
+       ],
+       "answer": "No, because of definitional differences",
+       "explain": "The ONS says business investment is not an internationally defined concept."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Open the latest ONS business investment bulletin. Write the quarterly and yearly change, say whether the figures are provisional, and give one reason they might be revised.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Strategies and sector plans: where government wants growth",
+     "minutes": 60,
+     "outcomes": [
+      "Describe the aim of the UK Industrial Strategy and name the IS-8 sectors.",
+      "Explain how sectors are defined and why they overlap.",
+      "Find the Sector Plan closest to your skills.",
+      "Describe Northern Ireland's economic priorities, including good jobs and regional balance."
+     ],
+     "keyTerms": [
+      {
+       "term": "Industrial Strategy",
+       "definition": "The UK government's 10-year plan to significantly increase business investment in 8 growth-driving sectors (Department for Business and Trade; Department for Business, Innovation, Science and Trade)."
+      },
+      {
+       "term": "IS-8",
+       "definition": "The eight growth-driving sectors of the Industrial Strategy, from Advanced Manufacturing to Professional and Business Services."
+      },
+      {
+       "term": "Frontier industries",
+       "definition": "Particular subgroups within the IS-8 sectors."
+      },
+      {
+       "term": "Sector Plan",
+       "definition": "A plan for one IS-8 sector, developed with industry, setting out a vision of the sector's transformation by 2035."
+      },
+      {
+       "term": "Local Economic Partnerships",
+       "definition": "Council-led partnerships in Northern Ireland supported by a £45m DfE fund over three years."
+      }
+     ],
+     "details": "## The UK Industrial Strategy\n\nThe UK government's [Industrial Strategy](https://www.gov.uk/government/publications/industrial-strategy) was first published on 23 June 2025 by the Department for Business and Trade and the Department for Business, Innovation, Science and Trade. The page describes it as \"the 10-year plan to significantly increase business investment in 8 growth-driving sectors, by making it quicker and easier for businesses to invest and providing them with the certainty and stability needed for long-term investment decisions.\"\n\n### The eight sectors\n\nThe [Industrial Strategy Sector Definitions List](https://www.gov.uk/government/publications/industrial-strategy/industrial-strategy-sector-definitions-list) names the 'IS-8' sectors:\n\n- Advanced Manufacturing\n- Clean Energy Industries\n- Creative Industries\n- Defence\n- Digital and Technologies\n- Financial Services\n- Life Sciences\n- Professional and Business Services\n\nThree points from the definitions page help you use the list:\n\n- Sectors are defined using \"the official Standard Industrial Classification (SIC)\", other bases, or a mix of both.\n- \"Sector definitions may overlap. Companies may belong to more than one sector.\"\n- \"Frontier industries are particular subgroups within the IS-8.\"\n\n### Sector Plans\n\nThe strategy page says: \"For each sector, the specific details of our approach will be set out in a separate Sector Plan.\" The [Industrial Strategy Sector Plans](https://www.gov.uk/government/publications/industrial-strategy-sector-plans) page says: \"Each has a bespoke Sector Plan, developed with industry, setting out a vision of the sector’s transformation by 2035.\" It adds: \"We have now published all 8 of the Industrial Strategy Sector Plans.\"\n\nCourse suggestion: pick the one or two Sector Plans closest to your skills and read their summary pages. Note the frontier industries they name, the regions they mention and any skills they say are short.\n\n## Northern Ireland's economic priorities\n\nThe Department for the Economy (DfE) sets Northern Ireland's direction. Its [Economic policy](https://www.economy-ni.gov.uk/topics/economic-policy) page says: \"The Minister’s economic vision, as set out in the Assembly on 19 February 2024, placed a renewed emphasis on regional balance, including support for SMEs and start-ups.\"\n\nOn local growth it says: \"On 27 January 2025, the Minister announced the allocation of a £45m fund over three years.\" And: \"The fund will be available to help form Local Economic Partnerships, which will be led by councils.\"\n\nDfE's [Skills and employment](https://www.economy-ni.gov.uk/articles/skills-and-employment) page says: \"The economic priority of ‘good jobs’ aims to increase the proportion of the working age population in good jobs in Northern Ireland.\"\n\nThe NI Skills Barometer [summary report](https://www.economy-ni.gov.uk/sites/default/files/2025-02/NI%20Skills%20Barometer_Summary%20Report_2023-33_Final_With%20accessibility%20checks%20%2831.01.25%29.pdf) links the two: \"the fastest growing occupations are linked to industries of the future and based on high skill, high wage jobs consistent with DfE’s economic vision\".\n\n## Why it matters for jobs\n\n- The Industrial Strategy aims to give businesses \"the certainty and stability needed for long-term investment decisions\". Investment in these sectors is meant to grow over ten years. See [Industrial Strategy](https://www.gov.uk/government/publications/industrial-strategy).\n- Course suggestion: a strategy is a statement of intent, not a guarantee. Treat it as a reason to look closer, then check it against investment, vacancies and contracts (Lessons 1 and 3).\n- Course note: the built-in course *Conscious decision-making at work* uses the IS-8 list when it covers career choices.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In the NHS, HSC or public sector:**\n\n1. Check whether your organisation's plans mention any IS-8 sector, for example Life Sciences or Digital and Technologies.\n2. Notice where health and technology overlap. Overlapping sectors often need people who understand both.\n3. In Northern Ireland, follow DfE's priorities, such as good jobs and regional balance, when you write proposals.\n\n**In a corporate setting or start-up:**\n\n1. Find your company's SIC code (Lesson 4) and check which IS-8 sector, if any, it falls in.\n2. Read the relevant Sector Plan before a strategy meeting.\n3. Note any support for SMEs and start-ups that could affect your company's plans.\n",
+     "example": "A made-up engineer-turned-administrator, Dev, wants to know which IS-8 sectors suit him. All details are made up except the sector names.\n\n1. **List his strengths.** Mechanical engineering degree, ERP systems, procurement, training staff on a new system. Why: you match sectors to your own evidence first.\n2. **Shortlist sectors.** Advanced Manufacturing (engineering), Digital and Technologies (systems), Life Sciences (health). Why: these are three of the IS-8 sectors.\n3. **Use the overlap.** Dev notes the definitions page says sectors may overlap and companies may belong to more than one. A health technology firm could sit in Life Sciences and Digital and Technologies. Why: overlap roles value mixed backgrounds like his.\n4. **Read the plans.** He reads the summary of the two closest Sector Plans and lists the frontier industries and skills they mention. Why: each Sector Plan sets out a vision of the sector's transformation by 2035.\n5. **Check reality.** He writes down two signals to check next: vacancies in those industries and contracts being awarded. Why: a strategy is intent; investment, vacancies and contracts show whether it is happening.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Industrial Strategy",
+       "url": "https://www.gov.uk/government/publications/industrial-strategy",
+       "source": "Department for Business and Trade; Department for Business, Innovation, Science and Trade",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Details",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Industrial Strategy Sector Definitions List",
+       "url": "https://www.gov.uk/government/publications/industrial-strategy/industrial-strategy-sector-definitions-list",
+       "source": "Department for Business and Trade; Department for Business, Innovation, Science and Trade",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Overview",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Industrial Strategy Sector Plans",
+       "url": "https://www.gov.uk/government/publications/industrial-strategy-sector-plans",
+       "source": "Department for Business and Trade; Department for Business, Innovation, Science and Trade",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Economic policy",
+       "url": "https://www.economy-ni.gov.uk/topics/economic-policy",
+       "source": "Department for the Economy (Northern Ireland)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Skills and Employment",
+       "url": "https://www.economy-ni.gov.uk/articles/skills-and-employment",
+       "source": "Department for the Economy (Northern Ireland)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the government describe the Industrial Strategy?",
+       "kind": "choice",
+       "options": [
+        "A 10-year plan to significantly increase business investment in 8 growth-driving sectors",
+        "A plan to cut public spending",
+        "An NHS workforce plan",
+        "A tax on investment"
+       ],
+       "answer": "A 10-year plan to significantly increase business investment in 8 growth-driving sectors",
+       "explain": "That is the description on the GOV.UK page."
+      },
+      {
+       "question": "Which of these is an IS-8 sector?",
+       "kind": "choice",
+       "options": [
+        "Clean Energy Industries",
+        "Retail",
+        "Tourism",
+        "Agriculture"
+       ],
+       "answer": "Clean Energy Industries",
+       "explain": "The IS-8 also include Digital and Technologies, Life Sciences and others."
+      },
+      {
+       "question": "What does the definitions page say about overlapping sectors?",
+       "kind": "choice",
+       "options": [
+        "Sector definitions may overlap and companies may belong to more than one sector",
+        "Every company belongs to exactly one sector",
+        "Overlaps are not allowed",
+        "Only Defence can overlap"
+       ],
+       "answer": "Sector definitions may overlap and companies may belong to more than one sector",
+       "explain": "This is stated in the Overview."
+      },
+      {
+       "question": "To what year do the Sector Plans set out a vision?",
+       "kind": "choice",
+       "options": [
+        "2035",
+        "2027",
+        "2050",
+        "2030"
+       ],
+       "answer": "2035",
+       "explain": "Each Sector Plan sets out a vision of the sector's transformation by 2035."
+      },
+      {
+       "question": "What did the NI Economy Minister's vision of 19 February 2024 put renewed emphasis on?",
+       "kind": "choice",
+       "options": [
+        "Regional balance, including support for SMEs and start-ups",
+        "Closing small businesses",
+        "Only Belfast",
+        "Only agriculture"
+       ],
+       "answer": "Regional balance, including support for SMEs and start-ups",
+       "explain": "DfE's economic policy page says this."
+      },
+      {
+       "question": "What is the £45m DfE fund announced on 27 January 2025 for?",
+       "kind": "choice",
+       "options": [
+        "Helping form council-led Local Economic Partnerships",
+        "Building hospitals",
+        "Paying unemployment benefit",
+        "Training doctors"
+       ],
+       "answer": "Helping form council-led Local Economic Partnerships",
+       "explain": "The fund runs over three years."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Choose the two IS-8 sectors closest to your skills. For each, write one frontier industry or theme from its Sector Plan and one skill you already have that fits.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Public spending and contracts: follow the procurement trail",
+     "minutes": 60,
+     "outcomes": [
+      "Name the three shifts in the 10 Year Health Plan for England.",
+      "Use Contracts Finder and Find a Tender to find public contract notices.",
+      "Explain what a pipeline notice is and who must publish one.",
+      "Turn a run of contract notices into a skills signal."
+     ],
+     "keyTerms": [
+      {
+       "term": "Contracts Finder",
+       "definition": "A GOV.UK service to search for information about government contracts worth over £12,000 including VAT."
+      },
+      {
+       "term": "Find a Tender",
+       "definition": "The service where public sector buyers publish notices about procurement opportunities and contracts; it holds notices for new UK procurements from 24 February 2025."
+      },
+      {
+       "term": "Pipeline notice",
+       "definition": "A notice of planned public contracts over £2 million for the next 18-month reporting period (Procurement Act 2023 guidance)."
+      },
+      {
+       "term": "Reporting period",
+       "definition": "For a pipeline notice, 18 months from the first day of the financial year in which it is published."
+      }
+     ],
+     "details": "## Public money as a jobs signal\n\nCourse note: when public bodies plan big programmes or award contracts, suppliers hire people to deliver them. Public plans and contract notices are free to read, so they are one of the clearest signals you can follow.\n\n## Health spending plans\n\nThe government published the [10 Year Health Plan for England](https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future) on 3 July 2025. The page lists the Department of Health and Social Care and the Prime Minister's Office as publishers. It applies to England. The page says: \"It sets out how the government will reinvent the NHS through 3 radical shifts\":\n\n- \"hospital to community\"\n- \"analogue to digital\"\n- \"sickness to prevention\"\n\nCourse note: Northern Ireland's health and social care system is run separately. Read England's plans as a signal for UK suppliers and for roles that work across the UK, and check HSC plans for Northern Ireland.\n\n## Where contracts are published\n\nGOV.UK's [Contracts Finder](https://www.gov.uk/contracts-finder) page says: \"Contracts Finder lets you search for information about contracts worth over £12,000 (including VAT) with the government and its agencies.\" You can use it to:\n\n- \"search for contract opportunities in different sectors\"\n- \"find out what’s coming up in the future\"\n- \"look up details of previous tenders and contracts\"\n\nIt adds: \"You can still search and apply for contracts without an account.\" An account is optional: \"You can create an account to get email updates and save your searches.\" For larger contracts: \"To find and apply for high value contracts in the UK (usually above £139,688 including VAT) use the Find a Tender service instead.\" For Northern Ireland it names \"eSourcing NI and eTendersNI for opportunities with public sector bodies in Northern Ireland\".\n\nThe [Find a Tender](https://www.find-tender.service.gov.uk/Search) service says: \"Find a Tender is where public sector buyers publish notices about procurements opportunities and contracts.\" Since the Procurement Act 2023 regime began: \"From 24 February 2025, both above and below threshold notices about new UK procurements will be published on this service, except below threshold in Scotland.\" And: \"Above threshold notices outside Scotland now cover the full life cycle of contracts, from pipeline to termination.\"\n\n## Pipeline notices: the earliest public signal\n\nThe Cabinet Office [Guidance: Pipeline notice](https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-plan-phase/guidance-pipeline-notice-html) explains the earliest notice in the sequence. A pipeline notice is \"a notice setting out specified information about any public contract with an estimated value of more than £2 million in respect of which the contracting authority intends to publish a tender notice or transparency notice during the reporting period\".\n\n- \"The ‘reporting period’ is 18 months, commencing on the first day of the financial year in which the notice is published.\"\n- \"A contracting authority is required to publish a pipeline notice on the central digital platform where it considers that it will, in the coming financial year, pay more than £100 million under relevant contracts.\"\n- It must be published \"within 56 days of the first day of the relevant financial year\".\n- For Northern Ireland: \"Private utilities and transferred Northern Ireland authorities are not required to publish a pipeline notice.\"\n- A plan can change: \"contracting authorities are not bound by the information in the notice\".\n\n## Why it matters for jobs\n\n- The guidance says pipelines give smaller suppliers \"time to plan for future work\". The same lead time helps you: a big contract planned for next year may mean hiring by the supplier that wins it. See [Guidance: Pipeline notice](https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-plan-phase/guidance-pipeline-notice-html).\n- Course suggestion: a run of contracts for one kind of service, such as digital health records or data platforms, is a strong signal that skills in that area will be in demand.\n- Course note: the built-in course *ERP and procurement* covers buying and supplier management in more depth.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In the NHS, HSC or public sector:**\n\n1. Search Find a Tender for your own organisation to see what it has published. This shows what is coming and who supplies it.\n2. If you work in procurement, read pipeline notices from similar bodies to compare plans.\n3. In Northern Ireland, remember that transferred NI authorities do not have to publish pipeline notices, so also check eSourcing NI and eTendersNI.\n\n**In a corporate setting or start-up:**\n\n1. Set up saved searches for contracts in your field. Contracts Finder lets you search without an account.\n2. Look up which suppliers won similar contracts; they may be hiring.\n3. Treat pipeline entries as plans that can change.\n",
+     "example": "A made-up patient record system super-user, Priya, wants to know whether digital health work is growing. All search results below are made up.\n\n1. **Start with the plan.** Priya reads the 10 Year Health Plan page and notes the shift from analogue to digital. Why: it is one of the plan's 3 radical shifts.\n2. **Search the notices.** On Find a Tender she searches for electronic patient record and finds 12 made-up notices in the past year, mostly for implementation and training support. Why: Find a Tender holds notices for new UK procurements from 24 February 2025.\n3. **Look ahead.** She finds two made-up pipeline entries for patient record upgrades next year. Why: pipeline notices cover the next 18 months, though plans can change.\n4. **Find the suppliers.** She notes which made-up suppliers won the awarded contracts. Why: winning suppliers need staff to deliver.\n5. **Act.** Priya adds the suppliers to her job alerts and updates her CV to show her go-live and training experience. Why: this is her own plan, built on the signals she found.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "10 Year Health Plan for England: fit for the future",
+       "url": "https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future",
+       "source": "Department of Health and Social Care; Prime Minister's Office, No 10",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Details",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Contracts Finder",
+       "url": "https://www.gov.uk/contracts-finder",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Find a Tender",
+       "url": "https://www.find-tender.service.gov.uk/Search",
+       "source": "GOV.UK (Find a Tender service)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Guidance: Pipeline notice",
+       "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-plan-phase/guidance-pipeline-notice-html",
+       "source": "Cabinet Office",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which is one of the 3 radical shifts in the 10 Year Health Plan for England?",
+       "kind": "choice",
+       "options": [
+        "Analogue to digital",
+        "Community to hospital",
+        "Prevention to sickness",
+        "Digital to paper"
+       ],
+       "answer": "Analogue to digital",
+       "explain": "The three shifts are hospital to community, analogue to digital and sickness to prevention."
+      },
+      {
+       "question": "Above what value does Contracts Finder hold information about government contracts?",
+       "kind": "choice",
+       "options": [
+        "£12,000 including VAT",
+        "£1 million",
+        "£100",
+        "£139,688 excluding VAT"
+       ],
+       "answer": "£12,000 including VAT",
+       "explain": "High value contracts, usually above £139,688 including VAT, are on Find a Tender."
+      },
+      {
+       "question": "Do you need an account to search Contracts Finder?",
+       "kind": "choice",
+       "options": [
+        "No, you can search and apply without an account",
+        "Yes, always",
+        "Only for Northern Ireland contracts",
+        "Only to read past contracts"
+       ],
+       "answer": "No, you can search and apply without an account",
+       "explain": "GOV.UK says an account is only for email updates and saved searches."
+      },
+      {
+       "question": "From what date are notices about new UK procurements published on Find a Tender, except below threshold in Scotland?",
+       "kind": "choice",
+       "options": [
+        "24 February 2025",
+        "1 January 2020",
+        "31 December 2020",
+        "1 April 2027"
+       ],
+       "answer": "24 February 2025",
+       "explain": "Find a Tender says both above and below threshold notices are published there from that date."
+      },
+      {
+       "question": "A contracting authority must publish a pipeline notice if it expects to pay more than what under relevant contracts in the coming financial year?",
+       "kind": "choice",
+       "options": [
+        "£100 million",
+        "£2 million",
+        "£12,000",
+        "£1 billion"
+       ],
+       "answer": "£100 million",
+       "explain": "Contracts over £2 million go into the notice."
+      },
+      {
+       "question": "Which bodies does the guidance say are not required to publish a pipeline notice?",
+       "kind": "choice",
+       "options": [
+        "Private utilities and transferred Northern Ireland authorities",
+        "All NHS trusts",
+        "Central government departments",
+        "Every local council"
+       ],
+       "answer": "Private utilities and transferred Northern Ireland authorities",
+       "explain": "So in Northern Ireland, also check eSourcing NI and eTendersNI."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Search Find a Tender or Contracts Finder for one kind of service you could work in, such as patient record systems or data platforms. Write down three notices (buyer, value, date) and one thing the run of notices suggests about skills demand.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l4",
+     "title": "Reading a company's annual report and filings",
+     "minutes": 60,
+     "outcomes": [
+      "Find free company information on Companies House and set up alerts.",
+      "Use a company's SIC code to link it to ONS and Industrial Strategy sectors.",
+      "Read a strategic report for strategy, risks and key performance indicators.",
+      "Find a German company's Lagebericht and explain what it must contain."
+     ],
+     "keyTerms": [
+      {
+       "term": "Strategic report",
+       "definition": "Part of a UK company's annual report that must give a fair review of the business and its principal risks and uncertainties (Companies Act 2006, s414C)."
+      },
+      {
+       "term": "Key performance indicators",
+       "definition": "Factors by reference to which the development, performance or position of the company's business can be measured effectively (s414C)."
+      },
+      {
+       "term": "SIC code",
+       "definition": "A code from the Standard Industrial Classification that describes a company's nature of business; Companies House uses a condensed list."
+      },
+      {
+       "term": "Lagebericht",
+       "definition": "The management report of a German company, which must assess expected development with its main opportunities and risks (§ 289 HGB)."
+      },
+      {
+       "term": "Unternehmensregister",
+       "definition": "Germany's central platform for company data, where companies publish their annual accounts and management reports (§ 325 HGB)."
+      }
+     ],
+     "details": "## Free company information\n\nGOV.UK's [Get information about a company](https://www.gov.uk/get-information-about-a-company) says: \"You can get some details about a company for free, including\":\n\n- \"company information, for example registered address and date of incorporation\"\n- \"current and resigned officers\"\n- \"document images\"\n- \"mortgage charge data\"\n- \"previous company names\"\n- \"insolvency information\"\n\nIt adds: \"You can also set up free email alerts to tell you when a company updates its details (for example, a change of director or address).\"\n\nSearch the register with [Find and update company information](https://find-and-update.company-information.service.gov.uk/). Read one warning on that page: \"Companies House does not check the accuracy of the information filed\".\n\n### SIC codes tell you the sector\n\nEach company gives a nature of business code. The GOV.UK page [Standard industrial classification of economic activities (SIC)](https://www.gov.uk/government/publications/standard-industrial-classification-of-economic-activities-sic) is \"A condensed list of SIC codes for providing Companies House with a description of your company's nature of business.\" It says: \"Companies House uses a condensed version of the full list of codes available from the Office of National Statistics (ONS).\"\n\nCourse note: the same SIC system is used in ONS vacancy tables and in the Industrial Strategy sector definitions, so a company's SIC code links it to those signals.\n\n## The strategic report: the most useful part for job seekers\n\nSection 414C of the Companies Act 2006 sets out the [contents of the strategic report](https://www.legislation.gov.uk/ukpga/2006/46/section/414C).\n\n- Purpose: \"The purpose of the strategic report is to inform members of the company and help them assess how the directors have performed their duty under section 172 (duty to promote the success of the company).\"\n- It must contain \"a fair review of the company’s business\" and \"a description of the principal risks and uncertainties facing the company.\"\n- The review must include, where needed, \"analysis using financial key performance indicators\". Key performance indicators are \"factors by reference to which the development, performance or position of the company’s business can be measured effectively.\"\n\nQuoted companies must also include (subsections (7) and (8)), where needed for an understanding of the business, \"the main trends and factors likely to affect the future development, performance and position of the company’s business\". They must include \"a description of the company’s strategy\" and \"a description of the company’s business model\".\n\nSmall companies do not have to write one. Section 414B gives a [small companies exemption](https://www.legislation.gov.uk/ukpga/2006/46/section/414B) for the strategic report.\n\nCourse suggestion: when you read a strategic report, look for five things: what the company says its strategy is, which markets it is growing in, its principal risks, its key performance indicators, and any plans for new systems, sites or staff.\n\n## German angle: the Lagebericht and the Unternehmensregister\n\nGerman companies publish similar reports. Under [§ 325 HGB](https://www.gesetze-im-internet.de/hgb/__325.html) (German Commercial Code), limited companies (*Kapitalgesellschaften*) must publish documents \"in deutscher Sprache\" (in German), including \"den festgestellten Jahresabschluss, den Lagebericht\" (the adopted annual accounts and the management report). The documents must be sent \"spätestens ein Jahr nach dem Abschlussstichtag des Geschäftsjahrs\" (at the latest one year after the end of the financial year), or within four months for capital-market-oriented companies (§ 325(4)).\n\n[§ 289 HGB](https://www.gesetze-im-internet.de/hgb/__289.html) says the management report must also assess the company's expected development: \"Ferner ist im Lagebericht die voraussichtliche Entwicklung mit ihren wesentlichen Chancen und Risiken zu beurteilen und zu erläutern\" (the report must also assess and explain expected development with its main opportunities and risks).\n\nThe [Unternehmensregister](https://www.unternehmensregister.de/de) describes itself: \"Das Unternehmensregister ist die zentrale Plattform zu Unternehmensdaten.\" (The company register is the central platform for company data.) Course note: the site is in German; check its own pages for any charges before you order documents.\n\n## Why it matters for jobs\n\n- The strategic report must describe \"the principal risks and uncertainties facing the company.\" Risks and plans tell you whether a company is likely to grow, cut or change. See [section 414C](https://www.legislation.gov.uk/ukpga/2006/46/section/414C).\n- Course suggestion: before an interview, read the latest strategic report. Mentioning the company's own stated strategy or risks shows you have done your homework.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In the NHS, HSC or public sector:**\n\n1. Before a supplier meeting, look up the supplier on Companies House: officers, filing history and latest accounts.\n2. Use the strategic report's principal risks section when you assess a supplier's stability, alongside your organisation's due diligence process.\n3. Remember that Companies House does not check the accuracy of what is filed.\n\n**In a corporate setting or start-up:**\n\n1. Read competitors' strategic reports to see where they are investing.\n2. Set up free Companies House email alerts for companies you follow.\n3. For German partners or employers, look for the Lagebericht in the Unternehmensregister.\n",
+     "example": "A made-up job seeker, Tom, has an interview with a made-up health software company. All details are made up.\n\n1. **Find the company.** Tom searches the Companies House register and checks the registered address, date of incorporation and current officers. Why: GOV.UK says these details are free.\n2. **Check the sector.** Its SIC code is in computer programming. Why: SIC codes describe the company's nature of business and link to ONS and Industrial Strategy sectors.\n3. **Read the strategic report.** The made-up report says the strategy is to expand hospital system support in the UK and Ireland. A principal risk is recruiting enough trained implementation staff. Why: section 414C requires a fair review of the business and its principal risks.\n4. **Check the KPIs.** The made-up report gives revenue growth of 12% and 40 new staff. Why: section 414C asks for financial key performance indicators where needed.\n5. **Use it.** In the interview Tom says his go-live training experience fits their stated recruitment risk. Why: linking your skills to the company's own stated strategy and risks is a strong answer. He also remembers that Companies House does not check filings, so he treats the report as the company's own account.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Get information about a company",
+       "url": "https://www.gov.uk/get-information-about-a-company",
+       "source": "GOV.UK (Companies House)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Find and update company information",
+       "url": "https://find-and-update.company-information.service.gov.uk/",
+       "source": "Companies House",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Companies Act 2006, section 414C: Contents of strategic report",
+       "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/414C",
+       "source": "legislation.gov.uk",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Standard industrial classification of economic activities (SIC)",
+       "url": "https://www.gov.uk/government/publications/standard-industrial-classification-of-economic-activities-sic",
+       "source": "Companies House",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Companies Act 2006, section 414B: small companies exemption",
+       "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/414B",
+       "source": "legislation.gov.uk",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 3
+      },
+      {
+       "type": "article",
+       "title": "§ 325 HGB: Offenlegung (in German)",
+       "url": "https://www.gesetze-im-internet.de/hgb/__325.html",
+       "source": "Federal Ministry of Justice and Consumer Protection (gesetze-im-internet.de)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "§ 289 HGB: Inhalt des Lageberichts (in German)",
+       "url": "https://www.gesetze-im-internet.de/hgb/__289.html",
+       "source": "Federal Ministry of Justice and Consumer Protection (gesetze-im-internet.de)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Unternehmensregister (in German)",
+       "url": "https://www.unternehmensregister.de/de",
+       "source": "Bundesanzeiger Verlag",
+       "cost": "See Unternehmensregister page",
+       "checked": "2026-12-18",
+       "minutes": 5
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which of these can you get free from Companies House, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "Current and resigned officers",
+        "A company's bank balance today",
+        "Staff home addresses",
+        "Private emails"
+       ],
+       "answer": "Current and resigned officers",
+       "explain": "Other free details include document images and insolvency information."
+      },
+      {
+       "question": "What does Companies House say about the accuracy of information filed?",
+       "kind": "choice",
+       "options": [
+        "It does not check the accuracy",
+        "It guarantees every figure",
+        "It audits every company",
+        "It corrects errors automatically"
+       ],
+       "answer": "It does not check the accuracy",
+       "explain": "Treat filings as the company's own account."
+      },
+      {
+       "question": "What is the purpose of the strategic report under section 414C?",
+       "kind": "choice",
+       "options": [
+        "To inform members and help them assess how directors have performed their duty to promote the company's success",
+        "To advertise jobs",
+        "To pay tax",
+        "To list every customer"
+       ],
+       "answer": "To inform members and help them assess how directors have performed their duty to promote the company's success",
+       "explain": "The duty is in section 172."
+      },
+      {
+       "question": "Which must a strategic report contain?",
+       "kind": "choice",
+       "options": [
+        "A description of the principal risks and uncertainties facing the company",
+        "Staff salaries by name",
+        "A list of all suppliers",
+        "Customer complaints"
+       ],
+       "answer": "A description of the principal risks and uncertainties facing the company",
+       "explain": "It must also contain a fair review of the business."
+      },
+      {
+       "question": "What does Companies House use SIC codes for?",
+       "kind": "choice",
+       "options": [
+        "A description of the company's nature of business",
+        "Tax rates",
+        "Staff numbers",
+        "Office opening hours"
+       ],
+       "answer": "A description of the company's nature of business",
+       "explain": "It uses a condensed version of the ONS list."
+      },
+      {
+       "question": "Under § 325 HGB, within what time must German limited companies generally send their annual accounts and management report to the register?",
+       "kind": "choice",
+       "options": [
+        "At the latest one year after the end of the financial year",
+        "Within one week",
+        "Within ten years",
+        "Only when asked"
+       ],
+       "answer": "At the latest one year after the end of the financial year",
+       "explain": "The law says spätestens ein Jahr nach dem Abschlussstichtag des Geschäftsjahrs (four months for capital-market-oriented companies under § 325(4))."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d4",
+       "question": "Pick a company you might like to work for. Find it on Companies House, note its SIC code and filing history, and read its latest strategic report if it has one. Write its stated strategy, two principal risks and one KPI.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 30,
+     "details": "This test covers business investment, strategies and sector plans, public contracts, and company reports. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 2 capstone: a follow-the-money file for one sector",
+       "instructions": "Choose one sector you might work in. Write a short file with: the latest UK business investment change and whether it is provisional; the IS-8 sector it belongs to and one point from its Sector Plan; any Northern Ireland priority that applies; three recent contract notices or pipeline entries in that field (buyer, value, date); and one company in the sector, with its SIC code, stated strategy and two principal risks from its strategic report. End with your own view of whether money is flowing into the sector, labelled as your view.",
+       "doneWhen": "All five parts are present, each fact names its source and date, plans are treated as plans, and your conclusion is labelled as your own view.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to the ONS guide, what share of total GFCF does business investment account for?",
+       "kind": "choice",
+       "options": [
+        "Over half",
+        "About 5%",
+        "All of it",
+        "None"
+       ],
+       "answer": "Over half",
+       "explain": "The guide says business investment accounts for over half of total GFCF.",
+       "topic": "Business investment: where firms are spending"
+      },
+      {
+       "question": "Which of these is an example of capital expenditure in the ONS guide?",
+       "kind": "choice",
+       "options": [
+        "Software",
+        "Staff wages",
+        "Office tea and coffee",
+        "Income tax"
+       ],
+       "answer": "Software",
+       "explain": "Examples include plant and machinery, transport equipment, software and buildings.",
+       "topic": "Business investment: where firms are spending"
+      },
+      {
+       "question": "What was the bias adjustment for the July to September 2026 provisional release?",
+       "kind": "choice",
+       "options": [
+        "£2.8 billion",
+        "£45 million",
+        "£2 million",
+        "£100 million"
+       ],
+       "answer": "£2.8 billion",
+       "explain": "The ONS adds it because large spending is often reported late.",
+       "topic": "Business investment: where firms are spending"
+      },
+      {
+       "question": "Which estimates does the ONS guide recommend for comparisons?",
+       "kind": "choice",
+       "options": [
+        "Chained volume, seasonally adjusted estimates",
+        "Current price, unadjusted estimates",
+        "Only annual cash totals",
+        "Estimates from news reports"
+       ],
+       "answer": "Chained volume, seasonally adjusted estimates",
+       "explain": "They remove price and seasonal effects.",
+       "topic": "Business investment: where firms are spending"
+      },
+      {
+       "question": "Who uses business investment figures to inform monetary and fiscal policy, according to the ONS guide?",
+       "kind": "choice",
+       "options": [
+        "The Bank of England and HM Treasury",
+        "Companies House",
+        "The NHS only",
+        "Eurostat only"
+       ],
+       "answer": "The Bank of England and HM Treasury",
+       "explain": "The guide says they use them to monitor economic performance.",
+       "topic": "Business investment: where firms are spending"
+      },
+      {
+       "question": "When was the UK Industrial Strategy first published?",
+       "kind": "choice",
+       "options": [
+        "23 June 2025",
+        "3 July 2025",
+        "19 February 2024",
+        "24 February 2025"
+       ],
+       "answer": "23 June 2025",
+       "explain": "3 July 2025 is the 10 Year Health Plan, 19 February 2024 the NI economic vision, 24 February 2025 the start of the new procurement regime.",
+       "topic": "Strategies and sector plans: where government wants growth"
+      },
+      {
+       "question": "Which of these is NOT an IS-8 sector?",
+       "kind": "choice",
+       "options": [
+        "Hospitality",
+        "Life Sciences",
+        "Defence",
+        "Financial Services"
+       ],
+       "answer": "Hospitality",
+       "explain": "The IS-8 are Advanced Manufacturing, Clean Energy Industries, Creative Industries, Defence, Digital and Technologies, Financial Services, Life Sciences, and Professional and Business Services.",
+       "topic": "Strategies and sector plans: where government wants growth"
+      },
+      {
+       "question": "What are frontier industries?",
+       "kind": "choice",
+       "options": [
+        "Particular subgroups within the IS-8",
+        "Industries outside the UK",
+        "Industries that are closing",
+        "Government departments"
+       ],
+       "answer": "Particular subgroups within the IS-8",
+       "explain": "The definitions page says this.",
+       "topic": "Strategies and sector plans: where government wants growth"
+      },
+      {
+       "question": "What does DfE's good jobs priority aim to do?",
+       "kind": "choice",
+       "options": [
+        "Increase the proportion of the working age population in good jobs",
+        "Reduce the number of jobs",
+        "Move jobs to London",
+        "Replace jobs with automation"
+       ],
+       "answer": "Increase the proportion of the working age population in good jobs",
+       "explain": "DfE's Skills and employment page says this.",
+       "topic": "Strategies and sector plans: where government wants growth"
+      },
+      {
+       "question": "How does the Skills Barometer describe the fastest growing occupations?",
+       "kind": "choice",
+       "options": [
+        "Linked to industries of the future and based on high skill, high wage jobs",
+        "Mainly low-paid roles",
+        "Mainly in retail",
+        "Shrinking"
+       ],
+       "answer": "Linked to industries of the future and based on high skill, high wage jobs",
+       "explain": "It says this is consistent with DfE's economic vision.",
+       "topic": "Strategies and sector plans: where government wants growth"
+      },
+      {
+       "question": "Which department published the 10 Year Health Plan for England?",
+       "kind": "choice",
+       "options": [
+        "Department of Health and Social Care; Prime Minister's Office, No 10",
+        "Department for the Economy",
+        "Companies House",
+        "HM Treasury"
+       ],
+       "answer": "Department of Health and Social Care; Prime Minister's Office, No 10",
+       "explain": "It was published on 3 July 2025, with the Prime Minister's Office, and applies to England.",
+       "topic": "Public spending and contracts: follow the procurement trail"
+      },
+      {
+       "question": "Where should you look for high value UK public contracts, usually above £139,688 including VAT?",
+       "kind": "choice",
+       "options": [
+        "Find a Tender",
+        "Companies House",
+        "The ONS release calendar",
+        "The Unternehmensregister"
+       ],
+       "answer": "Find a Tender",
+       "explain": "GOV.UK says to use Find a Tender for high value contracts.",
+       "topic": "Public spending and contracts: follow the procurement trail"
+      },
+      {
+       "question": "How long is the reporting period of a pipeline notice?",
+       "kind": "choice",
+       "options": [
+        "18 months",
+        "6 months",
+        "5 years",
+        "1 week"
+       ],
+       "answer": "18 months",
+       "explain": "It starts on the first day of the financial year in which the notice is published.",
+       "topic": "Public spending and contracts: follow the procurement trail"
+      },
+      {
+       "question": "Above what estimated value are contracts included in a pipeline notice?",
+       "kind": "choice",
+       "options": [
+        "£2 million",
+        "£12,000",
+        "£100 million",
+        "£45 million"
+       ],
+       "answer": "£2 million",
+       "explain": "£100 million is the annual spend that triggers the duty to publish.",
+       "topic": "Public spending and contracts: follow the procurement trail"
+      },
+      {
+       "question": "Is a contracting authority bound by its pipeline notice?",
+       "kind": "choice",
+       "options": [
+        "No, plans can change",
+        "Yes, it must buy everything listed",
+        "Only in Scotland",
+        "Only for works contracts"
+       ],
+       "answer": "No, plans can change",
+       "explain": "The guidance says contracting authorities are not bound by the information in the notice.",
+       "topic": "Public spending and contracts: follow the procurement trail"
+      },
+      {
+       "question": "What must the strategic report review include, where needed, under section 414C?",
+       "kind": "choice",
+       "options": [
+        "Analysis using financial key performance indicators",
+        "Every employee's salary",
+        "The share price each day",
+        "A marketing plan"
+       ],
+       "answer": "Analysis using financial key performance indicators",
+       "explain": "It may also include other KPIs, such as environmental and employee matters.",
+       "topic": "Reading a company's annual report and filings"
+      },
+      {
+       "question": "Which companies must include a description of their business model in the strategic report?",
+       "kind": "choice",
+       "options": [
+        "Quoted companies",
+        "All small companies",
+        "Only charities",
+        "Only German companies"
+       ],
+       "answer": "Quoted companies",
+       "explain": "Section 414C(8) applies to quoted companies.",
+       "topic": "Reading a company's annual report and filings"
+      },
+      {
+       "question": "Which section gives small companies an exemption from the strategic report?",
+       "kind": "choice",
+       "options": [
+        "Section 414B",
+        "Section 172",
+        "Section 414C(8)",
+        "§ 289 HGB"
+       ],
+       "answer": "Section 414B",
+       "explain": "It is the small companies exemption.",
+       "topic": "Reading a company's annual report and filings"
+      },
+      {
+       "question": "What is the Lagebericht?",
+       "kind": "choice",
+       "options": [
+        "A German company's management report",
+        "A UK pipeline notice",
+        "An ONS bulletin",
+        "A job advert"
+       ],
+       "answer": "A German company's management report",
+       "explain": "§ 289 HGB says it must assess expected development with its main opportunities and risks.",
+       "topic": "Reading a company's annual report and filings"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

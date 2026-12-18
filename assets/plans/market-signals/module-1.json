@@ -1,0 +1,779 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Reading where money and jobs are going",
+  "goal": "Read the official signals of where investment and hiring are moving: UK and Northern Ireland jobs and pay data, business investment, the Industrial Strategy, public contracts, company reports, and EU and German shortage data, then check them and turn them into a clear career plan for the UK or Germany.",
+  "overview": {
+   "job": "Anyone planning their next career move or supporting workforce and supplier decisions, in the NHS, HSC, public sector, a company or a start-up",
+   "personSpec": [
+    "Reads the ONS and NISRA monthly jobs figures and quotes them with measure, period and source",
+    "Uses vacancies by industry, pay by occupation and the NI Skills Barometer to spot growing and shrinking roles",
+    "Follows money through business investment, the Industrial Strategy and Sector Plans, and public contract notices",
+    "Reads a company's strategic report and Companies House record, and a German Lagebericht",
+    "Uses Eurostat and Germany's bottleneck analysis, and finds local data for Bavaria and Nuremberg",
+    "Checks a number for revisions, error margins and coverage before acting, and keeps a sector map and watchlist"
+   ],
+   "entryLevel": "No experience needed. Helpful if you can use a spreadsheet. Some German pages are used, with course translations.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4 hours\n- Module 4: about 3.5 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Keep your sector map and watchlist up to date every three months, bring them to your appraisal, and use them to time applications, choose training and prepare for interviews.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. Reading UK and Northern Ireland jobs data",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module teaches you to read the official jobs figures. It covers the ONS monthly Labour market overview and its definitions, vacancies by industry and the margin of error, pay from the Annual Survey of Hours and Earnings, and Northern Ireland's own sources: NISRA's Labour Market Report, the Good Jobs measure and the NI Skills Barometer. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "The monthly jobs release: what the numbers mean",
+     "minutes": 70,
+     "outcomes": [
+      "Define employment, unemployment, economic inactivity and vacancies as the ONS does.",
+      "Name the main sources behind the monthly figures and their limits.",
+      "Tell accredited official statistics from official statistics in development.",
+      "Quote a labour market figure with its measure, period and source."
+     ],
+     "keyTerms": [
+      {
+       "term": "Unemployment rate",
+       "definition": "The share of economically active people (in work, or looking and available) who are unemployed. The ONS says it is not the share of the whole population."
+      },
+      {
+       "term": "Economic inactivity",
+       "definition": "People not in work who do not meet the international definition of unemployment, for example because they are not looking or cannot start soon (ONS)."
+      },
+      {
+       "term": "Vacancy",
+       "definition": "A position for which an employer is actively seeking recruits from outside the organisation (ONS)."
+      },
+      {
+       "term": "PAYE RTI",
+       "definition": "Payroll data from HMRC's Real Time Information system. It covers all payrolled employees, but the newest month is provisional (ONS)."
+      },
+      {
+       "term": "Official statistics in development",
+       "definition": "Official statistics that are still in the testing phase and may have a wider degree of uncertainty (ONS)."
+      }
+     ],
+     "details": "## One release, many measures\n\nEvery month the Office for National Statistics (ONS) publishes [Labour market overview, UK](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026). It describes itself as \"Estimates of employment, unemployment, economic inactivity, and other employment-related statistics for the UK.\"\n\nThe December 2026 edition was released on 15 December 2026. The page gives the next release as 19 January 2027. Course note: the [ONS release calendar](https://www.ons.gov.uk/releasecalendar) can be filtered to show upcoming releases, so you can plan when to look.\n\n## The four words you must know\n\nThe bulletin's glossary defines them. Read them slowly, because the news often mixes them up.\n\n- **Employment.** \"Employment measures the number of people in paid work or who had a job that they were temporarily away from (for example, because they were on holiday or off sick).\" The ONS adds: \"This differs from the number of jobs because some people have more than one job.\"\n- **Unemployment.** \"Unemployment measures the number of people without a job who have been actively seeking work within the last four weeks and are available to start work within the next two weeks.\" And: \"The unemployment rate is not the proportion of the total population who are unemployed.\" It is a share of people who are economically active (in work or looking and available).\n- **Economic inactivity.** \"People not in the labour force who are not in employment but do not meet the internationally accepted definition of unemployment.\"\n- **Vacancies.** \"Vacancies are defined as positions for which employers are actively seeking recruits from outside their business or organisation.\"\n\n## What the December 2026 release said\n\nThe summary opens: \"The latest figures continue to show a mixed picture.\" The main figures were:\n\n- employment rate (16 to 64) 75.3% for August to October 2026\n- unemployment rate (16 and over) 4.7%\n- economic inactivity rate (16 to 64) 20.9%\n- payrolled employees 30.3 million in November 2026 (an early, provisional figure)\n- vacancies 704,000 in September to November 2026\n\nOn vacancies it adds: \"Feedback from our Vacancy Survey suggests that smaller firms may not be recruiting because of labour costs and other economic conditions.\"\n\n## Survey or payroll? Know the source\n\nThe figures come from different sources:\n\n- **Labour Force Survey (LFS).** A survey of people. The ONS warns: \"Caution should be taken when drawing conclusions from short-term changes, and we advise users to focus on long-term movements in the data.\"\n- **PAYE Real Time Information (RTI).** Payroll data from HMRC. The ONS says these data \"cover the whole population, rather than a sample of people or companies\". But the newest month is an early estimate: \"Figures for November should be treated as provisional estimates and are likely to be revised when more data are received next month.\"\n- **Vacancy Survey.** A survey of businesses.\n\nThe ONS's advice is to read them together: \"We recommend using LFS as part of our suite of labour market indicators, alongside workforce jobs, Claimant Count, and Pay As You Earn (PAYE) Real Time Information (RTI) estimates.\"\n\n## Labels that tell you how much to trust a number\n\n- **Accredited official statistics.** The bulletin says: \"Accredited official statistics comply with the standards of trustworthiness, quality and value in the Code of Practice for Statistics.\"\n- **Official statistics in development.** The ONS [Guide to official statistics in development](https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/guidetoofficialstatisticsindevelopment) says: \"Official statistics in development are official statistics that are in the testing phase and not yet fully developed.\" It adds that they \"will potentially have a wider degree of uncertainty.\" The bulletin says: \"Claimant Count statistics are currently designated as official statistics in development.\"\n\nCourse suggestion: when you quote a labour market number at work, say which measure it is, which months it covers and which source it comes from. *Unemployment 4.7%, Aug to Oct 2026, LFS* is much safer than *unemployment is 4.7%*.\n\n## Why it matters for jobs\n\n- The ONS says vacancies \"remain subdued, falling slightly on the quarter\", and that smaller firms \"may not be recruiting because of labour costs and other economic conditions.\" See [Labour market overview, UK: December 2026](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026).\n- Course suggestion: a falling vacancy count means more competition for each advert. In a slow market, internal moves, secondments and growing sectors often matter more than general job hunting.\n- Course note: the built-in course *Data skills at work: Excel, Power BI and SQL* helps if you want to download the ONS tables and chart them yourself.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In the NHS, HSC or public sector:**\n\n1. When a business case or workforce paper quotes labour market figures, check the measure, the period and the source against the ONS bulletin.\n2. Add the next release date to your calendar if your team reports on recruitment or vacancies.\n3. Use the right word: say \"vacancies\" for employer demand and \"unemployment\" for people looking for work.\n\n**In a corporate setting or start-up:**\n\n1. Before a hiring plan, read the vacancies and pay sections of the latest release, not just the headline.\n2. Treat the newest payroll month as provisional and say so in slides.\n3. Keep a short note of the three or four measures your team tracks and where each comes from.\n\n**German angle:** Germany's Federal Employment Agency (Bundesagentur für Arbeit) publishes its own monthly statistics. Module 3 shows how to read them.\n",
+     "example": "A made-up team leader, Asha, is asked to write a five-line briefing on the jobs market for a recruitment meeting. All figures below are made up.\n\n1. **Find the right release.** Asha opens the latest Labour market overview and notes the release date and the next release date. Why: the ONS publishes on set dates, so she can say how current her figures are.\n2. **Pick three measures.** She chooses the employment rate (made up: 74.9%), the unemployment rate (made up: 4.9%) and vacancies (made up: 720,000). Why: the glossary defines each one differently, and together they show both people and employers.\n3. **Label each figure.** She writes: *Unemployment 4.9%, three months to September, Labour Force Survey*. Why: the ONS advises focusing on long-term movements in LFS data, so the period matters.\n4. **Flag what is provisional.** She marks the newest payroll figure as provisional. Why: the ONS says flash payroll estimates are likely to be revised next month.\n5. **Write the so-what.** Her last line says: *Vacancies have fallen for several quarters, so expect more applicants per advert.* Why: this is her own judgement, so she labels it as her view, not as an ONS statement.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Labour market overview, UK: December 2026",
+       "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+       "source": "Office for National Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 25,
+       "section": "Overview; Glossary; Current quality considerations",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Guide to official statistics in development",
+       "url": "https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/guidetoofficialstatisticsindevelopment",
+       "source": "Office for National Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Release calendar",
+       "url": "https://www.ons.gov.uk/releasecalendar",
+       "source": "Office for National Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the ONS define a vacancy?",
+       "kind": "choice",
+       "options": [
+        "A position for which employers are actively seeking recruits from outside their organisation",
+        "Any job that is currently filled",
+        "A job advert on any website",
+        "A person looking for work"
+       ],
+       "answer": "A position for which employers are actively seeking recruits from outside their organisation",
+       "explain": "That is the ONS glossary definition."
+      },
+      {
+       "question": "What does the ONS say the unemployment rate is NOT?",
+       "kind": "choice",
+       "options": [
+        "The proportion of the total population who are unemployed",
+        "A share of economically active people",
+        "Based on people actively seeking work",
+        "Published monthly"
+       ],
+       "answer": "The proportion of the total population who are unemployed",
+       "explain": "It is the share of the economically active population who are unemployed."
+      },
+      {
+       "question": "Why can the number of people in employment differ from the number of jobs?",
+       "kind": "choice",
+       "options": [
+        "Some people have more than one job",
+        "Jobs are counted only once a year",
+        "Self-employed people are never counted",
+        "Vacancies are added to jobs"
+       ],
+       "answer": "Some people have more than one job",
+       "explain": "The ONS glossary says this."
+      },
+      {
+       "question": "What does the ONS advise about short-term changes in Labour Force Survey estimates?",
+       "kind": "choice",
+       "options": [
+        "Take caution and focus on long-term movements",
+        "Ignore the long-term trend",
+        "Use only the latest month",
+        "Treat them as exact counts"
+       ],
+       "answer": "Take caution and focus on long-term movements",
+       "explain": "The ONS gives this advice in its quality considerations."
+      },
+      {
+       "question": "How should the newest month of payroll (PAYE RTI) figures be treated?",
+       "kind": "choice",
+       "options": [
+        "As provisional, likely to be revised",
+        "As final and fixed",
+        "As a survey of 100 people",
+        "As official statistics in development"
+       ],
+       "answer": "As provisional, likely to be revised",
+       "explain": "The ONS says the November figures are provisional and likely to be revised next month."
+      },
+      {
+       "question": "How were Claimant Count statistics designated in the December 2026 bulletin?",
+       "kind": "choice",
+       "options": [
+        "Official statistics in development",
+        "Accredited official statistics",
+        "Management information",
+        "Experimental data from the Bank of England"
+       ],
+       "answer": "Official statistics in development",
+       "explain": "The bulletin says Claimant Count statistics are currently designated as official statistics in development."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "Open the latest ONS Labour market overview. Write the employment rate, unemployment rate, inactivity rate and vacancies, each with its period and source. Then write one sentence on what has changed since the last release.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Vacancies, jobs and pay by sector and occupation",
+     "minutes": 70,
+     "outcomes": [
+      "Explain the vacancy rate and unemployed people per vacancy.",
+      "Find vacancies by industry and judge changes against the margin of error.",
+      "Use ASHE medians to look up pay for an occupation.",
+      "Explain why pay growth can reflect changes in the mix of jobs."
+     ],
+     "keyTerms": [
+      {
+       "term": "Vacancy rate",
+       "definition": "The proportion of unfilled jobs to total employee jobs in the economy (ONS)."
+      },
+      {
+       "term": "Unemployed people per vacancy",
+       "definition": "A ratio that shows how many unemployed people there are for each vacancy; a higher number means more competition for each job."
+      },
+      {
+       "term": "Confidence interval",
+       "definition": "The range within which the true value is likely to fall. The ONS gives about plus or minus 32,000 for the three-month UK vacancy level."
+      },
+      {
+       "term": "Median",
+       "definition": "The middle value when all values are ranked. The ONS prefers it for earnings because very high earners affect it less than the mean."
+      },
+      {
+       "term": "SOC 2020",
+       "definition": "The Standard Occupational Classification used to group jobs into occupations in UK statistics (ONS)."
+      }
+     ],
+     "details": "## How tight is the market? Two simple ratios\n\nThe ONS bulletin [Vacancies and jobs in the UK: December 2026](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/december2026) gives two ratios that show how hard it is to find work, or to find staff:\n\n- **Vacancy rate.** \"The UK vacancy rate (the proportion of unfilled jobs to total employee jobs in the economy) was 2.2% in September to November 2026; this is unchanged from June to August 2026.\"\n- **Unemployed people per vacancy.** \"There were 2.4 unemployed people per vacancy in August to October 2026, down from 2.5 in May to July 2026.\"\n\nCourse note: more unemployed people per vacancy means more competition for each job. Fewer means employers find it harder to recruit.\n\n## Breaking it down by industry\n\nThe headline hides big differences. The bulletin says: \"Vacancy estimates decreased in 11 of the 18 industry sectors and 1 of the 5 employment size bands compared with June to August 2026\". On workforce jobs over the year to September 2026: \"the largest increases were in construction (up 131,000 jobs), and arts, entertainment and recreation (up 62,000 jobs).\"\n\nThe data tables let you dig deeper. The bulletin lists:\n\n- VACS02: \"Vacancies by industry (Standard Industrial Classification 2007).\"\n- X06: \"Vacancies by industry and size of business, UK, single month, not seasonally adjusted.\"\n\n## Estimates, not counts\n\nThe bulletin is honest about precision: \"It is not feasible to survey every business in the UK, so these statistics are estimates based on samples, not precise figures.\"\n\nFor the three-month vacancy level it gives \"a 95% confidence interval for estimates of approximately plus or minus 32,000.\" For a typical industry it is \"around plus or minus 6% of that level\".\n\nCourse suggestion: if a sector's vacancies move by less than this margin, treat it as no clear change, not as a trend.\n\n## What jobs pay: the Annual Survey of Hours and Earnings\n\n[Employee earnings in the UK: 2026](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/annualsurveyofhoursandearnings/2026) uses the Annual Survey of Hours and Earnings (ASHE). Key points:\n\n- \"Median weekly earnings for full-time employees were £811.20 in April 2026, compared with £766.60 in April 2025.\"\n- The ONS explains why it uses the median: \"It is our preferred measure of average earnings because the median is less affected by changes in the relatively small number of very high earners, compared with the mean.\"\n- Public and private: \"£862.20 in the public sector (a 6.5% increase on the year) and £794.40 in the private sector (a 5.5% increase on the year).\"\n- Health: \"Human health and social work activities had the third largest increase (7.3%). This is largely explained by a change in the composition of this industry, with an increase in the number of healthcare professionals in 2026 compared to 2025 in this sector, who are paid above average for this industry sector.\"\n\n### Look up your own occupation\n\nThe bulletin has an interactive chart: \"Explore what the median annual earnings are for your occupation by searching for or selecting your occupation from the drop-down list in the interactive tool.\" Occupations follow the Standard Occupational Classification: \"The current SOC for the UK is SOC 2020\".\n\n### Read the warnings\n\n- With these statistics you cannot \"attribute all the differences in levels and growth rates in pay to changes in earnings only\", because the mix of jobs changes each year.\n- \"All estimates for 2026 are provisional. The final 2026 data will be published in October 2027\".\n\n## Why it matters for jobs\n\n- The ONS shows that pay growth can come from a change in who is employed, not only from pay rises. For health it says the rise is \"largely explained by a change in the composition of this industry\". See [Employee earnings in the UK: 2026](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/annualsurveyofhoursandearnings/2026).\n- Course suggestion: before you ask for a pay rise or compare an offer, look up the median for your occupation and region, and use it as one fact among several.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In the NHS, HSC or public sector:**\n\n1. When a role is hard to fill, compare the vacancy trend for that industry with the margin of error before calling it a shortage.\n2. Use ASHE medians for an occupation, not means, when a paper compares pay.\n3. Say whether figures are provisional.\n\n**In a corporate setting or start-up:**\n\n1. Before setting a salary range, look up the ASHE median for the occupation and note that it covers full-time employees.\n2. Track unemployed people per vacancy to judge how hard hiring will be.\n3. Note the industry (SIC) your company sits in so you can follow the right vacancy series.\n",
+     "example": "A made-up procurement officer, Ben, is thinking of moving into data analysis. All figures are made up.\n\n1. **Check the ratio.** Ben notes 2.6 unemployed people per vacancy this quarter and 2.3 a year ago. Why: the ONS publishes this ratio; a higher number means more competition for each job.\n2. **Check his target industry.** In the vacancies-by-industry table, information and communication vacancies are 48,000, down 2,000 on the quarter. Why: the VACS02 table breaks vacancies down by industry.\n3. **Apply the margin.** A typical industry estimate can move by around 6%, which is about 2,900 here. A fall of 2,000 is inside that margin. Why: the ONS says vacancy figures are estimates from samples, not precise figures.\n4. **Check pay.** Ben looks up the made-up median for his target occupation, £34,000 a year, against his current £27,000. Why: ASHE uses the median because very high earners affect it less.\n5. **Decide what it means.** Ben concludes: demand in his target industry is flat, not falling, and the pay gap is real. He keeps planning the move but adds a back-up option. Why: the numbers inform the decision; they do not make it for him.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Vacancies and jobs in the UK: December 2026",
+       "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/december2026",
+       "source": "Office for National Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Main points; Data sources and quality",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Employee earnings in the UK: 2026",
+       "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/annualsurveyofhoursandearnings/2026",
+       "source": "Office for National Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 30,
+       "section": "Overview; How to use these statistics; Earnings by occupation; Definitions",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the UK vacancy rate?",
+       "kind": "choice",
+       "options": [
+        "The proportion of unfilled jobs to total employee jobs",
+        "The number of unemployed people",
+        "The share of adverts posted online",
+        "The number of people with two jobs"
+       ],
+       "answer": "The proportion of unfilled jobs to total employee jobs",
+       "explain": "That is how the ONS defines it."
+      },
+      {
+       "question": "How many unemployed people per vacancy were there in August to October 2026?",
+       "kind": "choice",
+       "options": [
+        "2.4",
+        "0.5",
+        "10",
+        "24"
+       ],
+       "answer": "2.4",
+       "explain": "The ONS says 2.4, down from 2.5 in May to July 2026."
+      },
+      {
+       "question": "Why does the ONS call vacancy figures estimates?",
+       "kind": "choice",
+       "options": [
+        "They are based on samples of businesses, not every business",
+        "They are guesses by journalists",
+        "They come only from online adverts",
+        "They are made up for testing"
+       ],
+       "answer": "They are based on samples of businesses, not every business",
+       "explain": "The ONS says it is not feasible to survey every business."
+      },
+      {
+       "question": "Why does the ONS prefer the median for earnings?",
+       "kind": "choice",
+       "options": [
+        "It is less affected by a small number of very high earners",
+        "It is always higher than the mean",
+        "It includes only public sector jobs",
+        "It is easier to forecast"
+       ],
+       "answer": "It is less affected by a small number of very high earners",
+       "explain": "That is the ONS's stated reason."
+      },
+      {
+       "question": "What were median weekly earnings for full-time employees in April 2026?",
+       "kind": "choice",
+       "options": [
+        "£811.20",
+        "£766.60",
+        "£862.20",
+        "£500.00"
+       ],
+       "answer": "£811.20",
+       "explain": "£766.60 was April 2025 and £862.20 was the public sector figure."
+      },
+      {
+       "question": "What does the ONS say largely explains the 7.3% rise in health and social work earnings?",
+       "kind": "choice",
+       "options": [
+        "A change in the composition of the industry",
+        "A new tax",
+        "A fall in hours worked",
+        "A change to the minimum wage only"
+       ],
+       "answer": "A change in the composition of the industry",
+       "explain": "More healthcare professionals, who are paid above the industry average, were in the sector in 2026."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Use the ASHE interactive chart to find the median annual earnings for your current occupation and for one occupation you are interested in. Note both figures, the year, and one reason the difference might not all be about pay rates.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Northern Ireland's jobs picture",
+     "minutes": 70,
+     "outcomes": [
+      "Name the sources in NISRA's monthly Labour Market Report.",
+      "Compare Northern Ireland's unemployment and inactivity with the UK regions.",
+      "Explain the Good Jobs measure and what it shows by occupation and area.",
+      "Use the NI Skills Barometer to spot growing and declining occupations."
+     ],
+     "keyTerms": [
+      {
+       "term": "Labour Market Report (LMR)",
+       "definition": "NISRA's monthly overview of key Northern Ireland labour market statistics from the LFS, QES, claimant count, redundancies and HMRC PAYE."
+      },
+      {
+       "term": "Quarterly Employment Survey (QES)",
+       "definition": "A survey that gives short-term job estimates for Northern Ireland; the ONS uses it in UK workforce job estimates (NISRA)."
+      },
+      {
+       "term": "Good Jobs measure",
+       "definition": "A NISRA measure, commissioned by the Department for the Economy and based on ASHE, of the share of jobs that meet set job quality criteria."
+      },
+      {
+       "term": "Replacement demand",
+       "definition": "Job openings created when people leave existing jobs, for example through retirement or moving on. The Skills Barometer says it is over three times expansion demand."
+      },
+      {
+       "term": "NI Skills Barometer",
+       "definition": "A forecast of skills needs in Northern Ireland, produced by Ulster University's Economic Policy Centre for the Department for the Economy; the fifth edition covers 2023 to 2033."
+      }
+     ],
+     "details": "## Where Northern Ireland's figures come from\n\nThe Northern Ireland Statistics and Research Agency (NISRA) publishes the [Labour Market Report](https://www.nisra.gov.uk/publications/labour-market-report-december-2026) every month. NISRA says: \"The LMR provides a monthly overview of key NI labour market statistics, including data from the LFS, QES, claimant count, redundancies, and HMRC PAYE.\"\n\nThe [Work, pay and benefits](https://www.nisra.gov.uk/statistics/work-pay-and-benefits) page lists the sources. Two are special to Northern Ireland:\n\n- **Quarterly Employment Survey (QES).** \"The QES provides short-term job estimates for NI, used by the ONS to calculate UK-wide quarterly workforce job estimates.\"\n- **Redundancy notifications.** NISRA's [Redundancies](https://www.nisra.gov.uk/statistics/work-pay-and-benefits/redundancies) page says that under the Employment Rights (Northern Ireland) Order 1996 \"you are required by law to notify the Department of a proposal to make redundant 20 or more employees at one establishment.\"\n\nAnd one with an important limit. NISRA's [Job Vacancies](https://www.nisra.gov.uk/statistics/work-pay-and-benefits/job-vacancies) page says the statistics on vacancies notified to the Department for Communities \"do not represent the total unsatisfied demand for staff by employers in Northern Ireland, but are those vacant positions notified to the Department for Communities by employers.\"\n\n## How Northern Ireland compares with the rest of the UK\n\nThe ONS bulletin [Labour market in the regions of the UK: December 2026](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/regionallabourmarket/december2026) says, for August to October 2026:\n\n- \"the highest unemployment rate was in London (6.2%), while the lowest was in Northern Ireland (2.0%)\"\n- \"the highest economic inactivity rate was in Northern Ireland (26.3%)\"\n- on payroll numbers over the year: \"Northern Ireland recorded the largest rise (1.3%)\"\n\nCourse note: low unemployment and high inactivity together mean few people are actively looking for work, while many working-age people are outside the labour force. For employers that means a small pool of active job seekers.\n\n## Good jobs, not just any jobs\n\nThe Department for the Economy (DfE) tracks job quality. NISRA's [Good Jobs in Northern Ireland](https://www.nisra.gov.uk/statistics/work-pay-and-benefits/good-jobs-northern-ireland) page says: \"One of the key objectives of the Economy Minister’s Economic Vision is to increase the proportion of the working age population in Good Jobs.\"\n\nResults for 2026:\n\n- \"The rate of good jobs in Northern Ireland stood at 69.0% in 2026, marking a 1.9 percentage point (pps) drop from its peak in 2022.\"\n- \"Belfast has the highest proportion of good jobs in Northern Ireland, with three-quarters of all jobs in the city classified as good (75.0%).\"\n- \"‘Managers, directors, and senior officials’ are the occupations that hold the highest proportion of good jobs (94.0%). ‘Sales and customer service’ have the lowest good jobs rate (25.6%).\"\n- In DfE's priority sectors, \"the ‘Financial Services/Fintech’ sector had the highest good job rate at 96.4%\".\n\nThe page says the figures \"are derived from the Annual Survey of Hours and Earnings.\"\n\n## Looking ahead: the NI Skills Barometer\n\nThe [Skills Barometer 2023-2033](https://www.economy-ni.gov.uk/publications/skills-barometer-2023-2033) is produced for DfE by Ulster University's Economic Policy Centre (UUEPC). DfE says: \"This publication marks the fifth instalment related to the NI Skills Barometer, focusing on the period 2023-2033.\"\n\nThe [summary report](https://www.economy-ni.gov.uk/sites/default/files/2025-02/NI%20Skills%20Barometer_Summary%20Report_2023-33_Final_With%20accessibility%20checks%20%2831.01.25%29.pdf) says:\n\n- \"the occupations forecast to grow at the fastest rate are: data analysts (5.9% p.a.); cyber security professionals (4.6% p.a.)\" (Table 3 shows these are the high growth scenario rates for 2023 to 2033). Its top 20 growth list also includes IT business analysts, IT quality and testing professionals, IT project managers and project support officers.\n- \"administrative and secretarial occupations are also expected to continue their decline due to the growing implementation of automation.\"\n- \"Replacement demand is forecast to generate over three times as much labour demand relative to expansion demand.\" In plain words: most job openings come from people leaving existing jobs, not from new jobs.\n\nCourse note: a forecast is a projection from a model, not a promise. Use it to spot direction, and check it against the monthly figures.\n\n## Why it matters for jobs\n\n- The Skills Barometer expects administrative and secretarial occupations \"to continue their decline due to the growing implementation of automation\", while data, cyber security and IT roles grow fastest. See the [summary report](https://www.economy-ni.gov.uk/sites/default/files/2025-02/NI%20Skills%20Barometer_Summary%20Report_2023-33_Final_With%20accessibility%20checks%20%2831.01.25%29.pdf).\n- Course suggestion: if you work in an administrative role, this is a reason to build skills next to your current job, such as data, system testing or project support, while openings from replacement demand remain.\n- Course note: the built-in courses *NHS and HSC digital roles* and *Future-proof career roadmap* go further on these routes.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In the HSC or Northern Ireland public sector:**\n\n1. Read the monthly Labour Market Report before a recruitment or workforce planning meeting.\n2. Use the Good Jobs measure to understand why some posts are harder to fill than others.\n3. Look at the Skills Barometer growth occupations when you plan your own development.\n\n**In a corporate setting or start-up in Northern Ireland:**\n\n1. Use the low unemployment rate and high inactivity rate to plan realistic hiring timescales.\n2. Watch NISRA's monthly redundancy figures as an early sign of change in a sector.\n3. Remember that vacancies notified to the Department for Communities are not all vacancies.\n\n**German angle:** Germany also has regional data, down to the local employment agency district. Module 3 covers Bavaria and Nuremberg.\n",
+     "example": "A made-up HSC admin officer, Niamh, is deciding which skill to build next year. All figures below are made up, except the Skills Barometer direction, which comes from the summary report.\n\n1. **Check the local market.** In the made-up monthly report, unemployment is 2.4% and payrolled employees rose 1.0% over the year. Why: NISRA's monthly report combines the LFS, QES, claimant count, redundancies and HMRC PAYE.\n2. **Check the direction of travel.** The Skills Barometer expects administrative and secretarial roles to decline and data analyst and IT roles to grow fastest. Why: it forecasts skill demand to 2033.\n3. **Check job quality.** In the made-up figures, 70% of jobs in her area count as good jobs, and managers and IT roles score higher than sales roles. Why: the Good Jobs measure shows where job quality is higher.\n4. **Match to her strengths.** Niamh is already a system super-user and good with spreadsheets. She lists data analyst, IT quality and testing, and project support as options. Why: all three appear in the Barometer's top 20 growth occupations.\n5. **Choose one step.** She asks her manager for a place on the next system testing cycle and starts a free spreadsheet course. Why: a small, real step builds evidence for her next application.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Labour Market Report - December 2026",
+       "url": "https://www.nisra.gov.uk/publications/labour-market-report-december-2026",
+       "source": "Northern Ireland Statistics and Research Agency",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Good Jobs in Northern Ireland",
+       "url": "https://www.nisra.gov.uk/statistics/work-pay-and-benefits/good-jobs-northern-ireland",
+       "source": "Northern Ireland Statistics and Research Agency",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "NI Skills Barometer summary report 2023-33",
+       "url": "https://www.economy-ni.gov.uk/sites/default/files/2025-02/NI%20Skills%20Barometer_Summary%20Report_2023-33_Final_With%20accessibility%20checks%20%2831.01.25%29.pdf",
+       "source": "Department for the Economy (UUEPC)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 30,
+       "section": "How will the sectors perform?; Which occupation will grow fastest?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Labour market in the regions of the UK: December 2026",
+       "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/regionallabourmarket/december2026",
+       "source": "Office for National Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10
+      },
+      {
+       "type": "article",
+       "title": "Work, pay and benefits",
+       "url": "https://www.nisra.gov.uk/statistics/work-pay-and-benefits",
+       "source": "Northern Ireland Statistics and Research Agency",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5
+      },
+      {
+       "type": "article",
+       "title": "Redundancies",
+       "url": "https://www.nisra.gov.uk/statistics/work-pay-and-benefits/redundancies",
+       "source": "Northern Ireland Statistics and Research Agency",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 3
+      },
+      {
+       "type": "article",
+       "title": "Job Vacancies",
+       "url": "https://www.nisra.gov.uk/statistics/work-pay-and-benefits/job-vacancies",
+       "source": "Northern Ireland Statistics and Research Agency",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 3
+      },
+      {
+       "type": "article",
+       "title": "Skills Barometer 2023-2033",
+       "url": "https://www.economy-ni.gov.uk/publications/skills-barometer-2023-2033",
+       "source": "Department for the Economy",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 3
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which region had the lowest unemployment rate in August to October 2026?",
+       "kind": "choice",
+       "options": [
+        "Northern Ireland",
+        "London",
+        "North East",
+        "Scotland"
+       ],
+       "answer": "Northern Ireland",
+       "explain": "The ONS gives Northern Ireland 2.0% and London the highest at 6.2%."
+      },
+      {
+       "question": "Which region had the highest economic inactivity rate in August to October 2026?",
+       "kind": "choice",
+       "options": [
+        "Northern Ireland",
+        "South West",
+        "London",
+        "Wales"
+       ],
+       "answer": "Northern Ireland",
+       "explain": "The ONS gives 26.3% for Northern Ireland."
+      },
+      {
+       "question": "What limit does NISRA give for vacancies notified to the Department for Communities?",
+       "kind": "choice",
+       "options": [
+        "They do not represent the total unsatisfied demand for staff",
+        "They include every vacancy in the UK",
+        "They are forecasts, not counts",
+        "They cover only the public sector"
+       ],
+       "answer": "They do not represent the total unsatisfied demand for staff",
+       "explain": "They are only the vacancies employers notify to the Department."
+      },
+      {
+       "question": "What was the rate of good jobs in Northern Ireland in 2026?",
+       "kind": "choice",
+       "options": [
+        "69.0%",
+        "96.4%",
+        "25.6%",
+        "75.0%"
+       ],
+       "answer": "69.0%",
+       "explain": "96.4% was Financial Services/Fintech, 25.6% sales and customer service, 75.0% Belfast."
+      },
+      {
+       "question": "Which occupations does the Skills Barometer forecast to grow fastest?",
+       "kind": "choice",
+       "options": [
+        "Data analysts and cyber security professionals",
+        "Administrative and secretarial occupations",
+        "Sales occupations",
+        "Retail managers"
+       ],
+       "answer": "Data analysts and cyber security professionals",
+       "explain": "Data analysts 5.9% a year and cyber security professionals 4.6% a year."
+      },
+      {
+       "question": "What does the Skills Barometer say about replacement demand?",
+       "kind": "choice",
+       "options": [
+        "It is forecast to generate over three times as much labour demand as expansion demand",
+        "It does not exist in Northern Ireland",
+        "It is smaller than expansion demand",
+        "It applies only to graduates"
+       ],
+       "answer": "It is forecast to generate over three times as much labour demand as expansion demand",
+       "explain": "Most openings come from replacing people who leave."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Read the latest NISRA Labour Market Report. Write three figures with their periods, then name one Skills Barometer growth occupation that fits your skills and one step you could take towards it.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 30,
+     "details": "This test covers the ONS monthly release and its definitions, vacancies and pay, and Northern Ireland's jobs picture. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 1 capstone: a one-page jobs briefing",
+       "instructions": "Write a one-page briefing for a made-up team meeting on the jobs market. Include: four UK figures from the latest ONS Labour market overview, each with measure, period and source; the vacancy rate and unemployed people per vacancy; the ASHE median for one occupation you care about; three Northern Ireland figures from the latest NISRA Labour Market Report; one Good Jobs figure; and one growth occupation from the NI Skills Barometer. End with three lines on what it means, labelled as your own view.",
+       "doneWhen": "Every figure has its measure, period and source; provisional figures are marked; the lines on what it means are labelled as your view; no personal data is included.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the ONS define employment?",
+       "kind": "choice",
+       "options": [
+        "People in paid work or with a job they were temporarily away from",
+        "People registered with a job centre",
+        "The number of jobs in the economy",
+        "People aged 16 to 64"
+       ],
+       "answer": "People in paid work or with a job they were temporarily away from",
+       "explain": "The ONS gives holiday or sickness as examples of being temporarily away.",
+       "topic": "The monthly jobs release: what the numbers mean"
+      },
+      {
+       "question": "To count as unemployed, within what period must a person have been actively seeking work?",
+       "kind": "choice",
+       "options": [
+        "The last four weeks",
+        "The last year",
+        "The last day",
+        "The last six months"
+       ],
+       "answer": "The last four weeks",
+       "explain": "And they must be available to start within the next two weeks.",
+       "topic": "The monthly jobs release: what the numbers mean"
+      },
+      {
+       "question": "What was the UK unemployment rate for August to October 2026?",
+       "kind": "choice",
+       "options": [
+        "4.7%",
+        "2.0%",
+        "20.9%",
+        "75.3%"
+       ],
+       "answer": "4.7%",
+       "explain": "2.0% was Northern Ireland, 20.9% the inactivity rate, 75.3% the employment rate.",
+       "topic": "The monthly jobs release: what the numbers mean"
+      },
+      {
+       "question": "How did the ONS summarise the December 2026 figures?",
+       "kind": "choice",
+       "options": [
+        "A mixed picture",
+        "A boom in hiring",
+        "A collapse in employment",
+        "No change at all"
+       ],
+       "answer": "A mixed picture",
+       "explain": "Payrolls were broadly flat, survey employment rose, and vacancies stayed subdued.",
+       "topic": "The monthly jobs release: what the numbers mean"
+      },
+      {
+       "question": "What does the ONS recommend doing with the Labour Force Survey?",
+       "kind": "choice",
+       "options": [
+        "Use it alongside workforce jobs, Claimant Count and PAYE RTI",
+        "Use it on its own",
+        "Stop using it",
+        "Use only its newest month"
+       ],
+       "answer": "Use it alongside workforce jobs, Claimant Count and PAYE RTI",
+       "explain": "The ONS calls these its suite of labour market indicators.",
+       "topic": "The monthly jobs release: what the numbers mean"
+      },
+      {
+       "question": "What does the ONS say about official statistics in development?",
+       "kind": "choice",
+       "options": [
+        "They are in the testing phase and may have wider uncertainty",
+        "They are always more accurate",
+        "They are not official statistics",
+        "They are never published"
+       ],
+       "answer": "They are in the testing phase and may have wider uncertainty",
+       "explain": "That is how the ONS guide describes them.",
+       "topic": "The monthly jobs release: what the numbers mean"
+      },
+      {
+       "question": "What was the UK vacancy rate in September to November 2026?",
+       "kind": "choice",
+       "options": [
+        "2.2%",
+        "4.7%",
+        "0.4%",
+        "22%"
+       ],
+       "answer": "2.2%",
+       "explain": "It was unchanged from June to August 2026.",
+       "topic": "Vacancies, jobs and pay by sector and occupation"
+      },
+      {
+       "question": "What 95% confidence interval does the ONS give for the three-month UK vacancy level?",
+       "kind": "choice",
+       "options": [
+        "About plus or minus 32,000",
+        "About plus or minus 3",
+        "About plus or minus 1 million",
+        "There is no margin of error"
+       ],
+       "answer": "About plus or minus 32,000",
+       "explain": "Small changes inside this range are not clear changes.",
+       "topic": "Vacancies, jobs and pay by sector and occupation"
+      },
+      {
+       "question": "Which ONS dataset gives vacancies by industry?",
+       "kind": "choice",
+       "options": [
+        "VACS02",
+        "A01 only",
+        "ASHE Table 1",
+        "QES"
+       ],
+       "answer": "VACS02",
+       "explain": "VACS02 is vacancies by industry (SIC 2007).",
+       "topic": "Vacancies, jobs and pay by sector and occupation"
+      },
+      {
+       "question": "Which industry had the largest rise in workforce jobs over the year to September 2026?",
+       "kind": "choice",
+       "options": [
+        "Construction",
+        "Mining and quarrying",
+        "Financial services",
+        "Education"
+       ],
+       "answer": "Construction",
+       "explain": "Construction was up 131,000 jobs.",
+       "topic": "Vacancies, jobs and pay by sector and occupation"
+      },
+      {
+       "question": "What were median weekly full-time earnings in the public sector in April 2026?",
+       "kind": "choice",
+       "options": [
+        "£862.20",
+        "£794.40",
+        "£811.20",
+        "£40,911"
+       ],
+       "answer": "£862.20",
+       "explain": "The private sector figure was £794.40.",
+       "topic": "Vacancies, jobs and pay by sector and occupation"
+      },
+      {
+       "question": "When will the final 2026 ASHE data be published?",
+       "kind": "choice",
+       "options": [
+        "October 2027",
+        "January 2027",
+        "December 2026",
+        "Never"
+       ],
+       "answer": "October 2027",
+       "explain": "All 2026 estimates are provisional until then.",
+       "topic": "Vacancies, jobs and pay by sector and occupation"
+      },
+      {
+       "question": "Which sources does NISRA's Labour Market Report draw on?",
+       "kind": "choice",
+       "options": [
+        "LFS, QES, claimant count, redundancies and HMRC PAYE",
+        "Only online job adverts",
+        "Only the census",
+        "Only Department for Communities vacancies"
+       ],
+       "answer": "LFS, QES, claimant count, redundancies and HMRC PAYE",
+       "explain": "NISRA lists these sources.",
+       "topic": "Northern Ireland's jobs picture"
+      },
+      {
+       "question": "In Northern Ireland, when must employers notify the Department about redundancies?",
+       "kind": "choice",
+       "options": [
+        "When proposing to make 20 or more employees redundant at one establishment",
+        "For any single redundancy",
+        "Only for public sector redundancies",
+        "Only after the redundancies happen"
+       ],
+       "answer": "When proposing to make 20 or more employees redundant at one establishment",
+       "explain": "This is a legal duty under the Employment Rights (NI) Order 1996.",
+       "topic": "Northern Ireland's jobs picture"
+      },
+      {
+       "question": "Which part of Northern Ireland had the highest proportion of good jobs in 2026?",
+       "kind": "choice",
+       "options": [
+        "Belfast",
+        "Causeway Coast and Glens",
+        "All areas were equal",
+        "Fermanagh only"
+       ],
+       "answer": "Belfast",
+       "explain": "Belfast had 75.0%.",
+       "topic": "Northern Ireland's jobs picture"
+      },
+      {
+       "question": "Which occupation group had the lowest good jobs rate in 2026?",
+       "kind": "choice",
+       "options": [
+        "Sales and customer service",
+        "Managers, directors and senior officials",
+        "IT professionals",
+        "Financial services"
+       ],
+       "answer": "Sales and customer service",
+       "explain": "Its rate was 25.6%.",
+       "topic": "Northern Ireland's jobs picture"
+      },
+      {
+       "question": "What does the Skills Barometer expect for administrative and secretarial occupations?",
+       "kind": "choice",
+       "options": [
+        "Continued decline due to growing automation",
+        "The fastest growth of any group",
+        "No change at all",
+        "Growth only in Belfast"
+       ],
+       "answer": "Continued decline due to growing automation",
+       "explain": "The summary report says this.",
+       "topic": "Northern Ireland's jobs picture"
+      },
+      {
+       "question": "Who produces the NI Skills Barometer?",
+       "kind": "choice",
+       "options": [
+        "Ulster University's Economic Policy Centre, for the Department for the Economy",
+        "The ONS",
+        "HMRC",
+        "The Bank of England"
+       ],
+       "answer": "Ulster University's Economic Policy Centre, for the Department for the Economy",
+       "explain": "The fifth edition covers 2023 to 2033.",
+       "topic": "Northern Ireland's jobs picture"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

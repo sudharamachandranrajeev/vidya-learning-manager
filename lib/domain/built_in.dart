@@ -250,6 +250,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/decision-making/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Reading where money and jobs are going',
+    about: 'Read UK, Northern Ireland, German and EU jobs data, trace public spending and company filings, and turn labour-market signals into a clear career plan.',
+    modules: [
+      'assets/plans/market-signals/module-1.json',
+      'assets/plans/market-signals/module-2.json',
+      'assets/plans/market-signals/module-3.json',
+      'assets/plans/market-signals/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,
