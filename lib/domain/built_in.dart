@@ -270,6 +270,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/ai-agents/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Confidence, presence and influence',
+    about: 'Build confidence and assertive habits, write clear briefings and decision papers, present to senior stakeholders, handle disagreement, negotiate, and adapt across UK and German norms.',
+    modules: [
+      'assets/plans/confidence-influence/module-1.json',
+      'assets/plans/confidence-influence/module-2.json',
+      'assets/plans/confidence-influence/module-3.json',
+      'assets/plans/confidence-influence/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,
