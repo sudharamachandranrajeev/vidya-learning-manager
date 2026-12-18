@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **New course: Conscious decision-making at work** (16.5 hours, 4 modules). Spot bias and noise, compare options with options appraisal, weighted criteria and pre-mortems, check data and AI output before relying on it, and choose a career path with a clear head. Every fact is sourced and was checked by a second reviewer.
+
 ## 0.11.0 (2026-12-17)
 
 - **Daily check-in:** a card on Home asks what you learned today. Each line is saved as a note tagged "learned", so it syncs and counts like any note.

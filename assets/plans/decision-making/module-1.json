@@ -1,0 +1,789 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Conscious decision-making at work",
+  "goal": "Make decisions on purpose: spot the biases and noise that bend judgement, use simple tools such as options appraisal, weighted criteria and pre-mortems, check data and AI output before you rely on it, and make career choices in the UK or Germany with a clear head.",
+  "overview": {
+   "job": "Anyone who makes or supports decisions at work, in the NHS, HSC, public sector or a company",
+   "personSpec": [
+    "Spots common biases, noise and groupthink, and uses simple decision hygiene",
+    "Writes a SMART objective and a longlist of options that includes business as usual",
+    "Builds a weighted scoring matrix and tests how close the result is",
+    "Runs a pre-mortem and small PDSA tests before big changes",
+    "Checks data, models and AI output, and knows when a human must decide",
+    "Compares job offers and locations on clear criteria and keeps a decision journal"
+   ],
+   "entryLevel": "No experience needed. Helpful if you can use a spreadsheet.",
+   "hours": 16.5,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4.5 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Offer to write the options section of your team's next business case or lead a pre-mortem before a go-live, and keep your decision journal going.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. How decisions go wrong",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers fast and slow thinking, the common biases that bend judgement at work, and noise, groupthink and simple decision hygiene. It uses the Ministry of Defence Red Teaming Handbook, HM Treasury's Green Book and its optimism bias guidance, NHS England's Making data count guide and a Harvard Business Review summary on noise. Sources checked on 2026-12-17.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "Fast and slow thinking at work",
+     "minutes": 70,
+     "outcomes": [
+      "Explain system one and system two thinking using the Red Teaming Handbook.",
+      "Say when fast thinking is fine and when a decision needs slow, deliberate thinking.",
+      "Describe how authority, consensus and framing can bend a decision.",
+      "Explain what this course means by a conscious decision."
+     ],
+     "keyTerms": [
+      {
+       "term": "System one thinking",
+       "definition": "Thinking in fast, intuitive ways when considering problems. The Red Teaming Handbook says it is suitable for everyday decisions with limited consequences."
+      },
+      {
+       "term": "System two thinking",
+       "definition": "A more deliberate and analytical manner of thinking (Red Teaming Handbook), needed for complex and consequential problems."
+      },
+      {
+       "term": "Framing effect",
+       "definition": "The way a question or problem is framed can have a significant effect on how a person perceives the risks (Red Teaming Handbook)."
+      },
+      {
+       "term": "Red team mindset",
+       "definition": "A habit of applying red teaming techniques to everyday problems routinely. The Red Teaming Handbook says it is very similar to critical thinking."
+      },
+      {
+       "term": "Conscious decision",
+       "definition": "In this course: a decision where you know what you are deciding, why, on what evidence, and what you assumed."
+      }
+     ],
+     "details": "## Two ways of thinking\n\nThe UK Ministry of Defence publishes the [Red Teaming Handbook](https://www.gov.uk/government/publications/a-guide-to-red-teaming) (3rd edition, dated June 2021) for people who must decide under pressure. Course note: it was written for defence, but its chapters on thinking errors apply to any office.\n\nThe handbook says: \"One source of error is a tendency for individuals to think in fast, intuitive ways (known as system one thinking) when considering problems, rather than a more deliberate and analytical manner (system two thinking).\"\n\nIt goes on: \"System one thinking is suitable for everyday decisions with limited consequences but problems can arise when individuals use this approach, rather than system two thinking, to deal with more complex and consequential problems.\"\n\nThe handbook credits these ideas to the psychologist Daniel Kahneman's book *Thinking, Fast and Slow* (2011).\n\n### Which decisions need slow thinking?\n\nCourse suggestion: fast thinking is fine for small, routine choices that are easy to undo. Slow down when a decision is costly, hard to reverse, affects other people, or will be relied on by others.\n\n| Decision | Fast or slow? (course suggestion) |\n|---|---|\n| Which routine email to answer first | Fast is fine |\n| Changing how a whole clinic is booked | Slow |\n| Signing off a report that others will rely on | Slow |\n| Accepting a job offer or moving country | Slow |\n\n## Pressures from outside you\n\nThe handbook also lists pressures from other people. Two it focuses on are:\n\n- \"authority - individuals are more influenced by those who hold formal or informal power\"\n- \"consensus - individuals look to others as a guide when they are uncertain\"\n\nCourse note: in a busy office this can look like agreeing with the most senior person in the room, or copying what the last team did, without checking.\n\n## Where planning goes wrong\n\nThe handbook warns: \"A strong sense of optimism or a lack of challenge can lead to overconfidence, which may lead to potential problems or pitfalls not being identified.\"\n\nIt adds: \"Also, a strong concentration on the internal considerations during the planning process can lead to individuals failing to give sufficient consideration to external factors.\"\n\n## How the question is asked changes the answer\n\nThe handbook says: \"The manner in which a question or problem is framed can have a significant effect on how an individual perceives the risks associated with the situation.\"\n\nIt explains that people respond differently to gains and losses: \"People tend to prefer sure gains.\" And: \"Conversely, if the problem is framed negatively, in terms of the potential losses that could occur (such as the number of deaths that might ensue), individuals tend to take more risks.\"\n\nCourse suggestion: before you decide, write the choice down twice, once as what you could gain and once as what you could lose. If your answer flips, slow down.\n\n## The red team mindset\n\nThe handbook's answer is a habit, not a special team: \"A red team mindset is a philosophy or state of mind where problem solvers and decision-makers apply red teaming techniques and approaches to everyday challenges and problems routinely.\"\n\nIt says: \"The concept of a red team mindset is very similar to critical thinking.\"\n\nHM Treasury's [The Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026), the UK government's guide to appraising options, makes a similar point. It asks people to explain the evidence behind their views, because this \"helps participants avoid falling into the trap of making unconscious, implicit and unconsidered assumptions.\"\n\nCourse note: that is what this course means by a conscious decision. You know what you are deciding, why, on what evidence, and what you assumed.\n\n## Why it matters for jobs\n\n- The Green Book says: \"Practitioners have a duty to provide objective, honest and impartial advice to decision makers.\" See [The Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026).\n- The Red Teaming Handbook links its approach to critical thinking, which it calls \"very similar\". See [Red Teaming Handbook](https://www.gov.uk/government/publications/a-guide-to-red-teaming).\n- Course suggestion: interview panels in the NHS and in companies often ask for an example of a decision you made. A story where you slowed down, checked the evidence and changed course is a strong one.\n- Course note: the built-in course *Corporate essentials and workplace awareness* covers wider workplace basics. This course stays with how to decide.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Before a change to a process, ask: is this an everyday decision with limited consequences, or a complex and consequential one?\n2. If it is consequential, write down the question, the options and what you are assuming.\n3. Notice when you are agreeing because a senior person has spoken first.\n4. Ask one colleague to argue the other side before you commit.\n\n**In a corporate office or start-up:**\n\n1. Sort the week's decisions into fast and slow. Spend your thinking time on the slow ones.\n2. Frame each big choice as both a gain and a loss before you decide.\n3. List the outside factors (customers, suppliers, rules) as well as the inside ones.\n4. Keep a short note of what you assumed, so you can check it later (Module 4 shows a decision journal).\n",
+     "example": "A made-up booking team lead, Ama, is asked on Friday afternoon to switch all outpatient letters to a new template from Monday.\n\n1. **Spot the type of decision.** Ama sees that the change affects every patient letter and is hard to undo once letters are sent. Why: the Red Teaming Handbook says system one thinking suits \"everyday decisions with limited consequences\", and this is not one.\n2. **Check for pressure.** The request comes from a senior manager and two other teams have already said yes. Why: the handbook names \"authority\" and \"consensus\" as pressures on thinking.\n3. **Frame it both ways.** Ama writes one line as a gain (a clearer letter) and one as a loss (wrong clinic details on 2,000 made-up letters). Why: the handbook says how a problem is framed changes how risk is perceived.\n4. **Look outside.** Ama checks who else is affected: the print supplier and the patient advice team. Why: the handbook warns that a focus on internal considerations can mean external factors are missed.\n5. **Decide consciously.** Ama proposes a one-clinic trial on Monday and a full switch the week after, and writes down the assumptions. Why: course suggestion, so the decision and its reasons are visible.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Red Teaming Handbook (3rd Edition)",
+       "url": "https://assets.publishing.service.gov.uk/media/61702155e90e07197867eb93/20210625-Red_Teaming_Handbook.pdf",
+       "source": "Ministry of Defence (Development, Concepts and Doctrine Centre)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 25,
+       "section": "Chapter 2 - Cognitive challenges",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Green Book (2026)",
+       "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+       "source": "HM Treasury",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Principles of appraisal",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Red Teaming Handbook (GOV.UK publication page)",
+       "url": "https://www.gov.uk/government/publications/a-guide-to-red-teaming",
+       "source": "Ministry of Defence",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 2
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to the Red Teaming Handbook, what kind of decisions is system one thinking suitable for?",
+       "kind": "choice",
+       "options": [
+        "Everyday decisions with limited consequences",
+        "Complex and consequential problems",
+        "All decisions at work",
+        "Only financial decisions"
+       ],
+       "answer": "Everyday decisions with limited consequences",
+       "explain": "The handbook says system one thinking is suitable for everyday decisions with limited consequences."
+      },
+      {
+       "question": "How does the handbook describe system two thinking?",
+       "kind": "choice",
+       "options": [
+        "A more deliberate and analytical manner",
+        "Fast and intuitive",
+        "Copying what others do",
+        "Following the most senior person"
+       ],
+       "answer": "A more deliberate and analytical manner",
+       "explain": "The handbook contrasts fast, intuitive system one thinking with a more deliberate and analytical system two."
+      },
+      {
+       "question": "Which pressure does the handbook describe as 'individuals look to others as a guide when they are uncertain'?",
+       "kind": "choice",
+       "options": [
+        "Consensus",
+        "Authority",
+        "Scarcity",
+        "Liking"
+       ],
+       "answer": "Consensus",
+       "explain": "The handbook defines consensus as individuals looking to others as a guide when they are uncertain."
+      },
+      {
+       "question": "What does the handbook say a strong sense of optimism or a lack of challenge can lead to?",
+       "kind": "choice",
+       "options": [
+        "Overconfidence",
+        "Better forecasts",
+        "Faster approvals with no risk",
+        "Groupthink only in the military"
+       ],
+       "answer": "Overconfidence",
+       "explain": "It says they can lead to overconfidence, which may mean problems or pitfalls are not identified."
+      },
+      {
+       "question": "According to the handbook, how do people tend to respond when a problem is framed in terms of potential losses?",
+       "kind": "choice",
+       "options": [
+        "They tend to take more risks",
+        "They tend to take fewer risks",
+        "They refuse to decide",
+        "Framing has no effect"
+       ],
+       "answer": "They tend to take more risks",
+       "explain": "The handbook says that if a problem is framed negatively, in terms of potential losses, individuals tend to take more risks."
+      },
+      {
+       "question": "What does the Green Book say explicit deliberation helps people avoid?",
+       "kind": "choice",
+       "options": [
+        "Unconscious, implicit and unconsidered assumptions",
+        "Spending any money",
+        "Talking to stakeholders",
+        "Writing business cases"
+       ],
+       "answer": "Unconscious, implicit and unconsidered assumptions",
+       "explain": "The Green Book says explaining the evidence helps participants avoid the trap of unconscious, implicit and unconsidered assumptions."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "List five decisions you made at work this week. Mark each as fast or slow, and for one slow decision write the question, the options and one assumption you made.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Biases that bend judgement",
+     "minutes": 70,
+     "outcomes": [
+      "Define anchoring, confirmation bias and the availability heuristic.",
+      "Explain status quo bias, sunk costs and loss aversion, and the Green Book rule on sunk costs.",
+      "Describe optimism bias and how HM Treasury expects it to be adjusted for.",
+      "Apply one check against each bias to a real plan."
+     ],
+     "keyTerms": [
+      {
+       "term": "Anchoring",
+       "definition": "A mental shortcut where a prompt or past experience becomes the starting point for thinking, and people fail to adjust enough from it (Red Teaming Handbook)."
+      },
+      {
+       "term": "Confirmation bias",
+       "definition": "The tendency to search for, notice and process information that agrees with a closely held idea (Red Teaming Handbook)."
+      },
+      {
+       "term": "Availability heuristic",
+       "definition": "A mental shortcut where a person recalls the most available answer, which is not necessarily the correct one (Red Teaming Handbook)."
+      },
+      {
+       "term": "Sunk costs",
+       "definition": "Costs that have already been incurred and cannot be changed. The Green Book says they should not affect decisions about what to do next."
+      },
+      {
+       "term": "Optimism bias",
+       "definition": "The demonstrated systematic tendency to be over-optimistic about key assumptions such as costs, benefits or project duration (Green Book)."
+      }
+     ],
+     "details": "## What a bias is\n\nCourse note: a bias is a regular, predictable tilt in judgement. It is not a lack of intelligence. Everyone has biases, so the aim is to spot them and build checks around them.\n\nThis lesson uses the definitions in the Ministry of Defence [Red Teaming Handbook](https://www.gov.uk/government/publications/a-guide-to-red-teaming) and HM Treasury's [The Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026).\n\n## Five biases to know\n\n### Anchoring\n\n\"Anchoring is a mental shortcut or heuristic where the individual, when considering a problem, uses a prompt or past experience as the starting point for their thinking.\"\n\n\"The problem is that the prompt acts like an anchor and the individual typically fails to adequately adjust their thinking away from this starting point.\"\n\nCourse note: last year's budget, the first salary figure mentioned, or a supplier's first quote can all act as anchors.\n\n### Confirmation bias\n\n\"Confirmation bias is the tendency to search for, notice, attend to and process information that agrees with or confirms a closely held idea or hypothesis.\"\n\n\"In this way, information that supports a preconceived notion is more readily accepted and given less scrutiny.\"\n\n### The availability heuristic\n\n\"The availability heuristic is a mental shortcut where an individual, when asked to think of something, recalls the most available answer.\"\n\n\"The problem is the most readily available answer is not necessarily the correct solution.\"\n\nCourse note: the complaint you heard this morning feels bigger than the 200 quiet bookings that went well.\n\n### Status quo bias and sunk costs\n\nThe handbook defines status quo bias as \"A preference for the current or past state of affairs.\"\n\nIt lists related tendencies, including:\n\n- \"sunken costs - a tendency to carry on with something because resources such as time, effort or money have already been invested in it\"\n- \"plan continuation bias - an inability to notice or accept that an original plan of action is no longer appropriate for a changing situation\"\n- \"loss aversion - a tendency to feel potential losses more keenly than potential gains\"\n\nThe Green Book gives the rule for public spending: \"Sunk costs are costs that have already been incurred and cannot be changed.\" It adds: \"They should not affect decisions about what to do next.\"\n\n### Optimism bias\n\nThe Green Book says: \"Optimism bias is the demonstrated systematic tendency for practitioners to be over-optimistic about key assumptions in appraisal, such as social costs, social benefits or project duration.\"\n\nIt sets out what this means in practice:\n\n- \"The capital costs and operating costs of interventions are typically higher in reality than practitioners originally anticipated.\"\n- \"The social benefits of an intervention are typically lower in reality than practitioners originally anticipated.\"\n- \"The time taken to deliver an intervention is typically longer in reality than practitioners originally anticipated.\"\n\nIt is firm about the fix: \"Practitioners must account for optimism bias by making explicit adjustments at the outset of an appraisal.\"\n\n### How big can the adjustment be?\n\nHM Treasury's [supplementary guidance on optimism bias](https://www.gov.uk/government/publications/green-book-supplementary-guidance-optimism-bias) gives starting percentages \"for generic project categories that should be used in the absence of more robust evidence\". For the category \"Equipment/Development\", which covers projects such as new equipment or system development, its table gives an upper bound of 54% for works duration and 200% for capital expenditure, and a lower bound of 10% for each.\n\nIt warns: \"Note that these values are indicative starting values for calculating optimism bias levels in current projects.\"\n\nCourse note: you do not need to use these numbers in a team decision. The lesson is that official guidance expects plans to run late and over budget unless there is evidence otherwise.\n\n## Why it matters for jobs\n\n- The Green Book says it \"is not just for economists but for all those involved in spending proposals\". It names people working in \"policy, analysis, procurement, finance and project delivery\". See [The Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026).\n- Course suggestion: if you have worked on a system go-live, you can describe in interviews how you checked a plan for optimism bias, for example by adding contingency time for training and data migration.\n- Course note: the built-in course *PRINCE2 and project qualifications* covers project planning in more depth.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. When someone quotes a starting figure, ask where it came from before you discuss it.\n2. Before agreeing a plan, ask: what evidence would show this plan is wrong? Then look for it.\n3. Check a single complaint or incident against the wider data before changing a whole process.\n4. When a project is struggling, ask: if we were starting today, would we choose this? Ignore money already spent.\n\n**In a corporate office or start-up:**\n\n1. Add an explicit buffer to timelines and budgets, and write down why.\n2. Ask a colleague who was not involved to list reasons the plan might fail.\n3. Track forecasts against actual results, so your team learns its own optimism level.\n4. Watch for *we have always done it this way*. Ask what has changed.\n",
+     "example": "A made-up procurement officer, Ben, is reviewing a plan to roll out a new stock ordering screen to 40 wards.\n\n1. **Spot the anchor.** The supplier's first quote of 12 weeks has become everyone's plan. Ben asks for the basis of the estimate. Why: the Red Teaming Handbook says a prompt \"acts like an anchor\".\n2. **Look for disconfirming evidence.** Ben asks two ward clerks what went wrong in the last roll-out, not only what went well. Why: the handbook says confirmation bias means supporting information is \"given less scrutiny\".\n3. **Adjust for optimism.** Ben adds a buffer to the timeline and notes it in the plan. Why: the Green Book says practitioners must make \"explicit adjustments at the outset of an appraisal\".\n4. **Ignore sunk costs.** A pilot has already cost £8,000 (made-up figure). Ben judges the next step only on future costs and benefits. Why: the Green Book says sunk costs \"should not affect decisions about what to do next\".\n5. **Record the reasoning.** Ben writes one paragraph on each adjustment. Why: course suggestion, so others can check the thinking.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Red Teaming Handbook (3rd Edition)",
+       "url": "https://assets.publishing.service.gov.uk/media/61702155e90e07197867eb93/20210625-Red_Teaming_Handbook.pdf",
+       "source": "Ministry of Defence (Development, Concepts and Doctrine Centre)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 25,
+       "section": "Chapter 5 - Decision-taking",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Green Book (2026)",
+       "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+       "source": "HM Treasury",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Optimism bias",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Green Book supplementary guidance: optimism bias",
+       "url": "https://www.gov.uk/government/publications/green-book-supplementary-guidance-optimism-bias",
+       "source": "HM Treasury",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 10,
+       "section": "Table 1: Recommended Adjustment Ranges",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the Red Teaming Handbook say happens with anchoring?",
+       "kind": "choice",
+       "options": [
+        "People fail to adequately adjust their thinking away from the starting point",
+        "People ignore all starting points",
+        "People always pick the lowest number",
+        "People seek outside experts"
+       ],
+       "answer": "People fail to adequately adjust their thinking away from the starting point",
+       "explain": "The handbook says the prompt acts like an anchor and the individual typically fails to adequately adjust away from it."
+      },
+      {
+       "question": "Which bias means supporting information is more readily accepted and given less scrutiny?",
+       "kind": "choice",
+       "options": [
+        "Confirmation bias",
+        "Availability heuristic",
+        "Loss aversion",
+        "Framing effect"
+       ],
+       "answer": "Confirmation bias",
+       "explain": "The handbook says confirmation bias means information that supports a preconceived notion is more readily accepted and given less scrutiny."
+      },
+      {
+       "question": "What does the Green Book say sunk costs should do to decisions about what to do next?",
+       "kind": "choice",
+       "options": [
+        "They should not affect them",
+        "They should decide them",
+        "They should be doubled",
+        "They should be shared with suppliers"
+       ],
+       "answer": "They should not affect them",
+       "explain": "The Green Book says sunk costs should not affect decisions about what to do next."
+      },
+      {
+       "question": "How does the handbook define loss aversion?",
+       "kind": "choice",
+       "options": [
+        "A tendency to feel potential losses more keenly than potential gains",
+        "A fear of making any decision",
+        "A preference for new ideas",
+        "Spending too little money"
+       ],
+       "answer": "A tendency to feel potential losses more keenly than potential gains",
+       "explain": "That is the handbook's definition of loss aversion."
+      },
+      {
+       "question": "According to the Green Book, when must practitioners make explicit adjustments for optimism bias?",
+       "kind": "choice",
+       "options": [
+        "At the outset of an appraisal",
+        "Only after the project ends",
+        "Never",
+        "Only if the project is late"
+       ],
+       "answer": "At the outset of an appraisal",
+       "explain": "The Green Book says practitioners must account for optimism bias by making explicit adjustments at the outset of an appraisal."
+      },
+      {
+       "question": "In the HM Treasury optimism bias table, what is the upper bound for capital expenditure for Equipment/Development projects?",
+       "kind": "choice",
+       "options": [
+        "200%",
+        "24%",
+        "10%",
+        "54%"
+       ],
+       "answer": "200%",
+       "explain": "The table gives an upper bound of 200% for capital expenditure and 54% for works duration for Equipment/Development."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Pick a plan at your work (or a made-up one). Name one place where anchoring, confirmation bias or optimism bias could creep in, and write one check you would add.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Noise, groupthink and decision hygiene",
+     "minutes": 70,
+     "outcomes": [
+      "Explain the difference between bias and noise.",
+      "Explain why two-point comparisons and RAG reports can mislead, using Making data count.",
+      "Name three conditions that make groupthink likely and three mindguarding steps.",
+      "Use a six-step decision hygiene checklist before a team decision."
+     ],
+     "keyTerms": [
+      {
+       "term": "Noise",
+       "definition": "In this course: unwanted variation, where different people (or the same person at different times) reach different answers on the same case."
+      },
+      {
+       "term": "Special cause variation",
+       "definition": "Unusual patterns in a dataset that are unlikely to have arisen by chance (Making data count)."
+      },
+      {
+       "term": "Common cause variation",
+       "definition": "Normal variation, shown in grey in Making data count charts, meaning no significant change."
+      },
+      {
+       "term": "Groupthink",
+       "definition": "Internal social pressures that can lead a closely knit and generally high-functioning group to commit errors of judgement (Red Teaming Handbook)."
+      },
+      {
+       "term": "Mindguarding",
+       "definition": "The Red Teaming Handbook's set of steps to prevent groupthink, such as leaders not stating preferred options early."
+      },
+      {
+       "term": "Decision hygiene",
+       "definition": "In this course: habits that reduce bias and noise before a decision is made."
+      }
+     ],
+     "details": "## Noise: when the same case gets different answers\n\nBias pushes judgements the same way. Noise is different. Course note: in this course, noise means unwanted variation, where different people (or the same person on different days) reach different answers on the same case.\n\nA 2016 Harvard Business Review article by Daniel Kahneman and colleagues, [Noise: How to Overcome the High, Hidden Cost of Inconsistent Decision Making](https://hbr.org/2016/10/noise), sums it up: \"Organizations expect to see consistency in the decisions of their employees, but humans are unreliable.\" Course note: the full article may need a subscription, so it is optional here.\n\nCourse suggestion: noise shows up at work when two staff triage the same referral differently, or two managers score the same interview differently. Shared criteria and independent scoring before discussion help.\n\n## Noise in data: reading variation properly\n\nNHS England's guide [Making data count: strengthening your decisions](https://www.england.nhs.uk/wp-content/uploads/2019/12/making-data-count-strengthening-your-decisions.pdf) looks at noise in numbers. It says the first guide \"exposed the limitations of the prevalent approaches to looking at data in the NHS: two-point comparisons and traffic light or RAG reports.\"\n\nThe guide uses statistical process control (SPC) charts to separate two kinds of variation. Special cause variation is an unusual pattern \"unlikely to have arisen by chance\". Common cause variation is normal, everyday variation.\n\nIt warns against reacting to normal ups and downs. Acting on too little data creates \"a risk of tampering by attaching significance to natural variation - and tampering is a bad thing.\"\n\nIt also says: \"Wide process limits indicate a process or system that is volatile and unreliable.\"\n\nCourse note: the built-in course *Data skills at work: Excel, Power BI and SQL* shows how to build charts. This lesson is about how to decide from them.\n\n## Groupthink\n\nThe [Red Teaming Handbook](https://www.gov.uk/government/publications/a-guide-to-red-teaming) describes groupthink as a process that \"refers to the internal social pressures that can lead a closely knit (and generally high-functioning group) to commit errors of judgement.\"\n\nIt says groupthink is most likely when there:\n\n- \"is a high degree of group cohesiveness\"\n- \"are stressful situational factors, such as external threats\"\n- \"are structural issues within the group such as a lack of impartial leadership\"\n\nThe problems it causes include \"illusions of unanimity within the group\", \"direct pressure to conform to the consensus view\" and \"self-censorship\".\n\n### Mindguarding\n\nThe handbook's remedy is called mindguarding. Its steps include:\n\n- \"Team leaders should avoid expressing clearly preferred options or opinions, especially early in the process.\"\n- \"Team members should each be encouraged to adopt the role of ‘critical evaluator’ to facilitate the airing of doubts and objections.\"\n- \"Team members should be encouraged to discuss ideas with trusted people outside of the group.\"\n- \"Where possible, outside experts should be included in meetings.\"\n\n## Decision hygiene: a simple checklist\n\nCourse note: *decision hygiene* is this course's name for habits that reduce bias and noise before a decision is made, the way hand washing prevents infection rather than treating it. The checklist below is a course suggestion built from the sources in this module.\n\n1. Write the question and the options before anyone gives an opinion.\n2. Agree the criteria first, then let people score options on their own before discussion.\n3. Let the most senior person speak last.\n4. Look at a run of data, not two points or a single colour.\n5. Record the reason for each judgement. The Green Book asks for the same in its options workshops: \"Practitioners must record the reason for each rating in a brief paragraph, explaining the underlying evidence, assumptions and sources.\"\n6. Ask one person to argue the plan will fail (Module 2 shows the pre-mortem).\n\n## Why it matters for jobs\n\n- NHS England says its second guide aims to \"strengthen your confidence in using SPC for analysis and effective decision-making\". See [Making data count: strengthening your decisions](https://www.england.nhs.uk/wp-content/uploads/2019/12/making-data-count-strengthening-your-decisions.pdf).\n- The Red Teaming Handbook says that \"encouraging open debate and challenge in a team\" is a key part of the red team mindset. See [Red Teaming Handbook](https://www.gov.uk/government/publications/a-guide-to-red-teaming).\n- Course suggestion: chairing a meeting where everyone scores first and the senior person speaks last is a visible leadership skill in any workplace.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. When a monthly report shows red, ask to see the run chart before anyone acts.\n2. In shortlisting or triage, agree the criteria in writing and score on your own first.\n3. In team huddles, invite the newest member to speak first.\n4. Ask your information team whether your board reports use SPC charts.\n\n**In a corporate office or start-up:**\n\n1. Use a short written pre-read so people form their own view before the meeting.\n2. Rotate a \"critical evaluator\" role at each project meeting.\n3. Invite one outside person, such as a colleague from another team, to big decisions.\n4. Compare decisions on similar cases now and then to spot noise.\n",
+     "example": "A made-up admin team of five is deciding whether a rise in missed appointments last month means the reminder text service has failed.\n\n1. **Look at the run, not two points.** Kim, the team lead, plots 18 months of missed appointment rates instead of comparing this month with last month. Why: Making data count warns about \"two-point comparisons and traffic light or RAG reports\".\n2. **Check the type of variation.** The new point sits inside the normal range on the chart. Why: acting on it would risk \"attaching significance to natural variation\".\n3. **Score alone first.** Kim asks each person to write down, on their own, whether to change the reminder service and why. Why: course suggestion, to reduce noise and copying.\n4. **Senior voice last.** Kim speaks last. Why: the Red Teaming Handbook says team leaders should avoid stating preferred options early.\n5. **Record the reasons.** The team agrees to keep watching for three more months and notes the reasons. Why: the Green Book asks people to \"record the reason for each rating\".",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Making data count: strengthening your decisions",
+       "url": "https://www.england.nhs.uk/wp-content/uploads/2019/12/making-data-count-strengthening-your-decisions.pdf",
+       "source": "NHS England and NHS Improvement",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 25,
+       "section": "Getting the most from SPC",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Red Teaming Handbook (3rd Edition)",
+       "url": "https://assets.publishing.service.gov.uk/media/61702155e90e07197867eb93/20210625-Red_Teaming_Handbook.pdf",
+       "source": "Ministry of Defence (Development, Concepts and Doctrine Centre)",
+       "cost": "free",
+       "checked": "2026-12-17",
+       "minutes": 15,
+       "section": "Chapter 5 - Decision-taking",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Noise: How to Overcome the High, Hidden Cost of Inconsistent Decision Making",
+       "url": "https://hbr.org/2016/10/noise",
+       "source": "Harvard Business Review",
+       "cost": "paid (see HBR page)",
+       "checked": "2026-12-17",
+       "minutes": 20
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the HBR summary say organisations expect to see in the decisions of their employees?",
+       "kind": "choice",
+       "options": [
+        "Consistency",
+        "Creativity",
+        "Speed",
+        "Disagreement"
+       ],
+       "answer": "Consistency",
+       "explain": "It says organisations expect to see consistency in the decisions of their employees, but humans are unreliable."
+      },
+      {
+       "question": "Which two approaches to data did NHS England's first Making data count guide expose as limited?",
+       "kind": "choice",
+       "options": [
+        "Two-point comparisons and traffic light or RAG reports",
+        "SPC charts and run charts",
+        "Surveys and interviews",
+        "Audits and inspections"
+       ],
+       "answer": "Two-point comparisons and traffic light or RAG reports",
+       "explain": "The guide says the first guide exposed the limitations of two-point comparisons and traffic light or RAG reports."
+      },
+      {
+       "question": "What does Making data count call attaching significance to natural variation?",
+       "kind": "choice",
+       "options": [
+        "Tampering",
+        "Assurance",
+        "Benchmarking",
+        "Smoothing"
+       ],
+       "answer": "Tampering",
+       "explain": "It warns of a risk of tampering by attaching significance to natural variation."
+      },
+      {
+       "question": "Which of these is a condition the Red Teaming Handbook says makes groupthink likely?",
+       "kind": "choice",
+       "options": [
+        "A high degree of group cohesiveness",
+        "A team with outside experts",
+        "A leader who speaks last",
+        "Written pre-reads"
+       ],
+       "answer": "A high degree of group cohesiveness",
+       "explain": "The handbook lists high group cohesiveness, stressful situational factors and a lack of impartial leadership."
+      },
+      {
+       "question": "What does mindguarding say team leaders should avoid, especially early in the process?",
+       "kind": "choice",
+       "options": [
+        "Expressing clearly preferred options or opinions",
+        "Inviting outside experts",
+        "Recording reasons",
+        "Asking questions"
+       ],
+       "answer": "Expressing clearly preferred options or opinions",
+       "explain": "The handbook says team leaders should avoid expressing clearly preferred options or opinions, especially early."
+      },
+      {
+       "question": "What does the Green Book say practitioners must record for each rating in an options workshop?",
+       "kind": "choice",
+       "options": [
+        "The reason, in a brief paragraph",
+        "Only the score",
+        "The names of people who disagreed",
+        "Nothing"
+       ],
+       "answer": "The reason, in a brief paragraph",
+       "explain": "It says practitioners must record the reason for each rating in a brief paragraph, explaining evidence, assumptions and sources."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "You will chair a team decision next week. Write the six decision hygiene steps you will use and one sentence on how you will stop groupthink.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 30,
+     "details": "This test covers fast and slow thinking, the main biases (anchoring, confirmation, availability, status quo, sunk costs and optimism), and noise, groupthink and decision hygiene. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 1 capstone: a bias and noise check on a real decision",
+       "instructions": "Choose a decision your team made or is about to make (or use a made-up one, such as moving clinic letters to a new template). Write one page that covers: whether it needed fast or slow thinking and why, using the Red Teaming Handbook; two biases that could affect it and one check for each; one way noise or natural variation in data could mislead it, using Making data count; and how you would run the meeting to avoid groupthink. Use made-up names and figures only.",
+       "doneWhen": "The page covers all four parts, cites a source for each, and uses no real names or patient data.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the Red Teaming Handbook call fast, intuitive thinking?",
+       "kind": "choice",
+       "options": [
+        "System one thinking",
+        "System two thinking",
+        "Red team thinking",
+        "Groupthink"
+       ],
+       "answer": "System one thinking",
+       "explain": "The handbook calls fast, intuitive thinking system one thinking.",
+       "topic": "Fast and slow thinking at work"
+      },
+      {
+       "question": "When can problems arise with system one thinking, according to the handbook?",
+       "kind": "choice",
+       "options": [
+        "When it is used for complex and consequential problems",
+        "When it is used for everyday decisions",
+        "Never",
+        "Only at night"
+       ],
+       "answer": "When it is used for complex and consequential problems",
+       "explain": "The handbook says problems arise when system one is used for more complex and consequential problems.",
+       "topic": "Fast and slow thinking at work"
+      },
+      {
+       "question": "Which pressure does the handbook describe as being more influenced by those who hold formal or informal power?",
+       "kind": "choice",
+       "options": [
+        "Authority",
+        "Consensus",
+        "Reciprocity",
+        "Scarcity"
+       ],
+       "answer": "Authority",
+       "explain": "The handbook defines authority this way.",
+       "topic": "Fast and slow thinking at work"
+      },
+      {
+       "question": "According to the handbook, what do people tend to prefer when a problem is framed in terms of gains?",
+       "kind": "choice",
+       "options": [
+        "Sure gains",
+        "Big risks",
+        "No decision",
+        "Losses"
+       ],
+       "answer": "Sure gains",
+       "explain": "The handbook says people tend to prefer sure gains.",
+       "topic": "Fast and slow thinking at work"
+      },
+      {
+       "question": "What does the handbook say the red team mindset is very similar to?",
+       "kind": "choice",
+       "options": [
+        "Critical thinking",
+        "Project management",
+        "Accounting",
+        "Negotiation"
+       ],
+       "answer": "Critical thinking",
+       "explain": "It says the concept of a red team mindset is very similar to critical thinking.",
+       "topic": "Fast and slow thinking at work"
+      },
+      {
+       "question": "What does the Green Book say practitioners have a duty to provide to decision makers?",
+       "kind": "choice",
+       "options": [
+        "Objective, honest and impartial advice",
+        "The cheapest option only",
+        "A single number",
+        "Political views"
+       ],
+       "answer": "Objective, honest and impartial advice",
+       "explain": "The Green Book says practitioners have a duty to provide objective, honest and impartial advice.",
+       "topic": "Fast and slow thinking at work"
+      },
+      {
+       "question": "What can a strong concentration on internal considerations during planning lead to, according to the handbook?",
+       "kind": "choice",
+       "options": [
+        "Failing to give sufficient consideration to external factors",
+        "Better supplier relationships",
+        "Lower costs",
+        "Faster decisions with no risk"
+       ],
+       "answer": "Failing to give sufficient consideration to external factors",
+       "explain": "The handbook warns about this in its section on planning.",
+       "topic": "Fast and slow thinking at work"
+      },
+      {
+       "question": "In the handbook's definition, what acts like an anchor?",
+       "kind": "choice",
+       "options": [
+        "The prompt",
+        "The final answer",
+        "The budget holder",
+        "The deadline"
+       ],
+       "answer": "The prompt",
+       "explain": "It says the prompt acts like an anchor.",
+       "topic": "Biases that bend judgement"
+      },
+      {
+       "question": "Which mental shortcut recalls the most available answer?",
+       "kind": "choice",
+       "options": [
+        "The availability heuristic",
+        "Anchoring",
+        "Confirmation bias",
+        "Mindguarding"
+       ],
+       "answer": "The availability heuristic",
+       "explain": "The handbook defines the availability heuristic this way.",
+       "topic": "Biases that bend judgement"
+      },
+      {
+       "question": "How does the handbook define status quo bias?",
+       "kind": "choice",
+       "options": [
+        "A preference for the current or past state of affairs",
+        "A love of change",
+        "A fear of numbers",
+        "A preference for outside experts"
+       ],
+       "answer": "A preference for the current or past state of affairs",
+       "explain": "That is the handbook's glossary definition.",
+       "topic": "Biases that bend judgement"
+      },
+      {
+       "question": "Which tendency does the handbook describe as an inability to notice that an original plan is no longer appropriate?",
+       "kind": "choice",
+       "options": [
+        "Plan continuation bias",
+        "Loss aversion",
+        "Anchoring",
+        "Framing"
+       ],
+       "answer": "Plan continuation bias",
+       "explain": "The handbook lists plan continuation bias with this meaning.",
+       "topic": "Biases that bend judgement"
+      },
+      {
+       "question": "According to the Green Book, what is typically true of the time taken to deliver an intervention?",
+       "kind": "choice",
+       "options": [
+        "It is typically longer than originally anticipated",
+        "It is typically shorter",
+        "It is always exactly as planned",
+        "It cannot be estimated"
+       ],
+       "answer": "It is typically longer than originally anticipated",
+       "explain": "The Green Book lists this as one effect of optimism bias.",
+       "topic": "Biases that bend judgement"
+      },
+      {
+       "question": "When should the generic percentages in the optimism bias guidance be used?",
+       "kind": "choice",
+       "options": [
+        "In the absence of more robust evidence",
+        "Always, even with better evidence",
+        "Only for private companies",
+        "Never"
+       ],
+       "answer": "In the absence of more robust evidence",
+       "explain": "The guidance says its percentages should be used in the absence of more robust evidence.",
+       "topic": "Biases that bend judgement"
+      },
+      {
+       "question": "What upper bound does the HM Treasury table give for works duration on Equipment/Development projects?",
+       "kind": "choice",
+       "options": [
+        "54%",
+        "200%",
+        "4%",
+        "10%"
+       ],
+       "answer": "54%",
+       "explain": "The table gives 54% for works duration and 200% for capital expenditure as upper bounds.",
+       "topic": "Biases that bend judgement"
+      },
+      {
+       "question": "Which group does the Green Book say it is for, beyond economists?",
+       "kind": "choice",
+       "options": [
+        "All those involved in spending proposals",
+        "Only ministers",
+        "Only auditors",
+        "Only the private sector"
+       ],
+       "answer": "All those involved in spending proposals",
+       "explain": "The Green Book says it is not just for economists but for all those involved in spending proposals.",
+       "topic": "Biases that bend judgement"
+      },
+      {
+       "question": "What is the main difference between bias and noise in this course?",
+       "kind": "choice",
+       "options": [
+        "Bias pushes judgements one way; noise is unwanted variation between judgements",
+        "They are the same thing",
+        "Noise only affects computers",
+        "Bias only affects data"
+       ],
+       "answer": "Bias pushes judgements one way; noise is unwanted variation between judgements",
+       "explain": "The lesson defines noise as unwanted variation where different people reach different answers on the same case.",
+       "topic": "Noise, groupthink and decision hygiene"
+      },
+      {
+       "question": "What does Making data count say wide process limits indicate?",
+       "kind": "choice",
+       "options": [
+        "A process or system that is volatile and unreliable",
+        "A perfect process",
+        "A data error",
+        "A new target"
+       ],
+       "answer": "A process or system that is volatile and unreliable",
+       "explain": "The guide says wide process limits indicate a volatile and unreliable process or system.",
+       "topic": "Noise, groupthink and decision hygiene"
+      },
+      {
+       "question": "How does Making data count describe special cause variation?",
+       "kind": "choice",
+       "options": [
+        "Unusual patterns unlikely to have arisen by chance",
+        "Normal daily ups and downs",
+        "Errors in typing",
+        "Seasonal targets"
+       ],
+       "answer": "Unusual patterns unlikely to have arisen by chance",
+       "explain": "It describes special cause variation as unusual patterns that are unlikely to have arisen by chance.",
+       "topic": "Noise, groupthink and decision hygiene"
+      },
+      {
+       "question": "Which of these is a problem the handbook says groupthink causes?",
+       "kind": "choice",
+       "options": [
+        "Illusions of unanimity within the group",
+        "Too many options",
+        "Slow emails",
+        "High staff turnover"
+       ],
+       "answer": "Illusions of unanimity within the group",
+       "explain": "The handbook lists illusions of unanimity, pressure to conform and self-censorship.",
+       "topic": "Noise, groupthink and decision hygiene"
+      },
+      {
+       "question": "Which mindguarding step does the handbook give for team members?",
+       "kind": "choice",
+       "options": [
+        "Discuss ideas with trusted people outside of the group",
+        "Never speak in meetings",
+        "Always agree with the leader",
+        "Vote in secret only"
+       ],
+       "answer": "Discuss ideas with trusted people outside of the group",
+       "explain": "The handbook says team members should be encouraged to discuss ideas with trusted people outside of the group.",
+       "topic": "Noise, groupthink and decision hygiene"
+      },
+      {
+       "question": "In this course's decision hygiene checklist, who should speak last?",
+       "kind": "choice",
+       "options": [
+        "The most senior person",
+        "The newest member",
+        "The note taker",
+        "Nobody"
+       ],
+       "answer": "The most senior person",
+       "explain": "The checklist says let the most senior person speak last, in line with the handbook's advice that leaders avoid stating preferences early.",
+       "topic": "Noise, groupthink and decision hygiene"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

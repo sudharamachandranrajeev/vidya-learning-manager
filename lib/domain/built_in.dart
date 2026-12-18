@@ -240,6 +240,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/epr-trainer/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Conscious decision-making at work',
+    about: 'Spot bias and noise, use options appraisal, weighted criteria and pre-mortems, check data and AI before relying on it, and choose a career path with a clear head.',
+    modules: [
+      'assets/plans/decision-making/module-1.json',
+      'assets/plans/decision-making/module-2.json',
+      'assets/plans/decision-making/module-3.json',
+      'assets/plans/decision-making/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,
