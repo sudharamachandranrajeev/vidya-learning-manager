@@ -1,0 +1,804 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Confidence, presence and influence",
+  "goal": "Build grounded confidence, clear writing, calm presence and practical influence at work: speak up in meetings, say no respectfully, write plain-English briefings and decision papers, present accessible visuals to senior stakeholders, handle pushback and negotiate on interests, and adapt across UK public sector, corporate and German workplaces.",
+  "overview": {
+   "job": "Anyone stepping up into meetings, briefings, stakeholder work or cross-team roles, in the NHS, HSC, public sector, corporate or start-up settings",
+   "personSpec": [
+    "Manages speaking nerves with evidence-based thinking, grounding and breathing steps",
+    "Communicates assertively, says no briefly and handles criticism without getting defensive",
+    "Speaks up constructively in meetings and practises active listening",
+    "Writes plain-English emails, briefings, main points and objective decision papers",
+    "Presents with calm vocal and non-verbal presence using clear, accessible charts",
+    "Maps stakeholders, handles pushback early, negotiates with BATNA and adapts across UK and German norms"
+   ],
+   "entryLevel": "No prior leadership or presenting experience needed. Helpful if you already attend team meetings or write work emails.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Practise one skill a week in real meetings: lead with your headline in emails, write a 5-bullet main-points box on a monthly tracker, ask one prepared question per meeting, and run a small stakeholder map before proposing a process change.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Clear messages, briefings and decision papers",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers plain English and clear tone, structuring messages, headings and summaries for busy readers, and writing concise briefings, main points and decision-ready papers. It uses GOV.UK content and publishing guidance, the Office for National Statistics (ONS) Service Manual, the NHS digital service manual, HM Treasury's Green Book (2026), Cabinet Office and Disability Unit accessible communication guidance, and the QSIR Report on progress tool. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Plain English and clear tone",
+     "minutes": 70,
+     "outcomes": [
+      "Explain why plain English is preferred by specialists as well as general readers.",
+      "Apply GOV.UK, ONS and NHS rules on short sentences, active voice and contractions.",
+      "Distinguish clear requirements (\"must\", \"need\", \"can\") and neutral, factual tone.",
+      "Rewrite wordy or jargon-heavy workplace messages into plain English."
+     ],
+     "keyTerms": [
+      {
+       "term": "Plain English",
+       "definition": "Clear language that all readers can understand, using simple, everyday words and short sentences instead of jargon or bureaucratic phrasing (GOV.UK and ONS)."
+      },
+      {
+       "term": "Active voice",
+       "definition": "Writing where the subject performs the action (\"The study showed a trend\"), rather than the passive voice (\"A trend was shown by the study\"). GOV.UK and ONS say it keeps sentences shorter and clearer."
+      },
+      {
+       "term": "Health literacy",
+       "definition": "A person's ability to understand and use information to make decisions about their health (NHS digital service manual)."
+      },
+      {
+       "term": "Negative contraction",
+       "definition": "Shortened negative words such as \"can't\" or \"don't\". GOV.UK and NHS guides advise avoiding them because users can misread them as the opposite of what they say."
+      },
+      {
+       "term": "Tone of voice",
+       "definition": "How writing sounds to the reader. GOV.UK describes its tone as specific, informative, clear and concise, brisk (not terse), human, serious (not pompous) and emotionless."
+      }
+     ],
+     "details": "## Why plain English works even for senior specialists\n\nGOV.UK's [Use clear language](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-language/) guide states: \"Plain English is mandatory for all of GOV.UK.\" It cites adult literacy data showing:\n\n- \"1 in 6 adults in England have very poor literacy skills\"\n- \"1 in 4 adults in Scotland experience challenges due to their lack of literacy skills\"\n- \"1 in 8 adults in Wales lack basic literacy skills\"\n- \"1 in 5 adults in Northern Ireland have very poor literacy skills\"\n\nIt adds a crucial finding for corporate and executive writing: research into specialist legal language found that \"80% of people preferred sentences written in clear English – and the more complex the issue, the greater that preference\", and \"the more educated the person and the more specialist their knowledge, the greater their preference for plain English\". The ONS [Plain language](https://service-manual.ons.gov.uk/content/writing-for-users/plain-language) page and NHS [How we write](https://service-manual.nhs.uk/content/how-we-write) page highlight the same research.\n\nIn healthcare, clarity also protects safety. The NHS [Health literacy](https://service-manual.nhs.uk/content/health-literacy) page reports: \"more than 4 in 10 adults struggle with health content for the public\" and \"more than 6 in 10 adults struggle with health content that includes numbers and statistics\". It estimates that health literacy-related problems \"account for up to 5% of national health spending.\"\n\n## Core plain English habits\n\nAcross GOV.UK, ONS and NHS guidance, the rules align closely:\n\n- **Choose short, everyday words.** GOV.UK says: \"Use 'buy' instead of 'purchase', 'help' instead of 'assist', and 'about' instead of 'approximately'.\"\n- **Explain specialist terms once.** If you must use a technical term, explain it in plain English on first use. NHS says: \"We use a plain English term first, then the medical term. Example: piles (haemorrhoids).\"\n- **Use active voice.** GOV.UK explains it \"is more direct and puts the focus on the user and the action they need to take.\"\n- **Keep sentences and paragraphs short.** GOV.UK says: \"Paragraphs should have no more than 5 sentences each\" and \"Try to split up sentences that are over 25 words long.\" The NHS guide is even tighter: \"We use short sentences of up to 20 words. We use short paragraphs of up to 3 sentences.\"\n- **Aim for low reading age.** NHS aims for \"a reading age of 9 to 11 years old\" (or 11 to 14 for complex medical text). ONS states: \"We should aim for a reading age of nine years because research shows that even expert users prefer plain language and content that they can scan easily.\"\n- **Be consistent.** ONS warns: \"Choose one way to describe each idea and use it consistently.\"\n- **Watch contractions.** GOV.UK and NHS allow positive contractions (\"you'll\"), but warn against negative contractions (\"can't\", \"don't\") and forms like \"should've\" or \"could've\".\n- **Make obligations precise.** GOV.UK distinguishes: use `\"must\"` for a legal requirement, `\"need\"` for a legal requirement that is administrative or part of a process without criminal repercussions, and `\"can\"` for optional actions.\n\n## Check readability safely\n\nBoth ONS ([Plain language](https://service-manual.ons.gov.uk/content/writing-for-users/plain-language)) and GOV.UK mention readability editors, but ONS adds an essential data-safety warning: \"Do not paste sensitive information or unpublished data into Hemingway – it is not a secured or encrypted platform.\" For sensitive or unpublished work, use built-in Microsoft Word Editor Document stats (Flesch Reading Ease and Flesch-Kincaid Grade Level) instead.\n\n## Setting the right tone\n\nGOV.UK's [Use the right tone](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/right-tone/) describes a professional, grounded tone as:\n\n- \"specific\"\n- \"informative\"\n- \"clear and concise\"\n- \"brisk, but not terse\"\n- \"serious but not pompous\"\n- \"emotionless – adjectives can be subjective and make the text sound more emotive and like spin\"\n\nIt also advises: address the reader as `\"you\"` where possible, use gender-neutral third person (`\"they\"`), \"Do not use block capitals for large amounts of text\", and spell out who `\"we\"` is before using it.\n\n## Why it matters for jobs\n\n- GOV.UK shows that even senior specialists prefer plain English when reading complex material — writing simply signals clarity of thought, not simplicity of mind. See [Use clear language](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-language/).\n- Course note: the built-in course *Corporate essentials and workplace awareness* introduces plain English basics; here the focus is on executive tone, precision and writing that busy leaders act on.\n- Course suggestion: if you learned English in an academic or engineering setting, try trimming filler phrases like \"please find attached herewith\" or \"in order to facilitate\". Readers respond faster to direct verbs.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Replace internal acronyms on first use in every email or update to another team.\n2. Check patient-facing or staff instructions for negative contractions: write \"do not\" instead of \"don't\".\n3. Use Microsoft Word's built-in readability check for sensitive drafts — never paste patient or unpublished trust data into public web tools.\n\n**In a corporate office or start-up:**\n\n1. Cut nominalisations (\"-ion\" and \"-ment\" words that stretch sentences): change \"reach a decision\" to \"decide\", \"give assistance\" to \"help\".\n2. Strip subjective hype words (\"huge\", \"amazing\", \"easy\") and replace them with facts or numbers.\n3. Name exact owners using active voice: \"Finance approves the invoice by Friday\", not \"The invoice will be approved.\"\n\n**German or EU angle (course suggestion):**\n\n1. In cross-border teams where English is a shared second language, plain English removes idioms and hidden meaning. Short active sentences also align well with German expectations for factual, direct communication (see Module 4).",
+     "example": "A made-up operations coordinator, Tom, drafts an email about a rota spreadsheet update. First draft (41 words, passive, jargon, negative contraction):\n\"Please be advised that in order to facilitate optimisation of clinic utilisation metrics, it is imperative that the updated spreadsheet template is populated by all administrative personnel and you shouldn't utilise the legacy workbook which will be decommissioned approximately next Friday.\"\n\n1. **Cut formal filler and buzzwords.** Replace \"facilitate optimisation\", \"populate\", \"utilise\", \"approximately\". Why: GOV.UK advises short everyday words and cutting \"-ion\" words.\n2. **Switch to active voice.** Put the team doing the action first. Why: GOV.UK and ONS say active voice makes actions clear.\n3. **Expand negative contractions and name exact dates.** Change \"shouldn't\" to \"do not\" and \"approximately next Friday\" to a date. Why: GOV.UK and NHS rules.\n4. **Split into short sentences.**\nRewritten (34 words, 3 short sentences):\n\"From Friday 8 January, use the new rota spreadsheet template. Do not enter data in the old workbook after Thursday 7 January. Email me by Wednesday if you need help moving your team's rows.\"",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Use clear language",
+       "url": "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-language/",
+       "source": "Government Digital Service (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Write clearly for specialists too; Use the active voice",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Use the right tone",
+       "url": "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/right-tone/",
+       "source": "Government Digital Service (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Use the right tone",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "How we write",
+       "url": "https://service-manual.nhs.uk/content/how-we-write",
+       "source": "NHS England (NHS digital service manual)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Clear; Concise",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Plain language",
+       "url": "https://service-manual.ons.gov.uk/content/writing-for-users/plain-language",
+       "source": "Office for National Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Write simply; Editing tools",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Health literacy",
+       "url": "https://service-manual.nhs.uk/content/health-literacy",
+       "source": "NHS England (NHS digital service manual)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "What is health literacy?"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to GOV.UK and ONS, what share of people preferred sentences written in plain English in research on specialist legal language?",
+       "kind": "choice",
+       "options": [
+        "80%",
+        "20%",
+        "45%",
+        "50%"
+       ],
+       "answer": "80%",
+       "explain": "GOV.UK and ONS report 80% preferred clear English, with an even stronger preference among specialists."
+      },
+      {
+       "question": "Which sentence-length guideline does the NHS digital service manual give?",
+       "kind": "choice",
+       "options": [
+        "Up to 20 words per sentence and up to 3 sentences per paragraph",
+        "Up to 45 words per sentence and up to 10 sentences per paragraph",
+        "Exactly 10 words per sentence",
+        "No limit as long as bold text is used"
+       ],
+       "answer": "Up to 20 words per sentence and up to 3 sentences per paragraph",
+       "explain": "NHS How we write specifies short sentences of up to 20 words and paragraphs of up to 3 sentences."
+      },
+      {
+       "question": "Why do GOV.UK and the NHS advise avoiding negative contractions like \"can't\" and \"don't\"?",
+       "kind": "choice",
+       "options": [
+        "Many users find them hard to read or misread them as the opposite",
+        "They make emails too short for managers",
+        "Screen readers refuse to read apostrophes",
+        "They are legally banned in contracts"
+       ],
+       "answer": "Many users find them hard to read or misread them as the opposite",
+       "explain": "Both guides advise writing \"do not\" or \"cannot\" to prevent misreading."
+      },
+      {
+       "question": "According to GOV.UK, which word should you use for a legal requirement that is administrative or part of a process with no criminal repercussions?",
+       "kind": "choice",
+       "options": [
+        "need",
+        "must",
+        "may be able to",
+        "please"
+       ],
+       "answer": "need",
+       "explain": "GOV.UK says use \"must\" for legal requirements, \"need\" for legal requirements that are administrative or process steps without criminal repercussions, and \"can\" for optional actions."
+      },
+      {
+       "question": "What warning does ONS give about checking unpublished or sensitive drafts with the Hemingway Editor website?",
+       "kind": "choice",
+       "options": [
+        "Do not paste sensitive or unpublished data into it because it is not secured or encrypted",
+        "Only use it on Friday afternoons",
+        "Paste only numerical tables into it",
+        "It is required for all confidential NHS files"
+       ],
+       "answer": "Do not paste sensitive or unpublished data into it because it is not secured or encrypted",
+       "explain": "ONS recommends using Microsoft Word's built-in readability statistics for sensitive or unpublished drafts."
+      },
+      {
+       "question": "According to the NHS health literacy page, roughly how many adults struggle with health content that includes numbers and statistics?",
+       "kind": "choice",
+       "options": [
+        "More than 6 in 10 adults",
+        "About 1 in 10 adults",
+        "About 2 in 10 adults",
+        "Fewer than 1 in 20 adults"
+       ],
+       "answer": "More than 6 in 10 adults",
+       "explain": "NHS Health literacy reports more than 4 in 10 struggle with health content, and more than 6 in 10 struggle with numbers and statistics."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Rewrite this paragraph into 3 short active sentences (each under 20 words) with no negative contractions or jargon: \"Consideration should be given by all staff to the implementation of the revised procurement checklist, and it shouldn't be forgotten that approximately three approvals are required prior to any purchase being executed.\"",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Structure, headings and summaries for busy readers",
+     "minutes": 70,
+     "outcomes": [
+      "Explain how people scan digital messages and reports (F pattern and layer cake pattern).",
+      "Front-load key information using the inverted pyramid model.",
+      "Write clear, concise, descriptive titles, headings and 160-character summaries.",
+      "Format emails and documents cleanly for accessibility (alignment, bold, italics and sentence case)."
+     ],
+     "keyTerms": [
+      {
+       "term": "Frontloading",
+       "definition": "Putting the most important information at the start of each document, section, paragraph and sentence so scanning readers see it immediately (GOV.UK and ONS)."
+      },
+      {
+       "term": "Inverted pyramid",
+       "definition": "Ordering content by importance: must-have information first, then context that aids understanding, then helpful but non-essential detail (ONS and GOV.UK)."
+      },
+      {
+       "term": "F pattern",
+       "definition": "A scanning habit where readers look across the top of a page, then down the left side, reading further across only when they spot relevant words (GOV.UK and ONS)."
+      },
+      {
+       "term": "Layer cake pattern",
+       "definition": "Scanning only headings and subheadings to decide which section to read further (ONS)."
+      },
+      {
+       "term": "Sentence case",
+       "definition": "Capitalising only the first word and proper nouns, used for titles and headings in NHS and ONS style guides."
+      }
+     ],
+     "details": "## How busy people actually read\n\nBoth GOV.UK ([Create a clear structure](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-structure/)) and ONS ([How people read online](https://service-manual.ons.gov.uk/content/writing-for-users/how-people-read-online)) cite a striking reality for anyone emailing senior stakeholders: readers only read \"20 to 28% of text on a webpage\" (ONS says \"around 28%\"). And on phones or tablets, ONS notes \"80% of users on a phone or tablet do not scroll past the first quarter of a release.\"\n\nONS describes five common scanning patterns:\n\n- **F pattern:** \"users scan down the left-hand side of a page\" and read across once something catches their eye.\n- **Layer cake pattern:** \"users only scan headings and subheadings to decide which section of text they want to read further.\"\n- **Spotted pattern:** scanning for stand-out elements like links or formatted text.\n- **Bypassing pattern:** skipping text that looks repetitive or unhelpful.\n- **Exhaustive review pattern:** re-reading closely when content is confusing or hard to find.\n\n## Frontload with the inverted pyramid\n\nGOV.UK ([Create a clear structure](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-structure/)) advises: \"Put the most important information first.\" It calls tapering down to smaller details the \"inverted pyramid\" approach.\n\nONS ([Structuring content](https://service-manual.ons.gov.uk/content/writing-for-users/structuring-content)) breaks the inverted pyramid into three clear layers:\n\n1. \"Information that users must have to make the release valuable.\"\n2. \"Information that adds to the user's understanding of the content.\"\n3. \"Information that is helpful, but not essential.\"\n\n## Writing headings, titles and summaries that work\n\nGood headings carry readers straight to what they need. GOV.UK says headings should be:\n\n- **descriptive:** \"avoid generic headings like 'Introduction'\"\n- **frontloaded:** key words first\n- **active:** start with a verb where helpful (e.g. \"Apply for a driving licence\")\n- **not questions:** \"they're hard to frontload and users want answers, not questions\"\n\nONS ([Structuring content](https://service-manual.ons.gov.uk/content/writing-for-users/structuring-content)) adds: do not \"skip a heading level (for example, do not jump from H2 to H4), as screen reader users may navigate content using heading levels\".\n\nFor **document titles and email subjects**, GOV.UK ([Write clear titles](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-titles/)) recommends keeping titles \"65 characters or less (including spaces)\", making them unique, descriptive, and free of content-type clutter like \"guidance\".\n\nFor **short summaries**, GOV.UK ([Write clear summaries](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/summaries/)) advises: \"Keep all summaries to 160 characters, including spaces\", \"Summaries should end with a full stop\", and avoid redundant openers like \"this consultation is about…\". And GOV.UK adds in its structure guide: \"Do not repeat the summary in the first paragraph.\"\n\n## Clean formatting helps every reader\n\nThe NHS [Formatting](https://service-manual.nhs.uk/content/formatting) and [Punctuation](https://service-manual.nhs.uk/content/punctuation) guides give simple formatting rules that also apply to emails, briefs and Word reports:\n\n- **Left-align text:** \"Left-align text in English.\" Justified margins are harder for people with cognitive differences or screen magnifiers.\n- **Use bold sparingly:** \"Do not use italics or underlining (except for links, which are underlined by default).\" Screen readers do not announce `<b>`, `<strong>`, `<i>` or `<em>` differently by default.\n- **Use sentence case:** \"We always use sentence case, including for page titles.\"\n- **No footnotes in digital text:** GOV.UK says if information matters, \"include it in the body text. If it's not, leave it out.\"\n\n## Why it matters for jobs\n\n- Busy managers scan emails and reports on laptops and phones just like web users. Putting your main message or ask in the first two lines makes it far more likely to be read and acted on. See [How people read online](https://service-manual.ons.gov.uk/content/writing-for-users/how-people-read-online).\n- Course suggestion: writing a clear, under-65-character email subject line (e.g. \"Decision needed by Thu 14 May: temp cover for clinic B\", 54 chars) immediately sets you apart as organised and respectful of senior colleagues' time.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Lead every briefing email with the single action or update in line 1, followed by date and owner.\n2. Left-align Word SOPs and team guides, use proper Heading 1 / Heading 2 styles (no skipped levels), and keep headings in sentence case.\n3. Replace generic headings like \"Background\" or \"Overview\" with informative ones like \"Clinic waiting list rose 12% in Q2\".\n\n**In a corporate office or start-up:**\n\n1. Write a 1–2 sentence TL;DR summary (under 160 characters where possible) at the top of project updates, and do not repeat it word for word in paragraph 1.\n2. Keep Slack/Teams messages scannable with short bullet lists instead of walls of text.\n3. Check every document before sending: zero ALL-CAPS blocks, bold only on UI buttons or short list lead-ins.\n\n**German or EU angle (course suggestion):**\n\n1. German business readers appreciate structured, clearly numbered emails with exact action points and deadlines up front. A clean inverted-pyramid layout fits well without needing long warm-up paragraphs.",
+     "example": "A made-up project support officer, Hannah, needs to send a team update about a go-live room change. Old subject line: `Important Update Regarding Upcoming Training Sessions (Please Read)` (67 chars, vague, redundant).\n\n1. **Fix the title / subject.** `Action needed: Thursday EPR training moved to Room 4B` (53 chars — under 65, frontloaded, concrete). Why: GOV.UK Write clear titles.\n2. **Write a crisp top summary.** `Thursday's 10:00 EPR training moves from Room 2A to Room 4B. Confirm your attendance by 16:00 Wednesday.` (104 chars, ends with full stop). Why: GOV.UK Write clear summaries (under 160 chars, active).\n3. **Apply inverted pyramid + clear headings.**\n   - Heading: `Confirm your place by Wednesday 16:00` (must-have action)\n   - Heading: `Why the room changed` (context)\n   - Heading: `Room 4B directions and parking` (helpful, non-essential)\nWhy: ONS Structuring content and GOV.UK clear headings (descriptive, active, not questions).\n4. **Check formatting.** Left-aligned, sentence case, no italics or ALL CAPS, no repeated summary in line 1. Why: NHS Formatting and Punctuation.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Create a clear structure for your content",
+       "url": "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-structure/",
+       "source": "Government Digital Service (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Frontload your content; Break up the text with headings",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "How people read online",
+       "url": "https://service-manual.ons.gov.uk/content/writing-for-users/how-people-read-online",
+       "source": "Office for National Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "How users scan online content; Mobile devices",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Write clear titles",
+       "url": "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-titles/",
+       "source": "Government Digital Service (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Keep your title short, where possible",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Write clear summaries",
+       "url": "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/summaries/",
+       "source": "Government Digital Service (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Keep your summary short",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Formatting",
+       "url": "https://service-manual.nhs.uk/content/formatting",
+       "source": "NHS England (NHS digital service manual)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Aligning text; Bold, italics and underlining; Headings",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to GOV.UK, roughly what percentage of text on a webpage do most people read?",
+       "kind": "choice",
+       "options": [
+        "20 to 28%",
+        "75 to 90%",
+        "50 to 60%",
+        "95 to 100%"
+       ],
+       "answer": "20 to 28%",
+       "explain": "GOV.UK cites 20 to 28%, and ONS says around 28%."
+      },
+      {
+       "question": "What is the \"layer cake pattern\" described by ONS?",
+       "kind": "choice",
+       "options": [
+        "Scanning only headings and subheadings to pick which section to read",
+        "Reading every paragraph from top to bottom twice",
+        "Skipping headings completely and reading footnotes first",
+        "Reading only the final sentence of a report"
+       ],
+       "answer": "Scanning only headings and subheadings to pick which section to read",
+       "explain": "ONS says the layer cake pattern is when users scan only headings and subheadings."
+      },
+      {
+       "question": "What maximum character count (including spaces) does GOV.UK recommend for titles?",
+       "kind": "choice",
+       "options": [
+        "65 characters or less",
+        "20 characters or less",
+        "160 characters or less",
+        "250 characters or less"
+       ],
+       "answer": "65 characters or less",
+       "explain": "GOV.UK recommends 65 characters or less for titles (and 160 characters for summaries)."
+      },
+      {
+       "question": "According to GOV.UK, what should you avoid doing with section headings?",
+       "kind": "choice",
+       "options": [
+        "Writing them as questions or generic labels like \"Introduction\"",
+        "Putting important keywords first",
+        "Using active verbs",
+        "Using H2 and H3 levels cleanly"
+       ],
+       "answer": "Writing them as questions or generic labels like \"Introduction\"",
+       "explain": "GOV.UK says headings should be descriptive, frontloaded, active and not questions."
+      },
+      {
+       "question": "Why does the NHS Formatting guide say to left-align text in English instead of justifying it?",
+       "kind": "choice",
+       "options": [
+        "Some people with cognitive differences struggle with justified text and screen magnifiers may miss text",
+        "Justified text uses more ink when printed",
+        "Left-aligned text hides spelling mistakes",
+        "Microsoft Word does not support justified text"
+       ],
+       "answer": "Some people with cognitive differences struggle with justified text and screen magnifiers may miss text",
+       "explain": "The NHS guide explains both accessibility reasons for left-aligning English text."
+      },
+      {
+       "question": "What does ONS say about heading levels for screen-reader users?",
+       "kind": "choice",
+       "options": [
+        "Do not skip a heading level (for example, do not jump from H2 to H4)",
+        "Start every document at H4",
+        "Put three headings in a row with no text between them",
+        "Use bold text instead of heading styles"
+       ],
+       "answer": "Do not skip a heading level (for example, do not jump from H2 to H4)",
+       "explain": "ONS warns screen reader users navigate by heading levels, so do not skip levels."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Write a subject line (65 characters or fewer), a summary (160 characters or fewer, ending with a full stop) and 3 descriptive non-question headings for a short staff note announcing a new Excel data-entry cut-off time.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Briefings, main points and decision-ready papers",
+     "minutes": 75,
+     "outcomes": [
+      "Write concise \"main points\" bullets using ONS standards (up to 6 bullets, under 25 words each).",
+      "Structure a clear project highlight / progress report using the QSIR tool.",
+      "Explain the advisor's duty to provide objective, honest and impartial advice (Green Book 2026).",
+      "Make standard documents and briefings accessible by default (Cabinet Office / Disability Unit guidance)."
+     ],
+     "keyTerms": [
+      {
+       "term": "Main points",
+       "definition": "The opening section summarising the most important trends and takeaways. ONS user research shows 80% of users only read the main points."
+      },
+      {
+       "term": "Progress report (highlight report)",
+       "definition": "A regular project update asking \"Is the project on track to be delivered on time and if not, what are the blockers preventing this?\" (QSIR Report on progress)."
+      },
+      {
+       "term": "Caveat warning box",
+       "definition": "A single highlighted box used for important data quality caveats or limitations (ONS)."
+      },
+      {
+       "term": "Objective, honest and impartial advice",
+       "definition": "The duty HM Treasury's Green Book (2026) sets for practitioners advising decision makers on options, trade-offs and risks."
+      },
+      {
+       "term": "Accessible standard format",
+       "definition": "Designing your original document simply first — HTML where possible, plain language, concise, minimum 12pt text — so it works for more readers immediately (GOV.UK)."
+      }
+     ],
+     "details": "## Lead every briefing with crisp main points\n\nOn [Writing effective main points and analysis](https://service-manual.ons.gov.uk/content/writing-for-users/writing-main-points-and-analysis), ONS reports a number that every analyst and admin lead should memorise: \"User research tells us that 80% of users only read the main points in a publication.\"\n\nBecause most busy readers stop after the bullets, ONS gives strict writing rules:\n\n- \"Include up to six bullet points, with one trend or point per bullet, to ensure they are concise.\"\n- \"The first bullet point should be the one trend or figure that you want users to focus on or take away from the publication.\"\n- \"Use fewer than 25 words for each bullet, or what you can say in one breath.\"\n- \"Write bullets in a logical order, guiding the user through the data.\"\n- \"avoid including multiple values and percentages in your bullets\"\n- \"If there is no noteworthy change in the data or trend, do not include it.\"\n- Put important quality limits in \"a single warning box for any quality caveats or important messages about the data\".\n\nONS also advises drafting the **main points before writing the full analysis** so your paper builds logically around the takeaway.\n\n## Progress and highlight reports (QSIR)\n\nWhen stakeholders need a regular status brief, the NHS England and NHS Improvement QSIR tool [Report on progress](https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-report-on-progress.pdf) calls progress reports \"also known as highlight reports or checkpoint reports.\" They stop leaders from chasing individual updates and ensure \"a consistent message on status is communicated.\"\n\nThe core question is sharp: \"Is the project on track to be delivered on time and if not, what are the blockers preventing this?\" QSIR lists five essential parts:\n\n- \"When did the actions start and end - were they delivered as planned?\"\n- \"What actions have occurred since the last report?\"\n- \"What actions are planned to take place between now and the next report, when will they take place and what resources are involved?\"\n- \"What are the identified risks and how are these being managed?\"\n- \"What are the potential issues and how are these being mitigated?\"\n\nQSIR notes it also lets a project lead \"seek agreement for changes to the project brief ie change in project scope.\"\n\n## Writing honest decision papers\n\nHM Treasury's [The Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) defines the purpose of appraisal writing clearly: \"Its purpose is to help decision makers understand the potential impacts and trade-offs of different options, based on robust evidence and analysis.\" And it sets the standard for anyone advising leaders: \"Practitioners have a duty to provide objective, honest and impartial advice to decision makers.\"\n\nCourse note: the built-in course *Conscious decision-making at work* teaches the full options appraisal, Five Case Model and weighted scoring matrix. Here, the takeaway is about **how to present the advice**: state the decision needed, compare options fairly (including trade-offs and risks), avoid hiding downsides, and put the key data caveats in plain sight.\n\n## Make briefings accessible by default\n\nThe Disability Unit and Cabinet Office guidance [Accessible communication formats](https://www.gov.uk/government/publications/inclusive-communication/accessible-communication-formats) (updated 17 June 2026) notes: \"Under the Equality Act 2010, service providers and public bodies are required to make reasonable adjustments to ensure information is accessible to everyone.\" (Course note: Northern Ireland has its own disability equality legislation, separate from the Equality Act 2010.)\n\nBefore producing special alternative formats, it recommends four habits for your standard document:\n\n- \"publish in HTML wherever possible so that your documents use your users' custom browser settings – it can be difficult to make other formats (such as PDFs) easier to read\"\n- \"write in plain language, avoiding acronyms and jargon\"\n- \"make it as concise as possible\"\n- \"design to be as legible as possible, for example using a minimum 12 point text size – consider using 14 point text if the audience includes people with sight loss\"\n\n## Why it matters for jobs\n\n- Leaders remember people who send clean 1-page briefings with the ask at the top, honest caveats, and zero fluff. See [Writing effective main points and analysis](https://service-manual.ons.gov.uk/content/writing-for-users/writing-main-points-and-analysis) and [The Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026).\n- Course suggestion: if you currently maintain spreadsheets or procurement trackers, offering a 5-bullet monthly \"Main points\" box at the top of the report immediately increases your visibility with senior stakeholders.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Put a 3–5 bullet \"Main points\" box (each under 25 words) on top of monthly waiting-list, staffing or go-live reports.\n2. Add one clear \"Data quality caveat\" box if any clinic or dataset is incomplete or provisional.\n3. Use the 5 QSIR progress-report prompts (planned vs done, completed, next actions, risks, issues) for weekly project briefs.\n\n**In a corporate office or start-up:**\n\n1. Structure decision memos cleanly (course suggestion): Decision needed + deadline → Main points (3–6 bullets) → Options & trade-offs → Risks/caveats → Next steps.\n2. Present costs, risks and downsides alongside benefits so executives trust your objectivity.\n3. Use minimum 12pt readable font and avoid sending scanned or locked PDFs where editable text/HTML works.\n\n**German or EU angle (course suggestion):**\n\n1. Decision papers for German stakeholders often benefit from explicit figures, dates, risks and named owners in a crisp written table — circulated *before* the meeting so attendees arrive prepared (see Module 4).",
+     "example": "A made-up procurement coordinator, Priya, sends a 1-page decision brief to a finance manager about switching courier suppliers (all numbers made up for practice).\n\n1. **State the ask at the top.** \"Decision needed by Thursday 12 March: choose Option A (keep current courier) or Option B (regional courier trial).\"\n2. **Write 4 main-point bullets (each under 25 words, one point per bullet).**\n   - \"Option B could cut monthly parcel spend by £420, based on last quarter's 300-parcel volume.\"\n   - \"Option A has a 98% on-time delivery record over the past 12 months.\"\n   - \"Option B's trial quote excludes cold-chain items, which remain with Option A.\"\n   - \"A 6-week trial lets us test Option B on standard parcels with low disruption.\"\nWhy: ONS main-points guidance (lead with key takeaway, under 25 words, avoid stuffing multiple percentages).\n3. **Add one caveat box.** \"Data caveat: Option B's on-time rate comes from vendor references, not our own delivery logs.\"\nWhy: ONS single warning box + Green Book duty for objective, honest and impartial advice.\n4. **Check accessibility.** 12pt sans-serif text, left-aligned, shared as an accessible document rather than a scanned image. Why: Cabinet Office / Disability Unit guidance.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Writing effective main points and analysis",
+       "url": "https://service-manual.ons.gov.uk/content/writing-for-users/writing-main-points-and-analysis",
+       "source": "Office for National Statistics",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Writing your main points; Writing your analysis sections",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Report on progress (QSIR tool)",
+       "url": "https://aqua.nhs.uk/wp-content/uploads/2023/07/qsir-report-on-progress.pdf",
+       "source": "NHS England and NHS Improvement (hosted by Aqua)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "How to use it",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Green Book (2026)",
+       "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+       "source": "HM Treasury",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "What is the Green Book?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Accessible communication formats",
+       "url": "https://www.gov.uk/government/publications/inclusive-communication/accessible-communication-formats",
+       "source": "Disability Unit and Cabinet Office",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "1.1 Maximising accessibility of standard formats",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to ONS user research, what share of users only read the main points in a publication?",
+       "kind": "choice",
+       "options": [
+        "80%",
+        "20%",
+        "45%",
+        "50%"
+       ],
+       "answer": "80%",
+       "explain": "ONS states user research shows 80% of users only read the main points."
+      },
+      {
+       "question": "How many bullet points and words per bullet does ONS recommend for main points?",
+       "kind": "choice",
+       "options": [
+        "Up to six bullets, fewer than 25 words each",
+        "At least twelve bullets, 50 words each",
+        "Three bullets of 80 words each",
+        "No bullets, one long paragraph"
+       ],
+       "answer": "Up to six bullets, fewer than 25 words each",
+       "explain": "ONS says up to six bullet points, one trend per bullet, fewer than 25 words (\"what you can say in one breath\")."
+      },
+      {
+       "question": "What is the ultimate question a QSIR progress report asks?",
+       "kind": "choice",
+       "options": [
+        "Is the project on track to be delivered on time and if not, what are the blockers preventing this?",
+        "Who is to blame for every missed deadline?",
+        "How many slides can we fit into an hour?",
+        "Which department has the largest budget?"
+       ],
+       "answer": "Is the project on track to be delivered on time and if not, what are the blockers preventing this?",
+       "explain": "That exact question is quoted in the QSIR Report on progress tool."
+      },
+      {
+       "question": "What duty does HM Treasury's Green Book (2026) give practitioners advising decision makers?",
+       "kind": "choice",
+       "options": [
+        "To provide objective, honest and impartial advice",
+        "To hide risks from senior managers",
+        "To always recommend the cheapest supplier",
+        "To present only one option with no trade-offs"
+       ],
+       "answer": "To provide objective, honest and impartial advice",
+       "explain": "The Green Book states practitioners have a duty to provide objective, honest and impartial advice to decision makers."
+      },
+      {
+       "question": "What minimum text size does the Disability Unit and Cabinet Office guidance recommend for standard documents?",
+       "kind": "choice",
+       "options": [
+        "12 point (consider 14 point for people with sight loss)",
+        "8 point",
+        "10 point",
+        "24 point"
+       ],
+       "answer": "12 point (consider 14 point for people with sight loss)",
+       "explain": "Section 1.1 recommends a minimum 12 point text size, and considering 14 point for audiences including people with sight loss."
+      },
+      {
+       "question": "How does ONS suggest displaying important quality caveats or data limitations?",
+       "kind": "choice",
+       "options": [
+        "In a single warning box linked to detail",
+        "Hidden in tiny text at the end of an appendix",
+        "Left out completely so readers stay confident",
+        "Repeated in every bullet point"
+       ],
+       "answer": "In a single warning box linked to detail",
+       "explain": "ONS recommends a single warning box for quality caveats or important messages about the data."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Draft a 1-paragraph decision ask, 4 main-point bullets (each under 25 words), and 1 data-caveat warning box for a made-up request to pilot a new digital booking checklist for 4 weeks.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers plain English and clear tone, structure, headings and summaries for busy readers, and writing briefings, main points and decision-ready papers. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 2 capstone: one-page executive decision brief",
+       "instructions": "Write a one-page decision brief for a made-up senior manager recommending a 4-week pilot (for example, a new shared tracker, email template, or handoff checklist). Include: (1) a title of 65 characters or fewer; (2) a summary of 160 characters or fewer ending with a full stop; (3) 4 to 6 ONS-style main-point bullets (under 25 words each, most important first); (4) two balanced options with trade-offs and one caveat warning box; (5) a 5-item QSIR progress-tracking checklist for the pilot; and (6) plain English check: active voice, no negative contractions, left-aligned, 12pt readable structure. Use made-up names and numbers only.",
+       "doneWhen": "All six checks pass, the brief fits on one page, and all names/figures are fictional.",
+       "minutes": 35,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "In GOV.UK's adult literacy summary, what share of adults in Northern Ireland have very poor literacy skills?",
+       "kind": "choice",
+       "options": [
+        "1 in 5 adults",
+        "1 in 20 adults",
+        "1 in 2 adults",
+        "1 in 100 adults"
+       ],
+       "answer": "1 in 5 adults",
+       "explain": "GOV.UK cites 1 in 6 in England, 1 in 4 in Scotland, 1 in 8 in Wales and 1 in 5 in Northern Ireland.",
+       "topic": "Plain English and clear tone"
+      },
+      {
+       "question": "Which word does GOV.UK advise using instead of \"approximately\"?",
+       "kind": "choice",
+       "options": [
+        "about",
+        "circa",
+        "roughly estimated around",
+        "in the vicinity of"
+       ],
+       "answer": "about",
+       "explain": "GOV.UK gives the swaps buy/purchase, help/assist, and about/approximately.",
+       "topic": "Plain English and clear tone"
+      },
+      {
+       "question": "How does the NHS guide handle a necessary medical term that is not commonly known?",
+       "kind": "choice",
+       "options": [
+        "Plain English term first, then the medical term in brackets",
+        "Medical term only, with no explanation",
+        "Medical term in ALL CAPS at the end",
+        "Latin term in italics"
+       ],
+       "answer": "Plain English term first, then the medical term in brackets",
+       "explain": "The NHS example is \"piles (haemorrhoids)\".",
+       "topic": "Plain English and clear tone"
+      },
+      {
+       "question": "Which tone trait is part of GOV.UK's guidance on tone of voice?",
+       "kind": "choice",
+       "options": [
+        "Serious but not pompous",
+        "Full of emotive adjectives and spin",
+        "Written in block capitals for urgency",
+        "Formal and faceless like a machine"
+       ],
+       "answer": "Serious but not pompous",
+       "explain": "GOV.UK lists specific, informative, clear and concise, brisk (not terse), human, serious (not pompous) and emotionless.",
+       "topic": "Plain English and clear tone"
+      },
+      {
+       "question": "Which word does GOV.UK say to use for a legal requirement?",
+       "kind": "choice",
+       "options": [
+        "must",
+        "can",
+        "might consider",
+        "should probably"
+       ],
+       "answer": "must",
+       "explain": "Use \"must\" for legal requirements, \"need\" for legal requirements that are administrative or process steps without criminal repercussions, and \"can\" for optional actions.",
+       "topic": "Plain English and clear tone"
+      },
+      {
+       "question": "According to GOV.UK, what maximum number of sentences should a paragraph have?",
+       "kind": "choice",
+       "options": [
+        "5 sentences (NHS recommends up to 3)",
+        "12 sentences",
+        "20 sentences",
+        "No limit"
+       ],
+       "answer": "5 sentences (NHS recommends up to 3)",
+       "explain": "GOV.UK specifies up to 5 sentences; NHS How we write specifies up to 3 sentences.",
+       "topic": "Plain English and clear tone"
+      },
+      {
+       "question": "What share of mobile or tablet users do not scroll past the first quarter of an ONS release?",
+       "kind": "choice",
+       "options": [
+        "80%",
+        "15%",
+        "35%",
+        "50%"
+       ],
+       "answer": "80%",
+       "explain": "ONS cites research showing 80% of users on a phone or tablet do not scroll past the first quarter.",
+       "topic": "Structure, headings and summaries for busy readers"
+      },
+      {
+       "question": "Which layer comes first in the ONS inverted pyramid?",
+       "kind": "choice",
+       "options": [
+        "Information users must have to make the release valuable",
+        "Background history from ten years ago",
+        "Helpful but non-essential footnotes",
+        "Acknowledgements and appendices"
+       ],
+       "answer": "Information users must have to make the release valuable",
+       "explain": "Layer 1 is must-have info, Layer 2 adds understanding, Layer 3 is helpful but non-essential.",
+       "topic": "Structure, headings and summaries for busy readers"
+      },
+      {
+       "question": "What maximum length does GOV.UK set for summaries (including spaces)?",
+       "kind": "choice",
+       "options": [
+        "160 characters",
+        "65 characters",
+        "500 characters",
+        "1,000 characters"
+       ],
+       "answer": "160 characters",
+       "explain": "GOV.UK says keep all summaries to 160 characters, ending with a full stop.",
+       "topic": "Structure, headings and summaries for busy readers"
+      },
+      {
+       "question": "What does GOV.UK say about repeating the summary in the first paragraph?",
+       "kind": "choice",
+       "options": [
+        "Do not repeat the summary in the first paragraph",
+        "Always copy it word for word twice",
+        "Put it inside a footnote instead",
+        "Put it in italics at the bottom"
+       ],
+       "answer": "Do not repeat the summary in the first paragraph",
+       "explain": "Create a clear structure specifically says: \"Do not repeat the summary in the first paragraph.\"",
+       "topic": "Structure, headings and summaries for busy readers"
+      },
+      {
+       "question": "What does the NHS Formatting guide say about using italics and underlining?",
+       "kind": "choice",
+       "options": [
+        "Do not use italics or underlining (except for links)",
+        "Underline every key point for clarity",
+        "Put all headings in italics",
+        "Use bold and italics together on whole paragraphs"
+       ],
+       "answer": "Do not use italics or underlining (except for links)",
+       "explain": "NHS Formatting reserves underlining for links and uses bold sparingly (e.g. UI elements).",
+       "topic": "Structure, headings and summaries for busy readers"
+      },
+      {
+       "question": "What capitalisation style do NHS and ONS style guides use for titles and headings?",
+       "kind": "choice",
+       "options": [
+        "Sentence case",
+        "Title Case On Every Word",
+        "ALL BLOCK CAPITALS",
+        "all lower case with no capitals"
+       ],
+       "answer": "Sentence case",
+       "explain": "Both guides require sentence case — capitalising only the first word and proper nouns.",
+       "topic": "Structure, headings and summaries for busy readers"
+      },
+      {
+       "question": "When drafting a data briefing or report, what order does ONS recommend?",
+       "kind": "choice",
+       "options": [
+        "Identify trends and write the main points before writing the analysis sections",
+        "Write the appendices first and skip the main points",
+        "Template the main points so only numbers change",
+        "Include every row of the dataset in the text"
+       ],
+       "answer": "Identify trends and write the main points before writing the analysis sections",
+       "explain": "ONS recommends writing fresh main points first, then building analysis sections in the same order.",
+       "topic": "Briefings, main points and decision-ready papers"
+      },
+      {
+       "question": "Which bullet should come first in an ONS-style main points list?",
+       "kind": "choice",
+       "options": [
+        "The one trend or figure you want users to focus on or take away",
+        "The least interesting footnote",
+        "An unchanged metric from last year",
+        "A glossary of every acronym"
+       ],
+       "answer": "The one trend or figure you want users to focus on or take away",
+       "explain": "Lead with the main takeaway and keep each bullet under 25 words.",
+       "topic": "Briefings, main points and decision-ready papers"
+      },
+      {
+       "question": "Which item is one of the five core components of a QSIR progress report?",
+       "kind": "choice",
+       "options": [
+        "What are the identified risks and how are these being managed?",
+        "Personal hobbies of the project team",
+        "Salaries of external consultants",
+        "A list of every email sent that week"
+       ],
+       "answer": "What are the identified risks and how are these being managed?",
+       "explain": "QSIR lists planned vs actual dates, actions completed, next actions/resources, risks and how they are managed, and issues/mitigations.",
+       "topic": "Briefings, main points and decision-ready papers"
+      },
+      {
+       "question": "Why does HM Treasury's Green Book (2026) say appraisal exists?",
+       "kind": "choice",
+       "options": [
+        "To help decision makers understand potential impacts and trade-offs of different options",
+        "To justify a decision already made in secret",
+        "To avoid documenting assumptions",
+        "To produce the longest report possible"
+       ],
+       "answer": "To help decision makers understand potential impacts and trade-offs of different options",
+       "explain": "It is based on robust evidence and analysis, with a duty to provide objective, honest and impartial advice.",
+       "topic": "Briefings, main points and decision-ready papers"
+      },
+      {
+       "question": "Why does the Cabinet Office / Disability Unit guidance prefer HTML over PDF where possible?",
+       "kind": "choice",
+       "options": [
+        "Documents in HTML use users' custom browser settings and other formats can be hard to make readable",
+        "PDFs cannot contain text",
+        "HTML automatically translates into German",
+        "PDFs are illegal for all companies"
+       ],
+       "answer": "Documents in HTML use users' custom browser settings and other formats can be hard to make readable",
+       "explain": "Section 1.1 advises publishing in HTML wherever possible alongside plain language and 12pt+ sizing.",
+       "topic": "Briefings, main points and decision-ready papers"
+      },
+      {
+       "question": "Which law requires service providers and public bodies in Great Britain to make reasonable adjustments for accessible information?",
+       "kind": "choice",
+       "options": [
+        "Equality Act 2010",
+        "Procurement Act 2023",
+        "Data Use and Access Act 2025",
+        "Health and Safety at Work Act 1974"
+       ],
+       "answer": "Equality Act 2010",
+       "explain": "The guidance cites the Equality Act 2010 (course note: Northern Ireland has its own separate disability equality legislation).",
+       "topic": "Briefings, main points and decision-ready papers"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
