@@ -1,0 +1,935 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Working in Germany",
+  "goal": "Prepare a realistic, law-based move from the UK to Germany: check degree recognition, choose the right visa or EU Blue Card route, read German job adverts and employment contracts accurately, and navigate registration, tax, health insurance, pensions and local setup in Nuremberg and Bavaria.",
+  "overview": {
+   "job": "Skilled worker moving from the UK to Germany (for example, IT, ERP, data, engineering, operations or health-tech roles in Bavaria)",
+   "personSpec": [
+    "Distinguishes regulated from non-regulated professions and knows when to use anabin versus a ZAB Statement of Comparability",
+    "Reads the key rules for the EU Blue Card, skilled worker permits, the Opportunity Card (Chancenkarte) and settlement permits",
+    "Uses official German and EU job boards and prepares a German-format application dossier while spotting dubious offers",
+    "Checks a German employment contract against Nachweisgesetz, Probezeit, notice period, working time, leave, sick pay and minimum wage rules",
+    "Plans post-arrival essentials including Anmeldung, Steuer-ID, statutory versus private health insurance, pension contributions and Nuremberg local offices"
+   ],
+   "entryLevel": "No German legal knowledge needed. Aimed at UK-based skilled workers, including those holding a non-EU degree. Basic German helps later, paired with German for work: first steps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours (recognition, Skilled Immigration Act and moving from the UK)\n- Module 2: about 4 hours (EU Blue Card, skilled worker visas, Chancenkarte and settlement)\n- Module 3: about 4 hours (job search, applications, contracts and employee rights)\n- Module 4: about 4 hours (Anmeldung, tax, health insurance, pensions and landing in Nuremberg)\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Run an anabin check on your degree, bookmark the Nuremberg Bürgeramt and Amt für Migration und Integration portals, and pair this course with German for work: first steps and Thriving in different workplaces.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Job search, applications, contracts and employee rights",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module moves from finding real jobs in Germany and Bavaria to understanding German applications, written employment references (§ 109 GewO), employment contracts (Nachweisgesetz, Probezeit, notice periods, fixed-term rules and 2026/2027 minimum wage), and statutory workplace protections (working hours, breaks, rest, annual leave, sick pay and key works-council rights). Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "Finding jobs in Germany and Bavaria (and spotting scams)",
+     "minutes": 55,
+     "outcomes": [
+      "Name the three official international job exchanges recommended by the Federal Employment Agency.",
+      "Use EURES salary benchmarks to sense-check offers for IT, engineering and office roles.",
+      "Identify red flags of dubious job offers and recruitment scams.",
+      "Name key employer sectors across Bavaria and Nuremberg from official portals."
+     ],
+     "keyTerms": [
+      {
+       "term": "Jobsuche (BA)",
+       "definition": "The official online job search of the Federal Employment Agency (only in German) (Federal Employment Agency)."
+      },
+      {
+       "term": "EURES",
+       "definition": "The European Union job exchange and living/working-conditions portal (Federal Employment Agency; European Commission)."
+      },
+      {
+       "term": "Median vs average gross salary",
+       "definition": "In Germany, EURES reports a median gross annual salary of EUR 53,900 and an average of EUR 59,100, showing high top-end salaries pull the average up (EURES)."
+      }
+     ],
+     "details": "## Three official job exchanges\n\nStart with reputable public portals before using unfamiliar boards. On [How can I find a job in Germany?](https://www.arbeitsagentur.de/en/working-in-germany/how-to-find-a-job), the Federal Employment Agency highlights three official job exchanges aimed at applicants from abroad:\n\n1. **Make it in Germany** — the official German Federal Government portal job exchange.\n2. **Federal Employment Agency (BA Jobsuche)** — \"The job search of the Federal Employment Agency (only in German)\".\n3. **EURES** — \"The job exchange of the European Union\".\n\nIn addition, the BA offers free placement support: it checks your documents, tells you what requirements you must meet, and runs free web tutorials on applications and interviews. Its portal notes: \"Our advice and support are free of charge.\"\n\n## Benchmarking German pay before you apply\n\nEURES ([Living and working conditions: Germany](https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en)) cites current salary benchmarks (including StepStone 2026 Salary Report figures) so you can compare offers realistically:\n\n- Overall median gross salary: **EUR 53,900** (average **EUR 59,100**; taking all employees including part-time and minor employment in 2024, average gross monthly was **EUR 3,667** and average net **EUR 2,697**).\n- By profession: doctors **EUR 105,500**, engineers **EUR 75,000**, technical developers **EUR 72,250**, IT specialists and business administration/management specialists **EUR 66,750**, office management **EUR 47,250** (2025 figure).\n- Experience & firm size: experienced staff earn roughly **EUR 13,000** more than entry-level (**EUR 46,250**); large companies (up to 5,000 employees) generally pay up to **EUR 14,000** more than small firms under 50 employees (**EUR 48,800**).\n- Gender pay gap: **9.7%** (as at January 2026).\n\nCourse note: see *Reading where money and jobs are going* for how sector demand and AI shifts affect salaries across Europe.\n\n## Spotting dubious job offers\n\nThe Federal Employment Agency ([How can I find a job in Germany?](https://www.arbeitsagentur.de/en/working-in-germany/how-to-find-a-job)) lists four practical safeguards:\n\n- \"Do not make any payment if you have any doubts\"\n- \"Do not accept an employment contract if your personal suitability has not been checked beforehand or if you have not yet had an interview.\"\n- \"Check the specified contacts. You can find these on the company's website, for example.\"\n- \"Do not provide any personal data if you are not sure who you are in contact with.\"\n\n## Why it matters for jobs\n\n- Bavaria combines global corporations with a broad SME (*Mittelstand*) base. On [Invest in Bavaria](https://www.invest-in-bavaria.com/en/), the state's official location agency lists \"global players such as Adidas, Allianz, Audi, BMW, MTU Aero Engines, MAN and Siemens\" alongside SMEs in industry, trades and services.\n- Nuremberg's economic development portal ([Wirtschaftsförderung Nürnberg](https://www.nuernberg.de/internet/wirtschaft_nbg/), in German) notes \"Smart City Index 2026: Nürnberg auf Platz 4\" and publishes annual location facts (*Positionsbestimmung 2026*).\n- Course suggestion: use BA's official English chat ([Advice and support](https://www.arbeitsagentur.de/en/working-in-germany/advice-and-support)) to double-check whether a recruiter or offer looks legitimate before sharing passport scans.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Check every offer against official company domains.\n\n**From a UK public-sector base:**\n\n1. Search German roles using both English terms (e.g. *ERP Consultant*, *Data Analyst*) and German terms (e.g. *Prozessmanager*, *IT-Koordinator*, *Einkauf*).\n2. Save 10 real adverts and compare their required German level and salary range against the EURES benchmarks above.\n\n**Corporate Germany angle:**\n\n1. Check company size: a 40-person SME and a 5,000-person corporate can differ by roughly EUR 14,000 in pay, and corporates more often have English-friendly teams and works councils.\n2. Apply to several roles in parallel — the BA notes there is no set duration for the application process.\n\n**Nuremberg / Bavaria angle:**\n\n1. Explore the Nuremberg–Fürth–Erlangen metropolitan area (where *Wirtschaftsförderung Nürnberg* highlights active cluster, innovation and skilled-worker networks) rather than restricting your search to one postcode.\n",
+     "example": "All names and messages below are made up for practice.\n\nSam receives a WhatsApp message offering an urgent €72,000 IT coordinator job in Munich — no interview needed, just pay €350 today for visa registration and email your passport scan.\n\n1. **Test against BA red flags.** Payment demanded up front? Yes. Contract offered with no interview? Yes. Unverified contact asking for personal data? Yes.\n2. **Action.** Sam ignores the message, does not send passport scans or money, and instead sets up alerts on EURES and the BA Jobsuche (plus verified company career pages).",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "How can I find a job in Germany?",
+       "url": "https://www.arbeitsagentur.de/en/working-in-germany/how-to-find-a-job",
+       "source": "Federal Employment Agency (BA)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Find jobs online; Dubious job offers",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Living and working conditions: Germany (income benchmarks)",
+       "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en",
+       "source": "EURES (European Commission)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Income and taxation",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Invest in Bavaria (home)",
+       "url": "https://www.invest-in-bavaria.com/en/",
+       "source": "Invest in Bavaria",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Why Bavaria"
+      },
+      {
+       "type": "article",
+       "title": "Wirtschaftsförderung Nürnberg (in German)",
+       "url": "https://www.nuernberg.de/internet/wirtschaft_nbg/",
+       "source": "City of Nuremberg",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Startseite"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which three official job exchanges does the Federal Employment Agency recommend?",
+       "kind": "choice",
+       "options": [
+        "Make it in Germany, BA Jobsuche, and EURES",
+        "Indeed, Craigslist, and Facebook Marketplace",
+        "NHS Jobs, Civil Service Jobs, and HMRC",
+        "LinkedIn only"
+       ],
+       "answer": "Make it in Germany, BA Jobsuche, and EURES",
+       "explain": "The BA page lists those three official portals under 'Find jobs online'."
+      },
+      {
+       "question": "According to EURES, what is the median gross annual salary in Germany?",
+       "kind": "choice",
+       "options": [
+        "EUR 53,900",
+        "EUR 35,000",
+        "EUR 90,000",
+        "EUR 28,000"
+       ],
+       "answer": "EUR 53,900",
+       "explain": "EURES states the median gross salary is currently EUR 53,900 (average EUR 59,100)."
+      },
+      {
+       "question": "What median salary does EURES report for IT specialists and business/management specialists?",
+       "kind": "choice",
+       "options": [
+        "EUR 66,750",
+        "EUR 46,500",
+        "EUR 105,500",
+        "EUR 32,000"
+       ],
+       "answer": "EUR 66,750",
+       "explain": "EURES gives EUR 66,750 for IT specialists and business administration/management specialists."
+      },
+      {
+       "question": "Which of these is a clear red flag of a dubious job offer according to the Federal Employment Agency?",
+       "kind": "choice",
+       "options": [
+        "Being offered a contract with no interview and asked to pay a fee",
+        "Being invited to a video interview with the hiring manager",
+        "Being asked to apply via the employer's official website",
+        "Receiving a tailored job description"
+       ],
+       "answer": "Being offered a contract with no interview and asked to pay a fee",
+       "explain": "The BA warns not to make payments when in doubt and not to accept contracts without an interview or suitability check."
+      },
+      {
+       "question": "By roughly how much do large German companies (up to 5,000 employees) pay more than small firms (under 50 employees), per EURES?",
+       "kind": "choice",
+       "options": [
+        "Up to EUR 14,000",
+        "EUR 500",
+        "EUR 50,000",
+        "They pay less"
+       ],
+       "answer": "Up to EUR 14,000",
+       "explain": "EURES notes large companies generally pay up to EUR 14,000 more than small businesses with fewer than 50 employees."
+      },
+      {
+       "question": "What rank did Nuremberg achieve in the Smart City Index 2026 according to Wirtschaftsförderung Nürnberg?",
+       "kind": "choice",
+       "options": [
+        "4th place (Platz 4)",
+        "1st place",
+        "25th place",
+        "100th place"
+       ],
+       "answer": "4th place (Platz 4)",
+       "explain": "Wirtschaftsförderung Nürnberg headlines 'Smart City Index 2026: Nürnberg auf Platz 4'."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Compare two made-up job offers: one €48,000 at a 30-person Nuremberg SME and one €61,000 at a 4,000-person Bavarian corporate. Use EURES benchmarks to explain whether the gap is typical and list two red-flag checks before replying.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "German applications, interviews and the Arbeitszeugnis (§ 109 GewO)",
+     "minutes": 55,
+     "outcomes": [
+      "Describe the German CV format and cover-letter requirements recommended by the Federal Employment Agency.",
+      "Distinguish an interview from a German assessment centre.",
+      "Explain the difference between a simple (einfaches) and qualified (qualifiziertes) Arbeitszeugnis under § 109 GewO.",
+      "State the clarity and no-hidden-codes rule in § 109(2) GewO and electronic consent rule in § 109(3)."
+     ],
+     "keyTerms": [
+      {
+       "term": "Tabular CV (tabellarischer Lebenslauf)",
+       "definition": "A structured, reverse-chronological CV no longer than 2 pages listing jobs, training, further training, internships, language skills and qualifications (Federal Employment Agency)."
+      },
+      {
+       "term": "Assessment centre",
+       "definition": "A structured German selection process using group tasks and presentations to test suitability for a role (Federal Employment Agency)."
+      },
+      {
+       "term": "Einfaches Zeugnis",
+       "definition": "A simple written employment reference stating at least the type and duration of work (§ 109(1) GewO)."
+      },
+      {
+       "term": "Qualifiziertes Zeugnis",
+       "definition": "A qualified employment reference that, at the employee's request, also evaluates performance and conduct (§ 109(1) GewO)."
+      }
+     ],
+     "details": "## Building a German application dossier\n\nFor cross-cultural workplace communication basics, see the built-in course *Thriving in different workplaces*. Here we focus on the concrete **German application standards** from the Federal Employment Agency ([How can I find a job in Germany?](https://www.arbeitsagentur.de/en/working-in-germany/how-to-find-a-job)):\n\n- **Format matters:** \"For an application to be successful in Germany, it is often not enough to simply translate your curriculum vitae into German. There are formal standards that should be taken into consideration.\"\n- **Cover letter (*Anschreiben*):** explain why you are interested in the position and company, and why you are suitable. \"Do not use the same cover letter for several applications. You should tailor the content to the respective job offer and company.\"\n- **CV (*Lebenslauf*):** \"Structure your CV in tabular form. It should not be longer than 2 pages. Sort the entries chronologically. The most recent entries should be at the beginning.\" Include previous jobs/companies, vocational training or studies, further training, relevant internships, and language skills.\n- **Proof certificates (*Zeugnisse*):** German firms rely heavily on attached certificates (degree, training certificates, references). The BA recommends the free **Europass Tools** to draft CVs and cover letters.\n- **Selection processes:** typically an **interview** (online or on site) or, for larger firms, an **assessment centre** (\"tasks that are solved in a group and the creation of presentations\").\n\n## The *Arbeitszeugnis* (statutory employment reference, § 109 GewO)\n\nUnlike the UK — where employers often give only a short HR date-confirmation email — employees in Germany have a **statutory right** to a written reference at the end of employment under [§ 109 GewO](https://www.gesetze-im-internet.de/gewo/__109.html) (in German):\n\n- **Minimum right (*einfaches Zeugnis*):** \"Das Zeugnis muss mindestens Angaben zu Art und Dauer der Tätigkeit (einfaches Zeugnis) enthalten.\" (Translation: The reference must at least contain details of the type and duration of the activity.)\n- **Qualified reference (*qualifiziertes Zeugnis*):** \"Der Arbeitnehmer kann verlangen, dass sich die Angaben darüber hinaus auf Leistung und Verhalten im Arbeitsverhältnis (qualifiziertes Zeugnis) erstrecken.\" (Translation: The employee can request that it also cover performance and conduct.)\n- **Clarity and no secret codes (§ 109(2)):** \"Das Zeugnis muss klar und verständlich formuliert sein. Es darf keine Merkmale oder Formulierungen enthalten, die den Zweck haben, eine andere als aus der äußeren Form oder aus dem Wortlaut ersichtliche Aussage über den Arbeitnehmer zu treffen.\" (Translation: It must be clear and understandable, and must not contain markings or phrasing meant to convey a different message from its literal wording.)\n- **Electronic form (§ 109(3)):** \"Das Zeugnis kann mit Einwilligung des Arbeitnehmers in elektronischer Form erteilt werden.\" (Requires **your consent** — otherwise it must be on paper.)\n\nCourse note: UK references are not formatted like German *Arbeitszeugnisse*. When moving from the UK, explain briefly in your dossier that UK employers usually confirm dates and job titles rather than issuing a long narrative reference.\n\n## Why it matters for jobs\n\n- Tailored applications and complete certificate bundles set international applicants apart immediately — German recruiters check evidence, not just claims. See [How can I find a job in Germany?](https://www.arbeitsagentur.de/en/working-in-germany/how-to-find-a-job).\n- Once you work in Germany, **always** ask for a *qualifiziertes Zeugnis* before leaving a role: future German employers will expect it in your next application packet.\n- Course note: see *NHS interview skills* and *Networking and personal brand* for complementary interview and profile tips.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Check every advert for exact document instructions.\n\n**Moving from the UK:**\n\n1. Trim your CV to **2 pages**, reverse-chronological tabular layout, with clear dates (MM/YYYY) and zero unexplained gaps.\n2. Bundle your degree certificate, anabin/ZAB proof, training certificates and UK employment-confirmation letters into one tidy PDF.\n3. Add a brief line explaining UK reference practice if you have no German *Arbeitszeugnis* yet.\n\n**Corporate Germany angle:**\n\n1. Tailor every cover letter to the exact advert requirements and name one genuine fact about the company.\n2. If you take a job in Germany and later move on, request a **qualifiziertes Zeugnis** in writing before your last day and review it carefully against § 109(2) clarity rules.\n\n**Nuremberg / Bavaria angle:**\n\n1. Larger Bavarian employers frequently run structured **assessment centres** for analyst, project and graduate-adjacent roles — prepare a short slide presentation and practice calm, concise group collaboration.\n",
+     "example": "All names and organisations below are made up for practice.\n\nA candidate, Kavita, finishes an 18-month contract at a Nuremberg software firm and asks HR for her leaving reference.\n\n1. **Request type.** Instead of accepting a 3-line *einfaches Zeugnis* (dates and title only), she requests a **qualifiziertes Zeugnis** under § 109(1) GewO so her performance and conduct are formally documented.\n2. **Format check.** HR offers to email a PDF. Under § 109(3), electronic delivery needs **her consent** — she can accept a qualified electronic signature/PDF or request a signed paper original.\n3. **Wording check.** She reads carefully to ensure duties, achievements, performance and conduct are stated clearly with no ambiguous phrasing prohibited under § 109(2).",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "How can I find a job in Germany? (How do I apply)",
+       "url": "https://www.arbeitsagentur.de/en/working-in-germany/how-to-find-a-job",
+       "source": "Federal Employment Agency (BA)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "How do I apply for a job?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "§ 109 GewO — Zeugnis (in German)",
+       "url": "https://www.gesetze-im-internet.de/gewo/__109.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "§ 109 Abs. 1–3",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What maximum CV length does the Federal Employment Agency recommend for Germany?",
+       "kind": "choice",
+       "options": [
+        "No longer than 2 pages",
+        "At least 5 pages",
+        "Half a page only",
+        "No length limit applies"
+       ],
+       "answer": "No longer than 2 pages",
+       "explain": "The BA page says your tabular CV should not be longer than 2 pages."
+      },
+      {
+       "question": "What must an einfaches Zeugnis contain at minimum under § 109(1) GewO?",
+       "kind": "choice",
+       "options": [
+        "Type and duration of the activity",
+        "Salary and bank details",
+        "A personality test score",
+        "Medical history"
+       ],
+       "answer": "Type and duration of the activity",
+       "explain": "§ 109(1) defines a simple reference as stating at least Art und Dauer der Tätigkeit."
+      },
+      {
+       "question": "What extra information does a qualifiziertes Zeugnis include on the employee's request?",
+       "kind": "choice",
+       "options": [
+        "Performance and conduct (Leistung und Verhalten)",
+        "Home address and marital status",
+        "Sick-day count",
+        "Tax class"
+       ],
+       "answer": "Performance and conduct (Leistung und Verhalten)",
+       "explain": "§ 109(1) adds Leistung und Verhalten when requested."
+      },
+      {
+       "question": "Under § 109(3) GewO, what is required before an employer may issue an Arbeitszeugnis electronically?",
+       "kind": "choice",
+       "options": [
+        "The employee's consent",
+        "Permission from the tax office",
+        "Nothing — electronic is always mandatory",
+        "A court order"
+       ],
+       "answer": "The employee's consent",
+       "explain": "§ 109(3) requires 'mit Einwilligung des Arbeitnehmers'."
+      },
+      {
+       "question": "What does § 109(2) GewO forbid inside an Arbeitszeugnis?",
+       "kind": "choice",
+       "options": [
+        "Markings or phrasing meant to convey a different message from the literal wording",
+        "Mentioning job titles",
+        "Listing start and end dates",
+        "Writing in clear German"
+       ],
+       "answer": "Markings or phrasing meant to convey a different message from the literal wording",
+       "explain": "§ 109(2) bans hidden-meaning markers or phrasing."
+      },
+      {
+       "question": "Which free EU tool does the BA recommend for creating a CV and cover letter?",
+       "kind": "choice",
+       "options": [
+        "Europass Tools",
+        "NHS Trac",
+        "HMRC Gateway",
+        "ELSTER"
+       ],
+       "answer": "Europass Tools",
+       "explain": "The BA page recommends Europass Tools for free CVs and cover letters."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Draft a short email to a German employer at the end of a contract requesting a qualifiziertes Zeugnis under § 109 GewO, and state your preference for paper vs electronic delivery.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Employment contracts: Nachweisgesetz, Probezeit, notice and minimum wage",
+     "minutes": 55,
+     "outcomes": [
+      "List the mandatory contract terms and three handover deadlines under § 2 NachwG.",
+      "State the statutory Probezeit limit and notice periods under § 622 BGB.",
+      "Explain fixed-term contract rules (with and without objective reason) under § 14 TzBfG.",
+      "State the 2026 and 2027 German statutory minimum wage and Minijob/Midijob thresholds."
+     ],
+     "keyTerms": [
+      {
+       "term": "Nachweisgesetz (NachwG)",
+       "definition": "Law requiring employers to record essential employment terms (pay, hours, holidays, notice, etc.) and hand them to the employee by strict statutory deadlines (§ 2 NachwG)."
+      },
+      {
+       "term": "Probezeit",
+       "definition": "An agreed probation period of at most six months, during which employment can be terminated with two weeks' notice (§ 622(3) BGB)."
+      },
+      {
+       "term": "Basic statutory notice period",
+       "definition": "Four weeks to the 15th or end of a calendar month (§ 622(1) BGB), rising for employers from 1 month (2 years' tenure) up to 7 months (20 years' tenure)."
+      },
+      {
+       "term": "Statutory minimum wage",
+       "definition": "EUR 13.90 gross/hour in 2026, rising to EUR 14.60 gross/hour on 1 January 2027 (Bundesregierung)."
+      }
+     ],
+     "details": "## Mandatory written terms (§ 2 NachwG)\n\nUnder **[§ 2 Nachweisgesetz](https://www.gesetze-im-internet.de/nachwg/__2.html)** (in German), employers must document essential contract terms (in writing, or in text form with a request for receipt confirmation where permitted — note certain sectors listed in § 2a Schwarzarbeitsbekämpfungsgesetz remain paper-only). Items include names/addresses, start date, end date if fixed-term, workplace, job description, *Probezeit*, pay breakdown and due date, working hours/breaks/rest, overtime rules, annual leave, pension provider name if offered, termination procedure/notice/dismissal-claim deadline (referencing § 7 KSchG), and applicable collective or works agreements.\n\n**Three statutory handover deadlines** (§ 2(1) Satz 9):\n- **Day 1:** names/addresses (no. 1), pay breakdown (no. 7), working time/breaks/rest (no. 8).\n- **Day 7:** start date (no. 2), fixed-term end (no. 3), workplace (no. 4), job description (no. 5), *Probezeit* (no. 6), on-call/overtime terms (nos. 9–10).\n- **1 month:** all remaining terms (leave, training, pension provider, termination/notice, collective agreements).\n\n## Probation (*Probezeit*) and notice periods (§ 622 BGB)\n\n**[§ 622 BGB](https://www.gesetze-im-internet.de/bgb/__622.html)** (in German) sets Germany's baseline notice rules (collective agreements may differ):\n\n- **Basic notice (§ 622(1)):** \"mit einer Frist von vier Wochen zum Fünfzehnten oder zum Ende eines Kalendermonats\" (4 weeks to the 15th or end of a calendar month).\n- **Probation (§ 622(3)):** \"Während einer vereinbarten Probezeit, längstens für die Dauer von sechs Monaten, kann das Arbeitsverhältnis mit einer Frist von zwei Wochen gekündigt werden.\" (During an agreed probation of max **6 months**, **2 weeks'** notice applies.)\n- **Longer notice for employers (§ 622(2)):** after 2 yrs → 1 month to month-end; 5 yrs → 2 months; 8 yrs → 3 months; 10 yrs → 4 months; 12 yrs → 5 months; 15 yrs → 6 months; 20 yrs → 7 months.\n- **Equal or shorter for employees (§ 622(6)):** \"Für die Kündigung des Arbeitsverhältnisses durch den Arbeitnehmer darf keine längere Frist vereinbart werden als für die Kündigung durch den Arbeitgeber.\" (Your notice period can never be longer than the employer's.)\n\n## Fixed-term contracts (§ 14 TzBfG)\n\nUnder **[§ 14 TzBfG](https://www.gesetze-im-internet.de/tzbfg/__14.html)** (in German):\n- **Written form mandatory (§ 14(4)):** \"Die Befristung eines Arbeitsvertrages bedarf zu ihrer Wirksamkeit der Schriftform.\" (Without wet-ink written form before starting, a fixed-term clause is invalid.)\n- **Without objective reason (§ 14(2)):** up to **2 years**, extended at most **3 times** — not allowed if you previously worked for the same employer. (Start-ups in their first 4 years: up to **4 years** under § 14(2a).)\n- **With objective reason (§ 14(1)):** e.g. temporary need, parental-leave cover, post-study transition, trial or budget-funded project.\n\n## Minimum wage, Minijob and Midijob (2026 & 2027)\n\nFrom the Federal Government ([Mindestlohn steigt 2027 auf 14,60 Euro](https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010), in German, updated 16 December 2026):\n\n- \"Der gesetzliche Mindestlohn steigt zum 1. Januar 2027 auf 14,60 Euro brutto in der Stunde. Derzeit liegt er bei 13,90 Euro.\" (Translation: The statutory minimum wage rises on 1 January 2027 to **€14.60** gross/hour; currently **€13.90**.)\n- **Minijob** monthly cap: **€603** (€7,236/year) in 2026 → **€633** (€7,596/year) in 2027.\n- **Midijob** (reduced employee social-security band): **€603.01–€2,000** in 2026 → **€633.01–€2,000** in 2027.\n\n## Why it matters for jobs\n\n- Every clause in a German contract — especially *Probezeit*, notice period to month-end, fixed-term written form, and base pay — can affect your visa stability and how fast you can switch roles. See [§ 622 BGB](https://www.gesetze-im-internet.de/bgb/__622.html) and [§ 14 TzBfG](https://www.gesetze-im-internet.de/tzbfg/__14.html).\n- Course suggestion: never sign a contract you have not read line by line. Notice the difference between *4 weeks* and *1 calendar month to month-end* — four weeks means 28 days, ending on the 15th or last day of a month.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Seek a German labour lawyer or union if a clause looks unclear.\n\n**Contract check before signing (UK vs Germany):**\n\n1. Verify all Day-1 items (parties, pay components, working hours/breaks) are written clearly.\n2. Check *Probezeit* length (max 6 months for 2-week notice under § 622(3)) and make sure your notice period is never longer than the employer's (§ 622(6)).\n3. If fixed-term, confirm **both signatures** are on paper before day 1 (§ 14(4) TzBfG).\n\n**Corporate Germany angle:**\n\n1. Notice whether a **collective agreement (*Tarifvertrag*)** applies — § 2 NachwG requires the employer to reference it, and § 622(4) lets collective agreements vary notice rules.\n2. Note that *written notice* of termination in Germany must be on paper (signature), not by email or WhatsApp.\n\n**Nuremberg / Bavaria angle:**\n\n1. If taking a part-time role on arrival (e.g. during a *Such-Chancenkarte*), check whether monthly pay stays within the Minijob (€603 in 2026 / €633 in 2027) or Midijob band (€603.01–€2,000 in 2026 / €633.01–€2,000 in 2027) because social-security deductions differ sharply.\n",
+     "example": "All names and dates below are made up for practice.\n\nJonas receives a 12-month fixed-term contract for a Nuremberg IT support role starting 1 March 2027.\n\n1. **Written form check (§ 14(4) TzBfG).** HR only sends an unsigned PDF. Jonas asks for a wet-ink signed contract before day 1 so the fixed term is clear and compliant.\n2. **Probation check (§ 622(3) BGB).** The contract sets a 6-month *Probezeit* with 2 weeks' notice — statutory maximum for the shortened 2-week rate.\n3. **Employee notice check (§ 622(6) BGB).** The draft says the employer can give 1 month's notice while Jonas must give 3 months' notice. That violates § 622(6) — Jonas asks HR to align the two notice periods before signing.\n4. **Pay check (2027 minimum wage).** Gross hourly rate is €24.50/hour — well above the €14.60 minimum wage effective 1 January 2027.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "§ 2 NachwG — Nachweispflicht (in German)",
+       "url": "https://www.gesetze-im-internet.de/nachwg/__2.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "§ 2 Abs. 1",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "§ 622 BGB — Kündigungsfristen (in German)",
+       "url": "https://www.gesetze-im-internet.de/bgb/__622.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "§ 622 Abs. 1–6",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Mindestlohn steigt 2027 auf 14,60 Euro (in German)",
+       "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010",
+       "source": "Bundesregierung",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Minijob- und Midijob-Grenzen 2025–2027",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "§ 14 TzBfG — Zulässigkeit der Befristung (in German)",
+       "url": "https://www.gesetze-im-internet.de/tzbfg/__14.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "§ 14 Abs. 1–4"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under § 2 NachwG, by when must the employer hand over details of pay breakdown and agreed working hours?",
+       "kind": "choice",
+       "options": [
+        "No later than the first day of work",
+        "Within six months",
+        "At the end of the first year",
+        "Only if the employee resigns"
+       ],
+       "answer": "No later than the first day of work",
+       "explain": "§ 2(1) Satz 9 requires nos. 1, 7 and 8 no later than the first day of work."
+      },
+      {
+       "question": "What is the maximum Probezeit duration for the statutory 2-week notice period under § 622(3) BGB?",
+       "kind": "choice",
+       "options": [
+        "Six months",
+        "One year",
+        "Two weeks",
+        "Two years"
+       ],
+       "answer": "Six months",
+       "explain": "§ 622(3) says 'längstens für die Dauer von sechs Monaten'."
+      },
+      {
+       "question": "May an employment contract give an employee a longer notice period than the employer?",
+       "kind": "choice",
+       "options": [
+        "No — § 622(6) BGB prohibits that",
+        "Yes, always",
+        "Only during Probezeit",
+        "Only for managers"
+       ],
+       "answer": "No — § 622(6) BGB prohibits that",
+       "explain": "§ 622(6) prohibits agreeing a longer notice period for the employee than for the employer."
+      },
+      {
+       "question": "How long can a fixed-term contract WITHOUT an objective reason last at an established company under § 14(2) TzBfG?",
+       "kind": "choice",
+       "options": [
+        "Up to 2 years (with at most 3 extensions)",
+        "Up to 10 years",
+        "Up to 6 months only",
+        "Indefinitely"
+       ],
+       "answer": "Up to 2 years (with at most 3 extensions)",
+       "explain": "§ 14(2) limits no-reason fixed terms to 2 years and max 3 extensions (4 years for start-ups in their first 4 years)."
+      },
+      {
+       "question": "To what gross hourly amount does Germany's statutory minimum wage rise on 1 January 2027?",
+       "kind": "choice",
+       "options": [
+        "EUR 14.60 (from EUR 13.90 in 2026)",
+        "EUR 12.00",
+        "EUR 18.50",
+        "EUR 15.00"
+       ],
+       "answer": "EUR 14.60 (from EUR 13.90 in 2026)",
+       "explain": "The Bundesregierung states EUR 13.90 currently, rising to EUR 14.60 gross/hour on 1 January 2027."
+      },
+      {
+       "question": "What is the monthly Minijob earnings limit in 2026 and from 1 January 2027?",
+       "kind": "choice",
+       "options": [
+        "€603 in 2026, rising to €633 in 2027",
+        "€450 in both years",
+        "€1,000 in 2026, €1,200 in 2027",
+        "€2,000 in both years"
+       ],
+       "answer": "€603 in 2026, rising to €633 in 2027",
+       "explain": "The Bundesregierung table lists €603 (2026) and €633 (2027)."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Review a made-up contract clause: 'Employee notice is 3 months; employer notice is 4 weeks; Probezeit is 9 months; fixed-term confirmed verbally.' List every problem using BGB and TzBfG sections.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l4",
+     "title": "Working time, leave, sick pay and key works-council rights",
+     "minutes": 50,
+     "outcomes": [
+      "State Germany's daily working-hour cap, break rules and 11-hour rest rule under §§ 3–5 ArbZG.",
+      "Convert § 3 BUrlG's 24-Werktag statutory minimum leave into the 5-day-week equivalent (20 days).",
+      "Explain the 6-week employer sick-pay right and 4-week waiting period under § 3 EntgFG.",
+      "Name two key statutory works-council powers under §§ 87 and 102 BetrVG."
+     ],
+     "keyTerms": [
+      {
+       "term": "ArbZG (Arbeitszeitgesetz)",
+       "definition": "Germany's Working Hours Act setting max daily hours (§ 3), mandatory rest breaks (§ 4) and 11-hour uninterrupted daily rest (§ 5)."
+      },
+      {
+       "term": "Werktage (§ 3 BUrlG)",
+       "definition": "Calendar days that are not Sundays or public holidays (i.e. a 6-day Monday–Saturday week). 24 Werktage equals 20 days on a 5-day week (§ 3 BUrlG)."
+      },
+      {
+       "term": "Entgeltfortzahlung im Krankheitsfall",
+       "definition": "Statutory sick pay from the employer for up to 6 weeks per illness after 4 weeks of uninterrupted employment (§ 3 EntgFG)."
+      },
+      {
+       "term": "Betriebsrat (works council)",
+       "definition": "Employee representation body with statutory co-determination rights on working time, monitoring tech and dismissals (§§ 87, 102 BetrVG)."
+      }
+     ],
+     "details": "## Working hours, breaks and rest (§§ 3–5 ArbZG)\n\nGermany's Working Hours Act sets clear statutory floors (in German):\n\n- **[§ 3 ArbZG](https://www.gesetze-im-internet.de/arbzg/__3.html) (daily limit):** \"Die werktägliche Arbeitszeit der Arbeitnehmer darf acht Stunden nicht überschreiten.\" It can be extended up to **10 hours** only if averaged back to **8 hours per working day** over 6 calendar months or 24 weeks.\n- **[§ 4 ArbZG](https://www.gesetze-im-internet.de/arbzg/__4.html) (breaks):** pre-scheduled breaks of at least **30 minutes** (over 6 to 9 hours worked) and **45 minutes** (over 9 hours). Breaks can be split into blocks of at least **15 minutes**. \"Länger als sechs Stunden hintereinander dürfen Arbeitnehmer nicht ohne Ruhepause beschäftigt werden.\" (No working more than 6 hours straight without a break.)\n- **[§ 5 ArbZG](https://www.gesetze-im-internet.de/arbzg/__5.html) (daily rest):** \"eine ununterbrochene Ruhezeit von mindestens elf Stunden\" (at least **11 uninterrupted hours** after work). In hospitals/care, hospitality, transport, broadcasting and agriculture, it may be shortened by up to 1 hour if compensated within 1 month / 4 weeks with a 12-hour rest.\n\n## Minimum annual leave (§ 3 BUrlG)\n\nUnder **[§ 3 BUrlG](https://www.gesetze-im-internet.de/burlg/__3.html)** (in German):\n- \"Der Urlaub beträgt jährlich mindestens 24 Werktage.\"\n- \"Als Werktage gelten alle Kalendertage, die nicht Sonn- oder gesetzliche Feiertage sind.\"\n\nBecause German law defines *Werktage* as **Monday to Saturday** (6 days/week), **24 Werktage = 20 days/year** on a standard 5-day working week. (Many corporate contracts and collective agreements offer more — typically 25 to 30 days, as noted in the built-in course *Thriving in different workplaces*.)\n\n## Sick pay (§ 3 EntgFG)\n\nUnder **[§ 3 EntgFG](https://www.gesetze-im-internet.de/entgfg/__3.html)** (in German):\n- After **4 weeks** of uninterrupted employment (§ 3(3): \"nach vierwöchiger ununterbrochener Dauer des Arbeitsverhältnisses\"), an employee incapacitated by illness through no fault of their own receives **full pay from the employer for up to 6 weeks** (\"bis zur Dauer von sechs Wochen\").\n- For a repeat absence from the *same* illness, the 6-week employer obligation restarts if the employee was fit for at least 6 months in between, or 12 months have passed since the first absence.\n\n## Key works-council legal hooks (§§ 87 and 102 BetrVG)\n\n*Thriving in different workplaces* introduces works-council culture and co-determination in everyday work. Here are two core statutory hooks worth knowing before signing a corporate contract (in German):\n\n- **[§ 87 BetrVG](https://www.gesetze-im-internet.de/betrvg/__87.html) (mandatory co-determination):** the works council has a say in matters including start/end of daily hours and breaks (no. 2), overtime/short-time (no. 3), leave principles (no. 5), **tech tools designed to monitor behaviour or performance** (no. 6 — key for AI/monitoring software!), pay structure (no. 10) and **remote/mobile work arrangements** (no. 14).\n- **[§ 102 BetrVG](https://www.gesetze-im-internet.de/betrvg/__102.html) (dismissals):** \"Der Betriebsrat ist vor jeder Kündigung zu hören.\" And: \"Eine ohne Anhörung des Betriebsrats ausgesprochene Kündigung ist unwirksam.\" (Translation: The works council must be heard before **every** dismissal; a dismissal issued without hearing it is **invalid**.)\n\n## Why it matters for jobs\n\n- Compared with UK rules, German statutory floors on **11-hour rest, 6-week full sick pay, mandatory breaks** and **works-council approval of monitoring tools and mobile work** are strongly enforced. See [§ 3 EntgFG](https://www.gesetze-im-internet.de/entgfg/__3.html) and [§ 87 BetrVG](https://www.gesetze-im-internet.de/betrvg/__87.html).\n- Course note: if you work with AI or workplace analytics tools, see *Working alongside AI agents and new systems* alongside § 87(1) no. 6 BetrVG.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Check your company's *Betriebsvereinbarungen* (works agreements) during onboarding.\n\n**From a UK NHS/public-sector background:**\n\n1. Compare your German contract leave count to 20 days (5-day statutory minimum) — don't confuse 24 *Werktage* with 24 working days!\n2. Note the 4-week waiting period for statutory sick pay under § 3(3) EntgFG when you start a new role.\n\n**Corporate Germany angle:**\n\n1. Before rolling out any employee-monitoring, productivity-tracking or new software workflow in Germany, check whether **§ 87(1) no. 6 BetrVG** applies and loop in the works council early.\n2. Ask HR for the local *Betriebsvereinbarung* on mobile/hybrid work (§ 87(1) no. 14).\n\n**Nuremberg / Bavaria angle:**\n\n1. Remember Bavaria has extra regional public holidays compared to northern German states (not covered here — verify the Bavarian holiday calendar for your contract year). Public holidays do **not** count as *Werktage* under § 3 BUrlG.\n",
+     "example": "All names and dates below are made up for practice.\n\nTara starts a corporate analyst job in Nuremberg working 5 days a week (Mon–Fri).\n\n1. **Leave check.** Her contract says *26 Arbeitstage* (26 working days, Mon–Fri). Since the statutory floor for a 5-day week is **20 days** (24 *Werktage* ÷ 6 × 5), her contract beats the legal minimum by 6 days.\n2. **Long-day check.** During a go-live week she works 10 hours on Tuesday. Under § 3 ArbZG that is lawful only if averaged back to 8 hours per working day over 6 months/24 weeks — and under § 4 ArbZG she must take at least **45 minutes** of pre-scheduled breaks that day, followed by **11 uninterrupted hours** off (§ 5 ArbZG).\n3. **Monitoring tool check.** Management wants to install automated mouse-tracking software. Under § 87(1) no. 6 BetrVG, the works council has a mandatory co-determination right before deployment.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "§ 3 ArbZG — Arbeitszeit (in German)",
+       "url": "https://www.gesetze-im-internet.de/arbzg/__3.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "§ 3",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "§ 4 ArbZG — Ruhepausen (in German)",
+       "url": "https://www.gesetze-im-internet.de/arbzg/__4.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "§ 4",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "§ 3 EntgFG — Entgeltfortzahlung im Krankheitsfall (in German)",
+       "url": "https://www.gesetze-im-internet.de/entgfg/__3.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "§ 3 Abs. 1, 3",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "§ 87 BetrVG — Mitbestimmungsrechte (in German)",
+       "url": "https://www.gesetze-im-internet.de/betrvg/__87.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "§ 87 Abs. 1"
+      },
+      {
+       "type": "article",
+       "title": "§ 102 BetrVG — Mitbestimmung bei Kündigungen (in German)",
+       "url": "https://www.gesetze-im-internet.de/betrvg/__102.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "§ 102 Abs. 1–2"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under § 4 ArbZG, what is the minimum total break time for a workday of more than 6 to 9 hours?",
+       "kind": "choice",
+       "options": [
+        "30 minutes",
+        "15 minutes",
+        "60 minutes",
+        "No break required"
+       ],
+       "answer": "30 minutes",
+       "explain": "§ 4 ArbZG requires 30 minutes for >6 to 9 hours, and 45 minutes for >9 hours."
+      },
+      {
+       "question": "What is the standard uninterrupted daily rest period under § 5(1) ArbZG?",
+       "kind": "choice",
+       "options": [
+        "At least 11 hours",
+        "At least 8 hours",
+        "At least 6 hours",
+        "At least 24 hours"
+       ],
+       "answer": "At least 11 hours",
+       "explain": "§ 5(1) mandates at least 11 uninterrupted hours after the end of daily work."
+      },
+      {
+       "question": "How many days per year does § 3 BUrlG's 24-Werktag minimum equal for a standard 5-day (Mon–Fri) week?",
+       "kind": "choice",
+       "options": [
+        "20 days",
+        "24 days",
+        "28 days",
+        "15 days"
+       ],
+       "answer": "20 days",
+       "explain": "Werktage are Mon–Sat (6 days/week), so 24 Werktage equals 20 days on a 5-day week."
+      },
+      {
+       "question": "How long must an employee work uninterrupted before qualifying for employer sick pay under § 3(3) EntgFG?",
+       "kind": "choice",
+       "options": [
+        "4 weeks",
+        "6 months",
+        "1 year",
+        "2 days"
+       ],
+       "answer": "4 weeks",
+       "explain": "§ 3(3) EntgFG sets a four-week uninterrupted employment waiting period."
+      },
+      {
+       "question": "For up to how many weeks must a German employer continue paying salary during illness under § 3(1) EntgFG?",
+       "kind": "choice",
+       "options": [
+        "Up to 6 weeks",
+        "Up to 3 days",
+        "Up to 6 months",
+        "Up to 2 weeks"
+       ],
+       "answer": "Up to 6 weeks",
+       "explain": "§ 3(1) sets employer sick pay at up to six weeks."
+      },
+      {
+       "question": "What happens under § 102(1) BetrVG if an employer dismisses someone without first hearing the works council?",
+       "kind": "choice",
+       "options": [
+        "The dismissal is invalid (unwirksam)",
+        "It incurs only a €50 warning",
+        "It still takes effect normally",
+        "The employee must pay costs"
+       ],
+       "answer": "The dismissal is invalid (unwirksam)",
+       "explain": "§ 102(1) states 'Eine ohne Anhörung des Betriebsrats ausgesprochene Kündigung ist unwirksam.'"
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d4",
+       "question": "A manager asks an analyst to work 10.5 hours straight without a break, finish at 21:00 and log back in at 07:00. Identify every ArbZG breach and cite §§ 3, 4 and 5.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers job boards and scams, German applications and the Arbeitszeugnis (§ 109 GewO), employment contracts (NachwG, BGB, TzBfG, minimum wage), and statutory workplace rights (ArbZG, BUrlG, EntgFG, BetrVG). You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 3 capstone: German contract and offer audit",
+       "instructions": "Audit a made-up German employment offer for a Nuremberg ERP coordinator role (5-day week, 12-month fixed term, €51,000 gross/year, 6-month Probezeit, '22 Werktage' leave, 'electronic PDF contract sent after start date', 'employee gives 3 months notice / employer gives 4 weeks'). Flag every legal or practical issue using NachwG, BGB, TzBfG, BUrlG, ArbZG, EntgFG and GewO sections, and draft two polite questions to ask HR before signing.",
+       "doneWhen": "Flags the fixed-term written-form issue, leave calculation issue (22 Werktage < 24 statutory!), unequal notice issue (§ 622(6)), Day-1 NachwG deadline, and notes minimum wage/Blue Card checks.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does EURES report as the average gross annual salary in Germany (versus median EUR 53,900)?",
+       "kind": "choice",
+       "options": [
+        "EUR 59,100",
+        "EUR 46,250",
+        "EUR 75,000",
+        "EUR 32,000"
+       ],
+       "answer": "EUR 59,100",
+       "explain": "EURES reports EUR 59,100 average and EUR 53,900 median.",
+       "topic": "Finding jobs in Germany and Bavaria (and spotting scams)"
+      },
+      {
+       "question": "What median salary does EURES report for engineers in Germany?",
+       "kind": "choice",
+       "options": [
+        "EUR 75,000",
+        "EUR 47,250",
+        "EUR 53,900",
+        "EUR 105,500"
+       ],
+       "answer": "EUR 75,000",
+       "explain": "EURES reports EUR 75,000 median for engineers.",
+       "topic": "Finding jobs in Germany and Bavaria (and spotting scams)"
+      },
+      {
+       "question": "What was Germany's gender pay gap as of January 2026, per EURES?",
+       "kind": "choice",
+       "options": [
+        "9.7%",
+        "29.5%",
+        "0%",
+        "2.1%"
+       ],
+       "answer": "9.7%",
+       "explain": "EURES cites a gender pay gap of 9.7% as at January 2026.",
+       "topic": "Finding jobs in Germany and Bavaria (and spotting scams)"
+      },
+      {
+       "question": "Which Bavarian global employers are explicitly named on Invest in Bavaria's home page?",
+       "kind": "choice",
+       "options": [
+        "Adidas, Allianz, Audi, BMW, MTU Aero Engines, MAN and Siemens",
+        "Apple, Meta, and Netflix only",
+        "Only agricultural co-operatives",
+        "Only railway operators"
+       ],
+       "answer": "Adidas, Allianz, Audi, BMW, MTU Aero Engines, MAN and Siemens",
+       "explain": "Invest in Bavaria lists those seven global players alongside SMEs.",
+       "topic": "Finding jobs in Germany and Bavaria (and spotting scams)"
+      },
+      {
+       "question": "Is the Federal Employment Agency's Jobsuche portal available in English?",
+       "kind": "choice",
+       "options": [
+        "The BA notes its Jobsuche is 'only in German'",
+        "Yes, 25 languages including Welsh",
+        "It is only in French",
+        "It does not exist online"
+       ],
+       "answer": "The BA notes its Jobsuche is 'only in German'",
+       "explain": "How can I find a job in Germany? labels the BA job search '(only in German)'.",
+       "topic": "Finding jobs in Germany and Bavaria (and spotting scams)"
+      },
+      {
+       "question": "In what order should entries appear on a German tabular CV?",
+       "kind": "choice",
+       "options": [
+        "Chronologically with the most recent entries at the beginning",
+        "Alphabetical order",
+        "Random order",
+        "Oldest first only"
+       ],
+       "answer": "Chronologically with the most recent entries at the beginning",
+       "explain": "The BA instructs putting the most recent entries at the beginning.",
+       "topic": "German applications, interviews and the Arbeitszeugnis (§ 109 GewO)"
+      },
+      {
+       "question": "Which statute gives employees a right to a written Arbeitszeugnis at the end of employment?",
+       "kind": "choice",
+       "options": [
+        "§ 109 GewO",
+        "§ 17 BMG",
+        "§ 3 BUrlG",
+        "§ 18c AufenthG"
+       ],
+       "answer": "§ 109 GewO",
+       "explain": "§ 109 of the Gewerbeordnung regulates employment references.",
+       "topic": "German applications, interviews and the Arbeitszeugnis (§ 109 GewO)"
+      },
+      {
+       "question": "What does the Federal Employment Agency advise about reusing one cover letter for multiple applications?",
+       "kind": "choice",
+       "options": [
+        "Do not use the same cover letter — tailor it to each job offer and company",
+        "Always send one generic letter to 100 firms",
+        "Omit the cover letter entirely",
+        "Only write your name"
+       ],
+       "answer": "Do not use the same cover letter — tailor it to each job offer and company",
+       "explain": "The BA explicitly advises tailoring each cover letter.",
+       "topic": "German applications, interviews and the Arbeitszeugnis (§ 109 GewO)"
+      },
+      {
+       "question": "Which tasks are typical of a German assessment centre according to the BA?",
+       "kind": "choice",
+       "options": [
+        "Group tasks and creating presentations",
+        "Driving tests",
+        "Blood tests",
+        "Only a 5-minute phone call"
+       ],
+       "answer": "Group tasks and creating presentations",
+       "explain": "The BA cites group tasks and creating presentations.",
+       "topic": "German applications, interviews and the Arbeitszeugnis (§ 109 GewO)"
+      },
+      {
+       "question": "What is the basic statutory notice period under § 622(1) BGB?",
+       "kind": "choice",
+       "options": [
+        "Four weeks to the 15th or end of a calendar month",
+        "One day",
+        "Six months",
+        "Three years"
+       ],
+       "answer": "Four weeks to the 15th or end of a calendar month",
+       "explain": "§ 622(1) sets four weeks to the 15th or end of a calendar month.",
+       "topic": "Employment contracts: Nachweisgesetz, Probezeit, notice and minimum wage"
+      },
+      {
+       "question": "What is the employer's statutory notice period after 10 years of service under § 622(2) BGB?",
+       "kind": "choice",
+       "options": [
+        "Four months to the end of a calendar month",
+        "One month",
+        "Two weeks",
+        "Twelve months"
+       ],
+       "answer": "Four months to the end of a calendar month",
+       "explain": "§ 622(2) No. 4 specifies four months to month-end after 10 years.",
+       "topic": "Employment contracts: Nachweisgesetz, Probezeit, notice and minimum wage"
+      },
+      {
+       "question": "What form is legally required for a fixed-term clause in a German contract under § 14(4) TzBfG?",
+       "kind": "choice",
+       "options": [
+        "Written form (Schriftform)",
+        "A verbal handshake",
+        "A WhatsApp voice note",
+        "No form is required"
+       ],
+       "answer": "Written form (Schriftform)",
+       "explain": "§ 14(4) requires written form for a valid fixed term.",
+       "topic": "Employment contracts: Nachweisgesetz, Probezeit, notice and minimum wage"
+      },
+      {
+       "question": "What is the upper monthly limit of a Midijob in both 2026 and 2027, per the Bundesregierung table?",
+       "kind": "choice",
+       "options": [
+        "€2,000",
+        "€603",
+        "€633",
+        "€5,812.50"
+       ],
+       "answer": "€2,000",
+       "explain": "The Bundesregierung table lists €2,000 as the Midijob upper limit in 2025, 2026 and 2027.",
+       "topic": "Employment contracts: Nachweisgesetz, Probezeit, notice and minimum wage"
+      },
+      {
+       "question": "Under § 2 NachwG, by when must the employer hand over remaining terms such as annual leave and notice procedure?",
+       "kind": "choice",
+       "options": [
+        "No later than one month after the agreed start date",
+        "Within one year",
+        "Only upon termination",
+        "Before the interview"
+       ],
+       "answer": "No later than one month after the agreed start date",
+       "explain": "§ 2(1) Satz 9 sets Day 1, Day 7 and 1-month deadlines.",
+       "topic": "Employment contracts: Nachweisgesetz, Probezeit, notice and minimum wage"
+      },
+      {
+       "question": "Under § 3 ArbZG, up to how many hours per working day may work be temporarily extended if averaged back to 8 hours?",
+       "kind": "choice",
+       "options": [
+        "10 hours",
+        "14 hours",
+        "16 hours",
+        "No extension is allowed"
+       ],
+       "answer": "10 hours",
+       "explain": "§ 3 ArbZG allows up to 10 hours if averaged to 8 hours over 6 months or 24 weeks.",
+       "topic": "Working time, leave, sick pay and key works-council rights"
+      },
+      {
+       "question": "What is the longest period an employee may work consecutively without a break under § 4 ArbZG?",
+       "kind": "choice",
+       "options": [
+        "6 hours",
+        "9 hours",
+        "10 hours",
+        "4 hours"
+       ],
+       "answer": "6 hours",
+       "explain": "§ 4 states employees may not work longer than 6 hours consecutively without a rest break.",
+       "topic": "Working time, leave, sick pay and key works-council rights"
+      },
+      {
+       "question": "What is the minimum length of each split portion of a statutory break under § 4 ArbZG?",
+       "kind": "choice",
+       "options": [
+        "15 minutes",
+        "5 minutes",
+        "30 minutes",
+        "1 minute"
+       ],
+       "answer": "15 minutes",
+       "explain": "§ 4 allows breaks to be split into blocks of at least 15 minutes each.",
+       "topic": "Working time, leave, sick pay and key works-council rights"
+      },
+      {
+       "question": "Which § 87(1) BetrVG item directly covers software designed to monitor employee behaviour or performance?",
+       "kind": "choice",
+       "options": [
+        "No. 6 (technical devices designed to monitor behaviour or performance)",
+        "No. 12 (suggestion scheme)",
+        "No. 9 (company housing)",
+        "No. 4 (pay payout location)"
+       ],
+       "answer": "No. 6 (technical devices designed to monitor behaviour or performance)",
+       "explain": "§ 87(1) No. 6 mandates works-council co-determination for monitoring technology.",
+       "topic": "Working time, leave, sick pay and key works-council rights"
+      },
+      {
+       "question": "Within how long must a works council submit written objections to an ordinary dismissal under § 102(2) BetrVG?",
+       "kind": "choice",
+       "options": [
+        "Within one week (3 days for extraordinary dismissal)",
+        "Within six months",
+        "Within 24 hours",
+        "Within one year"
+       ],
+       "answer": "Within one week (3 days for extraordinary dismissal)",
+       "explain": "§ 102(2) specifies one week for ordinary dismissal and three days for extraordinary dismissal.",
+       "topic": "Working time, leave, sick pay and key works-council rights"
+      },
+      {
+       "question": "Which § 87(1) BetrVG item covers the design of mobile/remote work using IT?",
+       "kind": "choice",
+       "options": [
+        "No. 14",
+        "No. 1",
+        "No. 8",
+        "No. 11"
+       ],
+       "answer": "No. 14",
+       "explain": "§ 87(1) No. 14 covers 'Ausgestaltung von mobiler Arbeit, die mittels Informations- und Kommunikationstechnik erbracht wird'.",
+       "topic": "Working time, leave, sick pay and key works-council rights"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
