@@ -1,0 +1,918 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Working in Germany",
+  "goal": "Prepare a realistic, law-based move from the UK to Germany: check degree recognition, choose the right visa or EU Blue Card route, read German job adverts and employment contracts accurately, and navigate registration, tax, health insurance, pensions and local setup in Nuremberg and Bavaria.",
+  "overview": {
+   "job": "Skilled worker moving from the UK to Germany (for example, IT, ERP, data, engineering, operations or health-tech roles in Bavaria)",
+   "personSpec": [
+    "Distinguishes regulated from non-regulated professions and knows when to use anabin versus a ZAB Statement of Comparability",
+    "Reads the key rules for the EU Blue Card, skilled worker permits, the Opportunity Card (Chancenkarte) and settlement permits",
+    "Uses official German and EU job boards and prepares a German-format application dossier while spotting dubious offers",
+    "Checks a German employment contract against Nachweisgesetz, Probezeit, notice period, working time, leave, sick pay and minimum wage rules",
+    "Plans post-arrival essentials including Anmeldung, Steuer-ID, statutory versus private health insurance, pension contributions and Nuremberg local offices"
+   ],
+   "entryLevel": "No German legal knowledge needed. Aimed at UK-based skilled workers, including those holding a non-EU degree. Basic German helps later, paired with German for work: first steps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours (recognition, Skilled Immigration Act and moving from the UK)\n- Module 2: about 4 hours (EU Blue Card, skilled worker visas, Chancenkarte and settlement)\n- Module 3: about 4 hours (job search, applications, contracts and employee rights)\n- Module 4: about 4 hours (Anmeldung, tax, health insurance, pensions and landing in Nuremberg)\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Run an anabin check on your degree, bookmark the Nuremberg Bürgeramt and Amt für Migration und Integration portals, and pair this course with German for work: first steps and Thriving in different workplaces.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. Settling in, taxes, social security and landing in Nuremberg",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module walks through the practical first weeks after arriving in Germany: address registration (Anmeldung under § 17 BMG), your lifelong Tax ID (BZSt) and income tax basics, statutory vs private health insurance and long-term care, pension and unemployment contributions plus UK–Germany coordination basics, and landing smoothly in Nuremberg (city offices, residence-permit process, Deutschlandticket 2026/2027, housing costs and a 90-day checklist). Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "First weeks: Anmeldung (§ 17 BMG), Tax ID and income tax basics",
+     "minutes": 55,
+     "outcomes": [
+      "State the statutory two-week registration and deregistration rule in § 17 BMG.",
+      "Describe the 11-digit German Tax Identification Number (IdNo / Steuer-ID) and how BZSt delivers it.",
+      "Summarise Germany's headline tax rates (income tax, VAT, solidarity surcharge exemption) and tax-return deadlines from EURES.",
+      "Know how to book a Bürgeramt appointment in Nuremberg."
+     ],
+     "keyTerms": [
+      {
+       "term": "Anmeldung / Abmeldung (§ 17 BMG)",
+       "definition": "Mandatory address registration within two weeks of moving into a German home, and deregistration within two weeks of leaving Germany (§ 17 BMG)."
+      },
+      {
+       "term": "Tax Identification Number (IdNo / Steuer-ID)",
+       "definition": "A permanent, 11-digit number assigned by the Federal Central Tax Office (BZSt) that does not change when you move, marry or change name (BZSt)."
+      },
+      {
+       "term": "ELStAM",
+       "definition": "Elektronische Lohnsteuerabzugsmerkmale — electronic wage-tax deduction data transmitted between registration and tax offices so employers deduct tax automatically (BZSt)."
+      },
+      {
+       "term": "Solidarity surcharge (Solidaritätszuschlag)",
+       "definition": "A 5.5% surcharge on income tax that no longer applies to roughly 90% of taxpayers because of an exemption threshold (EURES)."
+      }
+     ],
+     "details": "## Address registration (*Anmeldung*, § 17 BMG)\n\nRegistering your address unlocks your tax ID, bank setup, health insurance onboarding and residence permit. **[§ 17 Bundesmeldegesetz](https://www.gesetze-im-internet.de/bmg/__17.html)** (in German) sets the rule:\n\n- **Moving in (§ 17(1)):** \"Wer eine Wohnung bezieht, hat sich innerhalb von zwei Wochen nach dem Einzug bei der Meldebehörde anzumelden.\" (Translation: Whoever moves into a dwelling must register with the registration authority **within two weeks** of moving in.)\n- **Leaving Germany (§ 17(2)):** \"Wer aus einer Wohnung auszieht und keine neue Wohnung im Inland bezieht, hat sich innerhalb von zwei Wochen nach dem Auszug bei der Meldebehörde abzumelden.\" (Deregister within two weeks of moving out; earliest possible is one week before move-out.)\n\nIn **Nuremberg**, the city's registration offices ([Bürgerämter](https://www.nuernberg.de/internet/buergeraemter/), in German) operate strictly **by appointment**: \"Für Ihren Besuch in den Bürgerämtern benötigen Sie einen Termin. Bitte nutzen Sie unsere Online-Terminvereinbarung.\" Nuremberg runs Bürgeramt Mitte plus Bürgeramt Nord (Großgründlach), Ost (Fischbach) and Süd (Katzwang) — regardless of where in the city you live.\n\n## Your lifelong Tax ID (*Steuer-ID* / IdNo)\n\nAfter *Anmeldung*, Germany's Federal Central Tax Office ([BZSt](https://www.bzst.de/EN/Private_individuals/Tax_identification_number/tax_identification_number_node.html)) issues your tax ID automatically by post. Key facts:\n\n- \"The identification number (IdNo) concerns an eleven-digit number, and does not contain any information about the person concerned.\"\n- \"It is permanently valid and does not change, for example, if you move house, change your name or change your marital status.\"\n- **Data protection:** \"the IdNo can only be communicated to you through the mail for data protection reasons.\" (Not by phone or email.)\n- If lost, request it using the BZSt input form or by letter or check your income tax assessment / annual employment tax statement.\n- Using **ELStAM**, registration offices and tax offices exchange wage-tax deduction data automatically with employers (including religious affiliation, marital status and minor children's IDs).\n\n## German income tax and VAT basics (EURES)\n\nFrom EURES ([Living and working conditions: Germany](https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en)):\n\n- **Tax residency:** \"Anyone residing in Germany or staying in Germany for more than six months in a calendar year must pay tax on their entire income from home and abroad.\" (GOV.UK notes the UK has a double taxation agreement with Germany so you do not pay tax on the same income twice.)\n- **Income tax rates:** progressive, starting at **14%** and rising to **42%**, with a top rate of **45%** for very high incomes.\n- **Solidarity surcharge:** **5.5%** on income tax, but an exemption threshold means roughly **90% of taxpayers** pay none (applies only if annual wage tax exceeds **EUR 20,350** single / **EUR 40,700** joint).\n- **VAT (*Mehrwertsteuer*):** standard rate **19%**; reduced rate **7%** for basic necessities such as food and books.\n- **Tax return (*Steuererklärung*):** optional for many single employees, mandatory in specific cases (e.g. extra income, certain benefits, multiple jobs, certain tax-class combinations) — deadline **31 July** of the following year. Voluntary filing often pays off if you have relocation, work-equipment or commuting expenses.\n- **Rough take-home example (EURES):** \"As a rough guide, a single working person with a monthly gross salary of EUR 4 500 can expect to take home approximately EUR 2 700 to EUR 2 900 after the deduction of taxes and social security contributions.\"\n\n## Why it matters for jobs\n\n- Missing your **Anmeldung** delays your **Steuer-ID** — which German employers and tax offices rely on for electronic wage-tax deduction data (ELStAM). See [BZSt](https://www.bzst.de/EN/Private_individuals/Tax_identification_number/tax_identification_number_node.html) and [GOV.UK: Living in Germany](https://www.gov.uk/guidance/living-in-germany).\n- Course note: see *Finance basics for budget holders* for budgeting gross vs net income accurately.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Take German tax advice for complex UK/Germany cross-border income.\n\n**First 14 days after moving:**\n\n1. Book your Nuremberg **Bürgeramt** appointment online **before** you even land if you already have a signed lease.\n2. Put your **surname on the mailbox** immediately after moving in — German authorities send your Steuer-ID solely by post, and missing mailbox names cause returned mail!\n3. Give HR your 11-digit Steuer-ID as soon as the BZSt letter arrives.\n\n**Corporate Germany angle:**\n\n1. Check your first monthly payslip (*Lohnabrechnung*) carefully for your tax ID, tax class and social-security deductions.\n2. Keep receipts for moving, recognition/ZAB fees, German work books and laptop/commuting costs in case a voluntary tax return produces a refund.\n\n**Nuremberg / Bavaria angle:**\n\n1. If Bürgeramt Mitte is booked up, check appointments at **Bürgeramt Nord (Großgründlach)**, **Ost (Fischbach)** or **Süd (Katzwang)** — Nuremberg's portal confirms you can use any of them regardless of your home district.\n",
+     "example": "All names and dates below are made up for practice.\n\nAmina moves into a flat in Nuremberg on 1 February.\n\n1. **Two-week clock (§ 17 BMG).** Her legal *Anmeldung* deadline is **15 February**. She books an appointment online at *Bürgeramt Ost (Fischbach)* because *Bürgeramt Mitte* has no free slot until 24 February.\n2. **Post check.** On day 1 she sticks her surname cleanly on the letterbox so the **BZSt** letter with her permanent **11-digit Steuer-ID** arrives without bouncing.\n3. **Payslip check.** Her gross salary is **€4,500/month**; she expects roughly **€2,700–€2,900 net** (EURES rough guide for a single employee) and keeps receipts for her move and ZAB fee for a possible voluntary tax return next year.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "§ 17 BMG — Anmeldung, Abmeldung (in German)",
+       "url": "https://www.gesetze-im-internet.de/bmg/__17.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "§ 17 Abs. 1–2",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The identification number (IdNo / Steuer-ID)",
+       "url": "https://www.bzst.de/EN/Private_individuals/Tax_identification_number/tax_identification_number_node.html",
+       "source": "BZSt (Federal Central Tax Office)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "General; How do I get my IdNo",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Bürgerämter Nord, Ost und Süd der Stadt Nürnberg (in German)",
+       "url": "https://www.nuernberg.de/internet/buergeraemter/",
+       "source": "City of Nuremberg",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Besuche im Bürgeramt - nur mit Termin"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under § 17(1) BMG, within how long of moving into a German dwelling must you register (Anmeldung)?",
+       "kind": "choice",
+       "options": [
+        "Within two weeks",
+        "Within 90 days",
+        "Within six months",
+        "Registration is optional"
+       ],
+       "answer": "Within two weeks",
+       "explain": "§ 17(1) BMG mandates registration within two weeks after moving in."
+      },
+      {
+       "question": "How many digits are in the German Tax Identification Number (IdNo / Steuer-ID)?",
+       "kind": "choice",
+       "options": [
+        "11 digits",
+        "8 digits",
+        "16 digits",
+        "6 digits"
+       ],
+       "answer": "11 digits",
+       "explain": "BZSt states it is an eleven-digit number that remains permanently valid."
+      },
+      {
+       "question": "How does BZSt communicate a lost or forgotten IdNo for data protection reasons?",
+       "kind": "choice",
+       "options": [
+        "By post (mail) only",
+        "By phone call",
+        "By unencrypted email",
+        "Via social media DM"
+       ],
+       "answer": "By post (mail) only",
+       "explain": "BZSt states the IdNo can only be communicated through the mail for data protection reasons."
+      },
+      {
+       "question": "What is Germany's income tax rate range and standard VAT rate according to EURES?",
+       "kind": "choice",
+       "options": [
+        "Income tax 14% to 42% (45% top rate); standard VAT 19% (reduced 7%)",
+        "Flat 20% income tax; VAT 20%",
+        "Income tax 5% to 15%; VAT 10%",
+        "No income tax; VAT 25%"
+       ],
+       "answer": "Income tax 14% to 42% (45% top rate); standard VAT 19% (reduced 7%)",
+       "explain": "EURES reports 14%–42% (45% top rate) and VAT 19% standard / 7% reduced."
+      },
+      {
+       "question": "By when must a mandatory German annual tax return normally be submitted, according to EURES?",
+       "kind": "choice",
+       "options": [
+        "31 July of the following year",
+        "31 January of the same year",
+        "15 April of the following year",
+        "31 December every two years"
+       ],
+       "answer": "31 July of the following year",
+       "explain": "EURES gives 31 July of the following year as the deadline where filing is obligatory."
+      },
+      {
+       "question": "Can a Nuremberg resident use Bürgeramt Nord, Ost or Süd regardless of which district they live in?",
+       "kind": "choice",
+       "options": [
+        "Yes — by prior online appointment",
+        "No — only residents of Fischbach may visit Ost",
+        "No — walk-in only without appointment",
+        "Only German citizens may use them"
+       ],
+       "answer": "Yes — by prior online appointment",
+       "explain": "The City of Nuremberg confirms you can use Nord, Ost or Süd regardless of where you live in Nuremberg, with an online appointment."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "Write a 4-step checklist for your first 14 days after getting keys to a Nuremberg flat, covering § 17 BMG, mailbox labelling, BZSt Steuer-ID, and HR onboarding.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Health insurance (GKV vs PKV) and long-term care (2026 rates)",
+     "minutes": 55,
+     "outcomes": [
+      "Contrast statutory health insurance (GKV) and private health insurance (PKV), including free family cover.",
+      "State Germany's 2026 general health insurance rate, long-term care rate and contribution assessment ceiling.",
+      "Explain how to see a doctor in Germany (Kassenarzt, Überweisungsschein, typical co-payments).",
+      "Describe how UK-funded S1 cover and permanent moves affect free NHS care."
+     ],
+     "keyTerms": [
+      {
+       "term": "GKV (Gesetzliche Krankenversicherung)",
+       "definition": "Germany's statutory health insurance system operating on the solidarity principle, covering around 90% of residents (BMG; GOV.UK)."
+      },
+      {
+       "term": "PKV (Private Krankenversicherung)",
+       "definition": "Private health insurance available to certain groups such as higher earners, self-employed people and civil servants, covering around 10% of residents (EURES; GOV.UK)."
+      },
+      {
+       "term": "Kassenarzt / Vertragsarzt / Alle Kassen",
+       "definition": "Labels identifying doctors and dentists who accept patients insured under Germany's statutory health insurance (GOV.UK)."
+      },
+      {
+       "term": "Nursing care insurance (Pflegeversicherung)",
+       "definition": "Compulsory long-term care cover bundled automatically with GKV; 2026 rate is 3.6%, or 4.2% for childless adults (EURES)."
+      }
+     ],
+     "details": "## Compulsory health insurance: GKV vs PKV\n\nEveryone living in Germany **must** hold health insurance. On [Healthcare for UK nationals living in Germany](https://www.gov.uk/guidance/healthcare-in-germany), GOV.UK notes:\n\n- \"Around 90% of residents join a ‘statutory’ health insurer (gesetzliche Krankenkasse).\"\n- \"Around 10% of residents join a private health insurer (private Krankenkasse).\"\n- You can **choose** your own statutory insurer (*Krankenkasse*).\n- **Solidarity principle:** the Federal Ministry of Health ([Krankenversicherung](https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung.html), in German) explains: \"Die GKV funktioniert nach dem Solidarprinzip.\" (Contributions depend on income rather than health risk.)\n- **Family cover advantage:** EURES ([Living and working conditions: Germany](https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en)) explains: \"family members can be included in a family insurance policy, subject to certain conditions, free of charge.\" Non-working spouses and children can join free in GKV, whereas in **PKV** \"family members must be insured separately under an additional policy.\"\n\n## 2026 contribution rates and ceilings\n\nFrom EURES (as at 2 January 2026):\n\n- **Health insurance (GKV):** \"generally 14.6% plus additional contribution\" (*Zusatzbeitrag*, set individually by each *Krankenkasse* — contributions are split between employer and employee).\n- **Nursing care insurance (*Pflegeversicherung*):** \"3.6%; for persons without children: 4.2%\". Automatic when you join GKV.\n- **2026 contribution assessment ceiling (*Beitragsbemessungsgrenze*) for health/care insurance:** **EUR 5,812.50 per month** (**EUR 69,750 per year**). Earnings above that ceiling do not attract extra GKV/care percentage deductions.\n\nCourse note: opting into private health insurance (PKV) requires your income to exceed a separate statutory threshold (*Jahresarbeitsentgeltgrenze*), which is updated annually — always verify the current year's figure with the BMG or a statutory *Krankenkasse* before deciding to leave GKV.\n\n## Using healthcare day to day (and UK S1 / NHS rules)\n\nFrom GOV.UK ([Healthcare for UK nationals living in Germany](https://www.gov.uk/guidance/healthcare-in-germany)):\n\n- **Your card:** your insurer posts an insurance card; for GKV members, \"Your German EHIC is on the back\". Carry it to every visit.\n- **Choosing a GP/specialist:** \"You can go to any GP practice in Germany. You do not need to register with the practice.\" Look for *Kassenarzt*, *Vertragsarzt* or *Alle Kassen* if you hold GKV. When a referral is needed, you receive an *Überweisungsschein*.\n- **Co-payments:** \"hospital stays cost 10 euros per day\" and \"prescription medicines cost up to 10 euros\".\n- **UK S1 form (pensioners / exportable benefits):** those drawing a UK State Pension or qualifying exportable benefit can apply via NHS Overseas Healthcare Services (+44 (0)191 218 1999) for a UK-funded S1 form registered with a German statutory insurer.\n- **Moving permanently and the NHS:** \"Because the NHS is a residency-based system, under NHS rules UK nationals who move abroad on a permanent basis may lose their entitlement to free NHS healthcare.\"\n\n## Why it matters for jobs\n\n- Choosing a *Krankenkasse* is one of the first decisions HR asks for during onboarding — and small differences in the fund-specific *Zusatzbeitrag* directly change your monthly net pay. See [EURES](https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en).\n- Course suggestion: if you have a non-working spouse or children, compare total household cost in **GKV (free family cover)** versus **PKV (separate policies for each person)** before ever switching.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Check individual fund rates directly before joining.\n\n**From the UK (NHS background):**\n\n1. Note the cultural shift: unlike the NHS, you do **not** register with a single GP list permanently, and small co-payments (up to €10 prescription / €10 per hospital day) apply.\n2. Remember your UK GHIC is only for temporary stays (visits, studying or posted workers) — not permanent residency.\n\n**Corporate Germany angle:**\n\n1. Tell HR which statutory *Krankenkasse* you have chosen as soon as you sign the contract (and provide membership confirmation).\n2. Confirm with HR whether your family members will be registered for free *Familienversicherung*.\n\n**Nuremberg / Bavaria angle:**\n\n1. Keep your German insurance card handy when booking a *Hausarzt* (GP) or specialist in Nuremberg, and verify the practice accepts *Alle Kassen* / *Kassenarzt* if you are in GKV.\n",
+     "example": "All names and salaries below are made up for practice.\n\nA family moves to Nuremberg with one earner on **€5,000 gross/month** and a non-working spouse plus one child.\n\n1. **System choice.** They join a statutory health insurer (**GKV**). The spouse and child are added under free family insurance (*Familienversicherung*).\n2. **2026 baseline check.** Because €5,000 is below the 2026 health/care assessment ceiling (**€5,812.50/month**), contributions are calculated on the full €5,000: general GKV rate **14.6%** (plus the chosen fund's *Zusatzbeitrag*), split with the employer, plus nursing care insurance (**3.6%**, since they have a child — not 4.2%).\n3. **First clinic visit.** They search locally for a GP displaying *Alle Kassen*, bring their insurance card, and know a standard prescription co-payment is up to **€10**.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Healthcare for UK nationals living in Germany",
+       "url": "https://www.gov.uk/guidance/healthcare-in-germany",
+       "source": "GOV.UK (DHSC & FCDO)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Healthcare if you live and work in Germany",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Living and working conditions: Germany (the health system)",
+       "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en",
+       "source": "EURES (European Commission)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "The health system",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Online-Ratgeber Krankenversicherung (in German)",
+       "url": "https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung.html",
+       "source": "BMG",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Gesetzliche und private Krankenversicherung"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Roughly what share of German residents join statutory health insurance (GKV) according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "Around 90%",
+        "Around 10%",
+        "Around 50%",
+        "Around 25%"
+       ],
+       "answer": "Around 90%",
+       "explain": "GOV.UK states around 90% join GKV and around 10% join private health insurance."
+      },
+      {
+       "question": "What is the general GKV health-insurance rate reported by EURES for 2026 (before the fund-specific Zusatzbeitrag)?",
+       "kind": "choice",
+       "options": [
+        "14.6%",
+        "3.6%",
+        "18.6%",
+        "2.6%"
+       ],
+       "answer": "14.6%",
+       "explain": "EURES reports 14.6% plus the additional contribution (Zusatzbeitrag)."
+      },
+      {
+       "question": "What is the 2026 nursing-care insurance (Pflegeversicherung) rate for a childless adult?",
+       "kind": "choice",
+       "options": [
+        "4.2% (versus 3.6% with children)",
+        "1.0%",
+        "14.6%",
+        "19.0%"
+       ],
+       "answer": "4.2% (versus 3.6% with children)",
+       "explain": "EURES lists 3.6%, and 4.2% for persons without children."
+      },
+      {
+       "question": "Which label on a German doctor's practice means they treat statutory (GKV) patients?",
+       "kind": "choice",
+       "options": [
+        "Kassenarzt / Vertragsarzt / Alle Kassen",
+        "Privatpatienten nur",
+        "Zollamt",
+        "Bürgeramt"
+       ],
+       "answer": "Kassenarzt / Vertragsarzt / Alle Kassen",
+       "explain": "GOV.UK lists all three terms for GKV-accepting practices."
+      },
+      {
+       "question": "How much are the typical statutory co-payments mentioned by GOV.UK for hospital stays and prescription medicines?",
+       "kind": "choice",
+       "options": [
+        "€10 per day for hospital stays; up to €10 for prescription medicines",
+        "€200 per day for hospital stays; €100 per prescription",
+        "Always €0 for everything",
+        "€50 per GP appointment"
+       ],
+       "answer": "€10 per day for hospital stays; up to €10 for prescription medicines",
+       "explain": "GOV.UK gives €10/day for hospital stays and up to €10 for prescription medicines."
+      },
+      {
+       "question": "Can non-working spouses and children be added free to a private (PKV) policy in the same way as GKV?",
+       "kind": "choice",
+       "options": [
+        "No — in PKV family members must be insured separately under an additional policy",
+        "Yes, automatically free",
+        "Only children under 3",
+        "Yes, via the UK GHIC"
+       ],
+       "answer": "No — in PKV family members must be insured separately under an additional policy",
+       "explain": "EURES explicitly contrasts GKV free family cover with PKV separate policies."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "Explain in plain English to a UK colleague moving to Nuremberg how GKV differs from the NHS (choice of insurer, free family cover, GP registration, EHIC on card, and €10 co-payments).",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "Pension, unemployment insurance and UK–Germany coordination",
+     "minutes": 55,
+     "outcomes": [
+      "State Germany's 2026 statutory pension and unemployment contribution rates and ceiling.",
+      "Explain what a German pension insurance number and annual Pension Information letter (from age 27) are.",
+      "Describe the core principles of international social-security coordination (equal treatment, aggregation, export of payments).",
+      "Locate official BMAS and GOV.UK resources on UK–Germany social security and pensions."
+     ],
+     "keyTerms": [
+      {
+       "term": "Deutsche Rentenversicherung (DRV)",
+       "definition": "Germany's statutory pension insurance scheme, assigning a lifelong insurance number and sending annual pension statements from age 27 (DRV)."
+      },
+      {
+       "term": "Pension contribution assessment ceiling",
+       "definition": "The maximum earnings on which statutory pension and unemployment contributions are charged: EUR 8,450/month (EUR 101,400/year) in 2026 (EURES)."
+      },
+      {
+       "term": "Account clarification (Kontenklärung)",
+       "definition": "Reviewing your DRV record early to fill in missing periods (such as education, training or unemployment) for a gap-free pension record (DRV)."
+      },
+      {
+       "term": "Social Security at a Glance",
+       "definition": "BMAS's flagship English-language guide to Germany's pension, health, care, accident and unemployment insurance system (BMAS)."
+      }
+     ],
+     "details": "## Statutory pension and unemployment contributions (2026)\n\nOn top of health and nursing-care insurance, German employees and employers contribute monthly to **pension** and **unemployment** insurance. From EURES (as at 2 January 2026) and [Deutsche Rentenversicherung (Insurance)](https://www.deutsche-rentenversicherung.de/DRV/EN/Versicherung/versicherung_index):\n\n- **Statutory pension insurance (*Rentenversicherung*):** **18.6%** of gross wage (\"The contribution rate is currently 18,6 %. Insured employees pay half of this; the other half is paid by their employer.\" — 9.3% each).\n- **Unemployment insurance (*Arbeitslosenversicherung*):** **2.6%** (split between employer and employee).\n- **2026 contribution assessment ceiling:** **EUR 8,450.00 per month** (**EUR 101,400 per year**) — EURES notes 2026 is the first year the nationwide ceiling exceeded EUR 100,000.\n\n## Your DRV insurance number and annual statements\n\n[Deutsche Rentenversicherung](https://www.deutsche-rentenversicherung.de/DRV/EN/Versicherung/versicherung_index) explains how your pension record works:\n\n- **Lifelong insurance number:** assigned when you first start work in Germany, recording section number, birth date, birth-name initials, serial number and verification code. It fundamentally never changes.\n- **Account clarification:** \"You should clarify your account at an early stage in order to fill in any gaps such as times spent at school, college or university.\"\n- **Annual statement from age 27:** \"Deutsche Rentenversicherung sends every insured person of 27 years old or older information about their pension annually.\" It shows earned and projected old-age pension plus reduced-earning-capacity cover.\n- **Free service line:** `+49 800 1000 4800` (Monday–Thursday 08:00–19:00, Friday 08:00–15:30).\n\nFor a complete English overview of all five pillars (including statutory **accident insurance** covering workplace injuries and commuting), download BMAS's [Social Security at a Glance](https://www.bmas.de/EN/Services/Publications/a998-social-security-at-a-glance.html).\n\n## International coordination and UK–Germany notes\n\n[Deutsche Rentenversicherung (International)](https://www.deutsche-rentenversicherung.de/DRV/EN/International/international_index) summarises the three core fundamentals of EU social-security coordination regulations (EC 883/2004 and 987/2009):\n\n- \"Equal treatment of the citizens of all member states,\"\n- \"Adding up the periods of insurance in the member states to create the pension entitlement,\"\n- \"Equality of territories of the member states for the export of payments.\"\n\nIt also notes Germany has signed **20 bilateral social security agreements** covering pension eligibility and payment abroad (always check whether a non-EU country is on the current list if you previously worked outside Europe, e.g. India or the US).\n\nCourse note: the English DRV International page still displays an older 2020 paragraph describing Brexit transition uncertainty. For current post-Brexit UK guidance, check [GOV.UK: Living in Germany](https://www.gov.uk/guidance/living-in-germany) (updated 11 December 2025) and HMRC's National Insurance guidance before moving, especially regarding UK State Pension claims and voluntary contributions.\n\n## Why it matters for jobs\n\n- Seeing ~20%+ in total employee social-security deductions on a German payslip can surprise UK movers — knowing it funds **pension (9.3% employee share), unemployment (1.3%), health and long-term care** stops you from misreading gross vs net offers. See [EURES](https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en) and [DRV](https://www.deutsche-rentenversicherung.de/DRV/EN/Versicherung/versicherung_index).\n- Remember from Module 2 that your **monthly pension contributions** directly unlock permanent settlement (**21, 27 or 36 months** under § 18c AufenthG).\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Check your own pension record with DRV and HMRC directly.\n\n**Moving from the UK:**\n\n1. Request a UK National Insurance / State Pension forecast before leaving, and check GOV.UK for whether paying voluntary UK NI contributions makes sense.\n2. Save your **German pension insurance number** (*Sozialversicherungsnummer*) safely alongside your Steuer-ID when issued.\n3. Keep proof of any prior university study or work periods in case you later run a DRV *Kontenklärung* (account clarification).\n\n**Corporate Germany angle:**\n\n1. Check your contract for any **company pension scheme (*betriebliche Altersversorgung*)** — under § 2 NachwG (Module 3), your employer must name the provider if one is offered.\n2. Note the 1.3% employee unemployment contribution builds access to German unemployment protection over time.\n\n**Nuremberg / Bavaria angle:**\n\n1. DRV notes it consists of 16 regional pension insurers, including **Bavaria North** and **Bavaria South**.\n",
+     "example": "All names and numbers below are made up for practice.\n\nA learner, Dev, signs a Nuremberg contract paying **€5,000 gross/month**.\n\n1. **Check the pension ceiling.** €5,000 is below the 2026 ceiling of **€8,450/month**, so contributions apply to the full €5,000.\n2. **Calculate Dev's monthly employee share (pension + unemployment):**\n   - Pension: 9.3% (half of 18.6%) × €5,000 = **€465/month** (matched by €465 from the employer).\n   - Unemployment: 1.3% (half of 2.6%) × €5,000 = **€65/month** (matched by €65 from the employer).\n3. **Long-term record.** Because Dev is 32, DRV will send him an annual **Pension Information** letter every year once registered, and every contributed month counts toward his § 18c settlement clock.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Insurance (pension account, 18.6% rate, annual statements)",
+       "url": "https://www.deutsche-rentenversicherung.de/DRV/EN/Versicherung/versicherung_index",
+       "source": "Deutsche Rentenversicherung",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Contributions; Pension Information",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Social Security at a Glance (English publication page)",
+       "url": "https://www.bmas.de/EN/Services/Publications/a998-social-security-at-a-glance.html",
+       "source": "BMAS",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Social Security at a Glance (englisch)",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "International (EU coordination and bilateral agreements)",
+       "url": "https://www.deutsche-rentenversicherung.de/DRV/EN/International/international_index",
+       "source": "Deutsche Rentenversicherung",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "European Law; Social Security Agreement"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the German statutory pension insurance contribution rate (combined employer + employee)?",
+       "kind": "choice",
+       "options": [
+        "18.6% (9.3% employee, 9.3% employer)",
+        "5% total",
+        "30% total",
+        "2.6% total"
+       ],
+       "answer": "18.6% (9.3% employee, 9.3% employer)",
+       "explain": "Both EURES and DRV state 18.6%, halved between employer and employee."
+      },
+      {
+       "question": "What is the 2026 unemployment insurance contribution rate reported by EURES?",
+       "kind": "choice",
+       "options": [
+        "2.6%",
+        "18.6%",
+        "14.6%",
+        "4.2%"
+       ],
+       "answer": "2.6%",
+       "explain": "EURES reports 2.6% for unemployment insurance (as at 2 January 2026)."
+      },
+      {
+       "question": "What is the 2026 monthly contribution assessment ceiling for pension and unemployment insurance?",
+       "kind": "choice",
+       "options": [
+        "EUR 8,450.00 (EUR 101,400/year)",
+        "EUR 5,812.50 (EUR 69,750/year)",
+        "EUR 2,000.00",
+        "EUR 15,000.00"
+       ],
+       "answer": "EUR 8,450.00 (EUR 101,400/year)",
+       "explain": "EURES reports EUR 8,450/month (EUR 101,400/year) for pension and unemployment insurance in 2026."
+      },
+      {
+       "question": "From what age does Deutsche Rentenversicherung send insured persons an annual Pension Information letter?",
+       "kind": "choice",
+       "options": [
+        "Age 27",
+        "Age 18",
+        "Age 60",
+        "Age 50"
+       ],
+       "answer": "Age 27",
+       "explain": "DRV states it sends annual information to every insured person aged 27 or older."
+      },
+      {
+       "question": "How many mutual social security agreements does DRV's International page state Germany has signed?",
+       "kind": "choice",
+       "options": [
+        "20 countries",
+        "2 countries",
+        "190 countries",
+        "None"
+       ],
+       "answer": "20 countries",
+       "explain": "DRV's International page states Germany has currently signed mutual social security agreements with 20 countries."
+      },
+      {
+       "question": "Why does this course caution learners about the Brexit paragraph on DRV's English International page?",
+       "kind": "choice",
+       "options": [
+        "It still shows outdated 2020 transition-period wording, so check GOV.UK and current rules too",
+        "Because Germany left the EU in 2025",
+        "Because pensions do not exist in Germany",
+        "Because it is written in Latin"
+       ],
+       "answer": "It still shows outdated 2020 transition-period wording, so check GOV.UK and current rules too",
+       "explain": "The DRV English page still contains pre-2021 transition wording; always verify current post-Brexit UK rules via GOV.UK/HMRC."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "On a gross salary of €4,000/month, calculate the employee's monthly pension (9.3%) and unemployment (1.3%) deductions, and explain why those months help with § 18c settlement.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l4",
+     "title": "Landing in Nuremberg: city offices, housing, transport and 90-day plan",
+     "minutes": 50,
+     "outcomes": [
+      "Locate Nuremberg's immigration office (Stadthaus Q) and explain its online-first appointment workflow.",
+      "Describe German rental basics (3-month deposit cap, SCHUFA, service charges) and living-cost shares from EURES.",
+      "State the Deutschlandticket monthly price in 2026 (€63) and from 1 January 2027 (€66.80), plus Jobticket discounts.",
+      "Put together a realistic 90-day Nuremberg settling-in plan covering all four modules."
+     ],
+     "keyTerms": [
+      {
+       "term": "Amt für Migration und Integration (Stadthaus Q)",
+       "definition": "Nuremberg's immigration office (Ausländerbehörde), located from 30 November 2026 at Adam-Klein-Straße 181a, 90431 Nürnberg (City of Nuremberg)."
+      },
+      {
+       "term": "Deutschlandticket",
+       "definition": "Germany's nationwide digital monthly pass for local/regional public transport: €63/month in 2026, rising to €66.80/month on 1 January 2027 (Bundesregierung)."
+      },
+      {
+       "term": "SCHUFA",
+       "definition": "Credit check commonly requested by German landlords alongside three recent payslips when applying to rent a flat (EURES)."
+      },
+      {
+       "term": "Mietkaution (§ 551 BGB)",
+       "definition": "Tenancy security deposit capped by German law at a maximum of three months' net rent (EURES)."
+      }
+     ],
+     "details": "## Nuremberg's immigration office (*Ausländerbehörde*)\n\nIf you need a residence permit (or to convert a D visa / extend an EU Blue Card), Nuremberg's authority is the **[Amt für Migration und Integration](https://www.nuernberg.de/internet/auslaenderbehoerde/)** (in German). Key up-to-date details from [Aufenthaltstitel beantragen oder verlängern](https://www.nuernberg.de/internet/auslaenderbehoerde/dienstleistung/aufenthaltstitel.html) (in German):\n\n- **New location from 30 November 2026:** \"Ab Montag, 30. November 2026 finden Sie das Amt für Migration und Integration im Stadthaus Q.\" (**Adam-Klein-Straße 181a, 90431 Nürnberg**).\n- **Online-first workflow:** \"Die Aufenthaltstitel können online beantragt und verlängert werden. Im Laufe des Verfahrens melden wir uns bei per Brief Ihnen [sic] und vereinbaren mit Ihnen einen Termin.\" (Apply online first; the office contacts you by letter with an appointment.)\n- **Postal address:** Äußere Laufer Gasse 25, 90403 Nürnberg · Phone: `09 11 / 2 31-47 00`.\n- **Payment options accepted:** cash, Apple Pay, Google Pay, Girocard, major debit/credit cards.\n- **Official city facts:** the [Amt für Stadtforschung und Statistik](https://www.nuernberg.de/internet/statistik/) publishes an English brochure *Nuremberg Facts and Figures* ([Nürnberg / Fürth in Zahlen](https://www.nuernberg.de/internet/statistik/nuernberg_in_zahlen.html), free PDF).\n\n## Renting and cost of living in Germany (EURES)\n\nFrom EURES ([Living and working conditions: Germany](https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en)):\n\n- **Household spending average (2023 survey, reported Dec 2025):** total **EUR 3,032/month** — accommodation, energy and household maintenance take the largest share (**EUR 1,137 / 37.5%**), followed by food (**EUR 436 / 14.4%**) and transport (**EUR 361 / 11.9%**).\n- **Big-city gap:** rents in Germany's seven largest cities (Berlin, Düsseldorf, Frankfurt, Hamburg, Cologne, Munich, Stuttgart) are \"almost 50% higher than the national average\" — Nuremberg sits outside those seven, with Munich \"way out in front\" (up to EUR 23.35/m²).\n- **Typical landlord packet:** \"three up-to-date salary statements, a SCHUFA report (credit check) and sometimes further references.\"\n- **Deposit cap:** \"Legally, the rent deposit may be no more than three months’ net rent (Section 551 BGB).\"\n- **Service charges (*Nebenkosten*):** allow roughly **25–30%** on top of net rent for water, heating, waste and electricity.\n\n## Getting around: the *Deutschlandticket* (2026 & 2027)\n\nFrom the Federal Government ([Fragen und Antworten zum Deutschlandticket](https://www.bundesregierung.de/breg-de/aktuelles/faq-deutschlandticket-2134074), in German, updated 2 December 2026):\n\n- **2026 price:** **€63/month** (\"Seit Januar 2026 kostet das Deutschlandticket monatlich 63 Euro.\").\n- **2027 price:** rises to **€66.80/month** on **1 January 2027** (\"Zum 1. Januar 2027 steigt der Preis des Deutschlandtickets von 63 auf 66,80 Euro im Monat.\").\n- **Where valid:** nationwide on all local and regional public transport (*ÖPNV/SPNV*) — buses, trams, U-Bahn, S-Bahn and regional trains (2nd class). **Excluded:** long-distance trains (IC, EC, ICE), FlixTrain/FlixBus, 1st class.\n- **Jobticket discount:** if an employer subsidises at least **25%** of the ticket price, an extra **5%** discount applies.\n- **Non-transferable:** personal pass — carry ID when checked; children under 6 ride free.\n\n## Why it matters for jobs\n\n- Asking your new employer about a **Deutschlandticket Jobticket** subsidy, relocation help, or short-term corporate housing eases both your monthly budget and your first-month *Anmeldung* hurdle. See [Bundesregierung: Deutschlandticket](https://www.bundesregierung.de/breg-de/aktuelles/faq-deutschlandticket-2134074) and [EURES](https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en).\n- Course suggestion: pair your practical move with *German for work: first steps* (everyday emails, greetings and office words) and *Thriving in different workplaces* (German workplace culture and co-determination).\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Verify current opening hours and online forms before visiting any office.\n\n**Your 90-day Nuremberg landing plan:**\n\n- **Before landing:** confirm anabin/ZAB status (M1), visa/Blue Card path and insurance (M2), contract check (M3), and book temporary accommodation or a lease plus a **Bürgeramt** slot.\n- **Days 1–14:** label your letterbox, complete **Anmeldung** (§ 17 BMG), receive **Steuer-ID** by post, confirm GKV *Krankenkasse* membership, activate a **Deutschlandticket** (ask HR about Jobticket).\n- **Days 15–45:** submit online residence-permit request to **Amt für Migration und Integration** (Stadthaus Q), open a German bank account, review your first payslip (*Lohnabrechnung*) for tax class and social-security deductions.\n- **Days 46–90:** keep copies of payslips/pension deductions for § 18c settlement, start a UK driving-licence exchange plan (before month 6), and book your first German language class toward B1.\n",
+     "example": "All names and budgets below are made up for practice.\n\nA newcomer, Kiran, lands in Nuremberg on 1 January 2027 to start work:\n\n1. **City registration:** attends *Bürgeramt Süd (Katzwang)* within 14 days with passport and landlord confirmation (*Wohnungsgeberbestätigung*).\n2. **Immigration office:** submits the EU Blue Card request **online** to Nuremberg's *Amt für Migration und Integration* and watches the letterbox for an appointment letter to **Stadthaus Q, Adam-Klein-Straße 181a**.\n3. **Housing check:** offered a flat at €900 net rent (*Kaltmiete*). Deposit capped at **€2,700** (3 months' net rent under § 551 BGB); budgets **€225–€270** (25–30%) for utilities/service charges.\n4. **Commute check:** gets a **Deutschlandticket** at the 2027 price of **€66.80/month** (asks HR if a 25% Jobticket subsidy applies, unlocking the extra 5% discount).",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Amt für Migration und Integration (in German)",
+       "url": "https://www.nuernberg.de/internet/auslaenderbehoerde/",
+       "source": "City of Nuremberg",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Stadthaus Q; Häufig nachgefragt",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Aufenthaltstitel beantragen oder verlängern (in German)",
+       "url": "https://www.nuernberg.de/internet/auslaenderbehoerde/dienstleistung/aufenthaltstitel.html",
+       "source": "City of Nuremberg",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Ablauf; Neuer Standort",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Deutschlandticket: Fragen und Antworten (in German)",
+       "url": "https://www.bundesregierung.de/breg-de/aktuelles/faq-deutschlandticket-2134074",
+       "source": "Bundesregierung",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Wie viel kostet das Deutschlandticket?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Nürnberg / Fürth in Zahlen (links to English PDF, in German)",
+       "url": "https://www.nuernberg.de/internet/statistik/nuernberg_in_zahlen.html",
+       "source": "City of Nuremberg",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "aktuelle Ausgaben 2025"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Where is Nuremberg's Amt für Migration und Integration located from 30 November 2026?",
+       "kind": "choice",
+       "options": [
+        "Stadthaus Q, Adam-Klein-Straße 181a, 90431 Nürnberg",
+        "Hauptbahnhof Platform 1",
+        "Munich Central Station",
+        "Frankfurt Airport"
+       ],
+       "answer": "Stadthaus Q, Adam-Klein-Straße 181a, 90431 Nürnberg",
+       "explain": "The City of Nuremberg specifies Stadthaus Q, Adam-Klein-Straße 181a, 90431 Nürnberg from 30 November 2026."
+      },
+      {
+       "question": "How do you start a residence-permit application in Nuremberg?",
+       "kind": "choice",
+       "options": [
+        "Submit it online; the office then writes to you by letter with an appointment",
+        "Queue at 05:00 with no form",
+        "Phone the UK Embassy in Berlin",
+        "Send cash by post"
+       ],
+       "answer": "Submit it online; the office then writes to you by letter with an appointment",
+       "explain": "Aufenthaltstitel beantragen states applications are submitted online and the office writes by letter to set an appointment."
+      },
+      {
+       "question": "What is the legal maximum rent deposit (Mietkaution) in Germany under § 551 BGB?",
+       "kind": "choice",
+       "options": [
+        "Three months' net rent",
+        "Twelve months' gross rent",
+        "One week's rent",
+        "No legal cap exists"
+       ],
+       "answer": "Three months' net rent",
+       "explain": "EURES cites Section 551 BGB: no more than three months' net rent."
+      },
+      {
+       "question": "What is the monthly price of the Deutschlandticket in 2026 and from 1 January 2027?",
+       "kind": "choice",
+       "options": [
+        "€63 in 2026, rising to €66.80 on 1 January 2027",
+        "€9 forever",
+        "€49 in both years",
+        "€120 in 2026, €150 in 2027"
+       ],
+       "answer": "€63 in 2026, rising to €66.80 on 1 January 2027",
+       "explain": "The Bundesregierung FAQ confirms €63 in 2026 and €66.80 from 1 January 2027."
+      },
+      {
+       "question": "Which trains are EXCLUDED from the Deutschlandticket?",
+       "kind": "choice",
+       "options": [
+        "Long-distance trains (IC, EC, ICE) and FlixTrain/FlixBus",
+        "U-Bahn and S-Bahn",
+        "City buses and trams",
+        "Regional trains in 2nd class"
+       ],
+       "answer": "Long-distance trains (IC, EC, ICE) and FlixTrain/FlixBus",
+       "explain": "The FAQ excludes Fernverkehr (IC, EC, ICE), private operators like FlixTrain/FlixBus, and 1st class."
+      },
+      {
+       "question": "Roughly what allowance on top of net rent does EURES suggest budgeting for running expenses and utilities?",
+       "kind": "choice",
+       "options": [
+        "Around 25–30%",
+        "Around 1–2%",
+        "Around 90%",
+        "0%"
+       ],
+       "answer": "Around 25–30%",
+       "explain": "EURES advises allowing around 25–30% of monthly rent for running expenses, water, electricity and heating."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d4",
+       "question": "Draft a realistic first-90-day budget and admin schedule for moving to a €950 net-rent flat in Nuremberg, including deposit cap, utilities allowance, Deutschlandticket 2027 price, Bürgeramt, and Stadthaus Q.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 25,
+     "details": "This test covers Anmeldung (§ 17 BMG) and Tax ID (BZSt), statutory vs private health insurance and long-term care, pension and unemployment contributions, and landing in Nuremberg (Stadthaus Q, housing, Deutschlandticket). You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 4 capstone: complete Nuremberg 90-day move plan",
+       "instructions": "Write a one-page end-to-end landing plan for a made-up UK-based skilled worker (non-EU degree, ERP/IT analyst, €51,000 gross/year) relocating to Nuremberg in early 2027. Combine all four modules: (1) anabin/ZAB check, (2) EU Blue Card route and health-cover proof, (3) contract checks, (4) Anmeldung, Steuer-ID, GKV choice, pension/unemployment deductions, Stadthaus Q online submission, deposit cap, and Deutschlandticket 2027 cost. Use made-up names only.",
+       "doneWhen": "Covers all four modules accurately, cites official sources, uses 2027 Deutschlandticket (€66.80) and minimum wage (€14.60) where referenced, and uses no real personal data.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under § 17(2) BMG, how soon must you deregister (Abmeldung) when permanently leaving Germany?",
+       "kind": "choice",
+       "options": [
+        "Within two weeks after moving out (earliest one week before)",
+        "Within one year",
+        "Never — deregistration does not exist",
+        "Only six months before moving"
+       ],
+       "answer": "Within two weeks after moving out (earliest one week before)",
+       "explain": "§ 17(2) BMG sets two weeks after move-out, earliest one week before.",
+       "topic": "First weeks: Anmeldung (§ 17 BMG), Tax ID and income tax basics"
+      },
+      {
+       "question": "Does your German 11-digit Tax ID (IdNo) change if you move house or change your marital status?",
+       "kind": "choice",
+       "options": [
+        "No — it is permanently valid",
+        "Yes, every time you move",
+        "Yes, every tax year",
+        "Yes, on every new job"
+       ],
+       "answer": "No — it is permanently valid",
+       "explain": "BZSt states it does not change if you move house, change name or change marital status.",
+       "topic": "First weeks: Anmeldung (§ 17 BMG), Tax ID and income tax basics"
+      },
+      {
+       "question": "Roughly what share of German taxpayers are exempt from the 5.5% solidarity surcharge, per EURES?",
+       "kind": "choice",
+       "options": [
+        "Roughly 90%",
+        "0%",
+        "10%",
+        "25%"
+       ],
+       "answer": "Roughly 90%",
+       "explain": "EURES reports the exemption threshold applies to roughly 90% of taxpayers.",
+       "topic": "First weeks: Anmeldung (§ 17 BMG), Tax ID and income tax basics"
+      },
+      {
+       "question": "What rough monthly net take-home does EURES quote for a single worker earning €4,500 gross/month?",
+       "kind": "choice",
+       "options": [
+        "Approximately EUR 2,700 to EUR 2,900",
+        "Approximately EUR 4,400",
+        "Approximately EUR 1,200",
+        "Approximately EUR 3,900"
+       ],
+       "answer": "Approximately EUR 2,700 to EUR 2,900",
+       "explain": "EURES gives EUR 2,700 to EUR 2,900 as a rough guide.",
+       "topic": "First weeks: Anmeldung (§ 17 BMG), Tax ID and income tax basics"
+      },
+      {
+       "question": "What is the reduced German VAT rate for basic necessities like food and books?",
+       "kind": "choice",
+       "options": [
+        "7%",
+        "19%",
+        "0%",
+        "14%"
+       ],
+       "answer": "7%",
+       "explain": "EURES states 19% standard and 7% reduced.",
+       "topic": "First weeks: Anmeldung (§ 17 BMG), Tax ID and income tax basics"
+      },
+      {
+       "question": "Where is your German EHIC located if you join a statutory health insurer (GKV)?",
+       "kind": "choice",
+       "options": [
+        "On the back of your health-insurance ID card",
+        "Inside your passport cover",
+        "Only at the airport",
+        "You never receive one"
+       ],
+       "answer": "On the back of your health-insurance ID card",
+       "explain": "GOV.UK states your German EHIC is on the back of your insurer ID card.",
+       "topic": "Health insurance (GKV vs PKV) and long-term care (2026 rates)"
+      },
+      {
+       "question": "What is the 2026 monthly contribution assessment ceiling for German health and nursing-care insurance?",
+       "kind": "choice",
+       "options": [
+        "EUR 5,812.50 per month (EUR 69,750/year)",
+        "EUR 8,450.00 per month (EUR 101,400/year)",
+        "EUR 2,000.00 per month",
+        "EUR 10,000.00 per month"
+       ],
+       "answer": "EUR 5,812.50 per month (EUR 69,750/year)",
+       "explain": "EURES reports EUR 5,812.50/month for health/nursing care in 2026.",
+       "topic": "Health insurance (GKV vs PKV) and long-term care (2026 rates)"
+      },
+      {
+       "question": "What paper referral slip might a German GP give you if you need further treatment?",
+       "kind": "choice",
+       "options": [
+        "Überweisungsschein",
+        "Meldebescheinigung",
+        "Arbeitszeugnis",
+        "Wohnungsgeberbestätigung"
+       ],
+       "answer": "Überweisungsschein",
+       "explain": "GOV.UK names the referral slip an Überweisungsschein.",
+       "topic": "Health insurance (GKV vs PKV) and long-term care (2026 rates)"
+      },
+      {
+       "question": "What happens to free NHS healthcare entitlement when a UK national moves permanently abroad?",
+       "kind": "choice",
+       "options": [
+        "They may lose entitlement because the NHS is residency-based",
+        "It continues free forever with no conditions",
+        "It doubles in scope",
+        "Only dentists remain free"
+       ],
+       "answer": "They may lose entitlement because the NHS is residency-based",
+       "explain": "GOV.UK states UK nationals moving abroad permanently may lose entitlement to free NHS care.",
+       "topic": "Health insurance (GKV vs PKV) and long-term care (2026 rates)"
+      },
+      {
+       "question": "Which UK form lets a State Pensioner register for UK-funded state healthcare in Germany?",
+       "kind": "choice",
+       "options": [
+        "An S1 form",
+        "A P45 form",
+        "A V5C form",
+        "A CF100 form"
+       ],
+       "answer": "An S1 form",
+       "explain": "GOV.UK explains requesting an S1 form from NHS Overseas Healthcare Services.",
+       "topic": "Health insurance (GKV vs PKV) and long-term care (2026 rates)"
+      },
+      {
+       "question": "Which German body assigns your lifelong pension insurance number?",
+       "kind": "choice",
+       "options": [
+        "Deutsche Rentenversicherung (DRV)",
+        "BZSt",
+        "TLScontact",
+        "ZAB"
+       ],
+       "answer": "Deutsche Rentenversicherung (DRV)",
+       "explain": "DRV manages the statutory pension account and insurance number.",
+       "topic": "Pension, unemployment insurance and UK–Germany coordination"
+      },
+      {
+       "question": "What is the employee's half of the 18.6% statutory pension insurance contribution rate?",
+       "kind": "choice",
+       "options": [
+        "9.3%",
+        "18.6%",
+        "4.2%",
+        "1.3%"
+       ],
+       "answer": "9.3%",
+       "explain": "DRV and EURES state the 18.6% rate is split equally between employer and employee.",
+       "topic": "Pension, unemployment insurance and UK–Germany coordination"
+      },
+      {
+       "question": "How many regional pension insurers make up Deutsche Rentenversicherung?",
+       "kind": "choice",
+       "options": [
+        "16",
+        "2",
+        "5",
+        "50"
+       ],
+       "answer": "16",
+       "explain": "DRV lists 16 regional pension insurers, including Bavaria North and Bavaria South.",
+       "topic": "Pension, unemployment insurance and UK–Germany coordination"
+      },
+      {
+       "question": "Which EU regulation is one of the two primary pillars of European social-security coordination listed by DRV?",
+       "kind": "choice",
+       "options": [
+        "Regulation (EC) Number 883/2004",
+        "Directive 2000/1/EC",
+        "UK GDPR 2021",
+        "ISO 9001"
+       ],
+       "answer": "Regulation (EC) Number 883/2004",
+       "explain": "DRV names Regulation (EC) 883/2004 and Regulation (EC) 987/2009.",
+       "topic": "Pension, unemployment insurance and UK–Germany coordination"
+      },
+      {
+       "question": "From what age does DRV send expanded pension information every three years?",
+       "kind": "choice",
+       "options": [
+        "Age 56",
+        "Age 27",
+        "Age 40",
+        "Age 70"
+       ],
+       "answer": "Age 56",
+       "explain": "DRV states annual statements start at 27 and expanded statements every three years start at 56.",
+       "topic": "Pension, unemployment insurance and UK–Germany coordination"
+      },
+      {
+       "question": "What percentage employer subsidy on a Deutschlandticket unlocks an extra 5% Jobticket discount?",
+       "kind": "choice",
+       "options": [
+        "At least 25%",
+        "At least 1%",
+        "At least 90%",
+        "No subsidy is required"
+       ],
+       "answer": "At least 25%",
+       "explain": "The Bundesregierung FAQ specifies a subsidy of at least 25% enables an additional 5% discount.",
+       "topic": "Landing in Nuremberg: city offices, housing, transport and 90-day plan"
+      },
+      {
+       "question": "According to EURES's 2023 household budget survey (Dec 2025), which category took the largest share of German household spending?",
+       "kind": "choice",
+       "options": [
+        "Accommodation, energy and household maintenance (37.5% / EUR 1,137)",
+        "Clothing and footwear (3.7%)",
+        "Educational services (0.9%)",
+        "Insurance and financial services (0.2%)"
+       ],
+       "answer": "Accommodation, energy and household maintenance (37.5% / EUR 1,137)",
+       "explain": "EURES lists EUR 1,137 (37.5%) out of EUR 3,032 total monthly consumption.",
+       "topic": "Landing in Nuremberg: city offices, housing, transport and 90-day plan"
+      },
+      {
+       "question": "Is the Deutschlandticket transferable to another person?",
+       "kind": "choice",
+       "options": [
+        "No — it is personal (non-transferable) and you must carry ID",
+        "Yes, anyone in your street can borrow it",
+        "Yes, on weekends only",
+        "Only inside Bavaria"
+       ],
+       "answer": "No — it is personal (non-transferable) and you must carry ID",
+       "explain": "The FAQ states it is personengebunden and non-transferable.",
+       "topic": "Landing in Nuremberg: city offices, housing, transport and 90-day plan"
+      },
+      {
+       "question": "What three documents do German landlords commonly ask rental applicants for, per EURES?",
+       "kind": "choice",
+       "options": [
+        "Personal info, three recent salary statements and a SCHUFA credit check",
+        "Only a passport photo",
+        "A UK mortgage deed",
+        "A driving licence and library card"
+       ],
+       "answer": "Personal info, three recent salary statements and a SCHUFA credit check",
+       "explain": "EURES lists personal info, three up-to-date salary statements, a SCHUFA report, and sometimes references.",
+       "topic": "Landing in Nuremberg: city offices, housing, transport and 90-day plan"
+      },
+      {
+       "question": "By how much are rents in Germany's seven largest cities higher than the national average, per EURES?",
+       "kind": "choice",
+       "options": [
+        "Almost 50% higher",
+        "5% higher",
+        "Identical to the average",
+        "30% lower"
+       ],
+       "answer": "Almost 50% higher",
+       "explain": "EURES reports rents in the seven largest cities are almost 50% higher than the national average.",
+       "topic": "Landing in Nuremberg: city offices, housing, transport and 90-day plan"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

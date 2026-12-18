@@ -1,0 +1,918 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Working in Germany",
+  "goal": "Prepare a realistic, law-based move from the UK to Germany: check degree recognition, choose the right visa or EU Blue Card route, read German job adverts and employment contracts accurately, and navigate registration, tax, health insurance, pensions and local setup in Nuremberg and Bavaria.",
+  "overview": {
+   "job": "Skilled worker moving from the UK to Germany (for example, IT, ERP, data, engineering, operations or health-tech roles in Bavaria)",
+   "personSpec": [
+    "Distinguishes regulated from non-regulated professions and knows when to use anabin versus a ZAB Statement of Comparability",
+    "Reads the key rules for the EU Blue Card, skilled worker permits, the Opportunity Card (Chancenkarte) and settlement permits",
+    "Uses official German and EU job boards and prepares a German-format application dossier while spotting dubious offers",
+    "Checks a German employment contract against Nachweisgesetz, Probezeit, notice period, working time, leave, sick pay and minimum wage rules",
+    "Plans post-arrival essentials including Anmeldung, Steuer-ID, statutory versus private health insurance, pension contributions and Nuremberg local offices"
+   ],
+   "entryLevel": "No German legal knowledge needed. Aimed at UK-based skilled workers, including those holding a non-EU degree. Basic German helps later, paired with German for work: first steps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours (recognition, Skilled Immigration Act and moving from the UK)\n- Module 2: about 4 hours (EU Blue Card, skilled worker visas, Chancenkarte and settlement)\n- Module 3: about 4 hours (job search, applications, contracts and employee rights)\n- Module 4: about 4 hours (Anmeldung, tax, health insurance, pensions and landing in Nuremberg)\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Run an anabin check on your degree, bookmark the Nuremberg Bürgeramt and Amt für Migration und Integration portals, and pair this course with German for work: first steps and Thriving in different workplaces.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Visas, EU Blue Card and work routes",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers Germany's main skilled-work residence routes directly from the Residence Act (AufenthG) and official BAMF, Federal Foreign Office, BA and GOV.UK guidance: the EU Blue Card including 2026 salary thresholds and the IT specialist rule, skilled worker permits (§ 18a and § 18b), the Opportunity Card (Chancenkarte), the visa application and fast-track procedure (§ 81a), family reunification, and permanent settlement (§ 18c). Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "EU Blue Card: rules, 2026 salary thresholds and the IT route",
+     "minutes": 55,
+     "outcomes": [
+      "Explain the difference between the standard and reduced EU Blue Card thresholds in § 18g AufenthG.",
+      "Calculate the 2026 euro thresholds from the statutory percentages and the 2026 pension assessment ceiling.",
+      "Describe the special IT-specialist route for applicants without a formal university degree.",
+      "State validity, job-change rules, and family reunification benefits of the EU Blue Card."
+     ],
+     "keyTerms": [
+      {
+       "term": "EU Blue Card (Blaue Karte EU)",
+       "definition": "A temporary residence permit (§ 18g AufenthG) for university graduates and qualifying third-country nationals with specific experience to take up highly qualified employment in Germany (BAMF; AufenthG)."
+      },
+      {
+       "term": "Beitragsbemessungsgrenze",
+       "definition": "Contribution assessment ceiling in the general pension insurance scheme. In 2026 it is EUR 101,400 per year (EUR 8,450 per month) (EURES)."
+      },
+      {
+       "term": "ISCO-08 groups 133 and 25",
+       "definition": "International occupation codes covering ICT managers and ICT professionals, eligible for the reduced EU Blue Card salary threshold and the IT experience route (§ 18g AufenthG)."
+      },
+      {
+       "term": "Legal entitlement",
+       "definition": "BAMF states there is a legal entitlement to an EU Blue Card if all statutory conditions are met (BAMF)."
+      }
+     ],
+     "details": "## Core rules under § 18g AufenthG\n\nThe **EU Blue Card** (*Blaue Karte EU*) is set out in [§ 18g AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html) (in German) and summarised in English by [BAMF](https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/BlaueKarteEU/blauekarteeu-node.html). BAMF highlights: \"There is a legal entitlement to an EU Blue Card if the conditions are met.\" It applies in all EU Member States except Denmark and Ireland.\n\n**Two salary thresholds** tied to the annual general pension insurance contribution assessment ceiling (*jährliche Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung*), announced by the Federal Ministry of the Interior by 31 December each year (§ 18g(7)):\n\n- **Standard threshold (without Federal Employment Agency approval):** \"mindestens 50 Prozent der jährlichen Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung\" (Translation: at least 50% of the annual contribution assessment ceiling).\n- **Reduced threshold (with Federal Employment Agency approval):** \"mindestens 45,3 Prozent der jährlichen Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung\" (Translation: at least 45.3% of the annual ceiling). Applies to:\n  1. Shortage occupations listed by ISCO-08 groups in § 18g(1) (including `132, 133, 134, 21, 221, 222, 225, 226, 23 oder 25` — managers in manufacturing/ICT/professional services, scientists/engineers, doctors, health/education and ICT professionals).\n  2. Recent graduates who completed their degree \"nicht mehr als drei Jahre vor der Beantragung der Blauen Karte EU\" (not more than three years before applying).\n\n**Course calculation for 2026:** EURES ([Living and working conditions: Germany](https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en)) reports the 2026 nationwide ceiling for statutory pension insurance as `EUR 101 400 per year`. Applying § 18g's statutory percentages gives **€50,700 gross/year** (50%) and **€45,934.20 gross/year** (45.3%). Always verify the latest annual announcement in the *Bundesanzeiger* for 2027 and later years.\n\n## The IT specialist route without a formal degree\n\nUnder [§ 18g(2) AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html), even someone who does **not** hold a recognised university degree can qualify for an EU Blue Card with Federal Employment Agency approval if the job is in ISCO-08 groups **133 or 25** (ICT managers/professionals), the salary is at least **45.3%** of the ceiling, and they hold skills based on: \"einer in den letzten sieben Jahren erworbenen, mindestens dreijährigen Berufserfahrung\" (Translation: at least three years of professional experience gained within the last seven years) at a level comparable to a university degree.\n\nCourse note: if your university degree *is* comparable in anabin/ZAB, you use § 18g(1); if you pivot via IT/ERP experience without a matching degree, § 18g(2) provides a dedicated fallback for ICT roles.\n\n## Contract length, validity, job changes and family\n\n- **Minimum contract:** \"an employment contract or binding offer of employment for a period of at least six months is required in all cases.\" ([BAMF](https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/BlaueKarteEU/blauekarteeu-node.html))\n- **Validity:** issued \"for a period of four years as a matter of principle.\" If the contract is shorter than four years, it is issued for the contract duration \"plus three months\" (or up to passport expiry if shorter, per GOV.UK).\n- **Changing jobs:** under § 18g(4), no prior permission from the immigration authority is required to change jobs. However, BAMF notes: \"The competent foreign office can suspend a change in job of an EU Blue Card holder for 30 days and reject it within this period in the first twelve months of employment.\"\n- **Family benefits:** \"Spouses are entitled to issuance of a residence title without requiring a knowledge of German, for example, and are granted immediate and unlimited permission to take up employment.\"\n- **EU mobility:** \"Individuals who have held an EU Blue Card in another EU Member State for at least 12 months may enter Germany without requiring a visa\" and must apply locally within one month.\n- **GOV.UK processing note:** GOV.UK's [Travel to Germany for work](https://www.gov.uk/guidance/travel-to-germany-for-work) notes the EU Blue Card \"takes up to 12 weeks to get.\"\n\n## Why it matters for jobs\n\n- The EU Blue Card is often the strongest route for corporate IT, ERP, engineering and data roles: legal entitlement if criteria are met, no German language needed for a spouse, and fast permanent settlement (covered in Lesson 4). See [BAMF: The EU Blue Card](https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/BlaueKarteEU/blauekarteeu-node.html).\n- Course suggestion: when negotiating a German salary offer, check whether the fixed annual gross salary clearly clears the applicable threshold (€50,700 standard or €45,934.20 shortage/IT/recent-graduate in 2026). Check if bonuses count before relying on variable pay.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Check the official immigration authority for your exact occupation code.\n\n**From a UK base (ERP / IT / engineering profile):**\n\n1. Map your target German job title against ISCO-08 groups (e.g. group 25 for ICT professionals, 21 for science and engineering professionals).\n2. Ask the German employer to state your exact job tasks and annual gross salary clearly in the contract and the *Erklärung zum Beschäftigungsverhältnis* (declaration of employment).\n3. Verify the contract runs for at least 6 months.\n\n**Corporate Germany angle:**\n\n1. If you change employers during your first 12 months on a Blue Card, notify the *Ausländerbehörde* in writing early so the 30-day review window does not delay your new start date.\n2. Remember to tell relocating spouses about the immediate work-right benefit — it helps employers and families plan realistically.\n\n**Nuremberg / Bavaria angle:**\n\n1. EURES reports Germany's median salary for engineers is EUR 75,000 and for IT/business specialists EUR 66,750 — both above the 2026 EU Blue Card thresholds. Compare Nuremberg offers carefully against Munich, where rents are significantly higher (covered in Module 4).\n",
+     "example": "All names, salaries and employers below are made up for practice.\n\nMeera has a recognised B.E. Mechanical degree (anabin H+) and receives a permanent job offer in Nuremberg as an ERP Systems Analyst (ISCO-08 group 25, ICT professional) paying **€48,000 gross/year**.\n\n1. **Check the standard threshold (50% of €101,400).** €48,000 is **below** €50,700.\n2. **Check the reduced threshold (45.3% of €101,400).** Because group 25 is listed in § 18g(1) as a bottleneck occupation, the reduced threshold of **€45,934.20** applies — **with Federal Employment Agency approval**.\n3. **Contract length check.** It is a permanent contract, so it meets the 6-month minimum.\n4. **Result.** Meera qualifies for the EU Blue Card under the reduced threshold once the BA approves, and her spouse can apply without needing a German language certificate and with immediate unlimited work permission.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "The EU Blue Card (in English)",
+       "url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/BlaueKarteEU/blauekarteeu-node.html",
+       "source": "BAMF",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Validity of the EU Blue Card; Benefits of the residence title",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "§ 18g AufenthG — Blaue Karte EU (in German)",
+       "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "§ 18g Abs. 1–7",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Travel to Germany for work (EU Blue Card section)",
+       "url": "https://www.gov.uk/guidance/travel-to-germany-for-work",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "EU Blue Card"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What percentage of the annual general pension contribution assessment ceiling is the standard EU Blue Card salary threshold under § 18g AufenthG?",
+       "kind": "choice",
+       "options": [
+        "50 percent",
+        "45.3 percent",
+        "25 percent",
+        "80 percent"
+       ],
+       "answer": "50 percent",
+       "explain": "§ 18g(1) Satz 1 sets the standard threshold at at least 50% (without BA approval)."
+      },
+      {
+       "question": "Using the 2026 pension ceiling of €101,400 reported by EURES, what is the reduced 45.3% EU Blue Card salary threshold?",
+       "kind": "choice",
+       "options": [
+        "€45,934.20",
+        "€50,700.00",
+        "€38,000.00",
+        "€69,750.00"
+       ],
+       "answer": "€45,934.20",
+       "explain": "45.3% of €101,400 is €45,934.20 (50% is €50,700)."
+      },
+      {
+       "question": "How many years of recent IT experience are required under § 18g(2) for an applicant without a formal degree?",
+       "kind": "choice",
+       "options": [
+        "At least 3 years within the last 7 years",
+        "At least 10 years within the last 12 years",
+        "1 year in any industry",
+        "No experience is required"
+       ],
+       "answer": "At least 3 years within the last 7 years",
+       "explain": "§ 18g(2) requires at least three years of experience in ISCO-08 groups 133 or 25 acquired within the last seven years."
+      },
+      {
+       "question": "What is the minimum employment contract or binding job offer duration for an EU Blue Card?",
+       "kind": "choice",
+       "options": [
+        "At least 6 months",
+        "At least 4 years",
+        "At least 1 month",
+        "Only permanent contracts qualify"
+       ],
+       "answer": "At least 6 months",
+       "explain": "Both § 18g(3) and BAMF state a minimum duration of six months."
+      },
+      {
+       "question": "During the first 12 months on an EU Blue Card, what can the immigration authority do if you change jobs?",
+       "kind": "choice",
+       "options": [
+        "Suspend the change for 30 days and reject it if Blue Card conditions are not met",
+        "Deport you automatically",
+        "Double your income tax",
+        "Nothing — there is no review window at all"
+       ],
+       "answer": "Suspend the change for 30 days and reject it if Blue Card conditions are not met",
+       "explain": "§ 18g(4) and BAMF describe the 30-day suspension and rejection power during the first 12 months."
+      },
+      {
+       "question": "What does BAMF say about spouses joining an EU Blue Card holder?",
+       "kind": "choice",
+       "options": [
+        "They do not need German language knowledge and get immediate, unlimited work permission",
+        "They must pass C1 German first",
+        "They may not work for three years",
+        "They cannot enter Germany at all"
+       ],
+       "answer": "They do not need German language knowledge and get immediate, unlimited work permission",
+       "explain": "BAMF states spouses are entitled to a residence title without German knowledge and get immediate unlimited permission to work."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "A recruiter offers you €49,000 gross/year for a 12-month ERP analyst contract in Bavaria. Check it against § 18g AufenthG for 2026: does it qualify for an EU Blue Card, under which paragraph, and whose extra approval is needed?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Skilled worker permits (§ 18a/§ 18b) and the Opportunity Card",
+     "minutes": 55,
+     "outcomes": [
+      "Explain how § 18a (vocational) and § 18b (academic) permits work when salary falls below Blue Card thresholds.",
+      "Describe the Opportunity Card (Chancenkarte) under § 20a AufenthG, including work and trial-employment limits.",
+      "Contrast the Such-Chancenkarte (up to 1 year) and Folge-Chancenkarte (up to 2 more years) against looser summaries.",
+      "State the baseline qualification and language rules for the points-based Opportunity Card."
+     ],
+     "keyTerms": [
+      {
+       "term": "§ 18a / § 18b AufenthG",
+       "definition": "Residence permits for skilled workers with vocational training (§ 18a) or academic education (§ 18b) to take up any qualified employment (AufenthG)."
+      },
+      {
+       "term": "Chancenkarte (Opportunity Card)",
+       "definition": "A residence permit (§ 20a AufenthG) for searching for employment or qualification-recognition measures, granted either directly to skilled workers or via a points table (AufenthG)."
+      },
+      {
+       "term": "Such-Chancenkarte",
+       "definition": "The initial job-search Opportunity Card, issued for up to one year (§ 20a(5) AufenthG)."
+      },
+      {
+       "term": "Folge-Chancenkarte",
+       "definition": "A follow-on extension of up to two years when the holder has a contract or binding job offer for qualified work with BA approval, and does not meet another work-permit category (§ 20a(5) AufenthG)."
+      }
+     ],
+     "details": "## Skilled worker permits without Blue Card salary thresholds\n\nIf a job offer does **not** reach the EU Blue Card salary threshold, you may still qualify as a skilled worker under two short, clear sections of the Residence Act:\n\n- **[§ 18a AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__18a.html)** (in German) — vocational training (*Fachkräfte mit Berufsausbildung*): allows a residence permit for **any qualified employment** (*jede qualifizierte Beschäftigung*), not strictly limited to the original trade.\n- **[§ 18b AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__18b.html)** (in German) — academic education (*Fachkräfte mit akademischer Ausbildung*): \"Einer Fachkraft mit akademischer Ausbildung wird eine Aufenthaltserlaubnis zur Ausübung jeder qualifizierten Beschäftigung erteilt.\" (Translation: A skilled worker with academic training is granted a residence permit to pursue any qualified employment.)\n\nCourse note: the phrase *jeder qualifizierten Beschäftigung* is a major reform from the Skilled Immigration Act — a mechanical engineering graduate can now take a qualified IT, procurement or operations role under § 18b without needing a 100% subject match. (Note that regulated professions still require the licence to practise.)\n\n## The Opportunity Card (*Chancenkarte*, § 20a AufenthG)\n\nUnder [§ 20a AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__20a.html) (in German), the **Opportunity Card** (*Chancenkarte*) is a residence permit to search for work or for measures to recognise foreign qualifications: \"Eine Chancenkarte ist eine Aufenthaltserlaubnis zur Suche nach einer Erwerbstätigkeit oder nach Maßnahmen zur Anerkennung ausländischer Berufsqualifikationen.\"\n\n**Two entry paths** (§ 20a(3)):\n1. Direct path: you are already a recognised skilled worker (*Fachkraft*).\n2. Points-based path: you earn enough points on the statutory points table (§ 20b), **and** meet the baseline rules in § 20a(4):\n   - A state-recognised foreign **vocational qualification** (at least 2 years' training) **or** a state-recognised foreign **university degree** (or qualifying German abroad-chamber degree), confirmed by a competent domestic body.\n   - Language baseline: either **basic German** (\"mindestens einfache deutsche Sprachkenntnisse\", i.e. A1) **or** **English at B2 level** (\"englische Sprachkenntnisse mindestens auf dem Niveau B2\").\n   - Secured livelihood (*Lebensunterhalt gesichert*).\n\n**What work is allowed during a *Such-Chancenkarte*** (§ 20a(2)):\n- Secondary/part-time work: \"durchschnittlich insgesamt höchstens 20 Stunden je Woche\" (on average up to **20 hours per week** in total).\n- Trial employment (*Probebeschäftigung*): \"für jeweils höchstens zwei Wochen\" (up to **two weeks** each) where qualified, aimed at training, or suitable for a recognition measure.\n\n## Checking the 1-year vs 2-year duration carefully\n\nReading the primary statute pays off here. On its English summary page [Which visa do I need?](https://www.arbeitsagentur.de/en/working-in-germany/visa), the Federal Employment Agency writes: \"You can enter Germany with an \"opportunity card\" for a maximum of 2 years and look for a job.\"\n\nHowever, the primary statute **[§ 20a(5) AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__20a.html)** draws a sharp distinction:\n- **Such-Chancenkarte** (search phase): \"zunächst für einen Zeitraum von bis zu einem Jahr erteilt\" — initially granted for **up to one year**.\n- **Folge-Chancenkarte** (follow-on phase): may be extended **by up to two years** only if you apply during the search stay with a binding job offer/contract for qualified employment, Federal Employment Agency approval, and cannot qualify for another work permit under Section 4.\n\nCourse note: always plan your savings and job search around the **12-month** *Such-Chancenkarte*, not 24 months, and check the current official guidance before applying.\n\n## Why it matters for jobs\n\n- Being allowed to work up to 20 hours/week and do two-week trial placements lowers the risk for both you and a German employer who wants to test working together before offering a permanent contract. See [§ 20a AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__20a.html).\n- Course suggestion: start studying German early (see *German for work: first steps*). Even though English B2 satisfies the Opportunity Card language baseline, strong German opens far more roles and earns more points.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Check the latest points table and livelihood proof requirements with your German mission before applying.\n\n**From a UK base:**\n\n1. If you already hold a **binding job offer**, compare **EU Blue Card (§ 18g)** first, then **§ 18b** (academic skilled worker) if pay is below the Blue Card threshold.\n2. If you want to **search inside Germany** without a job offer yet, assess the **Chancenkarte (§ 20a)** and prepare proof of funds and degree recognition/confirmation first.\n3. For British citizens, remember you can also visit for up to 90 days to attend interviews without working — compare that cost with a full Opportunity Card application.\n\n**Corporate Germany angle:**\n\n1. When speaking to HR at a German company, clarify that a two-week *Probebeschäftigung* (trial) is legally allowed on a *Such-Chancenkarte*, and that switching to a full work permit or Blue Card is done locally once you sign.\n\n**Nuremberg / Bavaria angle:**\n\n1. Nuremberg employers across healthcare IT, manufacturing and logistics recruit both Blue Card and § 18b candidates; if your salary starts slightly under €45,934.20 (2026 reduced threshold), § 18b can still bridge you into the market cleanly.\n",
+     "example": "All names and numbers below are made up for practice.\n\nOmar holds a recognised B.E. degree and has two scenarios:\n\n- **Scenario A:** He receives a Nuremberg offer as a Procurement Coordinator for **€42,000 gross/year**. Too low for the EU Blue Card (even reduced threshold €45,934.20 in 2026). Because the role is qualified employment and his degree is recognised, he applies under **§ 18b AufenthG** instead.\n- **Scenario B:** He has no offer yet and enters on a points-based **Such-Chancenkarte (§ 20a)**. He budgets living expenses for **12 months** (not 24), proves B2 English, works up to **20 hours/week** part-time while interviewing, and accepts a **2-week** qualified trial with a Nuremberg firm before signing a full-time contract.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "§ 20a AufenthG — Chancenkarte (in German)",
+       "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__20a.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "§ 20a Abs. 1–5",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "§ 18b AufenthG — Fachkräfte mit akademischer Ausbildung (in German)",
+       "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18b.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "§ 18b",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "§ 18a AufenthG — Fachkräfte mit Berufsausbildung (in German)",
+       "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18a.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "§ 18a"
+      },
+      {
+       "type": "article",
+       "title": "Which visa do I need?",
+       "url": "https://www.arbeitsagentur.de/en/working-in-germany/visa",
+       "source": "Federal Employment Agency (BA)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "You do not have a job offer"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under § 18b AufenthG, what kind of employment may an academic skilled worker take up?",
+       "kind": "choice",
+       "options": [
+        "Any qualified employment (jede qualifizierte Beschäftigung)",
+        "Only a job with the exact same title as their degree",
+        "Only public-sector jobs",
+        "Only part-time work"
+       ],
+       "answer": "Any qualified employment (jede qualifizierte Beschäftigung)",
+       "explain": "§ 18b explicitly allows any qualified employment (subject to licensing for regulated professions)."
+      },
+      {
+       "question": "What is the maximum average weekly hours of secondary employment allowed on a Such-Chancenkarte under § 20a(2)?",
+       "kind": "choice",
+       "options": [
+        "20 hours per week",
+        "40 hours per week",
+        "10 hours per month",
+        "0 hours — no work at all"
+       ],
+       "answer": "20 hours per week",
+       "explain": "§ 20a(2) No. 1 permits employment of on average up to 20 hours per week in total."
+      },
+      {
+       "question": "How long may each qualified trial employment (Probebeschäftigung) last under § 20a(2)?",
+       "kind": "choice",
+       "options": [
+        "At most two weeks",
+        "At most six months",
+        "At most one year",
+        "At most 24 hours"
+       ],
+       "answer": "At most two weeks",
+       "explain": "§ 20a(2) No. 2 allows trial employment for up to two weeks at a time."
+      },
+      {
+       "question": "For how long is the initial Such-Chancenkarte granted under § 20a(5) AufenthG?",
+       "kind": "choice",
+       "options": [
+        "Up to one year",
+        "Up to five years",
+        "Up to 90 days only",
+        "Indefinitely"
+       ],
+       "answer": "Up to one year",
+       "explain": "§ 20a(5) states the Such-Chancenkarte is initially granted for up to one year (the Folge-Chancenkarte extension can add up to two years with a job offer)."
+      },
+      {
+       "question": "What English level satisfies the language baseline for the points-based Opportunity Card under § 20a(4)?",
+       "kind": "choice",
+       "options": [
+        "At least B2",
+        "At least A1",
+        "Native speaker only",
+        "English is not accepted"
+       ],
+       "answer": "At least B2",
+       "explain": "§ 20a(4) requires either basic German or English at least at CEFR level B2."
+      },
+      {
+       "question": "Which permit covers skilled workers with vocational training rather than a university degree?",
+       "kind": "choice",
+       "options": [
+        "§ 18a AufenthG",
+        "§ 18c AufenthG",
+        "§ 109 GewO",
+        "§ 622 BGB"
+       ],
+       "answer": "§ 18a AufenthG",
+       "explain": "§ 18a AufenthG covers skilled workers with vocational training."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Compare § 18g (EU Blue Card), § 18b (academic skilled worker), and § 20a (Chancenkarte). Give one real-life scenario where each is the best choice.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Visa application, fast-track procedure (§ 81a) and health cover proof",
+     "minutes": 55,
+     "outcomes": [
+      "List the four visa steps from document preparation to converting a D visa into a residence permit.",
+      "Explain how an employer can speed up entry via free BA pre-approval (Vorabzustimmung) or the fee-based fast-track procedure (§ 81a AufenthG).",
+      "State why travel insurance is not sufficient for a national D visa.",
+      "Know the documents typically requested for a work visa or D visa from the UK."
+     ],
+     "keyTerms": [
+      {
+       "term": "National visa (D visa)",
+       "definition": "A long-stay German visa used to enter Germany and obtain a residence permit for stays exceeding 90 days (German Missions in the UK)."
+      },
+      {
+       "term": "Fast-track procedure (§ 81a AufenthG)",
+       "definition": "A fee-based procedure where the employer, authorised by the skilled worker, works with the local Ausländerbehörde to accelerate recognition, BA approval and visa pre-approval (AufenthG; BA)."
+      },
+      {
+       "term": "Vorabzustimmung",
+       "definition": "Free pre-approval from the Federal Employment Agency requested by an employer who already has a job commitment, helping speed up the visa (BA)."
+      },
+      {
+       "term": "Erklärung zum Beschäftigungsverhältnis",
+       "definition": "The official declaration of employment form completed by the German employer for a work visa or residence permit application (GOV.UK)."
+      }
+     ],
+     "details": "## The four steps to a German work visa\n\nOn [Which visa do I need?](https://www.arbeitsagentur.de/en/working-in-germany/visa), the Federal Employment Agency sets out four clear steps:\n\n1. **Prepare documents** using the checklist from the German embassy in your country of residence. Allow time for certified translations and authentication.\n2. **Apply for a visa** at the competent German diplomatic mission (or online via the Federal Foreign Office Consular Services Portal where supported for your category).\n3. **Wait for the decision** — do not resign or book non-refundable flights until the decision arrives.\n4. **Enter Germany and convert to a residence permit** at the local immigration authority (*Ausländerbehörde*).\n\nProcessing times vary widely. The German Missions in the UK ([Long stay visas](https://uk.diplo.de/uk-en/02/visa/long-stay-visas-2442162)) state: \"Processing times for D visas vary greatly from about 2 weeks for some categories of employment visas to up to six months for self-employed professionals.\"\n\n## Two ways an employer can speed things up\n\n- **Free option — *Vorabzustimmung* (BA pre-approval):** the Federal Employment Agency notes that when an employer already has a job commitment, they can request pre-approval directly from the BA. \"This service is free of charge for you and your employer.\"\n- **Fee-based option — Fast-track procedure (*Beschleunigtes Fachkräfteverfahren*, [§ 81a AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__81a.html), in German):** \"Arbeitgeber können bei der zuständigen Ausländerbehörde in Vollmacht des Ausländers\" initiate \"ein beschleunigtes Fachkräfteverfahren beantragen.\" (Translation: employers can apply to the competent immigration authority with the foreign national's power of attorney for an accelerated skilled-worker procedure.)\n  - Covers routes including § 18a, § 18b, § 18g (EU Blue Card) and others (§ 81a(1)).\n  - Coordinates degree/qualification recognition, BA approval, embassy notification and advance visa consent (§ 81a(3)).\n  - Also covers accompanying spouses and minor unmarried children if their applications are filed in timely connection (§ 81a(4)).\n  - Remember: in Module 1, Anerkennung in Deutschland noted this procedure aims to shorten recognition to **two months**.\n\n## Mandatory health insurance proof for D visas\n\nTravel insurance is **not** accepted for moving long term. On [Health insurance requirements](https://uk.diplo.de/uk-en/02/visa/health-insurance-requirements-2616300), the German Missions in the UK warn:\n\n- \"Applicants for any category D visa must have health insurance cover commensurate with the minimum level of the German statutory health insurance system (gesetzliche Krankenversicherung).\"\n- \"Travel insurance is not sufficient for any D visa application.\"\n- \"Please note that the validity of the visa can only start with the day for which you can provide proof that you have sufficient health insurance cover in Germany.\"\n\nFor employees taking up a German contract, the employer states in the Employer's Declaration whether you will be insured in statutory health insurance (GKV). (Covered in depth in Module 4.)\n\n## Typical document checklist (from GOV.UK)\n\nGOV.UK's [Travel to Germany for work](https://www.gov.uk/guidance/travel-to-germany-for-work) lists documents commonly requested for an EU Blue Card or skilled-worker application (always verify against your mission's own checklist):\n\n- Completed D-visa application form (or local permit form)\n- Signed employment contract + *Erklärung zum Beschäftigungsverhältnis* (completed by employer)\n- Passport (valid at least 6 months, less than 10 years old, at least 2 blank pages) and 2 standard biometric photos (35 mm × 45 mm)\n- CV, job description, and relevant degree/qualification certificates\n- Proof of German health insurance cover\n- Apostilled marriage certificate / birth certificates if family are joining\n- Proof of German address and landlord confirmation (*Wohnungsgeberbestätigung*) once arrived\n\n## Why it matters for jobs\n\n- Many employers are happy to sign the *Erklärung zum Beschäftigungsverhältnis* and request free BA *Vorabzustimmung* — they just need you to explain it calmly. See [Which visa do I need?](https://www.arbeitsagentur.de/en/working-in-germany/visa).\n- Course suggestion: ask about *Vorabzustimmung* or § 81a as soon as you receive a verbal offer, not two weeks before your start date.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Check the latest fee and checklist with the local *Ausländerbehörde* and German embassy.\n\n**From the UK:**\n\n1. Gather apostilled civil documents (marriage/birth certificates) early if relocating with family.\n2. Never buy basic holiday travel insurance to satisfy a D-visa insurance requirement — ask your employer or a German insurer for compliant cover starting on your intended arrival date.\n3. Put together a clean PDF bundle: passport, photos, CV, degree + anabin/ZAB proof, contract, Employer's Declaration.\n\n**Corporate Germany angle:**\n\n1. Share the plain two-option summary with HR: (a) free BA *Vorabzustimmung*, or (b) § 81a fast-track (if timelines are tight or recognition is still pending).\n2. Give HR the power of attorney (*Vollmacht*) promptly if they choose § 81a.\n\n**Nuremberg / Bavaria angle:**\n\n1. Note that in Bavaria, the *Ausländerbehörde* at your intended home address handles § 81a — for Nuremberg residents that is the *Amt für Migration und Integration* (Stadthaus Q, Adam-Klein-Straße 181a, 90431 Nürnberg, detailed in Module 4).\n",
+     "example": "All names and dates below are made up for practice.\n\nA mid-sized Nuremberg logistics company hires Daniel (a UK-based resident needing a D visa) to start an IT roll-out in four months.\n\n1. **Check speed options.** Because Daniel's degree is already in anabin (H+) and no recognition procedure is needed, HR asks whether to use the free BA **Vorabzustimmung** or the fee-based **§ 81a fast-track**.\n2. **Prepare the packet.** HR fills in the *Erklärung zum Beschäftigungsverhältnis* and confirms statutory health insurance. Daniel skips holiday travel insurance and confirms GKV start-date cover matching his planned entry date.\n3. **Family coordination.** Daniel's spouse submits their joining-family application at the same time so both applications move together (mirroring § 81a(4) timing if fast-track is used).",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Long-stay national visas (D visas) / residence permits",
+       "url": "https://uk.diplo.de/uk-en/02/visa/long-stay-visas-2442162",
+       "source": "German Missions in the UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Long-stay national visas",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Health insurance requirements for category D visas",
+       "url": "https://uk.diplo.de/uk-en/02/visa/health-insurance-requirements-2616300",
+       "source": "German Missions in the UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Long-term/ permanent stays",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "§ 81a AufenthG — Beschleunigtes Fachkräfteverfahren (in German)",
+       "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__81a.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "§ 81a Abs. 1–4",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Travel to Germany for work",
+       "url": "https://www.gov.uk/guidance/travel-to-germany-for-work",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Application documents"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Is holiday travel insurance sufficient for a German national (category D) visa application?",
+       "kind": "choice",
+       "options": [
+        "No — cover must meet the minimum level of German statutory health insurance",
+        "Yes, any 7-day policy works",
+        "Yes, if bought at the airport",
+        "No health insurance is needed for a D visa"
+       ],
+       "answer": "No — cover must meet the minimum level of German statutory health insurance",
+       "explain": "The German Missions explicitly state travel insurance is not sufficient for any D-visa application."
+      },
+      {
+       "question": "Which employer option to speed up a work visa is free of charge according to the Federal Employment Agency?",
+       "kind": "choice",
+       "options": [
+        "Vorabzustimmung (BA pre-approval)",
+        "Hiring a private concierge lawyer",
+        "Fast-track § 81a procedure",
+        "Paying a cash expedite fee at the embassy"
+       ],
+       "answer": "Vorabzustimmung (BA pre-approval)",
+       "explain": "The BA page says Vorabzustimmung is free of charge, whereas the fast-track procedure is fee-based."
+      },
+      {
+       "question": "Under § 81a(4) AufenthG, can a spouse and minor unmarried children be included in the fast-track procedure?",
+       "kind": "choice",
+       "options": [
+        "Yes, if their visa applications are submitted in timely connection",
+        "No, never",
+        "Only after living in Germany for 5 years",
+        "Only for EU citizens"
+       ],
+       "answer": "Yes, if their visa applications are submitted in timely connection",
+       "explain": "§ 81a(4) covers family reunification for spouses and minor unmarried children filing in timely connection."
+      },
+      {
+       "question": "From what day can a category D visa's validity start, according to the German Missions' health insurance page?",
+       "kind": "choice",
+       "options": [
+        "Only the day from which you prove sufficient health insurance cover in Germany",
+        "One month before your flight regardless of insurance",
+        "The day you signed your lease",
+        "1 January of the following year"
+       ],
+       "answer": "Only the day from which you prove sufficient health insurance cover in Germany",
+       "explain": "The page states validity can only start on the day for which sufficient German health insurance cover is proven."
+      },
+      {
+       "question": "What employer-completed form is routinely required for German work visa applications according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "Erklärung zum Beschäftigungsverhältnis (declaration of employment)",
+        "P45 tax form",
+        "NHS DBS form",
+        "UK Council Tax statement"
+       ],
+       "answer": "Erklärung zum Beschäftigungsverhältnis (declaration of employment)",
+       "explain": "GOV.UK lists the Erklärung zum Beschäftigungsverhältnis completed by the employer."
+      },
+      {
+       "question": "What range of D-visa processing times do the German Missions in the UK report?",
+       "kind": "choice",
+       "options": [
+        "From about 2 weeks for some employment categories up to 6 months for self-employed professionals",
+        "Always 24 hours",
+        "Always 18 months",
+        "Always 3 working days"
+       ],
+       "answer": "From about 2 weeks for some employment categories up to 6 months for self-employed professionals",
+       "explain": "Long stay visas gives that exact range."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Write a short, polite email to a German HR manager explaining the difference between free BA Vorabzustimmung and the § 81a fast-track procedure, and asking which they prefer.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l4",
+     "title": "Permanent settlement (§ 18c) and long-term planning",
+     "minutes": 50,
+     "outcomes": [
+      "State the settlement-permit timelines under § 18c AufenthG for skilled workers (3 years / 2 years) and EU Blue Card holders (27 / 21 months).",
+      "List the supporting conditions required for a settlement permit (pension contributions, German language, living space, livelihood, legal/social order).",
+      "Explain how permanent residency differs from German citizenship (including dual citizenship with the UK).",
+      "Connect German language progression to faster settlement."
+     ],
+     "keyTerms": [
+      {
+       "term": "Niederlassungserlaubnis",
+       "definition": "An unrestricted, permanent settlement permit allowing you to live and work in Germany permanently without tying your stay to one job (§ 18c AufenthG; BAMF)."
+      },
+      {
+       "term": "B1 German (adequate knowledge)",
+       "definition": "The language level that shortens an EU Blue Card holder's settlement-permit wait from 27 months to 21 months (BAMF; § 18c(2) AufenthG)."
+      },
+      {
+       "term": "Basic knowledge (simple German)",
+       "definition": "Basic German level allowing an EU Blue Card holder to obtain a settlement permit after 27 months (BAMF; § 18c(2) AufenthG)."
+      },
+      {
+       "term": "Dual citizenship",
+       "definition": "Holding two nationalities at the same time. GOV.UK confirms Germany recognises dual citizenship with the UK (GOV.UK)."
+      }
+     ],
+     "details": "## Settlement permit (*Niederlassungserlaubnis*) timelines\n\nPermanent residency frees your stay from a specific employer or salary threshold. [§ 18c AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html) (in German) sets out clear, accelerated clocks for skilled workers:\n\n- **Skilled workers (§ 18a, § 18b, § 18d, § 18g) — standard track (§ 18c(1)):** **3 years** holding the permit, **36 months** of compulsory or voluntary pension contributions (or comparable provision), and sufficient German (*ausreichende Kenntnisse*, B1).\n- **Graduates of German vocational training or university (§ 18c(1) Satz 2):** shortened to **2 years** and **24 months** of pension contributions.\n- **EU Blue Card holders (§ 18c(2) and [BAMF](https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/BlaueKarteEU/blauekarteeu-node.html)):**\n  - **27 months** of highly qualified employment with pension contributions + **basic** German (*einfache Kenntnisse*).\n  - **21 months** of highly qualified employment with pension contributions + **adequate** German (level **B1**).\n\nBAMF states the exact wording: \"The qualification period is shortened to 21 months for persons with an adequate knowledge of German (level B1).\"\n\n## Extra conditions for a settlement permit\n\nTime and pension months alone are not enough. BAMF lists the additional conditions required alongside § 18c:\n\n- \"basic knowledge of the legal and social order and of living conditions in Germany,\"\n- \"sufficient living space for you and your family members living with you in the same household,\"\n- \"secured subsistence,\"\n- \"proof of holding all permits required for permanent employment,\"\n- \"the granting of a settlement permit must not be precluded by reasons of public safety and order.\"\n\n## Permanent residency vs citizenship\n\nPermanent residency (*Niederlassungserlaubnis*) lets you stay and work indefinitely, **but** does not give you German voting rights (Module 1 noted GOV.UK confirms non-EU/non-German nationals cannot vote in German elections). If you later apply for naturalisation, [GOV.UK: Living in Germany](https://www.gov.uk/guidance/living-in-germany) notes: \"Germany recognises dual citizenship with the UK. This means that you do not have to give up (renounce) your British citizenship to become a German citizen.\" (Check current citizenship rules with the city's naturalisation office — *Einbürgerung* — when you reach eligibility.)\n\n## Why it matters for jobs\n\n- Reaching B1 German on an EU Blue Card shaves **6 full months** off your path to permanent residency (21 vs 27 months), making career switches, freelancing or promotions much easier without visa worries. See [BAMF: The EU Blue Card](https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/BlaueKarteEU/blauekarteeu-node.html) and [§ 18c AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html).\n- Course note: start building everyday and workplace German early with the built-in course *German for work: first steps*.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Check the latest requirements with your local *Ausländerbehörde* before applying.\n\n**Planning from month 1:**\n\n1. Keep **every monthly payslip** (*Lohnabrechnung*) and annual pension statement (*Rentenversicherungsnachweis*) — you will need proof of 21, 27 or 36 months of contributions.\n2. Book a recognised German B1 course early if aiming for the 21-month Blue Card fast track (6 months saved is worth planning around).\n3. Track your tenancy contract size (*Wohnraum*) and keep your passport valid well past your application date.\n\n**Corporate Germany angle:**\n\n1. Ask HR whether the company offers in-house German language classes or *Bildungsurlaub* (where applicable by state — [EURES](https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en) notes that Bavaria and Saxony currently have no statutory entitlement to educational leave, so ask your employer directly).\n\n**Nuremberg / Bavaria angle:**\n\n1. Remember that in Nuremberg, both settlement permits (*Niederlassungserlaubnis*) and naturalisation (*Einbürgerung*) are processed online first through the *Amt für Migration und Integration* (detailed in Module 4).\n",
+     "example": "All names and dates below are made up for practice.\n\nA learner, Elena, starts working in Nuremberg on an EU Blue Card on 1 April 2027.\n\n1. **Path A (basic German only):** She qualifies for a *Niederlassungserlaubnis* after **27 months** -> **July 2029**, provided she has 27 months of pension contributions and meets all other § 18c conditions.\n2. **Path B (reaches B1 German):** She studies steadily over her first 18 months and passes a B1 exam. Under § 18c(2), her wait drops to **21 months** -> **January 2029** — six months earlier.\n3. **Why it matters:** With permanent residency in January 2029, Elena can switch to a smaller start-up or part-time role later without checking Blue Card salary thresholds again.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "§ 18c AufenthG — Niederlassungserlaubnis für Fachkräfte (in German)",
+       "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html",
+       "source": "gesetze-im-internet.de (BMJ)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "§ 18c Abs. 1–2",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The EU Blue Card (settlement permit section)",
+       "url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/BlaueKarteEU/blauekarteeu-node.html",
+       "source": "BAMF",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Faster acquisition of a settlement permit",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "After how many months of employment with pension contributions can an EU Blue Card holder with B1 German obtain a settlement permit?",
+       "kind": "choice",
+       "options": [
+        "21 months",
+        "27 months",
+        "36 months",
+        "60 months"
+       ],
+       "answer": "21 months",
+       "explain": "Both § 18c(2) and BAMF state 21 months with adequate German (level B1)."
+      },
+      {
+       "question": "What is the EU Blue Card settlement-permit wait with only basic German?",
+       "kind": "choice",
+       "options": [
+        "27 months",
+        "21 months",
+        "12 months",
+        "48 months"
+       ],
+       "answer": "27 months",
+       "explain": "BAMF and § 18c(2) state 27 months with basic German."
+      },
+      {
+       "question": "Under § 18c(1), how long is the standard settlement-permit wait for a non-Blue-Card skilled worker (§ 18a/§ 18b) who studied abroad?",
+       "kind": "choice",
+       "options": [
+        "3 years (36 months of pension contributions)",
+        "1 year",
+        "10 years",
+        "6 months"
+       ],
+       "answer": "3 years (36 months of pension contributions)",
+       "explain": "§ 18c(1) sets three years and 36 months of pension contributions."
+      },
+      {
+       "question": "How short does the § 18c(1) wait become if the skilled worker completed vocational training or a degree in Germany?",
+       "kind": "choice",
+       "options": [
+        "2 years (24 months of pension contributions)",
+        "6 months",
+        "1 year",
+        "It does not change"
+       ],
+       "answer": "2 years (24 months of pension contributions)",
+       "explain": "§ 18c(1) Satz 2 shortens the period to 2 years and 24 months of contributions."
+      },
+      {
+       "question": "Which of these is an extra condition listed by BAMF for an EU Blue Card settlement permit?",
+       "kind": "choice",
+       "options": [
+        "Sufficient living space for you and family members in the same household",
+        "Owning a car",
+        "Holding a German university degree",
+        "Working only in Berlin"
+       ],
+       "answer": "Sufficient living space for you and family members in the same household",
+       "explain": "BAMF lists sufficient living space, secured subsistence, basic legal/social knowledge, permits and public safety."
+      },
+      {
+       "question": "What does a Niederlassungserlaubnis NOT grant on its own?",
+       "kind": "choice",
+       "options": [
+        "German voting rights (which require German or EU citizenship)",
+        "Right to live permanently in Germany",
+        "Freedom from tying stay to one employer",
+        "Right to work in Germany"
+       ],
+       "answer": "German voting rights (which require German or EU citizenship)",
+       "explain": "GOV.UK states non-EU/non-German nationals cannot vote in German elections."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d4",
+       "question": "Build a simple 24-month timeline from day 1 in Nuremberg on an EU Blue Card to applying for a Niederlassungserlaubnis. Mark the documents and German language milestone you need.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers the EU Blue Card (§ 18g), skilled worker permits (§ 18a/§ 18b) and the Opportunity Card (§ 20a), the visa application and fast-track procedure (§ 81a), and permanent settlement (§ 18c). You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 2 capstone: route comparison memo",
+       "instructions": "Write a one-page memo comparing three made-up offers for a UK-based skilled worker with a recognised non-EU degree: (1) €52,000 ERP role (ISCO 25), (2) €47,000 ICT role (ISCO 25), and (3) €41,000 operations coordinator role — plus (4) entering without an offer on a Such-Chancenkarte. For each, name the AufenthG section, whether BA approval is needed, health-insurance proof rule for a D visa, and the fastest path to a Niederlassungserlaubnis. Use made-up names only.",
+       "doneWhen": "All four scenarios cite the correct AufenthG sections, 2026 thresholds, insurance rule and settlement timelines.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which EU Member States do NOT participate in the EU Blue Card, according to BAMF?",
+       "kind": "choice",
+       "options": [
+        "Denmark and Ireland",
+        "France and Spain",
+        "Poland and Austria",
+        "Germany and Italy"
+       ],
+       "answer": "Denmark and Ireland",
+       "explain": "BAMF states an EU Blue Card can be applied for in all EU Member States apart from Denmark and Ireland.",
+       "topic": "EU Blue Card: rules, 2026 salary thresholds and the IT route"
+      },
+      {
+       "question": "Using EURES's 2026 pension ceiling of €101,400, what is the standard 50% EU Blue Card salary threshold?",
+       "kind": "choice",
+       "options": [
+        "€50,700",
+        "€45,934.20",
+        "€69,750",
+        "€35,000"
+       ],
+       "answer": "€50,700",
+       "explain": "50% of €101,400 is €50,700.",
+       "topic": "EU Blue Card: rules, 2026 salary thresholds and the IT route"
+      },
+      {
+       "question": "Does the standard 50% EU Blue Card route require Federal Employment Agency approval under § 18g(1)?",
+       "kind": "choice",
+       "options": [
+        "No — it is granted without BA approval",
+        "Yes, always",
+        "Only for UK citizens",
+        "Only in December"
+       ],
+       "answer": "No — it is granted without BA approval",
+       "explain": "§ 18g(1) Satz 1 states 'ohne Zustimmung der Bundesagentur für Arbeit'; the reduced 45.3% route requires approval.",
+       "topic": "EU Blue Card: rules, 2026 salary thresholds and the IT route"
+      },
+      {
+       "question": "If someone held an EU Blue Card in another EU country for at least 12 months, how soon must they apply locally after entering Germany?",
+       "kind": "choice",
+       "options": [
+        "Within one month",
+        "Within two years",
+        "Never",
+        "Within 24 hours"
+       ],
+       "answer": "Within one month",
+       "explain": "BAMF states they must apply at the responsible immigration authority within one month of entering.",
+       "topic": "EU Blue Card: rules, 2026 salary thresholds and the IT route"
+      },
+      {
+       "question": "Who publishes the annual EU Blue Card minimum salary thresholds in the Bundesanzeiger by 31 December?",
+       "kind": "choice",
+       "options": [
+        "The Federal Ministry of the Interior",
+        "The UK Home Office",
+        "The European Parliament",
+        "Local city councils"
+       ],
+       "answer": "The Federal Ministry of the Interior",
+       "explain": "§ 18g(7) assigns annual publication to the Bundesministerium des Innern und für Heimat.",
+       "topic": "EU Blue Card: rules, 2026 salary thresholds and the IT route"
+      },
+      {
+       "question": "Which statute allows a recent university graduate (within 3 years of graduating) to use the reduced 45.3% Blue Card threshold?",
+       "kind": "choice",
+       "options": [
+        "§ 18g(1) AufenthG",
+        "§ 17 BMG",
+        "§ 3 BUrlG",
+        "§ 109 GewO"
+       ],
+       "answer": "§ 18g(1) AufenthG",
+       "explain": "§ 18g(1) Satz 2 Nr. 2 covers degrees earned no more than three years before applying.",
+       "topic": "EU Blue Card: rules, 2026 salary thresholds and the IT route"
+      },
+      {
+       "question": "What does § 18b AufenthG require regarding your degree and job?",
+       "kind": "choice",
+       "options": [
+        "Academic training and any qualified employment",
+        "A doctorate and a university chair",
+        "A German passport",
+        "A salary above €100,000"
+       ],
+       "answer": "Academic training and any qualified employment",
+       "explain": "§ 18b grants a permit for any qualified employment to skilled workers with academic training.",
+       "topic": "Skilled worker permits (§ 18a/§ 18b) and the Opportunity Card"
+      },
+      {
+       "question": "What is the minimum foreign vocational training duration for a points-based Opportunity Card under § 20a(4)?",
+       "kind": "choice",
+       "options": [
+        "At least two years",
+        "At least six weeks",
+        "At least six years",
+        "No minimum"
+       ],
+       "answer": "At least two years",
+       "explain": "§ 20a(4) requires at least two years of training for a state-recognised foreign vocational qualification.",
+       "topic": "Skilled worker permits (§ 18a/§ 18b) and the Opportunity Card"
+      },
+      {
+       "question": "Why should learners budget for 12 months rather than 24 months on an initial Chancenkarte?",
+       "kind": "choice",
+       "options": [
+        "§ 20a(5) limits the initial Such-Chancenkarte to up to one year",
+        "The card is only valid in winter",
+        "No one can extend it",
+        "Part-time work is banned"
+       ],
+       "answer": "§ 20a(5) limits the initial Such-Chancenkarte to up to one year",
+       "explain": "The primary statute § 20a(5) grants the Such-Chancenkarte for up to one year; the 2-year Folge-Chancenkarte needs a job offer.",
+       "topic": "Skilled worker permits (§ 18a/§ 18b) and the Opportunity Card"
+      },
+      {
+       "question": "When is a Folge-Chancenkarte granted under § 20a(5)?",
+       "kind": "choice",
+       "options": [
+        "When the holder has a contract/binding offer for qualified work with BA approval and cannot get another Section 4 permit",
+        "Automatically to every tourist",
+        "Before entering Germany",
+        "Only after retirement"
+       ],
+       "answer": "When the holder has a contract/binding offer for qualified work with BA approval and cannot get another Section 4 permit",
+       "explain": "§ 20a(5) sets those exact conditions for the Folge-Chancenkarte extension.",
+       "topic": "Skilled worker permits (§ 18a/§ 18b) and the Opportunity Card"
+      },
+      {
+       "question": "Who initiates the fast-track skilled worker procedure (§ 81a AufenthG)?",
+       "kind": "choice",
+       "options": [
+        "The employer, acting with power of attorney from the applicant",
+        "Any travel agency without employer involvement",
+        "The landlord",
+        "The UK Home Office"
+       ],
+       "answer": "The employer, acting with power of attorney from the applicant",
+       "explain": "§ 81a(1) allows employers to apply with power of attorney (Vollmacht) from the skilled worker.",
+       "topic": "Visa application, fast-track procedure (§ 81a) and health cover proof"
+      },
+      {
+       "question": "Which statutory code defines the minimum health insurance benefits required for a German D visa?",
+       "kind": "choice",
+       "options": [
+        "Section 11(1)–(3) SGB V (Social Insurance Code, Vol. 5)",
+        "Section 622 BGB",
+        "Section 17 BMG",
+        "Section 3 BUrlG"
+       ],
+       "answer": "Section 11(1)–(3) SGB V (Social Insurance Code, Vol. 5)",
+       "explain": "The German Missions health insurance page cites sec. 11 (1) to (3) SGB V.",
+       "topic": "Visa application, fast-track procedure (§ 81a) and health cover proof"
+      },
+      {
+       "question": "What are the two passport requirements GOV.UK lists for a German work visa?",
+       "kind": "choice",
+       "options": [
+        "Issued within the last 10 years, valid 6 months, with at least 2 blank pages",
+        "Issued within the last 20 years with no blank pages",
+        "Valid 30 days only",
+        "Only a driving licence is needed"
+       ],
+       "answer": "Issued within the last 10 years, valid 6 months, with at least 2 blank pages",
+       "explain": "GOV.UK lists 6 months validity, less than 10 years old, and at least 2 blank pages.",
+       "topic": "Visa application, fast-track procedure (§ 81a) and health cover proof"
+      },
+      {
+       "question": "What is the standard biometric passport photo size listed by GOV.UK for Germany?",
+       "kind": "choice",
+       "options": [
+        "35 mm × 45 mm",
+        "50 mm × 50 mm",
+        "100 mm × 150 mm",
+        "20 mm × 20 mm"
+       ],
+       "answer": "35 mm × 45 mm",
+       "explain": "GOV.UK specifies 2 standard passport photos (35mm x 45mm).",
+       "topic": "Visa application, fast-track procedure (§ 81a) and health cover proof"
+      },
+      {
+       "question": "In § 81a(3), how quickly must the Ausländerbehörde invite the employer after receiving recognition findings?",
+       "kind": "choice",
+       "options": [
+        "Within three working days",
+        "Within three months",
+        "Within one year",
+        "No deadline applies"
+       ],
+       "answer": "Within three working days",
+       "explain": "§ 81a(3) No. 3 says 'innerhalb von drei Werktagen ab Eingang'.",
+       "topic": "Visa application, fast-track procedure (§ 81a) and health cover proof"
+      },
+      {
+       "question": "What happens to the § 18c(2) settlement wait when an EU Blue Card holder moves from basic German to B1 German?",
+       "kind": "choice",
+       "options": [
+        "It drops from 27 months to 21 months",
+        "It rises from 21 months to 36 months",
+        "It drops from 60 months to 12 months",
+        "It stays the same"
+       ],
+       "answer": "It drops from 27 months to 21 months",
+       "explain": "Six full months are saved by reaching B1 German.",
+       "topic": "Permanent settlement (§ 18c) and long-term planning"
+      },
+      {
+       "question": "Under § 18c(1), which requirement accompanies the 3-year skilled-worker wait?",
+       "kind": "choice",
+       "options": [
+        "At least 36 months of compulsory or voluntary pension contributions (or equivalent)",
+        "Ownership of property worth €250,000",
+        "A German spouse",
+        "Zero sick days"
+       ],
+       "answer": "At least 36 months of compulsory or voluntary pension contributions (or equivalent)",
+       "explain": "§ 18c(1) No. 3 requires at least 36 months of pension contributions or comparable provision.",
+       "topic": "Permanent settlement (§ 18c) and long-term planning"
+      },
+      {
+       "question": "Which language level is required under § 18c(1) for non-Blue-Card skilled workers seeking settlement?",
+       "kind": "choice",
+       "options": [
+        "Sufficient knowledge of German (ausreichende Kenntnisse / B1)",
+        "None at all",
+        "C2 only",
+        "Latin"
+       ],
+       "answer": "Sufficient knowledge of German (ausreichende Kenntnisse / B1)",
+       "explain": "§ 18c(1) No. 4 requires 'ausreichende Kenntnisse der deutschen Sprache'.",
+       "topic": "Permanent settlement (§ 18c) and long-term planning"
+      },
+      {
+       "question": "Does a Niederlassungserlaubnis require Federal Employment Agency approval under § 18c(1)?",
+       "kind": "choice",
+       "options": [
+        "No — 'ohne Zustimmung der Bundesagentur für Arbeit'",
+        "Yes, always",
+        "Only in Bavaria",
+        "Only after age 50"
+       ],
+       "answer": "No — 'ohne Zustimmung der Bundesagentur für Arbeit'",
+       "explain": "Both § 18c(1) and (3) state it is granted without BA approval.",
+       "topic": "Permanent settlement (§ 18c) and long-term planning"
+      },
+      {
+       "question": "According to BAMF, how long is an EU Blue Card normally valid if the employment contract is permanent?",
+       "kind": "choice",
+       "options": [
+        "Four years",
+        "One year",
+        "Ten years",
+        "Six months"
+       ],
+       "answer": "Four years",
+       "explain": "BAMF states it is issued for a period of four years as a matter of principle (or contract duration plus 3 months if shorter).",
+       "topic": "EU Blue Card: rules, 2026 salary thresholds and the IT route"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

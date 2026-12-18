@@ -310,6 +310,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/networking-brand/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Working in Germany',
+    about: 'Check degree recognition, visas, the EU Blue Card and Chancenkarte, prepare German applications and contracts, and understand tax, social security and settling in Nuremberg.',
+    modules: [
+      'assets/plans/working-germany/module-1.json',
+      'assets/plans/working-germany/module-2.json',
+      'assets/plans/working-germany/module-3.json',
+      'assets/plans/working-germany/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

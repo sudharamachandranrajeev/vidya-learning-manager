@@ -1,0 +1,935 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Working in Germany",
+  "goal": "Prepare a realistic, law-based move from the UK to Germany: check degree recognition, choose the right visa or EU Blue Card route, read German job adverts and employment contracts accurately, and navigate registration, tax, health insurance, pensions and local setup in Nuremberg and Bavaria.",
+  "overview": {
+   "job": "Skilled worker moving from the UK to Germany (for example, IT, ERP, data, engineering, operations or health-tech roles in Bavaria)",
+   "personSpec": [
+    "Distinguishes regulated from non-regulated professions and knows when to use anabin versus a ZAB Statement of Comparability",
+    "Reads the key rules for the EU Blue Card, skilled worker permits, the Opportunity Card (Chancenkarte) and settlement permits",
+    "Uses official German and EU job boards and prepares a German-format application dossier while spotting dubious offers",
+    "Checks a German employment contract against Nachweisgesetz, Probezeit, notice period, working time, leave, sick pay and minimum wage rules",
+    "Plans post-arrival essentials including Anmeldung, Steuer-ID, statutory versus private health insurance, pension contributions and Nuremberg local offices"
+   ],
+   "entryLevel": "No German legal knowledge needed. Aimed at UK-based skilled workers, including those holding a non-EU degree. Basic German helps later, paired with German for work: first steps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours (recognition, Skilled Immigration Act and moving from the UK)\n- Module 2: about 4 hours (EU Blue Card, skilled worker visas, Chancenkarte and settlement)\n- Module 3: about 4 hours (job search, applications, contracts and employee rights)\n- Module 4: about 4 hours (Anmeldung, tax, health insurance, pensions and landing in Nuremberg)\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Run an anabin check on your degree, bookmark the Nuremberg Bürgeramt and Amt für Migration und Integration portals, and pair this course with German for work: first steps and Thriving in different workplaces.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. Degree recognition and moving from the UK",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module explains how Germany separates regulated from non-regulated professions, how to check a foreign university degree with anabin and request a ZAB Statement of Comparability, how the Skilled Immigration Act reforms took effect in stages, and what changes when you move from the UK after Brexit. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "Regulated vs non-regulated professions and recognition",
+     "minutes": 55,
+     "outcomes": [
+      "Distinguish regulated from non-regulated professions under German rules.",
+      "Explain why third-country nationals often still need qualification proof for a non-regulated role.",
+      "Describe the four steps and possible outcomes of a formal recognition procedure.",
+      "Know that financial support must be applied for before submitting a recognition application."
+     ],
+     "keyTerms": [
+      {
+       "term": "Regulated profession",
+       "definition": "A profession in Germany where official recognition is mandatory and you are not allowed to work without it, such as doctors, nurses or teachers (Federal Employment Agency)."
+      },
+      {
+       "term": "Non-regulated profession",
+       "definition": "A profession where EU/EEA/Swiss citizens do not need recognition to work, though third-country nationals may still need proof of comparability for a visa (Federal Employment Agency; Anerkennung in Deutschland)."
+      },
+      {
+       "term": "Substantial differences",
+       "definition": "Gaps found during an equivalence assessment when comparing a foreign qualification with the German reference occupation (Anerkennung in Deutschland)."
+      },
+      {
+       "term": "Compensation measure",
+       "definition": "In regulated professions, an adaptation period, aptitude test or knowledge test specified to make up for substantial differences (Anerkennung in Deutschland)."
+      },
+      {
+       "term": "Recognition procedure",
+       "definition": "Formal equivalence assessment by the competent authority under the Professional Qualifications Assessment Act and specialist laws, usually taking three to four months (Anerkennung in Deutschland)."
+      }
+     ],
+     "details": "## Two tracks: regulated and non-regulated\n\nBefore applying for German jobs or visas, check which legal track your target role sits in. On its page [How can my professional qualification be recognised?](https://www.arbeitsagentur.de/en/working-in-germany/professional-qualifications), the Federal Employment Agency explains: \"Recognition is mandatory for certain professions. You are not allowed to work in these professions without recognition. These are \"regulated professions\".\"\n\nIt reports that \"In Germany, there are more than 400 regulated professions, including, for example:\" doctors, nurse specialists, educators, architects and teachers. On [Higher education qualifications](https://www.anerkennung-in-deutschland.de/html/en/Institute-of-higher-education.php), Anerkennung in Deutschland notes that \"Regulated professions include medical practitioners, engineers and teachers.\"\n\nCourse note: be careful with the word \"engineer\". Working in an office IT, ERP, data or operations analyst role is normally non-regulated, whereas using the protected title *Ingenieur* or practising certain regulated engineering roles can trigger state-level recognition rules. Always check the Recognition Finder for the exact target job title.\n\n## Why third-country nationals still check non-regulated roles\n\nCitizens of the EU, EEA and Switzerland do not need recognition to work in non-regulated roles. For applicants from outside those countries, the rule differs. The Federal Employment Agency states: \"If you come from a country outside the European Union, the European Economic Area or Switzerland, recognition may be relevant in order to obtain a visa:\"\n\n- Vocational qualification: you normally need formal recognition.\n- University degree: \"If you are a university graduate, you will generally need an extract from the anabin database (available only in German) to enter the country.\" (Covered in the next lesson.)\n\nAnerkennung in Deutschland adds that \"If your higher education qualification is demonstrably comparable with a German higher education qualification, you may apply for an entry visa to Germany as a recognised skilled worker in order, for example, to look for a job or if you already have a job offer. You may also be able to apply for the EU Blue Card.\"\n\n## The recognition procedure and outcomes\n\nWhen formal recognition is required (or chosen for a vocational qualification), [Recognition procedure](https://www.anerkennung-in-deutschland.de/html/en/pro/recognition-procedure.php) explains: \"The foreign professional qualification is recognised as equivalent if there are no substantial differences when compared to the German professional qualification.\" It confirms: \"Residence in Germany and German citizenship are not a prerequisite for the recognition procedure.\"\n\nThe page sets out four steps on the path to recognition (after identifying your reference occupation): (1) making use of counselling (including checking financial support first), (2) applying to the competent authority, (3) processing the application, and (4) receiving the official notice.\n\nProcessing time: \"The recognition procedure normally takes three to four months.\" Under the Skilled Immigration Act's accelerated procedure (covered in Module 2), \"The purpose of this is to shorten the duration of the recognition procedure to two months.\"\n\nPossible outcomes described by Anerkennung in Deutschland:\n\n- **Full recognition**: same professional rights as someone with the German qualification.\n- **Partial recognition**: for non-regulated professions, \"applicants are generally able to complete Refresher training in order to compensate for the substantial differences\" and submit a follow-up application; for regulated professions, the authority specifies a compensation measure (\"an Adaptation period, an Aptitude test or a Knowledge test\").\n- **No recognition**: where substantial differences exist and cannot be compensated for.\n\nFor costs, [Recognition procedure](https://www.anerkennung-in-deutschland.de/html/en/pro/recognition-procedure.php) notes: \"The recognition procedure can cost several hundred euros. Sometimes it costs less, but sometimes it costs more. In addition, there are often costs for translations, certifications, compensation measures and refresher training.\"\n\nIf you might be eligible for financial support (normally once living in Germany), [Financial support](https://www.anerkennung-in-deutschland.de/html/en/financial-support.php) stresses a strict order of steps: \"You must first apply for financial support and then apply for recognition. Only in this way can your costs be covered.\"\n\n## Why it matters for jobs\n\n- The Federal Employment Agency notes that \"For people who do not come from the European Union (EU), the European Economic Area (EEA) or Switzerland, recognition is also required for a visa in many cases.\" See [How can my professional qualification be recognised?](https://www.arbeitsagentur.de/en/working-in-germany/professional-qualifications).\n- Course suggestion: separate your **degree** (e.g. a non-EU B.E. in Mechanical Engineering) from your **target job** (e.g. ERP analyst, procurement specialist, digital trainer or clinical-systems coordinator). Checking whether the *target job* is regulated stops you from paying for a licence you do not need, or missing one you do.\n- For wider career direction before choosing a German role, see the built-in course *Future-proof career roadmap*.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Official authorities and your employer's HR policies come first.\n\n**From a UK public-sector role (e.g. NHS/HSC admin or EPR support):**\n\n1. List the exact job titles you want in Germany (for example, IT systems coordinator, ERP analyst, project coordinator, clinical systems trainer).\n2. Check each title in the Anerkennung in Deutschland Recognition Finder to confirm whether it is regulated or non-regulated.\n3. Keep digital copies of your degree certificate, full subject-and-grades transcript, and UK employment/training records ready in one folder.\n\n**Corporate Germany angle:**\n\n1. In your job application, state plainly whether your target role is non-regulated and attach proof of degree comparability (anabin extract or ZAB statement) so recruiters do not hesitate over a foreign degree.\n2. Remember that HR teams may still ask for proof of equivalence even for non-regulated corporate roles, especially in larger firms and the public sector.\n3. Do not submit a paid recognition application before checking whether an employer or public grant can help cover the cost.\n\n**Nuremberg / Bavaria angle:**\n\n1. The competent recognition authority depends on both the profession and the federal state where you plan to work.\n2. If you target roles in Bavaria (including Nuremberg), run the Recognition Finder with Bavaria as your target work location so you get the correct Bavarian authority from day one.\n",
+     "example": "All names and profiles below are made up for practice.\n\nA learner, Priya, works in UK health-service administration supporting an electronic patient record, and holds an Indian B.E. Mechanical degree. She applies for three roles in Nuremberg:\n\n1. **Ward nurse** -> Regulated. Under Germany's recognition rules, you cannot practise without official recognition of a nursing qualification. Priya skips this role.\n2. **Mechanical engineer using the protected title *Ingenieur*** -> Regulated in Bavaria for the protected title. She would need to check the exact competent authority in Bavaria before using that title.\n3. **ERP / health-IT systems analyst (office role)** -> Non-regulated. No licence to practise is needed, **but** because Priya is planning to move from the UK as a third-country national on a work visa or EU Blue Card, she still checks whether her degree is comparable via anabin (next lesson).\n\nResult: Priya focuses her applications on non-regulated IT/ERP and digital-training roles, avoiding a costly 3-4 month licensing process she does not need.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "How can my professional qualification be recognised?",
+       "url": "https://www.arbeitsagentur.de/en/working-in-germany/professional-qualifications",
+       "source": "Federal Employment Agency (BA)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "When a profession needs to be recognised",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Recognition procedure",
+       "url": "https://www.anerkennung-in-deutschland.de/html/en/pro/recognition-procedure.php",
+       "source": "Anerkennung in Deutschland (BIBB)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Steps on the path to recognition",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Financial support",
+       "url": "https://www.anerkennung-in-deutschland.de/html/en/financial-support.php",
+       "source": "Anerkennung in Deutschland (BIBB)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Who can provide financial support"
+      },
+      {
+       "type": "article",
+       "title": "Recognition Portal (home and Recognition Finder)",
+       "url": "https://www.anerkennung-in-deutschland.de/html/en/index.php",
+       "source": "Anerkennung in Deutschland (BIBB)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "For skilled workers"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the Federal Employment Agency say about working in a regulated profession in Germany?",
+       "kind": "choice",
+       "options": [
+        "You are not allowed to work in these professions without recognition",
+        "Recognition is optional for everyone",
+        "Only UK citizens need recognition",
+        "You can work for one year before applying"
+       ],
+       "answer": "You are not allowed to work in these professions without recognition",
+       "explain": "The Federal Employment Agency says recognition is mandatory for regulated professions."
+      },
+      {
+       "question": "Roughly how many regulated professions does the Federal Employment Agency say exist in Germany?",
+       "kind": "choice",
+       "options": [
+        "More than 400",
+        "Fewer than 20",
+        "About 50",
+        "Over 5,000"
+       ],
+       "answer": "More than 400",
+       "explain": "The BA page says there are more than 400 regulated professions in Germany."
+      },
+      {
+       "question": "Must you already live in Germany or hold German citizenship to apply for professional recognition?",
+       "kind": "choice",
+       "options": [
+        "No, neither is a prerequisite",
+        "Yes, you must be a German citizen",
+        "Yes, you must have lived in Germany for one year",
+        "Only EU citizens can apply from abroad"
+       ],
+       "answer": "No, neither is a prerequisite",
+       "explain": "Anerkennung in Deutschland states that residence in Germany and German citizenship are not prerequisites."
+      },
+      {
+       "question": "How long does the standard recognition procedure normally take?",
+       "kind": "choice",
+       "options": [
+        "Three to four months",
+        "One week",
+        "Two years",
+        "Ten working days"
+       ],
+       "answer": "Three to four months",
+       "explain": "The Recognition procedure page states it normally takes three to four months."
+      },
+      {
+       "question": "What may a competent authority specify if substantial differences remain in a regulated profession?",
+       "kind": "choice",
+       "options": [
+        "A compensation measure such as an adaptation period, aptitude test or knowledge test",
+        "An immediate lifetime ban",
+        "A fine of €5,000",
+        "A second university degree only"
+       ],
+       "answer": "A compensation measure such as an adaptation period, aptitude test or knowledge test",
+       "explain": "Anerkennung in Deutschland lists those three forms of compensation measure for regulated professions."
+      },
+      {
+       "question": "If you want financial support for recognition costs, in what order must you apply?",
+       "kind": "choice",
+       "options": [
+        "Apply for financial support first, then apply for recognition",
+        "Apply for recognition first, then claim a refund a year later",
+        "Pay the fee in cash at the airport",
+        "Order does not matter"
+       ],
+       "answer": "Apply for financial support first, then apply for recognition",
+       "explain": "The Financial support page warns that you must apply for financial support before applying for recognition."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "Pick two roles you might apply for in Germany. Explain whether each is likely regulated or non-regulated, and why recognition or comparability still matters for a non-EU degree holder moving from the UK.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Checking degrees with anabin and ZAB Statement of Comparability",
+     "minutes": 55,
+     "outcomes": [
+      "Apply the three-part anabin rule for H+ and H+/- universities and degrees.",
+      "Explain when you need a ZAB Statement of Comparability and what it does not cover.",
+      "List the standard documents, typical processing time and 2026 official fee for a ZAB Statement of Comparability.",
+      "Describe how the digital ZAB seal lets authorities verify authenticity."
+     ],
+     "keyTerms": [
+      {
+       "term": "anabin",
+       "definition": "The KMK/ZAB information portal on foreign educational qualifications that helps authorities, employers and individuals classify foreign degrees in the German system (anabin)."
+      },
+      {
+       "term": "H+ and H+/-",
+       "definition": "University ratings in anabin. A university rated H+ is recognised; if rated H+/-, the specific degree must also be listed under that university (Anerkennung in Deutschland)."
+      },
+      {
+       "term": "Statement of Comparability (Zeugnisbewertung)",
+       "definition": "An official certificate issued by ZAB comparing a foreign university degree to a qualification in the German education system (ZAB)."
+      },
+      {
+       "term": "ZAB",
+       "definition": "Zentralstelle für ausländisches Bildungswesen (Central Office for Foreign Education), part of the KMK, which issues Statements of Comparability on behalf of the German Länder (ZAB)."
+      },
+      {
+       "term": "ePayBL",
+       "definition": "Electronic payment service of the German federal and state governments used to pay ZAB fees online via PayPal, card or SEPA transfer (ZAB)."
+      }
+     ],
+     "details": "## Checking your university and degree in anabin (free)\n\nThe **anabin** database ([anabin: Infoportal zu ausländischen Bildungsabschlüssen](https://anabin.kmk.org/anabin.html), in German) is free to search. Its home page explains: \"anabin bietet umfangreiche Informationen zur Bewertung ausländischer Bildungsnachweise. Das Portal unterstützt Behörden, Arbeitgeber und Privatpersonen, eine ausländische Qualifikation in das deutsche Bildungssystem einzustufen.\" (Translation: anabin offers extensive information on assessing foreign educational certificates and supports authorities, employers and private individuals in classifying a foreign qualification in the German education system.)\n\nIt is run by the **ZAB** (Central Office for Foreign Education) within the Standing Conference of the Ministers of Education and Cultural Affairs (KMK), and sits alongside *Anerkennung in Deutschland* and the *BQ-Portal*.\n\nCrucially, checking only your university is **not** enough. On [Higher education qualifications](https://www.anerkennung-in-deutschland.de/html/en/Institute-of-higher-education.php), Anerkennung in Deutschland sets out **all three** requirements:\n\n1. \"The university is listed in the anabin database and rated H+ or H+/-.\"\n2. \"The higher education qualification is equivalent to or corresponds to a German higher education qualification.\"\n3. \"If the university is rated H+/-, the higher education qualification must also be listed under the university.\"\n\n## When you need a ZAB Statement of Comparability\n\nIf your university or degree is missing from anabin, does not have the right rating, or an employer asks for an individual document, you can apply digitally for a **Statement of Comparability** (*Zeugnisbewertung*). On [Statement of Comparability](https://zab.kmk.org/en/statement-comparability), ZAB states: \"A Statement of Comparability is an official certificate issued by the Central Office for Foreign Education (ZAB). It compares a foreign university degree to a qualification in the German education system.\"\n\nZAB notes it received \"more than 118,370 applications\" in 2024 and evaluated degrees from \"190 countries\".\n\n**What it does and does not do:**\n\n- It states the degree name, program, university, duration, mode of study, date and place of graduation, and the corresponding German education level (e.g. bachelor's or master's).\n- It can be used for visas and EU Blue Card applications, and \"Many employers request a Statement of Comparability for job applications – for instance in the public sector.\"\n- Limits: \"it does not entitle its holder to university admission, continuing education, or to work in a regulated profession. A Statement of Comparability also does not convert international grades into German grades.\"\n\n## Documents, processing time, digital seal and fees\n\nAnerkennung in Deutschland ([Higher education qualifications](https://www.anerkennung-in-deutschland.de/html/en/Institute-of-higher-education.php)) lists the general documents usually required (exact lists vary by country):\n\n- Certificate of completion in the original language\n- List of subjects and grades (transcript) for the entire degree\n- School-leaving certificate with higher education entrance qualification\n- Written confirmation of the form and duration of the degree\n- Final certificates for previous degrees in the original language\n- Passport or personal identification\n\nIf documents are complete, \"the Statement of Comparability generally takes three months.\" The finished certificate is digital and forgery-proof: \"Its Digital Seal ensures that a Statement of Comparability is forgery-proof.\" Authorities can verify it online or by clicking the Digital Seal in the PDF.\n\n**Official fees** from [ZAB Fees](https://zab.kmk.org/en/statement-comparability/fees) (set by the State of Berlin Fees Regulation, last adapted in June 2024; public-authority fee, VAT not listed separately on the page):\n\n- Statement of Comparability: \"€208.\"\n- Replacement copy: \"€104.\" (Though with a BundID login you can re-download your digital statement free as many times as you like.)\n- Payment deadline: \"The regular deadline for paying the fee for a Statement of Comparability is 3 weeks.\" Processing does **not** begin until ZAB receives the fee in full.\n- Payment options: PayPal, credit card (Mastercard or VISA), or SEPA bank transfer via **ePayBL**.\n- Cancellation: \"Depending on the processing status of your application, you can be charged up to 50 percent of the fee.\" Anerkennung in Deutschland specifies this is \"20 euros up to a maximum of 104 euros.\"\n\n## Why it matters for jobs\n\n- A foreign degree becomes far easier for a German hiring manager or immigration officer to trust when backed by either an anabin extract or a ZAB Statement of Comparability. ZAB explicitly notes it is used \"with German government offices, embassies, and employers.\" See [Statement of Comparability](https://zab.kmk.org/en/statement-comparability).\n- Course suggestion: check anabin **before** paying €208. Keep PDFs of both your institution search and your degree-type search saved together in one folder.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Check the latest country-specific checklist on ZAB before submitting.\n\n**From a UK public-sector role (non-EU degree):**\n\n1. Search anabin for the country where you studied (not the UK if your degree was awarded outside the UK).\n2. Check both **Institutionen** (rating H+ or H+/-) and **Hochschulabschlüsse** (equivalence rating, e.g. *entspricht*).\n3. Save PDF screenshots showing the search result and URL if you qualify directly; if not, prepare your school-leaving certificate, degree certificate and full transcript for ZAB.\n\n**Corporate Germany angle:**\n\n1. Add a one-line note in your CV or cover letter — for example, *B.E. Mechanical Engineering (comparable to German Bachelor according to anabin / ZAB)* — once verified.\n2. Start the ZAB application early if needed — a three-month processing window can delay a visa start date.\n\n**Nuremberg / Bavaria angle:**\n\n1. ZAB issues Statements of Comparability on behalf of all German Länder, including Bavaria, so a single digital certificate works for employers across Nuremberg, Munich and the rest of Germany.\n",
+     "example": "All names and institutions below are made up for practice.\n\nRohan holds a four-year B.E. Mechanical degree from a university outside the EU and plans to apply for a Blue Card role in Nuremberg.\n\n1. **Check anabin (free).** He looks up his university under *Institutionen*. Suppose it is rated **H+/-**.\n2. **Apply rule 3.** Because it is H+/-, the university rating alone is not enough. He checks whether his exact degree title (*Bachelor of Engineering*) is listed **under that university** with a German equivalent.\n3. **Decision.** It is not listed under that university entry. So he prepares a ZAB Statement of Comparability application instead.\n4. **Budget and timing.** He sets aside **€208** (public-authority fee, payable within 3 weeks via card, PayPal or SEPA) and builds **3 months** into his move timeline before his planned start date, knowing ZAB only starts processing once paid in full.\n5. **What it covers.** He notes that the ZAB certificate confirms degree comparability for his Blue Card and employer, but does **not** convert his GPA into a German grade or grant a regulated engineering licence.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Higher education qualifications (anabin and ZAB overview)",
+       "url": "https://www.anerkennung-in-deutschland.de/html/en/Institute-of-higher-education.php",
+       "source": "Anerkennung in Deutschland (BIBB)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "anabin database; Statement of Comparability",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Statement of Comparability",
+       "url": "https://zab.kmk.org/en/statement-comparability",
+       "source": "ZAB (KMK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "What is included in a Statement of Comparability?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Fees and payment (Statement of Comparability)",
+       "url": "https://zab.kmk.org/en/statement-comparability/fees",
+       "source": "ZAB (KMK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Fee for a Statement of Comparability"
+      },
+      {
+       "type": "article",
+       "title": "anabin: Infoportal zu ausländischen Bildungsabschlüssen (in German)",
+       "url": "https://anabin.kmk.org/anabin.html",
+       "source": "KMK / ZAB",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Bewertung Hochschulabschluss"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "If a university is rated H+/- in anabin, what extra requirement must be met for the degree to count as comparable?",
+       "kind": "choice",
+       "options": [
+        "The specific higher education qualification must also be listed under that university",
+        "Nothing else is needed",
+        "The university must be located in the EU",
+        "You must retake your final exams in Germany"
+       ],
+       "answer": "The specific higher education qualification must also be listed under that university",
+       "explain": "Anerkennung in Deutschland states that if the university is rated H+/-, the qualification must also be listed under the university."
+      },
+      {
+       "question": "How much does a ZAB Statement of Comparability cost according to the official ZAB fees page?",
+       "kind": "choice",
+       "options": [
+        "€208",
+        "€104",
+        "€50",
+        "€500"
+       ],
+       "answer": "€208",
+       "explain": "ZAB states a Statement of Comparability costs €208; €104 is the fee for a replacement copy."
+      },
+      {
+       "question": "When does ZAB begin processing an application for a Statement of Comparability?",
+       "kind": "choice",
+       "options": [
+        "Once ZAB has received the fee in full",
+        "The day you create an account",
+        "Six months after applying",
+        "After your employer signs a contract"
+       ],
+       "answer": "Once ZAB has received the fee in full",
+       "explain": "The ZAB fees page says processing begins once ZAB has received the fee in full."
+      },
+      {
+       "question": "Which of the following does a ZAB Statement of Comparability NOT do?",
+       "kind": "choice",
+       "options": [
+        "Convert international grades into German grades",
+        "Name the corresponding education level in Germany",
+        "Confirm whether the university and degree program were recognized",
+        "Use a Digital Seal to verify authenticity"
+       ],
+       "answer": "Convert international grades into German grades",
+       "explain": "ZAB explicitly states it does not convert international grades into German grades, nor authorise regulated practice."
+      },
+      {
+       "question": "How long does a ZAB Statement of Comparability generally take once all documents are complete?",
+       "kind": "choice",
+       "options": [
+        "Three months",
+        "Two working days",
+        "Twelve months",
+        "Fourteen days"
+       ],
+       "answer": "Three months",
+       "explain": "Anerkennung in Deutschland states that if all documents are complete and available, it generally takes three months."
+      },
+      {
+       "question": "How much is the regular fee-payment deadline for a ZAB Statement of Comparability?",
+       "kind": "choice",
+       "options": [
+        "3 weeks",
+        "24 hours",
+        "6 months",
+        "1 year"
+       ],
+       "answer": "3 weeks",
+       "explain": "The ZAB fees page states the regular deadline for paying the fee is 3 weeks."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Write a 5-step checklist for verifying your own degree in anabin and deciding whether to apply for a ZAB Statement of Comparability. Include what documents to gather and what cost and timeline to budget.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "The Skilled Immigration Act and its phased reforms",
+     "minutes": 55,
+     "outcomes": [
+      "Explain the legal basis of Germany's labour-migration rules and when the Skilled Immigration Act reforms took effect.",
+      "Contrast the simplified BMAS phased timeline with summary statements that give a single date.",
+      "Name the main support bodies available before arrival (ZAV / Federal Employment Agency and Make it in Germany).",
+      "Describe how Germany's labour-market rules aim to protect international applicants from dubious offers."
+     ],
+     "keyTerms": [
+      {
+       "term": "Aufenthaltsgesetz (AufenthG)",
+       "definition": "Germany's Residence Act — the main legal basis for migration and work (BMAS)."
+      },
+      {
+       "term": "Fachkräfteeinwanderungsgesetz",
+       "definition": "Germany's Skilled Immigration Act. Initial simplifications started on 1 March 2020; further reforms entered into force in stages in November 2023, 1 March 2024 and 1 June 2024 (BMAS)."
+      },
+      {
+       "term": "ZAV",
+       "definition": "Zentrale Auslands- und Fachvermittlung — the International Placement Service of the Federal Employment Agency, advising international skilled workers free of charge (EURES; BA)."
+      },
+      {
+       "term": "Fair migration",
+       "definition": "The Federal Employment Agency's principle that placement services are transparent, secure and protect applicants from dubious providers (Federal Employment Agency)."
+      }
+     ],
+     "details": "## What the Skilled Immigration Act changed\n\nGermany's core law for migration and work is the **Residence Act** (*Aufenthaltsgesetz*, AufenthG). On [Fachkräfteeinwanderungsgesetz](https://www.bmas.de/DE/Arbeit/Migration-und-Arbeit/Rechtliches-zu-Einreise-Arbeitsmarktzugang-und-Absicherung/Fachkraefteeinwanderungsgesetz/fachkraefteeinwanderungsgesetz.html) (in German), the Federal Ministry of Labour and Social Affairs (BMAS) states: \"Die wichtigste rechtliche Grundlage zu Migration und Arbeit ist das Aufenthaltsgesetz.\" (Translation: The most important legal basis for migration and work is the Residence Act.)\n\nThe first Skilled Immigration Act took effect on **1 March 2020**. The updated reform package (*Weiterentwicklung des Fachkräfteeinwanderungsgesetzes*), paired with an accompanying BMAS regulation, took effect in **three stages**. BMAS puts it plainly: \"Die Änderungen beider Anpassungen sind schrittweise im November 2023 sowie zum 1. März und 1. Juni 2024 in Kraft getreten.\" (Translation: The changes of both adjustments entered into force step by step in November 2023 as well as on 1 March and 1 June 2024.)\n\nCourse note: some English summary pages (including EURES) simply say the Act has been in force since 1 November 2023. The BMAS timeline is more precise: November 2023 (EU Blue Card and general skilled-worker changes), 1 March 2024 (experience-based and recognition-partnership rules), and 1 June 2024 (the Opportunity Card / *Chancenkarte* rules — covered in detail in Module 2).\n\nThe aim stated by BMAS: \"Es wurden formale und bürokratische Hürden abgebaut. Der Weg in eine Beschäftigung wurde kürzer, einfacher und schneller.\" (Translation: Formal and bureaucratic hurdles were reduced. The path into employment became shorter, simpler and faster.)\n\n## Free official support before you move\n\nTwo official, free channels help international applicants navigate the rules:\n\n- **Federal Employment Agency / ZAV** ([Advice and support](https://www.arbeitsagentur.de/en/working-in-germany/advice-and-support)): \"Take advantage of our support – reliable, personalised and free of charge.\" It clarifies requirements, points you to recognition bodies, helps find matching vacancies, and reviews application, recognition and visa documents. It also runs an English/German text chat Monday to Friday, 09:00–16:00 CET.\n- Note what the Federal Employment Agency **cannot** advise on ([Advice and support](https://www.arbeitsagentur.de/en/working-in-germany/advice-and-support)): visa processing times, finding an internship, setting up a business, or individual labour-law advice.\n- **Make it in Germany**: BMAS describes it as the federal government's multilingual portal bundling visa, job-search, recognition and settling-in information. (Note: if you open it from some networks, you may see a bot-check screen; the ministry, BA, BAMF and Foreign Office pages used in this course carry the underlying rules directly.)\n\n## Why it matters for jobs\n\n- BMAS states clearly why Germany reformed the law: \"Fachkräfte aus dem Ausland sind unverzichtbar für einen zukunftsfähigen Arbeitsmarkt in Deutschland.\" (Translation: Skilled workers from abroad are indispensable for a future-proof labour market in Germany.) See [Fachkräfteeinwanderungsgesetz](https://www.bmas.de/DE/Arbeit/Migration-und-Arbeit/Rechtliches-zu-Einreise-Arbeitsmarktzugang-und-Absicherung/Fachkraefteeinwanderungsgesetz/fachkraefteeinwanderungsgesetz.html).\n- Under **fair migration**, the Federal Employment Agency stresses that \"Your rights as an applicant are our top priority. This protects you from dubious providers and offers when searching for work in Germany.\" See [Advice and support](https://www.arbeitsagentur.de/en/working-in-germany/advice-and-support).\n- Course note: see *Reading where money and jobs are going* for wider labour-market trends across the UK and EU.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Check the latest wording of the AufenthG before submitting any visa application.\n\n**From a UK base:**\n\n1. Use the free Federal Employment Agency international advisory service before paying any private relocation agent or visa consultant.\n2. Prepare a current CV and a shortlist of target roles before starting the BA chat (09:00–16:00 CET) so you get specific feedback.\n3. Verify any third-party recruiter claims against BMAS, BAMF or Foreign Office pages.\n\n**Corporate Germany angle:**\n\n1. Understand that many smaller German SMEs (*Mittelstand*) do not hire from abroad often and may still assume the pre-2023 rules apply.\n2. Knowing the official BMAS/AufenthG pathway lets you politely point an HR team to the Federal Employment Agency's free employer guidance.\n\n**Nuremberg / Bavaria angle:**\n\n1. Remember that Nuremberg is home to the Federal Employment Agency's national headquarters (and BAMF's hotline address at Frankenstraße 210, 90461 Nürnberg — shown on BAMF's EU Blue Card page linked in Module 2), so regional employers have direct access to official skilled-immigration services.\n",
+     "example": "All names and messages below are made up for practice.\n\nA candidate, Ben, finds a paid relocation ad charging £1,200 to check his eligibility under the new German Skilled Immigration Act and claiming it only lets doctors enter.\n\n1. **Cross-check the law.** Ben reads BMAS's *Fachkräfteeinwanderungsgesetz* page: the reform lowered formal hurdles in stages (November 2023, 1 March 2024, 1 June 2024) to open paths to employment more broadly — not only for doctors.\n2. **Check free official help.** He finds the Federal Employment Agency's international advice service explicitly states its support is \"reliable, personalised and free of charge\" and follows the principle of \"fair migration\".\n3. **Action.** Ben skips the £1,200 fee, prepares his CV, and opens the free BA English text chat during 09:00–16:00 CET to verify his recognition and visa route.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Fachkräfteeinwanderungsgesetz (in German)",
+       "url": "https://www.bmas.de/DE/Arbeit/Migration-und-Arbeit/Rechtliches-zu-Einreise-Arbeitsmarktzugang-und-Absicherung/Fachkraefteeinwanderungsgesetz/fachkraefteeinwanderungsgesetz.html",
+       "source": "BMAS",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Aktualisierung des Gesetzes",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Advice and support (international applicants)",
+       "url": "https://www.arbeitsagentur.de/en/working-in-germany/advice-and-support",
+       "source": "Federal Employment Agency (BA)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "How we can support you",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Living and working conditions: Germany",
+       "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en",
+       "source": "EURES (European Commission)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Where to find opportunities"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to BMAS, when did the updates to the Skilled Immigration Act enter into force?",
+       "kind": "choice",
+       "options": [
+        "In stages: November 2023, 1 March 2024 and 1 June 2024",
+        "All at once on 1 January 2015",
+        "Only from 1 January 2027",
+        "In a single decree on 1 July 2022"
+       ],
+       "answer": "In stages: November 2023, 1 March 2024 and 1 June 2024",
+       "explain": "BMAS says the changes entered into force step by step in November 2023, 1 March 2024 and 1 June 2024."
+      },
+      {
+       "question": "What is the main German statute governing migration and work, according to BMAS?",
+       "kind": "choice",
+       "options": [
+        "The Residence Act (Aufenthaltsgesetz)",
+        "The Civil Code (BGB) only",
+        "The Trade Regulation Act (GewO)",
+        "The Works Constitution Act (BetrVG)"
+       ],
+       "answer": "The Residence Act (Aufenthaltsgesetz)",
+       "explain": "BMAS names the Aufenthaltsgesetz as the most important legal basis for migration and work."
+      },
+      {
+       "question": "How much does the Federal Employment Agency charge international applicants for its advice and support?",
+       "kind": "choice",
+       "options": [
+        "Nothing — it is free of charge",
+        "€208 per call",
+        "5% of your first year's salary",
+        "€50 per chat session"
+       ],
+       "answer": "Nothing — it is free of charge",
+       "explain": "The BA page states its support is reliable, personalised and free of charge."
+      },
+      {
+       "question": "Which topic does the Federal Employment Agency explicitly say its advisory service CANNOT help with?",
+       "kind": "choice",
+       "options": [
+        "Visa processing times and labour-law advice",
+        "Clarifying whether you meet requirements for Germany",
+        "Finding matching job vacancies",
+        "Discussing documents for recognition"
+       ],
+       "answer": "Visa processing times and labour-law advice",
+       "explain": "The BA FAQ lists visa processing times, internships, starting a business and labour law as outside its scope."
+      },
+      {
+       "question": "When was the original (first) Skilled Immigration Act introduced, according to BMAS?",
+       "kind": "choice",
+       "options": [
+        "1 March 2020",
+        "1 January 2005",
+        "1 November 2023",
+        "15 August 2018"
+       ],
+       "answer": "1 March 2020",
+       "explain": "BMAS notes first simplifications were introduced on 1 March 2020 before the later staged reforms."
+      },
+      {
+       "question": "During which hours is the Federal Employment Agency's English/German text chat open?",
+       "kind": "choice",
+       "options": [
+        "Monday to Friday, 09:00 to 16:00 CET (excluding German public holidays)",
+        "24 hours a day, 7 days a week",
+        "Saturdays only",
+        "10:00 to 12:00 GMT on Wednesdays"
+       ],
+       "answer": "Monday to Friday, 09:00 to 16:00 CET (excluding German public holidays)",
+       "explain": "The BA Advice and support page lists Monday to Friday from 9:00 to 16:00 (CET)."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Draft three questions to ask the Federal Employment Agency's free international chat before you start applying for jobs in Germany, and explain which question you should NOT expect them to answer.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l4",
+     "title": "Moving from the UK after Brexit: entry rules and key checks",
+     "minutes": 50,
+     "outcomes": [
+      "Explain the difference between visa-free entry for British citizens and needing a D visa for non-British UK residents.",
+      "State the passport validity rule and the Entry/Exit System (EES) basics for Schengen travel.",
+      "Explain why you cannot start working before your residence permit authorises employment.",
+      "List the core post-arrival duties highlighted by GOV.UK (Anmeldung within 14 days, tax ID, driving licence exchange, dual citizenship)."
+     ],
+     "keyTerms": [
+      {
+       "term": "Third-country national",
+       "definition": "A national of a country outside the EU, EEA or Switzerland — which includes both British citizens and non-EU citizens living in the UK (EURES; German Missions in the UK)."
+      },
+      {
+       "term": "Entry/Exit System (EES)",
+       "definition": "The EU digital border system registering photo and fingerprints of short-stay non-EU travellers entering/leaving the Schengen area, replacing passport stamps (German Missions in the UK; GOV.UK)."
+      },
+      {
+       "term": "90/180-day rule",
+       "definition": "British citizens can enter the Schengen area without a visa for up to 90 days in any 180-day period provided no economic activity is pursued (German Missions in the UK)."
+      },
+      {
+       "term": "Führungszeugnis",
+       "definition": "A German criminal record check that employers may ask for alongside or instead of a UK police certificate when you apply for a job (GOV.UK)."
+      }
+     ],
+     "details": "## British citizens vs non-British UK residents\n\nWhether you must get a visa **before** flying from the UK depends on your **passport**, not just where you live. On [Travel after Brexit](https://uk.diplo.de/uk-en/02/visa/travel-after-brexit-2441830), the German Missions in the UK state:\n\n- **Short stays (British citizens):** \"British citizens do not require a visa for the Schengen Member States, if the duration of their stay does not exceed 90 days within any 180-day period.\"\n- **Long stays (British citizens):** \"British citizens may apply to the local immigration office (“Ausländerbehörde”) for their residence permits after arrival in Germany and do not need to have obtained a visa prior to travelling to Germany.\" You must register your address within 2 weeks and apply within the first 90 days.\n- **No working yet!** Both pages warn clearly: \"It is important to note that you may only take up employment once you have been issued a residence permit explicitly authorising such employment.\"\n- **Non-British UK residents:** on [Visa information](https://uk.diplo.de/uk-en/02/visa), the German Missions confirm they accept visa applications from UK residents holding a UK residence permit, **but** non-British third-country nationals must check whether their nationality requires a D visa **before** travelling. Also: \"This exemption does not extend to non-EU family members of British citizens.\"\n\n## Passport rules and the digital Entry/Exit System (EES)\n\nFor short-stay entry as a third-country national, [Travel after Brexit](https://uk.diplo.de/uk-en/02/visa/travel-after-brexit-2441830) states the Schengen Borders Code passport rule:\n\n- Issued within the **previous 10 years** on the date of entry.\n- Valid for at least **three months** after your intended departure date.\n\nOn [Visa information](https://uk.diplo.de/uk-en/02/visa), the German Missions describe the **Entry/Exit System (EES)** introduced from **12 October 2025** for short stays (up to 90 days in 180 days): \"when travellers cross the border, their photo (face) and fingerprints will be verified.\" Passports are no longer stamped for those covered.\n\nGOV.UK ([Living in Germany](https://www.gov.uk/guidance/living-in-germany)) adds an important reassurance for residents: \"British nationals legally resident in Germany, and who have a valid biometric residence document, do not need to register with the EES.\"\n\n## Key UK-to-Germany checks from GOV.UK\n\nGOV.UK's [Living in Germany](https://www.gov.uk/guidance/living-in-germany) (last updated 11 December 2025) highlights practical facts UK movers often miss:\n\n- **Address registration:** \"Once you arrive, you must register your residence in Germany (‘Anmeldung’) within 14 days.\" Moving within Germany also requires *Ummeldung* within 14 days.\n- **Jobseeker entry (British nationals):** \"As a British national, you can enter Germany as a jobseeker without a work permit. However, you cannot start working until you have a work permit.\"\n- **Police certificates:** jobs may ask for a UK police certificate or a German *Führungszeugnis*.\n- **UK driving licence:** \"You can drive in Germany for up to 6 months using a driving licence issued in: the UK\" (plus Gibraltar, Jersey, Guernsey, Isle of Man). After 6 months, you must exchange it with the local *Fahrerlaubnisbehörde*.\n- **Dual citizenship:** \"Germany recognises dual citizenship with the UK. This means that you do not have to give up (renounce) your British citizenship to become a German citizen.\"\n- **Foreign assets declaration:** GOV.UK warns that residents must declare assets held outside Germany where required and suggests taking German tax advice.\n- **Voting:** non-EU/non-German citizens \"cannot vote in German elections unless you hold German or EU citizenship.\"\n\n## Why it matters for jobs\n\n- Starting work on day one after flying in visa-free as a British citizen **without** an issued residence permit breaches German rules. Knowing the wait for an *Ausländerbehörde* appointment helps you negotiate a realistic contract start date — or choose to get a D visa in London/Edinburgh before relocating. See [Travel after Brexit](https://uk.diplo.de/uk-en/02/visa/travel-after-brexit-2441830).\n- Course suggestion: double-check which UK mission covers your postcode (German Embassy London or Consulate General Edinburgh; TLScontact runs visa application centres in London, Manchester and Edinburgh).\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Check the latest GOV.UK and German Mission checklists before booking travel.\n\n**From the UK (public or private sector):**\n\n1. Check your passport nationality (not just UK residency): confirm whether you need a D visa before flying or can apply post-arrival.\n2. Check your passport issue date (under 10 years old) and expiry date.\n3. If you drive, diarise month 3 after arrival to start exchanging your UK driving licence well before the 6-month cut-off.\n\n**Corporate Germany angle:**\n\n1. Agree a contract start date that accounts for residence-permit processing — especially if moving without a pre-issued D visa.\n2. Ask HR early whether they need a UK police certificate or a German *Führungszeugnis*.\n\n**Nuremberg / Bavaria angle:**\n\n1. If you choose post-arrival application (British citizens only), remember you must still register your Nuremberg address (*Anmeldung*) within 14 days and submit your online residence-permit request to Nuremberg's *Amt für Migration und Integration* well inside your 90-day stay (covered in Module 4).\n",
+     "example": "All names and dates below are made up for practice.\n\nA couple plan to move from Belfast to Nuremberg for a new job starting on 1 May. Partner A is a British citizen; Partner B holds a non-EU passport with a UK residence permit.\n\n1. **Check entry rules.** Partner A may enter visa-free for up to 90 days in 180, **but** cannot start working on 1 May until a German residence permit authorising employment is actually issued.\n2. **Partner B's rule.** The German Missions page warns that the visa-free exemption \"does not extend to non-EU family members of British citizens.\" Partner B must check whether they need a national D visa **before** travelling, applying from the UK through the right consular district.\n3. **Passport check.** Both verify their passports were issued within the last 10 years and remain valid well beyond 3 months after travel.\n4. **Action.** Instead of flying on 28 April expecting to work on 1 May, Partner A applies for a D visa in advance from the UK (or agrees a later start date with HR) so both partners arrive ready to work legally.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Travel after Brexit / Information for UK nationals and their families",
+       "url": "https://uk.diplo.de/uk-en/02/visa/travel-after-brexit-2441830",
+       "source": "German Missions in the UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Long stay national visas (D visas)/ residence permits",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Living in Germany",
+       "url": "https://www.gov.uk/guidance/living-in-germany",
+       "source": "GOV.UK (FCDO)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Visas, residency and citizenship; Driving in Germany",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Visa information (German Missions in the UK)",
+       "url": "https://uk.diplo.de/uk-en/02/visa",
+       "source": "German Missions in the UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Digital registration of entry into the Schengen area (EES)"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "If a British citizen enters Germany visa-free to take a job, when may they start working?",
+       "kind": "choice",
+       "options": [
+        "Only once issued a residence permit explicitly authorising employment",
+        "Immediately after clearing airport passport control",
+        "After staying 14 days in a hotel",
+        "Once they buy a train ticket"
+       ],
+       "answer": "Only once issued a residence permit explicitly authorising employment",
+       "explain": "The German Missions state you may only take up employment once issued a residence permit explicitly authorising it."
+      },
+      {
+       "question": "Does British citizens' visa-free entry exemption extend to their non-EU family members?",
+       "kind": "choice",
+       "options": [
+        "No — non-EU family members may require a visa depending on nationality",
+        "Yes, automatically for all nationalities",
+        "Only if they travel together on a ferry",
+        "Yes, for up to two years"
+       ],
+       "answer": "No — non-EU family members may require a visa depending on nationality",
+       "explain": "Travel after Brexit explicitly states this exemption does not extend to non-EU family members of British citizens."
+      },
+      {
+       "question": "For how long can you drive in Germany on a UK driving licence after moving there?",
+       "kind": "choice",
+       "options": [
+        "Up to 6 months",
+        "Up to 14 days",
+        "Up to 5 years",
+        "Indefinitely without exchange"
+       ],
+       "answer": "Up to 6 months",
+       "explain": "GOV.UK states you can drive for up to 6 months using a UK licence before exchanging it."
+      },
+      {
+       "question": "Does Germany recognise dual citizenship with the UK, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "Yes — you do not have to renounce British citizenship",
+        "No — you must always give up British citizenship",
+        "Only for people born before 1970",
+        "Only for EU Blue Card holders"
+       ],
+       "answer": "Yes — you do not have to renounce British citizenship",
+       "explain": "GOV.UK states Germany recognises dual citizenship with the UK."
+      },
+      {
+       "question": "What does the Entry/Exit System (EES) introduced from 12 October 2025 record for short-stay non-EU travellers?",
+       "kind": "choice",
+       "options": [
+        "Photo (face) and fingerprints, replacing passport stamps",
+        "Tax returns and bank balances",
+        "Employer references",
+        "Degree transcripts"
+       ],
+       "answer": "Photo (face) and fingerprints, replacing passport stamps",
+       "explain": "The German Missions state photo (face) and fingerprints are verified and recorded digitally instead of stamping passports."
+      },
+      {
+       "question": "Which passport validity rule applies to British citizens entering the Schengen area for a short stay?",
+       "kind": "choice",
+       "options": [
+        "Issued within the previous 10 years and valid at least 3 months after intended departure",
+        "Issued within the previous 5 years only",
+        "Valid for at least 10 years from entry",
+        "No minimum validity applies"
+       ],
+       "answer": "Issued within the previous 10 years and valid at least 3 months after intended departure",
+       "explain": "Travel after Brexit sets out both the 10-year issue rule and the 3-month post-departure validity rule."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d4",
+       "question": "You plan to relocate from the UK to Nuremberg with a signed job offer. Write a short note to HR explaining why your start date must account for residence-permit issuance, and list three pre-move UK checks.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers regulated vs non-regulated professions, anabin and ZAB Statements of Comparability, the Skilled Immigration Act reforms, and moving from the UK after Brexit. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 1 capstone: UK-to-Germany readiness brief",
+       "instructions": "Write a one-page readiness brief for a made-up applicant moving from the UK with a non-EU B.E. Mechanical degree to work in Nuremberg as an ERP/systems analyst. Include: (1) whether the target role is regulated or non-regulated, (2) the exact anabin H+/H+/- check and fallback ZAB cost (€208) and timeline, (3) which official free support service they will contact first and what it cannot advise on, and (4) the visa/start-date rule for a British citizen vs a non-British UK resident. Use made-up names only.",
+       "doneWhen": "All four parts are answered accurately, cite the official source pages, and use no real personal data.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which statement describes a regulated profession in Germany?",
+       "kind": "choice",
+       "options": [
+        "Official recognition is mandatory before you may work in it",
+        "Employers decide alone with no legal rule",
+        "Recognition is only needed if you earn over €60,000",
+        "Only self-employed people need recognition"
+       ],
+       "answer": "Official recognition is mandatory before you may work in it",
+       "explain": "The BA page states recognition is mandatory for regulated professions.",
+       "topic": "Regulated vs non-regulated professions and recognition"
+      },
+      {
+       "question": "How long does formal recognition normally take, according to Anerkennung in Deutschland?",
+       "kind": "choice",
+       "options": [
+        "Three to four months",
+        "Ten days",
+        "One year",
+        "Two weeks"
+       ],
+       "answer": "Three to four months",
+       "explain": "Recognition procedure states it normally takes three to four months.",
+       "topic": "Regulated vs non-regulated professions and recognition"
+      },
+      {
+       "question": "Under the accelerated skilled-worker procedure, what duration is recognition shortened to?",
+       "kind": "choice",
+       "options": [
+        "Two months",
+        "Two days",
+        "Six months",
+        "Twelve months"
+       ],
+       "answer": "Two months",
+       "explain": "Recognition procedure states the purpose is to shorten recognition to two months.",
+       "topic": "Regulated vs non-regulated professions and recognition"
+      },
+      {
+       "question": "For a non-regulated profession with partial recognition, what can help compensate for substantial differences?",
+       "kind": "choice",
+       "options": [
+        "Refresher training followed by a follow-up application",
+        "Paying a higher tax rate",
+        "Moving to another city",
+        "Waiting five years"
+       ],
+       "answer": "Refresher training followed by a follow-up application",
+       "explain": "Anerkennung in Deutschland describes refresher training and a follow-up application for partial recognition in non-regulated roles.",
+       "topic": "Regulated vs non-regulated professions and recognition"
+      },
+      {
+       "question": "When must you apply for financial support for recognition costs?",
+       "kind": "choice",
+       "options": [
+        "Before submitting your recognition application",
+        "After receiving the final recognition notice",
+        "Only after working in Germany for three years",
+        "It can be claimed automatically on arrival"
+       ],
+       "answer": "Before submitting your recognition application",
+       "explain": "Financial support states you must apply for support first, then apply for recognition.",
+       "topic": "Regulated vs non-regulated professions and recognition"
+      },
+      {
+       "question": "Which anabin rating requires your specific degree to also be listed under the university?",
+       "kind": "choice",
+       "options": [
+        "H+/-",
+        "H+",
+        "EU+",
+        "B1"
+       ],
+       "answer": "H+/-",
+       "explain": "Anerkennung in Deutschland states that if the university is rated H+/-, the qualification must also be listed under it.",
+       "topic": "Checking degrees with anabin and ZAB Statement of Comparability"
+      },
+      {
+       "question": "What is the official fee for a replacement ZAB Statement of Comparability?",
+       "kind": "choice",
+       "options": [
+        "€104",
+        "€208",
+        "€20",
+        "€300"
+       ],
+       "answer": "€104",
+       "explain": "ZAB Fees states €104 to reissue a Statement of Comparability (though BundID allows free re-downloads).",
+       "topic": "Checking degrees with anabin and ZAB Statement of Comparability"
+      },
+      {
+       "question": "How is a digital ZAB Statement of Comparability checked for authenticity?",
+       "kind": "choice",
+       "options": [
+        "Via its Digital Seal (online upload or clicking the seal in the PDF)",
+        "By phoning your former university",
+        "By posting it to the embassy",
+        "It cannot be verified"
+       ],
+       "answer": "Via its Digital Seal (online upload or clicking the seal in the PDF)",
+       "explain": "ZAB states its Digital Seal makes the certificate forgery-proof and verifiable online or offline.",
+       "topic": "Checking degrees with anabin and ZAB Statement of Comparability"
+      },
+      {
+       "question": "If you cancel a ZAB Statement of Comparability application during processing, up to what share of the fee may be kept?",
+       "kind": "choice",
+       "options": [
+        "Up to 50 percent",
+        "100 percent in every case",
+        "0 percent always",
+        "10 percent"
+       ],
+       "answer": "Up to 50 percent",
+       "explain": "ZAB Fees states depending on processing status, up to 50 percent of the fee can be charged (Anerkennung in Deutschland cites €20–€104).",
+       "topic": "Checking degrees with anabin and ZAB Statement of Comparability"
+      },
+      {
+       "question": "Roughly how many applications did ZAB receive in 2024?",
+       "kind": "choice",
+       "options": [
+        "More than 118,370",
+        "About 5,000",
+        "About 25,000",
+        "Over 1 million"
+       ],
+       "answer": "More than 118,370",
+       "explain": "ZAB's Statement of Comparability page states more than 118,370 applications in 2024 from 190 countries.",
+       "topic": "Checking degrees with anabin and ZAB Statement of Comparability"
+      },
+      {
+       "question": "Which ministry oversees Germany's regulation complementing the Skilled Immigration Act updates?",
+       "kind": "choice",
+       "options": [
+        "The Federal Ministry of Labour and Social Affairs (BMAS)",
+        "The UK Home Office",
+        "The European Central Bank",
+        "NHS England"
+       ],
+       "answer": "The Federal Ministry of Labour and Social Affairs (BMAS)",
+       "explain": "BMAS notes the Residence Act updates were complemented by its regulation (*Verordnung zur Weiterentwicklung der Fachkräfteeinwanderung*).",
+       "topic": "The Skilled Immigration Act and its phased reforms"
+      },
+      {
+       "question": "Which of these dates was NOT one of the three BMAS-listed stages for the updated Skilled Immigration Act?",
+       "kind": "choice",
+       "options": [
+        "1 July 2025",
+        "November 2023",
+        "1 March 2024",
+        "1 June 2024"
+       ],
+       "answer": "1 July 2025",
+       "explain": "BMAS lists November 2023, 1 March 2024 and 1 June 2024.",
+       "topic": "The Skilled Immigration Act and its phased reforms"
+      },
+      {
+       "question": "What does ZAV stand for within the Federal Employment Agency?",
+       "kind": "choice",
+       "options": [
+        "Zentrale Auslands- und Fachvermittlung (International Placement Service)",
+        "Central Tax Office",
+        "German Rail Pass Authority",
+        "Bavaria Health Board"
+       ],
+       "answer": "Zentrale Auslands- und Fachvermittlung (International Placement Service)",
+       "explain": "EURES defines ZAV as the International Placement Service, a special division of the Federal Employment Agency.",
+       "topic": "The Skilled Immigration Act and its phased reforms"
+      },
+      {
+       "question": "What principle does the Federal Employment Agency follow to protect applicants from dubious providers?",
+       "kind": "choice",
+       "options": [
+        "Fair migration",
+        "Lowest-fee bidding",
+        "Silent recruitment",
+        "Mandatory deposit"
+       ],
+       "answer": "Fair migration",
+       "explain": "The BA Advice and support page calls this the principle of fair migration.",
+       "topic": "The Skilled Immigration Act and its phased reforms"
+      },
+      {
+       "question": "Which official portal does BMAS describe as bundling visa, job-search, recognition and living information for skilled workers?",
+       "kind": "choice",
+       "options": [
+        "Make it in Germany",
+        "NHS Jobs",
+        "GOV.UK Verify",
+        "ELSTER"
+       ],
+       "answer": "Make it in Germany",
+       "explain": "BMAS describes Make it in Germany as the federal government's multilingual portal for international skilled workers.",
+       "topic": "The Skilled Immigration Act and its phased reforms"
+      },
+      {
+       "question": "Within how many days must you complete Anmeldung after moving into a German residence?",
+       "kind": "choice",
+       "options": [
+        "14 days (2 weeks)",
+        "90 days",
+        "6 months",
+        "3 days"
+       ],
+       "answer": "14 days (2 weeks)",
+       "explain": "Both GOV.UK and the German Missions state Anmeldung must be done within 14 days / 2 weeks.",
+       "topic": "Moving from the UK after Brexit: entry rules and key checks"
+      },
+      {
+       "question": "If a British citizen already lives legally in Germany with a valid biometric residence permit, must they register with EES?",
+       "kind": "choice",
+       "options": [
+        "No — holders of a valid biometric residence permit are exempt",
+        "Yes, on every flight",
+        "Yes, once a year at the police station",
+        "Only if driving"
+       ],
+       "answer": "No — holders of a valid biometric residence permit are exempt",
+       "explain": "GOV.UK states legally resident British nationals with a valid biometric residence document do not need to register with EES.",
+       "topic": "Moving from the UK after Brexit: entry rules and key checks"
+      },
+      {
+       "question": "What UK document or German equivalent might an employer ask for when hiring in Germany?",
+       "kind": "choice",
+       "options": [
+        "A UK police certificate or German Führungszeugnis",
+        "A UK Council Tax bill",
+        "An MOT certificate",
+        "A GP registration card"
+       ],
+       "answer": "A UK police certificate or German Führungszeugnis",
+       "explain": "GOV.UK lists both as documents employers may request.",
+       "topic": "Moving from the UK after Brexit: entry rules and key checks"
+      },
+      {
+       "question": "Who cannot vote in German elections, according to GOV.UK?",
+       "kind": "choice",
+       "options": [
+        "Anyone who does not hold German or EU citizenship",
+        "Anyone living in Bavaria",
+        "Anyone who speaks English",
+        "Anyone renting a flat"
+       ],
+       "answer": "Anyone who does not hold German or EU citizenship",
+       "explain": "GOV.UK states you cannot vote in German elections unless you hold German or EU citizenship.",
+       "topic": "Moving from the UK after Brexit: entry rules and key checks"
+      },
+      {
+       "question": "Where are TLScontact German Visa Application Centres in the UK located?",
+       "kind": "choice",
+       "options": [
+        "London, Manchester and Edinburgh",
+        "Belfast, Cardiff and Bristol",
+        "Oxford, Cambridge and York",
+        "London only"
+       ],
+       "answer": "London, Manchester and Edinburgh",
+       "explain": "The German Missions Visa information page lists London, Manchester and Edinburgh.",
+       "topic": "Moving from the UK after Brexit: entry rules and key checks"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
