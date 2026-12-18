@@ -1,0 +1,876 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Finance basics for budget holders",
+  "goal": "Read, hold, forecast and govern a workplace budget confidently across NHS/HSC, UK public sector, corporate and German/EU settings — from revenue vs capital and month-end accruals to financial statements, delegations, fraud awareness, Green Book appraisal and VAT.",
+  "overview": {
+   "job": "Budget holder, service coordinator, team lead, project officer or operations manager in NHS/HSC, UK public sector, corporate or German/EU organisations",
+   "personSpec": [
+    "Distinguishes revenue from capital (RDEL/CDEL/AME and OpEx/CapEx) and profiles a budget across the year",
+    "Reads variance reports, calculates run rates and prepares realistic year-end forecasts",
+    "Applies month-end accruals, prepayments and commitments so spending sits in the right period",
+    "Reads profit and loss accounts, balance sheets, cash flow statements and Companies House filings",
+    "Applies public accountability standards, delegations, segregation of duties, audit trails and fraud checks",
+    "Tests business cases with Green Book discounting (NPV), sensitivity and switching values, and handles UK and German/EU VAT correctly"
+   ],
+   "entryLevel": "No accounting qualification needed. Experience with spreadsheets, ordering or admin tracking helps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask your finance partner to walk you through one monthly budget pack, check your employer's scheme of delegation and standing financial instructions, and practise building a one-page forecast and sensitivity check using made-up numbers.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Governance, accountability and controls",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers how budget holders stay accountable and safe with money: HM Treasury's Managing Public Money (April 2026) and Northern Ireland's MPMNI, the four Accounting Officer standards, delegated authority limits, losses, write-offs and special payments (August 2026 guidance), segregation of duties, audit trails, counter-fraud awareness under GovS 013 and NHSCFA, prompt payment to suppliers, and how budget accountability connects to the Procurement Act 2023. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "Managing Public Money and the four accountability standards",
+     "minutes": 55,
+     "outcomes": [
+      "List the core standards expected of all public services in Managing Public Money (Box 1.1).",
+      "Define the four Accounting Officer standards: regularity, propriety, value for money and feasibility.",
+      "Explain how Northern Ireland's MPMNI relates to UK Managing Public Money.",
+      "Describe what an Accounting Officer does when asked to pursue spending that fails one of the four standards."
+     ],
+     "keyTerms": [
+      {
+       "term": "Regularity",
+       "definition": "Compliance with the framework of authorities: legal basis, Parliamentary authority, Treasury authorisation, agreed spending budgets and wider law (Managing Public Money, Box 2.4)."
+      },
+      {
+       "term": "Propriety",
+       "definition": "Meeting high standards of public conduct, Parliamentary control procedures, conventions, ethics and good governance (Managing Public Money, Box 2.4)."
+      },
+      {
+       "term": "Value for money",
+       "definition": "Delivering stated objectives in a way that represents good value for the Exchequer as a whole compared with alternatives or doing nothing (Managing Public Money, Box 2.4)."
+      },
+      {
+       "term": "Feasibility",
+       "definition": "Whether a proposal can be implemented accurately, sustainably and to the intended timetable with available resources and without wasteful or nugatory spend (Managing Public Money, Box 2.4)."
+      },
+      {
+       "term": "MPMNI",
+       "definition": "Managing Public Money NI, issued by Northern Ireland's Department of Finance, setting the main principles for handling public resources in Northern Ireland (Department of Finance NI)."
+      }
+     ],
+     "details": "## Ten standards expected of public services\n\nWhether you hold a £20,000 stationery budget or a £20 million programme, HM Treasury's [Managing Public Money (April 2026)](https://assets.publishing.service.gov.uk/media/69e0b17861d2e8e9b9e42e13/Managing_Public_Money_-_April_2026.pdf) sets out the cultural baseline in **Box 1.1**:\n\n- \"The standards expected of all public services are honesty, impartiality, openness, accountability, accuracy, fairness, integrity, transparency, objectivity and reliability. All should be carried out in the spirit of, as well as to the letter of the law, in the public interest, to high ethical standards and achieving value for money.\"\n\nIn Northern Ireland, the Department of Finance publishes [Managing Public Money NI (MPMNI)](https://www.finance-ni.gov.uk/articles/managing-public-money-ni-mpmni), explaining: \"It sets out the main principles for dealing with resources used by public sector organisations in Northern Ireland (NI).\" It notes that the same basic principles generally apply across the NI public sector, with adjustments for context.\n\n## The four Accounting Officer standards (Box 2.4)\n\nBefore committing public money, senior leaders (and by delegation, budget holders!) test every significant decision against four standards:\n\n1. **Regularity:** \"the proposed transaction is compliant with the ‘framework of authorities’ of the department or body concerned.\" That means sufficient legal basis, Parliamentary authority, Treasury authorisation, compatibility with agreed budgets and wider law (such as procurement law).\n2. **Propriety:** \"the proposal meets high standards of public conduct and relevant Parliamentary control procedures and expectations\" — including ethical standards and good governance.\n3. **Value for money:** \"in comparison to alternative proposals or doing nothing, the proposal delivers the stated policy objectives in a way that represents good value for the Exchequer as a whole, taking into consideration the chances of different degrees of success or failure.\"\n4. **Feasibility:** \"the proposal can be implemented accurately, sustainably, and to the intended timetable with the resources available and without incurring wasteful or nugatory spend.\"\n\nMPM also notes that if a minister seeks a course of action the Accounting Officer cannot reconcile with any of these four standards, \"they should seek instructions in writing from the Minister before proceeding\" (a **ministerial direction**).\n\n### Supporting principles: the Nolan principles\n\nMPM paragraph 2.4.3 explicitly links propriety to \"the Seven Principles of Public Life - the Nolan principles\" which apply across the public sector.\n\n## Why it matters for jobs\n\n- Even in corporate settings, boards and audit committees ask the same four questions under different names: *Is it authorised? Is it ethical? Is it worth the cost? Can we actually deliver it?*\n- Course suggestion: use those four words — **regularity, propriety, value for money, feasibility** — as a quick checklist whenever someone emails you asking for an urgent, unusual spend approval.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Before approving an unusual purchase, check it has legal/policy authority (**regularity**), would pass public scrutiny (**propriety**), compares alternatives (**value for money**) and can actually be delivered on time (**feasibility**).\n2. If you are in Northern Ireland, look up your organisation's local guidance aligned with **MPMNI**.\n3. Record *why* you approved a non-routine request in writing so the audit trail protects both you and the organisation.\n\n**In a corporate office:**\n\n1. Check every non-routine spend against the company's **code of conduct**, **expenses/approval policy** and agreed **budget**.\n2. Ask *Could we defend this decision to shareholders or an external auditor?* before signing.\n3. Escalate pressure to bypass normal approvals immediately to finance or your line manager.\n\n**German/EU angle:**\n\n- Course note: German public-sector budgeting follows equivalent principles of *Wirtschaftlichkeit und Sparsamkeit* (economy and thrift), while corporate roles emphasise *Compliance* and *ordnungsgemäße Geschäftsführung* (proper business management). The underlying mindset matches Box 2.4.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "A made-up service lead receives an urgent email in March asking to spend **£25,000** from a training budget on luxury hospitality for a supplier launch:\n\n1. **Regularity:** Does the training budget cover supplier launch hospitality? **No** — wrong budget purpose and likely outside agreed authorities.\n2. **Propriety:** Would spending public money on luxury hospitality meet high standards of public conduct? **No** — major ethical and reputational risk.\n3. **Value for money:** Does it deliver stated objectives compared with doing nothing? **No**.\n4. **Feasibility:** Even if allowed, it does not achieve any service plan.\n\nDecision: **Decline** and escalate politely in writing to the line manager and finance partner, explaining which of the four standards are not met.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Managing Public Money (April 2026, PDF)",
+       "url": "https://assets.publishing.service.gov.uk/media/69e0b17861d2e8e9b9e42e13/Managing_Public_Money_-_April_2026.pdf",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Box 2.4 The Accounting Officer Standards",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Managing Public Money NI (MPMNI)",
+       "url": "https://www.finance-ni.gov.uk/articles/managing-public-money-ni-mpmni",
+       "source": "Department of Finance (Northern Ireland)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Key accountability and financial guidance",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Test three made-up spend requests against Box 2.4",
+       "instructions": "Score each request (Pass / Fail / Query) against Regularity, Propriety, Value for money and Feasibility: (a) buying a licensed software upgrade already in the approved IT budget with 3 quotes compared; (b) spending leftover clinic budget on a friend's unquoted event; (c) buying complex lab kit with no trained staff or space to install it for 2 years.",
+       "doneWhen": "(a) Passes all four; (b) Fails propriety (conflict of interest) and regularity/VfM (unquoted); (c) Fails feasibility (cannot be implemented with available resources/timetable).",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which are the four Accounting Officer standards in Managing Public Money Box 2.4?",
+       "kind": "choice",
+       "options": [
+        "Regularity, propriety, value for money and feasibility",
+        "Speed, secrecy, profit and growth",
+        "Cash, credit, debt and equity",
+        "Tax, audit, payroll and VAT"
+       ],
+       "answer": "Regularity, propriety, value for money and feasibility",
+       "explain": "Box 2.4 defines those exact four standards."
+      },
+      {
+       "question": "Which standard checks whether a proposal can be implemented accurately, sustainably and to the intended timetable with available resources?",
+       "kind": "choice",
+       "options": [
+        "Feasibility",
+        "Propriety",
+        "Regularity",
+        "Annuality"
+       ],
+       "answer": "Feasibility",
+       "explain": "Box 2.4 defines feasibility as accurate, sustainable, on-time implementation without wasteful or nugatory spend."
+      },
+      {
+       "question": "What should an Accounting Officer do if a minister requests action that conflicts with one of the four standards?",
+       "kind": "choice",
+       "options": [
+        "Seek instructions in writing from the Minister before proceeding",
+        "Approve it quietly without records",
+        "Delete the email",
+        "Pay it from petty cash"
+       ],
+       "answer": "Seek instructions in writing from the Minister before proceeding",
+       "explain": "Paragraph 2.4.5 says to seek written instructions from the Minister before proceeding."
+      },
+      {
+       "question": "Which body issues Managing Public Money NI (MPMNI)?",
+       "kind": "choice",
+       "options": [
+        "Department of Finance (Northern Ireland)",
+        "Companies House",
+        "HM Revenue & Customs",
+        "European Central Bank"
+       ],
+       "answer": "Department of Finance (Northern Ireland)",
+       "explain": "The Department of Finance (DoF) issues MPMNI for Northern Ireland public sector organisations."
+      },
+      {
+       "question": "Which principles support 'propriety' in Managing Public Money paragraph 2.4.3?",
+       "kind": "choice",
+       "options": [
+        "The Seven Principles of Public Life (the Nolan principles)",
+        "The Capital Goods Scheme",
+        "The straight-line depreciation rule",
+        "The flat profiling rule"
+       ],
+       "answer": "The Seven Principles of Public Life (the Nolan principles)",
+       "explain": "Paragraph 2.4.3 cites the Seven Principles of Public Life — the Nolan principles."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Someone asks you to rush through a non-budgeted £10,000 order 'because we are busy'. Use the four standards to frame two calm questions you would ask first.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "Delegations, losses, special payments and segregation of duties",
+     "minutes": 55,
+     "outcomes": [
+      "Explain how Standing Financial Instructions (SFIs) and delegated authority limits protect budget holders.",
+      "Recognise what must be escalated as 'novel, contentious or repercussive'.",
+      "Distinguish cash losses, book losses, fruitless payments, constructive losses and special payments.",
+      "Explain why segregation of duties stops any one person controlling a payment end to end."
+     ],
+     "keyTerms": [
+      {
+       "term": "Novel, contentious or repercussive",
+       "definition": "A transaction that sets a precedent, attracts strong dispute or affects wider policy/other bodies — it must be escalated for formal Treasury approval before commitment (Delegated Authority Guidance, 2026)."
+      },
+      {
+       "term": "Fruitless payment",
+       "definition": "A payment made (e.g., due to a legal entitlement) that should have been avoided because it generates no commensurate benefit, such as tickets ordered in error (Delegated Authority Guidance, 2026)."
+      },
+      {
+       "term": "Constructive loss",
+       "definition": "A loss arising when a liability or payment was correctly incurred, but subsequently did not prove to be needed or provide expected benefit, often from a deliberate policy choice (Delegated Authority Guidance, 2026)."
+      },
+      {
+       "term": "Special payment",
+       "definition": "A one-off, exceptional payment outside normal planned activity or statutory/contractual entitlement, such as ex-gratia or compensation payments (Delegated Authority Guidance, 2026)."
+      },
+      {
+       "term": "Segregation of duties",
+       "definition": "Splitting key financial tasks (such as ordering, approving, recording and paying) across different people to reduce error and fraud risk (listed in MPM Annex 4.1)."
+      }
+     ],
+     "details": "## Delegated authority limits: knowing what YOU can sign\n\nEvery organisation writes down who may approve what amount. In the NHS and HSC, these rules sit in your employer's **Standing Financial Instructions (SFIs)** and **Scheme of Delegation** (Course note: exact NHS trust/HSC thresholds vary locally — always read your own employer's table!).\n\nAt UK central-government level, HM Treasury's [Delegated Authority Guidance](https://www.gov.uk/government/publications/managing-public-money/delegated-authority-guidance-expenditure-categories-subject-to-specific-controls) (updated 13 August 2026) sets strict rules for payments within delegation:\n\n- They must be \"(a) correctly coded in finance and grant/contract systems (including the relevant delegation or scheme, purpose and value); (b) supported by appropriate business cases and approvals in line with internal governance; and (c) capable of being reported and analysed (e.g. through regular management information, audit trails and ARA disclosures where material).\"\n- And where a proposed transaction fails the agreed criteria: \"it must be treated as novel, contentious or repercussive and submitted to HM Treasury for formal approval before any commitment is made.\"\n\n## Losses, write-offs and special payments\n\nBudget holders sometimes discover wasted money, missing equipment or damaged stock. The Delegated Authority Guidance (and MPM Annex 4.10) separates losses into clear categories:\n\n- **Cash losses:** \"money that should have been received but is not (e.g. theft, fraud, irrecoverable debts, overpayments that cannot be recovered).\"\n- **Book losses:** \"when an asset is written down or written off (e.g. obsolete stock, damaged equipment, disposal of an asset for less than its book value).\"\n- **Fruitless payments:** \"payments which are made (e.g. due to a legal entitlement), but which should have been avoided because they generate no commensurate benefit to the department\" (e.g., \"tickets ordered in error\").\n- **Constructive losses:** \"A loss that arises when departments correctly incurred a liability or made a payment, but which subsequently did not prove to be needed or provide the expected benefit.\"\n- **Reporting threshold:** \"Losses above £300,000 must be reported in the department’s Annual Report and Accounts\" — and serious losses may need separate reporting to Parliament.\n- **Special payments:** \"one off, exceptional payments that fall outside the normal range of planned departmental activity\" — including **ex-gratia payments**, **compensation payments**, **extra-contractual payments** and **special severance payments**. One-off low-value **consolatory payments** \"retain a low (£500) blanket delegation.\"\n\n## Segregation of duties (never one person start-to-finish)\n\nMPM Annex 4.1 places **\"segregation of duties\"** and **\"ensuring that delegated financial authorities are respected\"** among the core responsibilities overseen by the senior officer responsible for finance.\n\nCourse note: in day-to-day budgeting, segregation of duties means the person who **requests** an order should not be the only person who **approves** it, **confirms delivery**, or **releases bank payment**. It protects honest staff from blame as much as it stops fraud.\n\n## Why it matters for jobs\n\n- Never split a £12,000 order into three £4,000 orders just to stay inside your £5,000 signing limit — that breaks both delegation rules and procurement controls (see *ERP and procurement*).\n- Course suggestion: bookmark your employer's Scheme of Delegation PDF on day one of any new job and never share your ERP approval login.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Check your trust's **Standing Financial Instructions (SFIs)** and **Scheme of Delegation** before approving any order, contract variation or loss write-off.\n2. Never ask a colleague to approve a requisition using your login, and never approve your own expenses.\n3. Report avoidable errors (like non-refundable tickets booked in error) promptly via your losses/fruitless payments register instead of hiding them.\n\n**In a corporate office:**\n\n1. Check the company's **Delegation of Authority (DoA) matrix** (who signs CapEx vs OpEx, legal contracts and supplier write-offs).\n2. Ensure small teams that lack full segregation apply **compensating controls**, such as independent manager review of monthly bank or spend reports.\n\n**German/EU angle:**\n\n- Course note: German organisations call segregation of duties and dual sign-off the ***Vier-Augen-Prinzip*** (four-eyes principle) — two independent pairs of eyes check and approve key payments, contracts and bank-detail changes.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "A made-up office coordinator, Maya, accidentally books **£680** of non-refundable train tickets for the wrong conference date. At the same time, a colleague offers to buy a **£7,500** batch of tablets by placing two separate **£3,750** orders to stay under Maya's **£5,000** signing limit.\n\n1. **Wrong-date tickets (£680):** **Fruitless payment** — legally owed, avoidable error, no benefit received. Maya logs it honestly on the losses/fruitless payments form and checks the booking process so it does not repeat.\n2. **Two £3,750 orders (£7,500 total):** **Breach of delegated authority / order splitting.** Maya stops it and escalates the single £7,500 need to the manager authorised above £5,000.\n3. **Bank-detail email check:** Maya leaves supplier setup/bank edits to finance (segregation of duties) rather than editing master data herself.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Delegated Authority Guidance (updated 13 August 2026)",
+       "url": "https://www.gov.uk/government/publications/managing-public-money/delegated-authority-guidance-expenditure-categories-subject-to-specific-controls",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Losses and write-offs",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Managing Public Money (April 2026, PDF) — Annex 4.1 & 4.10",
+       "url": "https://assets.publishing.service.gov.uk/media/69e0b17861d2e8e9b9e42e13/Managing_Public_Money_-_April_2026.pdf",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Annex 4.10",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Classify five loss and payment cases",
+       "instructions": "Label each made-up case using the Delegated Authority Guidance: (a) non-refundable hotel room booked for the wrong date; (b) obsolete IT cables written off from stock; (c) unrecoverable theft of £2,000 cash; (d) £350 goodwill payment to apologise for minor distress with no legal claim; (e) contract signed legally for a clinic that was later cancelled due to a policy change.",
+       "doneWhen": "(a) Fruitless payment; (b) Book loss / stock write-off; (c) Cash loss; (d) Low-value consolatory payment (under £500 blanket delegation); (e) Constructive loss.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under the Delegated Authority Guidance (2026), above what amount must losses be reported in a department's Annual Report and Accounts?",
+       "kind": "choice",
+       "options": [
+        "£300,000",
+        "£5,000",
+        "£50,000",
+        "£10 million"
+       ],
+       "answer": "£300,000",
+       "explain": "The guidance states losses above £300,000 must be reported in the department's Annual Report and Accounts."
+      },
+      {
+       "question": "A non-refundable train ticket ordered in error for the wrong date is which category of loss?",
+       "kind": "choice",
+       "options": [
+        "Fruitless payment",
+        "Constructive loss",
+        "Special severance payment",
+        "Capital asset"
+       ],
+       "answer": "Fruitless payment",
+       "explain": "The guidance uses tickets ordered in error as an example of a fruitless payment."
+      },
+      {
+       "question": "What is the blanket delegation amount for one-off low-value consolatory payments?",
+       "kind": "choice",
+       "options": [
+        "£500",
+        "£5,000",
+        "£50",
+        "£10,000"
+       ],
+       "answer": "£500",
+       "explain": "The Delegated Authority Guidance says one-off low-value consolatory payments retain a £500 blanket delegation."
+      },
+      {
+       "question": "What must happen when a transaction is 'novel, contentious or repercussive'?",
+       "kind": "choice",
+       "options": [
+        "It must be submitted to HM Treasury for formal approval before any commitment is made",
+        "Split it into two smaller orders",
+        "Wait until year-end to mention it",
+        "Approve it locally under £5,000"
+       ],
+       "answer": "It must be submitted to HM Treasury for formal approval before any commitment is made",
+       "explain": "The guidance states such transactions must be submitted for formal Treasury approval before commitment."
+      },
+      {
+       "question": "Why does segregation of duties matter for honest budget holders?",
+       "kind": "choice",
+       "options": [
+        "Splitting requesting, approving, receiving and paying protects staff and reduces error and fraud risk",
+        "It lets one person finish payments faster with no checks",
+        "It removes the need for invoices",
+        "It increases VAT recovery"
+       ],
+       "answer": "Splitting requesting, approving, receiving and paying protects staff and reduces error and fraud risk",
+       "explain": "Separating roles prevents self-approval, catches errors and protects individuals from suspicion."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "A colleague asks you to sign off two £4,500 purchase orders on the same day for one £9,000 equipment project because your limit is £5,000. What do you say and do?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Audit trails, record keeping and fraud awareness",
+     "minutes": 50,
+     "outcomes": [
+      "List the three ways the Fraud Act 2006 defines a criminal fraud offence (as summarised in MPM Annex 4.9).",
+      "Explain the purpose of Government Functional Standard GovS 013: Counter Fraud.",
+      "Know how to report suspected NHS fraud confidentially via NHSCFA.",
+      "Keep a complete, audit-ready record trail for budgets and VAT."
+     ],
+     "keyTerms": [
+      {
+       "term": "Fraud (Fraud Act 2006 summary)",
+       "definition": "Causing a loss through intentional misdeclaration of information, knowingly withholding information, or an abuse of position (Managing Public Money, Annex 4.9)."
+      },
+      {
+       "term": "Audit trail",
+       "definition": "In this course: linked, dated evidence showing who requested, approved, received, checked and paid every transaction, plus why non-routine decisions were made."
+      },
+      {
+       "term": "GovS 013: Counter Fraud",
+       "definition": "The UK government functional standard setting expectations for finding, assessing, preventing and responding to fraud, bribery and corruption risks (Cabinet Office)."
+      },
+      {
+       "term": "Local Counter Fraud Specialist (LCFS)",
+       "definition": "In this course: the designated specialist inside an NHS organisation whom staff can contact confidentially about fraud concerns (referenced on NHSCFA Report Fraud)."
+      }
+     ],
+     "details": "## What fraud looks like to a budget holder\n\nHM Treasury's [Managing Public Money (April 2026)](https://assets.publishing.service.gov.uk/media/69e0b17861d2e8e9b9e42e13/Managing_Public_Money_-_April_2026.pdf) Annex 4.9 summarises the **Fraud Act 2006**:\n\n- \"The Fraud Act 2006 recognises that a criminal offence of fraud arises from causing a loss to an individual or legal entity through the intentional misdeclaration of information; knowingly withholding information; or through an abuse of position.\"\n- \"The most effective way to manage the risk of fraud is to prevent it from happening by developing an effective anti-fraud culture.\"\n- And for every new major area of spend, departments must assess the risk and impact of fraud **at the outset** when spending is proposed.\n\nAcross UK government, [Government Functional Standard GovS 013: Counter Fraud](https://www.gov.uk/government/publications/government-functional-standard-govs-013-counter-fraud) ([PDF](https://assets.publishing.service.gov.uk/media/612e5a8ce90e0705355a552b/6.7628_CO_Govt-Functional-Std_GovS013-Counter-Fraud_v4.pdf)) requires that \"controls are in place to mitigate\" fraud, bribery and corruption risks and that organisations maintain clear governance, assurance and response plans.\n\n## Budget-holder red flags (what to notice in your monthly pack)\n\nCourse note: see *ERP and procurement* for detailed purchase-to-pay steps, three-way matching and supplier mandate-fraud checks. As a budget holder reviewing your own monthly statement, watch for:\n\n- **Duplicate or near-duplicate invoices** (same amount, similar reference, paid twice).\n- **Unfamiliar supplier names** or sudden spend spikes on a quiet cost centre.\n- **Invoices just below approval limits** (e.g., repeated £4,950 invoices under a £5,000 limit).\n- **Urgent requests to change bank details** by email — never forward or approve without independent phone verification via finance/known records.\n\n## How to report suspected NHS fraud\n\nThe [NHS Counter Fraud Authority (NHSCFA) Report Fraud page](https://cfa.nhs.uk/report-fraud) explains:\n\n- \"You can report fraud against the NHS in England and Wales by using our online reporting form or calling our freephone line 0800 028 4060 (available 24/7).\"\n- \"If you work in the NHS, you can also speak to your Local Counter Fraud Specialist about your concerns.\"\n- \"Don’t worry if you are not sure about anything, or don’t know all the facts. It is still worth reporting your concerns\"\n\nCourse note: in Northern Ireland HSC, Scotland or corporate workplaces, use your employer's internal counter-fraud / whistleblowing / ethics line (never investigate a suspect yourself, as that can tip them off or spoil evidence!).\n\n## Clean audit trails and VAT records\n\nGOV.UK's [Charge, reclaim and record VAT](https://www.gov.uk/charge-reclaim-record-vat/print) guide reminds organisations to keep:\n\n- \"everything you buy and sell (including zero-rated, reduced and VAT exempt items)\"\n- \"copies of all invoices you issue\"\n- \"all invoices you receive (original or electronic copies)\"\n- \"debit or credit notes\"\n\n## Why it matters for jobs\n\n- Careful budget holders catch errors *and* fraud simply by reading their monthly transaction listing line by line — something surprisingly few busy managers do!\n- Course suggestion: keep one dated folder per financial year holding your business cases, quotes, approval emails, waivers and month-end variance notes.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Scan the transaction detail behind every unexpected variance in your monthly statement — check supplier name, amount, PO number and date.\n2. Report suspicions confidentially to your **Local Counter Fraud Specialist** (or **0800 028 4060** in England/Wales) without confronting the individual.\n3. Never share passwords, sign blank forms or alter an approved invoice PDF.\n\n**In a corporate office:**\n\n1. Keep invoices, POs, contracts and credit notes linked electronically so auditors can trace any cost in seconds.\n2. Use the company's anonymous ethics/speak-up channel if you suspect false invoicing, kickbacks or undeclared conflicts of interest.\n3. Refresh counter-fraud and bribery awareness training annually.\n\n**German/EU angle:**\n\n- Course note: German tax law (**§ 146 AO** — covered in Module 4) legally forbids altering accounting entries so the original content cannot be traced, reinforcing clean digital audit trails (*GoBD* principles).\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "Reviewing a made-up Month 5 transaction report, Sam spots two strange lines:\n\n1. **Two invoices from 'FastPrint Co' for £4,900 each**, dated 2 days apart, with slightly different invoice numbers (`FP-104` and `FP-104A`). Sam only approved one printing job.\n2. **A note from a 'regular supplier'** asking to update their bank sort code urgently via a personal webmail address.\n\nWhat Sam does:\n\n- **Checks the evidence quietly** (PO and delivery note — confirms only one job arrived).\n- **Freezes nothing unilaterally with the supplier** and does **not** accuse anyone over email.\n- **Reports both concerns immediately** to Accounts Payable (for the bank-change red flag) and the Local Counter Fraud Specialist / finance manager (for the potential duplicate or split invoice), keeping the original emails intact.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Managing Public Money (April 2026, PDF) — Annex 4.9 Fraud",
+       "url": "https://assets.publishing.service.gov.uk/media/69e0b17861d2e8e9b9e42e13/Managing_Public_Money_-_April_2026.pdf",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Annex 4.9",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Government Functional Standard GovS 013: Counter Fraud",
+       "url": "https://www.gov.uk/government/publications/government-functional-standard-govs-013-counter-fraud",
+       "source": "Cabinet Office (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Report NHS fraud (NHSCFA)",
+       "url": "https://cfa.nhs.uk/report-fraud",
+       "source": "NHS Counter Fraud Authority",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Report NHS fraud",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Spot red flags in a made-up ledger extract",
+       "instructions": "Look at these 5 made-up lines on a cost centre with a £5,000 approval limit: (1) Stationery £320, PO present, matched; (2) Consulting £4,950, no PO, vague 'advice' description; (3) Consulting £4,950 two days later, same vendor, no PO; (4) IT licence £1,200, annual contract on file; (5) 'Urgent refund' email asking to wire £800 to a new personal bank account. List which items are red flags and the first safe action for each.",
+       "doneWhen": "You flagged items (2), (3) (split/no PO/vague description) and (5) (bank-detail redirection/mandate risk), left (1) and (4) normal, and chose quiet escalation to finance/LCFS.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to MPM Annex 4.9, what is the most effective way to manage fraud risk?",
+       "kind": "choice",
+       "options": [
+        "Prevent it from happening by developing an effective anti-fraud culture",
+        "Ignore small losses under £10,000",
+        "Let one person handle every payment",
+        "Check accounts only once every 5 years"
+       ],
+       "answer": "Prevent it from happening by developing an effective anti-fraud culture",
+       "explain": "Paragraph A4.9.3 says preventing fraud through an effective anti-fraud culture is the most effective approach."
+      },
+      {
+       "question": "Which three routes to a fraud offence does MPM Annex 4.9 cite from the Fraud Act 2006?",
+       "kind": "choice",
+       "options": [
+        "Intentional misdeclaration, knowingly withholding information, or abuse of position",
+        "Late invoices, timing variances and prepayments",
+        "Rounding pence, flat profiling and accruals",
+        "Capitalisation, depreciation and impairment"
+       ],
+       "answer": "Intentional misdeclaration, knowingly withholding information, or abuse of position",
+       "explain": "Paragraph A4.9.1 lists those exact three ways causing loss can constitute fraud."
+      },
+      {
+       "question": "What is the 24/7 freephone number for reporting NHS fraud in England and Wales (NHSCFA)?",
+       "kind": "choice",
+       "options": [
+        "0800 028 4060",
+        "999",
+        "0300 200 3700",
+        "111"
+       ],
+       "answer": "0800 028 4060",
+       "explain": "NHSCFA's Report Fraud page lists 0800 028 4060 (available 24/7)."
+      },
+      {
+       "question": "When must fraud risk be assessed for a new major area of spend under MPM Annex 4.9?",
+       "kind": "choice",
+       "options": [
+        "At the outset when the spending is being proposed",
+        "Only after money is stolen",
+        "Two years after the project closes",
+        "Only if an auditor asks"
+       ],
+       "answer": "At the outset when the spending is being proposed",
+       "explain": "Paragraph A4.9.6 states departments shall assess fraud risk and impact at the outset when spending is proposed."
+      },
+      {
+       "question": "If you spot a suspicious invoice on your budget report, what should you NOT do?",
+       "kind": "choice",
+       "options": [
+        "Confront the suspect directly or tip them off before reporting",
+        "Preserve original emails and records",
+        "Speak to your Local Counter Fraud Specialist or finance manager",
+        "Report even if you are not yet sure of all facts"
+       ],
+       "answer": "Confront the suspect directly or tip them off before reporting",
+       "explain": "Never confront a suspect directly — escalate quietly so evidence stays intact."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "You notice two £4,950 invoices from the same unfamiliar supplier with vague descriptions and no PO on your monthly report. Walk through the exact steps you take.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l4",
+     "title": "Paying suppliers properly and the Procurement Act link",
+     "minutes": 50,
+     "outcomes": [
+      "List the five prompt-payment expectations in Managing Public Money Annex 4.8.",
+      "Name the four procurement objectives in section 12 of the Procurement Act 2023.",
+      "Explain how budget holders support fair, timely supplier payments without duplicating procurement's role.",
+      "Run a steady monthly and quarterly budget-holder operating rhythm with finance."
+     ],
+     "keyTerms": [
+      {
+       "term": "Contested invoice",
+       "definition": "In this course: an invoice held back because price, quantity or delivery does not match what was agreed; MPM Annex 4.8 says suppliers must be told without delay."
+      },
+      {
+       "term": "Section 12 objectives",
+       "definition": "Under the Procurement Act 2023, the four duties contracting authorities must have regard to: value for money, maximising public benefit, sharing information, and acting with integrity."
+      },
+      {
+       "term": "Finance business partner",
+       "definition": "In this course: the finance specialist assigned to support a department or budget holder with forecasts, variance reviews, accruals and business cases."
+      }
+     ],
+     "details": "## Paying suppliers cleanly (MPM Annex 4.8)\n\nGood budget holding is not just saying \"no\" to overspends — it is also paying legitimate suppliers accurately and on time. [Managing Public Money (April 2026)](https://assets.publishing.service.gov.uk/media/69e0b17861d2e8e9b9e42e13/Managing_Public_Money_-_April_2026.pdf) Annex 4.8 says public sector organisations should:\n\n- \"explain payment procedures to suppliers\"\n- \"agree payment terms at the outset and stick to them\"\n- \"pay bills in accordance with agreed terms, or as required by law\"\n- \"tell suppliers without delay when an invoice is contested\"\n- \"settle quickly when a contested invoice gets a satisfactory response.\"\n\nCourse note: sitting on a disputed invoice in your inbox for six weeks damages supplier relationships and creates month-end accrual headaches!\n\n## How budget holding links to the Procurement Act 2023\n\nCourse note: the built-in course *ERP and procurement* covers the Procurement Act 2023 thresholds, frameworks and purchase-to-pay workflows in full. Here is the budget-holder summary straight from [Procurement Act 2023, section 12](https://www.legislation.gov.uk/ukpga/2023/54/section/12) (in force from 24 February 2025, per GOV.UK's [Transforming Public Procurement](https://www.gov.uk/government/collections/transforming-public-procurement) collection):\n\nContracting authorities \"must have regard to the importance of\":\n\n1. \"delivering value for money;\"\n2. \"maximising public benefit;\"\n3. \"sharing information for the purpose of allowing suppliers and others to understand the authority’s procurement policies and decisions;\"\n4. \"acting, and being seen to act, with integrity.\"\n\nSection 12 also states authorities \"must treat suppliers the same unless a difference between the suppliers justifies different treatment\" and must consider whether barriers faced by **small and medium-sized enterprises (SMEs)** can be removed or reduced.\n\n## A calm monthly budget-holder rhythm\n\nCourse suggestion: holding a budget takes roughly 60–90 minutes a month if you follow a fixed routine:\n\n| When | Task (15–30 min each) |\n|---|---|\n| **End of month − 3 days** | Send accruals & prepayments list to finance; confirm goods actually received. |\n| **Mid-month (+5 days)** | Open monthly budget pack; check cost-centre coding, scan for odd/duplicate lines. |\n| **Mid-month (+7 days)** | Update forecast outturn (FOY) and write 3-sentence variance notes. |\n| **Quarterly** | Meet finance partner to review staffing plan, contract renewals, risks and upcoming tenders. |\n\n## Why it matters for jobs\n\n- Showing you can partner smoothly with Finance AND Procurement — clearing invoice queries quickly and avoiding last-minute unplanned orders — makes you trusted with larger budgets.\n- Course suggestion: in interviews, mention a concrete monthly habit (e.g., *I review open POs before close and clear invoice queries within 48 hours*).\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Receipt genuine deliveries promptly so suppliers get paid on time and month-end accruals stay low.\n2. If an invoice is wrong (price mismatch, short delivery), tell Accounts Payable **and** the supplier immediately.\n3. Involve procurement well before a contract expires — never wait until two days before renewal.\n\n**In a corporate office:**\n\n1. Agree payment terms (e.g., net 30) in the contract and track invoice approval SLAs so vendors are not chased unnecessarily.\n2. Prepare for quarterly business reviews (QBRs) by bringing updated run rates and upcoming contract dates to finance.\n\n**German/EU angle:**\n\n- Course note: German business invoices (*Rechnungen*) carry strict statutory fields and E-Rechnung rules under **§ 14 UStG** (covered in Module 4). Rejecting an incomplete invoice quickly helps the supplier issue a compliant correction without delaying payment terms.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "A made-up service manager receives a **£2,400** invoice for 12 chairs, but only **10 chairs** arrived (£200 each = £2,000 delivered).\n\n1. **Hold approval** — do not approve £2,400 for 10 chairs.\n2. **Tell AP and the supplier immediately** (same day) that the invoice is contested for 2 missing chairs (matches MPM Annex 4.8: \"tell suppliers without delay when an invoice is contested\").\n3. **Request a £400 credit note** (or revised £2,000 invoice) — or delivery of the final 2 chairs.\n4. **Settle promptly** once resolved and check the month-end accrual matches **£2,000** delivered, not £2,400.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Managing Public Money (April 2026, PDF) — Annex 4.8",
+       "url": "https://assets.publishing.service.gov.uk/media/69e0b17861d2e8e9b9e42e13/Managing_Public_Money_-_April_2026.pdf",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "A4.8.2",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Procurement Act 2023, section 12",
+       "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/12",
+       "source": "legislation.gov.uk",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Covered procurement: objectives",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Transforming Public Procurement",
+       "url": "https://www.gov.uk/government/collections/transforming-public-procurement",
+       "source": "Government Commercial Function (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Draft a contested-invoice email and monthly rhythm",
+       "instructions": "Write (1) a short, polite 4-line email to a made-up supplier contesting an invoice for £2,400 where only 10 of 12 chairs (£200 each) arrived, and (2) your own 4-step monthly budget-holder checklist with realistic calendar dates (e.g., Day −3, Day +5, Day +7, Quarterly).",
+       "doneWhen": "The email states the PO/invoice issue clearly without delay and asks for a credit note or missing chairs, and your checklist covers accruals, transaction checks, forecast/variance commentary and finance review.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does MPM Annex 4.8 say public bodies should do when an invoice is contested?",
+       "kind": "choice",
+       "options": [
+        "Tell suppliers without delay and settle quickly once a satisfactory response arrives",
+        "Ignore the invoice for six months",
+        "Pay double to avoid emails",
+        "Delete the invoice from the system"
+       ],
+       "answer": "Tell suppliers without delay and settle quickly once a satisfactory response arrives",
+       "explain": "Paragraph A4.8.2 requires telling suppliers without delay and settling quickly after resolution."
+      },
+      {
+       "question": "Which of these is one of the four objectives in section 12 of the Procurement Act 2023?",
+       "kind": "choice",
+       "options": [
+        "Maximising public benefit",
+        "Buying from the closest office",
+        "Paying cash upfront",
+        "Keeping all rules secret"
+       ],
+       "answer": "Maximising public benefit",
+       "explain": "Section 12(1) lists value for money, maximising public benefit, sharing information, and acting with integrity."
+      },
+      {
+       "question": "What does section 12(4) of the Procurement Act 2023 ask authorities to consider about SMEs?",
+       "kind": "choice",
+       "options": [
+        "Whether particular barriers faced by SMEs can be removed or reduced",
+        "Whether to ban SMEs from public contracts",
+        "Whether to charge SMEs higher fees",
+        "Whether to waive all quality checks"
+       ],
+       "answer": "Whether particular barriers faced by SMEs can be removed or reduced",
+       "explain": "Section 12(4) requires regard to SME barriers and considering removing or reducing them."
+      },
+      {
+       "question": "When did section 12 of the Procurement Act 2023 come into force?",
+       "kind": "choice",
+       "options": [
+        "24 February 2025",
+        "1 January 2023",
+        "1 April 2020",
+        "1 January 2028"
+       ],
+       "answer": "24 February 2025",
+       "explain": "legislation.gov.uk records s.12 in force on 24 February 2025."
+      },
+      {
+       "question": "Why does delaying receipting of genuinely delivered goods cause problems?",
+       "kind": "choice",
+       "options": [
+        "It delays legitimate supplier payments and creates extra month-end accruals work",
+        "It doubles the capital budget",
+        "It cancels the VAT",
+        "It improves audit scores"
+       ],
+       "answer": "It delays legitimate supplier payments and creates extra month-end accruals work",
+       "explain": "Prompt receipting keeps accounts accurate and helps meet agreed payment terms."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d4",
+       "question": "You receive an invoice for 20 laptops when only 15 were delivered. Describe your exact steps with the supplier, Accounts Payable and month-end accruals.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 30,
+     "details": "This test covers Managing Public Money and MPMNI, the four Accounting Officer standards, delegated authorities, losses and segregation of duties, counter-fraud awareness and audit trails, and prompt payment / Procurement Act 2023 section 12. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 3 capstone: write a budget-holder governance note",
+       "instructions": "Imagine you are handing over a made-up £200,000 cost centre to a new deputy. Write a one-page handover note covering: (1) the four Box 2.4 standards in plain English; (2) the local checks on delegations, order-splitting and logging fruitless payments/losses; (3) three fraud red flags and how to report suspected fraud (including NHSCFA's number for England/Wales); and (4) your 4-step monthly rhythm with finance and prompt-payment rule for contested invoices. Use made-up details only.",
+       "doneWhen": "All four sections are complete, accurate to the sources, and use no real names or employer details.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which standard in Box 2.4 tests legal basis, Parliamentary authority and compatibility with agreed budgets?",
+       "kind": "choice",
+       "options": [
+        "Regularity",
+        "Feasibility",
+        "Propriety",
+        "Value for money"
+       ],
+       "answer": "Regularity",
+       "explain": "Regularity checks compliance with the framework of authorities and wider law.",
+       "topic": "Managing Public Money and the four accountability standards"
+      },
+      {
+       "question": "Which standard asks whether a proposal meets high standards of public conduct and good governance?",
+       "kind": "choice",
+       "options": [
+        "Propriety",
+        "Regularity",
+        "Feasibility",
+        "Annuality"
+       ],
+       "answer": "Propriety",
+       "explain": "Propriety covers high standards of public conduct, conventions and governance.",
+       "topic": "Managing Public Money and the four accountability standards"
+      },
+      {
+       "question": "What is the Northern Ireland equivalent of HM Treasury's Managing Public Money?",
+       "kind": "choice",
+       "options": [
+        "MPMNI (issued by Department of Finance NI)",
+        "Companies House Guide",
+        "HGB",
+        "UStG"
+       ],
+       "answer": "MPMNI (issued by Department of Finance NI)",
+       "explain": "Department of Finance NI publishes Managing Public Money NI (MPMNI).",
+       "topic": "Managing Public Money and the four accountability standards"
+      },
+      {
+       "question": "Which standard checks whether a proposal avoids wasteful or nugatory spend and fits available resources and timetable?",
+       "kind": "choice",
+       "options": [
+        "Feasibility",
+        "Value for money",
+        "Regularity",
+        "Propriety"
+       ],
+       "answer": "Feasibility",
+       "explain": "Feasibility tests realistic delivery with available resources and timetable.",
+       "topic": "Managing Public Money and the four accountability standards"
+      },
+      {
+       "question": "Which Box 1.1 standards apply to all public services?",
+       "kind": "choice",
+       "options": [
+        "Honesty, impartiality, openness, accountability, accuracy, fairness, integrity, transparency, objectivity and reliability",
+        "Only speed and cost cutting",
+        "Confidentiality above all else",
+        "Profit maximisation"
+       ],
+       "answer": "Honesty, impartiality, openness, accountability, accuracy, fairness, integrity, transparency, objectivity and reliability",
+       "explain": "Box 1.1 lists those ten standards expected of all public services.",
+       "topic": "Managing Public Money and the four accountability standards"
+      },
+      {
+       "question": "What is a 'cash loss' in the Delegated Authority Guidance (2026)?",
+       "kind": "choice",
+       "options": [
+        "Money that should have been received but is not (e.g. theft, fraud or irrecoverable overpayments)",
+        "Planned depreciation",
+        "A prepayment spread over 12 months",
+        "An open purchase order"
+       ],
+       "answer": "Money that should have been received but is not (e.g. theft, fraud or irrecoverable overpayments)",
+       "explain": "Cash losses include theft, fraud, irrecoverable debts and unrecoverable overpayments.",
+       "topic": "Delegations, losses, special payments and segregation of duties"
+      },
+      {
+       "question": "What is a 'book loss'?",
+       "kind": "choice",
+       "options": [
+        "When an asset is written down or written off (e.g. obsolete stock or damaged equipment)",
+        "Late payment interest",
+        "A VAT reclaim",
+        "Buying a paper ledger"
+       ],
+       "answer": "When an asset is written down or written off (e.g. obsolete stock or damaged equipment)",
+       "explain": "Book losses cover asset write-downs, obsolete stock and disposals below book value.",
+       "topic": "Delegations, losses, special payments and segregation of duties"
+      },
+      {
+       "question": "Above what threshold must losses be reported in a department's Annual Report and Accounts?",
+       "kind": "choice",
+       "options": [
+        "£300,000",
+        "£30,000",
+        "£3,000",
+        "£3 million"
+       ],
+       "answer": "£300,000",
+       "explain": "Losses above £300,000 must be reported in the ARA.",
+       "topic": "Delegations, losses, special payments and segregation of duties"
+      },
+      {
+       "question": "What is the blanket delegation for one-off low-value consolatory payments?",
+       "kind": "choice",
+       "options": [
+        "£500",
+        "£250",
+        "£1,000",
+        "£5,000"
+       ],
+       "answer": "£500",
+       "explain": "The guidance states a £500 blanket delegation for one-off low-value consolatory payments.",
+       "topic": "Delegations, losses, special payments and segregation of duties"
+      },
+      {
+       "question": "What is the German term for dual check / two pairs of eyes on key approvals?",
+       "kind": "choice",
+       "options": [
+        "Vier-Augen-Prinzip",
+        "Bilanz",
+        "MwSt",
+        "Abschreibung"
+       ],
+       "answer": "Vier-Augen-Prinzip",
+       "explain": "The four-eyes principle mirrors segregation of duties and dual approval.",
+       "topic": "Delegations, losses, special payments and segregation of duties"
+      },
+      {
+       "question": "Which UK functional standard covers finding, preventing and responding to fraud, bribery and corruption?",
+       "kind": "choice",
+       "options": [
+        "GovS 013: Counter Fraud",
+        "Green Book",
+        "Companies Act 2006",
+        "Notice 700"
+       ],
+       "answer": "GovS 013: Counter Fraud",
+       "explain": "GovS 013 is the Government Functional Standard for Counter Fraud.",
+       "topic": "Audit trails, record keeping and fraud awareness"
+      },
+      {
+       "question": "Which Act is cited in MPM Annex 4.9 as defining criminal fraud?",
+       "kind": "choice",
+       "options": [
+        "Fraud Act 2006",
+        "Competition Act 1998",
+        "Procurement Act 2023",
+        "VAT Act 1994"
+       ],
+       "answer": "Fraud Act 2006",
+       "explain": "Annex 4.9 summarises the Fraud Act 2006.",
+       "topic": "Audit trails, record keeping and fraud awareness"
+      },
+      {
+       "question": "What is NHSCFA's 24/7 freephone fraud reporting line for England and Wales?",
+       "kind": "choice",
+       "options": [
+        "0800 028 4060",
+        "0800 111 2222",
+        "0300 123 4567",
+        "101"
+       ],
+       "answer": "0800 028 4060",
+       "explain": "NHSCFA lists 0800 028 4060 (24/7) on its Report Fraud page.",
+       "topic": "Audit trails, record keeping and fraud awareness"
+      },
+      {
+       "question": "Which VAT records does GOV.UK require businesses to keep?",
+       "kind": "choice",
+       "options": [
+        "Everything bought and sold, invoices issued/received, and debit or credit notes",
+        "Only standard-rated sales over £1,000",
+        "Only cash receipts",
+        "No records once paid"
+       ],
+       "answer": "Everything bought and sold, invoices issued/received, and debit or credit notes",
+       "explain": "The GOV.UK guide lists all buys/sells (incl. zero/reduced/exempt), invoices, and credit/debit notes.",
+       "topic": "Audit trails, record keeping and fraud awareness"
+      },
+      {
+       "question": "Why might repeated £4,950 invoices with vague descriptions be a red flag?",
+       "kind": "choice",
+       "options": [
+        "They may be split to bypass a £5,000 approval limit or hide improper spend",
+        "£4,950 is always exempt from VAT",
+        "They prove good value for money",
+        "They lower depreciation"
+       ],
+       "answer": "They may be split to bypass a £5,000 approval limit or hide improper spend",
+       "explain": "Clustering just below a delegation threshold is a classic warning sign to check quietly.",
+       "topic": "Audit trails, record keeping and fraud awareness"
+      },
+      {
+       "question": "According to MPM Annex 4.8, when should payment terms be agreed with suppliers?",
+       "kind": "choice",
+       "options": [
+        "At the outset — and then stuck to",
+        "After the invoice is overdue",
+        "Only at year-end",
+        "Never in writing"
+       ],
+       "answer": "At the outset — and then stuck to",
+       "explain": "Paragraph A4.8.2 states to agree payment terms at the outset and stick to them.",
+       "topic": "Paying suppliers properly and the Procurement Act link"
+      },
+      {
+       "question": "Which is NOT one of the four objectives in section 12 of the Procurement Act 2023?",
+       "kind": "choice",
+       "options": [
+        "Always choosing the lowest-priced bid regardless of quality",
+        "Delivering value for money",
+        "Maximising public benefit",
+        "Acting, and being seen to act, with integrity"
+       ],
+       "answer": "Always choosing the lowest-priced bid regardless of quality",
+       "explain": "Section 12 lists value for money, public benefit, sharing information and integrity — not blind lowest-price selection.",
+       "topic": "Paying suppliers properly and the Procurement Act link"
+      },
+      {
+       "question": "What does section 12(2) of the Procurement Act 2023 say about treating suppliers?",
+       "kind": "choice",
+       "options": [
+        "Treat suppliers the same unless a difference justifies different treatment",
+        "Always favour previous suppliers",
+        "Treat large firms better than SMEs",
+        "Keep selection criteria secret"
+       ],
+       "answer": "Treat suppliers the same unless a difference justifies different treatment",
+       "explain": "Section 12(2) requires equal treatment unless a justified difference exists.",
+       "topic": "Paying suppliers properly and the Procurement Act link"
+      },
+      {
+       "question": "Which other Vidya built-in course covers purchase-to-pay workflows and Procurement Act 2023 thresholds in full?",
+       "kind": "choice",
+       "options": [
+        "ERP and procurement",
+        "The UK driving test",
+        "NHS referral to treatment (RTT) in depth",
+        "Medical terminology and clinical coding"
+       ],
+       "answer": "ERP and procurement",
+       "explain": "ERP and procurement covers Oracle/ERP basics, three-way match, and Procurement Act 2023 thresholds.",
+       "topic": "Paying suppliers properly and the Procurement Act link"
+      },
+      {
+       "question": "If 10 chairs arrive against an invoice for 12 chairs (£200 each), what should you tell AP and the supplier?",
+       "kind": "choice",
+       "options": [
+        "Contest the invoice without delay and request a £400 credit note or missing delivery",
+        "Approve all £2,400 anyway",
+        "Wait until next March to mention it",
+        "Delete the PO"
+       ],
+       "answer": "Contest the invoice without delay and request a £400 credit note or missing delivery",
+       "explain": "Prompt communication matches MPM Annex 4.8 and keeps month-end accruals accurate.",
+       "topic": "Paying suppliers properly and the Procurement Act link"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,886 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Finance basics for budget holders",
+  "goal": "Read, hold, forecast and govern a workplace budget confidently across NHS/HSC, UK public sector, corporate and German/EU settings — from revenue vs capital and month-end accruals to financial statements, delegations, fraud awareness, Green Book appraisal and VAT.",
+  "overview": {
+   "job": "Budget holder, service coordinator, team lead, project officer or operations manager in NHS/HSC, UK public sector, corporate or German/EU organisations",
+   "personSpec": [
+    "Distinguishes revenue from capital (RDEL/CDEL/AME and OpEx/CapEx) and profiles a budget across the year",
+    "Reads variance reports, calculates run rates and prepares realistic year-end forecasts",
+    "Applies month-end accruals, prepayments and commitments so spending sits in the right period",
+    "Reads profit and loss accounts, balance sheets, cash flow statements and Companies House filings",
+    "Applies public accountability standards, delegations, segregation of duties, audit trails and fraud checks",
+    "Tests business cases with Green Book discounting (NPV), sensitivity and switching values, and handles UK and German/EU VAT correctly"
+   ],
+   "entryLevel": "No accounting qualification needed. Experience with spreadsheets, ordering or admin tracking helps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask your finance partner to walk you through one monthly budget pack, check your employer's scheme of delegation and standing financial instructions, and practise building a one-page forecast and sensitivity check using made-up numbers.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. How budgets and funding work",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers how public sector and corporate budgets work in practice: revenue versus capital (RDEL, CDEL, AME, OpEx and CapEx), setting and profiling a budget, reading variance reports and forecasting year-end outturn, and handling month-end accruals, prepayments and commitments. Sources are HM Treasury's Consolidated Budgeting Guidance 2026-27, the DHSC Group Accounting Manual 2026 to 2027, HM Treasury's Green Book (2026) and Managing Public Money (April 2026), GOV.UK guidance on accounting methods, and Germany's Commercial Code (§ 252 HGB). Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "Revenue vs capital: DEL, AME, OpEx and CapEx",
+     "minutes": 55,
+     "outcomes": [
+      "Explain the difference between resource (revenue) and capital budgets in UK public sector spending.",
+      "Describe how DEL differs from AME, and how programme differs from administration budgets.",
+      "Note the 2026-27 Consolidated Budgeting Guidance change moving depreciation and impairment to RAME.",
+      "Apply the NHS £5,000 capitalisation threshold and compare public-sector terms with corporate OpEx and CapEx."
+     ],
+     "keyTerms": [
+      {
+       "term": "RDEL (Resource Departmental Expenditure Limit)",
+       "definition": "The capped budget for day-to-day running costs such as pay and procurement within a department's Departmental Expenditure Limit (HM Treasury CBG 2026-27)."
+      },
+      {
+       "term": "CDEL (Capital Departmental Expenditure Limit)",
+       "definition": "The capped budget for new investment and financial transactions such as buildings and major equipment (HM Treasury CBG 2026-27)."
+      },
+      {
+       "term": "AME (Annually Managed Expenditure)",
+       "definition": "Public spending outside DEL, typically less predictable or demand-led; from 2026-27 depreciation and impairment are scored to RAME (HM Treasury CBG 2026-27)."
+      },
+      {
+       "term": "Capitalisation threshold",
+       "definition": "The minimum cost at which an item is recorded as a non-current asset rather than day-to-day expense; £5,000 (including irrecoverable VAT) for DHSC group bodies (DHSC GAM 2026-27)."
+      },
+      {
+       "term": "OpEx and CapEx",
+       "definition": "In this course: corporate shorthand for operating expenditure (day-to-day running costs, similar to resource) and capital expenditure (long-lived assets, similar to capital)."
+      },
+      {
+       "term": "Ringfence",
+       "definition": "A restriction that prevents a department from moving money out of a specified budget line into other areas without agreement (HM Treasury CBG 2026-27)."
+      }
+     ],
+     "details": "## Two pots of money you cannot freely swap\n\nIn UK central government, the NHS and devolved administrations, HM Treasury sets the rules in the [Consolidated Budgeting Guidance 2026 to 2027](https://www.gov.uk/government/publications/consolidated-budgeting-guidance-2026-to-2027) (full text in the [2026-27 PDF](https://assets.publishing.service.gov.uk/media/69b287a5c8010d37b34e0038/Consolidated_Budgeting_Guidance_2026-27.pdf)).\n\nThe guidance splits public spending along two axes:\n\n1. **DEL vs AME:** Departmental Expenditure Limits (DEL) cover planned, controlled spending, while Annually Managed Expenditure (AME) holds spending agreed by the Chief Secretary to the Treasury to sit outside DEL. As the guidance explains: \"The combination of the resource/capital budgetary categories (described below) with the DEL/AME categories gives rise to a number of separate budgetary control and planning totals (for example capital DEL, resource AME).\"\n2. **Resource vs Capital:**\n   - \"Resource budgets capture current expenditure\" — day-to-day costs such as \"pay and procurement\". In corporate finance this is broadly called **OpEx** (operating expenditure).\n   - \"Capital budgets capture new investment and financial transactions.\" In corporate finance this is broadly called **CapEx** (capital expenditure).\n\nHM Treasury's [The Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) reinforces this for business cases: \"In the financial dimension, the public sector financial costs and benefits of a proposal can be further sub-divided into capital and revenue components. Spending by central government can be further divided into Departmental Expenditure Limit (DEL) spending and Annually Managed Expenditure (AME) spending.\"\n\n### Programme vs administration budgets\n\nResource budgets are split again so leaders protect frontline delivery. The Consolidated Budgeting Guidance states:\n\n- \"Programme budgets capture expenditure on front line services\"\n- \"Administration budgets capture any expenditure not included in programme budgets. They are controlled to ensure that as much money as practicable is available for front line services.\"\n\n### Important 2026-27 update\n\nThe 2026-27 guidance records a key technical change that older textbooks miss: \"Removal of the now defunct RDEL ringfence and moving the scoring of depreciation and impairment to RAME.\" Course note: always check the current year's guidance before quoting older ringfence rules.\n\n### Policy ringfences\n\nSome spending is locked for a stated purpose: \"If so, departments may not move money across these ringfences, except as specified in their SR settlement.\" Ringfences are normally set at the level of resource DEL or capital DEL, and closer controls (such as on administration spending) may also apply.\n\n## Where does a purchase sit? The £5,000 rule in health\n\nIn NHS and DHSC bodies, the [DHSC Group Accounting Manual 2026 to 2027](https://www.gov.uk/government/publications/dhsc-group-accounting-manual-2026-to-2027) ([PDF](https://assets.publishing.service.gov.uk/media/6a1ef281b95db968c8f3bdaf/department-of-health-and-social-care-group-accounting-manual-2026-to-2027.pdf)) sets a clear capitalisation line:\n\n- \"DHSC group bodies must adopt a capitalisation threshold of £5,000. This figure includes VAT where it is not recoverable.\"\n- **Grouped assets:** Even if each item costs under £5,000, several items are capitalised together as one collective asset when they meet four tests: \"the items are functionally interdependent\", \"the items are acquired at about the same date and are planned for disposal at about the same date\", \"the items are under single managerial control\", and \"each individual asset thus grouped has a value of over £250.\"\n- **Networked IT hardware:** \"It is expected that IT hardware will be considered interdependent if it is attached to a network, the fact that it may be capable of stand-alone use notwithstanding.\"\n\nCourse note: buying 12 office PCs at £600 each (£7,200 total) connected to the trust network is treated as a grouped **capital** asset, not 12 small revenue expenses. In a corporate company, the finance team sets its own capitalisation policy (often £500 to £5,000 depending on company size). In Northern Ireland HSC and devolved bodies, check local Department of Health/Finance thresholds, which follow the same principles.\n\n## Why it matters for jobs\n\n- Every budget holder has to justify whether a spend hits day-to-day running costs (RDEL/OpEx) or long-term investment (CDEL/CapEx). Getting this wrong can breach a control limit even if total cash looks healthy.\n- Course note: see *Corporate essentials and workplace awareness* for an introduction to business cases and budgets; this course focuses on the accounting rules and numbers a budget holder is held to.\n- Course suggestion: in interviews for Band 4–6 admin, project or service roles, showing you know that capital and revenue are separate pots — and that networked IT purchases can group together above £5,000 — immediately sets you apart from candidates who treat all money as one pot.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Check with your management accountant before ordering any single item near £5,000 (including any irrecoverable VAT) or bulk networked IT kit.\n2. Confirm whether the cost centre is **programme**, **administration**, **RDEL** or **CDEL** before raising the requisition.\n3. Never assume underspend on capital can cover an overspend on agency pay or stationery — ask finance what switches are permitted.\n4. Check whether any funding stream carries a policy ringfence before repurposing it.\n\n**In a corporate office:**\n\n1. Ask finance for the company's **capitalisation policy** threshold (for example, £1,000 or £5,000) and useful-life table.\n2. Separate ongoing SaaS subscriptions and maintenance (**OpEx**) from one-off equipment or major build costs (**CapEx**) in your budget tracker.\n3. Flag large bundled orders (such as equipping a new floor) early so finance can capitalise them consistently.\n\n**German/EU angle:**\n\n- Course note: German corporate teams use the same OpEx (*laufender Aufwand*) versus CapEx (*Investition / Anlagevermögen*) split, and capitalise items under HGB rules and tax depreciation thresholds (check the employer's accounting manual and tax adviser for current statutory limits).\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "A made-up community clinic manager, Priya, has three purchases planned in April:\n\n1. **Printer toner and paper: £850 (inc. VAT).** Below £5,000 and consumed quickly -> **Revenue (RDEL / OpEx)**.\n2. **Diagnostic ultrasound machine: £32,000 (inc. irrecoverable VAT).** Above the £5,000 DHSC threshold -> **Capital (CDEL / CapEx)**. It sits on the asset register rather than hitting one month's running-cost budget.\n3. **10 networked desktop PCs at £550 each = £5,500 total.** Each PC is over £250, bought together for the same clinic, managed by Priya and attached to the network -> **Grouped capital asset** under DHSC GAM para 4.195–4.197. Why: the manual says networked IT hardware is considered interdependent.\n\nResult: Priya asks finance for a CDEL cost code for items 2 and 3, and uses her normal RDEL non-pay code for item 1.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Consolidated budgeting guidance 2026 to 2027",
+       "url": "https://www.gov.uk/government/publications/consolidated-budgeting-guidance-2026-to-2027",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Consolidated budgeting guidance 2026 to 2027",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Consolidated Budgeting Guidance 2026-27 (PDF)",
+       "url": "https://assets.publishing.service.gov.uk/media/69b287a5c8010d37b34e0038/Consolidated_Budgeting_Guidance_2026-27.pdf",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Resource and capital budgets",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "DHSC Group Accounting Manual 2026 to 2027 (PDF)",
+       "url": "https://assets.publishing.service.gov.uk/media/6a1ef281b95db968c8f3bdaf/department-of-health-and-social-care-group-accounting-manual-2026-to-2027.pdf",
+       "source": "Department of Health and Social Care (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Capitalisation threshold of non-current assets – de minimis limits",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Classify six made-up purchases",
+       "instructions": "Take these six made-up NHS purchases (all including irrecoverable VAT): (a) £1,200 stationery, (b) £18,000 clinic scanner, (c) 8 networked laptops at £700 each (£5,600), (d) 20 chairs at £180 each (£3,600), (e) £450 monthly broadband bill, (f) £6,400 office desk fit-out for one room bought together (10 desks at £640). Mark each as Revenue or Capital and give the rule from this lesson.",
+       "doneWhen": "You classified all six correctly: (a), (d) (each under £250) and (e) Revenue; (b), (c) and (f) (grouped over £250 each and total over £5,000) Capital — and wrote the rule for each.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to the Consolidated Budgeting Guidance 2026-27, what do resource budgets capture?",
+       "kind": "choice",
+       "options": [
+        "Current expenditure, such as pay and procurement",
+        "Only building construction",
+        "Cash held in bank accounts",
+        "Only tax receipts"
+       ],
+       "answer": "Current expenditure, such as pay and procurement",
+       "explain": "Paragraph 1.51 says resource budgets capture current expenditure, giving pay and procurement as examples."
+      },
+      {
+       "question": "Under the 2026-27 Consolidated Budgeting Guidance update, where are depreciation and impairment now scored?",
+       "kind": "choice",
+       "options": [
+        "Resource AME (RAME)",
+        "Capital DEL (CDEL)",
+        "Petty cash",
+        "Administration budget only"
+       ],
+       "answer": "Resource AME (RAME)",
+       "explain": "The 2026-27 foreword states the removal of the RDEL ringfence and moving depreciation and impairment to RAME."
+      },
+      {
+       "question": "What is the purpose of controlling administration budgets separately from programme budgets?",
+       "kind": "choice",
+       "options": [
+        "To ensure as much money as practicable is available for front line services",
+        "To increase IT spending",
+        "To replace capital budgets",
+        "To avoid keeping accounts"
+       ],
+       "answer": "To ensure as much money as practicable is available for front line services",
+       "explain": "Paragraph 1.52 says administration budgets are controlled so as much money as practicable is available for front line services."
+      },
+      {
+       "question": "What is the capitalisation threshold for DHSC group bodies in 2026-27?",
+       "kind": "choice",
+       "options": [
+        "£5,000 (including VAT where it is not recoverable)",
+        "£500 (excluding VAT)",
+        "£25,000 (excluding VAT)",
+        "£1,000 (including recoverable VAT)"
+       ],
+       "answer": "£5,000 (including VAT where it is not recoverable)",
+       "explain": "Paragraph 4.194 of the DHSC GAM 2026-27 mandates a £5,000 threshold including irrecoverable VAT."
+      },
+      {
+       "question": "For grouped assets under DHSC GAM 2026-27, each individual asset in the group must have a value of over how much?",
+       "kind": "choice",
+       "options": [
+        "£250",
+        "£50",
+        "£1,000",
+        "£2,500"
+       ],
+       "answer": "£250",
+       "explain": "Paragraph 4.195 states each individual asset thus grouped must have a value of over £250."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "A manager asks to use £15,000 of unused equipment (capital) budget to cover an agency staffing overspend. How would you explain why you cannot simply do that?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Setting, profiling and holding a budget",
+     "minutes": 55,
+     "outcomes": [
+      "Explain the difference between a cash balance and budget cover in UK public spending.",
+      "Name the three types of budget adjustments listed in HM Treasury's Consolidated Budgeting Guidance.",
+      "Profile a 12-month budget realistically instead of dividing every line by 12.",
+      "List the core duties of holding a budget cleanly during the financial year."
+     ],
+     "keyTerms": [
+      {
+       "term": "Budget cover",
+       "definition": "Formal authority within agreed budgetary limits to incur expenditure; cash in the bank does not by itself create budget cover (HM Treasury CBG 2026-27)."
+      },
+      {
+       "term": "Annuality",
+       "definition": "The cash management principle that departments cannot carry forward unspent cash from one financial year to the next (HM Treasury CBG 2026-27)."
+      },
+      {
+       "term": "Budget profile",
+       "definition": "In this course: splitting an annual budget across the 12 months of the year to match when costs actually happen (for example, annual licence renewals or seasonal demand)."
+      },
+      {
+       "term": "Virement",
+       "definition": "In this course: an approved movement of budget from one budget line to another within the same permitted control total."
+      },
+      {
+       "term": "Classification adjustment",
+       "definition": "A change in budgetary totals driven by how spending is classified (such as accounting standard or Machinery of Government changes) rather than real changes in spending (HM Treasury CBG 2026-27)."
+      }
+     ],
+     "details": "## Cash in the bank is not budget cover\n\nOne of the most common mistakes new budget holders make is thinking: *We still have money in the bank, so we can spend it.* The [Consolidated Budgeting Guidance 2026-27](https://assets.publishing.service.gov.uk/media/69b287a5c8010d37b34e0038/Consolidated_Budgeting_Guidance_2026-27.pdf) is direct:\n\n- \"Cash is, therefore, not controlled directly through the budgeting system. Cash balances do not convey spending power and the availability of cash does not translate into budget cover.\"\n- \"The concept of annuality is important in cash management; departments cannot carry forward cash from year to year. Departments need to return any unspent cash at the end of each financial year\"\n\nMeanwhile, HM Treasury's [Managing Public Money (April 2026)](https://assets.publishing.service.gov.uk/media/69e0b17861d2e8e9b9e42e13/Managing_Public_Money_-_April_2026.pdf) adds that departments must provide \"accurate and timely information about in-year developments - their expenditure, performance against objectives and evolution of risk\".\n\n## Three types of budget adjustments\n\nOnce an annual budget is agreed, things change. The Consolidated Budgeting Guidance groups adjustments into three types:\n\n1. **Policy/plan adjustments:** \"reflect deliberate decisions by departments to increase or decrease spending in a particular policy area, or in the way a policy is delivered (for example introducing a charging regime).\"\n2. **Classification adjustments:** \"reflect changes in budgetary totals driven by changes in the way spending is classified rather than by actual changes in the level of spending.\" Examples include IFRS accounting standard changes or Machinery of Government changes.\n3. **Inter-departmental adjustments/budget cover transfers:** \"reflect changes in spending plans as a result of an agreed\" transfer between departments.\n\nCourse note: in a corporate business, the equivalent of a budget adjustment is a **re-forecast**, **budget revision**, or **virement** (moving money between cost-centre lines, e.g., travel to training, with manager/finance approval).\n\n## Flat profiling vs realistic profiling\n\nCourse note: an annual budget is usually divided across 12 months (in the UK public sector, **Month 1 = April** to **Month 12 = March**; many companies and German organisations use **January to December**).\n\n- **Flat (1/12th) profiling** works for steady monthly costs such as basic staff pay or a fixed cleaning contract.\n- **Event or seasonal profiling** puts costs in the exact month they occur — for example, a £10,000 annual software licence in July, or winter heating bills higher in December–February.\n\nIf you lazily divide an annual £10,000 renewal by 12 (£833/month), Month 4 alone looks like a scary £9,167 overspend when nothing actually went wrong — just poor profiling!\n\n## Why it matters for jobs\n\n- Poor profiling creates false alarms every month and wastes time in finance meetings. Good profiling lets you spot *real* cost pressures early.\n- Course suggestion: when taking over a cost centre, spend one hour in Month 1 checking which lines are flat and which have annual renewals, seasonal spikes or planned vacancies. Document your assumptions right in the tracker.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Split your annual budget sheet into **Pay** (establishment, vacancies, overtime/bank/agency) and **Non-Pay** (consumables, contracts, training, licences).\n2. Match each non-pay line to its invoice/service month rather than leaving everything at 1/12th.\n3. Ask your finance business partner before assuming unspent money can roll into next April — remember annuality.\n4. Log any approved virement or cost-pressure funding with date, amount and approver.\n\n**In a corporate office:**\n\n1. Confirm the company's financial year (calendar year or April–March) and quarterly forecast deadlines.\n2. Keep a one-tab **Assumptions log** recording headcount start dates, vendor renewals and planned price rises.\n3. Separate controllable spend (travel, contractors, events) from central allocations (rent, IT chargebacks) so you focus on what you can change.\n\n**German/EU angle:**\n\n- Course note: most German companies align their *Geschäftsjahr* (financial year) with the calendar year (1 January to 31 December) and plan budgets (*Budgetierung*) alongside quarterly *Forecast* updates. Confirm the calendar in your first week.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "A made-up service manager, Sam, holds an annual budget of **£240,000** (April–March):\n\n- **Pay:** £180,000 steady across 12 months = **£15,000/month**.\n- **General non-pay:** £30,000 steady = **£2,500/month**.\n- **Staff training events:** £20,000 total, held in **Month 3 (June: £10,000)** and **Month 9 (December: £10,000)**.\n- **Annual software licence:** £10,000, renewing in **Month 4 (July: £10,000)**.\n\nCheck total: £180,000 + £30,000 + £20,000 + £10,000 = **£240,000**.\n\nCompare **Month 6 (year-to-date April–September)** under both profiles:\n\n- **Flat 1/12th profile:** £240,000 ÷ 2 = **£120,000**.\n- **Realistic profile:** (6 × £15,000) + (6 × £2,500) + £10,000 (M3 training) + £10,000 (M4 licence) = £90,000 + £15,000 + £10,000 + £10,000 = **£125,000**.\n\nResult: if Sam actually spent £125,000 by Month 6, a flat profile would falsely shout *£5,000 overspend!*, whereas the realistic profile shows Sam is **exactly on budget (£0 variance)**.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Consolidated Budgeting Guidance 2026-27 (PDF)",
+       "url": "https://assets.publishing.service.gov.uk/media/69b287a5c8010d37b34e0038/Consolidated_Budgeting_Guidance_2026-27.pdf",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Types of adjustments to budgets",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Managing Public Money (April 2026, PDF)",
+       "url": "https://assets.publishing.service.gov.uk/media/69e0b17861d2e8e9b9e42e13/Managing_Public_Money_-_April_2026.pdf",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "4.2 Working methods",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Profile a £120,000 budget by quarter",
+       "instructions": "Take a made-up £120,000 annual budget: Pay £84,000 (steady), Consumables £12,000 (steady), Annual maintenance £16,000 (paid in Q1), Conference £8,000 (held in Q3). Build a Q1–Q4 profile table and compare the cumulative Q2 total against a flat £60,000 split.",
+       "doneWhen": "Your table totals £120,000 (Q1 £40,000, Q2 £24,000, Q3 £32,000, Q4 £24,000) and shows Q2 cumulative £64,000 vs £60,000 flat.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to the Consolidated Budgeting Guidance 2026-27, what does having cash available mean for budget cover?",
+       "kind": "choice",
+       "options": [
+        "It does not translate into budget cover or convey spending power",
+        "It automatically increases RDEL by the same amount",
+        "It can always be carried forward to next year",
+        "It removes the need for approvals"
+       ],
+       "answer": "It does not translate into budget cover or convey spending power",
+       "explain": "Paragraph 1.29 states cash balances do not convey spending power and do not translate into budget cover."
+      },
+      {
+       "question": "What does 'annuality' require departments to do with unspent cash at the end of the financial year?",
+       "kind": "choice",
+       "options": [
+        "Return it at the end of each financial year",
+        "Move it into a personal team reserve",
+        "Spend it on any item without approval",
+        "Hold it for five years"
+       ],
+       "answer": "Return it at the end of each financial year",
+       "explain": "Paragraph 1.30 says departments cannot carry forward cash from year to year and must return unspent cash."
+      },
+      {
+       "question": "Which type of budget adjustment reflects a deliberate decision to increase or decrease spending in a policy area?",
+       "kind": "choice",
+       "options": [
+        "Policy/plan adjustment",
+        "Classification adjustment",
+        "Depreciation charge",
+        "Audit adjustment"
+       ],
+       "answer": "Policy/plan adjustment",
+       "explain": "Paragraph 1.53 defines policy/plan adjustments as deliberate decisions to change spending in a policy area or delivery."
+      },
+      {
+       "question": "A Machinery of Government change moving responsibility from one body to another is which type of adjustment?",
+       "kind": "choice",
+       "options": [
+        "Classification adjustment",
+        "Policy/plan adjustment",
+        "Fruitless payment",
+        "Prepayment"
+       ],
+       "answer": "Classification adjustment",
+       "explain": "Paragraph 1.53 lists Machinery of Government changes under classification adjustments."
+      },
+      {
+       "question": "Why is realistic profiling better than dividing every line by 12?",
+       "kind": "choice",
+       "options": [
+        "It puts one-off or seasonal costs in the right month, avoiding false variance alarms",
+        "It hides overspends permanently",
+        "It doubles the annual budget",
+        "It replaces invoices"
+       ],
+       "answer": "It puts one-off or seasonal costs in the right month, avoiding false variance alarms",
+       "explain": "Matching planned timing prevents annual renewals or events from looking like unexpected overspends."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Your team has £10,000 left in its March bank balance and a colleague wants to buy extra equipment just to 'use it up'. How do you explain annuality and budget cover?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Variance analysis, run rate and year-end forecasting",
+     "minutes": 50,
+     "outcomes": [
+      "Distinguish favourable from adverse variances for both expenditure and income lines.",
+      "Explain why HM Treasury treats unexpected cash outflows as a warning trigger.",
+      "Calculate a simple run rate and explain when a run-rate forecast beats or loses to a known-event forecast.",
+      "Write a concise three-part variance commentary: what happened, why, and what action follows."
+     ],
+     "keyTerms": [
+      {
+       "term": "Variance",
+       "definition": "In this course: the difference between budget and actual spend (or income) for a period. Spending less than budgeted is favourable (under); spending more is adverse (over)."
+      },
+      {
+       "term": "Favourable vs adverse",
+       "definition": "In this course: favourable (F) improves the financial position (lower cost or higher income than budget); adverse (A) worsens it (higher cost or lower income)."
+      },
+      {
+       "term": "Run rate",
+       "definition": "In this course: average actual spend per month so far multiplied by 12 (YTD actual ÷ months elapsed × 12) to project a full-year figure assuming the pace continues."
+      },
+      {
+       "term": "Forecast outturn (FOY)",
+       "definition": "In this course: your best current estimate of what total spend or income will be at year-end (actual YTD + expected spend for remaining months)."
+      }
+     ],
+     "details": "## Why tracking variances early matters\n\nThe [Consolidated Budgeting Guidance 2026-27](https://assets.publishing.service.gov.uk/media/69b287a5c8010d37b34e0038/Consolidated_Budgeting_Guidance_2026-27.pdf) notes that in-year signals protect spending limits: \"unexpected increases in cash outflows can serve as a trigger to check whether spending is rising above expectation.\"\n\nHM Treasury's [Managing Public Money (April 2026)](https://assets.publishing.service.gov.uk/media/69e0b17861d2e8e9b9e42e13/Managing_Public_Money_-_April_2026.pdf) expects \"accurate and timely information about in-year developments - their expenditure, performance against objectives and evolution of risk\".\n\n## The variance sign rule (spend vs income)\n\nCourse note: always check which direction is *good* before reading a minus sign! Different spreadsheets use different sign conventions, so add an **F** (favourable) or **A** (adverse) column to remove all doubt:\n\n| Line type | Actual vs Budget | Status |\n|---|---|---|\n| **Expenditure** | Actual **<** Budget | **Favourable** (underspend) |\n| **Expenditure** | Actual **>** Budget | **Adverse** (overspend) |\n| **Income** | Actual **>** Budget | **Favourable** (more income) |\n| **Income** | Actual **<** Budget | **Adverse** (income shortfall) |\n\n### Percentage variance formula\n\nCourse note: `Variance % = (Actual − Budget) ÷ Budget × 100`. A small budget line can show a huge % swing with little pound impact, while a 2% swing on a huge pay line can be tens of thousands of pounds. Always review **both £ and %** together (often called materiality).\n\n## Run rate vs known-event forecast\n\nCourse note: once a few months have passed, finance asks for your **Forecast Outturn (FOY)** — where you expect to finish the year:\n\n- **Simple run-rate forecast:** `YTD actual ÷ months elapsed × 12`. Fast and useful for steady costs such as basic pay, utilities or routine consumables.\n- **Known-event forecast (better for real budgets):** `YTD actual + remaining planned/committed costs`. Always use this for one-off renewals, vacancies about to be filled, or price changes starting next month.\n\n## Explaining a variance (3-sentence rule)\n\nCourse suggestion: whenever a line is off by more than your team's threshold (for example, 5% or £1,000), write three short lines:\n\n1. **What:** The figure (e.g., *Pay is £3,000 adverse (3.3%) at Month 6.*)\n2. **Why:** Timing or permanent? (e.g., *Permanent: one agency cover shift per week since July while a Band 3 post is recruited.*)\n3. **Action / Forecast impact:** (e.g., *New starter begins Month 8; forecast year-end overspend £6,000 unless mitigated by overtime freeze.*)\n\n## Why it matters for jobs\n\n- Almost every job supervising people or services asks you to monitor a budget and explain variances. Finance partners value honest, early bad news far more than surprises in Month 11.\n- Course note: see *Data skills at work: Excel, Power BI and SQL* for building clean trackers and charts with formulas.\n- Course suggestion: distinguish **timing variances** (the bill just arrived early or late and cancels out later) from **volume/price variances** (more hours or higher prices that stay adverse until you act).\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Check your monthly budget statement within two working days of issue; spot missing journals or wrong cost-centre charges first.\n2. Separate **timing** (invoice hit a month early) from **real run-rate pressure** (higher agency/bank usage).\n3. Agree your updated forecast outturn with your finance partner before the monthly deadline.\n4. Escalate unmitigated overspends early — never hope Month 12 fixes itself.\n\n**In a corporate office:**\n\n1. Prepare a **Bridge** from budget to forecast (e.g., *Budget £240k + £6k agency − £0k savings = Forecast £246k*).\n2. Highlight any **risks and opportunities (R&O)** that are not yet confirmed (e.g., supplier price rise of +4% pending renewal).\n3. Pair financial variances with operational drivers (headcount, tickets, orders) so leaders understand the *cause*.\n\n**German/EU angle:**\n\n- Course note: German *Controlling* teams call this *Soll-Ist-Vergleich* (plan vs actual comparison) and *Abweichungsanalyse* (variance analysis), paired with *Forecast* (year-end projection). The exact same F/A and timing-vs-permanent logic applies.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "Continuing Sam's made-up **£240,000** budget at **Month 6 (September)**:\n\n| Line | YTD Budget | YTD Actual | Variance (£) | Status | Cause |\n|---|---|---|---|---|---|\n| Pay | £90,000 | £93,000 | £3,000 | Adverse | Extra cover (£500/mo extra) |\n| General non-pay | £15,000 | £13,800 | £1,200 | Favourable | Stationery order delayed to M7 |\n| Training | £10,000 | £10,000 | £0 | On budget | June workshop held as planned |\n| Software licence | £10,000 | £11,200 | £1,200 | Adverse | Annual renewal rose 12% |\n| **Total YTD** | **£125,000** | **£128,000** | **£3,000** | **Adverse** | **Net overspend so far** |\n\nCheck totals: YTD Budget `90,000 + 15,000 + 10,000 + 10,000 = 125,000`. YTD Actual `93,000 + 13,800 + 10,000 + 11,200 = 128,000`. Net variance `125,000 − 128,000 = −£3,000 (adverse)`.\n\n**Forecasting year-end (FOY):**\n\n- Pay run rate: `£93,000 ÷ 6 = £15,500/month`. If cover continues for M7–M12: `£93,000 + (6 × £15,500) = £186,000` (£6,000 adverse).\n- Non-pay: delayed order still needed, so remaining 6 months = `6 × £2,500 + £1,200 catch-up = £16,200` (timing only -> full-year stays **£30,000** — remember: do not accidentally drop delayed spend!).\n- Training: M9 workshop still ahead = `£10,000`.\n- Software licence: already paid for the full year = `£0` left to spend.\n- **Total FOY:** `£128,000 (YTD actual) + £93,000 (M7–M12 pay) + £16,200 (M7–M12 non-pay incl. catch-up) + £10,000 (M9 training) + £0 (licence) = £247,200` (**£7,200 adverse** vs £240,000 budget — £6,000 pay + £1,200 licence).\n\nNotice how wrong a naive run rate (`£128,000 × 2 = £256,000`) would be — it double-counts the annual £11,200 licence!",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Consolidated Budgeting Guidance 2026-27 (PDF)",
+       "url": "https://assets.publishing.service.gov.uk/media/69b287a5c8010d37b34e0038/Consolidated_Budgeting_Guidance_2026-27.pdf",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "1.31 Changes in the expected level of use of cash",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Managing Public Money (April 2026, PDF)",
+       "url": "https://assets.publishing.service.gov.uk/media/69e0b17861d2e8e9b9e42e13/Managing_Public_Money_-_April_2026.pdf",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "4.2.3",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Build a Month 4 variance and forecast",
+       "instructions": "Made-up budget at Month 4: Salaries budget £40,000, actual £42,000; Annual insurance (paid in M2) budget £6,000, actual £6,600; Fee income budget £20,000, actual £21,500. Label each line Favourable or Adverse, calculate the naive run rate for salaries only, and forecast full-year net cost assuming salaries continue at the current monthly rate, insurance is finished for the year, and income hits £5,000/month for M5–M12.",
+       "doneWhen": "Salaries £2,000 A (full-year £126,000), Insurance £600 A (full-year £6,600), Income £1,500 F (full-year £61,500). Full-year net cost = £126,000 + £6,600 − £61,500 = £71,100.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "If an income line has a budget of £20,000 and actual income of £18,000, how is the variance labelled?",
+       "kind": "choice",
+       "options": [
+        "£2,000 adverse",
+        "£2,000 favourable",
+        "£2,000 timing gain",
+        "On budget"
+       ],
+       "answer": "£2,000 adverse",
+       "explain": "Receiving less income than budgeted worsens the financial position, so it is adverse."
+      },
+      {
+       "question": "Why should you NOT use a simple YTD × 2 run rate at Month 6 for a budget containing an annual licence paid in Month 4?",
+       "kind": "choice",
+       "options": [
+        "It double-counts the annual licence, inflating the year-end forecast",
+        "Annual licences are free in the second half of the year",
+        "Run rate only works in Month 12",
+        "It removes all pay costs"
+       ],
+       "answer": "It double-counts the annual licence, inflating the year-end forecast",
+       "explain": "A one-off annual payment already paid in M4 will not happen again in M7–M12, so doubling YTD exaggerates the forecast."
+      },
+      {
+       "question": "What does the Consolidated Budgeting Guidance say unexpected increases in cash outflows can serve as?",
+       "kind": "choice",
+       "options": [
+        "A trigger to check whether spending is rising above expectation",
+        "Proof that extra capital budget has arrived",
+        "A sign that VAT is exempt",
+        "Permission to ignore annuality"
+       ],
+       "answer": "A trigger to check whether spending is rising above expectation",
+       "explain": "Paragraph 1.31 states unexpected increases in cash outflows can serve as a trigger to check whether spending is rising above expectation."
+      },
+      {
+       "question": "Which difference best separates a 'timing variance' from a 'permanent variance'?",
+       "kind": "choice",
+       "options": [
+        "A timing variance reverses later in the year; a permanent variance changes the year-end forecast",
+        "A timing variance is always larger than £10,000",
+        "A permanent variance only applies to stationery",
+        "There is no difference"
+       ],
+       "answer": "A timing variance reverses later in the year; a permanent variance changes the year-end forecast",
+       "explain": "Delayed orders or early invoices shift spend between months without changing the total year; higher prices or extra cover change the full-year outturn."
+      },
+      {
+       "question": "In the 3-sentence variance commentary, what three elements should you state?",
+       "kind": "choice",
+       "options": [
+        "What happened (figure), why (timing or permanent), and the action or forecast impact",
+        "Supplier phone number, invoice colour and bank code",
+        "Only the percentage variance",
+        "Staff names and home addresses"
+       ],
+       "answer": "What happened (figure), why (timing or permanent), and the action or forecast impact",
+       "explain": "Course suggestion: concise commentary explains what, why and what happens next."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Your Month 6 report shows a £3,000 adverse variance overall. Give a crisp 3-sentence verbal update to your manager explaining what is timing vs permanent and your forecast year-end position.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l4",
+     "title": "Month-end timing: accruals, prepayments and commitments",
+     "minutes": 50,
+     "outcomes": [
+      "Contrast cash accounting with accruals accounting using UK and German statutory sources.",
+      "Decide whether a month-end item is an accrual, a prepayment or a commitment.",
+      "Calculate the true monthly expense when an invoice is late or paid annually in advance.",
+      "Prepare a short month-end submission checklist for a finance team."
+     ],
+     "keyTerms": [
+      {
+       "term": "Accruals accounting",
+       "definition": "Recording income and expenses when they are earned or incurred rather than when cash moves. The UK public budgeting system is based on accruals accounting (HM Treasury CBG 2026-27)."
+      },
+      {
+       "term": "Accrual",
+       "definition": "In this course: an accounting entry for goods or services received in a period for which no invoice has yet been processed, so the cost hits the right month."
+      },
+      {
+       "term": "Prepayment",
+       "definition": "In this course: cash paid upfront for goods or services covering future periods, spread across the months to which it belongs."
+      },
+      {
+       "term": "Commitment",
+       "definition": "In this course: a purchase order raised or contract signed for future delivery — not yet received and not yet an accrual, though tracked so budget is not spent twice."
+      }
+     ],
+     "details": "## Putting costs in the month they belong\n\nCash moves when bills are paid, not necessarily when you used the service. That is why the UK public spending framework relies on accruals. The [Consolidated Budgeting Guidance 2026-27](https://assets.publishing.service.gov.uk/media/69b287a5c8010d37b34e0038/Consolidated_Budgeting_Guidance_2026-27.pdf) says:\n\n- \"The budgeting system is based on accruals accounting rather\" than cash alone, giving \"a more accurate picture of the expense incurred by a department in any period.\"\n\nGOV.UK's plain-English guide [Business records if you're self-employed](https://www.gov.uk/self-employed-records) shows the same contrast for small businesses: traditional accounting (accruals) records income and expenses by invoice/date earned or incurred, whereas cash basis records money only when it actually comes in or goes out.\n\nIn the NHS, the [DHSC Group Accounting Manual 2026 to 2027](https://assets.publishing.service.gov.uk/media/6a1ef281b95db968c8f3bdaf/department-of-health-and-social-care-group-accounting-manual-2026-to-2027.pdf) directs bodies to apply \"the usual accruals concept to the recognition of expenditure\" (and notes prepayment recognition for advance payments covering future periods).\n\nGermany writes the exact same rule directly into its Commercial Code! Under [§ 252 HGB](https://www.gesetze-im-internet.de/hgb/__252.html) (General Valuation Principles, paragraph 1, item 5):\n\n- \"Aufwendungen und Erträge des Geschäftsjahrs sind unabhängig von den Zeitpunkten der entsprechenden Zahlungen im Jahresabschluß zu berücksichtigen.\" (Course translation: expenses and income of the financial year must be recognised in the annual accounts regardless of when the corresponding payments are made.)\n\n## Three timing buckets every budget holder must keep straight\n\nCourse note: at month-end, ask *Has the good or service arrived?* and *Has the invoice been paid/posted?*:\n\n| Situation | Bucket | Effect on this month's cost |\n|---|---|---|\n| Service received in Sept, **no invoice yet** | **Accrual** | **Add** estimated cost to September (reverses when invoice arrives) |\n| Paid £12,000 in Sept for **12 months ahead** | **Prepayment** | **Keep only £1,000** in Sept; defer £11,000 to future months |\n| PO raised in Sept, delivery **in October** | **Commitment** | **£0 expense in Sept**; reserve budget mentally/in tracker |\n\n### Watch out for double-counting!\n\nCourse note: finance normally **auto-reverses** your manual accrual on Day 1 of the next month so that when the real invoice arrives in October, you do not get charged twice. Always check next month's ledger to confirm the reversal posted cleanly!\n\n## Why it matters for jobs\n\n- Finance teams depend on budget holders to tell them what arrived without an invoice — accountants cannot see deliveries sitting on your ward or office floor.\n- Course suggestion: keeping a tiny **Month-End Accruals Log** (supplier, PO number, delivery date, estimated ex-VAT amount, evidence such as delivery note/timesheet) cuts month-end stress from hours to ten minutes.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Three working days before month-end, pull open purchase orders and check which goods or agency shifts actually happened this month.\n2. Confirm whether your trust sets a **de minimis** limit for manual accruals (many trusts only accrue items above, say, £500 or £1,000 — check local rules).\n3. Send finance your accruals list (with PO number, service dates and net/ex-VAT estimate) and flag any **annual upfront invoices** to be treated as prepayments.\n4. Never raise a goods receipt (*GRN*) for something that has not arrived just to spend budget — that corrupts both accounts and controls.\n\n**In a corporate office:**\n\n1. Submit unbilled contractor hours, event deposits and delivered goods to AP/finance before the soft-close deadline.\n2. Check subscription invoices covering more than one month so finance spreads them across the contract term.\n3. Track open POs as **commitments** in your forecast tab so you know how much uncommitted budget remains.\n\n**German/EU angle:**\n\n- Course note: German accounting calls accruals and prepayments *Periodenabgrenzung* — specifically *Rechnungsabgrenzungsposten* (RAP) for prepayments/deferred income and *Rückstellungen* / *sonstige Verbindlichkeiten* for unbilled obligations — governed by § 252 Abs. 1 Nr. 5 HGB.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "A made-up clinic admin lead, Jordan, closes **September (Month 6)** with three events:\n\n1. **Routine bills paid & posted in September:** £8,000.\n2. **Agency temp worked in September, invoice not received yet:** estimated cost **£2,400** -> **Accrual** (+£2,400 to September).\n3. **Annual software subscription paid on 1 September:** **£12,000** covering 12 months (September to August) -> only **£1,000** belongs in September; **£11,000** is a **prepayment** moved to future months.\n4. **PO raised on 28 September for chairs arriving 15 October:** £3,500 -> **Commitment only** (£0 expense in September).\n\nCompare **cash paid** vs **true accruals cost** in September:\n\n- Cash paid in September: `£8,000 + £12,000 = £20,000`.\n- True September cost (accruals basis): `£8,000 + £2,400 (accrual) + £1,000 (1/12th of software) + £0 (PO commitment) = £11,400`.\n\nNotice the **£8,600 gap** between cash out and true monthly cost — without accruals and prepayments, September would look wildly overspent while future months looked artificially cheap!",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Consolidated Budgeting Guidance 2026-27 (PDF)",
+       "url": "https://assets.publishing.service.gov.uk/media/69b287a5c8010d37b34e0038/Consolidated_Budgeting_Guidance_2026-27.pdf",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "1.28 The budgeting system is based on accruals accounting",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Business records if you're self-employed (traditional vs cash basis)",
+       "url": "https://www.gov.uk/self-employed-records",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Accounting methods",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "§ 252 HGB Allgemeine Bewertungsgrundsätze (in German)",
+       "url": "https://www.gesetze-im-internet.de/hgb/__252.html",
+       "source": "Gesetze im Internet (Federal Ministry of Justice)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "§ 252",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Calculate month-end accruals and prepayments",
+       "instructions": "For made-up Month 3 (June): (a) electricity paid and posted = £1,500; (b) catering delivered on 29 June, no invoice yet = £900; (c) annual insurance paid on 1 June for 12 months = £6,000; (d) PO raised on 30 June for laptops arriving 10 July = £4,000. Label (b), (c) and (d), calculate cash paid in June, and calculate true June expenditure.",
+       "doneWhen": "(b) Accrual +£900; (c) Prepayment (£500 June, £5,500 deferred); (d) Commitment (£0 June). Cash paid = £7,500; true June cost = £2,900.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under accruals accounting, when is an expense recognised?",
+       "kind": "choice",
+       "options": [
+        "In the period the good or service is received or incurred, regardless of payment date",
+        "Only when cash leaves the bank account",
+        "Only in March at year-end",
+        "Whenever a purchase order is drafted"
+       ],
+       "answer": "In the period the good or service is received or incurred, regardless of payment date",
+       "explain": "Both UK guidance and § 252(1)5 HGB state expenses belong to the period incurred, independent of payment timing."
+      },
+      {
+       "question": "You received agency cover in September, but the supplier has not sent an invoice by month-end. What is the correct entry?",
+       "kind": "choice",
+       "options": [
+        "An accrual",
+        "A prepayment",
+        "A capital asset",
+        "A write-off"
+       ],
+       "answer": "An accrual",
+       "explain": "An accrual records a received service that has not yet been invoiced so September shows its true cost."
+      },
+      {
+       "question": "On 1 September you pay £12,000 upfront for a 12-month software licence. How much is the prepayment deferred to future months?",
+       "kind": "choice",
+       "options": [
+        "£11,000",
+        "£12,000",
+        "£1,000",
+        "£6,000"
+       ],
+       "answer": "£11,000",
+       "explain": "September uses 1 month (£1,000), leaving 11 months (£11,000) as a prepayment."
+      },
+      {
+       "question": "A purchase order is raised on 28 September for chairs delivered on 15 October. How should it be treated in September?",
+       "kind": "choice",
+       "options": [
+        "Commitment only (£0 expense in September)",
+        "Accrual of the full price in September",
+        "Prepayment in September",
+        "Cash loss"
+       ],
+       "answer": "Commitment only (£0 expense in September)",
+       "explain": "Because the chairs have not arrived, it is tracked as a commitment rather than a September expense."
+      },
+      {
+       "question": "Which German statute states that expenses and income must be recognised regardless of payment dates?",
+       "kind": "choice",
+       "options": [
+        "§ 252 HGB (paragraph 1, item 5)",
+        "§ 12 UStG",
+        "§ 147 AO",
+        "Procurement Act 2023 section 12"
+       ],
+       "answer": "§ 252 HGB (paragraph 1, item 5)",
+       "explain": "§ 252 Abs. 1 Nr. 5 HGB sets out the accrual/period-matching principle in German commercial law."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d4",
+       "question": "A colleague asks why they cannot mark a purchase order as 'received' on 30 March before the boxes arrive so the cost falls in this financial year. Explain the problem clearly.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 30,
+     "details": "This test covers revenue versus capital (RDEL, CDEL, AME, OpEx and CapEx), setting and profiling a budget, variance analysis and forecasting, and month-end accruals, prepayments and commitments. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 1 capstone: build a mini Month 6 budget pack",
+       "instructions": "Create a one-page Month 6 budget pack for a made-up team with a £180,000 annual revenue budget (Pay £120,000 steady; Non-pay £36,000 steady; Annual IT licence £24,000 renewing in Month 4). Include: (1) a capital vs revenue note explaining why 6 networked PCs at £600 each (£3,600) vs 10 networked PCs at £600 each (£6,000) are treated differently under DHSC GAM; (2) the realistic YTD Month 6 profile vs flat 1/12th; (3) variance table assuming YTD actuals are Pay £63,000, Non-pay £17,000 (plus £1,500 received-not-invoiced accrual to add), Licence £24,000; (4) a full-year forecast using known events; and (5) a 3-sentence variance summary. Use made-up data only.",
+       "doneWhen": "All five parts are present, arithmetic is correct (YTD profile £102,000 vs £90,000 flat; adjusted YTD actual £105,500 -> £3,500 adverse; 6 PCs revenue, 10 PCs grouped capital), and no real data is used.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "In the Consolidated Budgeting Guidance 2026-27, what are the two axes that split central government spending?",
+       "kind": "choice",
+       "options": [
+        "DEL/AME and Resource/Capital",
+        "Pay/VAT and Cash/Card",
+        "UK/EU and Gross/Net",
+        "Fixed/Variable and Direct/Indirect"
+       ],
+       "answer": "DEL/AME and Resource/Capital",
+       "explain": "Paragraph 1.44 combines resource/capital with DEL/AME to create separate control and planning totals.",
+       "topic": "Revenue vs capital: DEL, AME, OpEx and CapEx"
+      },
+      {
+       "question": "Which spending belongs in a capital budget (CDEL) rather than a resource budget (RDEL)?",
+       "kind": "choice",
+       "options": [
+        "New investment and financial transactions",
+        "Monthly staff salaries",
+        "Routine office stationery",
+        "Agency cover shifts"
+       ],
+       "answer": "New investment and financial transactions",
+       "explain": "Paragraph 1.51 says capital budgets capture new investment and financial transactions.",
+       "topic": "Revenue vs capital: DEL, AME, OpEx and CapEx"
+      },
+      {
+       "question": "Where are depreciation and impairment scored under the 2026-27 Consolidated Budgeting Guidance?",
+       "kind": "choice",
+       "options": [
+        "RAME",
+        "CDEL",
+        "Administration RDEL",
+        "Petty cash"
+       ],
+       "answer": "RAME",
+       "explain": "The 2026-27 foreword notes depreciation and impairment moved to RAME.",
+       "topic": "Revenue vs capital: DEL, AME, OpEx and CapEx"
+      },
+      {
+       "question": "What is the DHSC Group Accounting Manual 2026-27 capitalisation threshold?",
+       "kind": "choice",
+       "options": [
+        "£5,000 including irrecoverable VAT",
+        "£250 excluding VAT",
+        "£10,000 excluding VAT",
+        "£1,000 including VAT"
+       ],
+       "answer": "£5,000 including irrecoverable VAT",
+       "explain": "Paragraph 4.194 sets the £5,000 threshold including VAT where not recoverable.",
+       "topic": "Revenue vs capital: DEL, AME, OpEx and CapEx"
+      },
+      {
+       "question": "Why are 10 networked PCs at £550 each (£5,500 total) capitalised under DHSC GAM 2026-27?",
+       "kind": "choice",
+       "options": [
+        "Networked IT hardware is treated as interdependent grouped assets, each over £250",
+        "Every single PC exceeds £5,000",
+        "All IT items are always capital regardless of cost",
+        "Only software is capital"
+       ],
+       "answer": "Networked IT hardware is treated as interdependent grouped assets, each over £250",
+       "explain": "Paragraphs 4.195–4.197 explain the grouped assets criteria and networked IT interdependence.",
+       "topic": "Revenue vs capital: DEL, AME, OpEx and CapEx"
+      },
+      {
+       "question": "Does having a cash balance give a UK government department spending power on its own?",
+       "kind": "choice",
+       "options": [
+        "No — cash balances do not translate into budget cover",
+        "Yes, always",
+        "Only for capital items",
+        "Only in March"
+       ],
+       "answer": "No — cash balances do not translate into budget cover",
+       "explain": "Paragraph 1.29 states cash balances do not convey spending power or translate into budget cover.",
+       "topic": "Setting, profiling and holding a budget"
+      },
+      {
+       "question": "Under the principle of annuality, what happens to unspent cash at year-end?",
+       "kind": "choice",
+       "options": [
+        "Departments cannot carry it forward and must return it",
+        "It automatically doubles next year's budget",
+        "It moves to petty cash",
+        "It becomes private income"
+       ],
+       "answer": "Departments cannot carry it forward and must return it",
+       "explain": "Paragraph 1.30 defines annuality as returning unspent cash at the end of each financial year.",
+       "topic": "Setting, profiling and holding a budget"
+      },
+      {
+       "question": "Which adjustment type covers changes caused by a new IFRS accounting standard rather than real spending changes?",
+       "kind": "choice",
+       "options": [
+        "Classification adjustment",
+        "Policy/plan adjustment",
+        "Inter-departmental transfer",
+        "Accrual reversal"
+       ],
+       "answer": "Classification adjustment",
+       "explain": "Paragraph 1.53 lists changes in IFRS standards under classification adjustments.",
+       "topic": "Setting, profiling and holding a budget"
+      },
+      {
+       "question": "What is the main risk of dividing an annual budget containing one-off renewals flatly by 12?",
+       "kind": "choice",
+       "options": [
+        "It creates false variance alarms in the month the renewal hits",
+        "It breaks HMRC VAT rules",
+        "It turns OpEx into CapEx",
+        "It eliminates depreciation"
+       ],
+       "answer": "It creates false variance alarms in the month the renewal hits",
+       "explain": "Flat profiling ignores actual timing, making normal planned spikes look like overspends.",
+       "topic": "Setting, profiling and holding a budget"
+      },
+      {
+       "question": "Which UK budgeting split ensures as much money as practicable reaches frontline services?",
+       "kind": "choice",
+       "options": [
+        "Programme vs administration budgets",
+        "Cash vs accruals",
+        "Gross vs net VAT",
+        "Pay vs bank"
+       ],
+       "answer": "Programme vs administration budgets",
+       "explain": "Paragraph 1.52 separates programme (frontline) from administration budgets to protect frontline funding.",
+       "topic": "Revenue vs capital: DEL, AME, OpEx and CapEx"
+      },
+      {
+       "question": "A budget holder spends £4,200 on consumables against a £5,000 budget. How is that variance labelled?",
+       "kind": "choice",
+       "options": [
+        "£800 favourable",
+        "£800 adverse",
+        "£800 income shortfall",
+        "£800 prepayment"
+       ],
+       "answer": "£800 favourable",
+       "explain": "Spending less than budgeted is a favourable variance.",
+       "topic": "Variance analysis, run rate and year-end forecasting"
+      },
+      {
+       "question": "Fee income is budgeted at £30,000 and actual income is £27,500. How is that variance labelled?",
+       "kind": "choice",
+       "options": [
+        "£2,500 adverse",
+        "£2,500 favourable",
+        "£2,500 capital",
+        "£2,500 accrual"
+       ],
+       "answer": "£2,500 adverse",
+       "explain": "Lower income than budgeted worsens the financial position, so it is adverse.",
+       "topic": "Variance analysis, run rate and year-end forecasting"
+      },
+      {
+       "question": "What is the Month 6 simple run-rate full-year projection if steady pay spend is £54,000 YTD?",
+       "kind": "choice",
+       "options": [
+        "£108,000",
+        "£54,000",
+        "£9,000",
+        "£162,000"
+       ],
+       "answer": "£108,000",
+       "explain": "£54,000 ÷ 6 = £9,000/month; × 12 months = £108,000.",
+       "topic": "Variance analysis, run rate and year-end forecasting"
+      },
+      {
+       "question": "What should unexpected increases in cash outflows prompt a department to check?",
+       "kind": "choice",
+       "options": [
+        "Whether spending is rising above expectation",
+        "Whether cash can be spent freely",
+        "Whether a tender can be skipped",
+        "Whether VAT is zero-rated"
+       ],
+       "answer": "Whether spending is rising above expectation",
+       "explain": "CBG 2026-27 para 1.31 treats unexpected cash outflows as a trigger to check spending against expectation.",
+       "topic": "Variance analysis, run rate and year-end forecasting"
+      },
+      {
+       "question": "When reviewing variances, why look at both pounds (£) and percentages (%)?",
+       "kind": "choice",
+       "options": [
+        "Small lines can show huge percentages for tiny sums, while small % swings on large lines can cost thousands",
+        "Percentages are legally optional",
+        "Only £ values matter in public bodies",
+        "Only % values matter in companies"
+       ],
+       "answer": "Small lines can show huge percentages for tiny sums, while small % swings on large lines can cost thousands",
+       "explain": "Combining £ and % highlights material variances that actually move the budget.",
+       "topic": "Variance analysis, run rate and year-end forecasting"
+      },
+      {
+       "question": "Which accounting basis underpins the UK public budgeting system?",
+       "kind": "choice",
+       "options": [
+        "Accruals accounting",
+        "Pure cash basis",
+        "Single-entry petty cash",
+        "Informal estimates"
+       ],
+       "answer": "Accruals accounting",
+       "explain": "CBG 2026-27 para 1.28 says the budgeting system is based on accruals accounting.",
+       "topic": "Month-end timing: accruals, prepayments and commitments"
+      },
+      {
+       "question": "Goods arrived on 28 September, and the invoice has not yet been received. What do you record for September?",
+       "kind": "choice",
+       "options": [
+        "An accrual",
+        "A prepayment",
+        "A commitment only",
+        "Nothing until December"
+       ],
+       "answer": "An accrual",
+       "explain": "Goods received but unbilled at month-end require an accrual so the expense matches the month consumed.",
+       "topic": "Month-end timing: accruals, prepayments and commitments"
+      },
+      {
+       "question": "You pay £6,000 on 1 June for a 12-month insurance policy. How much belongs in June?",
+       "kind": "choice",
+       "options": [
+        "£500",
+        "£6,000",
+        "£5,500",
+        "£1,000"
+       ],
+       "answer": "£500",
+       "explain": "£6,000 ÷ 12 months = £500/month; £5,500 is deferred as a prepayment.",
+       "topic": "Month-end timing: accruals, prepayments and commitments"
+      },
+      {
+       "question": "Which German rule requires expenses and income to be recognised independently of payment dates?",
+       "kind": "choice",
+       "options": [
+        "§ 252 Abs. 1 Nr. 5 HGB",
+        "§ 12 Abs. 1 UStG",
+        "§ 147 Abs. 3 AO",
+        "§ 14 Abs. 4 UStG"
+       ],
+       "answer": "§ 252 Abs. 1 Nr. 5 HGB",
+       "explain": "§ 252 HGB contains the statutory accrual/period-matching principle.",
+       "topic": "Month-end timing: accruals, prepayments and commitments"
+      },
+      {
+       "question": "Why should a purchase order for goods arriving next month NOT be recorded as an accrual this month?",
+       "kind": "choice",
+       "options": [
+        "The goods have not yet been received, so it is a commitment only",
+        "Purchase orders never cost money",
+        "Accruals apply only to capital assets",
+        "Only VAT-registered firms accrue"
+       ],
+       "answer": "The goods have not yet been received, so it is a commitment only",
+       "explain": "Accruals are for goods/services already received or delivered; future deliveries are commitments.",
+       "topic": "Month-end timing: accruals, prepayments and commitments"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

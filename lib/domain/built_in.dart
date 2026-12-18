@@ -290,6 +290,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/workplaces/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Finance basics for budget holders',
+    about: 'Read budgets, forecasts, variances and core financial statements, follow public and corporate financial controls, and check value for money with UK, NHS and German/EU basics.',
+    modules: [
+      'assets/plans/budget-finance/module-1.json',
+      'assets/plans/budget-finance/module-2.json',
+      'assets/plans/budget-finance/module-3.json',
+      'assets/plans/budget-finance/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,
