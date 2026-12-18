@@ -105,4 +105,23 @@ void main() {
       }
     }
   });
+
+  test('Lesson.fromJson reads keyTerms using either meaning or definition', () {
+    final l = Lesson.fromJson({
+      'keyTerms': [
+        {'term': 'A', 'meaning': 'From meaning'},
+        {'term': 'B', 'definition': 'From definition'},
+        {'term': 'C', 'meaning': '', 'definition': 'Fallback when meaning empty'},
+        {'term': 'D', 'meaning': 'Preferred', 'definition': 'Ignored'},
+        {'term': 'E'},
+      ],
+    });
+    expect(l, isNotNull);
+    expect(l!.keyTerms, [
+      (term: 'A', meaning: 'From meaning'),
+      (term: 'B', meaning: 'From definition'),
+      (term: 'C', meaning: 'Fallback when meaning empty'),
+      (term: 'D', meaning: 'Preferred'),
+    ]);
+  });
 }

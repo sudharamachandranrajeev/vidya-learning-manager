@@ -48,13 +48,17 @@ class Lesson {
   /// parts.
   static Lesson? fromJson(Object? j) {
     if (j is! Map) return null;
+    final terms = <KeyTerm>[];
+    for (final k in j['keyTerms'] is List ? (j['keyTerms'] as List).take(_maxList) : const []) {
+      if (k is! Map) continue;
+      final term = _str(k['term'], 200);
+      final m = _str(k['meaning'], _maxLine);
+      final meaning = m.isNotEmpty ? m : _str(k['definition'], _maxLine);
+      if (term.isNotEmpty && meaning.isNotEmpty) terms.add((term: term, meaning: meaning));
+    }
     final l = Lesson(
       outcomes: _lines(j['outcomes']),
-      keyTerms: [
-        for (final k in j['keyTerms'] is List ? (j['keyTerms'] as List).take(_maxList) : const [])
-          if (k is Map && _str(k['term'], 200).isNotEmpty && _str(k['meaning'], _maxLine).isNotEmpty)
-            (term: _str(k['term'], 200), meaning: _str(k['meaning'], _maxLine)),
-      ],
+      keyTerms: terms,
       example: _str(j['example'], _maxText),
       ai: j['ai'] == true,
     );
