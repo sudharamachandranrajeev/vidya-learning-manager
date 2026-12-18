@@ -1,0 +1,855 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Finance basics for budget holders",
+  "goal": "Read, hold, forecast and govern a workplace budget confidently across NHS/HSC, UK public sector, corporate and German/EU settings — from revenue vs capital and month-end accruals to financial statements, delegations, fraud awareness, Green Book appraisal and VAT.",
+  "overview": {
+   "job": "Budget holder, service coordinator, team lead, project officer or operations manager in NHS/HSC, UK public sector, corporate or German/EU organisations",
+   "personSpec": [
+    "Distinguishes revenue from capital (RDEL/CDEL/AME and OpEx/CapEx) and profiles a budget across the year",
+    "Reads variance reports, calculates run rates and prepares realistic year-end forecasts",
+    "Applies month-end accruals, prepayments and commitments so spending sits in the right period",
+    "Reads profit and loss accounts, balance sheets, cash flow statements and Companies House filings",
+    "Applies public accountability standards, delegations, segregation of duties, audit trails and fraud checks",
+    "Tests business cases with Green Book discounting (NPV), sensitivity and switching values, and handles UK and German/EU VAT correctly"
+   ],
+   "entryLevel": "No accounting qualification needed. Experience with spreadsheets, ordering or admin tracking helps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask your finance partner to walk you through one monthly budget pack, check your employer's scheme of delegation and standing financial instructions, and practise building a one-page forecast and sensitivity check using made-up numbers.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Financial statements and core numbers",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module translates financial statements across corporate, NHS/public sector and German contexts (P&L, balance sheet, cash flow, SoCNE, SoFP, Bilanz and GuV), explains updated UK Companies House size thresholds and audit rules (effective 6 April 2025), covers depreciation, asset registers and impairments, and teaches overheads, break-even and full cost recovery. Sources are Companies House (GOV.UK), DHSC Group Accounting Manual 2026 to 2027, HM Treasury Green Book (2026), Consolidated Budgeting Guidance 2026-27, Managing Public Money (April 2026), and Germany's Commercial Code (§ 238 and § 242 HGB). Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Profit and loss, balance sheets and cash flow",
+     "minutes": 55,
+     "outcomes": [
+      "Explain what the three core financial statements show in plain English.",
+      "Map corporate statement names to NHS/public sector and German HGB equivalents.",
+      "Explain why a profitable organisation can still run short of cash.",
+      "Name the key documents included in a UK company's annual accounts."
+     ],
+     "keyTerms": [
+      {
+       "term": "Profit and loss account (P&L)",
+       "definition": "The statement showing income and expenses over an accounting period to calculate profit or loss; called an income and expenditure account if not trading for profit (Companies House)."
+      },
+      {
+       "term": "Balance sheet",
+       "definition": "A snapshot of assets, liabilities and reserves/equity at the end of an accounting period; signed by a director on behalf of the board (Companies House)."
+      },
+      {
+       "term": "Cash flow statement",
+       "definition": "In this course: the statement tracking actual cash moving in and out during a period (operating, investing and financing); called Statement of Cash Flows (SoCF) in DHSC accounts."
+      },
+      {
+       "term": "Jahresabschluss (annual financial statements)",
+       "definition": "Under German commercial law (§ 242 Abs. 3 HGB), the balance sheet (Bilanz) and profit and loss statement (Gewinn- und Verlustrechnung) together form the Jahresabschluss."
+      },
+      {
+       "term": "SoCNE / SoCI and SoFP",
+       "definition": "In DHSC/NHS accounts: Statement of Comprehensive Net Expenditure / Comprehensive Income (similar to P&L) and Statement of Financial Position (similar to balance sheet) (DHSC GAM 2026-27)."
+      }
+     ],
+     "details": "## Three lenses on the same organisation\n\nBudget holders do not need to prepare statutory accounts, but you will read them when reviewing suppliers, reading annual reports or moving into corporate roles. Think of the three statements as answering three different questions:\n\n| Question | UK Corporate (Companies House) | NHS / DHSC (GAM 2026-27) | Germany (§ 242 HGB) |\n|---|---|---|---|\n| **Did we make a surplus/profit this year?** | Profit and loss account (income & expenditure if non-profit) | Statement of Comprehensive Net Expenditure (SoCNE) / Income (SoCI) | *Gewinn- und Verlustrechnung* (GuV) |\n| **What do we own and owe on the final day?** | Balance sheet | Statement of Financial Position (SoFP) | *Bilanz* |\n| **Did cash actually go up or down?** | Cash flow statement *(large/medium/full accounts)* | Statement of Cash Flows (SoCF) | *Kapitalflussrechnung* *(required for certain capital-market/consolidated groups)* |\n\n### What UK company accounts contain\n\nGOV.UK's Companies House guide [Filing your Companies House accounts](https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts) explains that full accounts generally include:\n\n- \"a profit and loss account (or income and expenditure account if the company is not trading for profit)\"\n- \"a balance sheet signed by a director on behalf of the board and the printed name of that director\"\n- \"an auditors’ report (unless the company is exempt from audit) - this must state the name of the auditor, and be signed and dated by them\"\n\nIt also specifies that \"You must include the printed name of the person who signed the balance sheet - even if the signature is legible.\"\n\n### What German commercial law requires\n\nIn Germany, [§ 238 HGB](https://www.gesetze-im-internet.de/hgb/__238.html) requires every merchant (*Kaufmann*) to keep books so a knowledgeable third party can get an overview within a reasonable time: \"Die Geschäftsvorfälle müssen sich in ihrer Entstehung und Abwicklung verfolgen lassen.\" (Course translation: business transactions must be traceable from origin to settlement.)\n\nThen [§ 242 HGB](https://www.gesetze-im-internet.de/hgb/__242.html) specifies:\n\n- \"Die Bilanz und die Gewinn- und Verlustrechnung bilden den Jahresabschluß.\" (Course translation: the balance sheet and the profit and loss account form the annual financial statements.)\n\n## Profit is not the same as cash\n\nCourse note: a company can show a healthy **profit** on its P&L while running out of **cash** in the bank — for example, when customers pay invoices 90 days late, or when the company pays £100,000 upfront for equipment or stock. That is why budget holders check **both** accruals performance (P&L / budget report) and cash timing (unpaid invoices, prepayments, overdue debt).\n\n## Why it matters for jobs\n\n- Seeing the same three statements across NHS, UK corporate and German *Mittelstand* employers makes moving between sectors much easier — only the labels change.\n- Course suggestion: download the latest annual report of one NHS trust or one company you admire and locate its P&L/SoCNE, balance sheet/SoFP and cash flow statement before an interview.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Open your organisation's published Annual Report and Accounts and match your cost centre's pay/non-pay lines to the SoCNE operating expenditure note.\n2. Remember that capital purchases appear on the **SoFP** (balance sheet) rather than as a lump-sum operating expense.\n3. Check aged debt / overdue receivables if your service generates external income.\n\n**In a corporate office:**\n\n1. When reviewing a supplier or potential employer, check whether it has positive **net assets** on the balance sheet (assets minus liabilities).\n2. Compare profit with operating cash flow over two years — persistent profit with shrinking cash is a warning sign worth asking finance about.\n3. Note whether an audit report is attached and dated.\n\n**German/EU angle:**\n\n- Course note: German annual statements (*Jahresabschluss*) use the statutory pairing of *Bilanz* (assets *Aktiva* = equity & liabilities *Passiva*) and *GuV*. Learn those four German headings — *Aktiva*, *Passiva*, *Aufwendungen* (expenses) and *Erträge* (income) — if targeting Nuremberg corporate roles.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "A made-up IT consultancy, Northgate Digital Ltd, reports its Year 1 summary:\n\n- **P&L (period: full year):** Sales invoiced **£120,000** − Salaries & costs **£90,000** = **£30,000 profit**.\n- **Cash flow (actual bank movements):** Customers paid **£85,000** so far (£35,000 still unpaid invoices!) − Suppliers & salaries paid **£90,000** − Laptop purchase paid **£10,000** = **−£15,000 cash change**.\n- **Balance sheet (year-end snapshot):** Cash drops by £15,000, but the company owns **£35,000** owed by customers (receivable) plus **£10,000** of laptops (less any depreciation).\n\nResult: Northgate Digital looks profitable (+£30,000), yet its bank balance fell by £15,000 because customers have not paid yet and it bought laptops upfront. Reading **all three** statements together explains the whole story!",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Filing your Companies House accounts",
+       "url": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts",
+       "source": "Companies House (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "3.1 Contents of your company’s accounts",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "DHSC Group Accounting Manual 2026 to 2027 (PDF)",
+       "url": "https://assets.publishing.service.gov.uk/media/6a1ef281b95db968c8f3bdaf/department-of-health-and-social-care-group-accounting-manual-2026-to-2027.pdf",
+       "source": "Department of Health and Social Care (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Statement of Financial Position",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "§ 242 HGB Pflicht zur Aufstellung (in German)",
+       "url": "https://www.gesetze-im-internet.de/hgb/__242.html",
+       "source": "Gesetze im Internet (Federal Ministry of Justice)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "§ 242",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Match items to the right financial statement",
+       "instructions": "For a made-up clinic or company, decide whether each item belongs primarily on the P&L (SoCNE/GuV), Balance Sheet (SoFP/Bilanz), or Cash Flow Statement: (a) annual staff wages incurred, (b) bank loan balance owed on 31 March, (c) cash received from customers this month, (d) value of scanners owned, (e) unpaid supplier invoice owed at year-end, (f) monthly rent expense.",
+       "doneWhen": "All six matched correctly: (a) and (f) P&L; (b), (d) and (e) Balance Sheet; (c) Cash Flow Statement.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which statement shows a company's income and expenses over an accounting period?",
+       "kind": "choice",
+       "options": [
+        "Profit and loss account (P&L)",
+        "Balance sheet",
+        "Asset register",
+        "Purchase order log"
+       ],
+       "answer": "Profit and loss account (P&L)",
+       "explain": "The P&L (or income and expenditure account for non-profits) tracks income and expenses across the period."
+      },
+      {
+       "question": "In DHSC/NHS accounts, what is the balance sheet equivalent called?",
+       "kind": "choice",
+       "options": [
+        "Statement of Financial Position (SoFP)",
+        "Statement of Cash Flows (SoCF)",
+        "Statement of Procurement",
+        "Virement schedule"
+       ],
+       "answer": "Statement of Financial Position (SoFP)",
+       "explain": "The DHSC GAM 2026-27 calls the balance sheet the Statement of Financial Position (SoFP)."
+      },
+      {
+       "question": "Under § 242 HGB, which two documents together form the German Jahresabschluss?",
+       "kind": "choice",
+       "options": [
+        "Bilanz (balance sheet) and Gewinn- und Verlustrechnung (P&L)",
+        "VAT return and payroll register",
+        "Purchase order and delivery note",
+        "Audit plan and budget forecast"
+       ],
+       "answer": "Bilanz (balance sheet) and Gewinn- und Verlustrechnung (P&L)",
+       "explain": "§ 242 Abs. 3 HGB states the balance sheet and P&L form the Jahresabschluss."
+      },
+      {
+       "question": "What does Companies House require beside a director's signature on a balance sheet?",
+       "kind": "choice",
+       "options": [
+        "The printed name of the director who signed it",
+        "The director's home phone number",
+        "The company's bank PIN",
+        "Nothing if the signature is legible"
+       ],
+       "answer": "The printed name of the director who signed it",
+       "explain": "Companies House explicitly says the printed name must appear even if the signature is legible."
+      },
+      {
+       "question": "How can a company report a profit while its bank cash decreases?",
+       "kind": "choice",
+       "options": [
+        "Customers have not paid their invoices yet, or cash was spent upfront on assets",
+        "Profit and cash are always identical by law",
+        "Only if it is exempt from VAT",
+        "Only in the NHS"
+       ],
+       "answer": "Customers have not paid their invoices yet, or cash was spent upfront on assets",
+       "explain": "Accruals profit counts invoiced sales even before cash arrives, and excludes upfront capital purchases until depreciated."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "In a corporate interview, explain the difference between a P&L, a balance sheet and a cash flow statement in 60 seconds without jargon.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Company size, audit rules and reading filed accounts",
+     "minutes": 50,
+     "outcomes": [
+      "Recall the updated UK micro-entity and small company thresholds for accounting periods beginning on or after 6 April 2025.",
+      "State the private and public company filing deadlines at Companies House.",
+      "Explain what audit exemption and abridged accounts mean when checking a supplier.",
+      "Use the free GOV.UK Companies House lookup service to check basic company health."
+     ],
+     "keyTerms": [
+      {
+       "term": "Micro-entity",
+       "definition": "A very small UK company meeting at least 2 of 3 limits (for periods starting on/after 6 April 2025: turnover ≤£1m, balance sheet total ≤£500,000, ≤10 average employees) (Companies House)."
+      },
+      {
+       "term": "Small company",
+       "definition": "A UK company meeting at least 2 of 3 limits (for periods starting on/after 6 April 2025: turnover ≤£15m, balance sheet total ≤£7.5m, ≤50 average employees) (Companies House)."
+      },
+      {
+       "term": "Balance sheet total",
+       "definition": "The total of the fixed and current assets before deducting liabilities (Companies House)."
+      },
+      {
+       "term": "Filing deadline",
+       "definition": "9 months after the accounting reference date for a private company, and 6 months for a public company (Companies House)."
+      }
+     ],
+     "details": "## Checking a supplier for free on Companies House\n\nAnyone can inspect filed UK company accounts without paying or signing in via GOV.UK's [Get information about a company](https://www.gov.uk/get-information-about-a-company) service. Before approving a new supplier or entering a corporate interview, checking the latest accounts takes five minutes.\n\n### Updated UK company size thresholds (from 6 April 2025)\n\nCompanies House's [Filing your Companies House accounts](https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts) gives the updated thresholds. A company qualifies if it meets **at least 2 of the 3** conditions:\n\n| Size | Turnover | Balance sheet total | Average employees |\n|---|---|---|---|\n| **Micro-entity** (from 6 April 2025) | no more than **£1 million** | no more than **£500,000** | no more than **10** |\n| **Small company** (from 6 April 2025) | no more than **£15 million** | no more than **£7.5 million** | no more than **50** |\n\n*(Earlier thresholds for periods up to 5 April 2025 were lower: micro-entity £632,000 / £316,000 / 10; small company £10.2 million / £5.1 million / 50. Course note: always check the accounting period date on the filed document before comparing!)*\n\nCompanies House defines **balance sheet total** as \"the total of the fixed and current assets\". Any company that does not meet micro-entity, small or medium criteria is a large company and must file full accounts.\n\n### Deadlines and what you will (and won't) see\n\n- **Filing deadlines:** \"Private companies have 9 months, and public companies have 6 months to submit accounts to Companies House after the end of each accounting reference period.\"\n- **Missing P&L for smaller firms:** Under current rules described on the guide, \"Currently, small companies do not have to deliver a copy of the directors’ report or the profit and loss account to Companies House.\" Micro-entities have the same exemption.\n- **Audit exemption:** Micro-entities and qualifying small companies can claim exemption from audit and file unaudited accounts.\n- **Abridged accounts:** \"Abridged accounts contain a balance sheet with a sub-set of the information included in a full balance sheet.\"\n\nCourse note: when a small supplier files only an abridged balance sheet with no P&L, you cannot tell its turnover or profit from Companies House alone — ask procurement/finance to request management accounts or references if the contract is large or high-risk.\n\n## Why it matters for jobs\n\n- Knowing the 6 April 2025 threshold updates shows up-to-date commercial awareness rather than repeating old numbers.\n- Course note: see *ERP and procurement* for supplier due diligence and purchase-to-pay checks; this lesson shows what the numbers on the public filing actually tell a budget holder.\n- Course suggestion: before any job interview at a UK private company, check its Companies House filing status (is anything overdue?), size category and latest balance sheet.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Before asking procurement to onboard a new UK limited-company supplier, check its status on Companies House (active, not overdue, not dissolved).\n2. Note if the supplier is a micro-entity or newly formed company bidding for a large contract — share that observation with procurement.\n3. Never approve upfront payments to a supplier whose accounts are overdue without finance and procurement sign-off.\n\n**In a corporate office:**\n\n1. Look up key customers or vendors on Companies House once a year to check filing timeliness and net assets.\n2. Confirm whether the filed accounts are **audited** or **unaudited**, and whether the accounting period began before or after 6 April 2025.\n3. Compare two consecutive years of balance sheets (e.g., did cash shrink or creditors jump?).\n\n**German/EU angle:**\n\n- Course note: German companies publish statutory accounts via the official *Unternehmensregister* (Company Register) under HGB size classes (*Kleinstkapitalgesellschaft*, *kleine*, *mittelgroße*, *große*). Verify exact current German thresholds directly on official registers before citing them.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "A made-up budget holder, Alex, reviews a quote from **Harbour Events Ltd** (a private company with year-end **31 December 2025**) for a **£40,000** training contract with a 50% upfront deposit:\n\n1. **Filing deadline check:** Private company -> **9 months** after 31 December 2025 = due **30 September 2026**. On Companies House, status says *accounts overdue*.\n2. **Size check:** Turnover £420,000 (not shown on filing), balance sheet total £180,000, 4 employees -> meets **micro-entity** thresholds (≤£1m, ≤£500k, ≤10).\n3. **Audit & P&L check:** No P&L filed and accounts are **unaudited** (allowed for micro-entities).\n\nAction: Alex does **not** approve a 50% upfront deposit on a supplier with overdue accounts and limited public detail. Alex flags it to procurement and asks for alternative quotes or payment only after delivery.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Filing your Companies House accounts",
+       "url": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts",
+       "source": "Companies House (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "10. Small company accounts",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Get information about a company (Companies House lookup)",
+       "url": "https://www.gov.uk/get-information-about-a-company",
+       "source": "Companies House (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Classify two made-up UK companies",
+       "instructions": "Both have accounting periods starting 1 May 2025. Company A: turnover £12m, balance sheet total £6m, 65 employees. Company B: turnover £900k, balance sheet total £600k, 8 employees. Say which size category each meets (remember: at least 2 of 3 conditions!) and give the filing deadline if both are private companies.",
+       "doneWhen": "Company A meets 2 of 3 small conditions (turnover ≤£15m, balance sheet ≤£7.5m -> Small company). Company B meets 2 of 3 micro-entity conditions (turnover ≤£1m, employees ≤10 -> Micro-entity). Both private filing deadlines are 9 months after year-end.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "For accounting periods starting on or after 6 April 2025, what is the turnover limit for a small company?",
+       "kind": "choice",
+       "options": [
+        "No more than £15 million",
+        "No more than £10.2 million",
+        "No more than £1 million",
+        "No more than £50 million"
+       ],
+       "answer": "No more than £15 million",
+       "explain": "Companies House updated the small company turnover threshold to £15 million for periods beginning on or after 6 April 2025."
+      },
+      {
+       "question": "How many of the three size conditions must a company meet to qualify as a micro-entity or small company?",
+       "kind": "choice",
+       "options": [
+        "At least 2 of 3",
+        "All 3 of 3",
+        "Any 1 of 3",
+        "None — it chooses freely"
+       ],
+       "answer": "At least 2 of 3",
+       "explain": "Companies House requires at least 2 of the 3 conditions (turnover, balance sheet total, average employees)."
+      },
+      {
+       "question": "What is the normal Companies House filing deadline for a private company after its accounting reference date?",
+       "kind": "choice",
+       "options": [
+        "9 months",
+        "6 months",
+        "12 months",
+        "3 months"
+       ],
+       "answer": "9 months",
+       "explain": "Private companies have 9 months; public companies have 6 months."
+      },
+      {
+       "question": "How does Companies House define 'balance sheet total'?",
+       "kind": "choice",
+       "options": [
+        "The total of the fixed and current assets",
+        "Annual sales minus salaries",
+        "Cash minus overdraft",
+        "Profit before tax"
+       ],
+       "answer": "The total of the fixed and current assets",
+       "explain": "Companies House defines balance sheet total as the total of fixed and current assets."
+      },
+      {
+       "question": "Why might a small UK company's Companies House filing NOT show its turnover or profit?",
+       "kind": "choice",
+       "options": [
+        "Small companies currently do not have to file their profit and loss account at Companies House",
+        "Turnover is illegal to calculate",
+        "Companies House deletes P&Ls after 1 day",
+        "Only charities have profits"
+       ],
+       "answer": "Small companies currently do not have to file their profit and loss account at Companies House",
+       "explain": "The Companies House guide says small companies currently do not have to deliver a copy of the directors' report or P&L."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "You checked a prospective supplier on Companies House and noticed its accounts are overdue and it is a micro-entity with no P&L filed. What do you do before signing off?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Depreciation, impairments and asset registers",
+     "minutes": 50,
+     "outcomes": [
+      "Explain depreciation in plain English and distinguish it from cash spent.",
+      "Explain why Green Book 2026 treats depreciation differently in the financial case vs economic appraisal.",
+      "Calculate straight-line depreciation and net book value.",
+      "Describe impairment and why asset registers protect public and corporate budgets."
+     ],
+     "keyTerms": [
+      {
+       "term": "Depreciation",
+       "definition": "An accounting allowance that spreads the loss in value of a fixed asset over its useful life (Green Book 2026)."
+      },
+      {
+       "term": "Useful life",
+       "definition": "In this course: the period over which an organisation expects to use a fixed asset before replacing or retiring it; DHSC bodies must set appropriate useful lives (DHSC GAM 2026-27)."
+      },
+      {
+       "term": "Net book value (NBV)",
+       "definition": "In this course: an asset's cost or valuation minus accumulated depreciation to date."
+      },
+      {
+       "term": "Impairment",
+       "definition": "When an asset's value falls and its carrying value is reduced to the lower recoverable amount (Delegated Authority Guidance / DHSC GAM 2026-27)."
+      }
+     ],
+     "details": "## Why a £24,000 machine does not hit one year all at once\n\nHM Treasury's [The Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) defines depreciation clearly:\n\n- \"Depreciation is used in accounting to spread an allowance for loss in value of a fixed asset over its useful life.\"\n\nHowever, it also draws a crucial distinction for business cases:\n\n- \"This, however, is not a concept that matters in appraisal. Social costs are not spread over time, but occur when resources are consumed. Depreciation should, however, be included in the financial dimension of the proposal.\"\n\nWhy? In **economic appraisal**, the money/resource is used up when you buy or build the asset. In the **financial case / annual budget**, depreciation spreads the asset's wear-and-tear across the years it serves.\n\n### Straight-line depreciation formula\n\nCourse note: the simplest and most common method is **straight-line depreciation**:\n\n`Annual depreciation = (Cost − Residual value) ÷ Useful life (in years)`\n\n- **Cost:** purchase price (plus directly attributable set-up costs; in the NHS, including irrecoverable VAT).\n- **Residual value:** what you expect to sell it for at the end (often £0 for IT kit).\n- **Net book value (NBV):** `Cost − Accumulated depreciation`.\n\n### Asset lives, revaluations and impairment in the NHS\n\nThe [DHSC Group Accounting Manual 2026 to 2027](https://assets.publishing.service.gov.uk/media/6a1ef281b95db968c8f3bdaf/department-of-health-and-social-care-group-accounting-manual-2026-to-2027.pdf) requires that:\n\n- \"DHSC group bodies must adopt accounting policies setting appropriate useful lives for their assets.\"\n- \"DHSC group bodies must discuss any significant proposals to change asset lives with the relevant national body or the DHSC sponsor, to ensure that the budgeting implications have been considered.\"\n- \"Cost and cumulative depreciation balances must be carried forward, without adjustment, from year to year.\"\n\nAnd remember Module 1: under the [Consolidated Budgeting Guidance 2026-27](https://assets.publishing.service.gov.uk/media/69b287a5c8010d37b34e0038/Consolidated_Budgeting_Guidance_2026-27.pdf), depreciation and impairment are now scored in **RAME** (Resource Annually Managed Expenditure) rather than inside a separate RDEL ringfence.\n\n### When an asset breaks or loses value suddenly: impairment\n\nIf equipment is damaged, becomes obsolete or drops in recoverable value before its useful life ends, finance writes it down through an **impairment** — recognising that extra loss in value immediately instead of waiting for normal depreciation.\n\n## Why it matters for jobs\n\n- Budget holders often confuse *asset write-down* with *cash leaving the budget*. Understanding depreciation stops you from double-counting capital cash AND depreciation in a business case!\n- Course suggestion: keep a simple local inventory of laptops, scanners and specialist kit (serial number, location, purchase date, owner) so annual asset checks and loss reports take minutes.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Tag and log every capital asset on arrival (location, serial number, cost-centre owner) so finance's **asset register** stays accurate.\n2. Tell finance immediately if an asset is scrapped, stolen, donated or transferred to another ward — otherwise you carry phantom depreciation and risk audit queries.\n3. Remember: depreciation is **non-cash**, so it does *not* generate cash to buy a replacement.\n\n**In a corporate office:**\n\n1. Ask finance for the standard useful lives (e.g., laptops 3–4 years, furniture 5–10 years) when drafting a CapEx request.\n2. Include *both* cash CapEx (for cash flow) and annual depreciation (for P&L/OpEx impact) in your business case summary — never leave out depreciation when explaining profit impact.\n\n**German/EU angle:**\n\n- Course note: German accounting refers to depreciation as *Abschreibung* (or *AfA* in tax schedules). Straight-line (*lineare Abschreibung*) is standard; always use your employer's *Anlagenbuchhaltung* (fixed asset accounting) team's official useful-life table.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "A made-up diagnostics team buys a **£24,000** scanner with an expected **5-year useful life** and **£4,000 residual value**:\n\n- **Annual straight-line depreciation:** `(£24,000 − £4,000) ÷ 5 = £20,000 ÷ 5 = £4,000/year`.\n- **After Year 3:** Accumulated depreciation = `3 × £4,000 = £12,000`. Net book value (NBV) = `£24,000 − £12,000 = £12,000`.\n- **Impairment event in Year 3:** A newer model makes the scanner recoverable for only **£9,000**. Finance records an **impairment** of `£12,000 − £9,000 = £3,000`, reducing carrying value to **£9,000**.\n\nRemember: during normal operation, depreciation is a **non-cash accounting entry** — cash left the bank when the £24,000 scanner was bought.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "The Green Book (2026) — Depreciation",
+       "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Depreciation",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "DHSC Group Accounting Manual 2026 to 2027 (PDF)",
+       "url": "https://assets.publishing.service.gov.uk/media/6a1ef281b95db968c8f3bdaf/department-of-health-and-social-care-group-accounting-manual-2026-to-2027.pdf",
+       "source": "Department of Health and Social Care (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Revaluations and impairment",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Calculate straight-line depreciation and NBV",
+       "instructions": "A made-up office buys equipment for £15,000 with a £3,000 residual value and a 4-year useful life. Calculate: (1) annual straight-line depreciation, (2) accumulated depreciation after 2 years, (3) net book value after 2 years, and (4) impairment if the recoverable amount at end of Year 2 drops to £7,500.",
+       "doneWhen": "(1) £3,000/year; (2) £6,000; (3) £9,000; (4) £1,500 impairment.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does the Green Book (2026) define depreciation?",
+       "kind": "choice",
+       "options": [
+        "An accounting allowance to spread loss in value of a fixed asset over its useful life",
+        "A cash payment paid every month to the bank",
+        "A penalty for late filing",
+        "The VAT charged on stationery"
+       ],
+       "answer": "An accounting allowance to spread loss in value of a fixed asset over its useful life",
+       "explain": "Green Book (2026) says depreciation spreads an allowance for loss in value of a fixed asset over its useful life."
+      },
+      {
+       "question": "In a Green Book (2026) business case, where should depreciation be included?",
+       "kind": "choice",
+       "options": [
+        "In the financial dimension only, not in economic appraisal",
+        "In economic appraisal only, not in the financial dimension",
+        "Nowhere",
+        "Doubled in both places"
+       ],
+       "answer": "In the financial dimension only, not in economic appraisal",
+       "explain": "Green Book (2026) states depreciation is not a concept that matters in appraisal, but should be included in the financial dimension."
+      },
+      {
+       "question": "An asset costs £24,000, has a residual value of £4,000, and a 5-year useful life. What is its annual straight-line depreciation?",
+       "kind": "choice",
+       "options": [
+        "£4,000",
+        "£4,800",
+        "£5,600",
+        "£20,000"
+       ],
+       "answer": "£4,000",
+       "explain": "(£24,000 − £4,000) ÷ 5 = £4,000 per year."
+      },
+      {
+       "question": "What is net book value (NBV)?",
+       "kind": "choice",
+       "options": [
+        "Asset cost or valuation minus accumulated depreciation",
+        "Total annual sales minus wages",
+        "Monthly budget minus actual cash spent",
+        "Asset cost plus VAT"
+       ],
+       "answer": "Asset cost or valuation minus accumulated depreciation",
+       "explain": "NBV is the carrying value left after subtracting accumulated depreciation."
+      },
+      {
+       "question": "Why must DHSC group bodies discuss significant changes to asset useful lives with their national body or sponsor?",
+       "kind": "choice",
+       "options": [
+        "To ensure the budgeting implications have been considered",
+        "To avoid paying suppliers",
+        "Because useful lives must always be 100 years",
+        "To bypass procurement rules"
+       ],
+       "answer": "To ensure the budgeting implications have been considered",
+       "explain": "DHSC GAM 2026-27 para 4.193 says to discuss significant changes so budgeting implications are considered."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "A manager sees £4,000 of depreciation on their monthly statement and asks why they cannot use it to hire a temp. How do you explain it?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l4",
+     "title": "Pricing, overheads and full cost recovery",
+     "minutes": 55,
+     "outcomes": [
+      "Explain what full cost recovery means under Managing Public Money (April 2026).",
+      "Distinguish direct costs from overheads, and fixed costs from variable costs.",
+      "Calculate a simple full cost per unit and a break-even point.",
+      "Explain the basic public-sector competition rules around charging for services."
+     ],
+     "keyTerms": [
+      {
+       "term": "Full cost recovery",
+       "definition": "Setting a fee or charge to recover the full comprehensive cost of providing a service, including relevant overheads and non-cash items (Managing Public Money, Annex 6.1)."
+      },
+      {
+       "term": "Fixed vs variable costs",
+       "definition": "In this course: fixed costs stay broadly unchanged regardless of small volume changes (e.g., room hire, salaried trainer); variable costs rise with each extra unit or delegate (e.g., printed handbooks, refreshments)."
+      },
+      {
+       "term": "Break-even point",
+       "definition": "In this course: the volume at which total revenue equals total costs (zero profit, zero loss): Fixed costs ÷ (Price per unit − Variable cost per unit)."
+      },
+      {
+       "term": "Marginal cost",
+       "definition": "In this course: the extra cost of producing one more unit; MPM Annex 6.2 notes raw public data is normally licensed at marginal cost."
+      }
+     ],
+     "details": "## Charging fairly without hiding overheads\n\nWhenever a public body charges for a service — such as parking, training, certificates or value-added data — HM Treasury's [Managing Public Money (April 2026)](https://assets.publishing.service.gov.uk/media/69e0b17861d2e8e9b9e42e13/Managing_Public_Money_-_April_2026.pdf) Annex 6.1 sets the default rule:\n\n- \"With agreed exceptions, fees for services should generally be charged at cost, sometimes with an explicit additional element to match the returns of commercial competitors.\"\n- \"It is important that the calculation is comprehensive, including all relevant overheads and non-cash items.\"\n- Annex 6.1 gives concrete examples of financial objectives: \"full cost recovery; 70% of full cost plus a 30% public subsidy\".\n\n### Raw data vs value-added data (Annex 6.2)\n\nMPM Annex 6.2 distinguishes:\n\n- \"Raw data: license and charge at marginal cost.\"\n- \"Value added data and information supplied by trading funds: charge at full cost including an appropriate rate of return where this is permitted under the re-use regulations\".\n\n### Watch competition law (Annex 6.3)\n\nIf a public service competes with private suppliers, MPM Annex 6.3 warns that the **Competition Act 1998** prohibits unfair competition, including:\n\n- \"very high prices that may exploit market power\"\n- \"very low prices that may exclude competitors\"\n- \"differential prices (or other terms and conditions of service) for the same product to different customers (except for objective reasons such as differences in quality or quantity) that distort competition\"\n\n## Cost behaviour and break-even (standard finance maths)\n\nCourse note: to test whether a fee or project covers its costs, split expenses into **fixed** and **variable**:\n\n- **Total cost** = `Fixed costs + (Variable cost per unit × Number of units)`\n- **Contribution per unit** = `Price per unit − Variable cost per unit` (what each unit contributes toward fixed costs)\n- **Break-even volume** = `Fixed costs ÷ Contribution per unit`\n\n## Why it matters for jobs\n\n- Teams that price a workshop, clinic or internal recharge using *only* direct materials lose money quietly because they forgot staff time, IT, room hire and depreciation.\n- Course suggestion: whenever someone asks *How much does this service cost to run?*, show **direct costs**, **overheads**, **variable cost per unit** and **assumed volume** separately so leaders see how sensitive the unit cost is if demand drops.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Check with finance before offering any paid external course, room hire or data service — statutory powers and MPM/MPMNI rules govern charging.\n2. Include staff on-costs, IT, accommodation and non-cash items when estimating full cost (not just tea and handouts).\n3. Clearly label any deliberate subsidy (e.g., 70% recovered, 30% funded) in the business case.\n\n**In a corporate office:**\n\n1. Calculate **contribution per unit** before approving discounts — a small discount on a tight margin raises break-even volume sharply.\n2. Review fixed overhead allocations quarterly so growing teams carry a fair share.\n3. Test break-even at a **pessimistic volume** (e.g., 75% of target sales) before launching a new service.\n\n**German/EU angle:**\n\n- Course note: German *Kosten- und Leistungsrechnung* (cost accounting) separates *Fixkosten* (fixed costs), *variable Kosten* (variable costs), *Deckungsbeitrag* (contribution margin) and *Vollkostenrechnung* (full cost accounting). The break-even formula is identical.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "A made-up NHS training hub plans a one-year external workshop programme expecting **200 delegates**:\n\n- **Fixed costs:** Trainer salary allocation **£18,000** + Room & IT **£6,000** + Central overheads & non-cash items **£6,000** = **£30,000**.\n- **Variable cost per delegate:** Printed handbook & refreshments = **£25/delegate**.\n- **Total cost at 200 delegates:** `£30,000 + (£25 × 200) = £35,000`.\n- **Full cost per delegate:** `£35,000 ÷ 200 = £175`.\n\nCompare three pricing options:\n\n1. **Full cost recovery (£175):** Contribution = `£175 − £25 = £150`. Break-even = `£30,000 ÷ £150 = 200 delegates`.\n2. **70% recovery + 30% subsidy (£122.50):** Recovers `70% × £175 = £122.50`; requires a £52.50/delegate subsidy (matches the 70%/30% example style in MPM Annex 6.1).\n3. **Commercial benchmark (£225, where permitted):** Contribution = `£225 − £25 = £200`. Break-even = `£30,000 ÷ £200 = 150 delegates`.\n\nResult: if only 150 delegates turn up and you charged £175, the programme leaves a **£7,500 shortfall** (`£33,750 cost − £26,250 income`). Knowing break-even prevents silent deficits!",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Managing Public Money (April 2026, PDF) — Chapter 6 & Annex 6.1–6.3",
+       "url": "https://assets.publishing.service.gov.uk/media/69e0b17861d2e8e9b9e42e13/Managing_Public_Money_-_April_2026.pdf",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Measuring the full cost of a service",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Calculate full cost and break-even",
+       "instructions": "A made-up service has £12,000 fixed costs (including overheads) and £20 variable cost per customer. (1) What is total cost and full cost per customer at 100 customers? (2) If price is £140 per customer, what is contribution per customer and break-even volume? (3) If price is £100, what is the new break-even volume?",
+       "doneWhen": "(1) Total cost £14,000, full cost £140/customer. (2) Contribution £120, break-even 100 customers. (3) Contribution £80, break-even 150 customers.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to MPM Annex 6.1, what must a full-cost calculation include?",
+       "kind": "choice",
+       "options": [
+        "All relevant overheads and non-cash items",
+        "Only direct printing and tea costs",
+        "Only cash paid in March",
+        "Only staff bonuses"
+       ],
+       "answer": "All relevant overheads and non-cash items",
+       "explain": "Paragraph A6.1.4 states the calculation must be comprehensive, including all relevant overheads and non-cash items."
+      },
+      {
+       "question": "What is the norm in MPM Annex 6.2 for charging raw public data?",
+       "kind": "choice",
+       "options": [
+        "License and charge at marginal cost",
+        "Charge ten times full cost",
+        "Never release raw data",
+        "Auction it to one bidder"
+       ],
+       "answer": "License and charge at marginal cost",
+       "explain": "Paragraph A6.2.9 gives the norm for raw data as license and charge at marginal cost."
+      },
+      {
+       "question": "Which unfair pricing practice is listed as disallowed under the Competition Act 1998 in MPM Annex 6.3?",
+       "kind": "choice",
+       "options": [
+        "Very low prices that may exclude competitors",
+        "Charging the same transparent price to everyone",
+        "Covering overheads",
+        "Publishing a fee schedule"
+       ],
+       "answer": "Very low prices that may exclude competitors",
+       "explain": "Annex 6.3 lists very high prices, very low exclusionary prices, and unjustified differential prices."
+      },
+      {
+       "question": "Fixed costs are £30,000, variable cost is £25 per unit, and price is £225 per unit. What is the break-even volume?",
+       "kind": "choice",
+       "options": [
+        "150 units",
+        "200 units",
+        "120 units",
+        "300 units"
+       ],
+       "answer": "150 units",
+       "explain": "Contribution = £225 − £25 = £200. Break-even = £30,000 ÷ £200 = 150 units."
+      },
+      {
+       "question": "What happens to the break-even volume if you cut the selling price while fixed and variable costs stay unchanged?",
+       "kind": "choice",
+       "options": [
+        "Break-even volume goes UP (you must sell more units)",
+        "Break-even volume goes DOWN",
+        "Break-even stays unchanged",
+        "Fixed costs become zero"
+       ],
+       "answer": "Break-even volume goes UP (you must sell more units)",
+       "explain": "Lower price reduces contribution per unit, so more units are needed to cover fixed costs."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d4",
+       "question": "A colleague suggests pricing a paid workshop at £30 because 'the handouts only cost £25'. What two cost categories are missing, and what risk does underpricing create?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 30,
+     "details": "This test covers financial statements across UK corporate, NHS and German contexts, Companies House size thresholds and audit rules, depreciation and impairments, and pricing, overheads and full cost recovery. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 2 capstone: one-page supplier and service check",
+       "instructions": "Prepare a one-page financial brief using made-up data: (1) map P&L, balance sheet and cash flow to their NHS/DHSC and German HGB names; (2) check a made-up private supplier (turnover £8m, balance sheet £4m, 30 staff, period start 1 May 2025, year-end 31 Dec 2025) for size class, filing deadline and whether a P&L must be filed; (3) calculate straight-line depreciation and Year 2 NBV for a £18,000 asset with £2,000 residual value and 4-year life; and (4) calculate full cost and break-even for a service with £20,000 fixed costs, £40 variable cost per user, and price £140.",
+       "doneWhen": "All four parts are accurate: Small company, 9-month deadline (30 Sep 2026), P&L currently not required; £4,000/yr depreciation and £10,000 Year 2 NBV; break-even 200 users (full cost £140 at 200 users).",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which document is a snapshot of assets and liabilities at the end of an accounting period?",
+       "kind": "choice",
+       "options": [
+        "Balance sheet",
+        "Profit and loss account",
+        "Cash flow forecast",
+        "Budget profile"
+       ],
+       "answer": "Balance sheet",
+       "explain": "The balance sheet captures financial position at the period end.",
+       "topic": "Profit and loss, balance sheets and cash flow"
+      },
+      {
+       "question": "In DHSC/NHS accounts, what does SoCNE stand for?",
+       "kind": "choice",
+       "options": [
+        "Statement of Comprehensive Net Expenditure",
+        "Schedule of Cash Net Estimates",
+        "Standard of Capital Net Equity",
+        "Summary of Contract Numbers"
+       ],
+       "answer": "Statement of Comprehensive Net Expenditure",
+       "explain": "SoCNE is the NHS/DHSC equivalent of the P&L / income statement.",
+       "topic": "Profit and loss, balance sheets and cash flow"
+      },
+      {
+       "question": "Under § 242 HGB, which German document equals the profit and loss account?",
+       "kind": "choice",
+       "options": [
+        "Gewinn- und Verlustrechnung (GuV)",
+        "Bilanz",
+        "Umsatzsteuer-Voranmeldung",
+        "Eröffnungsbilanz"
+       ],
+       "answer": "Gewinn- und Verlustrechnung (GuV)",
+       "explain": "§ 242 Abs. 2 HGB defines the GuV as the comparison of expenses and income.",
+       "topic": "Profit and loss, balance sheets and cash flow"
+      },
+      {
+       "question": "What does § 238 HGB require regarding business transactions?",
+       "kind": "choice",
+       "options": [
+        "They must be traceable from origin to settlement",
+        "They may be kept only in memory",
+        "They only need recording every five years",
+        "They apply only to banks"
+       ],
+       "answer": "They must be traceable from origin to settlement",
+       "explain": "§ 238 Abs. 1 HGB requires transactions to be traceable in their origin and settlement.",
+       "topic": "Profit and loss, balance sheets and cash flow"
+      },
+      {
+       "question": "Why must a director's printed name appear next to their signature on a UK balance sheet?",
+       "kind": "choice",
+       "options": [
+        "Companies House requires it even if the signature is legible",
+        "Only if the company is listed on the stock market",
+        "Only for public sector bodies",
+        "It is optional"
+       ],
+       "answer": "Companies House requires it even if the signature is legible",
+       "explain": "The Companies House guide warns accounts can be rejected without the printed name.",
+       "topic": "Profit and loss, balance sheets and cash flow"
+      },
+      {
+       "question": "For periods beginning on or after 6 April 2025, what is the micro-entity turnover limit?",
+       "kind": "choice",
+       "options": [
+        "No more than £1 million",
+        "No more than £632,000",
+        "No more than £15 million",
+        "No more than £500,000"
+       ],
+       "answer": "No more than £1 million",
+       "explain": "Micro-entity turnover rose to £1 million from 6 April 2025.",
+       "topic": "Company size, audit rules and reading filed accounts"
+      },
+      {
+       "question": "For periods beginning on or after 6 April 2025, what is the small company balance sheet total limit?",
+       "kind": "choice",
+       "options": [
+        "No more than £7.5 million",
+        "No more than £5.1 million",
+        "No more than £500,000",
+        "No more than £15 million"
+       ],
+       "answer": "No more than £7.5 million",
+       "explain": "The small company balance sheet total threshold is £7.5 million from 6 April 2025.",
+       "topic": "Company size, audit rules and reading filed accounts"
+      },
+      {
+       "question": "What is the Companies House filing deadline for a public company after its accounting reference date?",
+       "kind": "choice",
+       "options": [
+        "6 months",
+        "9 months",
+        "12 months",
+        "1 month"
+       ],
+       "answer": "6 months",
+       "explain": "Public companies have 6 months; private companies have 9 months.",
+       "topic": "Company size, audit rules and reading filed accounts"
+      },
+      {
+       "question": "How can you check a UK supplier's filing status and accounts without paying?",
+       "kind": "choice",
+       "options": [
+        "GOV.UK 'Get information about a company' (Companies House)",
+        "Calling HM Treasury",
+        "Checking social media comments",
+        "There is no free public register"
+       ],
+       "answer": "GOV.UK 'Get information about a company' (Companies House)",
+       "explain": "GOV.UK provides free public lookup of filed company records.",
+       "topic": "Company size, audit rules and reading filed accounts"
+      },
+      {
+       "question": "What does 'abridged accounts' mean in the Companies House guide?",
+       "kind": "choice",
+       "options": [
+        "A balance sheet (and optionally P&L) with a sub-set of the information in full accounts",
+        "Accounts written without numbers",
+        "Accounts exempt from all signatures",
+        "Only cash receipts"
+       ],
+       "answer": "A balance sheet (and optionally P&L) with a sub-set of the information in full accounts",
+       "explain": "Abridged accounts disclose a sub-set of the information in full accounts.",
+       "topic": "Company size, audit rules and reading filed accounts"
+      },
+      {
+       "question": "Is depreciation a cash expense leaving the bank account each year?",
+       "kind": "choice",
+       "options": [
+        "No — it is a non-cash accounting allowance",
+        "Yes, paid to HMRC",
+        "Yes, paid to the supplier yearly",
+        "Only for laptops"
+       ],
+       "answer": "No — it is a non-cash accounting allowance",
+       "explain": "Cash leaves when the asset is purchased; depreciation spreads its loss in value over its useful life.",
+       "topic": "Depreciation, impairments and asset registers"
+      },
+      {
+       "question": "An equipment purchase costs £15,000, residual value £3,000, useful life 4 years. What is Year 2 NBV?",
+       "kind": "choice",
+       "options": [
+        "£9,000",
+        "£6,000",
+        "£12,000",
+        "£7,500"
+       ],
+       "answer": "£9,000",
+       "explain": "Depreciation = £3,000/yr; after 2 years accumulated = £6,000; NBV = £15,000 − £6,000 = £9,000.",
+       "topic": "Depreciation, impairments and asset registers"
+      },
+      {
+       "question": "What is an impairment?",
+       "kind": "choice",
+       "options": [
+        "Reducing an asset's carrying value when its recoverable value falls",
+        "Buying an extra spare part",
+        "Increasing a budget line",
+        "Reversing an accrual"
+       ],
+       "answer": "Reducing an asset's carrying value when its recoverable value falls",
+       "explain": "Impairment writes an asset down to its lower recoverable amount.",
+       "topic": "Depreciation, impairments and asset registers"
+      },
+      {
+       "question": "Why does the Green Book (2026) exclude depreciation from economic appraisal?",
+       "kind": "choice",
+       "options": [
+        "Social costs occur when resources are consumed, rather than being spread over time",
+        "Because public buildings never wear out",
+        "Because depreciation is illegal",
+        "Only private firms depreciate"
+       ],
+       "answer": "Social costs occur when resources are consumed, rather than being spread over time",
+       "explain": "Green Book (2026) puts depreciation in the financial dimension, not economic appraisal.",
+       "topic": "Depreciation, impairments and asset registers"
+      },
+      {
+       "question": "Why is an accurate local asset register important for a budget holder?",
+       "kind": "choice",
+       "options": [
+        "It prevents carrying phantom assets/depreciation after kit is scrapped or transferred",
+        "It replaces all staff appraisals",
+        "It eliminates VAT",
+        "It allows skipping purchase orders"
+       ],
+       "answer": "It prevents carrying phantom assets/depreciation after kit is scrapped or transferred",
+       "explain": "Updating disposals and transfers keeps accounts accurate and audit-ready.",
+       "topic": "Depreciation, impairments and asset registers"
+      },
+      {
+       "question": "Under MPM Annex 6.1, fees for public services should generally be set to recover what?",
+       "kind": "choice",
+       "options": [
+        "Full cost (including relevant overheads and non-cash items)",
+        "Direct materials only",
+        "Half of staff pay",
+        "Zero"
+       ],
+       "answer": "Full cost (including relevant overheads and non-cash items)",
+       "explain": "Annex 6.1 sets comprehensive full cost recovery as the general norm, with agreed exceptions.",
+       "topic": "Pricing, overheads and full cost recovery"
+      },
+      {
+       "question": "What example of a mixed financial objective does MPM Annex 6.1 give?",
+       "kind": "choice",
+       "options": [
+        "70% of full cost plus a 30% public subsidy",
+        "200% profit margin on essentials",
+        "10% of printing cost",
+        "Flat £1 fee"
+       ],
+       "answer": "70% of full cost plus a 30% public subsidy",
+       "explain": "Paragraph A6.1.2 uses 70% of full cost plus a 30% public subsidy as an example objective.",
+       "topic": "Pricing, overheads and full cost recovery"
+      },
+      {
+       "question": "Which pricing method does MPM Annex 6.2 give as the norm for licensing raw public data?",
+       "kind": "choice",
+       "options": [
+        "Marginal cost",
+        "Full commercial markup",
+        "Auction only",
+        "50% of turnover"
+       ],
+       "answer": "Marginal cost",
+       "explain": "Annex 6.2 says raw data is normally licensed and charged at marginal cost.",
+       "topic": "Pricing, overheads and full cost recovery"
+      },
+      {
+       "question": "Fixed costs are £12,000, variable cost is £20/unit, and price is £140/unit. What is the break-even volume?",
+       "kind": "choice",
+       "options": [
+        "100 units",
+        "120 units",
+        "86 units",
+        "600 units"
+       ],
+       "answer": "100 units",
+       "explain": "Contribution = £140 − £20 = £120; break-even = £12,000 ÷ £120 = 100 units.",
+       "topic": "Pricing, overheads and full cost recovery"
+      },
+      {
+       "question": "Which UK law is cited in MPM Annex 6.3 against unfair public-sector pricing that distorts competition?",
+       "kind": "choice",
+       "options": [
+        "Competition Act 1998",
+        "Companies Act 2006",
+        "Fraud Act 2006",
+        "VAT Act 1994"
+       ],
+       "answer": "Competition Act 1998",
+       "explain": "Annex 6.3 cites the Competition Act 1998.",
+       "topic": "Pricing, overheads and full cost recovery"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

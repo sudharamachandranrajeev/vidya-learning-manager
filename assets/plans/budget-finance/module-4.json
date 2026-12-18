@@ -1,0 +1,871 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Finance basics for budget holders",
+  "goal": "Read, hold, forecast and govern a workplace budget confidently across NHS/HSC, UK public sector, corporate and German/EU settings — from revenue vs capital and month-end accruals to financial statements, delegations, fraud awareness, Green Book appraisal and VAT.",
+  "overview": {
+   "job": "Budget holder, service coordinator, team lead, project officer or operations manager in NHS/HSC, UK public sector, corporate or German/EU organisations",
+   "personSpec": [
+    "Distinguishes revenue from capital (RDEL/CDEL/AME and OpEx/CapEx) and profiles a budget across the year",
+    "Reads variance reports, calculates run rates and prepares realistic year-end forecasts",
+    "Applies month-end accruals, prepayments and commitments so spending sits in the right period",
+    "Reads profit and loss accounts, balance sheets, cash flow statements and Companies House filings",
+    "Applies public accountability standards, delegations, segregation of duties, audit trails and fraud checks",
+    "Tests business cases with Green Book discounting (NPV), sensitivity and switching values, and handles UK and German/EU VAT correctly"
+   ],
+   "entryLevel": "No accounting qualification needed. Experience with spreadsheets, ordering or admin tracking helps.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Ask your finance partner to walk you through one monthly budget pack, check your employer's scheme of delegation and standing financial instructions, and practise building a one-page forecast and sensitivity check using made-up numbers.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "4. Value for money, business cases and cross-border basics",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module equips budget holders to test spending proposals and handle VAT across borders: HM Treasury's Green Book (2026) discounting and Net Present Social Value (using the updated 3.00% STPR discount rate), optimism bias, contingency, sensitivity, switching values and simple payback, UK VAT basics including HMRC's Contracted Out Services refund rules for NHS/public bodies, and German/EU finance basics covering EU VAT rates, § 12 and § 14 UStG (including E-Rechnung), § 146 and § 147 AO (updated 8-year invoice retention), and HGB principles. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m4-l1",
+     "title": "Economic appraisal, discounting and NPV (Green Book 2026)",
+     "minutes": 55,
+     "outcomes": [
+      "Explain why future costs and benefits are discounted to present value.",
+      "Recall the updated Green Book (2026) Social Time Preference Rate (STPR): 3.00%, 2.50% and 2.25%.",
+      "Contrast the economic case and financial case using Green Book Table 9.",
+      "Calculate Present Value, Net Present Social Value (NPSV) and Benefit-Cost Ratio (BCR) for a simple option."
+     ],
+     "keyTerms": [
+      {
+       "term": "Discounting",
+       "definition": "Converting future social costs and benefits into 'present value' terms using a discount factor so multi-year options can be compared consistently (Green Book 2026)."
+      },
+      {
+       "term": "STPR (Social Time Preference Rate)",
+       "definition": "The Green Book (2026) real discount rate: 3.00% for years 1–30, 2.50% for years 31–75, and 2.25% for year 76 onwards."
+      },
+      {
+       "term": "Net Present Social Value (NPSV)",
+       "definition": "PVB minus PVC: the difference between total monetisable social benefits and total monetisable social costs, both in real present-value terms (Green Book 2026, Table 10)."
+      },
+      {
+       "term": "Benefit-Cost Ratio (BCR)",
+       "definition": "PVB divided by PVC: the monetisable social benefits generated for each pound sterling of monetisable social costs (Green Book 2026, Table 10)."
+      },
+      {
+       "term": "Real vs nominal terms",
+       "definition": "Real terms exclude general inflation; nominal terms include inflation. The STPR is a real rate and must only be applied to real values (Green Book 2026)."
+      }
+     ],
+     "details": "## Why £1,000 today is worth more than £1,000 in five years\n\nHM Treasury's [The Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) explains the idea behind discounting cleanly:\n\n- \"Discounting is based on the concept of social time preference: people generally prefer to receive benefits sooner and incur costs later. This means that social costs and social benefits, which occur later in time, are given less weight than costs or benefits that occur sooner.\"\n\n### Updated 2026 discount rates (do NOT use old 3.5% notes!)\n\nOlder textbooks and blog posts still quote 3.5%. The **Green Book (2026)** sets the updated **Social Time Preference Rate (STPR)**:\n\n- \"It is set at 3.00% in real terms for years 1 to 30 of an appraisal. It is 2.50% for years 31 to 75, and then 2.25% for year 76 onwards.\"\n- **Crucial rule:** \"Discounting is distinct from adjusting for inflation. The STPR is a real discount rate and must be applied only to values expressed in real terms, meaning that the effects of general inflation have already been removed.\" Do **not** add inflation and the discount rate together!\n- **Past costs:** \"Discounting should not be applied retrospectively to costs and benefits that have already occurred.\"\n\nHere are the **Table 8** discount factors from the Green Book (2026) for Years 0 to 5 (`1 ÷ 1.03^year`):\n\n| Year | 0 | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| **Discount factor (3.00%)** | **1.000** | **0.9709** | **0.9426** | **0.9151** | **0.8885** | **0.8626** |\n\nIn Table 8, £1,000 of real social benefits in Year 5 is worth **£863** in present-value terms.\n\n## Economic case vs Financial case (Table 9)\n\nCourse note: *Corporate essentials and workplace awareness* introduces the Five Case Model; *Conscious decision-making at work* covers options filtering. Here is the exact **Green Book (2026) Table 9** distinction every budget holder should know:\n\n| Economic case | Financial case |\n|---|---|\n| Real terms (excluding inflation) | Nominal terms (including inflation) |\n| Discounted using the STPR | Not discounted |\n| Economic transfers can be included or excluded | Always includes economic transfers |\n| Includes wider social costs and benefits | Excludes wider social costs and benefits |\n\n## Core summary metrics (Table 10)\n\n- **NPSV** = `PVB − PVC` (total monetisable social benefits minus costs, both in present-value real terms).\n- **BCR** = `PVB ÷ PVC` (social return per £1 of monetisable social cost).\n- **RPSC** (Return on public sector cost) = `(PVB − PVCnon-public) ÷ PVCpublic`.\n- **NPUC** (Net present unit cost, used when benefits are quantifiable but not monetisable) = `Quantifiable social benefits ÷ PVC`.\n\n*(Course note: in corporate finance, managers use **NPV** — Net Present Value — discounting cash flows at the company's own cost of capital / hurdle rate rather than the public-sector STPR.)*\n\n## Why it matters for jobs\n\n- Quoting the current **3.00%** Green Book (2026) STPR — and knowing never to add inflation to a real discount rate — shows sharp, up-to-date analytical skill in NHS/public-sector business cases.\n- Course suggestion: keep a tiny Excel/Calc template with Years 0–5, real cash flows, discount factors and `=SUM(...)` totals so you can sanity-check business cases in minutes.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Separate your **financial case** (nominal budgets, DEL/AME, VAT, depreciation) from your **economic case** (real terms, STPR-discounted, wider benefits, no depreciation).\n2. Never invent benefits without noting the assumption and source.\n3. Remember: a **single summary metric** never replaces professional judgement (see Lesson 2).\n\n**In a corporate office:**\n\n1. Ask finance what **discount rate / hurdle rate** the company uses for CapEx business cases (corporate rates are normally higher than 3.00%).\n2. Clearly state whether future savings are in **real** (today's prices) or **nominal** (inflated) pounds.\n\n**German/EU angle:**\n\n- Course note: German public-sector projects use *Wirtschaftlichkeitsuntersuchungen* (value-for-money appraisals, *Kapitalwertmethode* = NPV method) with federal discount rates published by the Federal Ministry of Finance — check the relevant ministry's current rate before building a German case.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "A made-up service proposes spending **£100,000** in Year 0 on digital booking automation, with **£4,000/yr** ongoing real costs and **£30,000/yr** real benefits over Years 1–5 (using Green Book Table 8 3.00% discount factors):\n\n| Year | Factor | Benefit (PV) | Cost (PV) |\n|---|---|---|---|\n| 0 | 1.000 | £0 | £100,000 |\n| 1 | 0.9709 | £29,127 | £3,884 |\n| 2 | 0.9426 | £28,278 | £3,770 |\n| 3 | 0.9151 | £27,453 | £3,660 |\n| 4 | 0.8885 | £26,655 | £3,554 |\n| 5 | 0.8626 | £25,878 | £3,450 |\n| **Total** | | **PVB = £137,391** | **PVC = £118,319** *(rounded from exact sums)* |\n\n- **NPSV** = `£137,391 − £118,319 = +£19,072` (positive!).\n- **BCR** = `£137,391 ÷ £118,319 = 1.16` (£1.16 of monetisable benefit per £1 of cost).\n\n*(Note: Year 1–5 cost PVs shown rounded to nearest pound sum to £118,318; exact unrounded sum is £118,318.80, rounding to **£118,319**. Always keep unrounded formulas in spreadsheets and round only for display!)*",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "The Green Book (2026) — Discounting & Summary metrics",
+       "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 25,
+       "section": "Discounting",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Discount a 3-year option using STPR 3.00%",
+       "instructions": "Using Green Book Table 8 factors (Y0 1.000, Y1 0.9709, Y2 0.9426, Y3 0.9151), calculate PVB, PVC, NPSV and BCR for a made-up option costing £50,000 in Y0 (no ongoing costs) that delivers £20,000/yr real benefits in Years 1–3.",
+       "doneWhen": "PVB = £56,572 (£19,418 + £18,852 + £18,302); PVC = £50,000; NPSV = +£6,572; BCR = 1.13.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the Green Book (2026) Social Time Preference Rate (STPR) for years 1 to 30?",
+       "kind": "choice",
+       "options": [
+        "3.00% in real terms",
+        "3.50% in real terms",
+        "5.00% in nominal terms",
+        "1.00% in nominal terms"
+       ],
+       "answer": "3.00% in real terms",
+       "explain": "The Green Book (2026) sets STPR at 3.00% in real terms for years 1–30 (2.50% yrs 31–75, 2.25% yr 76+)."
+      },
+      {
+       "question": "How should general inflation be handled alongside the Green Book STPR?",
+       "kind": "choice",
+       "options": [
+        "Remove inflation first (real terms), then apply STPR — never add the two rates together",
+        "Add the inflation rate and STPR together",
+        "Ignore inflation forever",
+        "Multiply the rates together"
+       ],
+       "answer": "Remove inflation first (real terms), then apply STPR — never add the two rates together",
+       "explain": "Green Book (2026) warns adding inflation and discount rate produces a mathematically incorrect result."
+      },
+      {
+       "question": "In Table 9 of the Green Book (2026), how are costs and benefits presented in the financial case?",
+       "kind": "choice",
+       "options": [
+        "In nominal terms (including inflation), not discounted",
+        "In real terms, discounted at 3.00%",
+        "In real terms, with wider social benefits",
+        "Excluded completely"
+       ],
+       "answer": "In nominal terms (including inflation), not discounted",
+       "explain": "Table 9 shows the financial case uses nominal terms and is not discounted."
+      },
+      {
+       "question": "What is the formula for Benefit-Cost Ratio (BCR) in Green Book Table 10?",
+       "kind": "choice",
+       "options": [
+        "PVB ÷ PVC",
+        "PVB − PVC",
+        "PVC ÷ PVB",
+        "PVB + PVC"
+       ],
+       "answer": "PVB ÷ PVC",
+       "explain": "BCR is PVB divided by PVC — monetisable benefit per £1 of cost."
+      },
+      {
+       "question": "Should discounting be applied retrospectively to costs that have already occurred?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, always",
+        "Only for capital costs",
+        "Only for VAT"
+       ],
+       "answer": "No",
+       "explain": "Green Book (2026) says discounting should not be applied retrospectively to past costs and benefits."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d1",
+       "question": "A colleague pulls a 2021 template using a 3.5% discount rate and adds 2% inflation to make 5.5%. Explain the two corrections you would make.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l2",
+     "title": "Optimism bias, contingency, sensitivity and switching values",
+     "minutes": 50,
+     "outcomes": [
+      "Explain optimism bias, contingency and the three types of risk cost in Green Book (2026).",
+      "Explain why a BCR threshold alone should never be used to reject a proposal.",
+      "Calculate a simple payback period and explain its main blind spot.",
+      "Run a basic sensitivity check and explain what a switching value tells decision makers."
+     ],
+     "keyTerms": [
+      {
+       "term": "Optimism bias",
+       "definition": "The demonstrated systematic tendency for practitioners to be over-optimistic about key assumptions such as costs, benefits or project duration (Green Book 2026)."
+      },
+      {
+       "term": "Contingency",
+       "definition": "An allowance in the financial dimension to cover residual risks (remaining optimism bias plus unprevented risk), converted into nominal prices (Green Book 2026)."
+      },
+      {
+       "term": "Sensitivity analysis",
+       "definition": "Testing how changes in key assumptions (such as input costs or demand) affect the results of a proposal (Green Book 2026)."
+      },
+      {
+       "term": "Switching value",
+       "definition": "The value a key variable would need to change to such that an option stops representing value for money (e.g., where NPSV turns negative) (Green Book 2026)."
+      },
+      {
+       "term": "Simple payback period",
+       "definition": "In this course: initial upfront cost divided by annual net undiscounted cash saving — how long it takes to earn back the outlay (standard finance rule of thumb)."
+      }
+     ],
+     "details": "## Why real projects almost always cost more and take longer\n\nHM Treasury's [The Green Book (2026)](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) highlights **optimism bias**:\n\n- \"The capital costs and operating costs of interventions are typically higher in reality than practitioners originally anticipated.\"\n- \"The social benefits of an intervention are typically lower in reality than practitioners originally anticipated.\"\n- \"The time taken to deliver an intervention is typically longer in reality than practitioners originally anticipated.\"\n\nBecause of this, practitioners must adjust estimates explicitly at the outset (increasing costs/duration and reducing benefits) and separate **three types of risk costs**:\n\n1. **Impact costs:** costs incurred when a risk materialises (e.g., service loss during an outage).\n2. **Correction costs:** costs of fixing it (e.g., bringing a system back online).\n3. **Prevention costs:** costs of measures to lower the risk (e.g., extra resilience) — included in core proposal costs.\n\n**Contingency** covers *residual* risk (remaining optimism bias plus unprevented risk) in nominal prices — and the Green Book notes organisations typically do **not** hand contingency straight to the project team to spend, because government self-insures.\n\n## Never blindly reject on a single BCR number\n\nThe Green Book (2026) gives a sharp warning that protects thoughtful budget holders:\n\n- \"Practitioners should not make judgements on value for money using BCR thresholds. In other words, practitioners should not reject a proposal simply because it has a BCR less than a particular value (e.g. below two). This practice incorrectly assumes that a BCR on its own can provide a comprehensive assessment of value for money.\"\n- \"A proposal with a BCR of less than one may still represent value for money. It may have a low BCR but significant unmonetisable benefits.\"\n\n## Sensitivity, switching values and simple payback\n\n- **Sensitivity analysis:** asks *What if costs are 20% higher or benefits are 20% lower?*\n- **Switching value:** finds the exact breaking point where NPSV hits zero (or another option overtakes the preferred option). Green Book says practitioners should **at a minimum** calculate sensitivity and switching values for the preferred option.\n- **Simple payback period** *(Course note — standard corporate finance formula, not a Green Book metric)*: `Initial cost ÷ Annual net cash saving`. Easy to explain in meetings, but **ignores both discounting and everything that happens after payback** — so never use payback alone!\n\n## Why it matters for jobs\n\n- Presenting a *central estimate + downside test + switching value* makes your business cases sound senior and trustworthy — leaders know real life rarely matches the single optimistic number!\n- Course note: see *Conscious decision-making at work* for wider decision-bias tools and multi-criteria scoring.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Always test your preferred option under a **cost-overrun** and **lower-benefit** scenario before presenting to a board or panel.\n2. List non-monetisable benefits (patient safety, staff wellbeing, equity) clearly alongside any BCR.\n3. Keep contingency ringfenced above the project team rather than adding it into the core PO budget.\n\n**In a corporate office:**\n\n1. Pair **simple payback** (for quick board intuition) with **NPV** (so time value of money is not ignored).\n2. State clearly what assumption would break the business case (your switching value).\n\n**German/EU angle:**\n\n- Course note: German *Controlling* teams routinely ask for *Best-Case / Base-Case / Worst-Case* (*Szenarioanalyse*) plus *Amortisationsdauer* (payback period) alongside *Kapitalwert* (NPV).\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "Returning to Lesson 1's made-up automation case (**£100,000** upfront, **£4,000/yr** ongoing cost, **£30,000/yr** benefit, Years 1–5):\n\n1. **Simple payback (undiscounted):** Net annual cash saving = `£30,000 − £4,000 = £26,000/yr`. Payback = `£100,000 ÷ £26,000 = 3.85 years` (just under 3 years 11 months).\n2. **Downside sensitivity (−20% benefits):** Benefits fall from £30,000 to **£24,000/yr**. PVB drops from £137,391 to **£109,913**. With PVC still £118,319, **NPSV flips negative to −£8,406!**\n3. **Switching value (where NPSV = 0):** Benefits can drop only until `PVB = PVC` (`£118,319 ÷ £137,391 = 86.1%`), meaning a **13.9% drop in benefits** wipes out the positive NPSV.\n\nResult: the base case looks good (+£19,072), **but** it is sensitive — a 14% shortfall in real benefits flips it negative. A sensible budget holder pilots the tool first or strengthens benefit tracking before rolling it out everywhere!",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "The Green Book (2026) — Optimism bias, Sensitivity & Switching values",
+       "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Sensitivity analysis and switching values",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Run a payback and switching check",
+       "instructions": "A made-up project costs £80,000 upfront with £20,000/yr net undiscounted saving (ignore ongoing costs). (1) What is simple payback? (2) If the central PVB is £100,000 and PVC is £80,000 (NPSV +£20,000), by what percentage can PVB drop before NPSV hits zero (the switching value)?",
+       "doneWhen": "(1) Payback = 4.0 years (£80,000 ÷ £20,000). (2) PVB can drop by £20,000 ÷ £100,000 = 20% before NPSV = £0.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to Green Book (2026), what does optimism bias typically do to project estimates?",
+       "kind": "choice",
+       "options": [
+        "Real costs and durations are higher/longer and benefits are lower than originally anticipated",
+        "Costs are always lower than anticipated",
+        "Benefits always double automatically",
+        "Projects always finish early"
+       ],
+       "answer": "Real costs and durations are higher/longer and benefits are lower than originally anticipated",
+       "explain": "Green Book (2026) states capital/operating costs are typically higher, benefits lower, and durations longer than anticipated."
+      },
+      {
+       "question": "Why does Green Book (2026) warn against rejecting a proposal purely because BCR is below 2 (or below 1)?",
+       "kind": "choice",
+       "options": [
+        "It wrongly assumes a BCR alone gives a comprehensive assessment of value for money and ignores unmonetisable benefits",
+        "BCR is mathematically invalid",
+        "All projects have BCR above 5",
+        "BCR only applies to charities"
+       ],
+       "answer": "It wrongly assumes a BCR alone gives a comprehensive assessment of value for money and ignores unmonetisable benefits",
+       "explain": "Green Book warns against rigid BCR thresholds and notes low-BCR options may still carry major unmonetisable benefits."
+      },
+      {
+       "question": "What is a 'switching value'?",
+       "kind": "choice",
+       "options": [
+        "The value a key variable must reach for an option to stop representing value for money",
+        "The exchange rate between GBP and EUR",
+        "The cost of switching electricity suppliers",
+        "A budget virement code"
+       ],
+       "answer": "The value a key variable must reach for an option to stop representing value for money",
+       "explain": "For example, the % drop in benefits that makes NPSV turn negative."
+      },
+      {
+       "question": "What is the main limitation of the simple payback period?",
+       "kind": "choice",
+       "options": [
+        "It ignores discounting and cash flows after the payback point",
+        "It is too complicated for Excel",
+        "It requires German tax advice",
+        "It only works for stationery"
+       ],
+       "answer": "It ignores discounting and cash flows after the payback point",
+       "explain": "Payback is easy to understand but ignores both time value of money and longer-term benefits/costs."
+      },
+      {
+       "question": "In Green Book (2026), what are the three risk cost types?",
+       "kind": "choice",
+       "options": [
+        "Impact costs, correction costs and prevention costs",
+        "Fixed, variable and semi-variable costs",
+        "Pay, non-pay and capital",
+        "Net, gross and exempt"
+       ],
+       "answer": "Impact costs, correction costs and prevention costs",
+       "explain": "Green Book defines impact costs, correction costs and prevention costs under Risk and uncertainty."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d2",
+       "question": "A proposal shows +£19,000 NPSV but a 14% drop in benefits flips it negative. What would you tell the approval panel in three calm sentences?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l3",
+     "title": "UK VAT basics for budget holders",
+     "minutes": 50,
+     "outcomes": [
+      "Recall the three UK VAT rates (20%, 5%, 0%) and examples of exempt items.",
+      "Convert accurately between net (ex-VAT) and gross (inc-VAT) prices using ×1.2 and ÷1.2 (or 1.05).",
+      "Identify what businesses generally cannot reclaim under HMRC VAT rules.",
+      "Explain how NHS and government bodies reclaim VAT on certain outsourced services under Section 41(3)."
+     ],
+     "keyTerms": [
+      {
+       "term": "Standard rate (20%)",
+       "definition": "The default UK VAT rate for most goods and services unless reduced, zero-rated or exempt (GOV.UK VAT rates)."
+      },
+      {
+       "term": "Zero-rated vs exempt",
+       "definition": "Zero-rated items (e.g., most food, children's clothes) are still taxable at 0% and recorded on VAT returns; exempt items (e.g., postage stamps, financial/property transactions) sit outside VAT charging and input VAT used for them normally cannot be reclaimed (GOV.UK)."
+      },
+      {
+       "term": "Capital Goods Scheme",
+       "definition": "Special HMRC rules for reclaiming VAT on business assets of £50,000 and more, spreading initial VAT adjustments over several years (GOV.UK)."
+      },
+      {
+       "term": "Contracted Out Services (COS) VAT",
+       "definition": "A direct refund mechanism under section 41(3) of the VAT Act 1994 allowing eligible government and health bodies to recover VAT on specified outsourced non-business services (HMRC VATGPB9720)."
+      }
+     ],
+     "details": "## Checking net (ex-VAT) vs gross (inc-VAT) BEFORE you commit\n\nA classic budget blow-up happens when a manager gets a quote for **£20,000** on a **£22,000** budget — forgets **20% VAT** — and gets hit with a **£24,000** bill! Always ask whether a quote *and* your budget are **net (ex-VAT)** or **gross (inc-VAT)**.\n\n### Current UK VAT rates (GOV.UK)\n\nFrom [VAT rates](https://www.gov.uk/vat-rates):\n\n| Rate | % | Examples |\n|---|---|---|\n| **Standard rate** | **20%** | Most goods and services (increased from 17.5% on 4 January 2011) |\n| **Reduced rate** | **5%** | Domestic fuel or power, children's car seats, qualifying mobility aids (for someone over 60, installed in their home) |\n| **Zero rate** | **0%** | Most food, children's clothes, qualifying exports |\n| **Exempt** | — | Postage stamps, financial and property transactions |\n\n### Converting net ↔ gross (never subtract 20% from gross!)\n\nFrom GOV.UK's [Charge, reclaim and record VAT](https://www.gov.uk/charge-reclaim-record-vat/print):\n\n- **Add 20% VAT:** multiply net by **1.2** (`£60 × 1.2 = £72`).\n- **Remove 20% VAT from a gross price:** **divide gross by 1.2** (`£180 ÷ 1.20 = £150` net, so VAT = `£30`). *(Common mistake: subtracting 20% of £180 gives £144 — WRONG by £6!)*\n- **Reduced rate (5%):** multiply net by **1.05** or divide gross by **1.05** (`£483 ÷ 1.05 = £460` net, VAT = `£23`).\n- **Northern Ireland note:** the guide notes zero-rating rules for goods exported from Northern Ireland to outside the UK/EU, and goods supplied from Northern Ireland to a VAT-registered EU business (check valid VAT number).\n\n### What VAT-registered businesses CANNOT reclaim\n\nFrom the same GOV.UK guide, you cannot reclaim VAT for:\n\n- \"anything that’s only for personal use\"\n- \"goods and services your business uses to make VAT-exempt supplies\"\n- \"the cost of entertaining or providing hospitality to people you do business with (for example theatre or sports tickets)\"\n- \"goods sold to you under one of the VAT second-hand margin schemes\"\n- \"business assets that are transferred to you as a ‘going concern’\"\n\nFor **business assets of £50,000 and more**, HMRC notes special **Capital Goods Scheme** rules. And watch **clawback**: \"If you reclaim VAT on goods or services which you’ve not paid for, you must repay HMRC.\"\n\n## Special NHS / public sector rule: Contracted Out Services (COS) VAT\n\nMost NHS/HSC core healthcare is **non-business**, meaning trusts cannot reclaim VAT under normal commercial rules. HMRC's [VATGPB9720](https://www.gov.uk/hmrc-internal-manuals/vat-government-and-public-bodies/vatgpb9720) manual (updated 11 August 2026) explains the **Section 41(3) Contracting Out Direction**:\n\n- \"to compensate government departments and health bodies by a direct refund mechanism, which is provided for in section 41(3) of the VAT Act 1994.\"\n- Under this mechanism, eligible bodies (including NHS Trusts, Foundation Trusts and government departments) can recover VAT on specified outsourced services listed in **VATGPB9700**.\n- **Timing reminder:** check your trust's VAT adviser — whether VAT is recoverable changes your budget cost by **20%** (and affects the DHSC £5,000 capitalisation threshold, which includes *irrecoverable* VAT!).\n\n## Why it matters for jobs\n\n- A 20% VAT surprise can destroy a small project budget overnight. Knowing the difference between *net*, *gross*, *÷ 1.2*, *exempt* and *COS VAT* immediately marks you as financially careful.\n- Course suggestion: in procurement quotes and approval emails, **always write `(ex-VAT)` or `(inc. VAT)` right after every pound figure**.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS or HSC office:**\n\n1. Check with finance/VAT lead whether a contracted service qualifies for **COS VAT recovery** before comparing quotes or budgeting.\n2. Remember: UK **Procurement Act 2023 thresholds include VAT** (see *ERP and procurement*).\n3. Remember: the **£5,000 DHSC capitalisation threshold includes irrecoverable VAT**.\n\n**In a corporate office:**\n\n1. Build budgets and compare supplier quotes on a consistent **ex-VAT (net)** basis if your company is VAT-registered and fully taxable.\n2. Flag **client entertainment** and **exempt activities** separately — VAT on them is a real cost, not reclaimable!\n3. Retain valid VAT invoices and digital records under Making Tax Digital for VAT.\n\n**German/EU angle:**\n\n- Course note: cross-border UK–EU/Germany services follow specific *place of supply* and reverse-charge rules — always check with your VAT specialist before booking EU suppliers (covered next in Lesson 4).\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "A made-up manager receives a gross quote of **£2,400 (inc. 20% VAT)** for a one-off IT configuration job:\n\n- **Wrong shortcut:** `£2,400 − 20% = £1,920` (wrong by £80!).\n- **Right formula:** `£2,400 ÷ 1.2 = £2,000 net`, VAT = `£400`.\n- **Impact on budget:**\n  - **If VAT is recoverable** (e.g., fully taxable VAT-registered company, or eligible NHS COS heading): True cost to budget = **£2,000**.\n  - **If VAT is irrecoverable** (e.g., non-COS NHS service or VAT-exempt business activity): True cost to budget = **£2,400** (20% higher!).",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "VAT rates",
+       "url": "https://www.gov.uk/vat-rates",
+       "source": "HMRC (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "VAT rates for goods and services",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Charge, reclaim and record VAT (printable guide)",
+       "url": "https://www.gov.uk/charge-reclaim-record-vat/print",
+       "source": "HMRC (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "How to calculate prices with and without VAT",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "HMRC VATGPB9720 — Contracted Out Services (COS) introduction",
+       "url": "https://www.gov.uk/hmrc-internal-manuals/vat-government-and-public-bodies/vatgpb9720",
+       "source": "HMRC Internal Manual (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Introduction",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Calculate net, gross and reclaimable VAT",
+       "instructions": "Work out: (a) gross price of £350 net + 20% VAT; (b) net price and VAT inside a £600 gross bill (20% VAT); (c) net price and VAT inside a £210 gross bill (5% reduced rate); (d) whether a VAT-registered company can reclaim VAT on £500 of client theatre hospitality tickets.",
+       "doneWhen": "(a) £420 gross; (b) £500 net + £100 VAT; (c) £200 net + £10 VAT; (d) No — client hospitality/entertaining cannot be reclaimed.",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "A bill is £180 including 20% standard-rate VAT. What is the net (ex-VAT) price?",
+       "kind": "choice",
+       "options": [
+        "£150",
+        "£144",
+        "£160",
+        "£140"
+       ],
+       "answer": "£150",
+       "explain": "Divide by 1.2: £180 ÷ 1.2 = £150 net (£30 VAT)."
+      },
+      {
+       "question": "Which item is an example of the UK 5% reduced VAT rate?",
+       "kind": "choice",
+       "options": [
+        "Domestic fuel or power / children's car seats",
+        "Most office consulting services",
+        "Postage stamps",
+        "Client theatre tickets"
+       ],
+       "answer": "Domestic fuel or power / children's car seats",
+       "explain": "GOV.UK lists children's car seats and home energy / domestic fuel as 5% reduced rate examples."
+      },
+      {
+       "question": "Can a VAT-registered business normally reclaim VAT on entertaining clients (e.g., theatre or sports tickets)?",
+       "kind": "choice",
+       "options": [
+        "No",
+        "Yes, 100%",
+        "Yes, 50%",
+        "Only above £50,000"
+       ],
+       "answer": "No",
+       "explain": "GOV.UK explicitly lists client entertaining/hospitality as VAT you cannot reclaim."
+      },
+      {
+       "question": "Which statutory section lets eligible NHS trusts and government bodies reclaim VAT on specified Contracted Out Services?",
+       "kind": "choice",
+       "options": [
+        "Section 41(3) of the VAT Act 1994",
+        "Section 12 of the Procurement Act 2023",
+        "§ 14 UStG",
+        "Companies Act 2006 s.444"
+       ],
+       "answer": "Section 41(3) of the VAT Act 1994",
+       "explain": "HMRC VATGPB9720 explains the direct refund mechanism under section 41(3) of the VAT Act 1994."
+      },
+      {
+       "question": "Above what asset value do HMRC's Capital Goods Scheme rules apply to reclaiming VAT?",
+       "kind": "choice",
+       "options": [
+        "£50,000 and more",
+        "£5,000 and more",
+        "£1,000 and more",
+        "£500,000 and more"
+       ],
+       "answer": "£50,000 and more",
+       "explain": "GOV.UK states the Capital Goods Scheme covers business assets of £50,000 and more."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d3",
+       "question": "Your manager celebrates getting a £20,000 quote on a £21,000 budget, without checking VAT. What two questions do you ask before signing?",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-l4",
+     "title": "German and EU finance basics: HGB, GoBD-era rules and MwSt",
+     "minutes": 55,
+     "outcomes": [
+      "Explain how EU VAT works across member states and state Germany's standard (19%) and reduced (7%) MwSt rates.",
+      "List key mandatory fields and the E-Rechnung rule in § 14 UStG.",
+      "Recall German statutory retention periods under § 147 AO (10, 8 and 6 years) and immutability under § 146 AO.",
+      "Compare core UK and German budget-holder concepts side by side."
+     ],
+     "keyTerms": [
+      {
+       "term": "MwSt / Umsatzsteuer (USt)",
+       "definition": "German Value Added Tax (§ 12 UStG): 19% standard rate, 7% reduced rate, and 0% for specified small solar PV supplies/installations."
+      },
+      {
+       "term": "E-Rechnung (structured electronic invoice)",
+       "definition": "Under § 14 Abs. 1–2 UStG, an invoice issued, transmitted and received in a structured electronic format enabling electronic processing (aligned with EU Directive 2014/55/EU)."
+      },
+      {
+       "term": "§ 146 AO immutability rule",
+       "definition": "No accounting entry or record may be altered so that its original content can no longer be determined (Abgabenordnung § 146 Abs. 4)."
+      },
+      {
+       "term": "§ 147 AO retention periods",
+       "definition": "Statutory German archiving periods: 10 years (books, annual accounts, inventories), 8 years (accounting vouchers/Buchungsbelege), 6 years (business letters and other tax-relevant documents)."
+      }
+     ],
+     "details": "## EU and German VAT (MwSt / Umsatzsteuer)\n\nIf you move into a European or Nuremberg corporate role, VAT changes name and rate — though the logic mirrors the UK! The EU's official [Your Europe — VAT rules and rates](https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm) portal notes:\n\n- \"Although VAT is charged throughout the EU, each member country is responsible for setting its own rates.\"\n- In its member-state table, **Germany (DE)** has a **19%** standard rate and a **7%** reduced rate.\n\nGermany's statutory text in [§ 12 UStG](https://www.gesetze-im-internet.de/ustg_1980/__12.html) confirms:\n\n- **Standard rate (19%):** \"Die Steuer beträgt für jeden steuerpflichtigen Umsatz 19 Prozent der Bemessungsgrundlage\" (Course translation: the tax is 19% of the taxable base for every taxable supply).\n- **Reduced rate (7%):** \"Die Steuer ermäßigt sich auf sieben Prozent für die folgenden Umsätze\" — covering specified items listed in Anlage 2 (a separate statutory annex), books/e-books, theatre/concert/museum tickets, short-haul rail/local transport and short-term accommodation.\n- **0% special rate:** solar PV modules/storage and installation meeting specified conditions (up to 30 kW peak presumption).\n\n*(Maths shortcut: **gross → net** at 19% is **÷ 1.19** (`€1,190 ÷ 1.19 = €1,000 net`); at 7% is **÷ 1.07** (`€107 ÷ 1.07 = €100 net`).)*\n\n## Mandatory German invoices and E-Rechnung (§ 14 UStG)\n\nUnder [§ 14 UStG](https://www.gesetze-im-internet.de/ustg_1980/__14.html), every German business invoice must carry strict statutory details (paragraph 4), including: full names and addresses of supplier and recipient, tax number (*Steuernummer*) or VAT ID (*USt-IdNr.*), issue date, unique sequential invoice number (*Rechnungsnummer*), quantity/description, delivery/service date, net amount broken down by tax rate, and applicable tax rate plus tax amount.\n\nAnd for **E-Rechnung** (structured electronic invoicing), paragraph 1 says: \"Eine elektronische Rechnung ist eine Rechnung, die in einem strukturierten elektronischen Format ausgestellt, übermittelt und empfangen wird und eine elektronische Verarbeitung ermöglicht.\" (Course note: a plain PDF sent by email counts as *sonstige Rechnung* — not a structured *E-Rechnung*!)\n\n## German bookkeeping discipline and updated retention (§ 146 & § 147 AO)\n\nGerman tax audits enforce strict digital audit trails (*GoBD* practice builds on these statutory rules):\n\n- **[§ 146 AO](https://www.gesetze-im-internet.de/ao_1977/__146.html) (orderly entries & immutability):** \"Die Buchungen und die sonst erforderlichen Aufzeichnungen sind einzeln, vollständig, richtig, zeitgerecht und geordnet vorzunehmen.\" And paragraph 4: \"Eine Buchung oder eine Aufzeichnung darf nicht in einer Weise verändert werden, dass der ursprüngliche Inhalt nicht mehr feststellbar ist.\" (Course translation: entries must be made individually, completely, accurately, timely and orderly — and never altered so the original content is lost.)\n- **[§ 147 AO](https://www.gesetze-im-internet.de/ao_1977/__147.html) (updated retention periods):**\n  - **10 years:** books, records, inventories, annual accounts (*Jahresabschlüsse*), opening balance sheet, management reports, and procedural documentation (*Arbeitsanweisungen*).\n  - **8 years:** accounting vouchers (*Buchungsbelege*, including invoices — **updated from 10 to 8 years!** Check the live statute!).\n  - **6 years:** business correspondence and other tax-relevant documents.\n\n## Side-by-side UK ↔ Germany quick map\n\n| Concept | UK (NHS / Corporate) | Germany |\n|---|---|---|\n| **VAT** | 20% std / 5% red / 0% zero | **19%** std / **7%** red / 0% (e.g., qualifying solar) |\n| **Financial year** | NHS: Apr–Mar; firms vary | Often calendar year (*Geschäftsjahr*) |\n| **Annual accounts** | P&L + Balance sheet (SoCNE/SoFP) | *GuV* + *Bilanz* = *Jahresabschluss* (§ 242 HGB) |\n| **Accruals principle** | CBG / DHSC GAM / GAAP | *Periodenabgrenzung* (§ 252 Abs. 1 Nr. 5 HGB) |\n| **Segregation of duties** | SoD / Scheme of Delegation | *Vier-Augen-Prinzip* (four-eyes principle) |\n| **Invoice archiving** | HMRC VAT records | **8 years** for *Buchungsbelege* (§ 147 Abs. 3 AO) |\n\n## Why it matters for jobs\n\n- Showing you can map UK budget-holding skills straight onto **HGB**, **AO** and **19%/7% MwSt** — including the **updated 8-year voucher rule** and structured **E-Rechnung** — is a huge advantage when interviewing with German or EU-headquartered teams.\n- Course note: see *Conscious decision-making at work* for broader UK and German employment context.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a German corporate office:**\n\n1. Never overwrite posted figures in a spreadsheet or ERP — use a correcting/reversal journal (*Stornobuchung*) so the audit trail stays intact (§ 146 AO).\n2. Check incoming vendor invoices for all § 14 Abs. 4 UStG fields **and** ask Accounts Payable which structured *E-Rechnung* format the company accepts.\n3. Check whether quotes are *netto* (ex-VAT) or *brutto* (inc. 19% or 7% *MwSt*).\n\n**In a UK/NHS office working with EU suppliers:**\n\n1. Never assume UK 20% applies to a German invoice — read the rate shown and ask your VAT specialist before paying cross-border invoices.\n2. Keep both original electronic invoice files and structured XML/data files when archiving.\n\nAll names, numbers, systems and data in this lesson are made up for practice. Never use real patient, staff, customer or supplier details for practice.",
+     "example": "A made-up Nuremberg project coordinator, Lukas, checks two vendor invoices in euros:\n\n1. **IT consultancy invoice: €1,190 *brutto* (inc. 19% MwSt).** Net = `€1,190 ÷ 1.19 = €1,000 net`, MwSt = `€190`. Lukas checks the invoice shows sequential number, tax/VAT ID, service date and net/tax breakdown (§ 14 Abs. 4 UStG).\n2. **Printed technical manuals: €107 *brutto* (inc. 7% reduced MwSt).** Net = `€107 ÷ 1.07 = €100 net`, MwSt = `€7`.\n3. **Archiving:** Both accounting vouchers (*Buchungsbelege*) are stored unchanged in the DMS under the **8-year** retention period in **§ 147 Abs. 3 AO** (not deleted after month-end!).",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "EU VAT rules and rates (Your Europe)",
+       "url": "https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm",
+       "source": "European Union (europa.eu)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "VAT rates applied in EU countries",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "§ 12 UStG Steuersätze (in German)",
+       "url": "https://www.gesetze-im-internet.de/ustg_1980/__12.html",
+       "source": "Gesetze im Internet (Federal Ministry of Justice)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "§ 12",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "§ 14 UStG Ausstellung von Rechnungen (in German)",
+       "url": "https://www.gesetze-im-internet.de/ustg_1980/__14.html",
+       "source": "Gesetze im Internet (Federal Ministry of Justice)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "§ 14",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "§ 147 AO Ordnungsvorschriften für die Aufbewahrung von Unterlagen (in German)",
+       "url": "https://www.gesetze-im-internet.de/ao_1977/__147.html",
+       "source": "Gesetze im Internet (Federal Ministry of Justice)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "§ 147",
+       "required": true
+      },
+      {
+       "type": "practice task",
+       "title": "Check a German invoice and convert brutto to netto",
+       "instructions": "Work out: (1) net and MwSt inside €2,380 brutto at 19%; (2) net and MwSt inside €214 brutto at 7%; (3) the § 147 Abs. 3 AO retention years for (a) annual accounts (Jahresabschlüsse), (b) accounting vouchers/invoices (Buchungsbelege), and (c) business letters; and (4) why overwriting a wrong accounting entry breaks § 146 Abs. 4 AO.",
+       "doneWhen": "(1) €2,000 net + €380 MwSt; (2) €200 net + €14 MwSt; (3) 10 yrs, 8 yrs, 6 yrs; (4) original content must remain determinable (use a reversal entry instead).",
+       "minutes": 15,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What are Germany's standard and reduced VAT (MwSt) rates under § 12 UStG and Your Europe?",
+       "kind": "choice",
+       "options": [
+        "19% standard and 7% reduced",
+        "20% standard and 5% reduced",
+        "21% standard and 10% reduced",
+        "15% standard and 3% reduced"
+       ],
+       "answer": "19% standard and 7% reduced",
+       "explain": "Both Your Europe and § 12 UStG list 19% standard and 7% reduced for Germany."
+      },
+      {
+       "question": "What is the net (netto) amount inside a €1,190 brutto German invoice carrying 19% MwSt?",
+       "kind": "choice",
+       "options": [
+        "€1,000",
+        "€963.90",
+        "€1,100",
+        "€990"
+       ],
+       "answer": "€1,000",
+       "explain": "Divide by 1.19: €1,190 ÷ 1.19 = €1,000 net (€190 MwSt)."
+      },
+      {
+       "question": "Under § 147 Abs. 3 AO, how many years must German accounting vouchers (Buchungsbelege, incl. invoices) currently be retained?",
+       "kind": "choice",
+       "options": [
+        "8 years",
+        "10 years",
+        "6 years",
+        "2 years"
+       ],
+       "answer": "8 years",
+       "explain": "The live text of § 147 Abs. 3 AO specifies 10 years for books/annual accounts, 8 years for Buchungsbelege (Nr. 4), and 6 years for other documents."
+      },
+      {
+       "question": "Under § 14 Abs. 1 UStG, what defines an 'elektronische Rechnung' (E-Rechnung)?",
+       "kind": "choice",
+       "options": [
+        "An invoice in a structured electronic format enabling electronic processing",
+        "Any scanned photo sent by text message",
+        "A handwritten note",
+        "A plain paper letter"
+       ],
+       "answer": "An invoice in a structured electronic format enabling electronic processing",
+       "explain": "§ 14 Abs. 1 UStG defines E-Rechnung as a structured electronic format enabling electronic processing."
+      },
+      {
+       "question": "What does § 146 Abs. 4 AO forbid when correcting bookkeeping entries?",
+       "kind": "choice",
+       "options": [
+        "Altering an entry so the original content can no longer be determined",
+        "Using reversal entries",
+        "Writing entries in German",
+        "Keeping electronic backups"
+       ],
+       "answer": "Altering an entry so the original content can no longer be determined",
+       "explain": "Entries must remain traceable — corrections should not destroy the original record."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m4-d4",
+       "question": "In an interview in Nuremberg, briefly compare three finance differences you already know between the UK (20% VAT, SoCNE/P&L, SoD) and Germany (19%/7% MwSt, Bilanz/GuV, Vier-Augen-Prinzip, § 147 AO).",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m4-test",
+     "title": "Module 4 test",
+     "minutes": 30,
+     "details": "This test covers Green Book (2026) discounting and NPV/NPSV, optimism bias, sensitivity, switching values and payback, UK VAT basics including COS VAT, and German/EU VAT, E-Rechnung, AO and HGB basics. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 4 capstone: cross-border business case brief",
+       "instructions": "Write a one-page business case summary for a made-up £60,000 (ex-VAT) workflow tool over 3 years with £25,000/yr real benefits (no ongoing costs), using Green Book Table 8 STPR 3.00% factors (Y0 1.000, Y1 0.9709, Y2 0.9426, Y3 0.9151). Include: (1) PVB, PVC, NPSV and BCR; (2) simple payback period and the switching value (% drop in PVB that sets NPSV = 0); (3) UK gross price inc. 20% VAT and note when it costs £60,000 vs £72,000; and (4) if bought by a German sister site for €60,000 net, calculate gross inc. 19% MwSt and note the § 147 Abs. 3 AO invoice retention period. Use made-up data only.",
+       "doneWhen": "PVB = £70,715 (£24,272.50 + £23,565 + £22,877.50); NPSV = +£10,715; BCR = 1.18; Payback = 2.4 yrs; Switching drop ≈ 15.2%; UK gross = £72,000; DE gross = €71,400, retention 8 years.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the Green Book (2026) STPR for years 31 to 75?",
+       "kind": "choice",
+       "options": [
+        "2.50%",
+        "3.00%",
+        "2.25%",
+        "3.50%"
+       ],
+       "answer": "2.50%",
+       "explain": "Green Book (2026) sets 3.00% for years 1–30, 2.50% for years 31–75, and 2.25% from year 76 onwards.",
+       "topic": "Economic appraisal, discounting and NPV (Green Book 2026)"
+      },
+      {
+       "question": "What does £1,000 of real Year 5 benefit equal in present-value terms using Green Book Table 8 (factor 0.8626)?",
+       "kind": "choice",
+       "options": [
+        "£863",
+        "£1,000",
+        "£1,104",
+        "£971"
+       ],
+       "answer": "£863",
+       "explain": "Table 8 shows £1,000 × 0.8626 = £863 rounded to the nearest pound.",
+       "topic": "Economic appraisal, discounting and NPV (Green Book 2026)"
+      },
+      {
+       "question": "Which Green Book Table 9 column excludes wider social costs and benefits?",
+       "kind": "choice",
+       "options": [
+        "Financial case",
+        "Economic case",
+        "Both columns",
+        "Neither column"
+       ],
+       "answer": "Financial case",
+       "explain": "The financial case excludes wider social costs/benefits; the economic case includes them.",
+       "topic": "Economic appraisal, discounting and NPV (Green Book 2026)"
+      },
+      {
+       "question": "Which summary metric is used when benefits are quantifiable but NOT monetisable?",
+       "kind": "choice",
+       "options": [
+        "Net present unit cost (NPUC)",
+        "Payback period",
+        "Gross VAT",
+        "Fixed cost"
+       ],
+       "answer": "Net present unit cost (NPUC)",
+       "explain": "Table 10 uses NPUC = Quantifiable social benefits ÷ PVC in cost-effectiveness analysis.",
+       "topic": "Economic appraisal, discounting and NPV (Green Book 2026)"
+      },
+      {
+       "question": "What is NPSV if PVB is £56,572 and PVC is £50,000?",
+       "kind": "choice",
+       "options": [
+        "+£6,572",
+        "−£6,572",
+        "£106,572",
+        "£1.13"
+       ],
+       "answer": "+£6,572",
+       "explain": "NPSV = PVB − PVC = £56,572 − £50,000 = +£6,572.",
+       "topic": "Economic appraisal, discounting and NPV (Green Book 2026)"
+      },
+      {
+       "question": "Where should prevention costs (measures that reduce risk) sit in a Green Book (2026) proposal?",
+       "kind": "choice",
+       "options": [
+        "Inside the core costs of the proposal",
+        "Left out of the business case",
+        "Hidden in petty cash",
+        "Only noted after failure"
+       ],
+       "answer": "Inside the core costs of the proposal",
+       "explain": "Green Book says prevention costs must be included within core proposal costs.",
+       "topic": "Optimism bias, contingency, sensitivity and switching values"
+      },
+      {
+       "question": "Why should contingency typically NOT be handed directly to the project team budget?",
+       "kind": "choice",
+       "options": [
+        "Because government self-insures; contingency estimates reserves/liabilities for the approving authority",
+        "Because contingency is illegal",
+        "Because VAT applies twice",
+        "Because all projects finish under budget"
+       ],
+       "answer": "Because government self-insures; contingency estimates reserves/liabilities for the approving authority",
+       "explain": "Green Book (2026) explains contingency is held to estimate risk liabilities/reserves rather than allocated directly to the team.",
+       "topic": "Optimism bias, contingency, sensitivity and switching values"
+      },
+      {
+       "question": "A proposal costs £80,000 upfront and saves £20,000/yr undiscounted. What is the simple payback period?",
+       "kind": "choice",
+       "options": [
+        "4.0 years",
+        "2.0 years",
+        "5.0 years",
+        "0.25 years"
+       ],
+       "answer": "4.0 years",
+       "explain": "£80,000 ÷ £20,000 = 4.0 years.",
+       "topic": "Optimism bias, contingency, sensitivity and switching values"
+      },
+      {
+       "question": "If central PVB is £100,000 and PVC is £80,000, what percentage drop in PVB is the switching value?",
+       "kind": "choice",
+       "options": [
+        "20%",
+        "80%",
+        "10%",
+        "50%"
+       ],
+       "answer": "20%",
+       "explain": "A £20,000 drop on £100,000 (20%) reduces NPSV to zero.",
+       "topic": "Optimism bias, contingency, sensitivity and switching values"
+      },
+      {
+       "question": "Can a proposal with a BCR below 1 still represent value for money under Green Book (2026)?",
+       "kind": "choice",
+       "options": [
+        "Yes, if it has significant unmonetisable benefits and passes rigorous scrutiny",
+        "No, never under any circumstance",
+        "Only if it pays no VAT",
+        "Only in private companies"
+       ],
+       "answer": "Yes, if it has significant unmonetisable benefits and passes rigorous scrutiny",
+       "explain": "Green Book (2026) explicitly states a proposal with BCR < 1 may still offer value for money.",
+       "topic": "Optimism bias, contingency, sensitivity and switching values"
+      },
+      {
+       "question": "What is the UK standard VAT rate?",
+       "kind": "choice",
+       "options": [
+        "20%",
+        "19%",
+        "17.5%",
+        "5%"
+       ],
+       "answer": "20%",
+       "explain": "Standard UK VAT increased to 20% on 4 January 2011.",
+       "topic": "UK VAT basics for budget holders"
+      },
+      {
+       "question": "A UK bill totals £483 including 5% reduced-rate VAT. What is the net price?",
+       "kind": "choice",
+       "options": [
+        "£460",
+        "£458.85",
+        "£440",
+        "£470"
+       ],
+       "answer": "£460",
+       "explain": "£483 ÷ 1.05 = £460 net (£23 VAT).",
+       "topic": "UK VAT basics for budget holders"
+      },
+      {
+       "question": "What happens when a VAT-registered business reclaims VAT on unpaid goods or services in HMRC clawback rules?",
+       "kind": "choice",
+       "options": [
+        "It must repay HMRC ('clawback')",
+        "It keeps a bonus",
+        "It doubles the VAT claim",
+        "Nothing ever happens"
+       ],
+       "answer": "It must repay HMRC ('clawback')",
+       "explain": "GOV.UK states VAT reclaimed on unpaid goods/services must be repaid under clawback rules.",
+       "topic": "UK VAT basics for budget holders"
+      },
+      {
+       "question": "Which HMRC manual lists the eligible Contracted Out Services (COS) headings for NHS and government bodies?",
+       "kind": "choice",
+       "options": [
+        "VATGPB9700",
+        "Green Book Table 8",
+        "GovS 013",
+        "Companies House Guide"
+       ],
+       "answer": "VATGPB9700",
+       "explain": "VATGPB9720 directs readers to VATGPB9700 for the full list of COS headings.",
+       "topic": "UK VAT basics for budget holders"
+      },
+      {
+       "question": "What is the difference between zero-rated (0%) and VAT-exempt goods?",
+       "kind": "choice",
+       "options": [
+        "Zero-rated supplies are still taxable at 0% and recorded on returns; exempt supplies are outside VAT charging",
+        "Exempt items charge 20% VAT",
+        "Zero-rated items are illegal to invoice",
+        "There is no difference"
+       ],
+       "answer": "Zero-rated supplies are still taxable at 0% and recorded on returns; exempt supplies are outside VAT charging",
+       "explain": "GOV.UK explains zero-rated supplies must still be accounted for at 0%, whereas VAT on exempt activities generally cannot be reclaimed.",
+       "topic": "UK VAT basics for budget holders"
+      },
+      {
+       "question": "Who sets the specific VAT rates inside each EU member state?",
+       "kind": "choice",
+       "options": [
+        "Each EU member country sets its own rates",
+        "The UK Treasury",
+        "A single global rate applies everywhere",
+        "Individual suppliers"
+       ],
+       "answer": "Each EU member country sets its own rates",
+       "explain": "Your Europe notes that although VAT is charged across the EU, each member country sets its own rates.",
+       "topic": "German and EU finance basics: HGB, GoBD-era rules and MwSt"
+      },
+      {
+       "question": "What is the netto price of a German invoice totalling €107 brutto at 7% reduced MwSt?",
+       "kind": "choice",
+       "options": [
+        "€100",
+        "€99.51",
+        "€90",
+        "€101"
+       ],
+       "answer": "€100",
+       "explain": "€107 ÷ 1.07 = €100 net (€7 MwSt).",
+       "topic": "German and EU finance basics: HGB, GoBD-era rules and MwSt"
+      },
+      {
+       "question": "Under § 147 Abs. 3 AO, how long must German annual accounts (Jahresabschlüsse) and books be retained?",
+       "kind": "choice",
+       "options": [
+        "10 years",
+        "8 years",
+        "6 years",
+        "3 years"
+       ],
+       "answer": "10 years",
+       "explain": "§ 147 Abs. 3 AO sets 10 years for § 147(1) Nr. 1 (books/annual accounts), 8 years for Nr. 4 (Buchungsbelege), and 6 years for other documents.",
+       "topic": "German and EU finance basics: HGB, GoBD-era rules and MwSt"
+      },
+      {
+       "question": "Which German VAT rate applies under § 12 Abs. 3 UStG to qualifying small solar PV installations?",
+       "kind": "choice",
+       "options": [
+        "0%",
+        "7%",
+        "19%",
+        "20%"
+       ],
+       "answer": "0%",
+       "explain": "§ 12 Abs. 3 UStG sets a 0% rate for qualifying solar PV modules, storage and installation.",
+       "topic": "German and EU finance basics: HGB, GoBD-era rules and MwSt"
+      },
+      {
+       "question": "Which of these is required on a standard German invoice under § 14 Abs. 4 UStG?",
+       "kind": "choice",
+       "options": [
+        "Unique sequential invoice number, tax/VAT ID, service date and tax breakdown",
+        "Only the recipient's first name",
+        "The supplier's favourite bank",
+        "No date or tax rate"
+       ],
+       "answer": "Unique sequential invoice number, tax/VAT ID, service date and tax breakdown",
+       "explain": "§ 14 Abs. 4 UStG specifies those mandatory invoice fields.",
+       "topic": "German and EU finance basics: HGB, GoBD-era rules and MwSt"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
