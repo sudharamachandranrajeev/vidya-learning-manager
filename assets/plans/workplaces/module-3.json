@@ -1,0 +1,891 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Thriving in different workplaces",
+  "goal": "Understand how public sector, large corporate, start-up/SME, hybrid, and UK vs German/EU workplaces work, so you can read the rules quickly, adapt your style, protect your rights, and perform well across settings.",
+  "overview": {
+   "job": "Anyone moving between NHS/HSC or public sector, large corporate, SME/start-up, hybrid, or UK–Germany/EU teams",
+   "personSpec": [
+    "Compares public sector, large corporate, and SME/start-up governance, accountability, and pace",
+    "Distinguishes Great Britain employment law (Acas / Employment Rights Act 2025) from devolved Northern Ireland rules (LRA / nidirect)",
+    "Applies Freedom of Information, confidentiality, and whistleblowing routes accurately across sectors",
+    "Works safely, securely, and fairly in hybrid and remote arrangements",
+    "Understands German/EU workplace basics including working time, leave, probation, notice, and works councils",
+    "Plans a clear first 90 days when entering a new sector, hybrid setup, or country culture"
+   ],
+   "entryLevel": "No specialist HR or legal background needed. Written for office, digital, and operational staff working in or moving between sectors.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end (70% pass mark). Missed questions come back as review cards.",
+   "afterJob": "Use your sector and onboarding plans when preparing for interviews or your first 90 days in a new organisation. Pair this course with Corporate essentials and workplace awareness for general HR basics, or Team leader and line manager when stepping into supervision.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Hybrid, remote and flexible working",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module covers flexible and hybrid working rights in Great Britain and Northern Ireland, working safely, securely, and privately from home (HSE display screen equipment, ICO worker monitoring, and NCSC online meeting security), comparing UK/NI Working Time Regulations with Germany's Working Time Act (Arbeitszeitgesetz), and managing hybrid policies and team communication. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "Flexible and hybrid working rights and practice",
+     "minutes": 60,
+     "outcomes": [
+      "Define hybrid working and explain how flexible working requests work in Great Britain versus Northern Ireland.",
+      "List the eight legitimate business reasons an employer may use to refuse a statutory request in Northern Ireland.",
+      "Explain the difference between a statutory flexible working request, an informal agreement, and a reasonable adjustment.",
+      "Describe what the Acas Code of Practice says is changing in autumn 2027."
+     ],
+     "keyTerms": [
+      {
+       "term": "Hybrid working",
+       "definition": "Splitting your time between the workplace and working remotely, for example from home or another location (Acas)."
+      },
+      {
+       "term": "Statutory flexible working request",
+       "definition": "A formal legal request by an eligible employee to change when, how, or where they work — from day one in GB, or after 26 weeks' continuous service in NI (GOV.UK / Acas / LRA)."
+      },
+      {
+       "term": "Reasonable manner",
+       "definition": "How GB employers must deal with flexible working requests, including assessing advantages and disadvantages, discussing alternatives, and offering an appeal process (GOV.UK)."
+      },
+      {
+       "term": "Reasonable adjustment",
+       "definition": "A change an employer makes to remove or reduce a disadvantage related to someone's disability; a distinct legal route from a flexible working request (Acas)."
+      }
+     ],
+     "details": "## What hybrid and flexible working cover\n\nOn [Requesting home or hybrid working](https://www.acas.org.uk/requests-for-home-and-hybrid-working), Acas defines the core arrangement clearly: \"Hybrid working means splitting your time between: the workplace\" and \"working remotely, for example from home or another location\".\n\nThe CIPD summary on [Flexible working practices](https://www.cipd.org/uk/knowledge/factsheets/flexible-working-factsheet/) (20 May 2026) notes that \"Flexible working - giving flexibility over where, when and the hours people work - is increasingly in demand, but the number of quality flexible jobs falls well short of that demand.\" (Full CIPD factsheet text requires member login.)\n\n## Comparing GB and NI flexible working request rules\n\n| Rule | Great Britain ([GOV.UK](https://www.gov.uk/flexible-working) / [Acas](https://www.acas.org.uk/requests-for-home-and-hybrid-working)) | Northern Ireland ([nidirect](https://www.nidirect.gov.uk/articles/flexible-working-and-work-life-balance) / [LRA](https://www.lra.org.uk/workplace-policies/flexible-working)) |\n|---|---|---|\n| **Qualifying service** | \"Employees can make a request for flexible working from their first day in a job.\" | \"have worked for your employer for 26 weeks continuously before applying\" |\n| **Requests per 12 months** | 2 applications in any 12-month period ([GOV.UK Applying for flexible working](https://www.gov.uk/flexible-working/applying-for-flexible-working)) | One statutory request every 12 months |\n| **Right to ask vs right to get** | Employer can refuse for a good business reason; must handle in a \"reasonable manner\" | \"You have the right to ask for flexible working - not the right to have it.\" |\n| **Timeframe** | Follow the [Acas Code of Practice](https://www.acas.org.uk/acas-code-of-practice-on-flexible-working-requests) (updating in autumn 2027) | Statutory procedure \"can take up to 14 weeks\" (28-day meeting + 14-day written decision + appeal window) |\n| **Contract change notice** | Put contract changes in writing \"within one month of agreeing them\" (Acas) | Written confirmation within 28 days if agreed directly (nidirect) |\n\n### The eight business grounds for refusal in NI (nidirect)\n\nUnder NI law, an employer can only reject a statutory request for one or more of these eight reasons:\n\n- \"burden of additional costs\"\n- \"detrimental effect on ability to meet customer demand\"\n- \"inability to reorganise work among existing staff\"\n- \"inability to recruit additional staff\"\n- \"detrimental impact on quality\"\n- \"detrimental impact on performance\"\n- \"insufficiency of work during the periods the employee proposes to work\"\n- \"planned structural changes\"\n\n### Upcoming GB change (October 2027)\n\nOn the [Acas Code of Practice on requests for flexible working](https://www.acas.org.uk/acas-code-of-practice-on-flexible-working-requests) page and the [Employment Rights Act 2025](https://www.acas.org.uk/employment-rights-act-2025) tracker, Acas explains that from October 2027 in GB, employers rejecting a request will have to state the business reason from the 8 acceptable reasons *and* \"explain why they believe their refusal is reasonable\".\n\n## Three routes to home or hybrid working\n\nAcas highlights three distinct routes — knowing which applies saves friction:\n\n1. **Statutory request:** formal written request, available if you hold legal employee status ([Acas Home and hybrid working policies](https://www.acas.org.uk/policies-for-home-and-hybrid-working), Lesson 4, notes agency workers, casual workers, and zero-hours contract workers are not likely to have employee status).\n2. **Informal agreement:** \"You can agree flexible working arrangements informally without using the statutory procedure.\"\n3. **Reasonable adjustment:** if asking to work from home because of a disability, you can either make a flexible working request or \"request a reasonable adjustment\" under equality law.\n\n## Why it matters for jobs\n\n- Flexible and hybrid options vary sharply across sectors: frontline NHS/HSC roles may offer compressed hours or staggered shifts while office/digital roles allow hybrid days. See [Requesting home or hybrid working](https://www.acas.org.uk/requests-for-home-and-hybrid-working).\n- Course note: *Corporate essentials and workplace awareness* introduces basic flexible working and reasonable adjustments; this module puts hybrid setups across sectors and UK/NI/Germany side by side.\n- Course suggestion: when making a hybrid request in any workplace, suggest a 3-month trial period and explain how team cover and handovers will stay smooth.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a public sector workplace:**\n\n1. Check your trust or department's hybrid/flexible policy first — many define core office days or clinical/operational cover rules.\n2. Address how service users, confidentiality, and handovers are protected on homeworking days.\n\n**In a corporate or SME workplace:**\n\n1. Check whether hybrid is contractual (written in your terms) or informal (discretionary policy), because Acas notes permanent changes usually change your contract terms.\n2. Combine working pattern and location in one clear request if both matter.\n\n**German and EU angle:**\n\n1. In Germany, EURES notes there is **no statutory legal right** to mobile/home working yet — it says: \"employees can ask their employer at any time about working on a mobile basis; there is no legal regulation regarding this (yet).\" It is normally agreed voluntarily in a contract, works agreement, or collective agreement.",
+     "example": "A made-up Belfast analyst, Hannah, works 5 days in the office (after 9 months' service) and wants to move to 2 days at home and 3 days in the office, plus flexible start times on home days.\n\n1. **Check eligibility.** Hannah has 9 months' continuous service (over 26 weeks) and has made no request in the past 12 months, so she qualifies for a statutory request in NI.\n2. **Include key facts.** Following nidirect, Hannah puts her request in writing, dates it, states it is a statutory request, names the start date, and explains how cover and team calls will work on home days.\n3. **Anticipate business grounds.** She addresses customer demand and quality by suggesting a 3-month trial period and confirming her core hours overlap with the team.\n4. **Check contract terms.** If agreed permanently, Hannah checks the written confirmation noting her hybrid work pattern and start date.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Requesting home or hybrid working",
+       "url": "https://www.acas.org.uk/requests-for-home-and-hybrid-working",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Requesting home or hybrid working; Planning your request",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Flexible working: Overview",
+       "url": "https://www.gov.uk/flexible-working",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Overview",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Flexible Working (Northern Ireland)",
+       "url": "https://www.lra.org.uk/workplace-policies/flexible-working",
+       "source": "Labour Relations Agency (LRA)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Flexible working arrangements",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Acas Code of Practice on requests for flexible working",
+       "url": "https://www.acas.org.uk/acas-code-of-practice-on-flexible-working-requests",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "About this Code; Updates to this Code"
+      },
+      {
+       "type": "article",
+       "title": "Flexible working practices (summary; member login for full text)",
+       "url": "https://www.cipd.org/uk/knowledge/factsheets/flexible-working-factsheet/",
+       "source": "CIPD",
+       "cost": "free (summary; login for full text)",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Flexible and hybrid working"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How does Acas define hybrid working?",
+       "kind": "choice",
+       "options": [
+        "Splitting your time between the workplace and working remotely",
+        "Working only from home every day",
+        "Working zero hours per week",
+        "Working night shifts only"
+       ],
+       "answer": "Splitting your time between the workplace and working remotely",
+       "explain": "Acas defines hybrid working as splitting your time between the workplace and working remotely, for example from home or another location."
+      },
+      {
+       "question": "Under nidirect guidance, how long can the statutory flexible working request procedure take in Northern Ireland?",
+       "kind": "choice",
+       "options": [
+        "Up to 14 weeks",
+        "Up to 2 weeks",
+        "Up to 12 months",
+        "Up to 5 working days"
+       ],
+       "answer": "Up to 14 weeks",
+       "explain": "nidirect notes the statutory procedure can take up to 14 weeks."
+      },
+      {
+       "question": "Which of these is one of the eight business reasons listed by nidirect for rejecting a statutory request?",
+       "kind": "choice",
+       "options": [
+        "Burden of additional costs",
+        "Manager dislikes remote work",
+        "Colleague is older",
+        "Company changed its logo"
+       ],
+       "answer": "Burden of additional costs",
+       "explain": "Burden of additional costs is the first of the eight statutory business grounds listed on nidirect."
+      },
+      {
+       "question": "According to EURES Germany, is there a general statutory legal right to mobile/home working in Germany?",
+       "kind": "choice",
+       "options": [
+        "No — it says there is no legal regulation regarding this (yet), so it is usually agreed voluntarily",
+        "Yes — every worker gets 5 days at home by law",
+        "No — home working is banned in Germany",
+        "Yes — only in public sector jobs"
+       ],
+       "answer": "No — it says there is no legal regulation regarding this (yet), so it is usually agreed voluntarily",
+       "explain": "EURES Germany states employees can ask at any time, but there is no legal regulation yet and it is usually a voluntary company decision."
+      },
+      {
+       "question": "If you ask to work from home because of a disability, what second route does Acas mention alongside a flexible working request?",
+       "kind": "choice",
+       "options": [
+        "Requesting a reasonable adjustment",
+        "Making an FOI request",
+        "Filing a tax rebate",
+        "Asking a works council"
+       ],
+       "answer": "Requesting a reasonable adjustment",
+       "explain": "Acas says disabled employees can either make a flexible working request or request a reasonable adjustment."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Write a 4-bullet summary comparing GB and NI flexible working request rights for someone moving from a Leeds office to a Belfast office.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "Working safely, securely and privately from home",
+     "minutes": 60,
+     "outcomes": [
+      "Explain when the Display Screen Equipment (DSE) Regulations apply to home and hybrid workers under HSE guidance.",
+      "State whether an employer may charge a worker for necessary DSE equipment identified by an assessment.",
+      "Explain the purpose of the ICO's monitoring workers guidance and what must, should, and could mean.",
+      "Apply NCSC steps to secure online meetings, including access controls and awareness of AI meeting attendees."
+     ],
+     "keyTerms": [
+      {
+       "term": "Display screen equipment (DSE) user",
+       "definition": "A worker who uses DSE daily, for continuous periods of an hour or more — including permanent home workers and routine hybrid workers (HSE)."
+      },
+      {
+       "term": "Reasonably practicable",
+       "definition": "Balancing the level of risk against the measures needed to control the real risk in terms of money, time, or trouble (HSE)."
+      },
+      {
+       "term": "Two-step verification (2SV)",
+       "definition": "An extra security check alongside a strong, unique password recommended by NCSC to protect online meeting admin accounts."
+      },
+      {
+       "term": "AI attendees",
+       "definition": "Automated meeting tools that may record, transcribe, or analyse meeting content; NCSC advises knowing what data they collect, how it is used, and whether you can opt out."
+      }
+     ],
+     "details": "## Health and safety at home (HSE)\n\nOn [Working with display screen equipment at home](https://www.hse.gov.uk/msd/dse/home-working.htm), the Health and Safety Executive (HSE) explains that the Health and Safety (Display Screen Equipment) Regulations can apply to workers who \"work at home on a permanent or long-term basis\" or \"routinely split their time between their workplace and home (sometimes called hybrid working)\".\n\nWho counts? \"Your workers are display screen equipment (DSE) users if they work on DSE daily, for continuous periods of an hour or more.\" The regulations do *not* cover occasional or short home screen use.\n\nKey practical rules from HSE:\n\n- **Assessment covers both places:** \"Where workers use DSE in the home and office, the assessment should cover both situations.\" Employers usually do not need to visit your home; self-assessment with training and a checklist is common.\n- **No charge to workers:** \"Where your DSE workstation assessment indicates you need to take some action, for example providing a piece of DSE equipment, your workers cannot be charged for this.\"\n- **Posture and breaks:** \"Make sure those working at home can achieve a comfortable, sustainable posture.\" And: \"The law says employers must plan work so there are breaks or changes of activity for workers.\"\n- **Training and review:** Employers must provide training on workstation setup and keep arrangements under review, especially if aches, pains, or discomfort are reported.\n\nHSE also publishes guidance on [Lone working](https://www.hse.gov.uk/lone-working/index.htm) (\"Advice for employers and those who work without close or direct supervision.\"). Course suggestion: if you work alone regularly from home without colleagues physically around, agree regular check-ins and ask where to report workload or stress concerns.\n\n## Privacy and worker monitoring (ICO)\n\nRemote work sometimes tempts managers to install tracking software. The Information Commissioner's Office (ICO) guidance [Employment practices and data protection: monitoring workers](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/) helps employers comply with UK GDPR and the Data Protection Act 2018. It aims to:\n\n- \"help provide greater regulatory certainty;\"\n- \"protect workers’ data protection rights; and\"\n- \"help employers to build trust with workers, customers and service users.\"\n\nIt clearly separates three levels of expectation:\n\n- **Must:** \"refers to legislative requirements.\"\n- **Should:** \"does not refer to a legislative requirement, but what we expect you to do to comply effectively with the law.\"\n- **Could:** \"refers to an option or example that you could consider to help you to comply effectively.\"\n\nCourse note: remember in Module 4 we will see how **German law** goes even further — under BetrVG Section 87(1)(6), introducing technical devices designed to monitor employee behaviour or performance requires formal works council co-determination.\n\n## Securing online meetings (NCSC)\n\nThe National Cyber Security Centre (NCSC) published [How to secure your online meetings](https://www.ncsc.gov.uk/guidance/how-to-secure-your-online-meetings) on **19 March 2026** (aimed at small and medium-sized organisations, and useful in any office). Practical steps include:\n\n- **Account security:** Use a strong, unique password, enable two-step verification (2SV), use passkeys where available, and keep apps updated.\n- **Access controls:** \"Only allow direct access to authenticated users and invited guests.\" Require passcodes for unauthenticated users, use a lobby/waiting area to verify participants, and \"Never share meeting links or passwords in public spaces.\"\n- **Privacy and AI tools:** Check your surroundings (use background blur if helpful), know where recordings, transcripts, chat logs, and shared files are stored, and:\n  \"Be aware of AI attendees - these tools may record, transcribe, or analyse meeting content. Understand what data they collect, how it’s used, and whether you can opt out.\"\n- **Retention:** \"Only individuals and systems who genuinely need the information should be able to access it, and you should only keep personal data for as long as you have a clear reason to.\"\n\n## Why it matters for jobs\n\n- Home working still carries legal safety, data protection, and cyber duties — and NCSC explicitly highlights AI meeting attendees as a 2026 risk area. See [How to secure your online meetings](https://www.ncsc.gov.uk/guidance/how-to-secure-your-online-meetings) and [Working with display screen equipment at home](https://www.hse.gov.uk/msd/dse/home-working.htm).\n- Course note: *Data protection, information governance and cyber awareness* covers UK GDPR, phishing, and NHS Caldicott rules in depth; *AI at work, safely* covers safe AI use.\n- Course suggestion: in your first week of any hybrid role, complete your DSE self-assessment honestly and ask IT which meeting tools and AI note-takers are approved.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a public sector workplace (NHS/HSC, Civil Service, council):**\n\n1. Never join confidential or patient/client meetings in a public café or with unapproved personal apps.\n2. Confirm whether automated AI transcription or recording is allowed before admitting any meeting bot.\n3. Report wrist, neck, or eye discomfort early and request a DSE review.\n\n**In a corporate or SME workplace:**\n\n1. Ask for the DSE checklist and equipment process (laptop stand, separate keyboard/mouse) — remember you cannot be charged for equipment identified as necessary by a DSE assessment.\n2. Turn on waiting rooms/lobbies for external client calls and check where chat logs and recordings save.\n3. Ask HR to be transparent if any productivity or activity-monitoring software is used on work devices.\n\n**German and EU angle:**\n\n1. EURES Germany notes a formal *teleworking job* is established only when conditions are laid down in a contract, supplementary agreement, works agreement, or collective agreement **and the equipment required has been provided** — and BetrVG Section 87(1)(6) & (14) give works councils co-determination over monitoring devices and structuring ICT-based mobile work.",
+     "example": "A made-up project coordinator, Kai, works hybrid at a 40-person consultancy (3 days home, 2 days office). Kai's laptop sits directly on the dining table causing neck pain, and an unknown *NoteBot* asks to join a confidential client call.\n\n1. **Fix DSE setup.** Because Kai works on a laptop daily for continuous periods of an hour or more, the DSE regulations apply to both home and office. Kai completes the employer's DSE checklist and requests a riser, external keyboard, and mouse — which the employer cannot charge Kai for if identified as necessary.\n2. **Hold the lobby.** Kai leaves *NoteBot* in the waiting room and asks the client who invited it. Why: NCSC advises verifying participants in the lobby and being aware that AI attendees \"may record, transcribe, or analyse meeting content.\"\n3. **Check data rules.** Kai checks where the meeting recording would be stored and who can access it, keeping sensitive client notes only in approved storage.\n4. **Keep boundaries.** Kai schedules 10-minute breaks between back-to-back calls to change posture and rest eyes (HSE / Acas).",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Working with display screen equipment at home",
+       "url": "https://www.hse.gov.uk/msd/dse/home-working.htm",
+       "source": "Health and Safety Executive (HSE)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "DSE risk assessment; Managing the risks",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "How to secure your online meetings",
+       "url": "https://www.ncsc.gov.uk/guidance/how-to-secure-your-online-meetings",
+       "source": "National Cyber Security Centre (NCSC)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Controlling meeting access; Controlling what you share: data and privacy tips",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Employment practices and data protection: monitoring workers",
+       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/",
+       "source": "Information Commissioner's Office (ICO)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Legislative requirements; Good practice",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Lone working",
+       "url": "https://www.hse.gov.uk/lone-working/index.htm",
+       "source": "Health and Safety Executive (HSE)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Lone working"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under HSE guidance, when is a worker classed as a display screen equipment (DSE) user?",
+       "kind": "choice",
+       "options": [
+        "When they work on DSE daily, for continuous periods of an hour or more",
+        "Only when they work 12 hours a day",
+        "Only when they work in a hospital",
+        "Only if they own a desktop monitor"
+       ],
+       "answer": "When they work on DSE daily, for continuous periods of an hour or more",
+       "explain": "HSE states workers are DSE users if they work on DSE daily for continuous periods of an hour or more."
+      },
+      {
+       "question": "Can an employer charge a home worker for DSE equipment identified as necessary by a workstation assessment?",
+       "kind": "choice",
+       "options": [
+        "No, workers cannot be charged for this",
+        "Yes, up to 50% of the cost",
+        "Yes, if the worker is hybrid",
+        "Only in small businesses"
+       ],
+       "answer": "No, workers cannot be charged for this",
+       "explain": "HSE explicitly states workers cannot be charged for necessary DSE equipment identified by the assessment."
+      },
+      {
+       "question": "What does 'Must' mean in ICO monitoring workers guidance?",
+       "kind": "choice",
+       "options": [
+        "Legislative requirements",
+        "Optional tips",
+        "Good practice only",
+        "Paid consultancy"
+       ],
+       "answer": "Legislative requirements",
+       "explain": "The ICO page explains Must = legislative requirements, Should = expected good practice, Could = optional examples."
+      },
+      {
+       "question": "What does NCSC warn about 'AI attendees' in online meetings?",
+       "kind": "choice",
+       "options": [
+        "They may record, transcribe, or analyse meeting content, so check what data they collect and whether you can opt out",
+        "They automatically fix cyber vulnerabilities",
+        "They are always approved for confidential calls",
+        "They replace two-step verification"
+       ],
+       "answer": "They may record, transcribe, or analyse meeting content, so check what data they collect and whether you can opt out",
+       "explain": "NCSC specifically advises checking what data AI attendees collect, how it is used, and whether you can opt out."
+      },
+      {
+       "question": "If someone splits time between the office and home, which workstation(s) should the DSE assessment cover?",
+       "kind": "choice",
+       "options": [
+        "Both the home and office situations",
+        "Only the main office",
+        "Only the home desk",
+        "Neither"
+       ],
+       "answer": "Both the home and office situations",
+       "explain": "HSE states that where workers use DSE in the home and office, the assessment should cover both situations."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Give four quick checks you should run before starting a confidential video call from home.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Working time, rest breaks and remote boundaries",
+     "minutes": 55,
+     "outcomes": [
+      "State UK and NI statutory rest break, daily rest, and weekly rest rules for adult workers.",
+      "Explain what counts as working time under the Working Time Regulations (and what does not).",
+      "Compare UK/NI working-time rules with Germany's Arbeitszeitgesetz (§ 3, § 4, and § 5).",
+      "Explain why working-time boundaries matter even more in remote and hybrid jobs."
+     ],
+     "keyTerms": [
+      {
+       "term": "Compensatory rest",
+       "definition": "Rest taken later (ideally the same or next working day) when jobs needing continuous cover, such as hospital work, prevent normal breaks (nidirect / GOV.UK)."
+      },
+      {
+       "term": "Working time",
+       "definition": "Time when a worker is at the employer's disposal and carrying out work activities, duties, and required training — usually excluding regular commutes and unpaid breaks where no work is done (Acas)."
+      },
+      {
+       "term": "Arbeitszeitgesetz (ArbZG)",
+       "definition": "Germany's Working Time Act, regulating daily hours (§ 3), mandatory rest breaks (§ 4), and daily rest periods (§ 5)."
+      },
+      {
+       "term": "Working time account (Arbeitszeitkonto)",
+       "definition": "A system common in Germany alongside electronic time recording where flexitime hours can be built up and taken off in lieu (EURES Germany)."
+      }
+     ],
+     "details": "## Side by side: UK/NI vs Germany rest and hours\n\nWhen you work from home, the kitchen table can quietly blur into a 10-hour shift. Comparing UK/NI rules ([Acas](https://www.acas.org.uk/working-time-rules), [GOV.UK](https://www.gov.uk/rest-breaks-work), [nidirect](https://www.nidirect.gov.uk/articles/rest-breaks)) with Germany's statutory **Arbeitszeitgesetz** ([§ 3](https://www.gesetze-im-internet.de/arbzg/__3.html), [§ 4](https://www.gesetze-im-internet.de/arbzg/__4.html), [§ 5](https://www.gesetze-im-internet.de/arbzg/__5.html)) shows how strongly law protects rest in both systems:\n\n| Rule | UK / NI (adult workers 18+) | Germany (ArbZG — adult workers) |\n|---|---|---|\n| **Typical full-time / limit** | 48-hour weekly maximum (unless opted out); records kept 2 years (Acas GB) | Average 38–40h week (EURES); § 3: \"acht Stunden\" daily limit, extendable to 10h if averaged back to 8h over 6 months or 24 weeks |\n| **Break during the day** | One uninterrupted **20-minute** break if working more than 6 hours | § 4: **30 minutes** for more than 6 to 9 hours; **45 minutes** for more than 9 hours (can be split into blocks of at least 15 min) |\n| **Daily rest between days** | At least **11 hours** rest between working days | § 5(1): \"eine ununterbrochene Ruhezeit von mindestens elf Stunden\" (11 hours; limited hospital/care exceptions with compensation) |\n| **Weekly rest** | **24 hours** per week or **48 hours** per fortnight | Generally no work on Sundays and public holidays (with exceptions, e.g., hospitals; at least 15 work-free Sundays/year per EURES) |\n| **Noticeable contrast** | Break does not have to be paid (depends on contract) | Workers cannot work more than 6 consecutive hours without a break (§ 4) |\n\n(Check the exact German text: § 3 says \"Die werktägliche Arbeitszeit der Arbeitnehmer darf acht Stunden nicht überschreiten.\" And note in Germany, senior management staff are excluded from ArbZG per EURES Germany.)\n\n## What counts as working time (Acas)?\n\nOn [Understanding the Working Time Regulations](https://www.acas.org.uk/working-time-rules), Acas clarifies:\n\n- **Counts as working time:** travelling to a customer/client, required job training, being on call *at* the workplace.\n- **Usually does not count:** \"routine travel to and from home and the workplace if the person has a set workplace\", \"rest breaks when no work is done\", and \"training that is not work related\".\n\nAlso note the **health and safety angle**: under GOV.UK, employers should give enough breaks where work is \"monotonous\" (such as a production line), and under nidirect, if round-the-clock hospital cover prevents normal breaks, workers receive \"compensatory rest\" (aiming for an average of **90 hours rest a week**).\n\n## Why it matters for jobs\n\n- Remote and hybrid staff often skip lunch or answer late emails, quietly breaking 11-hour daily rest — knowing the legal floor protects health and stops burnout. See [Rest breaks at work](https://www.gov.uk/rest-breaks-work) and [§ 4 ArbZG](https://www.gesetze-im-internet.de/arbzg/__4.html).\n- Course suggestion: whether in the NHS, a corporate office, or a German firm, block your lunch break in your calendar and shut down work notifications when your working day ends.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a public sector workplace:**\n\n1. Take your break away from your desk — especially during long spreadsheet, phone, or booking shifts.\n2. If urgent cover ever costs you a break, log it with your manager so compensatory rest is arranged promptly.\n\n**In a corporate or SME workplace:**\n\n1. Set clear working hours in your email signature or calendar status on hybrid days (for example, 08:30–17:00).\n2. Avoid expecting replies to late-evening emails; schedule send for morning where your team agrees.\n\n**German and EU angle:**\n\n1. Expect **electronic time recording** or a working time account in many German firms — EURES Germany advises that if such systems are unavailable, \"you should document your working hours yourself.\" Respect the 11-hour rest rule strictly before logging back in after a late call.",
+     "example": "A made-up remote systems specialist, Lukas, works across a UK–Nuremberg team. On Tuesday he finishes a late cutover call at 22:00 and considers joining a 07:30 stand-up on Wednesday morning.\n\n1. **Check daily rest.** Between 22:00 and 07:30 is only **9.5 hours** — short of the **11 hours** required in both UK/NI Working Time Regulations and Germany's § 5 ArbZG.\n2. **Adjust start time.** Lukas tells his manager he will join after 09:00 (11 hours rest) and asks the team to record or summarise the 07:30 update asynchronously.\n3. **Log hours honestly.** Lukas records the Tuesday evening work on his time tracker / flexitime account so overtime is visible and offset (course suggestion).",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Understanding the Working Time Regulations",
+       "url": "https://www.acas.org.uk/working-time-rules",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "What counts as working time; Keeping records of working hours",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Rest breaks at work: Overview",
+       "url": "https://www.gov.uk/rest-breaks-work",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Overview; Daily rest; Weekly rest",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Rest breaks (Northern Ireland)",
+       "url": "https://www.nidirect.gov.uk/articles/rest-breaks",
+       "source": "nidirect",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Rest breaks - a break during your working day; Exceptions to the regulations"
+      },
+      {
+       "type": "article",
+       "title": "Arbeitszeitgesetz (ArbZG) § 3 (in German)",
+       "url": "https://www.gesetze-im-internet.de/arbzg/__3.html",
+       "source": "Federal Ministry of Justice (gesetze-im-internet.de)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "§ 3 Arbeitszeit der Arbeitnehmer"
+      },
+      {
+       "type": "article",
+       "title": "Arbeitszeitgesetz (ArbZG) § 4 (in German)",
+       "url": "https://www.gesetze-im-internet.de/arbzg/__4.html",
+       "source": "Federal Ministry of Justice (gesetze-im-internet.de)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "§ 4 Ruhepausen"
+      },
+      {
+       "type": "article",
+       "title": "Arbeitszeitgesetz (ArbZG) § 5 (in German)",
+       "url": "https://www.gesetze-im-internet.de/arbzg/__5.html",
+       "source": "Federal Ministry of Justice (gesetze-im-internet.de)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "§ 5 Ruhezeit"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Under UK and NI rules, what uninterrupted rest break during the working day is an adult worker entitled to if working more than 6 hours?",
+       "kind": "choice",
+       "options": [
+        "20 minutes",
+        "30 minutes",
+        "45 minutes",
+        "10 minutes"
+       ],
+       "answer": "20 minutes",
+       "explain": "GOV.UK and nidirect confirm adult workers working over 6 hours are entitled to one uninterrupted 20-minute rest break."
+      },
+      {
+       "question": "Under Germany's § 4 ArbZG, how much mandatory break is required for a working day of more than 6 to 9 hours?",
+       "kind": "choice",
+       "options": [
+        "At least 30 minutes",
+        "At least 15 minutes",
+        "At least 20 minutes",
+        "No break is required"
+       ],
+       "answer": "At least 30 minutes",
+       "explain": "§ 4 ArbZG mandates at least 30 minutes for >6 to 9 hours, and 45 minutes for more than 9 hours."
+      },
+      {
+       "question": "What is the standard minimum daily rest period between working days in BOTH the UK/NI and Germany (§ 5 ArbZG)?",
+       "kind": "choice",
+       "options": [
+        "11 hours",
+        "8 hours",
+        "14 hours",
+        "6 hours"
+       ],
+       "answer": "11 hours",
+       "explain": "Both systems set a standard minimum uninterrupted rest period of 11 hours between working days."
+      },
+      {
+       "question": "How long must GB employers keep working-time compliance records (such as proving the 48-hour limit or night-work limits)?",
+       "kind": "choice",
+       "options": [
+        "2 years from the date they were made",
+        "6 months",
+        "10 years",
+        "No records are needed"
+       ],
+       "answer": "2 years from the date they were made",
+       "explain": "Acas states working-time records must be kept for 2 years (distinct from the 6-year holiday pay record rule from 6 April 2026)."
+      },
+      {
+       "question": "Under Germany's § 3 ArbZG, when can a working day be extended from 8 hours up to 10 hours?",
+       "kind": "choice",
+       "options": [
+        "Only if averaged back to 8 hours per working day over 6 calendar months or 24 weeks",
+        "Whenever a manager asks, with no average limit",
+        "Only on Sundays",
+        "Never under any circumstance"
+       ],
+       "answer": "Only if averaged back to 8 hours per working day over 6 calendar months or 24 weeks",
+       "explain": "§ 3 ArbZG allows up to 10 hours only if the average does not exceed 8 hours within 6 calendar months or 24 weeks."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "You finish a late remote handover at 21:30 and have an 08:00 meeting the next morning. Calculate the gap, name the rule it breaks, and write a short polite message proposing a fix.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l4",
+     "title": "Hybrid policies, communication and staying connected",
+     "minutes": 40,
+     "outcomes": [
+      "List what a clear home and hybrid working policy should contain (Acas).",
+      "Identify practical ways to prevent isolation, meeting fatigue, and communication overload in hybrid teams.",
+      "Explain how to onboard new starters smoothly when a team is not in the office every day."
+     ],
+     "keyTerms": [
+      {
+       "term": "Home and hybrid policy",
+       "definition": "A document that outlines how home or hybrid working works and sets flexible limits so managers and employees can agree specific arrangements (Acas)."
+      },
+      {
+       "term": "Trial period (hybrid)",
+       "definition": "An agreed temporary arrangement (for example 6 months) reviewed afterwards before making policy or contract changes permanent (Acas)."
+      },
+      {
+       "term": "Output-based performance",
+       "definition": "Assessing the quality of work done rather than the time an employee spends at their desk (Acas example)."
+      }
+     ],
+     "details": "## What a strong hybrid policy does\n\nOn [Home and hybrid working policies](https://www.acas.org.uk/policies-for-home-and-hybrid-working) (last updated 22 May 2025), Acas explains that a good policy does two simple jobs: it \"outlines how things work\" and \"sets flexible limits\".\n\nIt should state:\n\n- which types of home or hybrid working are available (and any security limits, such as not working in public places);\n- how roles are assessed, employee needs considered, and decisions made;\n- how policies will be reviewed and consulted on with staff and representatives;\n- whether employment contracts need changing (for example, if a contract lists one specific office address).\n\nIf a contract does *not* need changing (for example, a short temporary arrangement), Acas still advises: \"agree any arrangements with staff\" and \"put in writing what's been agreed, for example in an email or letter\".\n\n## Communication, fatigue and new starters\n\nOn [Managing employees who work from home](https://www.acas.org.uk/managing-staff-who-work-from-home) (last updated 22 May 2025), Acas highlights five practical habits that apply equally to team members and managers:\n\n- **Measure outputs, not desk-sitting:** \"an employer might agree to assess the quality of work done rather than the time an employee spends at their desk.\"\n- **Agree channels:** \"Using too many different methods to communicate can also be confusing and stressful.\" Agree which tools (email, chat, video) are for what.\n- **Leave gaps between online meetings:** \"When arranging online meetings, you should make sure there are enough gaps between them. This will improve productivity and avoid stress, anxiety and fatigue.\"\n- **Avoid over-checking:** \"Constant or unnecessary contact can cause stress and affect morale.\"\n- **Support new starters deliberately:** send an induction pack, give a clear first-week schedule, set up colleague introductions, and explain \"the organisation's structure and how their role fits in\".\n\nNote on Northern Ireland context: the LRA has also promoted hybrid/flexible working conversations publicly, such as its [Flexible Futures 2024](https://www.lra.org.uk/flexible-futures-2024) conference in Belfast examining the case for flexible working.\n\n## Why it matters for jobs\n\n- Clear hybrid habits reduce misunderstandings, prevent burnout from back-to-back calls, and keep remote workers visible when promotions or projects are allocated. See [Managing employees who work from home](https://www.acas.org.uk/managing-staff-who-work-from-home).\n- Course suggestion: agree a short *team charter* covering response times, camera etiquette, core overlap hours, and where decisions get written down (so nobody misses a corridor conversation).\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a public sector workplace:**\n\n1. Use written agendas and short decision notes in shared folders so colleagues on shift, part-time, or homeworking days see the same facts.\n2. Pair hybrid new starters with a named buddy for week-one questions.\n\n**In a corporate or SME workplace:**\n\n1. Default to 25- or 50-minute meetings instead of back-to-back 30- and 60-minute blocks (matching Acas advice on gaps).\n2. Share brief weekly progress bullets (done, next, blocked) so managers judge outputs rather than green chat dots.\n\n**German and EU angle:**\n\n1. In Germany, putting hybrid expectations into a written agreement (*Home Office* supplementary agreement or *Betriebsvereinbarung*) matches EURES Germany guidance — informal handshakes leave ambiguity if managers change later.",
+     "example": "A made-up team of six (three in Belfast, two hybrid, one remote in Birmingham) suffers constant pings across email, chat, text, and unscheduled video calls.\n\n1. **Cut channel chaos.** The team agrees on one rule per channel: chat for quick questions, email for external or formal records, shared tracker for task status. Why: Acas warns using too many methods \"can also be confusing and stressful.\"\n2. **Protect meeting gaps.** Every 60-minute meeting becomes 50 minutes to leave a 10-minute reset break. Why: Acas states gaps improve productivity and reduce fatigue.\n3. **Write down decisions.** After every hybrid meeting, one person posts 3 bullets in the shared folder so remote and in-office colleagues get equal context (course suggestion).\n4. **Put remote patterns in writing.** Each team member confirms their agreed hybrid days in writing with their line manager (matching Acas policy advice).",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Home and hybrid working policies",
+       "url": "https://www.acas.org.uk/policies-for-home-and-hybrid-working",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "What to include in a policy; Making changes to employment contracts",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Managing employees who work from home",
+       "url": "https://www.acas.org.uk/managing-staff-who-work-from-home",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Managing performance; Keeping in touch; Getting communication right",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Flexible Futures 2024",
+       "url": "https://www.lra.org.uk/flexible-futures-2024",
+       "source": "Labour Relations Agency (LRA)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Flexible Futures 2024"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to Acas, what two jobs does a home and hybrid working policy do?",
+       "kind": "choice",
+       "options": [
+        "Outlines how things work and sets flexible limits",
+        "Replaces all employment law and sets pay",
+        "Bans flexible working and enforces overtime",
+        "Tracks keystrokes and reads personal emails"
+       ],
+       "answer": "Outlines how things work and sets flexible limits",
+       "explain": "Acas states a policy outlines how things work and sets flexible limits so managers and employees can agree specifics."
+      },
+      {
+       "question": "Why does Acas advise leaving gaps between online meetings?",
+       "kind": "choice",
+       "options": [
+        "To improve productivity and avoid stress, anxiety, and fatigue",
+        "To reduce electricity bills only",
+        "Because video software shuts down every hour",
+        "So managers can skip agendas"
+       ],
+       "answer": "To improve productivity and avoid stress, anxiety, and fatigue",
+       "explain": "Acas states enough gaps between online meetings improve productivity and avoid stress, anxiety, and fatigue."
+      },
+      {
+       "question": "What does Acas recommend even if a temporary homeworking arrangement does not require changing the employment contract?",
+       "kind": "choice",
+       "options": [
+        "Agree it with staff and put what has been agreed in writing (for example in an email or letter)",
+        "Keep it strictly verbal",
+        "Avoid telling HR or payroll",
+        "Cancel it after one week"
+       ],
+       "answer": "Agree it with staff and put what has been agreed in writing (for example in an email or letter)",
+       "explain": "Acas says you should agree arrangements and put what has been agreed in writing."
+      },
+      {
+       "question": "What example does Acas give of measuring performance fairly for remote staff?",
+       "kind": "choice",
+       "options": [
+        "Assessing the quality of work done rather than time spent at a desk",
+        "Counting webcam blinks",
+        "Requiring constant live video all day",
+        "Ranking staff by chat message count"
+       ],
+       "answer": "Assessing the quality of work done rather than time spent at a desk",
+       "explain": "Acas gives the example of assessing the quality of work done rather than time spent at a desk."
+      },
+      {
+       "question": "Which item does Acas suggest giving a remote new starter so they do not feel isolated?",
+       "kind": "choice",
+       "options": [
+        "An induction pack, clear first-week schedule, and colleague introductions",
+        "Only a login password",
+        "No meetings for three months",
+        "An unedited 300-page manual"
+       ],
+       "answer": "An induction pack, clear first-week schedule, and colleague introductions",
+       "explain": "Acas lists induction pack, clear first-week schedule, colleague introductions, and explaining how their role fits in."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d4",
+       "question": "Draft a 5-line team charter for a hybrid team covering channels, meeting gaps, response expectations, written decisions, and core hours.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers flexible and hybrid working rights in GB and NI, working safely and securely from home (HSE DSE, ICO monitoring, NCSC online meetings), working time and rest breaks (UK/NI vs Germany ArbZG), and hybrid policies and team habits. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 3 capstone: hybrid working readiness pack",
+       "instructions": "Build a one-page readiness checklist for a made-up employee moving into a hybrid role (3 days home, 2 days office). Cover: (1) contract/policy checks (GB vs NI difference), (2) home DSE and equipment check, (3) NCSC online meeting security checks (including AI attendees), (4) rest-break and 11-hour daily rest plan, and (5) one team communication agreement. Use made-up details only.",
+       "doneWhen": "All five parts cite Module 3 rules accurately and distinguish legal duties from course suggestions.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "From when can an employee in Great Britain make a statutory flexible working request?",
+       "kind": "choice",
+       "options": [
+        "From their first day in a job",
+        "After 26 weeks continuously",
+        "After 2 years continuously",
+        "Only after probation ends"
+       ],
+       "answer": "From their first day in a job",
+       "explain": "GOV.UK states employees in GB can make a request from their first day in a job (unlike NI's 26-week rule).",
+       "topic": "Flexible and hybrid working rights and practice"
+      },
+      {
+       "question": "In Northern Ireland, which of these is true about the statutory right to flexible working?",
+       "kind": "choice",
+       "options": [
+        "You have the right to ask for flexible working — not the automatic right to have it",
+        "Every request must be approved automatically",
+        "Agency workers always hold the statutory right",
+        "Requests never need to be in writing"
+       ],
+       "answer": "You have the right to ask for flexible working — not the automatic right to have it",
+       "explain": "nidirect states clearly that employees have the right to ask, not the right to have it.",
+       "topic": "Flexible and hybrid working rights and practice"
+      },
+      {
+       "question": "Which group is Acas noting is NOT likely to hold legal employee status for a statutory flexible working request?",
+       "kind": "choice",
+       "options": [
+        "Agency workers, casual workers, or zero-hours contract workers",
+        "Full-time permanent administrators",
+        "Part-time permanent analysts",
+        "Line managers"
+       ],
+       "answer": "Agency workers, casual workers, or zero-hours contract workers",
+       "explain": "Acas's Home and hybrid working policies page notes agency, casual, and zero-hours workers are not likely to have legal employee status (though they can still ask informally).",
+       "topic": "Flexible and hybrid working rights and practice"
+      },
+      {
+       "question": "What does Acas say employers rejecting a flexible working request in GB will have to do from October 2027?",
+       "kind": "choice",
+       "options": [
+        "State the business reason from the 8 acceptable reasons and explain why the refusal is reasonable",
+        "Give no reason at all",
+        "Pay a £5,000 fee",
+        "Obtain court approval first"
+       ],
+       "answer": "State the business reason from the 8 acceptable reasons and explain why the refusal is reasonable",
+       "explain": "Acas lists this upcoming amendment under October 2027 changes.",
+       "topic": "Flexible and hybrid working rights and practice"
+      },
+      {
+       "question": "According to HSE, does the DSE Regulation cover someone who only checks emails at home occasionally for 10 minutes?",
+       "kind": "choice",
+       "options": [
+        "No — it does not apply to occasional or short periods of DSE use",
+        "Yes — it covers every 5-minute use",
+        "Only on Mondays",
+        "Only for managers"
+       ],
+       "answer": "No — it does not apply to occasional or short periods of DSE use",
+       "explain": "HSE states the regulations do not apply to workers who use DSE occasionally or only for short periods at home.",
+       "topic": "Working safely, securely and privately from home"
+      },
+      {
+       "question": "In most cases, does an employer have to visit an employee's home to carry out a DSE risk assessment?",
+       "kind": "choice",
+       "options": [
+        "No — in most cases employers do not need to visit; workers may complete a self-assessment with training",
+        "Yes — a monthly home inspection is mandatory",
+        "Yes — HSE visits every home",
+        "Only for corporate jobs"
+       ],
+       "answer": "No — in most cases employers do not need to visit; workers may complete a self-assessment with training",
+       "explain": "HSE states in most cases employers do not need to visit, and self-assessment with training is permitted.",
+       "topic": "Working safely, securely and privately from home"
+      },
+      {
+       "question": "What does 'Should' mean in ICO monitoring workers guidance?",
+       "kind": "choice",
+       "options": [
+        "Not a legislative requirement, but what the ICO expects you to do to comply effectively with the law",
+        "Strictly criminal law",
+        "Completely optional with no expectation",
+        "Applies only to public authorities"
+       ],
+       "answer": "Not a legislative requirement, but what the ICO expects you to do to comply effectively with the law",
+       "explain": "ICO defines Should as good practice expected unless there is a good reason not to.",
+       "topic": "Working safely, securely and privately from home"
+      },
+      {
+       "question": "Which access control does NCSC recommend for unauthenticated users joining an online meeting?",
+       "kind": "choice",
+       "options": [
+        "Require passcodes and use a waiting area (lobby) to verify participants before admitting",
+        "Post the link on public social media",
+        "Disable passwords",
+        "Turn off updates"
+       ],
+       "answer": "Require passcodes and use a waiting area (lobby) to verify participants before admitting",
+       "explain": "NCSC advises passcodes for unauthenticated users and using a lobby to verify participants.",
+       "topic": "Working safely, securely and privately from home"
+      },
+      {
+       "question": "When was NCSC's 'How to secure your online meetings' article published?",
+       "kind": "choice",
+       "options": [
+        "19 March 2026",
+        "1 January 2020",
+        "18 December 2026",
+        "6 April 2024"
+       ],
+       "answer": "19 March 2026",
+       "explain": "The NCSC article page records Published 19 March 2026.",
+       "topic": "Working safely, securely and privately from home"
+      },
+      {
+       "question": "Under UK/NI Working Time rules, what is the weekly rest entitlement for an adult worker?",
+       "kind": "choice",
+       "options": [
+        "Uninterrupted 24 hours each week or 48 hours each fortnight",
+        "12 hours each month",
+        "Only 11 hours each week",
+        "72 hours each week"
+       ],
+       "answer": "Uninterrupted 24 hours each week or 48 hours each fortnight",
+       "explain": "GOV.UK and nidirect both list 24 hours per week or 48 hours per fortnight.",
+       "topic": "Working time, rest breaks and remote boundaries"
+      },
+      {
+       "question": "Under Germany's § 4 ArbZG, how long must rest breaks be if total working time exceeds 9 hours?",
+       "kind": "choice",
+       "options": [
+        "At least 45 minutes",
+        "At least 20 minutes",
+        "At least 30 minutes",
+        "At least 10 minutes"
+       ],
+       "answer": "At least 45 minutes",
+       "explain": "§ 4 ArbZG mandates at least 45 minutes for working time over 9 hours.",
+       "topic": "Working time, rest breaks and remote boundaries"
+      },
+      {
+       "question": "Into what minimum blocks may mandatory rest breaks be split under § 4 ArbZG in Germany?",
+       "kind": "choice",
+       "options": [
+        "Blocks of at least 15 minutes each",
+        "Blocks of 2 minutes each",
+        "Blocks of 5 minutes each",
+        "They may never be split"
+       ],
+       "answer": "Blocks of at least 15 minutes each",
+       "explain": "§ 4 ArbZG states breaks may be divided into periods of at least 15 minutes each.",
+       "topic": "Working time, rest breaks and remote boundaries"
+      },
+      {
+       "question": "Under Acas guidance, does routine commuting to and from a set workplace usually count as working time?",
+       "kind": "choice",
+       "options": [
+        "No, routine travel between home and a set workplace usually does not count",
+        "Yes, always",
+        "Only by train",
+        "Only in winter"
+       ],
+       "answer": "No, routine travel between home and a set workplace usually does not count",
+       "explain": "Acas lists routine travel to and from a set workplace under what does not count as working time.",
+       "topic": "Working time, rest breaks and remote boundaries"
+      },
+      {
+       "question": "What average weekly rest principle does nidirect state for workers receiving compensatory rest?",
+       "kind": "choice",
+       "options": [
+        "On average 90 hours rest a week",
+        "On average 20 hours rest a week",
+        "On average 48 hours rest a week",
+        "No average applies"
+       ],
+       "answer": "On average 90 hours rest a week",
+       "explain": "nidirect states the principle is that everyone gets on average 90 hours rest a week.",
+       "topic": "Working time, rest breaks and remote boundaries"
+      },
+      {
+       "question": "Why does Acas warn against using too many different communication methods in remote teams?",
+       "kind": "choice",
+       "options": [
+        "It can be confusing and stressful",
+        "It is illegal under UK GDPR",
+        "It costs too much tax",
+        "It stops laptops charging"
+       ],
+       "answer": "It can be confusing and stressful",
+       "explain": "Acas recommends agreeing which communication methods work best and when.",
+       "topic": "Hybrid policies, communication and staying connected"
+      },
+      {
+       "question": "What does EURES Germany say is needed to formally establish a teleworking job?",
+       "kind": "choice",
+       "options": [
+        "Conditions set out in a contract, supplementary agreement, works agreement, or collective agreement, plus required equipment provided",
+        "A casual verbal agreement only",
+        "Just owning a personal phone",
+        "Approval from a local mayor"
+       ],
+       "answer": "Conditions set out in a contract, supplementary agreement, works agreement, or collective agreement, plus required equipment provided",
+       "explain": "EURES Germany gives both requirements under Teleworking (remote work).",
+       "topic": "Working safely, securely and privately from home"
+      },
+      {
+       "question": "What does Acas say employers should do regularly with their home and hybrid working policy?",
+       "kind": "choice",
+       "options": [
+        "Regularly review it, check if it can be improved, and consult employees and their representatives",
+        "Lock it unchanged for 20 years",
+        "Delete it after a trial",
+        "Keep it secret from new starters"
+       ],
+       "answer": "Regularly review it, check if it can be improved, and consult employees and their representatives",
+       "explain": "Acas lists regular review and consultation under Review and consultation.",
+       "topic": "Hybrid policies, communication and staying connected"
+      },
+      {
+       "question": "In Germany, which body has a co-determination right over the structuring of ICT-based mobile work?",
+       "kind": "choice",
+       "options": [
+        "The works council (Betriebsrat) under BetrVG Section 87(1)(14)",
+        "The Financial Reporting Council",
+        "Acas",
+        "NCSC"
+       ],
+       "answer": "The works council (Betriebsrat) under BetrVG Section 87(1)(14)",
+       "explain": "BetrVG Section 87(1)(14) lists structuring of mobile work performed by means of information and communication technology.",
+       "topic": "Working safely, securely and privately from home"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

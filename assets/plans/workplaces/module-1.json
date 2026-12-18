@@ -1,0 +1,816 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Thriving in different workplaces",
+  "goal": "Understand how public sector, large corporate, start-up/SME, hybrid, and UK vs German/EU workplaces work, so you can read the rules quickly, adapt your style, protect your rights, and perform well across settings.",
+  "overview": {
+   "job": "Anyone moving between NHS/HSC or public sector, large corporate, SME/start-up, hybrid, or UK–Germany/EU teams",
+   "personSpec": [
+    "Compares public sector, large corporate, and SME/start-up governance, accountability, and pace",
+    "Distinguishes Great Britain employment law (Acas / Employment Rights Act 2025) from devolved Northern Ireland rules (LRA / nidirect)",
+    "Applies Freedom of Information, confidentiality, and whistleblowing routes accurately across sectors",
+    "Works safely, securely, and fairly in hybrid and remote arrangements",
+    "Understands German/EU workplace basics including working time, leave, probation, notice, and works councils",
+    "Plans a clear first 90 days when entering a new sector, hybrid setup, or country culture"
+   ],
+   "entryLevel": "No specialist HR or legal background needed. Written for office, digital, and operational staff working in or moving between sectors.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end (70% pass mark). Missed questions come back as review cards.",
+   "afterJob": "Use your sector and onboarding plans when preparing for interviews or your first 90 days in a new organisation. Pair this course with Corporate essentials and workplace awareness for general HR basics, or Team leader and line manager when stepping into supervision.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "1. Public sector, corporate and start-up/SME workplaces",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module compares governance, accountability, decision-making, and scale across UK public sector bodies (NHS, Civil Service, and local government), large corporate companies, and start-ups/SMEs. It uses the Seven Principles of Public Life (Nolan Principles), the Civil Service Code, the NHS Constitution for England, GOV.UK local council guidance, HM Treasury's Managing Public Money page, the FRC UK Corporate Governance Code 2024, and Business Population Estimates 2026. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m1-l1",
+     "title": "Public sector governance and accountability",
+     "minutes": 60,
+     "outcomes": [
+      "Name the Seven Principles of Public Life (Nolan Principles) and explain who they cover.",
+      "Describe how accountability works in the Civil Service, the NHS, and local councils.",
+      "Explain why public bodies document decisions openly and manage public money under stricter rules.",
+      "Identify where Northern Ireland or devolved versions differ from England-only guides."
+     ],
+     "keyTerms": [
+      {
+       "term": "Nolan Principles",
+       "definition": "The Seven Principles of Public Life (selflessness, integrity, objectivity, accountability, openness, honesty, and leadership), applying to anyone who works as a public office-holder (GOV.UK)."
+      },
+      {
+       "term": "Public accountability",
+       "definition": "Being answerable to the public for decisions and actions and submitting to the scrutiny necessary to ensure this (The Seven Principles of Public Life)."
+      },
+      {
+       "term": "Political impartiality",
+       "definition": "A Civil Service Code value requiring civil servants to serve the government, whatever its political persuasion, without letting personal political views determine advice or actions."
+      },
+      {
+       "term": "Fiduciary duty",
+       "definition": "HM Treasury's Managing Public Money states public servants have a demanding fiduciary duty to use public money responsibly."
+      },
+      {
+       "term": "Civic vs elected mayor",
+       "definition": "A civic mayor carries out ceremonial duties and chairs meetings without making decisions about council business; an elected mayor is responsible for the day-to-day running of local services (GOV.UK)."
+      }
+     ],
+     "details": "## What makes public sector work different\n\nIn the public sector, you are not only working for your manager or customers: you are accountable for taxpayer money and public trust. The Committee on Standards in Public Life sets this out in [The Seven Principles of Public Life](https://www.gov.uk/government/publications/the-7-principles-of-public-life/the-7-principles-of-public-life--2) (published 31 May 1995), also known as the Nolan Principles.\n\nIt says: \"All public office-holders are both servants of the public and stewards of public resources.\" The page notes that \"The custodians of the Principles of Public Life are the Ethics and Integrity Commission.\"\n\nIt covers people \"elected or appointed to public office, nationally and locally, and all people appointed to work in the Civil Service, local government, the police, courts and probation services, non-departmental public bodies (NDPBs), and in the health, education, social and care services.\" It also says: \"The principles also apply to all those in other sectors delivering public services.\"\n\nThe seven principles are:\n\n- **Selflessness:** \"Holders of public office should act solely in terms of the public interest.\"\n- **Integrity:** Avoid obligations that might try inappropriately to influence work; \"They must declare and resolve any interests and relationships.\"\n- **Objectivity:** \"Holders of public office must act and take decisions impartially, fairly and on merit, using the best evidence and without discrimination or bias.\"\n- **Accountability:** \"Holders of public office are accountable to the public for their decisions and actions and must submit themselves to the scrutiny necessary to ensure this.\"\n- **Openness:** \"Information should not be withheld from the public unless there are clear and lawful reasons for so doing.\"\n- **Honesty:** \"Holders of public office should be truthful.\"\n- **Leadership:** \"They should actively promote and robustly support the principles and challenge poor behaviour wherever it occurs.\"\n\n## Civil Service accountability\n\nThe statutory [Civil Service code](https://www.gov.uk/government/publications/civil-service-code/the-civil-service-code) (updated 16 March 2015) explains the chain of accountability: \"Civil servants are accountable to ministers\" (who, in turn, are \"accountable to Parliament\").\n\nIts four core values are: \"integrity, honesty, objectivity and impartiality.\" On impartiality, it states you must serve the government, \"whatever its political persuasion, to the best of your ability\".\n\nCourse note: footnote 1 on the page notes that Scottish and Welsh Governments have their own versions of the code, and that \"Similar codes apply to the Northern Ireland civil service and the Diplomatic Service.\"\n\n## NHS and HSC public values\n\n[The NHS Constitution for England](https://www.gov.uk/government/publications/the-nhs-constitution-for-england/the-nhs-constitution-for-england) states: \"The NHS belongs to the people.\" Principle 6 commits it to \"providing the most effective, fair and sustainable use of finite resources.\" Principle 7 says: \"The system of responsibility and accountability for taking decisions in the NHS should be transparent and clear to the public, patients and staff.\"\n\nIts six values are: Working together for patients, Respect and dignity, Commitment to quality of care, Compassion, Improving lives, and Everyone counts.\n\nCourse note: Health and Social Care (HSC) bodies in Northern Ireland, NHS Scotland, and NHS Wales have their own devolved frameworks, but the public-service expectations of fairness, safety, transparency, and stewardship of finite funds run across them all.\n\n## Local government and managing public money\n\nOn [Understand how your council works: Decision making](https://www.gov.uk/understand-how-your-council-works/decision-making), GOV.UK explains how councils in England operate (check your own devolved nation's guidance separately for Scotland, Wales, and Northern Ireland). It notes: \"The full council (a meeting of all council members) is responsible for all decisions. But in practice, most of the work is given to smaller groups of councillors or council officers (paid staff).\"\n\nCrucially for pace and paperwork, every council must publish:\n\n- \"details of when key decisions will be taken\"\n- \"papers of meetings – at least 5 working days beforehand\"\n- \"minutes of meetings – showing the decisions that were made\"\n\nHM Treasury's [Managing public money](https://www.gov.uk/government/publications/managing-public-money) (last updated 13 August 2026) adds the financial expectation: \"Public servants have a demanding fiduciary duty to use public money responsibly.\" It notes its 2026 updates cover the interpretation of \"Novel, Contentious and Repercussive\" spending.\n\n## Why it matters for jobs\n\n- Public sector governance explains why approvals take longer, records matter, and conflicts of interest must be declared. See [The Seven Principles of Public Life](https://www.gov.uk/government/publications/the-7-principles-of-public-life/the-7-principles-of-public-life--2).\n- Course note: the built-in course *Conscious decision-making at work* covers how to weigh evidence and document assumptions; *Corporate essentials and workplace awareness* covers broader workplace rights and communication.\n- Course suggestion: when interviewing for a public sector role from the private sector, highlight how you kept clear audit trails, followed policy fairly, and respected public-service boundaries. When moving the other way, translate compliance habits into protecting reputation and reducing risk.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a public sector workplace (NHS/HSC, Civil Service, council):**\n\n1. Check where your organisation publishes its values, code of conduct, and conflict-of-interest register.\n2. Assume decisions, emails, and meeting papers may be scrutinised later; write clearly, factually, and neutrally.\n3. Allow lead time for governance sign-offs and committee deadlines (for example, publishing meeting papers ahead of time).\n4. Flag spending that looks unusual or outside delegated authority before committing.\n\n**In a corporate office (when working with public sector clients or moving in):**\n\n1. Remember that public-sector principles \"also apply to all those in other sectors delivering public services.\"\n2. Expect formal tender rules, documented decision logs, and declared gifts/hospitality limits.\n3. Keep political neutrality when briefing civil servants or council officers.\n\n**German and EU angle:**\n\n1. Germany's public administration is also split across levels: federal, 16 federal states (Länder), and local authorities (EURES Germany, covered in Module 4). Check which level sets the rules before assuming one national process applies.",
+     "example": "A made-up Band 4 admin officer, Priya, receives a free box of chocolates and a conference ticket offer from an IT supplier whose contract is up for renewal.\n\n1. **Spot the governance issue.** Accepting gifts from an active supplier touches Integrity in the Nolan Principles. Why: public office-holders \"must declare and resolve any interests and relationships.\"\n2. **Check the code.** Priya reads the trust's gifts and hospitality policy rather than deciding informally. Why: the Civil Service Code illustrates the same public-sector norm — do not accept gifts \"which might reasonably be seen to compromise your personal judgement or integrity\".\n3. **Act openly.** Priya politely declines the conference ticket, shares the chocolates according to policy (or declines if required), and records the offer on the register. Why: Openness means acting in \"an open and transparent manner.\"\n4. **Keep an audit trail.** Priya keeps a short email record noting the date, supplier, and decision. Why: Accountability requires submitting to scrutiny when decisions are reviewed.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "The Seven Principles of Public Life",
+       "url": "https://www.gov.uk/government/publications/the-7-principles-of-public-life/the-7-principles-of-public-life--2",
+       "source": "Committee on Standards in Public Life (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "1. The Seven Principles of Public Life",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The Civil Service code",
+       "url": "https://www.gov.uk/government/publications/civil-service-code/the-civil-service-code",
+       "source": "Civil Service (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Civil Service values; Standards of behaviour",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Understand how your council works: Decision making",
+       "url": "https://www.gov.uk/understand-how-your-council-works/decision-making",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Decision making",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "The NHS Constitution for England",
+       "url": "https://www.gov.uk/government/publications/the-nhs-constitution-for-england/the-nhs-constitution-for-england",
+       "source": "Department of Health and Social Care (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Principles that guide the NHS; NHS values"
+      },
+      {
+       "type": "article",
+       "title": "Managing public money",
+       "url": "https://www.gov.uk/government/publications/managing-public-money",
+       "source": "HM Treasury (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Details"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Who are the custodians of the Seven Principles of Public Life according to the GOV.UK page?",
+       "kind": "choice",
+       "options": [
+        "The Ethics and Integrity Commission",
+        "HM Treasury",
+        "The Financial Reporting Council",
+        "Acas"
+       ],
+       "answer": "The Ethics and Integrity Commission",
+       "explain": "The page states: The custodians of the Principles of Public Life are the Ethics and Integrity Commission."
+      },
+      {
+       "question": "Which Nolan Principle requires public office-holders to declare and resolve any interests and relationships?",
+       "kind": "choice",
+       "options": [
+        "Integrity",
+        "Selflessness",
+        "Leadership",
+        "Honesty"
+       ],
+       "answer": "Integrity",
+       "explain": "Under 1.2 Integrity, public office-holders must declare and resolve any interests and relationships."
+      },
+      {
+       "question": "According to the Civil Service code, who are civil servants accountable to?",
+       "kind": "choice",
+       "options": [
+        "Ministers, who in turn are accountable to Parliament",
+        "Private shareholders",
+        "The local council",
+        "The Civil Service trade union"
+       ],
+       "answer": "Ministers, who in turn are accountable to Parliament",
+       "explain": "The code states that civil servants are accountable to ministers, who in turn are accountable to Parliament."
+      },
+      {
+       "question": "How many working days beforehand must a council in England publish meeting papers?",
+       "kind": "choice",
+       "options": [
+        "At least 5 working days beforehand",
+        "At least 1 working day beforehand",
+        "At least 20 working days beforehand",
+        "Only after the meeting"
+       ],
+       "answer": "At least 5 working days beforehand",
+       "explain": "GOV.UK states every council must publish papers of meetings at least 5 working days beforehand."
+      },
+      {
+       "question": "Do the Nolan Principles apply to private-sector staff who deliver public services?",
+       "kind": "choice",
+       "options": [
+        "Yes, the principles also apply to all those in other sectors delivering public services",
+        "No, only to elected MPs",
+        "Only to NHS doctors",
+        "Only to local councillors"
+       ],
+       "answer": "Yes, the principles also apply to all those in other sectors delivering public services",
+       "explain": "The GOV.UK publication explicitly says the principles also apply to all those in other sectors delivering public services."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d1",
+       "question": "Explain to a colleague moving from a private company into an NHS/HSC or council team why decisions take longer and why keeping written records matters.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l2",
+     "title": "Large corporate governance, risk and internal controls",
+     "minutes": 60,
+     "outcomes": [
+      "List the five sections of the UK Corporate Governance Code 2024.",
+      "Explain how the comply or explain regime works and why it is not a rigid rulebook.",
+      "Describe what Provision 29 requires of listed company boards from 1 January 2026.",
+      "Distinguish which framework applies to listed companies versus large private companies."
+     ],
+     "keyTerms": [
+      {
+       "term": "Comply or explain",
+       "definition": "The flexible basis of the UK Corporate Governance Code: companies apply the Principles and either comply with Provisions or explain why a departure achieves effective governance (FRC)."
+      },
+      {
+       "term": "Provision 29",
+       "definition": "A UK Corporate Governance Code 2024 provision, applicable to financial years beginning on or after 1 January 2026, asking boards to make a declaration on the effectiveness of their material internal controls (FRC)."
+      },
+      {
+       "term": "Wates Principles",
+       "definition": "A governance framework large private companies in scope of the Companies (Miscellaneous Reporting) Regulations 2018 can use to disclose their governance arrangements (FRC)."
+      },
+      {
+       "term": "Workforce (FRC Code)",
+       "definition": "Broader than direct employees; it might include agency workers, contractors, and people on zero-hours contracts, as defined and explained by the company (FRC)."
+      },
+      {
+       "term": "Outcomes-based reporting",
+       "definition": "Principle C in the 2024 Code encourages companies to report on outcomes and activities rather than boilerplate disclosures (FRC)."
+      }
+     ],
+     "details": "## How large corporate governance works\n\nLarge listed companies answer to shareholders, regulators, and wider stakeholders through corporate governance codes. The Financial Reporting Council (FRC) publishes the [UK Corporate Governance Code 2024](https://www.frc.org.uk/library/standards-codes-policy/corporate-governance/uk-corporate-governance-code/) (published 22 January 2024).\n\nThe page states: \"The 2024 Corporate Governance Code has applied to financial years beginning on or after 1 January 2025. However, Provision 29 applies to financial years beginning on or after 1 January 2026.\"\n\nThe 2024 Code is separated into five sections:\n\n1. \"Board Leadership and Company Purpose\"\n2. \"Division of Responsibilities\"\n3. \"Composition, Succession and Evaluation\"\n4. \"Audit, Risk and Internal Control\"\n5. \"Remuneration\"\n\n## Comply or explain — not a rulebook\n\nUnlike legislation that forces one identical rule on every organisation, the FRC explains: \"The Code is not a rulebook – it sets out good practice, made up of flexible requirements.\"\n\nIt operates on a comply or explain basis, \"recognising that one approach does not necessarily suit all companies.\" If a company departs from a Provision, \"A meaningful explanation should set out the background, provide a clear rationale for the action the company is taking, describe any risks and mitigating actions to address them, and set out when the company intends to comply (timescales).\"\n\nThe 2024 update also added a focus on results: \"A new Principle has been included to encourage companies to report on outcomes and activities.\" The page explains this is meant \"to move away from boilerplate disclosures.\"\n\n## Internal controls and Provision 29\n\nFor staff working in finance, operations, IT, data, or admin inside a large company, the biggest 2026 shift is Provision 29: \"Provision 29 now asks boards to make a declaration in relation to the effectiveness of their material internal controls.\"\n\nCourse note: when a board must declare its material controls are effective, teams down the organisation often feel that through tighter approvals, access reviews, checklists, evidence trails, and audit testing.\n\n## Who the Code covers (and large private companies)\n\nThe Code applies to \"companies listed in the commercial companies category or the closed-ended investment funds category, regardless of where they are incorporated.\"\n\nWhat about big private firms that are not listed on the stock market? The FRC states: \"While the UK Corporate Governance Code does not apply to private companies, large private companies that are in scope of The Companies (Miscellaneous Reporting) Regulations 2018 are required to disclose their corporate governance arrangements. The Wates Principles provide a framework for these companies to fulfil this requirement.\"\n\nThe FRC also monitors reporting: \"Since the publication of the revised Code in 2018, the FRC have been monitoring reporting against the Code by selecting a random sample of 100 FTSE350 and Small Cap companies, and assessing the quality of reporting.\"\n\n## Why it matters for jobs\n\n- Corporate controls are why large firms have segregated duties, change approvals, and internal audit teams — and Provision 29 puts effectiveness of material internal controls directly on the board's agenda from 1 January 2026. See [UK Corporate Governance Code 2024](https://www.frc.org.uk/library/standards-codes-policy/corporate-governance/uk-corporate-governance-code/).\n- Notice the FRC defines \"workforce\" broadly — potentially covering agency workers, contractors, and zero-hours staff alongside direct employees. If you join as a contractor or temp, ask how workforce engagement reaches you.\n- Course note: see *Finance basics for budget holders* (if available in your roadmap) or *Corporate essentials and workplace awareness* for budgeting and business case fundamentals.\n- Course suggestion: in corporate interviews, frame your NHS/HSC or SME process checks as internal controls — accuracy checks, sign-offs, exception logs, and evidence for audits.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a large corporate workplace:**\n\n1. Check whether the company is UK-listed (following the FRC Code) or a large private company (possibly using the Wates Principles).\n2. Read the governance section of the latest annual report to see what the board names as key risks and priorities.\n3. Document how you test or verify controls in your daily process (for example, reconciliation checks or access sign-offs), because auditors rely on that evidence.\n4. When proposing a process shortcut, include the risk and mitigating action — matching the comply or explain mindset.\n\n**In a public sector workplace:**\n\n1. Compare your organisation's internal audit and risk register habits with Provision 29 — both ask whether controls actually work, not just whether a policy exists.\n2. When managing corporate suppliers, notice whether they are listed and under stricter reporting timelines.\n\n**German and EU angle:**\n\n1. Large German companies also face board-level oversight and employee co-determination (covered in Module 4 under the Works Constitution Act), which changes how operational and monitoring controls are approved.",
+     "example": "A made-up corporate finance analyst, Tomasz, is told to skip a second-person sign-off on vendor bank-detail changes to finish month-end faster.\n\n1. **Recognise the control.** A two-person check on supplier bank changes is a material internal control against fraud and error. Why: Provision 29 asks listed company boards to declare \"the effectiveness of their material internal controls.\"\n2. **Test the rationale.** Tomasz asks whether there is a genuine exception process with compensating checks. Why: under comply or explain, departing from a standard requires \"a clear rationale\" and \"risks and mitigating actions\".\n3. **Escalate cleanly.** Instead of quietly bypassing the control, Tomasz emails the finance manager flagging the risk and offering an alternative: a 10-minute review call before the payment run closes.\n4. **Keep evidence.** The completed second check is logged so the team can show outcomes, not just a policy document. Why: Principle C encourages reporting on \"outcomes and activities\" rather than boilerplate statements.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "UK Corporate Governance Code 2024",
+       "url": "https://www.frc.org.uk/library/standards-codes-policy/corporate-governance/uk-corporate-governance-code/",
+       "source": "Financial Reporting Council (FRC)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 25,
+       "section": "Changes to the 2024 Code; How does the 'Comply or Explain' regime work?",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "UK Corporate Governance Code 2024 — Frequently Asked Questions",
+       "url": "https://www.frc.org.uk/library/standards-codes-policy/corporate-governance/uk-corporate-governance-code/",
+       "source": "Financial Reporting Council (FRC)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Comply or explain; Board Leadership and Company Purpose"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "From what date does Provision 29 of the UK Corporate Governance Code 2024 apply?",
+       "kind": "choice",
+       "options": [
+        "Financial years beginning on or after 1 January 2026",
+        "Financial years beginning on or after 1 January 2024",
+        "Financial years beginning on or after 1 January 2025",
+        "Financial years beginning on or after 1 January 2028"
+       ],
+       "answer": "Financial years beginning on or after 1 January 2026",
+       "explain": "The 2024 Code generally applies from 1 January 2025, while Provision 29 applies from 1 January 2026."
+      },
+      {
+       "question": "What are the five sections of the UK Corporate Governance Code 2024?",
+       "kind": "choice",
+       "options": [
+        "Board Leadership and Company Purpose; Division of Responsibilities; Composition, Succession and Evaluation; Audit, Risk and Internal Control; Remuneration",
+        "Sales; Marketing; Operations; HR; IT",
+        "Selflessness; Integrity; Objectivity; Accountability; Openness",
+        "Hiring; Probation; Pay; Redundancy; Pensions"
+       ],
+       "answer": "Board Leadership and Company Purpose; Division of Responsibilities; Composition, Succession and Evaluation; Audit, Risk and Internal Control; Remuneration",
+       "explain": "The FRC page lists those exact five sections for the 2024 Code."
+      },
+      {
+       "question": "Which framework does the FRC name for large private companies disclosing governance arrangements?",
+       "kind": "choice",
+       "options": [
+        "The Wates Principles",
+        "The Nolan Principles",
+        "The NHS Constitution",
+        "Agenda for Change"
+       ],
+       "answer": "The Wates Principles",
+       "explain": "The FRC says the Wates Principles provide a framework for large private companies in scope of the 2018 regulations."
+      },
+      {
+       "question": "What must a company provide when it departs from a Provision under comply or explain?",
+       "kind": "choice",
+       "options": [
+        "Background, clear rationale, risks and mitigating actions, and timescales for compliance",
+        "Only a one-line note saying it chose not to comply",
+        "Nothing, because the Code is optional",
+        "A fine paid directly to the FRC"
+       ],
+       "answer": "Background, clear rationale, risks and mitigating actions, and timescales for compliance",
+       "explain": "The FRC states a meaningful explanation covers background, rationale, risks and mitigations, and intended timescales."
+      },
+      {
+       "question": "How many randomly sampled FTSE350 and Small Cap companies does the FRC select to monitor reporting against the Code?",
+       "kind": "choice",
+       "options": [
+        "100",
+        "25",
+        "350",
+        "500"
+       ],
+       "answer": "100",
+       "explain": "The FRC says it monitors reporting by selecting a random sample of 100 FTSE350 and Small Cap companies."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d2",
+       "question": "Take one routine check you do at work (spreadsheet check, invoice match, or booking audit) and explain in 3 sentences how it supports internal control and outcomes-based reporting.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l3",
+     "title": "Start-ups, SMEs and how business scale shapes work",
+     "minutes": 55,
+     "outcomes": [
+      "State the main UK private sector business size bands from Business Population Estimates 2026.",
+      "Explain why SMEs make up most businesses while large firms still account for a major share of employment and turnover.",
+      "Identify the Northern Ireland share of UK private sector businesses in 2026.",
+      "Describe how day-to-day governance and role breadth change between small, medium, and large employers."
+     ],
+     "keyTerms": [
+      {
+       "term": "SME",
+       "definition": "Small and medium-sized enterprises with 0 to 249 employees, comprising small (0 to 49) and medium-sized (50 to 249) businesses (Business Population Estimates 2026)."
+      },
+      {
+       "term": "Non-employing business",
+       "definition": "A business with no employees other than self-employed owner-managers or a single working proprietor (Business Population Estimates 2026)."
+      },
+      {
+       "term": "Registered business",
+       "definition": "In BPE statistics, a business registered for Value Added Tax (VAT) and/or Pay As You Earn (PAYE)."
+      },
+      {
+       "term": "Official statistics in development",
+       "definition": "The status of Business Population Estimates since 2024, reflecting a similar change to Labour Force Survey data underlying unregistered business estimates (BIST)."
+      },
+      {
+       "term": "Large business",
+       "definition": "A private sector business with 250 or more employees (Business Population Estimates 2026)."
+      }
+     ],
+     "details": "## What the UK private sector actually looks like\n\nPeople often picture the private sector as giant corporate towers, yet the official numbers show how small most employers are. In [Business population estimates for the UK and regions 2026: statistical release](https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release) (published 5 November 2026 by the Department for Business, Innovation, Science and Trade, BIST), the headline estimate at the start of 2026 is **5.6 million** private sector businesses (precisely 5,586,835 in Table C).\n\nNote the scope: the release \"reports on businesses in the private sector\" and \"excludes the government and not-for-profit sectors\". Also note its label: \"The status of the publication was changed to official statistics in development (from accredited official statistics) in 2024\".\n\n### Breakdown by size (Table C, start of 2026)\n\n| Business size | Businesses | Employment (thousands) | Turnover (£ millions) |\n|---|---|---|---|\n| All businesses | 5,586,835 | 28,323 | 5,544,518 |\n| SMEs (0 to 249 employees) | 5,578,480 | 16,980 | 2,776,745 |\n| With no employees | 4,115,175 | 4,474 | 355,565 |\n| 1 to 9 employees (micro) | 1,198,870 | 4,287 | 704,436 |\n| 10 to 49 employees (small) | 225,215 | 4,421 | 752,094 |\n| 50 to 249 employees (medium) | 39,220 | 3,798 | 964,651 |\n| 250 or more employees (large) | 8,355 | 11,344 | 2,767,773 |\n\n(Note from Table C: turnover figures exclude Financial and Insurance Activities, SIC 2007 Section K.)\n\nLook at that contrast:\n\n- \"SMEs (small and medium-sized enterprises) account for 99.85% of the business population.\"\n- \"the SME share of total employment remains the same at 60%\"\n- Yet the \"8,355 businesses\" that are large (250+ employees) represent just \"0.15% of the total business population\" while employing **11.3 million** people (11,344 thousand) and generating nearly half of non-financial private sector turnover.\n- \"1.5 million (26%) businesses had employees and 4.1 million (74%) did not employ anyone aside from the owners\".\n\n## Northern Ireland and UK countries\n\nThe release reports: \"there were 4.9 million private sector businesses in England, 359,000 in Scotland, 196,000 in Wales, and 129,000 in Northern Ireland\".\n\nBetween 2025 and 2026, it notes that \"the private sector business population decreased by 2% in England, by 1% in Scotland and by 7% in Northern Ireland; the increase in Wales was by 1%\". Remember the release warns that counts including unregistered businesses are estimates subject to sampling error.\n\n## Why scale changes daily work\n\nCourse note: BPE gives business counts and sizes, not management advice — the observations below are **course suggestions** linking scale to governance.\n\n- **Micro/start-up (1–9 or early 10–49):** Few layers of management; often no dedicated HR, IT, or procurement department. Roles overlap, processes may still be unwritten, and speed matters to survive cashflow.\n- **Medium (50–249):** Formal policies start appearing (data protection, HR handbook, approval limits). Notice that many UK statutory duties (such as mandatory gender pay gap and menopause action plans coming in 2027 in GB under the Employment Rights Act 2025) start at **250 or more workers** — right where medium becomes large.\n- **Large (250+):** Clear job descriptions, specialised functions, formal controls, and board oversight (such as the FRC Code or Wates Principles). You gain stability and structured training, while changes take longer to sign off.\n\n## Why it matters for jobs\n\n- Knowing that 99.85% of UK private sector businesses are SMEs — employing 60% of private-sector staff — widens your job search far beyond household-name corporations. See [Business population estimates 2026](https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release).\n- Course note: note that the **104,000** net decrease in total businesses between 2025 and 2026 reflects net inflows minus outflows and \"cannot be used to estimate numbers of business start-ups or closures\".\n- Course suggestion: before accepting a job in a small start-up or growing SME, ask how many employees it has, who handles HR and IT security, and whether key processes are written down.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a start-up or SME:**\n\n1. Expect broader duties; write short, repeatable checklists for tasks that only live in one person's head.\n2. Confirm basic legal protections (written contract, pay, health and safety, data protection) early, because small teams do not always have a full-time HR officer.\n3. Check cashflow/budget approvals with the founder or director before buying software or hiring freelancers.\n\n**In a large corporate or public sector body:**\n\n1. Remember that SME suppliers often run lean teams — slow payment or complex portal forms hurt them more than large vendors.\n2. Look for cross-functional projects if you want the variety of SME work inside a large organisation's stability.\n\n**German and EU angle:**\n\n1. Germany also distinguishes small, medium, and large establishments in law — for example, a works council can be elected in establishments with five or more permanent employees with voting rights (BetrVG Section 1, Module 4), and certain care-leave rules apply only to companies with at least 15 employees (EURES Germany).",
+     "example": "A made-up job seeker, Dev, compares two offers: a 18-person software start-up (small business, 10–49 employees) and a 600-person logistics company (large business, 250+ employees).\n\n1. **Classify scale.** Dev checks BPE bands: 18 staff is small (10–49); 600 staff is large (250+). Why: scale signals how formalised policies and departments are likely to be.\n2. **Ask governance questions.** For the start-up, Dev asks who owns payroll, data security, and flexible working policies. For the 600-person company, Dev asks about reporting lines and whether it publishes governance disclosures.\n3. **Match legal thresholds.** Dev notices the 600-person company (if in GB) sits above the 250-worker threshold used for upcoming gender pay gap and menopause action plans (Module 2), while the 18-person firm sits below it.\n4. **Decide consciously.** Dev weighs broad, fast learning at the start-up against structured training and clearer controls at the large firm (course suggestion).",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Business population estimates for the UK and regions 2026: statistical release",
+       "url": "https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release",
+       "source": "Department for Business, Innovation, Science and Trade (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 25,
+       "section": "Headline statistics; Composition of the 2026 business population",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Business population estimates 2026 (publication page)",
+       "url": "https://www.gov.uk/government/statistics/business-population-estimates-2026",
+       "source": "Department for Business, Innovation, Science and Trade (GOV.UK)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Details"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How many private sector businesses were estimated in the UK at the start of 2026?",
+       "kind": "choice",
+       "options": [
+        "5.6 million",
+        "1.5 million",
+        "8,355",
+        "39,220"
+       ],
+       "answer": "5.6 million",
+       "explain": "Headline statistics report 5.6 million private sector businesses in the UK at the start of 2026 (5,586,835 in Table C)."
+      },
+      {
+       "question": "What share of the UK private sector business population are SMEs (0 to 249 employees)?",
+       "kind": "choice",
+       "options": [
+        "99.85%",
+        "60%",
+        "74%",
+        "26%"
+       ],
+       "answer": "99.85%",
+       "explain": "SMEs account for 99.85% of the business population (and 60% of private sector employment)."
+      },
+      {
+       "question": "How many large private sector businesses (250 or more employees) were there at the start of 2026?",
+       "kind": "choice",
+       "options": [
+        "8,355",
+        "39,220",
+        "225,215",
+        "1.5 million"
+       ],
+       "answer": "8,355",
+       "explain": "Table C and headline statistics list 8,355 large businesses (0.15% of the total)."
+      },
+      {
+       "question": "Which sectors are excluded from the Business Population Estimates?",
+       "kind": "choice",
+       "options": [
+        "The government and not-for-profit sectors",
+        "Only construction",
+        "Only Northern Ireland",
+        "All companies with employees"
+       ],
+       "answer": "The government and not-for-profit sectors",
+       "explain": "The release states it reports on private sector businesses and excludes the government and not-for-profit sectors."
+      },
+      {
+       "question": "How many private sector businesses were estimated in Northern Ireland at the start of 2026?",
+       "kind": "choice",
+       "options": [
+        "129,000",
+        "359,000",
+        "196,000",
+        "1.01 million"
+       ],
+       "answer": "129,000",
+       "explain": "The release states 4.9 million in England, 359,000 in Scotland, 196,000 in Wales, and 129,000 in Northern Ireland."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d3",
+       "question": "Name three questions you would ask in an interview at a 20-person SME that you would not need to ask at a large listed company, and explain why.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-l4",
+     "title": "Adapting your working style across sectors",
+     "minutes": 40,
+     "outcomes": [
+      "Compare public sector, large corporate, and SME/start-up workplaces across governance, accountability, and documentation.",
+      "Adjust how you pitch an idea or raise a risk to match each sector's priorities.",
+      "Translate strengths gained in NHS/HSC or public admin into corporate or SME language without losing accuracy."
+     ],
+     "keyTerms": [
+      {
+       "term": "Comply or explain mindset",
+       "definition": "Course term based on the FRC Code: when asking to do something differently, state the rationale, the risk, how you will mitigate it, and when you will review it."
+      },
+      {
+       "term": "Stewardship",
+       "definition": "The Nolan Principles description of public office-holders as servants of the public and stewards of public resources."
+      },
+      {
+       "term": "Documentation discipline",
+       "definition": "In this course: keeping records fit for the setting — concise shared notes in an SME, audit-ready control evidence in a corporate, and transparent, FOI-aware records in the public sector."
+      }
+     ],
+     "details": "## One framework for three workplaces\n\nMoving between sectors feels jarring mostly because the *default trade-off* changes — not because one sector is cleverer or lazier than another. The table below brings together facts from Lessons 1–3 alongside **course suggestions** for adapting your style.\n\n| Dimension | Public sector (NHS/HSC, Civil Service, council) | Large corporate (250+ / listed) | Start-up / SME (0–249) |\n|---|---|---|---|\n| **Primary answerability** | Public, ministers/Parliament, or elected councillors ([Nolan](https://www.gov.uk/government/publications/the-7-principles-of-public-life/the-7-principles-of-public-life--2); [Civil Service Code](https://www.gov.uk/government/publications/civil-service-code/the-civil-service-code)) | Shareholders/boards and regulators ([FRC Code 2024](https://www.frc.org.uk/library/standards-codes-policy/corporate-governance/uk-corporate-governance-code/)) | Owners/founders, customers, and cashflow (course suggestion) |\n| **Core rulebook** | Nolan Principles, statutory codes, NHS Constitution, Managing Public Money | FRC Code (\"comply or explain\") or Wates Principles for large private firms | General employment/tax/safety law plus lightweight internal rules (course suggestion) |\n| **Scrutiny & records** | Transparent by default; meeting papers published ahead (5 working days in English councils) | Internal controls & annual reporting (Provision 29 from 1 Jan 2026) | Pragmatic records to keep operations moving (course suggestion) |\n| **Decision pace (course suggestion)** | Slower, structured, designed to withstand scrutiny | Medium — fast within controls, slower across departments | Fastest — often decided directly with a manager or founder |\n| **Role breadth (course suggestion)** | Defined bands and job descriptions | Specialised teams and clear handovers | Broad; people often cover several functions |\n\n## Translating your experience cleanly\n\nCourse suggestion: recruiters and managers in a new sector sometimes misunderstand job titles from another sector. Translate the *outcome*, never invent facts:\n\n- **Public admin → Corporate:** Turn *followed trust SOP and updated waiting-list sheet* into *ran daily reconciliation checks, flagged data anomalies before reporting deadlines, and maintained audit-ready records.*\n- **Public admin → SME:** Turn *coordinated go-live training across clinics* into *planned training materials, onboarded end-users quickly under deadline pressure, and turned feedback into simple checklists.*\n- **Corporate/SME → Public sector:** Emphasise fairness, documented reasoning, impartiality, data protection, and value for finite resources.\n\n## Why it matters for jobs\n\n- Strong candidates show they can adapt their communication and record-keeping to the accountability rules of the employer they are joining. See [The Seven Principles of Public Life](https://www.gov.uk/government/publications/the-7-principles-of-public-life/the-7-principles-of-public-life--2) and [UK Corporate Governance Code 2024](https://www.frc.org.uk/library/standards-codes-policy/corporate-governance/uk-corporate-governance-code/).\n- Course note: pair this lesson with *Confidence, presence and influence* to practise pitching ideas clearly to senior audiences.\n- Course suggestion: keep one short *translator sheet* listing five achievements you have delivered, each rewritten in public-sector, corporate, and SME language.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a public sector workplace:**\n\n1. Lead with impact on service users, fairness, value for money, and policy fit.\n2. Give committees and approvers clear papers ahead of the deadline.\n3. Keep personal opinions separate from objective evidence.\n\n**In a corporate or SME workplace:**\n\n1. Lead with the outcome, cost/time impact, and key risk.\n2. For a large corporate, state which control or owner covers the risk (matching Provision 29 expectations).\n3. For an SME, propose a small, reversible test before building a heavy process.\n\n**German and EU angle:**\n\n1. In Germany, check early whether your employer is covered by a collective agreement or a works council (Module 4) — changing workflows or IT tools often involves formal consultation rather than a quick manager decision, even in a medium-sized firm.",
+     "example": "A made-up systems coordinator, Nia, wants to replace a manual Excel tracker with a shared automated sheet across all three workplaces.\n\n1. **In an NHS/HSC team:** Nia writes a short paper showing patient-safety benefits, data-governance sign-off, value for finite staff time, and an audit trail. Why: NHS Constitution Principles 6–7 stress best value and transparent accountability.\n2. **In a large corporate (250+ listed):** Nia pitches time saved per quarter, names the control owner who checks formula changes, and logs access permissions. Why: Provision 29 puts effectiveness of material internal controls on the board's agenda.\n3. **In a 22-person SME:** Nia builds a working demo on made-up data, shows the founder a 5-minute test, and writes a half-page handover note so anyone can cover it. Why: small teams value speed paired with simple documentation (course suggestion).",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Rewrite one work proposal for three sectors",
+       "instructions": "Pick one made-up change (for example, introducing a shared booking checklist or upgrading a spreadsheet). Write a 5-bullet pitch for: (a) a public sector manager, (b) a large corporate control owner, and (c) an SME founder.",
+       "doneWhen": "Each pitch highlights the matching accountability, risk, and record-keeping expectation from Module 1, with made-up data only.",
+       "minutes": 20,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which governance standard asks for background, rationale, risks and mitigations, and timescales when departing from a Provision?",
+       "kind": "choice",
+       "options": [
+        "UK Corporate Governance Code 2024 (comply or explain)",
+        "The Seven Principles of Public Life",
+        "Business Population Estimates 2026",
+        "Council meeting paper rules"
+       ],
+       "answer": "UK Corporate Governance Code 2024 (comply or explain)",
+       "explain": "The FRC Code explains that meaningful comply-or-explain disclosures include background, rationale, risks/mitigations, and timescales."
+      },
+      {
+       "question": "Which of these is a core difference when pitching a process change in the public sector compared with a small SME?",
+       "kind": "choice",
+       "options": [
+        "Public bodies must withstand public scrutiny and account for taxpayer resources openly",
+        "Public bodies never keep written records",
+        "SMEs are legally barred from using spreadsheets",
+        "Small SMEs must publish meeting papers 5 working days beforehand"
+       ],
+       "answer": "Public bodies must withstand public scrutiny and account for taxpayer resources openly",
+       "explain": "Nolan Principles and council rules require openness, accountability, and stewardship of public funds."
+      },
+      {
+       "question": "According to Business Population Estimates 2026, what percentage of UK private sector businesses have employees?",
+       "kind": "choice",
+       "options": [
+        "26% (1.5 million)",
+        "74% (4.1 million)",
+        "99.85%",
+        "0.15%"
+       ],
+       "answer": "26% (1.5 million)",
+       "explain": "The release states 1.5 million (26%) businesses had employees and 4.1 million (74%) did not."
+      },
+      {
+       "question": "Which Civil Service Code value requires giving advice based on rigorous analysis of the evidence?",
+       "kind": "choice",
+       "options": [
+        "Objectivity",
+        "Selflessness",
+        "Remuneration",
+        "Compliance"
+       ],
+       "answer": "Objectivity",
+       "explain": "The Civil Service Code defines objectivity as basing your advice and decisions on rigorous analysis of the evidence."
+      },
+      {
+       "question": "Why should you check whether a German employer has a works council before proposing a new tracking tool?",
+       "kind": "choice",
+       "options": [
+        "Because monitoring devices and mobile work often require formal co-determination",
+        "Because German law bans all software",
+        "Because only SMEs over 250 staff have rules",
+        "Because works councils set UK tax rates"
+       ],
+       "answer": "Because monitoring devices and mobile work often require formal co-determination",
+       "explain": "Module 4 covers BetrVG Section 87, which gives works councils co-determination rights on monitoring devices and working time."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m1-d4",
+       "question": "Take one task you do well today and describe it in two sentences for a public-sector panel, then rewrite it in two sentences for a corporate hiring manager.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m1-test",
+     "title": "Module 1 test",
+     "minutes": 25,
+     "details": "This test covers public sector governance and accountability, large corporate governance and Provision 29, start-up/SME scale from Business Population Estimates 2026, and adapting your working style across sectors. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 1 capstone: three-sector comparison card",
+       "instructions": "Write a one-page comparison card for a made-up administrative and data role across three employers: (1) an NHS/HSC team or local council, (2) a UK-listed company with 600 staff, and (3) a 25-person SME. For each, note who it is accountable to, the main governance code or threshold that applies, what evidence/records matter, and two ways you would adapt your working style in week one. Use made-up data only.",
+       "doneWhen": "All three employers are covered accurately using Module 1 sources, with course suggestions clearly labelled.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which group of workers do the Nolan Principles call both servants of the public and stewards of public resources?",
+       "kind": "choice",
+       "options": [
+        "All public office-holders",
+        "Only FTSE350 directors",
+        "Only sole proprietors",
+        "Only council mayors"
+       ],
+       "answer": "All public office-holders",
+       "explain": "The GOV.UK page states all public office-holders are both servants of the public and stewards of public resources.",
+       "topic": "Public sector governance and accountability"
+      },
+      {
+       "question": "Who acts as custodian of the Principles of Public Life?",
+       "kind": "choice",
+       "options": [
+        "The Ethics and Integrity Commission",
+        "The Financial Reporting Council",
+        "The Labour Relations Agency",
+        "The Health and Safety Executive"
+       ],
+       "answer": "The Ethics and Integrity Commission",
+       "explain": "The GOV.UK page names the Ethics and Integrity Commission as custodian.",
+       "topic": "Public sector governance and accountability"
+      },
+      {
+       "question": "Which of these is NOT one of the four core values in the Civil Service code?",
+       "kind": "choice",
+       "options": [
+        "Profitability",
+        "Integrity",
+        "Honesty",
+        "Impartiality"
+       ],
+       "answer": "Profitability",
+       "explain": "The four core values are integrity, honesty, objectivity, and impartiality.",
+       "topic": "Public sector governance and accountability"
+      },
+      {
+       "question": "What does the NHS Constitution say about its commitment to resources under Principle 6?",
+       "kind": "choice",
+       "options": [
+        "Providing best value for taxpayers' money",
+        "Maximising shareholder dividends",
+        "Charging fees based on income",
+        "Keeping all budgets secret"
+       ],
+       "answer": "Providing best value for taxpayers' money",
+       "explain": "Principle 6 commits the NHS to providing best value for taxpayers' money.",
+       "topic": "Public sector governance and accountability"
+      },
+      {
+       "question": "What is the role of a civic mayor compared with an elected mayor in England?",
+       "kind": "choice",
+       "options": [
+        "A civic mayor performs ceremonial duties and chairs meetings, while an elected mayor runs local services day to day",
+        "A civic mayor makes all council budgets alone",
+        "They are identical titles",
+        "Neither can chair a meeting"
+       ],
+       "answer": "A civic mayor performs ceremonial duties and chairs meetings, while an elected mayor runs local services day to day",
+       "explain": "GOV.UK states civic mayors carry out ceremonial duties and cannot make decisions about council business, whereas elected mayors run local services day to day.",
+       "topic": "Public sector governance and accountability"
+      },
+      {
+       "question": "What does HM Treasury's Managing Public Money say public servants have regarding public funds?",
+       "kind": "choice",
+       "options": [
+        "A demanding fiduciary duty to use public money responsibly",
+        "Complete discretion without rules",
+        "No duty for arms-length bodies",
+        "Permission to ignore intended purposes"
+       ],
+       "answer": "A demanding fiduciary duty to use public money responsibly",
+       "explain": "The Managing Public Money page states public servants have a demanding fiduciary duty to use public money responsibly.",
+       "topic": "Public sector governance and accountability"
+      },
+      {
+       "question": "When did the main UK Corporate Governance Code 2024 take effect?",
+       "kind": "choice",
+       "options": [
+        "Financial years beginning on or after 1 January 2025",
+        "Financial years beginning on or after 1 January 2020",
+        "Financial years beginning on or after 1 January 2026",
+        "Financial years beginning on or after 1 April 2027"
+       ],
+       "answer": "Financial years beginning on or after 1 January 2025",
+       "explain": "The Code applied from 1 January 2025, with Provision 29 applying a year later from 1 January 2026.",
+       "topic": "Large corporate governance, risk and internal controls"
+      },
+      {
+       "question": "What does Provision 29 ask boards to make a declaration about?",
+       "kind": "choice",
+       "options": [
+        "The effectiveness of their material internal controls",
+        "The salary of every employee",
+        "Their office floor plan",
+        "Their charity donations"
+       ],
+       "answer": "The effectiveness of their material internal controls",
+       "explain": "Provision 29 asks boards to declare on the effectiveness of their material internal controls.",
+       "topic": "Large corporate governance, risk and internal controls"
+      },
+      {
+       "question": "Which companies must apply the UK Corporate Governance Code?",
+       "kind": "choice",
+       "options": [
+        "Companies listed in the commercial companies or closed-ended investment funds categories",
+        "All UK sole traders",
+        "All NHS trusts",
+        "All businesses with 10 or more staff"
+       ],
+       "answer": "Companies listed in the commercial companies or closed-ended investment funds categories",
+       "explain": "The FRC states the Code applies to those two listed categories regardless of where they are incorporated.",
+       "topic": "Large corporate governance, risk and internal controls"
+      },
+      {
+       "question": "What does the FRC say about the term 'workforce' in the Code?",
+       "kind": "choice",
+       "options": [
+        "It is broader than direct employees and may include agency workers, contractors, and zero-hours staff",
+        "It covers only executive directors",
+        "It is strictly defined in tax law",
+        "It excludes part-time workers"
+       ],
+       "answer": "It is broader than direct employees and may include agency workers, contractors, and zero-hours staff",
+       "explain": "The FRC FAQ explains that workforce is broader than employees under Section 172.",
+       "topic": "Large corporate governance, risk and internal controls"
+      },
+      {
+       "question": "In Business Population Estimates 2026, how many medium-sized businesses (50 to 249 employees) were there in the UK?",
+       "kind": "choice",
+       "options": [
+        "39,220",
+        "8,355",
+        "225,215",
+        "1,198,870"
+       ],
+       "answer": "39,220",
+       "explain": "Table C and headline statistics list 39,220 medium-sized businesses (0.70% of the total).",
+       "topic": "Start-ups, SMEs and how business scale shapes work"
+      },
+      {
+       "question": "What share of UK private sector employment is in SMEs (0 to 249 employees)?",
+       "kind": "choice",
+       "options": [
+        "60%",
+        "99.85%",
+        "26%",
+        "15%"
+       ],
+       "answer": "60%",
+       "explain": "The release states SME share of total employment remains at 60% (17.0 million out of 28.3 million).",
+       "topic": "Start-ups, SMEs and how business scale shapes work"
+      },
+      {
+       "question": "What are 'non-employing businesses' in BPE 2026?",
+       "kind": "choice",
+       "options": [
+        "Businesses with no employees aside from self-employed owner-managers or a single working proprietor",
+        "Public sector agencies",
+        "Charities",
+        "Businesses with 10 to 49 staff"
+       ],
+       "answer": "Businesses with no employees aside from self-employed owner-managers or a single working proprietor",
+       "explain": "There were 4.1 million non-employing businesses (74% of the total) at the start of 2026.",
+       "topic": "Start-ups, SMEs and how business scale shapes work"
+      },
+      {
+       "question": "How many employees define a large private sector business in BPE 2026?",
+       "kind": "choice",
+       "options": [
+        "250 or more employees",
+        "50 or more employees",
+        "500 or more employees",
+        "1,000 or more employees"
+       ],
+       "answer": "250 or more employees",
+       "explain": "BPE defines small as 0–49, medium as 50–249, and large as 250 or more employees.",
+       "topic": "Start-ups, SMEs and how business scale shapes work"
+      },
+      {
+       "question": "Why should you translate job titles and achievements when moving between sectors?",
+       "kind": "choice",
+       "options": [
+        "Because managers in a new sector may misunderstand another sector's jargon, even when the underlying skill is the same",
+        "Because public sector experience never counts in private firms",
+        "Because you should exaggerate your role",
+        "Because governance rules ban naming duties"
+       ],
+       "answer": "Because managers in a new sector may misunderstand another sector's jargon, even when the underlying skill is the same",
+       "explain": "The lesson suggests translating outcomes accurately into the accountability language of the target sector.",
+       "topic": "Adapting your working style across sectors"
+      },
+      {
+       "question": "Which statement matches the 'comply or explain' idea from the FRC Code?",
+       "kind": "choice",
+       "options": [
+        "One approach does not suit all companies, so alternatives need clear reasons, risks, mitigations, and timescales",
+        "Every company must follow identical procedures with no exceptions",
+        "Rules apply only to charities",
+        "Boards never need to explain governance choices"
+       ],
+       "answer": "One approach does not suit all companies, so alternatives need clear reasons, risks, mitigations, and timescales",
+       "explain": "The FRC Code explicitly recognises that one approach does not necessarily suit all companies.",
+       "topic": "Adapting your working style across sectors"
+      },
+      {
+       "question": "Can the Business Population Estimates net change between 2025 and 2026 be used to count exact start-ups or closures?",
+       "kind": "choice",
+       "options": [
+        "No, it measures net changes only, not gross start-ups or closures",
+        "Yes, it lists every business closure by name",
+        "Yes, for England only",
+        "No, it only covers government departments"
+       ],
+       "answer": "No, it measures net changes only, not gross start-ups or closures",
+       "explain": "The release states it measures net changes and cannot be used to estimate numbers of business start-ups or closures.",
+       "topic": "Start-ups, SMEs and how business scale shapes work"
+      },
+      {
+       "question": "Which UK country had 129,000 private sector businesses at the start of 2026?",
+       "kind": "choice",
+       "options": [
+        "Northern Ireland",
+        "Wales",
+        "Scotland",
+        "England"
+       ],
+       "answer": "Northern Ireland",
+       "explain": "BPE 2026 lists 129,000 in Northern Ireland, 196,000 in Wales, 359,000 in Scotland, and 4.9 million in England.",
+       "topic": "Start-ups, SMEs and how business scale shapes work"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

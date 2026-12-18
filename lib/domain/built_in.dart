@@ -280,6 +280,16 @@ const builtInCourses = <BuiltInCourse>[
       'assets/plans/confidence-influence/module-4.json',
     ],
   ),
+  BuiltInCourse(
+    title: 'Thriving in different workplaces',
+    about: 'Compare public sector, corporate and start-up cultures, know UK and NI workplace rights, work well in hybrid and remote teams, and collaborate across UK and German/EU norms.',
+    modules: [
+      'assets/plans/workplaces/module-1.json',
+      'assets/plans/workplaces/module-2.json',
+      'assets/plans/workplaces/module-3.json',
+      'assets/plans/workplaces/module-4.json',
+    ],
+  ),
 ];
 
 /// Reads and checks every module of [course] before anything is imported,

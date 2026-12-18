@@ -1,0 +1,847 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "Thriving in different workplaces",
+  "goal": "Understand how public sector, large corporate, start-up/SME, hybrid, and UK vs German/EU workplaces work, so you can read the rules quickly, adapt your style, protect your rights, and perform well across settings.",
+  "overview": {
+   "job": "Anyone moving between NHS/HSC or public sector, large corporate, SME/start-up, hybrid, or UK–Germany/EU teams",
+   "personSpec": [
+    "Compares public sector, large corporate, and SME/start-up governance, accountability, and pace",
+    "Distinguishes Great Britain employment law (Acas / Employment Rights Act 2025) from devolved Northern Ireland rules (LRA / nidirect)",
+    "Applies Freedom of Information, confidentiality, and whistleblowing routes accurately across sectors",
+    "Works safely, securely, and fairly in hybrid and remote arrangements",
+    "Understands German/EU workplace basics including working time, leave, probation, notice, and works councils",
+    "Plans a clear first 90 days when entering a new sector, hybrid setup, or country culture"
+   ],
+   "entryLevel": "No specialist HR or legal background needed. Written for office, digital, and operational staff working in or moving between sectors.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 4 hours\n- Module 3: about 4 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end (70% pass mark). Missed questions come back as review cards.",
+   "afterJob": "Use your sector and onboarding plans when preparing for interviews or your first 90 days in a new organisation. Pair this course with Corporate essentials and workplace awareness for general HR basics, or Team leader and line manager when stepping into supervision.",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Workplace rules, rights and norms across the UK and NI",
+   "kind": "course",
+   "hours": 4,
+   "summary": "This module explains how workplace rules differ between Great Britain and Northern Ireland (Acas and the Employment Rights Act 2025 versus devolved NI law and the Labour Relations Agency), contrasts Freedom of Information with confidentiality and covers whistleblowing protections, compares NHS Agenda for Change pay bands with written statements and collective agreements, and looks at resolving workplace tension early. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Great Britain vs Northern Ireland employment law and bodies",
+     "minutes": 60,
+     "outcomes": [
+      "Distinguish Acas (Great Britain) from the Labour Relations Agency (Northern Ireland).",
+      "Identify key Employment Rights Act 2025 changes already live by December 2026 and major changes scheduled for 2027.",
+      "Explain why you must check whether a UK employment rule applies in Northern Ireland before relying on it.",
+      "Compare GB and NI written statement and flexible working request qualifying rules."
+     ],
+     "keyTerms": [
+      {
+       "term": "Employment Rights Act 2025",
+       "definition": "Great Britain legislation that became law on 18 December 2025, introducing phased changes across 2026 and 2027 to existing legislation including the Employment Rights Act 1996 (Acas)."
+      },
+      {
+       "term": "Fair Work Agency",
+       "definition": "A GB enforcement body established on 7 April 2026 to bring together existing enforcement bodies and take on enforcement of rights such as holiday pay and statutory sick pay (Acas)."
+      },
+      {
+       "term": "Labour Relations Agency (LRA)",
+       "definition": "Northern Ireland's official body for improving employment relations, offering free, confidential, and impartial advice on NI employment rights and Early Conciliation (LRA / nidirect)."
+      },
+      {
+       "term": "Early Conciliation (NI)",
+       "definition": "A service provided by the LRA for employees, employers, or representatives in a workplace dispute that might lead to an Industrial or Fair Employment Tribunal claim (LRA)."
+      },
+      {
+       "term": "Written statement of particulars (NI)",
+       "definition": "Under the Employment Rights (Northern Ireland) Order 1996, employers must provide employees with this written statement within two months of starting employment (LRA)."
+      }
+     ],
+     "details": "## One UK, two employment law systems\n\nA common mistake when changing jobs or moving between teams in Belfast, London, Edinburgh, or Cardiff is assuming UK employment law is identical everywhere. It is not: Great Britain (England, Scotland, and Wales) is covered by **Acas** and GB statutes, while **Northern Ireland** has devolved employment law overseen through the Department for the Economy, **nidirect**, and the **Labour Relations Agency (LRA)**.\n\nYou can see that split immediately in official pages:\n\n- On [Flexible working: Overview](https://www.gov.uk/flexible-working), GOV.UK warns right at the top: \"Flexible working rules are different in Northern Ireland.\"\n- In Great Britain, \"Employees can make a request for flexible working from their first day in a job.\"\n- In Northern Ireland, per [nidirect Flexible working and work-life balance](https://www.nidirect.gov.uk/articles/flexible-working-and-work-life-balance) and the [LRA Flexible Working](https://www.lra.org.uk/workplace-policies/flexible-working) page, you must \"have worked for your employer for 26 weeks continuously before applying\" and \"have not made another application to work flexibly under the right during the past 12 months\".\n- For written statements, the [LRA](https://www.lra.org.uk/starting-out/contracts-employment/details-written-statement-must-contain) cites the Employment Rights (Northern Ireland) Order 1996: \"Employers are required to provide employees with a written statement of particulars of employment within two months of the commencement of employment.\" (Always check your contract and HR page too, because many employers issue terms on or before day one.)\n\n## Employment Rights Act 2025 (Great Britain — status at December 2026)\n\nAcas maintains a live tracker at [Employment Rights Act 2025](https://www.acas.org.uk/employment-rights-act-2025) (last updated 18 December 2026). It states: \"The Employment Rights Act 2025 became law on 18 December 2025.\" It warns: \"The employment law changes included in the Act will happen in 2026 and 2027.\" And: \"In most cases, how these changes will be implemented is subject to government consultations.\"\n\n### Already changed (December 2025 to December 2026)\n\n- **18 December 2025:** \"rules around 'minimum service levels' for strikes were removed.\"\n- **18 February 2026:** dismissal for taking part in industrial action became automatically unfair, and the 12-week limit for claiming was removed.\n- **6 April 2026:**\n  - paternity leave and ordinary parental leave became day-one rights;\n  - \"statutory sick pay is paid from the first day of illness, instead of the fourth day\" and the lower earnings limit was removed;\n  - sexual harassment became a qualifying disclosure under whistleblowing law;\n  - employers of all sizes could voluntarily publish menopause and gender pay gap action plans (before mandatory 2027 dates for 250+ workers);\n  - \"employers must keep records of annual leave and holiday pay. They must keep this information for at least 6 years.\"\n- **7 April 2026:** \"The Fair Work Agency was established on 7 April 2026\".\n- **25 August 2026:** electronic or in-person trade union ballots (where employer and union agree).\n- **1 October 2026:** \"Time limits for making a claim to an employment tribunal have increased to 6 months.\" (Previously 3 months.)\n- **30 October 2026:** employers must take \"all reasonable steps\" to prevent sexual harassment (and third-party harassment liability applies); updated trade union access rights including physical and digital access.\n\n### Scheduled for 2027 (not yet live on 18 December 2026)\n\n- **January 2027:** unfair dismissal qualifying period drops from 2 years to 6 months (and the compensation limit is removed); duty to tell workers about their right to join a trade union; NDA clauses blocking harassment or discrimination disclosures become void.\n- **March 2027:** fire and rehire becomes automatically unfair in most cases; mandatory menopause and gender pay gap action plans for public sector employers with 250 or more workers.\n- **April 2027:** new statutory unpaid bereavement leave (including pregnancy loss); mandatory action plans for private and voluntary sector employers with 250 or more workers.\n- **October 2027:** if an employer rejects a flexible working request, they must state the business reason from the 8 acceptable reasons and explain why they believe their refusal is reasonable.\n- **Date TBC in 2027:** zero-hours and low-hours contract rights (guaranteed hours, shift notice, cancelled-shift compensation).\n\nCourse note: do **not** assume these GB dates apply automatically in Northern Ireland — always check [lra.org.uk](https://www.lra.org.uk/) and nidirect for NI law.\n\n## Why it matters for jobs\n\n- Because employment law is changing rapidly in 2026–2027 — and differs between GB and NI — knowing which body and rulebook covers your workplace prevents costly misunderstandings. See [Employment Rights Act 2025](https://www.acas.org.uk/employment-rights-act-2025) and [Labour Relations Agency](https://www.lra.org.uk/).\n- Course note: *Corporate essentials and workplace awareness* introduces basic contracts, equality law, and grievances. This lesson focuses on how rules diverge by nation and change over time.\n- Course suggestion: if you manage staff or apply to a multi-site employer with offices in Belfast and London (or Manchester), ask HR which regional handbook applies to your contract.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a Northern Ireland workplace (HSCNI, NICS, or private):**\n\n1. Bookmark [nidirect](https://www.nidirect.gov.uk/articles/flexible-working-and-work-life-balance) and [LRA](https://www.lra.org.uk/) instead of relying only on GOV.UK or Acas pages.\n2. Check whether a policy written by a GB head office matches NI statutory rules (for example, Early Conciliation and tribunal routes).\n3. Remember you can call the LRA Workplace Information Service for free, impartial guidance before a disagreement escalates.\n\n**In a Great Britain workplace (NHS, Civil Service, corporate, or SME):**\n\n1. Check the Acas Employment Rights Act 2025 tracker when updating HR checklists, holiday records (6-year rule since 6 April 2026), or harassment guidance.\n2. Confirm the effective date before citing a 2027 change as already in force.\n\n**German and EU angle:**\n\n1. Germany sets employment law mainly at federal level (for example, the Working Time Act and Works Constitution Act), while some entitlements — such as educational leave (Bildungsurlaub) and extra public holidays — differ by federal state (EURES Germany, Module 4). Just like GB vs NI, always check the jurisdiction of your contract.",
+     "example": "A made-up HR assistant, Owen, works for a retailer with a head office in Leeds (GB) and a warehouse in Belfast (NI). A Belfast employee with 16 weeks' service asks to make a statutory flexible working request.\n\n1. **Check jurisdiction.** Owen does not copy the Leeds handbook blindly. Why: GOV.UK states \"Flexible working rules are different in Northern Ireland.\"\n2. **Verify the rule.** Owen checks the LRA website: in NI, statutory flexible working requires \"26 weeks continuously before applying\".\n3. **Offer a fair option.** Although the statutory right does not yet apply at 16 weeks, nidirect notes that employees without the legal right \"are of course free to ask their employer if they can work flexibly, many employers are willing to consider such requests.\"\n4. **Check 2027 updates.** Owen also notes that the GB Employment Rights Act 2025 change to flexible working refusals is scheduled for October 2027 in GB, not yet live today, and does not automatically amend NI law.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Employment Rights Act 2025",
+       "url": "https://www.acas.org.uk/employment-rights-act-2025",
+       "source": "Acas",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Upcoming changes; What's already changed",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Details a written statement must contain",
+       "url": "https://www.lra.org.uk/starting-out/contracts-employment/details-written-statement-must-contain",
+       "source": "Labour Relations Agency (LRA)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Details a written statement must contain",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Labour Relations Agency (home page)",
+       "url": "https://www.lra.org.uk/",
+       "source": "Labour Relations Agency (LRA)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Early Conciliation; Latest News"
+      },
+      {
+       "type": "article",
+       "title": "Flexible working and work-life balance",
+       "url": "https://www.nidirect.gov.uk/articles/flexible-working-and-work-life-balance",
+       "source": "nidirect",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Applying for flexible working"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "When did the Employment Rights Act 2025 become law?",
+       "kind": "choice",
+       "options": [
+        "18 December 2025",
+        "6 April 2026",
+        "1 January 2027",
+        "1 October 2026"
+       ],
+       "answer": "18 December 2025",
+       "explain": "Acas states the Employment Rights Act 2025 became law on 18 December 2025."
+      },
+      {
+       "question": "From 6 April 2026 in Great Britain, how long must employers keep records of annual leave and holiday pay?",
+       "kind": "choice",
+       "options": [
+        "At least 6 years",
+        "At least 2 years",
+        "At least 1 year",
+        "No records are required"
+       ],
+       "answer": "At least 6 years",
+       "explain": "Acas states employers must keep annual leave and holiday pay records for at least 6 years from 6 April 2026."
+      },
+      {
+       "question": "When was the Fair Work Agency established in Great Britain?",
+       "kind": "choice",
+       "options": [
+        "7 April 2026",
+        "18 December 2025",
+        "30 October 2026",
+        "1 January 2027"
+       ],
+       "answer": "7 April 2026",
+       "explain": "Acas states the Fair Work Agency was established on 7 April 2026."
+      },
+      {
+       "question": "In Northern Ireland, how long must an employee work continuously before having a statutory right to request flexible working?",
+       "kind": "choice",
+       "options": [
+        "26 weeks",
+        "From day one",
+        "2 years",
+        "6 months plus 1 request per month"
+       ],
+       "answer": "26 weeks",
+       "explain": "Both LRA and nidirect state employees in NI must have worked continuously for at least 26 weeks."
+      },
+      {
+       "question": "What service must you consider before taking an employment dispute to an Industrial or Fair Employment Tribunal in Northern Ireland?",
+       "kind": "choice",
+       "options": [
+        "LRA Early Conciliation",
+        "An FOI request",
+        "The Financial Reporting Council",
+        "The Works Constitution Act"
+       ],
+       "answer": "LRA Early Conciliation",
+       "explain": "nidirect and LRA explain that you must tell the LRA and discuss Early Conciliation before going to tribunal."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "A colleague in Belfast reads a social media post saying flexible working refusal rules and 6-month unfair dismissal are already live across the whole UK. Explain three corrections in plain English.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Openness, confidentiality and raising concerns",
+     "minutes": 60,
+     "outcomes": [
+      "Explain what the Freedom of Information Act covers, how long public authorities have to respond, and how it differs from asking for your own personal data.",
+      "State what makes a concern a protected whistleblowing disclosure versus a personal grievance.",
+      "Describe key differences between GB whistleblowing updates (April 2026) and Northern Ireland law (Public Interest Disclosure (NI) Order 1998).",
+      "Explain why NDAs or confidentiality clauses cannot block lawful whistleblowing disclosures."
+     ],
+     "keyTerms": [
+      {
+       "term": "Freedom of Information (FOI)",
+       "definition": "The legal right under FOIA (or FOISA in Scotland) to ask to see recorded information held by public authorities, normally answered within 20 working days (GOV.UK / nidirect)."
+      },
+      {
+       "term": "Disclosure log",
+       "definition": "Published responses to previous FOI requests on a public authority's website, worth checking before submitting a new request (GOV.UK)."
+      },
+      {
+       "term": "Protected disclosure (whistleblowing)",
+       "definition": "Reporting certain types of wrongdoing in the public interest, protecting workers from dismissal or detrimental treatment (GOV.UK / nidirect / LRA)."
+      },
+      {
+       "term": "Vicarious liability (NI whistleblowing)",
+       "definition": "In Northern Ireland, if a whistleblower is treated unfairly afterwards by a co-worker, the employer is jointly responsible and a claim can be brought against both (LRA)."
+      },
+      {
+       "term": "Gagging clause (NDA)",
+       "definition": "A confidentiality clause in a contract or settlement agreement that is not valid if it tries to prevent a worker from making a whistleblowing disclosure (GOV.UK)."
+      }
+     ],
+     "details": "## Transparency in public vs private workplaces\n\nOne of the sharpest cultural differences between public sector and private sector work is **who can see what you write**. Under [How to make a freedom of information (FOI) request](https://www.gov.uk/make-a-freedom-of-information-request) (GOV.UK), \"You have the right to ask to see recorded information held by public authorities.\"\n\nKey practical rules from GOV.UK ([How to make an FOI request](https://www.gov.uk/make-a-freedom-of-information-request/how-to-make-an-foi-request)) and [nidirect](https://www.nidirect.gov.uk/articles/freedom-information-and-data-protection):\n\n- Requests must be in writing (letter, email, social media, online form, or fax — with help available if a disability prevents writing).\n- \"The organisation should send you the information within 20 working days of receiving your request.\"\n- Check the authority's \"disclosure log\" first in case the answer is already published.\n- \"Most requests are free but you might be asked to pay a small amount for photocopies or postage.\"\n- **Cost limits (nidirect):** \"An organisation can turn down your request if they think it will cost them more than £450.00 (£600.00 for a central government organisation) to deal with your request.\"\n- **Not the same as personal data:** Asking for information an organisation holds *about you* (such as health records or personnel files) uses **UK GDPR / Data Protection Act 2018** right of access, not FOI.\n\nCourse note: private companies and start-ups are generally *not* subject to FOI unless a contract involves public functions or public authority records — so internal strategy chats and commercial pricing stay private unless another law applies. Still, remember UK GDPR applies to *all* employers handling personal data, and legal disclosure rules apply in disputes.\n\n## Raising concerns: whistleblowing vs grievances\n\nEvery workplace eventually faces mistakes or wrongdoing. Both [GOV.UK Whistleblowing for employees](https://www.gov.uk/whistleblowing) (GB) and [nidirect Blowing the whistle on workplace wrongdoing](https://www.nidirect.gov.uk/articles/blowing-whistle-workplace-wrongdoing) / [LRA Whistleblowing](https://www.lra.org.uk/workplace-policies/whistleblowing) (NI) draw the same essential line:\n\n- **Whistleblowing** must be **in the public interest**: \"This means it must affect others, for example the general public.\" (GOV.UK)\n- **Personal grievances** are **not** normally whistleblowing: \"Personal grievances are not covered by whistleblowing law, unless your particular case is in the public interest. Report these under your employer’s grievance policy.\" (GOV.UK)\n\n### What counts as a qualifying disclosure\n\nGOV.UK lists:\n\n- \"a criminal offence, for example fraud\"\n- \"someone’s health and safety is in danger\"\n- \"risk or actual damage to the environment\"\n- \"a miscarriage of justice\"\n- \"the company is breaking the law, for example does not have the right insurance\"\n- \"you believe someone is covering up wrongdoing\"\n- \"sexual harassment\" (added in GB on **6 April 2026** under the Employment Rights Act 2025, per Acas)\n\n### Confidentiality clauses cannot block whistleblowing\n\nGOV.UK is clear: confidentiality or gagging clauses (sometimes called non-disclosure agreements) \"are not valid if: you’re a worker\" and \"they try to prevent you from making a whistleblowing disclosure (sometimes known as a ‘protected disclosure’)\".\n\n### Northern Ireland specifics (LRA and nidirect)\n\nUnder the **Public Interest Disclosure (Northern Ireland) Order 1998** (LRA page, noting October 2017 reforms):\n\n- \"it will be the tribunal/court and NOT the employer who decides what is, or is not, in the public interest.\"\n- \"There is no longer a need to show that whistleblowing is being done ‘in good faith’. However, where the courts feel the whistleblower is acting in bad faith or for revenge, they may lower any compensation for the whistleblower by 25%.\"\n- **Co-worker protection:** \"Where a whistleblower is treated unfairly afterwards by a co-worker, the employer now has ‘vicarious liability’, meaning they are jointly responsible and a claim can be taken against both the employer and the co-worker.\"\n- In health services in NI, \"the definition of ‘worker’ has also been extended to include student nurses and midwives who are on work experience.\"\n- Independent help in NI includes **Protect** and the **LRA**.\n\n## Why it matters for jobs\n\n- Knowing the difference between FOI (public bodies), personal data rights (all organisations), confidentiality clauses, and whistleblowing keeps you safe and credible wherever you work. See [Whistleblowing for employees](https://www.gov.uk/whistleblowing) and [Blowing the whistle on workplace wrongdoing](https://www.nidirect.gov.uk/articles/blowing-whistle-workplace-wrongdoing).\n- Course note: *Data protection, information governance and cyber awareness* covers UK GDPR, retention, and NHS confidentiality in depth.\n- Course suggestion: in any sector — public, corporate, or SME — write work emails as if a tribunal, regulator, or FOI reviewer could read them calmly two years from now.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a public sector workplace:**\n\n1. Check whether an internal report could be released under FOI (keep recorded notes objective, accurate, and separate personal data).\n2. Route personal-data requests about a patient or colleague to your Information Governance / Data Protection team, not the FOI inbox.\n3. Know your Speak Up / whistleblowing contact and prescribed regulator before you ever need them.\n\n**In a corporate or SME workplace:**\n\n1. Check what belongs inside commercial confidentiality and what cannot legally be silenced (protected disclosures).\n2. If you spot a health, safety, fraud, or legal-compliance issue, document dates and facts carefully and follow the internal policy — or speak to a legal adviser / Protect before going external.\n\n**German and EU angle:**\n\n1. In Germany, employee concerns about workplace rules, health and safety, or unlawful conduct can also be raised through a works council (Betriebsrat) or staff committee (Personalrat), covered in Module 4 (EURES Germany / BetrVG).",
+     "example": "A made-up admin coordinator, Amina, works in a Northern Ireland health-sector office and sees two issues in one week: (A) her own shift request was ignored while a colleague's was approved, and (B) a broken fridge alarm storing temperature-sensitive stock has been switched off and hidden from the log.\n\n1. **Separate grievance from whistleblowing.** Issue A affects Amina personally, so it normally goes through the grievance or informal resolution route. Issue B puts people's health and safety in danger and involves covering up wrongdoing — a qualifying disclosure in the public interest.\n2. **Check NI rules.** Because Amina works in NI, the Public Interest Disclosure (Northern Ireland) Order 1998 applies (not GB's ERA 2025 page).\n3. **Follow a protected route.** Amina raises Issue B using her employer's whistleblowing procedure (or a prescribed body if unable to use internal channels), noting dates and facts.\n4. **Know her protections.** She cannot be dismissed or subjected to detrimental treatment for making a protected disclosure — and in NI, employers also carry vicarious liability if a co-worker treats her unfairly afterwards.",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "How to make a freedom of information (FOI) request",
+       "url": "https://www.gov.uk/make-a-freedom-of-information-request/how-to-make-an-foi-request",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "How to make an FOI request; When you'll get a response",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Whistleblowing for employees",
+       "url": "https://www.gov.uk/whistleblowing",
+       "source": "GOV.UK",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "What is a whistleblower; Complaints that count as whistleblowing",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Whistleblowing (Northern Ireland)",
+       "url": "https://www.lra.org.uk/workplace-policies/whistleblowing",
+       "source": "Labour Relations Agency (LRA)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Whistleblowing",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Freedom of information and data protection",
+       "url": "https://www.nidirect.gov.uk/articles/freedom-information-and-data-protection",
+       "source": "nidirect",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "If your request is turned down; Data protection"
+      },
+      {
+       "type": "article",
+       "title": "Blowing the whistle on workplace wrongdoing",
+       "url": "https://www.nidirect.gov.uk/articles/blowing-whistle-workplace-wrongdoing",
+       "source": "nidirect",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Protected disclosures; Blowing the whistle"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How long does a public authority normally have to respond to a Freedom of Information request?",
+       "kind": "choice",
+       "options": [
+        "20 working days",
+        "5 working days",
+        "60 calendar days",
+        "10 working days"
+       ],
+       "answer": "20 working days",
+       "explain": "Both GOV.UK and nidirect state the organisation should send the information within 20 working days."
+      },
+      {
+       "question": "Which cost limits does nidirect give for turning down an FOI request?",
+       "kind": "choice",
+       "options": [
+        "£450.00 (£600.00 for a central government organisation)",
+        "£100.00 for all bodies",
+        "£5,000.00 for councils only",
+        "There is no cost limit"
+       ],
+       "answer": "£450.00 (£600.00 for a central government organisation)",
+       "explain": "nidirect states an organisation can turn down a request if it costs more than £450.00 (£600.00 for central government)."
+      },
+      {
+       "question": "In Great Britain, when did sexual harassment become a qualifying disclosure under whistleblowing law?",
+       "kind": "choice",
+       "options": [
+        "6 April 2026",
+        "18 December 2025",
+        "1 January 2027",
+        "30 October 2026"
+       ],
+       "answer": "6 April 2026",
+       "explain": "Acas states that on 6 April 2026, sexual harassment became a qualifying disclosure under whistleblowing law."
+      },
+      {
+       "question": "Are confidentiality clauses (NDAs) valid if they try to stop a worker from making a whistleblowing disclosure?",
+       "kind": "choice",
+       "options": [
+        "No, they are not valid for that purpose",
+        "Yes, if signed before starting work",
+        "Yes, in private companies only",
+        "Only if the worker is paid a bonus"
+       ],
+       "answer": "No, they are not valid for that purpose",
+       "explain": "GOV.UK states gagging clauses are not valid if you are a worker and they try to prevent a whistleblowing disclosure."
+      },
+      {
+       "question": "Under Northern Ireland whistleblowing law, by how much can a court lower compensation if it finds the whistleblower acted in bad faith or for revenge?",
+       "kind": "choice",
+       "options": [
+        "By 25%",
+        "By 100%",
+        "By 5%",
+        "By 50%"
+       ],
+       "answer": "By 25%",
+       "explain": "LRA states courts may lower any compensation by 25% where the whistleblower acted in bad faith or for revenge."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Someone asks you for copies of their own HR personnel file under Freedom of Information. Explain why that is the wrong route and which right applies instead.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Pay systems, grading and terms across workplace types",
+     "minutes": 55,
+     "outcomes": [
+      "Explain how NHS Agenda for Change pay bands and step progression work using 2026/27 NHS Employers data.",
+      "List core items that must appear in a Northern Ireland written statement of employment particulars.",
+      "Contrast published public-sector pay bands with negotiated private-sector pay and German collective wage agreements.",
+      "Check when working abroad triggers extra written statement details in NI."
+     ],
+     "keyTerms": [
+      {
+       "term": "Agenda for Change (AfC)",
+       "definition": "The NHS terms and conditions pay band system covering Bands 1 to 9 (with Band 1 closed to new entrants) and pay-step progression points (NHS Employers)."
+      },
+      {
+       "term": "HCAS",
+       "definition": "Higher cost area supplements paid alongside basic NHS Agenda for Change annual and hourly pay scales in eligible areas (NHS Employers)."
+      },
+      {
+       "term": "Collective wage agreement (Tarifvertrag)",
+       "definition": "Agreements negotiated by trade unions and employers in Germany regulating income, working time, and leave; some companies pay voluntary supplements above the agreed scale (EURES Germany)."
+      },
+      {
+       "term": "Continuous employment",
+       "definition": "Unbroken length of service with an employer, recorded in the written statement of particulars and relevant to statutory rights such as NI flexible working (LRA)."
+      }
+     ],
+     "details": "## Transparent pay bands: NHS Agenda for Change (2026/27)\n\nIn the public sector, pay is usually published in open bands so everyone knows the range before applying. [NHS Employers: Pay scales for 2026/27](https://www.nhsemployers.org/articles/pay-scales-202627) sets out the NHS terms and conditions annual, hourly, and higher cost area supplement (HCAS) rates effective from **1 April 2026**.\n\nSelected annual rates (effective 1 April 2026, England NHS Employers page):\n\n| Band | Entry step point | Years until eligible | Intermediate step | Years until eligible | Top step point |\n|---|---|---|---|---|---|\n| Band 2 | £25,272 | 2 | — | — | £25,272 |\n| Band 3 | £25,760 | 2 | — | — | £27,476 |\n| Band 4 | £28,392 | 3 | — | — | £31,157 |\n| Band 5 | £32,073 | 2 | £34,592 | 2 | £39,043 |\n| Band 6 | £39,959 | 2 | £42,170 | 3 | £48,117 |\n| Band 7 | £49,387 | 2 | £51,932 | 3 | £56,515 |\n\n(Note on the NHS Employers page: \"* Band 1 is closed to new entrants\". Health and Social Care in Northern Ireland, NHS Scotland, and NHS Wales publish their own pay circulars — always check the exact nation when applying.)\n\n## What must be written down (and what happens when working abroad)\n\nWhether you work in a hospital, a bank, or a 12-person start-up, your terms belong in writing. On [Details a written statement must contain](https://www.lra.org.uk/starting-out/contracts-employment/details-written-statement-must-contain), the **LRA** lists required particulars in Northern Ireland, including:\n\n- names of employer and employee, and start date / continuous employment date;\n- \"remuneration and the intervals at which it is to be paid\";\n- hours of work, holiday entitlement, sick leave/pay, and pensions;\n- notice of termination and job title or brief job description;\n- place of work (or indication if required/allowed to work in more than one location);\n- details of any relevant collective agreements affecting terms.\n\nLook closely at the **international clause** too: \"If an employee is normally employed in the UK but will be required to work abroad for a period of more than one month, the statement must also cover:\" the duration abroad, currency paid, any additional pay or benefits, and return-to-UK terms. Changes to written particulars \"must be individually notified in writing within one month of the change.\"\n\n## Comparing pay cultures across sectors and Germany\n\n| Setting | Typical pay structure | What changes for you |\n|---|---|---|\n| **NHS / public sector** | Published national pay bands and step points (e.g., AfC 2026/27) | High transparency; progression tied to step timelines and role banding rather than individual haggling (course note). |\n| **UK corporate / SME** | Employer-set salary ranges, often negotiated at offer (course suggestion) | Less visible pay bands; ask about review cycles, bonus conditions, and total package including pension and leave. |\n| **Germany (collective agreements)** | Trade unions negotiate collective agreements regulating income, working time, and leave; some employers pay voluntary supplements above scale ([EURES Germany](https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en)) | Check if the company is covered by a collective agreement (Tarifvertrag) — it shapes base pay, 30-day typical leave, and hours. |\n\nAlso note Germany's statutory minimum wage cited on EURES Germany: \"EUR 13.90 gross per hour as of 1 January 2026\". Course note: Germany's federal government states it rises to EUR 14.60 gross per hour on 1 January 2027 — see [So hoch liegt der Mindestlohn 2027](https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010) (in German). Under Germany's Proof of Employment Act (*Nachweisgesetz*), if no written employment contract has been concluded, the company must \"set out the main working conditions in writing no later than one month after the agreed start of employment, sign them and hand them over to the employee.\" (Covered in full in Module 4.)\n\n## Why it matters for jobs\n\n- Comparing a public-sector band against a private-sector offer or a German contract requires looking beyond headline base salary — check hours, pension, leave, progression, and whether a collective agreement applies. See [Pay scales for 2026/27](https://www.nhsemployers.org/articles/pay-scales-202627) and [EURES Germany](https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en).\n- Course note: *ERP and procurement* covers broader financial controls; *Team leader and line manager* covers day-to-day supervision and recruitment.\n- Course suggestion: build a simple spreadsheet comparing total annual reward (gross pay, paid hours, leave days, sick pay, pension, commute/hybrid costs) before accepting any move between sectors or countries.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a public sector workplace:**\n\n1. Check your nation's current pay circular (England NHS Employers vs HSCNI, Scotland, or Wales) rather than assuming one figure fits the whole UK.\n2. Track your pay-step eligibility date (for example, 2 or 3 years under AfC) and appraisal requirements.\n\n**In a corporate or SME workplace:**\n\n1. Ask in writing what benefits sit alongside base pay (pension contribution, sick pay beyond statutory minimum, paid overtime vs time off in lieu).\n2. Check notice periods and whether your contract names one fixed office or flexible/hybrid locations.\n\n**German and EU angle:**\n\n1. Ask whether the role is *tarifgebunden* (covered by a collective wage agreement) or individually negotiated — EURES Germany notes companies frequently pay voluntary supplements above agreed pay scales for sought-after skilled workers.",
+     "example": "A made-up Band 3 administrator, Samira (earning £27,476 at the Band 3 top step under the 2026/27 England NHS Employers scale), evaluates a made-up corporate offer of £30,000 for 40 hours/week.\n\n1. **Check hourly rate.** Samira compares paid hours, not just headline salary: 37.5h vs 40h changes the hourly difference dramatically. (Made-up 52-week check: £27,476 / (37.5 × 52) = £14.09/h — note NHS Employers' published Band 3 top hourly rate is £14.05/h using a 52.14-week year; £30,000 / (40 × 52) = £14.42/h — only £0.33/h higher on the 52-week basis!)\n2. **Check written particulars.** Samira checks the corporate offer's written statement for sick pay, pension, notice period, holiday entitlement, and place of work (matching the LRA checklist).\n3. **Check progression.** On Agenda for Change, Band 3 tops out at £27,476 until moving up a band (e.g., Band 4 starts at £28,392). At the corporate firm, Samira asks how and when pay reviews happen.\n4. **Compare total package.** Samira makes a conscious choice based on written terms, hours, leave, and career growth — not headline salary alone (course suggestion).",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Pay scales for 2026/27",
+       "url": "https://www.nhsemployers.org/articles/pay-scales-202627",
+       "source": "NHS Employers",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Annual pay scales",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Details a written statement must contain",
+       "url": "https://www.lra.org.uk/starting-out/contracts-employment/details-written-statement-must-contain",
+       "source": "Labour Relations Agency (LRA)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Details a written statement must contain",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Living and working conditions: Germany",
+       "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en",
+       "source": "EURES (European Labour Authority)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Remuneration"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which NHS Agenda for Change band does NHS Employers mark as closed to new entrants in 2026/27?",
+       "kind": "choice",
+       "options": [
+        "Band 1",
+        "Band 2",
+        "Band 3",
+        "Band 4"
+       ],
+       "answer": "Band 1",
+       "explain": "The 2026/27 pay scales page notes that Band 1 is closed to new entrants."
+      },
+      {
+       "question": "What is the 2026/27 Band 4 entry step point on the NHS Employers England pay scales (effective 1 April 2026)?",
+       "kind": "choice",
+       "options": [
+        "£28,392",
+        "£25,760",
+        "£31,157",
+        "£32,073"
+       ],
+       "answer": "£28,392",
+       "explain": "Band 4 starts at £28,392 with 3 years until eligible for the top step point of £31,157."
+      },
+      {
+       "question": "In Northern Ireland, when is extra information (currency, duration, return terms) required for working abroad?",
+       "kind": "choice",
+       "options": [
+        "When an employee normally employed in the UK will be required to work abroad for more than one month",
+        "For any 2-day conference abroad",
+        "Only for moves over 5 years",
+        "Never"
+       ],
+       "answer": "When an employee normally employed in the UK will be required to work abroad for more than one month",
+       "explain": "LRA specifies these extra written statement particulars apply when required to work abroad for more than one month."
+      },
+      {
+       "question": "Within what time must changes to written statement particulars be notified individually in writing in NI?",
+       "kind": "choice",
+       "options": [
+        "Within one month of the change",
+        "Within 6 months of the change",
+        "Only at the annual appraisal",
+        "Within two years"
+       ],
+       "answer": "Within one month of the change",
+       "explain": "LRA states changes to written particulars must be individually notified in writing within one month."
+      },
+      {
+       "question": "What three core things do German trade unions regulate through collective agreements, according to EURES Germany?",
+       "kind": "choice",
+       "options": [
+        "Income, working time, and leave",
+        "Visas, passports, and rent",
+        "Only overtime pay",
+        "Only pension age"
+       ],
+       "answer": "Income, working time, and leave",
+       "explain": "EURES Germany states trade unions negotiate collective agreements regulating income, working time, and leave."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Explain why a £30,000 offer for 40 hours a week may be worth less overall than a £27,476 role for 37.5 hours a week. List four non-salary items you would check.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l4",
+     "title": "Reading unwritten workplace norms and resolving friction early",
+     "minutes": 40,
+     "outcomes": [
+      "Explain the financial and human case for addressing workplace friction early using LRA research.",
+      "Distinguish formal written policies from informal team habits without guessing.",
+      "Choose a safe, constructive step when you spot friction between speed and rules."
+     ],
+     "keyTerms": [
+      {
+       "term": "Early intervention",
+       "definition": "Addressing workplace disagreements early through a simple conversation before issues escalate to formal disputes or departures (LRA)."
+      },
+      {
+       "term": "Unwritten norms",
+       "definition": "In this course: everyday habits not spelled out in a handbook — such as how fast messages are answered, how direct feedback sounds, or when decisions happen informally."
+      },
+      {
+       "term": "Workplace conflict cost (NI)",
+       "definition": "Research carried out by the University of Westminster for the LRA estimated workplace conflict costs NI employers £1.32 billion per year (LRA)."
+      }
+     ],
+     "details": "## Why early conversations beat formal disputes\n\nOfficial data puts a real number on why reading workplace norms early matters. On the [Labour Relations Agency](https://www.lra.org.uk/) home page, the LRA reports: \"Findings from our latest research, carried out by the University of Westminster, found that workplace conflict is costing NI employers £1.32 billion per year.\"\n\nIt highlights the gap between early and late action: \"a simple conversation between a line manager and employee costs the organisation just £58, while the organisation faces a cost of £16,065 - nearly 280 times as much - if that employee leaves the organisation because the issue is unresolved.\"\n\nCourse note: when someone moves into a new sector, hybrid team, or country, most early friction is caused by *mismatched expectations*, not malice.\n\n## Formal rules vs unwritten habits\n\nCourse suggestion: every workplace runs on two layers at once:\n\n1. **Formal layer:** published codes, contracts, governance rules, statutory rights (Nolan Principles, FRC Code, LRA/Acas procedures, Works Constitution Act).\n2. **Informal layer:** who prefers a quick call versus an email, how early people join meetings, whether “urgent” means today or within 48 hours, and how freely staff challenge senior views.\n\nWhen the informal layer conflicts with the formal layer (for example, “everyone skips that sign-off” or “we always answer emails on Sunday”), pause. Follow the formal rule when safety, legality, public money, or data protection is involved, and ask a calm clarifying question rather than silently copying risky shortcuts.\n\n## Why it matters for jobs\n\n- Handling misunderstandings early saves enormous time, money, and stress — the LRA/University of Westminster research puts an unresolved departure at nearly 280 times the cost of an early manager-employee conversation. See [Labour Relations Agency](https://www.lra.org.uk/).\n- Course suggestion: in interviews, managers love candidates who describe resolving a misunderstanding calmly through a direct, factual conversation before it became a grievance.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a public sector workplace:**\n\n1. Ask your buddy or supervisor which processes are strictly audited and where teams have local discretion.\n2. When a policy feels slow, ask *why* it exists before trying to bypass it — it often links to public scrutiny or safety.\n\n**In a corporate or SME workplace:**\n\n1. Notice how disagreements are handled: privately first, or openly in meetings? Match the tone while staying factual and polite.\n2. Clarify expectations early in your probation period so small misunderstandings never harden into conflict.\n\n**German and EU angle:**\n\n1. In Germany, labour disputes follow structured consultation channels first — EURES Germany notes that normally \"the works council and the company seek to work together in a spirit of mutual trust.\" Raising process mismatches early and factually fits that norm.",
+     "example": "A made-up data officer, Ben, joins a fast-moving SME from a council team and notices colleagues share draft customer spreadsheets in group chat instead of the restricted folder.\n\n1. **Spot the clash.** The informal norm is speed via chat; the formal duty is keeping personal data secure under UK GDPR.\n2. **Choose early, calm action.** Rather than escalating straight to a formal complaint or silently copying the shortcut, Ben asks his line manager in a 10-minute 1:1 whether chat links to the restricted folder could work just as fast. Why: LRA research shows an early conversation costs £58 compared with £16,065 if unresolved conflict leads to a departure.\n3. **Agree a visible norm.** The team pins the restricted folder link in chat — fast for staff, safer for customer data (course suggestion).",
+     "ai": true,
+     "items": [
+      {
+       "type": "article",
+       "title": "Workplace conflict research summary (LRA home page)",
+       "url": "https://www.lra.org.uk/",
+       "source": "Labour Relations Agency (LRA)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Workplace Conflict Costs NI employers £1.3billion per year",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "According to research reported by the LRA (carried out by the University of Westminster), how much does workplace conflict cost NI employers per year?",
+       "kind": "choice",
+       "options": [
+        "£1.32 billion",
+        "£58 million",
+        "£16,065 million",
+        "£280 million"
+       ],
+       "answer": "£1.32 billion",
+       "explain": "The LRA home page states the University of Westminster research found workplace conflict costs NI employers £1.32 billion per year."
+      },
+      {
+       "question": "In that same LRA research summary, what is the cost of a simple conversation between a line manager and employee?",
+       "kind": "choice",
+       "options": [
+        "£58",
+        "£580",
+        "£1,600",
+        "£16,065"
+       ],
+       "answer": "£58",
+       "explain": "The summary puts a simple conversation at £58 versus £16,065 when an employee leaves because an issue is unresolved."
+      },
+      {
+       "question": "Roughly how many times more expensive is losing an employee over unresolved conflict compared with an early conversation?",
+       "kind": "choice",
+       "options": [
+        "Nearly 280 times as much",
+        "About 2 times as much",
+        "About 10 times as much",
+        "About 50 times as much"
+       ],
+       "answer": "Nearly 280 times as much",
+       "explain": "The LRA reports £16,065 is nearly 280 times £58."
+      },
+      {
+       "question": "When an informal team habit conflicts with a safety or data-protection rule, what does this course suggest you do first?",
+       "kind": "choice",
+       "options": [
+        "Follow the formal rule and raise a calm clarifying question with your manager",
+        "Silently copy the unsafe shortcut",
+        "Ignore the rule completely",
+        "Resign immediately without speaking to anyone"
+       ],
+       "answer": "Follow the formal rule and raise a calm clarifying question with your manager",
+       "explain": "Course suggestion: protect safety, legality, and data first, then use an early, factual conversation to align team habits."
+      },
+      {
+       "question": "How does EURES Germany describe the normal relationship between a works council and a company?",
+       "kind": "choice",
+       "options": [
+        "They seek to work together in a spirit of mutual trust",
+        "They may never speak to each other",
+        "They hold strikes every month",
+        "They replace all managers"
+       ],
+       "answer": "They seek to work together in a spirit of mutual trust",
+       "explain": "EURES Germany states that normally the works council and the company seek to work together in a spirit of mutual trust."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d4",
+       "question": "Draft three calm, factual sentences you would say to a new manager when an informal team habit seems to clash with a formal written policy.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers GB vs NI employment law and bodies (Acas/ERA 2025 vs LRA/nidirect), FOI vs confidentiality and whistleblowing, NHS Agenda for Change pay bands and written statements, and resolving friction early. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 2 capstone: jurisdiction and rights check sheet",
+       "instructions": "Create a one-page reference sheet for a made-up team that operates in both Belfast (NI) and Manchester (GB). Include: (1) which body advises each site, (2) flexible working qualifying period and written statement rule for each site, (3) one FOI vs personal-data rule, (4) one whistleblowing protection difference, and (5) one step for handling an unwritten-norm clash early. Use made-up examples only.",
+       "doneWhen": "All five sections are accurate for GB and NI as at 18 December 2026, without confusing 2027 planned changes with live law.",
+       "minutes": 30,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which body provides Early Conciliation before Industrial or Fair Employment Tribunal claims in Northern Ireland?",
+       "kind": "choice",
+       "options": [
+        "Labour Relations Agency (LRA)",
+        "Financial Reporting Council",
+        "Fair Work Agency",
+        "NHS Employers"
+       ],
+       "answer": "Labour Relations Agency (LRA)",
+       "explain": "The LRA provides Early Conciliation in Northern Ireland.",
+       "topic": "Great Britain vs Northern Ireland employment law and bodies"
+      },
+      {
+       "question": "From what date in Great Britain did employment tribunal claim time limits increase from 3 months to 6 months?",
+       "kind": "choice",
+       "options": [
+        "1 October 2026",
+        "6 April 2026",
+        "18 December 2025",
+        "1 January 2027"
+       ],
+       "answer": "1 October 2026",
+       "explain": "Acas states tribunal time limits increased to 6 months on 1 October 2026.",
+       "topic": "Great Britain vs Northern Ireland employment law and bodies"
+      },
+      {
+       "question": "From what date in Great Britain is the unfair dismissal qualifying period scheduled to reduce from 2 years to 6 months?",
+       "kind": "choice",
+       "options": [
+        "1 January 2027",
+        "6 April 2026",
+        "1 October 2026",
+        "30 October 2026"
+       ],
+       "answer": "1 January 2027",
+       "explain": "Acas lists 1 January 2027 as the upcoming date for the 6-month unfair dismissal change.",
+       "topic": "Great Britain vs Northern Ireland employment law and bodies"
+      },
+      {
+       "question": "From 6 April 2026 in Great Britain, when is statutory sick pay paid from?",
+       "kind": "choice",
+       "options": [
+        "The first day of illness, instead of the fourth day",
+        "The seventh day of illness",
+        "After 2 weeks of illness",
+        "Only after probation ends"
+       ],
+       "answer": "The first day of illness, instead of the fourth day",
+       "explain": "Acas confirms SSP is paid from day one from 6 April 2026, with the lower earnings limit removed.",
+       "topic": "Great Britain vs Northern Ireland employment law and bodies"
+      },
+      {
+       "question": "What happened to employers' duty to prevent sexual harassment in Great Britain on 30 October 2026?",
+       "kind": "choice",
+       "options": [
+        "They must take all reasonable steps (previously reasonable steps), and third-party harassment liability applies",
+        "The duty was removed",
+        "It only applies to public bodies",
+        "It applies only in Northern Ireland"
+       ],
+       "answer": "They must take all reasonable steps (previously reasonable steps), and third-party harassment liability applies",
+       "explain": "Acas lists both updates under the 30 October 2026 changes.",
+       "topic": "Great Britain vs Northern Ireland employment law and bodies"
+      },
+      {
+       "question": "Under Northern Ireland rules, how many statutory flexible working requests can an eligible employee make in 12 months?",
+       "kind": "choice",
+       "options": [
+        "One",
+        "Two",
+        "Three",
+        "Unlimited"
+       ],
+       "answer": "One",
+       "explain": "LRA and nidirect state NI employees may make one statutory request every 12 months.",
+       "topic": "Great Britain vs Northern Ireland employment law and bodies"
+      },
+      {
+       "question": "What is a 'disclosure log' on a public authority's website?",
+       "kind": "choice",
+       "options": [
+        "A record of responses to previous FOI requests",
+        "A list of employee salaries by name",
+        "A register of sick days",
+        "A supplier marketing brochure"
+       ],
+       "answer": "A record of responses to previous FOI requests",
+       "explain": "GOV.UK advises checking a public authority's disclosure log to see if information was already released.",
+       "topic": "Openness, confidentiality and raising concerns"
+      },
+      {
+       "question": "Are personal grievances usually covered by whistleblowing law?",
+       "kind": "choice",
+       "options": [
+        "No, unless the particular case is in the public interest",
+        "Yes, every disagreement is whistleblowing",
+        "Only if raised by email",
+        "Only in the NHS"
+       ],
+       "answer": "No, unless the particular case is in the public interest",
+       "explain": "GOV.UK states personal grievances are not covered by whistleblowing law unless in the public interest.",
+       "topic": "Openness, confidentiality and raising concerns"
+      },
+      {
+       "question": "In Northern Ireland, what does 'vicarious liability' mean for whistleblowing?",
+       "kind": "choice",
+       "options": [
+        "If a co-worker treats a whistleblower unfairly afterwards, the employer is jointly responsible and a claim can be taken against both",
+        "Only the co-worker can be sued",
+        "No claim is allowed",
+        "Only managers can blow the whistle"
+       ],
+       "answer": "If a co-worker treats a whistleblower unfairly afterwards, the employer is jointly responsible and a claim can be taken against both",
+       "explain": "LRA explains employers have vicarious liability for unfair treatment by co-workers following whistleblowing.",
+       "topic": "Openness, confidentiality and raising concerns"
+      },
+      {
+       "question": "Which law should you use to ask an organisation for personal records it holds about you?",
+       "kind": "choice",
+       "options": [
+        "Data protection law (UK GDPR / Data Protection Act 2018 right of access)",
+        "Freedom of Information Act",
+        "Companies Act 2006",
+        "Works Constitution Act"
+       ],
+       "answer": "Data protection law (UK GDPR / Data Protection Act 2018 right of access)",
+       "explain": "Both GOV.UK and nidirect explain there is a separate data protection route for information about yourself.",
+       "topic": "Openness, confidentiality and raising concerns"
+      },
+      {
+       "question": "What is the 2026/27 Band 3 top step point on the NHS Employers England annual pay scales?",
+       "kind": "choice",
+       "options": [
+        "£27,476",
+        "£25,272",
+        "£25,760",
+        "£31,157"
+       ],
+       "answer": "£27,476",
+       "explain": "NHS Employers lists Band 3 from £25,760 entry to £27,476 top step point.",
+       "topic": "Pay systems, grading and terms across workplace types"
+      },
+      {
+       "question": "What does the acronym HCAS stand for on the NHS Employers pay scales page?",
+       "kind": "choice",
+       "options": [
+        "Higher cost area supplements",
+        "Health care admin salaries",
+        "Holiday carry-over allowances",
+        "Hospital clinical assessment scores"
+       ],
+       "answer": "Higher cost area supplements",
+       "explain": "NHS Employers defines HCAS as higher cost area supplements.",
+       "topic": "Pay systems, grading and terms across workplace types"
+      },
+      {
+       "question": "Under the Employment Rights (Northern Ireland) Order 1996, how soon must employers provide a written statement of particulars?",
+       "kind": "choice",
+       "options": [
+        "Within two months of starting employment",
+        "Within one year",
+        "Within 24 hours of interview",
+        "Only if requested in writing"
+       ],
+       "answer": "Within two months of starting employment",
+       "explain": "The LRA page states employers must provide the written statement within two months of commencement.",
+       "topic": "Pay systems, grading and terms across workplace types"
+      },
+      {
+       "question": "What must a German employer provide if no written contract was concluded, under the Proof of Employment Act (Nachweisgesetz)?",
+       "kind": "choice",
+       "options": [
+        "The main working conditions in writing, signed and handed over no later than one month after start",
+        "Nothing if the role is permanent",
+        "A verbal summary after six months",
+        "Only a payslip after one year"
+       ],
+       "answer": "The main working conditions in writing, signed and handed over no later than one month after start",
+       "explain": "EURES Germany explains the Nachweisgesetz requires main conditions in writing no later than one month after start.",
+       "topic": "Pay systems, grading and terms across workplace types"
+      },
+      {
+       "question": "How much does an unresolved conflict leading to an employee leaving cost an organisation, according to the LRA/University of Westminster research?",
+       "kind": "choice",
+       "options": [
+        "£16,065",
+        "£58",
+        "£1,320",
+        "£280"
+       ],
+       "answer": "£16,065",
+       "explain": "The LRA reports £16,065 versus £58 for a simple early conversation.",
+       "topic": "Reading unwritten workplace norms and resolving friction early"
+      },
+      {
+       "question": "Which statement describes the status of Employment Rights Act 2025 mandatory gender pay gap and menopause action plans on 18 December 2026?",
+       "kind": "choice",
+       "options": [
+        "Voluntary now; scheduled to become mandatory in March 2027 (public) and April 2027 (private/voluntary) for 250+ workers",
+        "Already mandatory for all SMEs",
+        "Cancelled",
+        "Applies only to companies with fewer than 10 staff"
+       ],
+       "answer": "Voluntary now; scheduled to become mandatory in March 2027 (public) and April 2027 (private/voluntary) for 250+ workers",
+       "explain": "Acas states voluntary action plans began 6 April 2026, becoming mandatory in March/April 2027 for 250+ workers.",
+       "topic": "Great Britain vs Northern Ireland employment law and bodies"
+      },
+      {
+       "question": "Why does the NHS Constitution note differences from Northern Ireland HSC bodies?",
+       "kind": "choice",
+       "options": [
+        "Health is devolved, so England's NHS Constitution does not automatically cover HSCNI pay or statutory frameworks",
+        "Northern Ireland has no health service",
+        "The NHS Constitution only covers private firms",
+        "It is only written in German"
+       ],
+       "answer": "Health is devolved, so England's NHS Constitution does not automatically cover HSCNI pay or statutory frameworks",
+       "explain": "Both NHS Constitution (England) and NHS Employers note England-specific scope; devolved nations publish their own circulars.",
+       "topic": "Pay systems, grading and terms across workplace types"
+      },
+      {
+       "question": "Which independent organisation does nidirect name for free advice if you are unsure about raising a whistleblowing concern?",
+       "kind": "choice",
+       "options": [
+        "Protect",
+        "FRC",
+        "NCSC",
+        "DGB"
+       ],
+       "answer": "Protect",
+       "explain": "nidirect states Protect is an independent organisation that could give free advice on raising workplace malpractice concerns.",
+       "topic": "Openness, confidentiality and raising concerns"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
