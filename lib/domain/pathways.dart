@@ -13,7 +13,7 @@ import 'book.dart';
 class CareerPath {
   const CareerPath(this.id, this.title, this.courses);
 
-  /// The letter the roadmap gives it: A to F.
+  /// The letter the roadmap gives it: A to G.
   final String id;
   final String title;
 
@@ -28,6 +28,8 @@ const careerPaths = <CareerPath>[
     'Data protection, information governance and cyber awareness',
     'IT service management and business analysis',
     'AI at work, safely',
+    'Working alongside AI agents and new systems',
+    'Confidence, presence and influence',
     'NHS interview skills',
   ]),
   CareerPath('B', 'Data or business intelligence analyst', [
@@ -35,14 +37,18 @@ const careerPaths = <CareerPath>[
     'Workflow automation with Power Automate',
     'Data protection, information governance and cyber awareness',
     'AI at work, safely',
+    'Working alongside AI agents and new systems',
     'Quality improvement and Lean',
+    'Conscious decision-making at work',
     'NHS interview skills',
   ]),
   CareerPath('C', 'Project support or PMO', [
     'Project coordinator and administrator',
     'PRINCE2 and project qualifications',
     'Corporate essentials and workplace awareness',
+    'Finance basics for budget holders',
     'Data skills at work: Excel, Power BI and SQL',
+    'Confidence, presence and influence',
     'NHS interview skills',
   ]),
   CareerPath('D', 'Service improvement or business analysis', [
@@ -50,14 +56,18 @@ const careerPaths = <CareerPath>[
     'Data skills at work: Excel, Power BI and SQL',
     'IT service management and business analysis',
     'Workflow automation with Power Automate',
+    'Conscious decision-making at work',
+    'Reading where money and jobs are going',
     'NHS leadership',
     'NHS interview skills',
   ]),
   CareerPath('E', 'Procurement or ERP', [
     'ERP and procurement',
+    'Finance basics for budget holders',
     'Data protection, information governance and cyber awareness',
     'Data skills at work: Excel, Power BI and SQL',
     'Corporate essentials and workplace awareness',
+    'Thriving in different workplaces',
     'NHS interview skills',
   ]),
   CareerPath('F', 'Team leader or supervisor', [
@@ -65,8 +75,20 @@ const careerPaths = <CareerPath>[
     'NHS leadership',
     "Service users' rights and care",
     'Corporate essentials and workplace awareness',
+    'Finance basics for budget holders',
+    'Confidence, presence and influence',
+    'Thriving in different workplaces',
     'Quality improvement and Lean',
     'NHS interview skills',
+  ]),
+  CareerPath('G', 'Moving to work in Germany', [
+    'Conscious decision-making at work',
+    'Reading where money and jobs are going',
+    'Working in Germany',
+    'German for work: first steps',
+    'Thriving in different workplaces',
+    'Networking and personal brand',
+    'Confidence, presence and influence',
   ]),
 ];
 
