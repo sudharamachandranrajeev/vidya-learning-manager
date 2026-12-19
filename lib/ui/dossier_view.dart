@@ -652,9 +652,89 @@ class _SourcePageState extends ConsumerState<SourcePage> {
         (system, text) => asker.ask(system, [(user: true, text: text)]),
         s,
       );
-      final r = await ref.mutate((x) => x.book.addProposals(s.id, proposals, origin: 'ai', now: _now()));
+      final checked = checkProposals(proposals, s.body);
+      final dropped = checked.unmatched.length;
+      final existing = {
+        for (final c in await ref.read(sessionProvider).book.factCards(s.programId))
+          if (c.sourceId == s.id) normaliseForQuote(c.quote),
+      };
+      final fresh = [
+        for (final p in checked.verified)
+          if (existing.add(normaliseForQuote(p.quote))) p,
+      ];
       if (!mounted) return;
-      final dropped = r.unmatched.length;
+      if (fresh.isEmpty) {
+        notify(
+          context,
+          [
+            'No new verified facts.',
+            if (dropped > 0) '$dropped dropped: their sentence is not in the text word for word.',
+          ].join(' '),
+          status: KitStatus.info,
+        );
+        return;
+      }
+      final picked = List<bool>.filled(fresh.length, true);
+      final approved = await showDialog<List<FactProposal>>(
+        context: context,
+        builder: (ctx) => StatefulBuilder(
+          builder: (ctx, setDialog) => AlertDialog(
+            title: const Text('Review suggested facts'),
+            content: SizedBox(
+              width: 520,
+              child: SingleChildScrollView(
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Text(
+                      'From "${s.title}"'
+                      '${s.sourceDate.isNotEmpty ? ' · dated ${s.sourceDate}' : ''}'
+                      '${s.url.isNotEmpty ? '\n${s.url}' : ''}',
+                      style: Theme.of(ctx).textTheme.bodySmall,
+                    ),
+                    const SizedBox(height: 8),
+                    for (var i = 0; i < fresh.length; i++)
+                      CheckboxListTile(
+                        key: Key('proposal-$i'),
+                        value: picked[i],
+                        controlAffinity: ListTileControlAffinity.leading,
+                        contentPadding: EdgeInsets.zero,
+                        title: Text(fresh[i].claim),
+                        subtitle: Text('“${fresh[i].quote}”'),
+                        onChanged: (v) => setDialog(() => picked[i] = v ?? false),
+                      ),
+                    if (dropped > 0) ...[
+                      const SizedBox(height: 8),
+                      Text(
+                        '$dropped dropped: their sentence is not in the text word for word.',
+                        style: Theme.of(ctx).textTheme.bodySmall,
+                      ),
+                    ],
+                  ],
+                ),
+              ),
+            ),
+            actions: [
+              TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('Cancel')),
+              FilledButton(
+                onPressed: () => Navigator.pop(ctx, [
+                  for (var i = 0; i < fresh.length; i++)
+                    if (picked[i]) fresh[i],
+                ]),
+                child: const Text('Save selected'),
+              ),
+            ],
+          ),
+        ),
+      );
+      if (!mounted) return;
+      if (approved == null || approved.isEmpty) {
+        notify(context, 'No facts saved.', status: KitStatus.info);
+        return;
+      }
+      final r = await ref.mutate((x) => x.book.addProposals(s.id, approved, origin: 'ai', now: _now()));
+      if (!mounted) return;
       notify(
         context,
         [
