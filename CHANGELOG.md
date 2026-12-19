@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.13.1 (2026-12-19)
 
 - **Course library tab on Learn:** **Learn** now has two tabs — **My learning** and **Course library (30)** — so every built-in course is visible, searchable, grouped into 6 categories, and shows **Add** or **Open** with progress.
 
