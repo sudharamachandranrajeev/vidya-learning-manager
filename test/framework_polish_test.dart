@@ -71,8 +71,9 @@ void main() {
       expect(s.evidence.single.happened, '2026-03-01');
       expect(s.gapReasons, isEmpty);
       // Kept in a synced pref, not a new column: the schema is unchanged
-      // (13 is the work-log bridge table, L8; 14 the practice game runs).
-      expect(book.db.schemaVersion, 14);
+      // (13 is the work-log bridge table, L8; 14 the practice game runs;
+      // 15 the Part C vault bridges and suggestion inbox).
+      expect(book.db.schemaVersion, 15);
       final key = storyTagsKey(await pid());
       expect([for (final p in await book.db.select(book.db.prefs).get()) p.id], contains(key));
     });

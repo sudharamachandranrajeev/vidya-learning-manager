@@ -14,6 +14,7 @@ import 'course_page.dart';
 import 'daily_pages.dart';
 import 'dialogs.dart';
 import 'focus_page.dart';
+import 'inbox_page.dart';
 import 'next_up_card.dart';
 import 'notes_page.dart';
 import 'pathway_page.dart';
@@ -109,8 +110,10 @@ class _Body extends ConsumerWidget {
                   ),
                 ),
                 const _OfferedPlans(),
+                const BlurFadeIn(index: 1, child: AcrossBrahmaTodayCard()),
                 const BlurFadeIn(index: 1, child: NextUpCard()),
                 const BlurFadeIn(index: 1, child: CheckInCard()),
+                const BlurFadeIn(index: 1, child: InboxHomeCard()),
                 const BlurFadeIn(index: 1, child: FromYourWorkCard()),
                 const BlurFadeIn(index: 2, child: PathwayHomeCard()),
                 const BlurFadeIn(index: 2, child: ReadinessCard()),

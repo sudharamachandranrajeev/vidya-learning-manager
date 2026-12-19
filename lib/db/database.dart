@@ -33,6 +33,9 @@ part 'database.g.dart';
     BridgeStudyPlans,
     BridgeStudyProgress,
     BridgeWorkLog,
+    BridgeLearningNotes,
+    BridgeTodaySummary,
+    LearnSuggestions,
     Prefs,
     Outbox,
     SyncCursors,
@@ -69,11 +72,14 @@ class AppDatabase extends _$AppDatabase with SyncedDatabase {
     'bridge_study_plans',
     'bridge_study_progress',
     'bridge_work_log',
+    'bridge_learning_notes',
+    'bridge_today_summary',
+    'learn_suggestions',
     'prefs',
   ];
 
   @override
-  int get schemaVersion => 14;
+  int get schemaVersion => 15;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -229,6 +235,20 @@ class AppDatabase extends _$AppDatabase with SyncedDatabase {
         if (!tables.contains(learnPlays.actualTableName)) await m.createTable(learnPlays);
         for (final sql in _v14Indexes) {
           await customStatement(sql);
+        }
+      }
+      if (from < 15) {
+        final tables = await customSelect("SELECT name FROM sqlite_master WHERE type = 'table'")
+            .map((r) => r.read<String>('name'))
+            .get();
+        if (!tables.contains(bridgeLearningNotes.actualTableName)) {
+          await m.createTable(bridgeLearningNotes);
+        }
+        if (!tables.contains(bridgeTodaySummary.actualTableName)) {
+          await m.createTable(bridgeTodaySummary);
+        }
+        if (!tables.contains(learnSuggestions.actualTableName)) {
+          await m.createTable(learnSuggestions);
         }
       }
     },

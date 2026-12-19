@@ -4,6 +4,10 @@
 
 - **Withdrawn-plan notice (Gap D1):** if Udyoga withdraws a study plan after you added it, Home now shows a plain-English notice with a Dismiss button, and your local copy and progress stay untouched.
 - **Dossier AI approval:** AI-suggested employer facts now open in a Review dialog showing each quote, source title, web address and date before anything is saved.
+- **Shared learning vault (Part C):** import notes from `bridge_learning_notes` sync or `shared-learning-notes.json`, and export your notes as individual Markdown files with YAML frontmatter.
+- **Unified suggestion inbox (Part C):** rules-based suggestions work completely offline, optional daily AI review scrubs emails, phone numbers and UK postcodes before sending, and every item keeps its source link/date and waits for Approve or Reject.
+- **Across Brahma today:** Home now shows compact daily summaries from other synced Brahma apps and publishes Vidya's own summary.
+- **Older-schema sync protection:** bumped `brahma_core` to add `SyncSchemaTooOldException` and minimum-schema checks on same-app sync envelopes.
 - Fixed: the 10 pre-existing Windows-only test failures.
 
 ## 0.12.0 (2026-12-18)

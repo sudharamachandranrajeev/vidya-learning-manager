@@ -473,6 +473,32 @@ class BridgeStudyProgress extends Table with SyncedRow, StudyProgressColumns {}
 @DataClassName('WorkLogRow')
 class BridgeWorkLog extends Table with SyncedRow, WorkLogColumns {}
 
+/// Learning notes shared into Vidya's vault by any Brahma app.
+@DataClassName('SharedLearningNoteRow')
+class BridgeLearningNotes extends Table with SyncedRow, LearningNoteBridgeColumns {}
+
+/// Short daily "Today" summary row per app (`id = source`).
+@DataClassName('TodaySummaryRow')
+class BridgeTodaySummary extends Table with SyncedRow, TodaySummaryColumns {}
+
+/// Suggestions waiting for user approval (rules-based or optional daily AI
+/// review). Nothing applies itself until approved.
+@DataClassName('SuggestionRow')
+class LearnSuggestions extends Table with SyncedRow {
+  TextColumn get kind => text()();
+  TextColumn get title => text()();
+  TextColumn get detail => text().withDefault(const Constant(''))();
+  TextColumn get beforeText => text().withDefault(const Constant(''))();
+  TextColumn get afterText => text().withDefault(const Constant(''))();
+  TextColumn get sourceUrl => text().withDefault(const Constant(''))();
+  TextColumn get sourceDate => text().withDefault(const Constant(''))();
+  TextColumn get origin => text().withDefault(const Constant('rules'))();
+  TextColumn get status => text().withDefault(const Constant('pending'))();
+  TextColumn get actionPayload => text().withDefault(const Constant(''))();
+  TextColumn get created => text()();
+  TextColumn get updated => text()();
+}
+
 @DataClassName('Pref')
 class Prefs extends Table with SyncedRow, PrefColumns {}
 

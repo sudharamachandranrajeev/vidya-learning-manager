@@ -1,10 +1,15 @@
+import 'dart:convert';
+import 'dart:io';
+
 import 'package:brahma_core/brahma_core.dart';
+import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../app/providers.dart';
 import '../db/database.dart';
 import '../domain/study_items.dart';
+import '../domain/vault.dart';
 import 'common.dart';
 import 'markdown.dart';
 import 'zen.dart';
@@ -29,10 +34,57 @@ class _NotesPageState extends ConsumerState<NotesPage> {
   /// never lost, only hidden.
   var _fromPlans = false;
 
+  Future<void> _onVaultAction(String action) async {
+    try {
+      if (action == 'import-bridge') {
+        final n = await ref.mutate((s) => s.book.importBridgeNotes(today: today()));
+        if (!mounted) return;
+        notify(context, n == 0 ? 'No new shared notes waiting.' : 'Imported $n shared note(s).');
+      } else if (action == 'import-file') {
+        final file = await FilePicker.pickFile(
+          dialogTitle: 'Import shared-learning-notes.json',
+          type: FileType.custom,
+          allowedExtensions: const ['json'],
+        );
+        if (file == null) return;
+        final text = utf8.decode(await file.readAsBytes(), allowMalformed: true);
+        final parsed = parseSharedNotes(text);
+        if (parsed.isEmpty) {
+          if (mounted) notify(context, 'No valid notes found in that file.', status: KitStatus.warning);
+          return;
+        }
+        final n = await ref.mutate((s) => s.book.importSharedNotes(parsed, today: today()));
+        if (!mounted) return;
+        notify(context, n == 0 ? 'All notes in that file were already imported.' : 'Imported $n note(s).');
+      } else if (action == 'export-md') {
+        final path = await FilePicker.getDirectoryPath(dialogTitle: 'Choose folder for Markdown vault');
+        if (path == null) return;
+        final n = await ref.read(sessionProvider).book.exportVaultMarkdown(Directory(path));
+        if (!mounted) return;
+        notify(context, 'Exported $n Markdown note(s).', status: KitStatus.good);
+      }
+    } catch (e) {
+      if (mounted) notify(context, describeError(e), status: KitStatus.warning);
+    }
+  }
+
   @override
   Widget build(BuildContext context) => PageScaffold(
     title: 'Notes',
     banner: 'page.notes',
+    actions: [
+      PopupMenuButton<String>(
+        key: const Key('notes-vault-menu'),
+        tooltip: 'Vault',
+        icon: const Icon(Icons.folder_copy_outlined),
+        onSelected: _onVaultAction,
+        itemBuilder: (_) => const [
+          PopupMenuItem(value: 'import-bridge', child: Text('Pull synced shared notes')),
+          PopupMenuItem(value: 'import-file', child: Text('Import shared notes file')),
+          PopupMenuItem(value: 'export-md', child: Text('Export vault (.md folder)')),
+        ],
+      ),
+    ],
     fab: FloatingActionButton.extended(
       onPressed: () => noteEditor(context, ref),
       icon: const Icon(Icons.edit_outlined),
