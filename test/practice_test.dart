@@ -397,7 +397,7 @@ void main() {
     db = AppDatabase(NativeDatabase(file));
     b = LearningBook(await Store.open(db));
     expect(await rows(db), before);
-    expect((await db.customSelect('PRAGMA user_version').getSingle()).data.values.single, 14);
+    expect((await db.customSelect('PRAGMA user_version').getSingle()).data.values.single, 15);
     // The new table works.
     final id = await b.startPlay(game, mode: checkMode, today: '2026-12-16', seed: 3);
     expect((await b.savedPlay(id))!.row.seed, 3);
