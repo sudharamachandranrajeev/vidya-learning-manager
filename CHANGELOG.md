@@ -11,6 +11,7 @@
 - **New course: Networking and personal brand** (16 hours, 4 modules). Keep a confidential work portfolio, manage online presence and privacy, run informational interviews and mentoring, and adapt profiles, CVs and references for UK and German/EU employers. Every fact is sourced and was checked by a second reviewer.
 - **New course: Working in Germany** (16 hours, 4 modules). Navigate degree recognition, visas, the EU Blue Card and Chancenkarte, German applications, contracts and employee rights, taxes, social security and settling in Nuremberg. Every fact is sourced and was checked by a second reviewer.
 - **New course: German for work: first steps** (16 hours, 4 modules). Practical A1–A2 German for working life: CEFR levels, polite register, numbers, dates and appointments, office, IT and healthcare vocabulary, reading job adverts and free study tools. Checked by a second reviewer (5 links — `coe.int` Table 2 web page and 4 `bamf.de` pages — returned HTTP 403 on re-fetch and are marked UNVERIFIED).
+- **Career roadmap update:** paths A–F now include the new Batch 3 courses, and **Path G: Moving to work in Germany** (112.5 hours) joins the roadmap and Career pathway selector.
 - Fixed: the Windows installer now closes any running copy of Vidya (including processes holding its DLLs) before replacing files, avoiding the "DeleteFile failed; code 5" error on `camera_desktop_plugin.dll`.
 - Fixed: key terms written with `"definition"` (used by 12 newer built-in courses and Batch 3) now appear in lessons instead of being skipped.
 

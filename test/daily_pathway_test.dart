@@ -112,8 +112,10 @@ void main() {
         StageState.next,
         StageState.later,
         StageState.later,
+        StageState.later,
+        StageState.later,
       ]);
-      expect(pathSummary(stages), 'Stage 2 of 5: ${path.courses[1]}');
+      expect(pathSummary(stages), 'Stage 2 of 7: ${path.courses[1]}');
     });
 
     test('the chosen path is kept, and can be cleared', () async {
