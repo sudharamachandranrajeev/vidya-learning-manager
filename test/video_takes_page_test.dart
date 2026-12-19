@@ -284,6 +284,10 @@ void main() {
 
     await app.tap(find.byKey(const Key('video-keep-days')));
     await app.tap(find.text('3 days').last);
+    // Let the purge and refreshed folder listing close their directory handles
+    // on Windows before deleting the whole folder.
+    await app.settle();
+    await app.settle();
     expect(await tester.runAsync(() => app.book.db.localSetting(VideoKeepDays.key)), '3');
     expect(find.textContaining('deleted after 3 days'), findsOneWidget);
 
