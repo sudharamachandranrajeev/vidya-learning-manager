@@ -451,6 +451,57 @@ void main() {
             ),
           );
       expect(await book.offeredPlans(), isEmpty);
+      expect(await book.withdrawnPlans(), isEmpty, reason: 'never added, so no notice needed');
+    });
+
+    test('a withdrawn plan that was already added surfaces a notice and can be dismissed', () async {
+      await receive('2026-11-20T09:00:00Z', id: id, plan: plan('First goal'));
+      await book.addOfferedPlan((await book.offeredPlans()).single, today: today, now: 'T1');
+      final before = (await (db.select(db.learnPrograms)..where((p) => p.deleted.not())).get()).length;
+      expect(before, greaterThan(0));
+
+      // Udyoga withdraws it (soft-delete + empty plan).
+      await db
+          .into(db.bridgeStudyPlans)
+          .insertOnConflictUpdate(
+            BridgeStudyPlansCompanion.insert(
+              id: id,
+              source: 'udyoga',
+              plan: '{}',
+              updated: '2026-11-21T10:00:00Z',
+              deleted: const Value(true),
+            ),
+          );
+
+      final gone = await book.withdrawnPlans();
+      expect(gone, [(id: id, source: 'udyoga', updated: '2026-11-21T10:00:00Z')]);
+      expect(
+        (await (db.select(db.learnPrograms)..where((p) => p.deleted.not())).get()).length,
+        before,
+        reason: 'local copy is untouched',
+      );
+
+      await book.dismissWithdrawnPlan(id);
+      expect(await book.withdrawnPlans(), isEmpty);
+      expect(
+        (await (db.select(db.learnPrograms)..where((p) => p.deleted.not())).get()).length,
+        before,
+        reason: 'dismissing does not delete local program',
+      );
+
+      // Re-sending the same id later offers it again cleanly (sync sets deleted=false).
+      await db
+          .into(db.bridgeStudyPlans)
+          .insertOnConflictUpdate(
+            BridgeStudyPlansCompanion.insert(
+              id: id,
+              source: 'udyoga',
+              plan: plan('Back again'),
+              updated: '2026-11-22T09:00:00Z',
+              deleted: const Value(false),
+            ),
+          );
+      expect(await book.offeredPlans(), hasLength(1));
     });
   });
 }

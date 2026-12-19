@@ -217,4 +217,90 @@ void main() {
     expect(settings!.any((s) => s.value.contains('made-up-key')), isFalse);
     await app.close();
   });
+
+  testWidgets('Ask AI for facts shows an approval dialog; Cancel saves nothing, Save selected saves picked', (
+    tester,
+  ) async {
+    final app = AppHarness(tester)..desktop();
+    await app.open(
+      seed: (b) async {
+        await _seed(b);
+        await b.db.setLocalSetting('ai.help', jsonEncode(const HelpAiSetup(via: HelpAi.openai).toJson()));
+        await b.addFactSource(
+          _pid,
+          employer: 'Example Health Trust',
+          kind: 'board',
+          url: 'https://example.org/board-oct',
+          title: 'Board papers Oct 2026',
+          sourceDate: '2026-10-15',
+          body: 'The board approved a new clinic timetable for spring 2027. Staff parking spaces will double next autumn.',
+          now: _now(),
+        );
+      },
+    );
+    await app.run(
+      overrides: [
+        helpAskerProvider.overrideWithValue(
+          (setup) async => _FakeAsker(
+            setup,
+            (_) => jsonEncode({
+              'facts': [
+                {
+                  'claim': 'A new clinic timetable is approved for spring 2027.',
+                  'quote': 'The board approved a new clinic timetable for spring 2027.',
+                  'kind': 'board',
+                },
+                {
+                  'claim': 'Staff parking spaces will double next autumn.',
+                  'quote': 'Staff parking spaces will double next autumn.',
+                  'kind': 'board',
+                },
+                {
+                  'claim': 'Unverified claim.',
+                  'quote': 'This sentence is not in the board papers at all.',
+                  'kind': 'board',
+                },
+              ],
+            }),
+          ),
+        ),
+      ],
+    );
+    await app.go('Learn');
+    await app.tapText('Prepare: Example Officer at Example Health Trust');
+    await app.tap(find.byKey(const Key('journey-tile')));
+    await app.tapText('Board papers Oct 2026');
+    expect(find.byType(SourcePage), findsOneWidget);
+
+    final beforeCount = (await tester.runAsync(() => app.book.factCards(_pid)))!.length;
+
+    // Ask AI -> Cancel saves nothing.
+    await app.tap(find.byKey(const Key('source-ai')));
+    expect(find.text('Review suggested facts'), findsOneWidget);
+    expect(find.textContaining('From "Board papers Oct 2026" · dated 2026-10-15'), findsOneWidget);
+    expect(find.textContaining('https://example.org/board-oct'), findsOneWidget);
+    expect(find.textContaining('1 dropped:'), findsOneWidget);
+    await app.tapText('Cancel');
+    expect(find.text('No facts saved.'), findsOneWidget);
+    expect((await tester.runAsync(() => app.book.factCards(_pid)))!.length, beforeCount);
+
+    // Ask AI again -> uncheck second proposal -> Save selected saves only the first.
+    await app.tap(find.byKey(const Key('source-ai')));
+    await app.tap(find.byKey(const Key('proposal-1')));
+    await app.tapText('Save selected');
+    final after = await tester.runAsync(() => app.book.factCards(_pid));
+    expect(after!.length, beforeCount + 1);
+    expect(after.any((c) => c.claim == 'A new clinic timetable is approved for spring 2027.'), isTrue);
+    expect(after.any((c) => c.claim == 'Staff parking spaces will double next autumn.'), isFalse);
+    expect(tester.takeException(), isNull);
+    await app.close();
+  });
+}
+
+class _FakeAsker extends HelpAsker {
+  _FakeAsker(super.setup, this.reply);
+  final String Function(List<HelpTurn> turns) reply;
+
+  @override
+  Future<String> ask(String system, List<HelpTurn> turns) async => reply(turns);
 }

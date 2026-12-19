@@ -19,6 +19,9 @@ import 'review.dart' show Grade;
 /// A plan another app sent that this one has not added in its latest form.
 typedef OfferedPlan = ({StudyPlan row, CurriculumPlan plan});
 
+/// A plan the sender withdrew after this device had already added it.
+typedef WithdrawnPlan = ({String id, String source, String updated});
+
 /// Plans Udyoga sends from the candidate's career file (its
 /// `settings/vidya-*.json`) have ids starting with this.
 const careerFilePlanPrefix = 'udyoga.career-file.';
@@ -50,6 +53,26 @@ extension UdyogaLink on LearningBook {
     }
     return out;
   }
+
+  /// Plans the sender withdrew (deleted) after this device had added them,
+  /// so the learner gets a notice instead of the plan vanishing silently.
+  /// Local programs and progress in Vidya are never deleted.
+  Future<List<WithdrawnPlan>> withdrawnPlans() async {
+    final gone = await (db.select(db.bridgeStudyPlans)..where((p) => p.deleted)).get();
+    if (gone.isEmpty) return const [];
+    final added = {
+      for (final p in await (db.select(db.bridgeStudyProgress)..where((p) => p.deleted.not())).get())
+        if (p.planUpdated.isNotEmpty) p.id,
+    };
+    return [
+      for (final row in gone)
+        if (added.contains(row.id)) (id: row.id, source: row.source, updated: row.updated),
+    ];
+  }
+
+  /// Dismisses the notice for a withdrawn plan by marking its bridge progress
+  /// row deleted. Does not touch local Vidya programs or progress.
+  Future<void> dismissWithdrawnPlan(String planId) => remove(db.bridgeStudyProgress, planId);
 
   /// Adds [offer] as the file import would (merging by title, so adding a
   /// re-sent plan updates the same program), and tells the sender it is in.

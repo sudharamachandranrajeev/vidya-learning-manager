@@ -213,6 +213,11 @@ final _offeredProvider = FutureProvider<List<OfferedPlan>>((ref) {
   return ref.watch(sessionProvider).book.offeredPlans();
 });
 
+final _withdrawnProvider = FutureProvider<List<WithdrawnPlan>>((ref) {
+  ref.watch(revisionProvider);
+  return ref.watch(sessionProvider).book.withdrawnPlans();
+});
+
 /// A study plan from Udyoga, waiting to be added.
 class _OfferedPlans extends ConsumerStatefulWidget {
   const _OfferedPlans();
@@ -231,9 +236,38 @@ class _OfferedPlansState extends ConsumerState<_OfferedPlans> {
       for (final o in ref.watch(_offeredProvider).value ?? const <OfferedPlan>[])
         if (!_later.contains('${o.row.id}|${o.row.updated}')) o,
     ];
+    final withdrawn = ref.watch(_withdrawnProvider).value ?? const <WithdrawnPlan>[];
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        for (final w in withdrawn)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 16),
+            child: SectionCard(
+              key: Key('withdrawn-${w.id}'),
+              title: w.id.startsWith(careerFilePlanPrefix)
+                  ? 'A study plan was removed from your career file'
+                  : '${_appName(w.source)} withdrew a study plan',
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Text(
+                    '${_appName(w.source)} removed this study plan'
+                    '${w.updated.length >= 10 ? ' on ${w.updated.substring(0, 10)}' : ''}. '
+                    'Your copy of the program and all progress in Vidya are untouched.',
+                  ),
+                  const SizedBox(height: 8),
+                  Align(
+                    alignment: Alignment.centerLeft,
+                    child: TextButton(
+                      onPressed: () => ref.mutate((s) => s.book.dismissWithdrawnPlan(w.id)),
+                      child: const Text('Dismiss'),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
         for (final o in offers)
           Padding(
             padding: const EdgeInsets.only(bottom: 16),

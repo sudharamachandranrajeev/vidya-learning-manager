@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- **Withdrawn-plan notice (Gap D1):** if Udyoga withdraws a study plan after you added it, Home now shows a plain-English notice with a Dismiss button, and your local copy and progress stay untouched.
+- **Dossier AI approval:** AI-suggested employer facts now open in a Review dialog showing each quote, source title, web address and date before anything is saved.
+- Fixed: the 10 pre-existing Windows-only test failures.
+
 ## 0.12.0 (2026-12-18)
 
 - **New course: Conscious decision-making at work** (16.5 hours, 4 modules). Spot bias and noise, compare options with options appraisal, weighted criteria and pre-mortems, check data and AI output before relying on it, and choose a career path with a clear head. Every fact is sourced and was checked by a second reviewer.
