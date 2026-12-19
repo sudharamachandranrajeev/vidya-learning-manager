@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.13.0 (2026-12-19)
 
 - **Withdrawn-plan notice (Gap D1):** if Udyoga withdraws a study plan after you added it, Home now shows a plain-English notice with a Dismiss button, and your local copy and progress stay untouched.
 - **Dossier AI approval:** AI-suggested employer facts now open in a Review dialog showing each quote, source title, web address and date before anything is saved.
