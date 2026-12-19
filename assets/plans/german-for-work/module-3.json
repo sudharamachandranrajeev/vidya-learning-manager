@@ -1,0 +1,1028 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "German for work: first steps",
+  "goal": "Build practical beginner A1–A2 German for working life: understand CEFR levels, spell clearly, use polite workplace greetings and Sie vs du, handle numbers, dates, times and appointments, learn core office, IT, health and public-office vocabulary, read common job-advert terms, and plan ongoing free study using official German resources.",
+  "overview": {
+   "job": "Any office, admin, IT, operations or healthcare support role in Germany, or preparing to apply for German-speaking roles from the UK",
+   "personSpec": [
+    "Checks current level against official CEFR A1–A2 descriptors and DW placement tests",
+    "Spells names, codes and email addresses accurately using the German phonetic alphabet, umlauts and ß",
+    "Uses formal Sie and informal du, greetings and goodbyes appropriately with colleagues, managers and officials",
+    "Reads numbers, dates, 12- and 24-hour times, and books, moves or cancels appointments politely",
+    "Recognises core office, IT, healthcare, public-office and working-conditions terms with accurate articles",
+    "Decodes key job-advert (Stellenanzeigen) terms and maps out a free daily A1–A2 study plan using DW, vhs-Lernportal, deutsch.info and BAMF guidance"
+   ],
+   "entryLevel": "No prior German needed. Useful if you want practical beginner German for work or plan to study alongside the companion course Working in Germany.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 3.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Continue daily practice on DW Nicos Weg A1 and A2, Deutschtrainer and vhs-Lernportal, and if you move to Germany check whether you qualify for a BAMF integration course or Berufssprachkurs (BSK).",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "3. Workplace vocabulary across office, IT, health and admin",
+   "kind": "course",
+   "hours": 4.5,
+   "summary": "This module teaches practical beginner German across core work environments: job titles and modal verbs (können, müssen, sollen, dürfen), office items and workday routines (including calling in sick), computer and internet support phrases, hospital/doctor and public-office vocabulary, and basic working-conditions terms backed by EURES Germany and DW Learn German. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m3-l1",
+     "title": "Job titles, genders and describing your duties",
+     "minutes": 55,
+     "outcomes": [
+      "Form masculine and feminine German job titles (-in, umlauts and irregular pairs) accurately.",
+      "Ask and answer what someone does for a living using formal Sie and informal du.",
+      "Use modal verbs können and müssen in verb-second + infinitive-at-end word order.",
+      "Recognise core workplace duty verbs (organisieren, planen, beraten, kontrollieren, unterschreiben)."
+     ],
+     "keyTerms": [
+      {
+       "term": "der Beruf, die Berufe",
+       "definition": "DW Deutschtrainer 11 / Ich bin Lehrerin: occupation, profession. Formal question: Was machen Sie beruflich? / Was sind Sie von Beruf?"
+      },
+      {
+       "term": "Feminine ending -in",
+       "definition": "DW Ich bin Lehrerin: feminine job titles are usually formed by adding -in (replacing final -e where present, and sometimes adding an umlaut like der Arzt → die Ärztin); plural is always -innen."
+      },
+      {
+       "term": "das Modalverb",
+       "definition": "DW Mein Beruf: modal verbs (such as können, müssen, dürfen, sollen) stand conjugated in position 2 while the second verb goes to the end in the infinitive."
+      },
+      {
+       "term": "der Vertrag, die Verträge",
+       "definition": "DW Mein Beruf: contract; agreement."
+      }
+     ],
+     "details": "## Asking about jobs\n\nFrom DW Deutschtrainer [11 Work and professions](https://learngerman.dw.com/en/11-work-and-professions/l-57107985):\n\n- Formal: `Was machen Sie beruflich?` / `Was sind Sie von Beruf?`\n- Informal: `Was machst du beruflich?` / `Was bist du von Beruf?`\n- Answers: `Ich bin Ärztin.` / `Ich studiere.` / `Ich mache eine Ausbildung.` (vocational training) / `Ich suche Arbeit.` / `Ich bin arbeitslos.`\n\n## Masculine, feminine and gender-inclusive job titles\n\nDW's [Ich bin Lehrerin](https://learngerman.dw.com/en/ich-bin-lehrerin/l-37469204) explains: \"In German the words for job titles are different, depending on whether you are talking about a man or a woman.\" Most feminine titles add `-in` (and replace a final `-e`, as in `der Computerexperte` → `die Computerexpertin`). Some add an umlaut, and a few are completely different words:\n\n| Masculine | Feminine | Feminine plural (DW) | Meaning |\n|---|---|---|---|\n| `der Lehrer` | `die Lehrerin` | `die Lehrerinnen` | teacher |\n| `der Ingenieur` | `die Ingenieurin` | `die Ingenieurinnen` | engineer |\n| `der Computerexperte` | `die Computerexpertin` | `die Computerexpertinnen` | computer expert |\n| `der Informatiker` | `die Informatikerin` | `die Informatikerinnen` | computer scientist |\n| `der Arzt` | `die Ärztin` | `die Ärztinnen` | doctor |\n| `der Koch` | `die Köchin` | `die Köchinnen` | cook; chef |\n| `der Anwalt` | `die Anwältin` | `die Anwältinnen` | lawyer |\n| `der Bankkaufmann` | `die Bankkauffrau` | `die Bankkauffrauen` | qualified bank clerk |\n| `der Krankenpfleger` | `die Krankenschwester` | `die Krankenschwestern` | nurse |\n| `der Mitarbeiter` | `die Mitarbeiterin` | `die Mitarbeiterinnen` | employee |\n| `der Kollege` | `die Kollegin` | `die Kolleginnen` | colleague |\n| `der Chef` | `die Chefin` | `die Chefinnen` | boss; manager |\n\nDW adds on mixed groups: \"Gender-neutral forms with what is known as the gender asterisk or colon are common. However, the asterisk and colon spellings are not yet officially recognized.\" Example from DW: `Viele Lehrer*innen (oder: Lehrer:innen) arbeiten auch am Wochenende.` (Course note: in job adverts you will also see `(m/w/d)`—we cover advert conventions in Module 4.)\n\n## Modal verbs: können and müssen\n\nDW's [Mein Beruf](https://learngerman.dw.com/en/mein-beruf/l-37475138) shows how modal verbs describe duties and skills:\n\n- `können`: \"Description of a possibility or ability\" — e.g. `Ich kann aufstehen.`\n- `müssen`: \"Description of a necessity\" — e.g. `Ich muss morgen arbeiten.`\n- **Word order rule:** \"In a simple statement in the present, the modal verb comes in second position in its conjugated form. The second verb comes at the end of the sentence in the infinitive, i.e., this verb is not conjugated.\"\n- Even when you start with time, the modal verb stays in position 2: `Morgen muss ich arbeiten.`\n\nHandy duty verbs and nouns from DW *Mein Beruf*:\n\n- `die Büroarbeit, die Büroarbeiten` — office work\n- `etwas organisieren` — to organize something\n- `etwas planen` — to plan something\n- `jemanden beraten` — to advise someone\n- `etwas/jemanden kontrollieren` — to check / inspect / double-check\n- `etwas buchen` — to book something\n- `etwas unterschreiben` — to sign something\n- `das Arbeitstreffen, die Arbeitstreffen` — work meeting\n- `Finanzen überprüfen` — to review finances\n\n## Why it matters for jobs\n\n- Knowing `der Ingenieur / die Ingenieurin` and `der Informatiker / die Informatikerin` helps you read German team pages and job titles immediately.\n- Verb-second + infinitive-at-end (`Ich muss den Vertrag unterschreiben.`) unlocks dozens of real workplace sentences with just two modal verbs.\n- Course suggestion: if you have an engineering degree or IT/admin background, learn your own job title in both genders plus 4 action verbs (`organisieren`, `planen`, `beraten`, `kontrollieren`).\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**From a UK NHS/HSC or office background:**\n\n1. Write 3 short sentences describing your current job using `Ich muss ...` and `Ich kann ...` (for example, `Ich muss Termine buchen.` / `Ich kann Excel kontrollieren.`).\n2. Notice that German drops `ein/eine` after `Ich bin` for professions (`Ich bin Ingenieurin.`, not *eine Ingenieurin*).\n\n**In Germany:**\n\n1. Address colleagues by their right gendered noun (`die Kollegin`, `der Kollege`).\n2. When reading job adverts, pay attention to `müssen` (required tasks) vs `können` (abilities).\n\n**Daily study habit (10 minutes):**\n\n1. Pick 5 job titles from DW *12 Professions* and say both masculine, feminine and feminine plural aloud.\n",
+     "example": "A made-up candidate, Riya, introduces her background in engineering and hospital admin at a casual German networking meetup.\n\n1. **State profession.** `Ich bin Ingenieurin von Beruf.` Why: feminine `-in` ending from DW *Ich bin Lehrerin*.\n2. **Describe daily duties (modal + infinitive at end).** `Im Büro muss ich Arbeitstreffen organisieren und Verträge kontrollieren.` Why: conjugated `muss` in position 2, infinitives `organisieren` / `kontrollieren` at the end.\n3. **Highlight an ability.** `Ich kann gut Termine planen und Mitarbeiter beraten.` Why: `können` expresses ability, exact verbs from DW *Mein Beruf*.",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "Ich bin Lehrerin (Nicos Weg A1)",
+       "url": "https://learngerman.dw.com/en/ich-bin-lehrerin/l-37469204",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Word formation: professions; Jobs and occupations",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Mein Beruf (Nicos Weg A1)",
+       "url": "https://learngerman.dw.com/en/mein-beruf/l-37475138",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Modal verbs; Multi-part predicates",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "11 Work and professions (Deutschtrainer)",
+       "url": "https://learngerman.dw.com/en/11-work-and-professions/l-57107985",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Asking about jobs"
+      },
+      {
+       "type": "course",
+       "title": "12 Professions (Deutschtrainer)",
+       "url": "https://learngerman.dw.com/en/12-professions/l-57108623",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Professions vocabulary"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the feminine singular form of 'der Arzt' (doctor)?",
+       "kind": "choice",
+       "options": [
+        "die Ärztin",
+        "die Arztin",
+        "der Ärztin",
+        "die Ärzten"
+       ],
+       "answer": "die Ärztin",
+       "explain": "DW lists der Arzt → die Ärztin (adds an umlaut plus -in)."
+      },
+      {
+       "question": "What is the feminine form of 'der Computerexperte'?",
+       "kind": "choice",
+       "options": [
+        "die Computerexpertin",
+        "die Computerexpertein",
+        "die Computerexpertinnen (sg.)",
+        "der Computerexpertin"
+       ],
+       "answer": "die Computerexpertin",
+       "explain": "DW notes when a masculine job title ends in -e, it is replaced by -in."
+      },
+      {
+       "question": "In 'Morgen muss ich arbeiten.', where does the infinitive 'arbeiten' sit?",
+       "kind": "choice",
+       "options": [
+        "At the end of the sentence",
+        "In second position",
+        "Before morgen",
+        "Right after muss"
+       ],
+       "answer": "At the end of the sentence",
+       "explain": "DW states the modal verb stays conjugated in second position and the second verb comes at the end in the infinitive."
+      },
+      {
+       "question": "Which verb does DW define as expressing possibility or ability?",
+       "kind": "choice",
+       "options": [
+        "können",
+        "müssen",
+        "sollen",
+        "dürfen"
+       ],
+       "answer": "können",
+       "explain": "DW describes können as possibility or ability, and müssen as necessity."
+      },
+      {
+       "question": "What does DW say about gender-neutral asterisk/colon forms like 'Lehrer*innen'?",
+       "kind": "choice",
+       "options": [
+        "They are common, though not yet officially recognised",
+        "They are banned by law",
+        "They replace singular forms only",
+        "They are the only correct form"
+       ],
+       "answer": "They are common, though not yet officially recognised",
+       "explain": "DW notes the asterisk and colon spellings are common, but not yet officially recognized."
+      },
+      {
+       "question": "What does 'etwas unterschreiben' mean?",
+       "kind": "choice",
+       "options": [
+        "To sign something",
+        "To book something",
+        "To repair something",
+        "To count something"
+       ],
+       "answer": "To sign something",
+       "explain": "DW Mein Beruf translates etwas unterschreiben as to sign something."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d1",
+       "question": "Write 4 German sentences about a fictional role using können twice and müssen twice, placing each second verb in the infinitive at the end.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l2",
+     "title": "Office desks, workday routines and calling in sick",
+     "minutes": 55,
+     "outcomes": [
+      "Name everyday office objects with accurate articles (der Bildschirm, die Tastatur, der Drucker, der Ordner/Hefter, der Tacker).",
+      "Use two-case prepositions (Wo? + dative vs Wohin? + accusative) for office locations.",
+      "Use core workday phrases (Arbeitszeit, Überstunden, Mittagspause, Feierabend, sich krankmelden).",
+      "Know the basic German rule on calling in sick and doctor's certificates from EURES."
+     ],
+     "keyTerms": [
+      {
+       "term": "der Feierabend, die Feierabende",
+       "definition": "DW Deutschtrainer 76: finishing time / end of the workday. Phrase: Ich mache jetzt Feierabend. (I'm finishing work now.)"
+      },
+      {
+       "term": "Überstunden machen",
+       "definition": "DW Deutschtrainer 76: to work overtime."
+      },
+      {
+       "term": "sich krankmelden",
+       "definition": "DW Deutschtrainer 76: to call in sick. Phrase: Ich muss mich krankmelden."
+      },
+      {
+       "term": "Two-case prepositions",
+       "definition": "DW Im Büro: prepositions (in, an, unter, über, auf, vor, hinter, neben, zwischen) that take dative for location (Wo?) and accusative for direction/movement (Wohin?)."
+      }
+     ],
+     "details": "## Office desk vocabulary (with genders and plurals)\n\nFrom DW's A1 lesson [Im Büro](https://learngerman.dw.com/en/im-b%C3%BCro/l-37595501):\n\n| German (DW) | English | German (DW) | English |\n|---|---|---|---|\n| `der Bildschirm, die Bildschirme` | monitor / screen | `der Drucker, die Drucker` | printer |\n| `die Tastatur, die Tastaturen` | keyboard | `der Brief, die Briefe` | letter |\n| `die Maus, die Mäuse` | mouse | `der Hefter, die Hefter` | loose-leaf binder |\n| `der Locher, die Locher` | hole punch | `der Tacker, die Tacker` | stapler |\n| `der Stempel, die Stempel` | stamp | `das Post-It, die Post-Its` | post-it note |\n\n## Where things are: Wo? (dative) vs Wohin? (accusative)\n\nDW's [Im Büro](https://learngerman.dw.com/en/im-b%C3%BCro/l-37595501) lists the nine two-case prepositions: `in / an / unter / über / auf / vor / hinter / neben / zwischen`.\n\n- **Location (`Wo …?`) + dative:** `Das Papier ist im Schrank.` (`im = in + dem`) / `Die Stifte sind neben der Tastatur.`\n- **Direction (`Wohin …?`) + accusative:** `Ich lege den Zettel auf den Tisch.` / `Ich lege das Buch ins Regal.` (`ins = in + das`)\n\n## Daily workday routine phrases\n\nFrom DW Deutschtrainer [76 Workday](https://learngerman.dw.com/en/76-workday/l-57129617):\n\n- `das Büro, die Büros` — office\n- `der Angestellte / die Angestellte` — employee (male / female)\n- `die Arbeitszeit, die Arbeitszeiten` — working hours\n- `Überstunden machen` — to work overtime\n- `die Mittagspause, die Mittagspausen` — lunch break\n- `Ich mache jetzt Feierabend.` — I'm finishing work now.\n- `Ich nehme mir frei.` — I'm taking time off.\n- `Ich muss mich krankmelden.` — I have to call in sick.\n- `Ich kündige.` — I quit.\n\n## Calling in sick in Germany: müssen vs sollen and doctor's notes\n\nDW's [Geht es dir gut?](https://learngerman.dw.com/en/geht-es-dir-gut/l-37778457) compares `müssen` (objective necessity, e.g. `Nico muss zum Arzt gehen.`) and `sollen` (request or instruction from someone else, e.g. `Nico soll den Fuß kühlen.`). It also notes Germany's emergency ambulance number: \"If there's been an accident, you must call an ambulance on 112 and then look after the injured person until help arrives.\"\n\nOn sickness absence rules in Germany, [EURES Germany](https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en) states:\n\n- \"In the event of illness, an employee must inform the organisation of their incapacity for work and the anticipated duration of that incapacity as soon as possible, as a rule no later than shortly before the start of the employee’s actual working time.\"\n- \"In the case of illness lasting longer than three days, an employee must submit a certificate of incapacity for work issued by a doctor no later than the following working day. The employer can also require the certificate of incapacity for work issued by a doctor to be presented on the first day of illness.\"\n\nCourse note: DW's *Im Büro* culture note quotes a pre-pandemic home-office percentage; this course intentionally omits that dated figure.\n\n## Why it matters for jobs\n\n- Every office job in Germany uses `Mittagspause`, `Feierabend`, `Überstunden` and `krankmelden` daily.\n- Knowing the sickness-notification rule prevents accidental breaches during probation.\n- Course suggestion: compare German `Feierabend` with UK clock-off habits—saying `Schönen Feierabend!` when leaving the office is warm and standard.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS/HSC or UK office role:**\n\n1. Stick five tiny practice labels (in German, with article!) on your home desk: `der Bildschirm`, `die Tastatur`, `die Maus`, `der Drucker`, `der Notizblock`.\n2. Compare your trust's sickness reporting rule with Germany's rule on when a doctor's certificate is required.\n\n**In a German office:**\n\n1. If you are sick, notify your manager *before* your shift starts (`Guten Morgen, ich muss mich heute leider krankmelden.`).\n2. Check your contract or works agreement to see whether a doctor's note is needed on day 1 or after day 3.\n3. Learn the difference between `müssen` (necessity) and `sollen` (what your boss or doctor told you to do).\n\n**Daily study habit (5 minutes):**\n\n1. Say where 3 objects are on your desk using `Wo?` + dative (`auf dem Tisch`, `neben der Tastatur`).\n",
+     "example": "A made-up admin officer, Sam, wakes up with a fever on Tuesday before a 08:30 shift in a German office.\n\n1. **Check the clock and call before start time.** Sam emails/calls before 08:30: `Guten Morgen, ich habe Fieber und muss mich heute leider krankmelden.` Why: EURES says you must inform the organisation as soon as possible, usually shortly before start time; `Fieber` is from DW *Geht es dir gut?* and `krankmelden` from Deutschtrainer 76.\n2. **Check doctor's note rules.** Sam checks the contract to see if a certificate is due on day 1 or after day 3. Why: EURES notes employers can require it on day 1 instead of after 3 days.\n3. **Note the verb difference.** `Ich muss zum Arzt gehen.` (necessity) vs `Der Arzt sagt, ich soll zu Hause bleiben.` (instruction). Why: exact distinction from DW *Geht es dir gut?*.",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "Im Büro (Nicos Weg A1)",
+       "url": "https://learngerman.dw.com/en/im-b%C3%BCro/l-37595501",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Two-case prepositions (2); office vocabulary",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "76 Workday (Deutschtrainer)",
+       "url": "https://learngerman.dw.com/en/76-workday/l-57129617",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Workday vocabulary",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Geht es dir gut? (Nicos Weg A1)",
+       "url": "https://learngerman.dw.com/en/geht-es-dir-gut/l-37778457",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Müssen or sollen?; First aid",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Living and working conditions: Germany",
+       "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en",
+       "source": "EURES (European Commission)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Leave (annual leave, parental leave, etc.)"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "In 'Das Papier ist im Schrank.', which case follows the two-case preposition 'in'?",
+       "kind": "choice",
+       "options": [
+        "Dative (location: Wo?)",
+        "Accusative (direction: Wohin?)",
+        "Nominative",
+        "Genitive"
+       ],
+       "answer": "Dative (location: Wo?)",
+       "explain": "DW Im Büro states location (Wo?) uses two-case prepositions + dative (im = in + dem)."
+      },
+      {
+       "question": "What is the German word for 'stapler'?",
+       "kind": "choice",
+       "options": [
+        "der Tacker",
+        "der Locher",
+        "der Hefter",
+        "der Stempel"
+       ],
+       "answer": "der Tacker",
+       "explain": "DW Im Büro gives der Tacker (stapler), der Locher (hole punch), der Hefter (binder), der Stempel (stamp)."
+      },
+      {
+       "question": "What does 'Ich mache jetzt Feierabend.' mean?",
+       "kind": "choice",
+       "options": [
+        "I'm finishing work now.",
+        "I'm calling in sick.",
+        "I'm quitting.",
+        "I'm starting lunch."
+       ],
+       "answer": "I'm finishing work now.",
+       "explain": "Exact line from DW Deutschtrainer 76."
+      },
+      {
+       "question": "According to EURES Germany, when must an employee generally submit a doctor's certificate for illness lasting longer than three days (unless day 1 is required)?",
+       "kind": "choice",
+       "options": [
+        "No later than the following working day",
+        "Within 30 days",
+        "Only after probation",
+        "At the end of the year"
+       ],
+       "answer": "No later than the following working day",
+       "explain": "EURES states no later than the following working day (and employers can also require it on day 1)."
+      },
+      {
+       "question": "What is the emergency ambulance number in Germany named by DW?",
+       "kind": "choice",
+       "options": [
+        "112",
+        "999",
+        "911",
+        "110 only"
+       ],
+       "answer": "112",
+       "explain": "DW Geht es dir gut? states you must call an ambulance on 112."
+      },
+      {
+       "question": "How does DW distinguish 'sollen' from 'müssen'?",
+       "kind": "choice",
+       "options": [
+        "sollen reports a request or order from someone else",
+        "sollen is only for past tense",
+        "sollen means permission",
+        "They are identical"
+       ],
+       "answer": "sollen reports a request or order from someone else",
+       "explain": "DW says müssen expresses objective necessity, while sollen reports a request or order given by someone else."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d2",
+       "question": "Write a 3-sentence German message calling in sick before your shift starts, saying what symptom you have (e.g. Fieber or Erkältung) and that you will go to the doctor.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l3",
+     "title": "Computers, internet and basic IT support phrases",
+     "minutes": 50,
+     "outcomes": [
+      "Name core hardware and software items in German (der Rechner, die Datei, der Ordner, die Festplatte, der Drucker).",
+      "Use everyday IT actions (anmachen, runterfahren, speichern, löschen, erstellen, ausdrucken).",
+      "Handle basic connectivity and login phrases (WLAN, Passwort, einloggen, anmelden, ausloggen, abmelden, herunterladen)."
+     ],
+     "keyTerms": [
+      {
+       "term": "der Rechner, die Rechner",
+       "definition": "DW Deutschtrainer 49: computer (commonly used synonym alongside der Computer, die Computer)."
+      },
+      {
+       "term": "die Datei, die Dateien",
+       "definition": "DW Deutschtrainer 49: file. Key phrases: speichern (save), löschen (delete), herunterladen (download)."
+      },
+      {
+       "term": "das WLAN / das Passwort",
+       "definition": "DW Deutschtrainer 50: Wi-Fi and password. Phrase: Entschuldigung, gibt es hier WLAN? Wie ist das Passwort?"
+      },
+      {
+       "term": "sich einloggen / sich abmelden",
+       "definition": "DW Deutschtrainer 50: to log on / to sign out (also sich anmelden = register/log in; sich ausloggen = log out)."
+      }
+     ],
+     "details": "## Computer hardware and file actions\n\nFrom DW Deutschtrainer [49 Computers](https://learngerman.dw.com/en/49-computers/l-57123178):\n\n| German (DW) | English |\n|---|---|\n| `der Rechner, die Rechner` / `der Computer, die Computer` | computer |\n| `das Tablet, die Tablets` | tablet |\n| `der Monitor, die Monitore` | monitor |\n| `die Tastatur, die Tastaturen` | keyboard |\n| `die Maus, die Mäuse` | mouse |\n| `die Festplatte, die Festplatten` | hard disk |\n| `der USB-Stick, die USB-Sticks` | USB flash drive |\n| `der Drucker, die Drucker` | printer |\n| `die Datei, die Dateien` | file |\n| `Ich mache den Rechner an.` | I'm turning on the computer. |\n| `Ich fahre den Rechner runter.` | I'm shutting down the computer. |\n| `Ich speichere die Datei.` | I'm saving the file. |\n| `Ich lösche die Datei.` | I'm deleting the file. |\n| `Ich erstelle einen Ordner.` | I'm creating a folder. |\n| `Können Sie das für mich ausdrucken?` | Can you print this for me? (formal) |\n\n## Internet, logins and emails\n\nFrom DW Deutschtrainer [50 On the internet](https://learngerman.dw.com/en/50-on-the-internet/l-57123593):\n\n| German (DW) | English |\n|---|---|\n| `Entschuldigung, gibt es hier WLAN?` | Excuse me, do you have Wi-Fi here? |\n| `Wie ist das Passwort?` | What's the password? |\n| `Ich habe kein Internet.` / `Ich habe kein Netz.` | I don't have internet / network connection. |\n| `Ich logge mich ein.` | I'm logging on. |\n| `Du musst dich anmelden.` | You have to register. (informal) |\n| `Du musst dich ausloggen.` | You have to log out. (informal) |\n| `Hast du dich abgemeldet?` | Have you signed out? (informal) |\n| `die Webseite, die Webseiten` | website |\n| `die Internetadresse, die Internetadressen` / `die URL` | internet address |\n| `Ich muss eine Mail schicken.` | I have to send an email. |\n| `Ich kann die Datei nicht herunterladen.` | I can't download the file. |\n| `Ich möchte eine App installieren.` | I would like to install an app. |\n| `Kannst du den Link teilen?` | Can you share the link? (informal) |\n\nCourse note: remember DW uses informal `du` in some phrases above (`Du musst dich ausloggen.`). With a customer or unfamiliar manager, switch to formal `Sie`: `Sie müssen sich ausloggen.`\n\n## Why it matters for jobs\n\n- German IT and healthcare-admin environments mix English tech terms (`Link`, `App`, `URL`, `USB-Stick`, `Mail`) with German verbs (`speichern`, `löschen`, `herunterladen`, `runterfahren`, `ausloggen`).\n- Course suggestion: if you already act as a super-user or service-desk helper (see built-in courses *IT service management and business analysis* and *EPR systems and becoming a digital trainer*), learning these 20 words lets you follow German screen labels fast.\n- Course note: for safe password and cyber habits at work, see the built-in course *Data protection, information governance and cyber awareness*—never write real passwords down or share them on a call!\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS/HSC or UK office role:**\n\n1. Practise narrating 4 actions aloud in German as you do them: turning on your PC, creating a folder, saving a file, signing out at the end of the day.\n2. Never ask a colleague for their personal password—practise the cyber-safe distinction (`einloggen` / `abmelden`) only.\n\n**In a German IT or admin workplace:**\n\n1. Know both `der Rechner` and `der Computer`—German colleagues use `Rechner` constantly.\n2. Remember `ausdrucken` (print out), `speichern` (save) and `herunterladen` (download) are separable or compound verbs—check where the prefix goes!\n3. Use `Sie müssen sich abmelden.` with users or patients when closing shared workstations.\n\n**Daily study habit (5 minutes):**\n\n1. Listen to DW Deutschtrainer 49 and 50 audio while looking at your keyboard and screen.\n",
+     "example": "A made-up EPR trainer, Maya, walks a fictional new starter through closing a shared test workstation.\n\n1. **Save the file.** `Bitte speichern Sie die Datei in dem Ordner.` (core verb `speichern`, nouns `die Datei`, `der Ordner` from Deutschtrainer 49).\n2. **Print a quick card.** `Können Sie das für mich ausdrucken?` Why: exact formal request from Deutschtrainer 49.\n3. **Report a download glitch.** `Ich kann die Datei nicht herunterladen.` Why: exact line from Deutschtrainer 50.\n4. **Sign out safely.** `Bitte loggen Sie sich aus.` / `Haben Sie sich abgemeldet?` (formal version of Deutschtrainer 50).",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "49 Computers (Deutschtrainer)",
+       "url": "https://learngerman.dw.com/en/49-computers/l-57123178",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Computer vocabulary",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "50 On the internet (Deutschtrainer)",
+       "url": "https://learngerman.dw.com/en/50-on-the-internet/l-57123593",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Internet vocabulary",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is 'der Ordner' in computer vocabulary?",
+       "kind": "choice",
+       "options": [
+        "Folder",
+        "Printer",
+        "Password",
+        "Hard disk"
+       ],
+       "answer": "Folder",
+       "explain": "DW Deutschtrainer 49 gives Ich erstelle einen Ordner. (I'm creating a folder.)"
+      },
+      {
+       "question": "What does 'Ich fahre den Rechner runter.' mean?",
+       "kind": "choice",
+       "options": [
+        "I'm shutting down the computer.",
+        "I'm turning on the computer.",
+        "I'm deleting the file.",
+        "I'm saving the file."
+       ],
+       "answer": "I'm shutting down the computer.",
+       "explain": "Exact translation from DW Deutschtrainer 49."
+      },
+      {
+       "question": "What is the German word for 'file'?",
+       "kind": "choice",
+       "options": [
+        "die Datei",
+        "der Drucker",
+        "die Festplatte",
+        "der Monitor"
+       ],
+       "answer": "die Datei",
+       "explain": "DW gives die Datei, die Dateien as file."
+      },
+      {
+       "question": "What does 'Ich kann die Datei nicht herunterladen.' mean?",
+       "kind": "choice",
+       "options": [
+        "I can't download the file.",
+        "I can't print the file.",
+        "I can't rename the folder.",
+        "I don't have Wi-Fi."
+       ],
+       "answer": "I can't download the file.",
+       "explain": "Exact line from DW Deutschtrainer 50."
+      },
+      {
+       "question": "What does 'WLAN' mean in German?",
+       "kind": "choice",
+       "options": [
+        "Wi-Fi",
+        "Hard disk",
+        "Extension number",
+        "Firewall"
+       ],
+       "answer": "Wi-Fi",
+       "explain": "DW translates Entschuldigung, gibt es hier WLAN? as Excuse me, do you have Wi-Fi here?"
+      },
+      {
+       "question": "What is 'Ich lösche die Datei.'?",
+       "kind": "choice",
+       "options": [
+        "I'm deleting the file.",
+        "I'm sharing the link.",
+        "I'm saving the file.",
+        "I'm signing out."
+       ],
+       "answer": "I'm deleting the file.",
+       "explain": "Exact line from DW Deutschtrainer 49."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d3",
+       "question": "Write a 4-step German quick guide (using Sie!) telling a colleague how to open a folder, save a file, print it and sign out.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l4",
+     "title": "Healthcare, hospitals and public offices",
+     "minutes": 45,
+     "outcomes": [
+      "Recognise core hospital, clinic and GP vocabulary (das Krankenhaus, die Notaufnahme, die Praxis, die Versichertenkarte, das Rezept).",
+      "Use dürfen vs müssen correctly for rules and permission.",
+      "Navigate German public-office terms (das Formular, der Antrag, die Unterschrift, die Unterlagen, die Anmeldung, Einwohnermeldeamt, Ausländeramt)."
+     ],
+     "keyTerms": [
+      {
+       "term": "die Notaufnahme, die Notaufnahmen",
+       "definition": "DW Deutschtrainer 36: emergency ward (A&E). Related: Das ist ein Notfall! (It's an emergency.)"
+      },
+      {
+       "term": "die Versichertenkarte",
+       "definition": "DW Beim Arzt: health insurance card shown at medical appointments under Germany's health insurance system."
+      },
+      {
+       "term": "dürfen (permission)",
+       "definition": "DW Beim Arzt: modal verb expressing permission or rules. With negation (darf nicht), it means something is forbidden—unlike nicht müssen (not necessary)."
+      },
+      {
+       "term": "das Einwohnermeldeamt / das Ausländeramt",
+       "definition": "DW Deutschtrainer 84: residential registration office / immigration office. Also das Standesamt = registry office."
+      }
+     ],
+     "details": "## Hospital and medical clinic vocabulary\n\nFrom DW Deutschtrainer [36 In the hospital](https://learngerman.dw.com/en/36-in-the-hospital/l-57122038) and Nicos Weg [Beim Arzt](https://learngerman.dw.com/en/beim-arzt/l-37778169):\n\n| German (DW) | English | German (DW) | English |\n|---|---|---|---|\n| `das Krankenhaus, die Krankenhäuser` | hospital | `die Praxis, die Praxen` | practice / clinic |\n| `die Notaufnahme, die Notaufnahmen` | emergency ward | `das Wartezimmer, die Wartezimmer` | waiting room |\n| `der Krankenwagen, die Krankenwagen` | ambulance | `die Sprechstunde, die Sprechstunden` | office hours |\n| `der Krankenpfleger` / `die Krankenschwester` | nurse (m / f) | `die Sprechstundenhilfe` | doctor's receptionist |\n| `die Untersuchung, die Untersuchungen` | examination | `das Rezept, die Rezepte` | prescription |\n| `die Operation, die Operationen` | operation/surgery | `die Apotheke, die Apotheken` | pharmacy |\n| `der Bruch, die Brüche` | fracture | `die Krankenversicherung` | health insurance |\n| `Das ist ein Notfall!` | It's an emergency. | `die Versichertenkarte` | insurance card |\n\nDW's *Beim Arzt* notes that in Germany the \"gesetzliche Krankenversicherung (public heath insurance scheme) is part of the social welfare scheme in Germany and adheres to legal guidelines. It is mandatory for almost all employees.\" (sic: DW writes *heath* for *health*)\n\n## Rules and permission: dürfen vs müssen\n\nDW's [Beim Arzt](https://learngerman.dw.com/en/beim-arzt/l-37778169) highlights a classic trap when negated:\n\n- `Hier dürfen Sie nicht parken.` = You are **not allowed** to park here (forbidden).\n- `Er muss nicht arbeiten.` = He does **not have to** work (not necessary, still allowed!).\n\n## Public office (*Amt*) vocabulary\n\nFrom DW Deutschtrainer [84 Public office](https://learngerman.dw.com/en/84-public-office/l-57130464):\n\n- `das Formular, die Formulare` — form (`Füllen Sie das Formular aus.`)\n- `der Antrag, die Anträge` — application\n- `die Unterschrift, die Unterschriften` — signature (`Unterschreiben Sie hier.`)\n- `Haben Sie alle Unterlagen dabei?` — Do you have all your documents with you? (formal)\n- `die Anmeldung, die Anmeldungen` — registration\n- `die Geburtsurkunde, die Geburtsurkunden` — birth certificate\n- `der Familienstand` — marital status\n- `Ziehen Sie eine Wartenummer.` — Take a number. (formal)\n- `das Einwohnermeldeamt, die Einwohnermeldeämter` — residential registration office\n- `das Ausländeramt, die Ausländerämter` — immigration office\n- `das Standesamt, die Standesämter` — registry office\n\n## Why it matters for jobs\n\n- Healthcare-admin experience translates well when you know the German equivalents of A&E (`Notaufnahme`), reception (`Sprechstundenhilfe`), clinic hours (`Sprechstunde`) and insurance card (`Versichertenkarte`).\n- Every newcomer moving to a German city visits the `Einwohnermeldeamt` for `Anmeldung` and often the `Ausländeramt`, so `Formular`, `Antrag`, `Unterlagen`, `Unterschrift` and `Wartenummer` are practical survival words.\n- Course note: the built-in course *Medical terminology and clinical coding* covers UK healthcare terminology in depth; this lesson sticks to everyday German clinic and public-office words.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**From a UK NHS/HSC admin background:**\n\n1. Map five everyday clinic words (`waiting room`, `prescription`, `appointment`, `referral/exam`, `reception`) to their German nouns with articles.\n2. Notice `die Praxis` (clinic/GP surgery) vs `das Krankenhaus` (hospital).\n\n**In Germany:**\n\n1. Before any `Amt` visit, check `Haben Sie alle Unterlagen dabei?` (passport, forms, certificates).\n2. Look for signs starting with `Sie dürfen nicht …` / `Hier darf man nicht …` (prohibited) vs `muss nicht` (optional).\n\n**Daily study habit (5 minutes):**\n\n1. Review 5 health words and 5 public-office words in DW Deutschtrainer 36 and 84.\n",
+     "example": "A made-up newcomer, Tom, handles two fictional stops in Nuremberg: registering his address and visiting a clinic.\n\n1. **At the `Einwohnermeldeamt`.** Tom takes a ticket (`Ziehen Sie eine Wartenummer.`), brings his passport and `Formular`, and signs where asked (`Unterschreiben Sie hier.`). Why: exact terms from Deutschtrainer 84.\n2. **At the GP `Praxis`.** The `Sprechstundenhilfe` asks for his `Versichertenkarte`, and Tom waits in the `Wartezimmer`. Why: exact terms from DW *Beim Arzt*.\n3. **Understanding a rule.** A sign says `Hier darf man nicht rauchen.` Tom recognises `darf nicht` = not allowed (forbidden). Why: DW *Beim Arzt* explains negated `dürfen` denies permission.",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "36 In the hospital (Deutschtrainer)",
+       "url": "https://learngerman.dw.com/en/36-in-the-hospital/l-57122038",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Hospital vocabulary",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Beim Arzt (Nicos Weg A1)",
+       "url": "https://learngerman.dw.com/en/beim-arzt/l-37778169",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Modal verbs: dürfen; Health insurance",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "84 Public office (Deutschtrainer)",
+       "url": "https://learngerman.dw.com/en/84-public-office/l-57130464",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Public office vocabulary",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does 'nicht müssen' mean compared with 'nicht dürfen'?",
+       "kind": "choice",
+       "options": [
+        "nicht müssen = not necessary; nicht dürfen = forbidden / not allowed",
+        "Both mean forbidden",
+        "Both mean optional",
+        "nicht dürfen means optional"
+       ],
+       "answer": "nicht müssen = not necessary; nicht dürfen = forbidden / not allowed",
+       "explain": "DW Beim Arzt contrasts nicht müssen (not necessary) with nicht dürfen (denied permission)."
+      },
+      {
+       "question": "What is 'die Notaufnahme'?",
+       "kind": "choice",
+       "options": [
+        "Emergency ward",
+        "Waiting room",
+        "Pharmacy",
+        "Immigration office"
+       ],
+       "answer": "Emergency ward",
+       "explain": "DW Deutschtrainer 36 defines die Notaufnahme as emergency ward."
+      },
+      {
+       "question": "What is 'Ziehen Sie eine Wartenummer.'?",
+       "kind": "choice",
+       "options": [
+        "Take a number.",
+        "Sign here.",
+        "Fill out the form.",
+        "Wait outside."
+       ],
+       "answer": "Take a number.",
+       "explain": "Exact formal phrase from DW Deutschtrainer 84."
+      },
+      {
+       "question": "Which office is the residential registration office?",
+       "kind": "choice",
+       "options": [
+        "das Einwohnermeldeamt",
+        "das Ausländeramt",
+        "das Standesamt",
+        "das Finanzamt"
+       ],
+       "answer": "das Einwohnermeldeamt",
+       "explain": "DW Deutschtrainer 84 maps das Einwohnermeldeamt to residential registration office."
+      },
+      {
+       "question": "What is 'das Rezept' at a German doctor's office?",
+       "kind": "choice",
+       "options": [
+        "Prescription",
+        "Invoice",
+        "Receipt only",
+        "Passport"
+       ],
+       "answer": "Prescription",
+       "explain": "DW Beim Arzt defines das Rezept, die Rezepte as prescription."
+      },
+      {
+       "question": "What does 'Haben Sie alle Unterlagen dabei?' ask?",
+       "kind": "choice",
+       "options": [
+        "Do you have all your documents with you?",
+        "Do you have a passport photo?",
+        "Are you feeling ill?",
+        "Is this your signature?"
+       ],
+       "answer": "Do you have all your documents with you?",
+       "explain": "Exact phrase from DW Deutschtrainer 84."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d4",
+       "question": "Write 3 short German sentences: one using 'darf nicht' for a workplace rule, one using 'muss nicht', and one asking a clerk where to submit a form (das Formular / der Antrag).",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-l5",
+     "title": "Basic German working conditions terms",
+     "minutes": 40,
+     "outcomes": [
+      "Recognise core employment-status and pay words (Vollzeit, Teilzeit, Festanstellung, Stundenlohn, Gehalt, brutto, netto, Gehaltsabrechnung).",
+      "Link German contract terms to verified EURES Germany rules (working week, breaks, probation, notice, leave, educational leave in Bavaria).",
+      "Understand the difference between gross (brutto) and net (netto) pay and social insurance names."
+     ],
+     "keyTerms": [
+      {
+       "term": "die Vollzeit / die Teilzeit",
+       "definition": "DW Deutschtrainer 77 & Bewerbung: full-time / part-time."
+      },
+      {
+       "term": "brutto / netto",
+       "definition": "DW Deutschtrainer 77: gross (before deductions) / net (take-home pay). Related: das Bruttogehalt / das Nettogehalt, die Gehaltsabrechnung (payroll/payslip)."
+      },
+      {
+       "term": "die Festanstellung, die Festanstellungen",
+       "definition": "DW Deutschtrainer 77: permanent position (also: Ich bin fest angestellt. = I am a permanent employee)."
+      },
+      {
+       "term": "die Rentenversicherung / die Arbeitslosenversicherung",
+       "definition": "DW Deutschtrainer 77: pension insurance / unemployment insurance (part of German social insurance)."
+      }
+     ],
+     "details": "## Core pay and contract vocabulary\n\nFrom DW Deutschtrainer [77 Work and salary](https://learngerman.dw.com/en/77-work-and-salary/l-57130093):\n\n| German (DW) | English |\n|---|---|\n| `die Vollzeit` / `die Teilzeit` | full-time / part-time |\n| `die Festanstellung, die Festanstellungen` | permanent position |\n| `Wir sind selbständig.` | We are self-employed. |\n| `der Stundenlohn, die Stundenlöhne` | hourly wage |\n| `das Gehalt, die Gehälter` | salary |\n| `die Gehaltsabrechnung, die Gehaltsabrechnungen` | payroll (payslip) |\n| `brutto` / `netto` | gross / net |\n| `die Rentenversicherung` | pension insurance |\n| `die Arbeitslosenversicherung` | unemployment insurance |\n\nCourse note: DW also lists `die Schwarzarbeit` (under the table / undeclared work)—useful to recognise so you avoid it completely!\n\n## What German working conditions look like (EURES)\n\nAccording to the European Commission's [EURES Germany](https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en) guide (checked 2026-12-18):\n\n- **Working week:** \"At present, the average set working week for full-time employment varies between 38 and 40 hours, depending on the collective wage agreement.\"\n- **Daily limit and breaks:** \"As a rule, the working day should not exceed 8 hours and is restricted by law to a maximum of 10 hours. A break of at least 30 minutes is mandatory after 6 hours’ work; after 9 hours, the mandatory break is 45 minutes.\"\n- **Rest period:** \"A rest period of at least 11 hours must be observed after a full working day.\"\n- **Annual leave:** \"The statutory minimum entitlement to leave is 24 working days per year (Federal Act on Leave, Bundesurlaubsgesetz).\" (Note: EURES adds \"Collective agreements stipulate leave of 30 working days for most employees.\")\n- **Probation and termination:** \"Permanent employment normally begins with a probation period of up to six months. During this trial period, a reduced period of notice of 14 days applies for both parties. Termination of an employment relationship must be made in writing.\"\n- **Fixed-term contracts:** \"There are two types of fixed-term contracts:\" time-based contracts (end on the agreed date) and purpose-based contracts (e.g. sickness or parental-leave cover, requiring two weeks' notice after the employer notifies the purpose is fulfilled).\n- **Educational leave (important for Bavaria/Nuremberg!):** \"Bavaria and Saxony are currently the only two federal states where there is no statutory entitlement to educational leave.\" (Some employers still grant voluntary training time—ask!)\n- **Reference at the end:** \"When your employment relationship ends, you are entitled to a reference from your employer.\"\n\nCourse note: minimum wage figures and tax thresholds can change by date (for example, check official German government or EURES updates before negotiating). This beginner language course avoids quoting a figure that may change between editions.\n\n## Why it matters for jobs\n\n- Reading `brutto` vs `netto` correctly prevents a nasty budget surprise when comparing a German offer against a UK salary.\n- Knowing Bavaria has no statutory educational leave right means you should negotiate German-course support voluntarily if interviewing in Nuremberg.\n- Course note: the companion course *Working in Germany* covers visas, tax classes and contracts in full; here we tie the core German vocabulary to verified EURES facts.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a UK public-sector or corporate role:**\n\n1. Compare your UK contract terms (hours, breaks, leave, notice) with the German words (`Arbeitszeit`, `Mittagspause`, `Urlaub`, `Probezeit`).\n2. Check `brutto` vs `netto` on your own payslip logic—German deductions include pension (`Rentenversicherung`), unemployment (`Arbeitslosenversicherung`) and health (`Krankenversicherung`).\n\n**Considering Nuremberg / Germany:**\n\n1. Check whether an advertised role is `Vollzeit` or `Teilzeit`, and permanent (`Festanstellung`) or fixed-term (`befristet`).\n2. Ask during HR calls whether `Urlaub` follows the statutory minimum or a collective agreement (often 30 working days).\n3. Remember that in Germany, termination of employment must be in writing.\n\n**Daily study habit (5 minutes):**\n\n1. Make 8 flashcards from DW Deutschtrainer 77 with article + plural where given.\n",
+     "example": "A made-up candidate, Arjun, compares a fictional Nuremberg admin offer against what EURES says.\n\n1. **Hours check.** The offer says `Vollzeit` (39 hours/week). Why: EURES says full-time averages 38 to 40 hours depending on the collective wage agreement.\n2. **Probation check.** The offer lists a 6-month trial period with 14 days' notice. Why: EURES confirms probation is normally up to six months with a 14-day notice period for both sides.\n3. **Pay check.** The offer quotes `brutto` (gross). Arjun remembers he must budget from `netto` (after tax and social insurance like `Rentenversicherung`, `Arbeitslosenversicherung` and `Krankenversicherung`).\n4. **Study leave check.** Since Nuremberg is in Bavaria, Arjun politely asks whether the firm offers voluntary language-course support. Why: EURES notes Bavaria has no statutory educational leave entitlement.",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "77 Work and salary (Deutschtrainer)",
+       "url": "https://learngerman.dw.com/en/77-work-and-salary/l-57130093",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Employment status and salary vocabulary",
+       "required": true
+      },
+      {
+       "type": "article",
+       "title": "Living and working conditions: Germany",
+       "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-germany_en",
+       "source": "EURES (European Commission)",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Working time, leave, end of employment",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the difference between 'brutto' and 'netto'?",
+       "kind": "choice",
+       "options": [
+        "brutto = gross; netto = net",
+        "brutto = hourly; netto = annual",
+        "brutto = part-time; netto = full-time",
+        "They mean the same thing"
+       ],
+       "answer": "brutto = gross; netto = net",
+       "explain": "DW Deutschtrainer 77 translates brutto as gross and netto as net."
+      },
+      {
+       "question": "What is the average set working week for full-time employment in Germany, according to EURES?",
+       "kind": "choice",
+       "options": [
+        "38 to 40 hours",
+        "25 to 30 hours",
+        "45 to 48 hours",
+        "50 hours"
+       ],
+       "answer": "38 to 40 hours",
+       "explain": "EURES states it varies between 38 and 40 hours, depending on the collective wage agreement."
+      },
+      {
+       "question": "How long is the mandatory break after 6 hours' work in Germany (EURES)?",
+       "kind": "choice",
+       "options": [
+        "At least 30 minutes",
+        "15 minutes",
+        "60 minutes",
+        "No break is required"
+       ],
+       "answer": "At least 30 minutes",
+       "explain": "EURES says at least 30 minutes after 6 hours' work; 45 minutes after 9 hours."
+      },
+      {
+       "question": "Which two German federal states currently have NO statutory entitlement to educational leave (EURES)?",
+       "kind": "choice",
+       "options": [
+        "Bavaria and Saxony",
+        "Berlin and Hamburg",
+        "Hesse and NRW",
+        "Bremen and Saarland"
+       ],
+       "answer": "Bavaria and Saxony",
+       "explain": "EURES states Bavaria and Saxony are currently the only two federal states without statutory educational leave."
+      },
+      {
+       "question": "How must termination of an employment relationship be made in Germany (EURES)?",
+       "kind": "choice",
+       "options": [
+        "In writing",
+        "By text message only",
+        "Verbally only",
+        "By phone call"
+       ],
+       "answer": "In writing",
+       "explain": "EURES states termination of an employment relationship must be made in writing."
+      },
+      {
+       "question": "What does 'die Festanstellung' mean?",
+       "kind": "choice",
+       "options": [
+        "Permanent position",
+        "Fixed-term internship",
+        "Hourly wage",
+        "Unemployment benefit"
+       ],
+       "answer": "Permanent position",
+       "explain": "DW Deutschtrainer 77 defines die Festanstellung as permanent position."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m3-d5",
+       "question": "List 5 questions you would check in a German job offer using German terms from this lesson (Vollzeit/Teilzeit, brutto/netto, Arbeitszeit, Urlaub, Probezeit/Festanstellung).",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m3-test",
+     "title": "Module 3 test",
+     "minutes": 25,
+     "details": "This test covers job titles and modal verbs, office objects and sickness reporting, computer and internet terms, hospital and public-office vocabulary, and basic German working conditions. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 3 capstone: write a one-page workplace phrasebook",
+       "instructions": "Build a personal phrasebook with 4 sections (5 German terms/sentences each, always with article and plural for nouns): (1) your job title and duties using können/müssen; (2) desk objects + a short sickness-absence line; (3) IT support phrases (save, print, download, sign out); and (4) public-office or hospital terms + 2 working-conditions checks grounded in EURES. Use made-up data only.",
+       "doneWhen": "All 4 sections have 5 accurate items with correct umlauts/ß, articles and verb placement, and include no real personal/employer data.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is the feminine plural of 'der Ingenieur'?",
+       "kind": "choice",
+       "options": [
+        "die Ingenieurinnen",
+        "die Ingenieure",
+        "die Ingenieurin",
+        "die Ingenieurs"
+       ],
+       "answer": "die Ingenieurinnen",
+       "explain": "DW gives der Ingenieur → die Ingenieurin → die Ingenieurinnen.",
+       "topic": "Job titles, genders and describing your duties"
+      },
+      {
+       "question": "Which pair of job titles is formed completely differently for men and women in DW's table?",
+       "kind": "choice",
+       "options": [
+        "der Bankkaufmann / die Bankkauffrau",
+        "der Lehrer / die Lehrerin",
+        "der Koch / die Köchin",
+        "der Pilot / die Pilotin"
+       ],
+       "answer": "der Bankkaufmann / die Bankkauffrau",
+       "explain": "DW lists Bankkaufmann/Bankkauffrau and Krankenpfleger/Krankenschwester as irregular pairs.",
+       "topic": "Job titles, genders and describing your duties"
+      },
+      {
+       "question": "What does 'Ich mache eine Ausbildung.' mean?",
+       "kind": "choice",
+       "options": [
+        "I do vocational training.",
+        "I am retired.",
+        "I work overtime.",
+        "I am searching for an apartment."
+       ],
+       "answer": "I do vocational training.",
+       "explain": "Exact translation from DW Deutschtrainer 11.",
+       "topic": "Job titles, genders and describing your duties"
+      },
+      {
+       "question": "What does 'der Locher' mean on an office desk?",
+       "kind": "choice",
+       "options": [
+        "Hole punch",
+        "Stapler",
+        "Stamp",
+        "Printer"
+       ],
+       "answer": "Hole punch",
+       "explain": "DW Im Büro defines der Locher as hole punch.",
+       "topic": "Office desks, workday routines and calling in sick"
+      },
+      {
+       "question": "In 'Ich lege den Zettel auf den Tisch.', why is 'auf den Tisch' accusative?",
+       "kind": "choice",
+       "options": [
+        "It shows direction/movement (Wohin?)",
+        "It shows static location (Wo?)",
+        "It is always accusative",
+        "Tisch is feminine"
+       ],
+       "answer": "It shows direction/movement (Wohin?)",
+       "explain": "DW Im Büro teaches Wohin? + accusative with two-case prepositions.",
+       "topic": "Office desks, workday routines and calling in sick"
+      },
+      {
+       "question": "What does 'die Mittagspause' mean?",
+       "kind": "choice",
+       "options": [
+        "Lunch break",
+        "Overtime",
+        "Finishing time",
+        "Sick leave"
+       ],
+       "answer": "Lunch break",
+       "explain": "DW Deutschtrainer 76 defines die Mittagspause as lunch break.",
+       "topic": "Office desks, workday routines and calling in sick"
+      },
+      {
+       "question": "What does 'Ich speichere die Datei.' mean?",
+       "kind": "choice",
+       "options": [
+        "I'm saving the file.",
+        "I'm deleting the file.",
+        "I'm printing the file.",
+        "I'm emailing the file."
+       ],
+       "answer": "I'm saving the file.",
+       "explain": "Exact translation from DW Deutschtrainer 49.",
+       "topic": "Computers, internet and basic IT support phrases"
+      },
+      {
+       "question": "What is 'die Festplatte'?",
+       "kind": "choice",
+       "options": [
+        "Hard disk",
+        "USB flash drive",
+        "Keyboard",
+        "Monitor"
+       ],
+       "answer": "Hard disk",
+       "explain": "DW Deutschtrainer 49 defines die Festplatte as hard disk.",
+       "topic": "Computers, internet and basic IT support phrases"
+      },
+      {
+       "question": "What does 'Hast du dich abgemeldet?' mean?",
+       "kind": "choice",
+       "options": [
+        "Have you signed out?",
+        "Have you printed it?",
+        "Have you turned on the PC?",
+        "Can you share the link?"
+       ],
+       "answer": "Have you signed out?",
+       "explain": "Exact line from DW Deutschtrainer 50.",
+       "topic": "Computers, internet and basic IT support phrases"
+      },
+      {
+       "question": "Which German word means 'turning on the computer'?",
+       "kind": "choice",
+       "options": [
+        "den Rechner anmachen",
+        "den Rechner runterfahren",
+        "die Datei löschen",
+        "den Ordner erstellen"
+       ],
+       "answer": "den Rechner anmachen",
+       "explain": "DW gives Ich mache den Rechner an. = I'm turning on the computer.",
+       "topic": "Computers, internet and basic IT support phrases"
+      },
+      {
+       "question": "What is 'die Sprechstundenhilfe'?",
+       "kind": "choice",
+       "options": [
+        "Doctor's receptionist",
+        "Ambulance",
+        "Emergency ward",
+        "Insurance card"
+       ],
+       "answer": "Doctor's receptionist",
+       "explain": "DW Beim Arzt defines die Sprechstundenhilfe as doctor's receptionist.",
+       "topic": "Healthcare, hospitals and public offices"
+      },
+      {
+       "question": "Which public office is the immigration office?",
+       "kind": "choice",
+       "options": [
+        "das Ausländeramt",
+        "das Einwohnermeldeamt",
+        "das Standesamt",
+        "das Rathaus only"
+       ],
+       "answer": "das Ausländeramt",
+       "explain": "DW Deutschtrainer 84 gives das Ausländeramt as immigration office.",
+       "topic": "Healthcare, hospitals and public offices"
+      },
+      {
+       "question": "What does 'die Geburtsurkunde' mean?",
+       "kind": "choice",
+       "options": [
+        "Birth certificate",
+        "Passport",
+        "Insurance card",
+        "Driving licence"
+       ],
+       "answer": "Birth certificate",
+       "explain": "DW Deutschtrainer 84 defines die Geburtsurkunde as birth certificate.",
+       "topic": "Healthcare, hospitals and public offices"
+      },
+      {
+       "question": "What does 'die Untersuchung' mean in a hospital context?",
+       "kind": "choice",
+       "options": [
+        "Examination",
+        "Ambulance",
+        "Bandage",
+        "Operation"
+       ],
+       "answer": "Examination",
+       "explain": "DW Deutschtrainer 36 gives die Untersuchung, die Untersuchungen as examination.",
+       "topic": "Healthcare, hospitals and public offices"
+      },
+      {
+       "question": "What is the statutory minimum annual leave in Germany according to EURES (Bundesurlaubsgesetz)?",
+       "kind": "choice",
+       "options": [
+        "24 working days per year",
+        "10 working days per year",
+        "35 working days per year",
+        "15 working days per year"
+       ],
+       "answer": "24 working days per year",
+       "explain": "EURES states the statutory minimum is 24 working days (collective agreements often grant 30).",
+       "topic": "Basic German working conditions terms"
+      },
+      {
+       "question": "What notice period normally applies during a probation period of up to six months (EURES)?",
+       "kind": "choice",
+       "options": [
+        "14 days (2 weeks)",
+        "3 months",
+        "6 months",
+        "No notice is allowed"
+       ],
+       "answer": "14 days (2 weeks)",
+       "explain": "EURES says during probation a reduced notice period of 14 days applies for both parties.",
+       "topic": "Basic German working conditions terms"
+      },
+      {
+       "question": "What rest period must be observed after a full working day in Germany (EURES)?",
+       "kind": "choice",
+       "options": [
+        "At least 11 hours",
+        "At least 6 hours",
+        "At least 8 hours",
+        "At least 16 hours"
+       ],
+       "answer": "At least 11 hours",
+       "explain": "EURES states a rest period of at least 11 hours must be observed after a full working day.",
+       "topic": "Basic German working conditions terms"
+      },
+      {
+       "question": "What does 'der Stundenlohn' mean?",
+       "kind": "choice",
+       "options": [
+        "Hourly wage",
+        "Annual bonus",
+        "Net salary",
+        "Pension insurance"
+       ],
+       "answer": "Hourly wage",
+       "explain": "DW Deutschtrainer 77 defines der Stundenlohn as hourly wage.",
+       "topic": "Basic German working conditions terms"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}

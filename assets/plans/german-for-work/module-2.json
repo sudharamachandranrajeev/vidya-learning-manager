@@ -1,0 +1,897 @@
+{
+ "format": "vidya-curriculum",
+ "version": 4,
+ "program": {
+  "title": "German for work: first steps",
+  "goal": "Build practical beginner A1–A2 German for working life: understand CEFR levels, spell clearly, use polite workplace greetings and Sie vs du, handle numbers, dates, times and appointments, learn core office, IT, health and public-office vocabulary, read common job-advert terms, and plan ongoing free study using official German resources.",
+  "overview": {
+   "job": "Any office, admin, IT, operations or healthcare support role in Germany, or preparing to apply for German-speaking roles from the UK",
+   "personSpec": [
+    "Checks current level against official CEFR A1–A2 descriptors and DW placement tests",
+    "Spells names, codes and email addresses accurately using the German phonetic alphabet, umlauts and ß",
+    "Uses formal Sie and informal du, greetings and goodbyes appropriately with colleagues, managers and officials",
+    "Reads numbers, dates, 12- and 24-hour times, and books, moves or cancels appointments politely",
+    "Recognises core office, IT, healthcare, public-office and working-conditions terms with accurate articles",
+    "Decodes key job-advert (Stellenanzeigen) terms and maps out a free daily A1–A2 study plan using DW, vhs-Lernportal, deutsch.info and BAMF guidance"
+   ],
+   "entryLevel": "No prior German needed. Useful if you want practical beginner German for work or plan to study alongside the companion course Working in Germany.",
+   "hours": 16,
+   "schedule": "At 8 to 10 hours a week, about two weeks. Take the modules in order:\n\n- Module 1: about 4 hours\n- Module 2: about 3.5 hours\n- Module 3: about 4.5 hours\n- Module 4: about 4 hours\n\nTake each module's test at the end. Missed questions come back as review cards.",
+   "afterJob": "Continue daily practice on DW Nicos Weg A1 and A2, Deutschtrainer and vhs-Lernportal, and if you move to Germany check whether you qualify for a BAMF integration course or Berufssprachkurs (BSK).",
+   "ai": true
+  }
+ },
+ "courses": [
+  {
+   "title": "2. Numbers, dates, time and managing appointments",
+   "kind": "course",
+   "hours": 3.5,
+   "summary": "This module covers German numbers up to and over 1,000, phone numbers, days, months, ordinal dates, telling the time (12- and 24-hour clocks), arranging or cancelling appointments politely using Konjunktiv II, formal vs informal email openers/closers, and definite articles (der, die, das). It uses DW Learn German Nicos Weg A1/A2 and Deutschtrainer. Sources checked on 2026-12-18.",
+   "topics": [
+    {
+     "id": "m2-l1",
+     "title": "Numbers, phone numbers and codes",
+     "minutes": 45,
+     "outcomes": [
+      "Read and write German numbers from 11 to 100, noticing reversed digit order and irregular forms.",
+      "Build numbers over 100 and over 1,000 accurately.",
+      "Read phone numbers and ID/reference codes clearly using digits or pairs."
+     ],
+     "keyTerms": [
+      {
+       "term": "sechzehn / siebzehn",
+       "definition": "DW Zahlen von 1 bis 100: irregular teens where sechs and sieben lose their endings before zehn."
+      },
+      {
+       "term": "dreißig",
+       "definition": "DW Zahlen von 1 bis 100: 30—note it uses ß instead of z (unlike zwanzig, vierzig, fünfzig)."
+      },
+      {
+       "term": "einundzwanzig",
+       "definition": "DW Zahlen von 1 bis 100: 21—single digit comes first, eins drops its -s, and und links them."
+      },
+      {
+       "term": "etwas kosten",
+       "definition": "DW Auf dem Amt: to cost (example: it costs 5 euro)."
+      }
+     ],
+     "details": "## Numbers 11 to 19: reversed order starts here\n\nDW's [Zahlen von 1 bis 100](https://learngerman.dw.com/en/zahlen-von-1-bis-100/l-37265621) explains: \"The numbers 11 and 12 are irregular.\" (`elf`, `zwölf`). From 13 onwards: \"In German, the order of numbers is opposite to that in English. First comes the single digit (e.g. drei, vier, fünf...) and then the ten (zehn):\" So 13 is `dreizehn`, 14 is `vierzehn`, 15 is `fünfzehn`. Watch out for 16 and 17: \"The numbers 16 and 17 are slightly irregular. The single digits (sechs, sieben) lose their endings.\" — giving `sechzehn` and `siebzehn`.\n\n## Numbers 20 to 100: ones before tens\n\nFrom DW's [Zahlen von 1 bis 100](https://learngerman.dw.com/en/zahlen-von-1-bis-100/l-37265621): \"With numbers over 20, the single digit comes first, and then the multiple of ten.\"\n\n- \"The number eins loses the -s when it is combined with a ten.\" (`einundzwanzig`, not *einsundzwanzig*)\n- \"There is an und between the single digit and the multiple of ten.\"\n- Tens with irregular forms: `10 zehn`, `20 zwanzig`, `30 dreißig`, `60 sechzig`, `70 siebzig` (note `40 vierzig`, `50 fünfzig`, `80 achtzig`).\n\n## Hundreds and thousands\n\nDW's [Auf dem Amt](https://learngerman.dw.com/en/auf-dem-amt/l-37269629) shows how larger numbers work:\n\n- \"With 100 and 1000 the number ein(s) is often left out. Germans often simply say hundert or tausend.\"\n- Examples from DW: `201 zweihunderteins`, `212 zweihundertzwölf`, `215 zweihundertfünfzehn`, `231 zweihunderteinunddreißig`.\n- \"With large numbers, the thousands come first, then the hundreds, and then the numbers below a hundred. You can write a point after the thousands.\"\n\nCourse note: German number formatting swaps dots and commas compared with UK English (for example, DW shows a point after the thousands). Always double-check invoices, spreadsheets and dates!\n\n## Reading phone numbers and reference codes\n\nDW's [Auf dem Amt](https://learngerman.dw.com/en/auf-dem-amt/l-37269629) gives practical guidance for phone and bank numbers:\n\n\"You can read numbers in various ways. You can say each individual digit or read the number in its entirety. The longer the number is, the more usual it is to read the digits individually. With telephone and bank account numbers these are read separately or in pairs.\"\n\nDW's example: `257764` can be read digit by digit (`zwei, fünf, sieben, sieben, sechs, vier`) or in pairs (`fünfundzwanzig, siebenundsiebzig, vierundsechzig`).\n\n## Why it matters for jobs\n\n- Misreading *sechsunddreißig* (36) as 63 causes real mistakes on budgets, clinic slots, ticket numbers and salaries.\n- Course suggestion: if you work with Excel or procurement spreadsheets, train your ear on ones-before-tens right away so you can write down German figures accurately without pausing to flip digits in your head.\n- Course note: the built-in course *Data skills at work: Excel, Power BI and SQL* covers spreadsheet work itself; here we focus on spoken and written German numbers.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS/HSC or UK admin/data role:**\n\n1. Practise saying UK waiting-list counts or extension numbers aloud in German pairs (`25`, `77`, `64`).\n2. Notice German thousands separators (point, not comma) when reviewing supplier quotes from Europe.\n\n**In a German office or call:**\n\n1. Read phone numbers, ticket IDs and postcodes digit by digit (`eins, fünf, drei, zwei`) for maximum clarity when the caller is fast.\n2. Repeat any reversed two-digit number back (`vierunddreißig — also 3-4?`) to verify.\n\n**Daily study habit (5–10 minutes):**\n\n1. Read 10 numbers off a spreadsheet or clock each day aloud in German, mixing teens (`16/17`), 30s (`dreißig`) and reversed pairs (`47`, `82`).\n",
+     "example": "A made-up procurement clerk, Ben, reads out a fictional German reference code `231` and phone number `257764` to a supplier.\n\n1. **Read the short reference.** Ben says `zweihunderteinunddreißig`. Why: hundreds first, then ones + `und` + tens, and `eins` loses `-s`.\n2. **Read the phone number clearly.** Ben says `zwei, fünf, sieben, sieben, sechs, vier`. Why: DW notes long numbers, phone numbers and bank account numbers are commonly read digit by digit or in pairs.\n3. **Watch out for 16 and 17.** When confirming invoice line 17, Ben says `siebzehn` (not *siebenzehn*). Why: DW highlights that `sechs` and `sieben` lose their endings.",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "Zahlen von 1 bis 100 (Nicos Weg A1)",
+       "url": "https://learngerman.dw.com/en/zahlen-von-1-bis-100/l-37265621",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Numbers from 11 to 19; Numbers from 20 to 100",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Auf dem Amt (Nicos Weg A1)",
+       "url": "https://learngerman.dw.com/en/auf-dem-amt/l-37269629",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Numbers over 100; Saying numbers",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How do you write 17 in German?",
+       "kind": "choice",
+       "options": [
+        "siebzehn",
+        "siebenzehn",
+        "zehnundsieben",
+        "siebzig"
+       ],
+       "answer": "siebzehn",
+       "explain": "DW says sieben loses its ending in siebzehn (17)."
+      },
+      {
+       "question": "How do you write 30 in German?",
+       "kind": "choice",
+       "options": [
+        "dreißig",
+        "dreizig",
+        "dreizigst",
+        "dreiundzehn"
+       ],
+       "answer": "dreißig",
+       "explain": "DW lists dreißig as one of the irregular multiples of ten (10, 20, 30, 60, 70)."
+      },
+      {
+       "question": "Which number is 'einundzwanzig'?",
+       "kind": "choice",
+       "options": [
+        "21",
+        "12",
+        "20",
+        "11"
+       ],
+       "answer": "21",
+       "explain": "Single digit comes first (ein, dropping -s), then und, then zwanzig."
+      },
+      {
+       "question": "How does DW say 100 and 1,000 are often spoken in German?",
+       "kind": "choice",
+       "options": [
+        "Leaving out ein(s): simply hundert or tausend",
+        "Always saying einseinhundert",
+        "Putting hundert before the thousands",
+        "Reading them backwards"
+       ],
+       "answer": "Leaving out ein(s): simply hundert or tausend",
+       "explain": "DW notes that with 100 and 1000, ein(s) is often left out."
+      },
+      {
+       "question": "How are telephone and bank account numbers usually read in German, according to DW?",
+       "kind": "choice",
+       "options": [
+        "Separately (digit by digit) or in pairs",
+        "Always as one single word",
+        "Only from right to left",
+        "Only using city names"
+       ],
+       "answer": "Separately (digit by digit) or in pairs",
+       "explain": "DW states telephone and bank account numbers are read separately or in pairs."
+      },
+      {
+       "question": "Which number is 'zweihundertzwölf'?",
+       "kind": "choice",
+       "options": [
+        "212",
+        "220",
+        "122",
+        "202"
+       ],
+       "answer": "212",
+       "explain": "DW gives 212: zweihundertzwölf as an example."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d1",
+       "question": "Write out these made-up numbers in full German words: 16, 21, 30, 60, 231, and show two ways to say phone number 257764.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l2",
+     "title": "Days, months, dates and telling the time",
+     "minutes": 50,
+     "outcomes": [
+      "Name the days of the week, months, seasons and relative time words (heute, morgen, übermorgen).",
+      "Use the 24-hour clock for official appointments and the 12-hour clock (Viertel nach/vor, halb) in daily conversation.",
+      "Form German ordinal dates using -te and -ste plus irregular erste, dritte, siebte.",
+      "Choose the right time preposition: um, am, im, in, von ... bis ..., and ab."
+     ],
+     "keyTerms": [
+      {
+       "term": "halb sechs (17:30)",
+       "definition": "DW Wie spät ist es?: half hours in the 12-hour clock use halb + the NEXT full hour. So halb sechs means 5:30 (halfway to six), NOT 6:30!"
+      },
+      {
+       "term": "Ordinal numbers (-te / -ste)",
+       "definition": "DW Hast du morgen Zeit?: dates add a point after the number (der 17. Januar). Numbers 1–19 add -te (irregular: erste, dritte, siebte); from 20 onwards add -ste."
+      },
+      {
+       "term": "um / am / im",
+       "definition": "DW Wie spät ist es?: um + clock time (um sieben Uhr); am + day of the week (am Freitag); im + month or season (im August, im Sommer)."
+      },
+      {
+       "term": "von ... bis ... / ab",
+       "definition": "DW Wie spät ist es?: von ... bis ... gives start and end (von Montag bis Freitag); ab gives when something begins (ab neun Uhr)."
+      }
+     ],
+     "details": "## 24-hour clock vs 12-hour clock\n\nDW's [Wie spät ist es?](https://learngerman.dw.com/en/wie-sp%C3%A4t-ist-es/l-37453621) draws a clear line between official and everyday time:\n\n- **Official / 24-hour clock:** \"In the media and for official appointments the time is usually given using the 24-hour clock.\" You say the hour, `Uhr`, then the minutes—e.g. `17:40` = `Es ist siebzehn Uhr vierzig.`\n- **Everyday / 12-hour clock:** You say the minutes *first*, then `vor` (to) or `nach` (past), then the hour:\n  - `12:15 Uhr` → `Es ist Viertel nach zwölf.` (quarter past 12)\n  - `12:45 Uhr` → `Es ist Viertel vor eins.` (quarter to 1)\n  - `12:30 Uhr` → `Es ist halb eins.` (**half past 12**, NOT half past 1!)\n  - `13:00 Uhr` → `Es ist ein Uhr.` (DW notes: with `Uhr` say `ein`; without `Uhr` say `eins`.)\n\nDW also flags a regional variation common in parts of Germany (including the south/east): `12:15` = `viertel eins` and `12:45` = `drei viertel eins`. Knowing it exists keeps you from arriving 45 minutes late!\n\n## Days, months and relative time words\n\nFrom Deutschtrainer [16 Days of the week](https://learngerman.dw.com/en/16-days-of-the-week/l-57117104) and [15 Months of the year](https://learngerman.dw.com/en/15-months-of-the-year/l-57110422):\n\n- **Days (all `der`):** `Montag`, `Dienstag`, `Mittwoch`, `Donnerstag`, `Freitag`, `Samstag`, `Sonntag` (`am Montag` = on Monday; `das Wochenende` = weekend)\n- **Relative days:** `vorgestern` (day before yesterday), `gestern` (yesterday), `heute` (today), `morgen` (tomorrow), `übermorgen` (day after tomorrow)\n- **Months (all `der`):** `Januar`, `Februar`, `März`, `April`, `Mai`, `Juni`, `Juli`, `August`, `September`, `Oktober`, `November`, `Dezember` (`im Januar` = in January)\n- **Seasons (all `der`):** `Frühling`, `Sommer`, `Herbst`, `Winter`\n\n## Prepositions of time\n\nFrom DW's [Wie spät ist es?](https://learngerman.dw.com/en/wie-sp%C3%A4t-ist-es/l-37453621):\n\n| Question | Preposition | DW Example |\n|---|---|---|\n| `Wann ...?` (clock time) | `um` | `Ich stehe um sieben Uhr auf.` |\n| `Wann ...?` (day) | `am` (`an + dem`) | `Ich gehe am Freitag ins Kino.` |\n| `Wann ...?` (month/season) | `im` (`in + dem`) | `Die Party ist im August.` |\n| `Wann ...?` (later point) | `in` | `Der Kurs beginnt in 20 Minuten.` |\n| `Von wann bis wann ...?` | `von ... bis ...` | `Ich arbeite von Montag bis Freitag von acht Uhr bis fünf Uhr.` |\n| `Ab wann ...?` | `ab` | `Das Restaurant hat ab neun Uhr geöffnet.` |\n\n## Dates and ordinal numbers\n\nDW's [Hast du morgen Zeit?](https://learngerman.dw.com/en/hast-du-morgen-zeit/l-37461035) states: \"The ordinal number is written with a point after it.\" (e.g. `der 17. Januar`).\n\n- **1 to 19:** add `-te`. Three are irregular: `der erste` (1st), `der dritte` (3rd), `der siebte` (7th).\n- **20 onwards:** regular—add `-ste` (`der zwanzigste`, `der einundzwanzigste`, `der dreißigste`).\n\nCourse note: DW also notes in *Wie spät ist es?* that most supermarkets are closed at night and on Sundays—worth remembering when planning shopping or shift work!\n\n## Why it matters for jobs\n\n- Mixing up `halb zwei` (1:30, NOT 2:30!) is one of the most famous beginner traps for English speakers in German meetings.\n- Course suggestion: always confirm German meetings in the 24-hour clock (`um 14 Uhr 30`) until `halb` feels automatic.\n- Writing `der 3. Mai` (with the dot!) makes your date look immediately natural in German emails and calendars.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a UK public-sector or NHS/HSC clinic/admin role:**\n\n1. Use 24-hour format (`14:30`) cleanly—the NHS already favours unambiguous times on rotas and clinic letters.\n2. Compare `am` / `um` / `im` with English `on` / `at` / `in` to build quick muscle memory.\n\n**In a German office or job interview:**\n\n1. Read interview invitations in 24-hour format carefully (`um 10:30 Uhr`, `am 17. Januar`).\n2. Remember `übermorgen` means the day after tomorrow—check the calendar before saying yes!\n3. Confirm your working hours with `von ... bis ...` (for example, `von Montag bis Freitag von acht Uhr bis siebzehn Uhr`).\n\n**Daily study habit (5–10 minutes):**\n\n1. Glance at your calendar each morning and say one meeting in German in both formats: `um 14 Uhr 30` and `um halb drei`.\n",
+     "example": "A made-up coordinator, Hannah, checks her calendar: a clinic handover on `Friday 17 January at 13:30`, and a German team stand-up on `13:45` running for `30 minutes`.\n\n1. **Date:** `am 17. Januar` (spoken: `siebzehnte`, using `-te` and a dot). Why: DW notes ordinal numbers are written with a point after them.\n2. **Official 24-hour time:** `um dreizehn Uhr dreißig`. Why: DW advises 24-hour clock for official appointments.\n3. **Everyday 12-hour check:** If a colleague says `halb zwei`, Hannah knows it is `13:30` (halfway to two), NOT 14:30. Why: DW's rule is `halb` + next full hour.\n4. **Duration:** `Das geht von 13:45 bis 14:15 Uhr.` (`Das dauert eine halbe Stunde.`). Why: exact pattern from DW Deutschtrainer 17.",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "Wie spät ist es? (Nicos Weg A1)",
+       "url": "https://learngerman.dw.com/en/wie-sp%C3%A4t-ist-es/l-37453621",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "24-hour clock; 12-hour clock; Prepositions of time",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Hast du morgen Zeit? (Nicos Weg A1)",
+       "url": "https://learngerman.dw.com/en/hast-du-morgen-zeit/l-37461035",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Ordinal numbers",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "16 Days of the week (Deutschtrainer)",
+       "url": "https://learngerman.dw.com/en/16-days-of-the-week/l-57117104",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Days vocabulary"
+      },
+      {
+       "type": "course",
+       "title": "15 Months of the year (Deutschtrainer)",
+       "url": "https://learngerman.dw.com/en/15-months-of-the-year/l-57110422",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Months and seasons"
+      },
+      {
+       "type": "course",
+       "title": "17 Telling time (Deutschtrainer)",
+       "url": "https://learngerman.dw.com/en/17-telling-time/l-57117693",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Telling time phrases"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What time is 'Es ist halb sechs'?",
+       "kind": "choice",
+       "options": [
+        "5:30 / 17:30",
+        "6:30 / 18:30",
+        "5:15 / 17:15",
+        "6:15 / 18:15"
+       ],
+       "answer": "5:30 / 17:30",
+       "explain": "DW states halb + the next full hour: 17:30 Uhr = Es ist halb sechs."
+      },
+      {
+       "question": "Which preposition goes before a day of the week, as in '... Freitag'?",
+       "kind": "choice",
+       "options": [
+        "am",
+        "um",
+        "im",
+        "in"
+       ],
+       "answer": "am",
+       "explain": "DW lists am + day of the week (am Freitag), um + time, and im + month/season."
+      },
+      {
+       "question": "Which preposition goes before a clock time, as in '... sieben Uhr'?",
+       "kind": "choice",
+       "options": [
+        "um",
+        "am",
+        "im",
+        "ab only"
+       ],
+       "answer": "um",
+       "explain": "DW uses um + clock time: Ich stehe um sieben Uhr auf."
+      },
+      {
+       "question": "Which ordinal number is irregular in German dates?",
+       "kind": "choice",
+       "options": [
+        "der siebte Januar (7th)",
+        "der vierte Januar (4th)",
+        "der zwanzigste Januar (20th)",
+        "der fünfte Januar (5th)"
+       ],
+       "answer": "der siebte Januar (7th)",
+       "explain": "DW lists erste (1st), dritte (3rd) and siebte (7th) as irregular."
+      },
+      {
+       "question": "What ending do German ordinal dates take from 20 onwards?",
+       "kind": "choice",
+       "options": [
+        "-ste",
+        "-te",
+        "-en",
+        "-ung"
+       ],
+       "answer": "-ste",
+       "explain": "DW states from 20 onwards always add -ste (e.g. der zwanzigste Januar)."
+      },
+      {
+       "question": "What does 'übermorgen' mean?",
+       "kind": "choice",
+       "options": [
+        "The day after tomorrow",
+        "The day before yesterday",
+        "Tomorrow morning",
+        "Next month"
+       ],
+       "answer": "The day after tomorrow",
+       "explain": "DW Deutschtrainer 16 defines übermorgen as the day after tomorrow."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d2",
+       "question": "Write a fictional 3-event schedule in German using (a) 24-hour time, (b) 12-hour conversational time for a half-hour meeting, (c) one ordinal date with a dot, and (d) von ... bis ...",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l3",
+     "title": "Making, moving and cancelling appointments politely",
+     "minutes": 50,
+     "outcomes": [
+      "Cancel, delay or reschedule an appointment politely using DW Deutschtrainer 19 phrases.",
+      "Form polite workplace requests with Konjunktiv II (könnte, hätte, wäre, würde).",
+      "Run a short formal German phone call (extension, leaving a message, callback)."
+     ],
+     "keyTerms": [
+      {
+       "term": "der Termin, die Termine",
+       "definition": "DW Deutschtrainer 19: appointment. Key phrases: den Termin absagen (cancel), einen neuen Termin machen (arrange a new one)."
+      },
+      {
+       "term": "Konjunktiv II",
+       "definition": "DW Ist die Stelle noch frei?: subjunctive verb form used to make polite requests or suggestions—for example könnte (could), hätte gern (would like), würde gern (would like to), wäre (would be)."
+      },
+      {
+       "term": "die Durchwahl, die Durchwahlen",
+       "definition": "DW Deutschtrainer 69: telephone extension number."
+      },
+      {
+       "term": "eine Nachricht hinterlassen",
+       "definition": "DW Ist die Stelle noch frei? / Deutschtrainer 69: to leave a message."
+      }
+     ],
+     "details": "## Cancelling or moving an appointment\n\nFrom DW Deutschtrainer [19 Cancellations](https://learngerman.dw.com/en/19-cancellations/l-57119404):\n\n| German phrase | English (DW) |\n|---|---|\n| `Ich muss den Termin leider absagen.` | I unfortunately have to cancel the appointment. |\n| `Ich kann leider nicht kommen.` | Unfortunately, I can't come. |\n| `Ich schaffe es leider nicht.` | Unfortunately, I can't make it. |\n| `Mir ist etwas dazwischengekommen.` | Something came up. |\n| `Ich komme etwas später.` | I'm coming a bit later. |\n| `Ich bin krank.` | I'm sick. |\n| `Es tut mir leid.` | I'm sorry. |\n| `Können wir das verschieben?` | Can we change our plans? (reschedule) |\n| `Wir machen einen neuen Termin.` | We'll arrange a new appointment. |\n\nCourse note: notice `leider` (unfortunately)—it softens cancellations and makes them sound polite.\n\n## Polite requests with Konjunktiv II\n\nDW's A2 lesson [Ist die Stelle noch frei?](https://learngerman.dw.com/en/ist-die-stelle-noch-frei/l-38228687) shows how `Konjunktiv II` turns blunt requests into polished office German:\n\n- `Könnte ich bitte mit Herrn Thoma sprechen?` — Could I please speak with Mr Thoma?\n- `Könnten Sie das bitte wiederholen?` — Could you please repeat that?\n- `Könnten Sie bitte etwas lauter/langsamer sprechen?` — Could you please speak a little louder/slower?\n- `Könnten Sie mir bitte helfen?` — Could you please help me?\n- `Hätten Sie kurz Zeit? Ich würde gern etwas mit Ihnen besprechen.` — Do you have a moment? I would like to discuss something with you.\n- `Ich hätte gern …` — I would like … (+ noun)\n- `Ich würde gern …` — I would like to … (+ verb)\n- `Es wäre nett, wenn …` — It would be nice if …\n\nDW compares the simple past and subjunctive forms so you can spot the umlauts:\n\n| Simple past | Subjunctive (polite) |\n|---|---|\n| `ich konnte` | `ich könnte` |\n| `ich hatte` | `ich hätte` |\n| `ich wurde` | `ich würde` |\n| `ich war` | `ich wäre` |\n\n## Handling a formal phone call\n\nFrom DW Deutschtrainer [69 On the phone](https://learngerman.dw.com/en/69-on-the-phone/l-57128420) and [Ist die Stelle noch frei?](https://learngerman.dw.com/en/ist-die-stelle-noch-frei/l-38228687):\n\n- `Guten Tag, hier spricht …` — Hello, this is …\n- `Könnte ich bitte Frau Steller sprechen?` — Could I please speak to Mrs. Steller?\n- `Wählen Sie bitte die Durchwahl 123.` — Please dial extension 123.\n- `Frau Steller ist leider nicht da.` — Mrs. Steller is not here.\n- `Hinterlassen Sie bitte eine Nachricht.` — Please leave a message.\n- `Frau Steller ruft Sie zurück.` — Mrs. Steller will call you back.\n- `Das habe ich akustisch nicht verstanden.` — I didn't hear you. (very useful polite line!)\n- `Vielen Dank für Ihre Mühe.` — Thank you for your assistance.\n- `Auf Wiederhören!` — Goodbye! (phone)\n\n## Why it matters for jobs\n\n- `Könnten Sie das bitte wiederholen?` and `Das habe ich akustisch nicht verstanden.` are lifesavers for A1–A2 learners in real phone screens or busy offices.\n- Course suggestion: in a team that values punctuality, ringing early with `Ich komme etwas später` or `Können wir das verschieben?` builds trust much faster than arriving silently late.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In an NHS/HSC or UK admin setting:**\n\n1. Map your standard phone script (who is calling, who they want, unavailable/callback, leaving a message) directly to DW's 5 lines above.\n2. Use calm softener words (`leider`, `bitte`, `Könnte ich`) in both English and German.\n\n**In a German corporate or interview setting:**\n\n1. Save `Könnten Sie bitte etwas langsamer sprechen?` on a sticky note before any German phone call.\n2. When rescheduling an interview or meeting, suggest a new slot right away (`Wir machen einen neuen Termin`).\n3. Always end calls with `Vielen Dank für Ihre Mühe. Auf Wiederhören!`\n\n**Daily study habit (10 minutes):**\n\n1. Role-play calling a reception desk to move a fictional Tuesday 14:00 meeting to Thursday—speak both sides out loud.\n",
+     "example": "A made-up analyst, Dev, has to reschedule a fictional Thursday 10:00 call with Frau Keller.\n\n1. **Open the call.** `Guten Tag, hier spricht Dev Patel. Könnte ich bitte Frau Keller sprechen?` Why: exact formal opener from Deutschtrainer 69.\n2. **Apologise and cancel politely.** `Es tut mir leid, mir ist etwas dazwischengekommen. Ich muss den Termin leider absagen.` Why: DW Deutschtrainer 19 pairs `Es tut mir leid` and `leider`.\n3. **Propose a new time.** `Können wir das verschieben? Hätten Sie am Freitag um 11 Uhr kurz Zeit?` Why: `verschieben` + polite `Hätten Sie` from DW *Ist die Stelle noch frei?*.\n4. **Close politely.** `Vielen Dank für Ihre Mühe. Auf Wiederhören!` Why: formal assistance thank-you and phone goodbye.",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "19 Cancellations (Deutschtrainer)",
+       "url": "https://learngerman.dw.com/en/19-cancellations/l-57119404",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Cancellations phrases",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Ist die Stelle noch frei? (Nicos Weg A2)",
+       "url": "https://learngerman.dw.com/en/ist-die-stelle-noch-frei/l-38228687",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 20,
+       "section": "Subjunctive: polite requests (1) and (2)",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "69 On the phone (Deutschtrainer)",
+       "url": "https://learngerman.dw.com/en/69-on-the-phone/l-57128420",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 10,
+       "section": "Phone conversations",
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does 'Ich muss den Termin leider absagen.' mean?",
+       "kind": "choice",
+       "options": [
+        "I unfortunately have to cancel the appointment.",
+        "I am waiting in reception.",
+        "Please dial extension 123.",
+        "The office is open now."
+       ],
+       "answer": "I unfortunately have to cancel the appointment.",
+       "explain": "DW Deutschtrainer 19 translates it as I unfortunately have to cancel the appointment."
+      },
+      {
+       "question": "Which Konjunktiv II form is used to politely ask 'Could you please repeat that?'?",
+       "kind": "choice",
+       "options": [
+        "Könnten Sie das bitte wiederholen?",
+        "Konnten Sie das bitte wiederholen?",
+        "Müssten Sie das bitte wiederholen?",
+        "Darfst du das wiederholen?"
+       ],
+       "answer": "Könnten Sie das bitte wiederholen?",
+       "explain": "DW gives Könnten Sie das bitte wiederholen? using the umlaut Konjunktiv II of können."
+      },
+      {
+       "question": "What is the difference between 'ich hatte' and 'ich hätte' in DW's tip table?",
+       "kind": "choice",
+       "options": [
+        "hatte is simple past; hätte is polite subjunctive",
+        "hatte is future; hätte is past",
+        "hatte is plural; hätte is singular",
+        "They mean completely different verbs"
+       ],
+       "answer": "hatte is simple past; hätte is polite subjunctive",
+       "explain": "DW pairs simple past (konnte, war, wurde, hatte) with subjunctive (könnte, wäre, würde, hätte)."
+      },
+      {
+       "question": "What does 'die Durchwahl' mean in phone conversations?",
+       "kind": "choice",
+       "options": [
+        "Extension",
+        "Answering machine",
+        "Voicemail message",
+        "Email address"
+       ],
+       "answer": "Extension",
+       "explain": "DW Deutschtrainer 69 defines die Durchwahl, die Durchwahlen as extension."
+      },
+      {
+       "question": "Which polite phrase means 'I didn't hear you' on a phone call?",
+       "kind": "choice",
+       "options": [
+        "Das habe ich akustisch nicht verstanden.",
+        "Ich kündige.",
+        "Ich mache jetzt Feierabend.",
+        "Das macht nichts."
+       ],
+       "answer": "Das habe ich akustisch nicht verstanden.",
+       "explain": "DW lists Das habe ich akustisch nicht verstanden. as I didn't hear you."
+      },
+      {
+       "question": "What does 'Frau Steller ruft Sie zurück.' mean?",
+       "kind": "choice",
+       "options": [
+        "Mrs. Steller will call you back.",
+        "Mrs. Steller is cancelling.",
+        "Mrs. Steller is on holiday.",
+        "Please call Mrs. Steller now."
+       ],
+       "answer": "Mrs. Steller will call you back.",
+       "explain": "DW Deutschtrainer 69 gives Frau Steller ruft Sie zurück. as Mrs. Steller will call you back."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d3",
+       "question": "Write a 4-line polite message or phone script cancelling a fictional appointment, asking to reschedule, and thanking the listener for their assistance.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-l4",
+     "title": "Short messages, polite emails and basic noun genders",
+     "minutes": 40,
+     "outcomes": [
+      "Choose the right email opening and closing for formal vs friendly workplace messages.",
+      "Know when omitting the subject 'ich' is acceptable (short informal notes only).",
+      "Use indirect questions to soften requests politely.",
+      "Learn nouns together with their definite article (der, die, das) and plural (die)."
+     ],
+     "keyTerms": [
+      {
+       "term": "Sehr geehrte Damen und Herren",
+       "definition": "DW Sprichst du Deutsch?: standard formal email/letter greeting ('Dear Sir or Madam,')."
+      },
+      {
+       "term": "Mit freundlichen Grüßen",
+       "definition": "DW Sprichst du Deutsch?: standard formal email/letter sign-off ('Best regards'). Compare with informal Liebe Grüße (kind regards)."
+      },
+      {
+       "term": "der / die / das",
+       "definition": "DW Was ist das?: the three singular definite articles—masculine (der), feminine (die), neuter (das). All plural nouns take die."
+      }
+     ],
+     "details": "## Formal emails vs quick informal notes\n\nDW's A2 lesson [Sprichst du Deutsch?](https://learngerman.dw.com/en/sprichst-du-deutsch/l-38047959) gives the classic formal email pair:\n\n- Opening: `Sehr geehrte Damen und Herren` — Dear Sir or Madam\n- Closing: `Mit freundlichen Grüßen` — Best regards\n\nBy contrast, [Mit freundlichen Grüßen](https://learngerman.dw.com/en/mit-freundlichen-gr%C3%BC%C3%9Fen/l-38179728) gives `Liebe Grüße` (kind regards) for warmer/informal messages, and warns about dropping `ich` in short notes:\n\n\"The subject Ich is often left out, and then the verb is given a capital letter.\" — e.g. `(Ich) Bin gerade im Supermarkt.`, `(Ich) Kann heute nicht kommen.`\n\nAnd its clear boundary rule: \"This only happens in informal short messages and notes. In all other texts, the subject cannot usually be left out.\"\n\n## Indirect questions for extra politeness\n\nDW's [Sprichst du Deutsch?](https://learngerman.dw.com/en/sprichst-du-deutsch/l-38047959) shows that indirect questions soften direct requests—and move the conjugated verb to the **end** after a comma:\n\n- Direct: `Wie lerne ich schnell Deutsch?`\n- Indirect: `Ich möchte wissen, wie ich schnell Deutsch lerne.`\n- Polite workplace examples from DW:\n  - `Ich möchte gerne wissen, wann der Kurs beginnt.`\n  - `Können Sie mir sagen, welcher Bus zur Sprachschule fährt?`\n  - `Wissen Sie vielleicht, wo der Bahnhof ist?`\n\nDW notes: \"There is a comma between the main and subordinate clauses.\" and \"The conjugated verb in a subordinate clause is usually right at the end.\"\n\n## Noun genders: learn the article every time\n\nDW's [Was ist das?](https://learngerman.dw.com/en/was-ist-das/l-37368285) gives the core rule that saves beginners months of backtracking:\n\n\"Since in most cases there are no rules as to which gender a noun has, it is necessary to learn the nouns together with their articles.\"\n\n| Gender | Singular (DW example) | Plural (always `die`) |\n|---|---|---|\n| Masculine | `der Stift` (pen) | `die Stifte` |\n| Feminine | `die Brille` (eyeglasses) | `die Brillen` |\n| Neuter | `das Buch` (book) | `die Bücher` |\n\nOther handy office nouns from the same lesson: `der Bleistift` (pencil), `der Notizblock` (notebook), `das Papier` (paper), `der Radiergummi` (eraser), `der Schlüssel` (key).\n\nCourse tip: DW also offers a free [Artikeltrainer](https://learngerman.dw.com/en/artikeltrainer) game specifically to drill `der, die, das`.\n\n## Why it matters for jobs\n\n- Formal emails (`Sehr geehrte Damen und Herren` … `Mit freundlichen Grüßen`) set the right tone for HR, recruiters and German public bodies immediately.\n- Never dropping `ich` in formal emails shows careful, professional writing.\n- Course suggestion: pair your Vidya flashcards with articles (`der Termin`, not just `Termin`) so your speaking and writing stay accurate.\n\n## Using it at work\n\nThese steps are course suggestions that apply the sources above. Your employer's own policies and procedures come first.\n\n**In a UK public-sector or corporate setting:**\n\n1. Keep a tiny two-column template: formal email (`Sehr geehrte Damen und Herren` / `Mit freundlichen Grüßen`) vs quick team chat (`Hallo` / `Liebe Grüße`).\n2. Notice that German requires a comma before subordinate clauses like `, wann der Kurs beginnt.`\n\n**In Germany:**\n\n1. Never drop `Ich` in a cover letter or HR email; save `(Ich) Bin gleich da.` strictly for informal texts.\n2. Practise indirect polite questions (`Ich möchte gerne wissen, wann …`) when emailing about start dates or interviews.\n\n**Daily study habit (5–10 minutes):**\n\n1. Play 5 minutes on DW's *Artikeltrainer* to build fast instinct for `der`, `die`, `das`.\n",
+     "example": "A made-up applicant, Lena, writes two messages: one formal email to an HR inbox, and one quick text to a friend.\n\n1. **Formal email:** `Sehr geehrte Damen und Herren, ich möchte gerne wissen, wann der Termin beginnt. Mit freundlichen Grüßen, Lena Weber` Why: formal opener/closer, indirect question with comma and verb (`beginnt`) at the end, and full subject `ich` included.\n2. **Informal note to a friend:** `Komme heute später. Liebe Grüße!` Why: DW says omitting `Ich` happens only in informal short messages and notes, with the verb capitalised.",
+     "ai": true,
+     "items": [
+      {
+       "type": "course",
+       "title": "Sprichst du Deutsch? (Nicos Weg A2)",
+       "url": "https://learngerman.dw.com/en/sprichst-du-deutsch/l-38047959",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Indirect interrogatives (1); Subordinate clauses (1)",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Was ist das? (Nicos Weg A1)",
+       "url": "https://learngerman.dw.com/en/was-ist-das/l-37368285",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 15,
+       "section": "Articles: definite",
+       "required": true
+      },
+      {
+       "type": "course",
+       "title": "Mit freundlichen Grüßen (Nicos Weg A2)",
+       "url": "https://learngerman.dw.com/en/mit-freundlichen-gr%C3%BC%C3%9Fen/l-38179728",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Messages without a subject"
+      },
+      {
+       "type": "course",
+       "title": "Der Artikeltrainer",
+       "url": "https://learngerman.dw.com/en/artikeltrainer",
+       "source": "Deutsche Welle",
+       "cost": "free",
+       "checked": "2026-12-18",
+       "minutes": 5,
+       "section": "Practice der, die, das"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which sign-off is the standard formal closing for a German email or letter?",
+       "kind": "choice",
+       "options": [
+        "Mit freundlichen Grüßen",
+        "Liebe Grüße",
+        "Tschüss!",
+        "Mach's gut!"
+       ],
+       "answer": "Mit freundlichen Grüßen",
+       "explain": "DW lists Mit freundlichen Grüßen as Best regards, alongside formal Sehr geehrte Damen und Herren."
+      },
+      {
+       "question": "Where may the subject 'Ich' be omitted in German?",
+       "kind": "choice",
+       "options": [
+        "Only in informal short messages and notes",
+        "In formal job applications",
+        "In official contracts",
+        "In every German sentence"
+       ],
+       "answer": "Only in informal short messages and notes",
+       "explain": "DW states dropping Ich only happens in informal short messages and notes."
+      },
+      {
+       "question": "Where does the conjugated verb go in a German indirect question like 'Ich möchte wissen, wie ich schnell Deutsch lerne.'?",
+       "kind": "choice",
+       "options": [
+        "At the end of the subordinate clause",
+        "Before the comma",
+        "Right after the comma",
+        "It is deleted"
+       ],
+       "answer": "At the end of the subordinate clause",
+       "explain": "DW says in subordinate clauses the conjugated verb usually migrates right to the end."
+      },
+      {
+       "question": "What is the definite article for ALL plural nouns in German?",
+       "kind": "choice",
+       "options": [
+        "die",
+        "der",
+        "das",
+        "den always"
+       ],
+       "answer": "die",
+       "explain": "DW Was ist das? states: In the plural all nouns have the definite article die."
+      },
+      {
+       "question": "Why does DW advise learning German nouns together with their articles?",
+       "kind": "choice",
+       "options": [
+        "In most cases there are no rules for which gender a noun has",
+        "Articles never change meaning",
+        "All office nouns are masculine",
+        "Plural nouns take der"
+       ],
+       "answer": "In most cases there are no rules for which gender a noun has",
+       "explain": "DW says since in most cases there are no rules as to which gender a noun has, it is necessary to learn nouns together with their articles."
+      },
+      {
+       "question": "Which phrase means 'Dear Sir or Madam,'?",
+       "kind": "choice",
+       "options": [
+        "Sehr geehrte Damen und Herren",
+        "Liebe Grüße",
+        "Guten Abend, Herr",
+        "Vielen Dank für Ihre Mühe"
+       ],
+       "answer": "Sehr geehrte Damen und Herren",
+       "explain": "DW translates Sehr geehrte Damen und Herren as Dear Sir or Madam,."
+      }
+     ],
+     "drills": [
+      {
+       "id": "m2-d4",
+       "question": "Rewrite this direct question as a polite indirect question email: 'Wann beginnt der Termin?' Add a formal opener and closer from this lesson.",
+       "criterion": ""
+      }
+     ]
+    },
+    {
+     "id": "m2-test",
+     "title": "Module 2 test",
+     "minutes": 25,
+     "details": "This test covers numbers and phone numbers, days/months/dates/times, cancelling or moving appointments politely with Konjunktiv II, email etiquette and definite articles. You need 70% to pass.",
+     "ai": true,
+     "items": [
+      {
+       "type": "practice task",
+       "title": "Module 2 capstone: reschedule a German meeting by phone and email",
+       "instructions": "Create a made-up scheduling pack: (1) a 4-line polite email moving a meeting from 17.01. at 13:30 (include both `13 Uhr 30` and note `halb zwei`), using `Sehr geehrte Damen und Herren` or `Sehr geehrte Frau … / Sehr geehrter Herr …`, one indirect question, and `Mit freundlichen Grüßen`; (2) a phone callback script with a 6-digit made-up phone number read two ways; and (3) a 6-item list of nouns from this module written with their definite article and plural.",
+       "doneWhen": "All three parts are complete, use accurate umlauts/ß and articles, put the verb at the end in the indirect question, and use made-up data only.",
+       "minutes": 25,
+       "required": true
+      }
+     ],
+     "quiz": [
+      {
+       "question": "How do you write 16 in German?",
+       "kind": "choice",
+       "options": [
+        "sechzehn",
+        "sechszehn",
+        "sechzig",
+        "zehnsechs"
+       ],
+       "answer": "sechzehn",
+       "explain": "sechs loses its -s ending before zehn in sechzehn.",
+       "topic": "Numbers, phone numbers and codes"
+      },
+      {
+       "question": "Which number is 'fünfundzwanzig'?",
+       "kind": "choice",
+       "options": [
+        "25",
+        "52",
+        "15",
+        "205"
+       ],
+       "answer": "25",
+       "explain": "Ones come first (fünf), then und, then tens (zwanzig).",
+       "topic": "Numbers, phone numbers and codes"
+      },
+      {
+       "question": "In 'zweihunderteinunddreißig', why is there no 's' in 'ein'?",
+       "kind": "choice",
+       "options": [
+        "eins loses -s when combined with a ten",
+        "It is a typo",
+        "It is plural",
+        "Only numbers over 1,000 use eins"
+       ],
+       "answer": "eins loses -s when combined with a ten",
+       "explain": "DW notes eins loses the -s when combined with a ten.",
+       "topic": "Numbers, phone numbers and codes"
+      },
+      {
+       "question": "Which number is 'sechzig'?",
+       "kind": "choice",
+       "options": [
+        "60",
+        "16",
+        "6",
+        "70"
+       ],
+       "answer": "60",
+       "explain": "DW lists 60 as irregular sechzig.",
+       "topic": "Numbers, phone numbers and codes"
+      },
+      {
+       "question": "Which clock format does DW say is usually used for official appointments?",
+       "kind": "choice",
+       "options": [
+        "The 24-hour clock",
+        "Only morning/evening words",
+        "The 12-hour clock only",
+        "Roman numerals"
+       ],
+       "answer": "The 24-hour clock",
+       "explain": "DW says in the media and for official appointments the time is usually given using the 24-hour clock.",
+       "topic": "Days, months, dates and telling the time"
+      },
+      {
+       "question": "What is '12:45 Uhr' in DW's standard 12-hour clock table?",
+       "kind": "choice",
+       "options": [
+        "Es ist Viertel vor eins.",
+        "Es ist Viertel nach zwölf.",
+        "Es ist halb eins.",
+        "Es ist ein Uhr."
+       ],
+       "answer": "Es ist Viertel vor eins.",
+       "explain": "12:45 is 15 minutes before one: Viertel vor eins.",
+       "topic": "Days, months, dates and telling the time"
+      },
+      {
+       "question": "Which preposition goes before months and seasons (e.g. '... August', '... Sommer')?",
+       "kind": "choice",
+       "options": [
+        "im",
+        "am",
+        "um",
+        "ab"
+       ],
+       "answer": "im",
+       "explain": "DW gives im + month or season: im August, im Sommer.",
+       "topic": "Days, months, dates and telling the time"
+      },
+      {
+       "question": "How is 'the 3rd of January' written in German ordinal words?",
+       "kind": "choice",
+       "options": [
+        "der dritte Januar",
+        "der dreite Januar",
+        "der dreiste Januar",
+        "der eins Januar"
+       ],
+       "answer": "der dritte Januar",
+       "explain": "DW lists dritte (3rd) as irregular alongside erste (1st) and siebte (7th).",
+       "topic": "Days, months, dates and telling the time"
+      },
+      {
+       "question": "What does 'vorgestern' mean?",
+       "kind": "choice",
+       "options": [
+        "The day before yesterday",
+        "Tomorrow",
+        "The day after tomorrow",
+        "Last week"
+       ],
+       "answer": "The day before yesterday",
+       "explain": "DW Deutschtrainer 16 defines vorgestern as the day before yesterday.",
+       "topic": "Days, months, dates and telling the time"
+      },
+      {
+       "question": "What does 'Können wir das verschieben?' mean?",
+       "kind": "choice",
+       "options": [
+        "Can we reschedule / change our plans?",
+        "Where is the exit?",
+        "What is your salary?",
+        "How do you spell that?"
+       ],
+       "answer": "Can we reschedule / change our plans?",
+       "explain": "DW Deutschtrainer 19 translates it as Can we change our plans?",
+       "topic": "Making, moving and cancelling appointments politely"
+      },
+      {
+       "question": "What does 'Mir ist etwas dazwischengekommen.' mean?",
+       "kind": "choice",
+       "options": [
+        "Something came up.",
+        "I am early.",
+        "I got the job.",
+        "I am on lunch break."
+       ],
+       "answer": "Something came up.",
+       "explain": "Exact translation from DW Deutschtrainer 19.",
+       "topic": "Making, moving and cancelling appointments politely"
+      },
+      {
+       "question": "Which phrase politely asks someone to speak more slowly?",
+       "kind": "choice",
+       "options": [
+        "Könnten Sie bitte etwas langsamer sprechen?",
+        "Sprechen Sie schnell!",
+        "Wo ist der Bahnhof?",
+        "Ich habe kein Handy."
+       ],
+       "answer": "Könnten Sie bitte etwas langsamer sprechen?",
+       "explain": "DW Ist die Stelle noch frei? gives Könnten Sie bitte etwas lauter/langsamer sprechen?",
+       "topic": "Making, moving and cancelling appointments politely"
+      },
+      {
+       "question": "What is the Konjunktiv II form of 'ich war' for polite requests?",
+       "kind": "choice",
+       "options": [
+        "ich wäre",
+        "ich wurde",
+        "ich hätte",
+        "ich konnte"
+       ],
+       "answer": "ich wäre",
+       "explain": "DW's comparison table maps ich war to ich wäre.",
+       "topic": "Making, moving and cancelling appointments politely"
+      },
+      {
+       "question": "What does 'Hinterlassen Sie bitte eine Nachricht.' mean?",
+       "kind": "choice",
+       "options": [
+        "Please leave a message.",
+        "Please sign here.",
+        "Please take a number.",
+        "Please close the door."
+       ],
+       "answer": "Please leave a message.",
+       "explain": "Exact line from DW Deutschtrainer 69.",
+       "topic": "Making, moving and cancelling appointments politely"
+      },
+      {
+       "question": "What punctuation separates the main clause and subordinate clause in a German indirect question?",
+       "kind": "choice",
+       "options": [
+        "A comma",
+        "A colon",
+        "No punctuation",
+        "A hyphen"
+       ],
+       "answer": "A comma",
+       "explain": "DW notes there is a comma between the main and subordinate clauses.",
+       "topic": "Short messages, polite emails and basic noun genders"
+      },
+      {
+       "question": "Which sign-off is warmer/informal ('kind regards')?",
+       "kind": "choice",
+       "options": [
+        "Liebe Grüße",
+        "Sehr geehrte Damen und Herren",
+        "Auf Wiederhören!",
+        "Mit freundlichen Grüßen"
+       ],
+       "answer": "Liebe Grüße",
+       "explain": "DW lists Liebe Grüße as kind regards.",
+       "topic": "Short messages, polite emails and basic noun genders"
+      },
+      {
+       "question": "What is the singular definite article for 'Brille' (eyeglasses)?",
+       "kind": "choice",
+       "options": [
+        "die",
+        "der",
+        "das",
+        "ein"
+       ],
+       "answer": "die",
+       "explain": "DW Was ist das? gives feminine die Brille, die Brillen.",
+       "topic": "Short messages, polite emails and basic noun genders"
+      },
+      {
+       "question": "What is the plural of 'das Buch' (book)?",
+       "kind": "choice",
+       "options": [
+        "die Bücher",
+        "die Buchs",
+        "das Bücher",
+        "der Bücher"
+       ],
+       "answer": "die Bücher",
+       "explain": "DW gives das Buch → die Bücher.",
+       "topic": "Short messages, polite emails and basic noun genders"
+      }
+     ],
+     "exam": {
+      "minutes": 25,
+      "passPercent": 70,
+      "retakeDays": 2,
+      "shuffle": true,
+      "count": 15
+     }
+    }
+   ]
+  }
+ ]
+}
