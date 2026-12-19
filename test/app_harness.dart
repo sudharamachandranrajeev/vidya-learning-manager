@@ -33,7 +33,13 @@ class AppHarness {
   Future<void> run({List<Override> overrides = const []}) async {
     await tester.pumpWidget(
       ProviderScope(
-        overrides: [...vidyaOverrides(session), ...overrides],
+        overrides: [
+          ...vidyaOverrides(session),
+          // Avoid spawning slow PowerShell/lsblk device checks (and their 15 s
+          // timeout timers) whenever a test opens Settings.
+          deviceFactsProvider.overrideWith((ref) async => const DeviceFacts()),
+          ...overrides,
+        ],
         retry: (_, _) => null,
         child: const VidyaApp(),
       ),
