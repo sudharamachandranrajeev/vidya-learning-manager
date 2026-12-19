@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Course library tab on Learn:** **Learn** now has two tabs — **My learning** and **Course library (30)** — so every built-in course is visible, searchable, grouped into 6 categories, and shows **Add** or **Open** with progress.
+
 ## 0.13.0 (2026-12-19)
 
 - **Withdrawn-plan notice (Gap D1):** if Udyoga withdraws a study plan after you added it, Home now shows a plain-English notice with a Dismiss button, and your local copy and progress stay untouched.
