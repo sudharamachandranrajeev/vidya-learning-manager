@@ -35,9 +35,9 @@ final savedPlayProvider = FutureProvider.family<SavedPlay?, String>((ref, id) {
 
 String _modeName(SavedPlay p) => p.isCheck ? 'Check' : 'Practice run';
 
-String _resultText(String result) => switch (result) {
+String _resultText(PracticeGame g, String result) => switch (result) {
   'win' => 'Every record matched the rules',
-  'lose' => 'A breach was hidden',
+  'lose' => g.loseText,
   _ => 'Some records differed from the rules',
 };
 
@@ -186,7 +186,7 @@ class _PracticeGamePageState extends ConsumerState<PracticeGamePage> {
                     children: [
                       if (s.needsBaseline)
                         Text(
-                          'Start with a short check of ${g.checkCases} made-up patients. It shows where you '
+                          'Start with a short check of ${g.checkCases} made-up ${g.casesWord}. It shows where you '
                           'are now, so it gives no hints. Practice runs come after it.',
                         )
                       else ...[
@@ -198,7 +198,7 @@ class _PracticeGamePageState extends ConsumerState<PracticeGamePage> {
                           ),
                         Text(
                           s.checkOpen
-                              ? 'A new check is ready. It uses patients you have not seen.'
+                              ? 'A new check is ready. It uses ${g.casesWord} you have not seen.'
                               : 'Next check after ${s.runsToCheck} more practice '
                                     '${s.runsToCheck == 1 ? 'run' : 'runs'}.',
                         ),
@@ -285,7 +285,7 @@ class _PracticeGamePageState extends ConsumerState<PracticeGamePage> {
                                 ),
                                 title: Text('${_modeName(p)} · ${niceDate(p.row.day)}'),
                                 subtitle: Text(
-                                  '${playScoreText(p.row.score, p.row.steps)}. ${_resultText(p.row.result)}.',
+                                  '${playScoreText(p.row.score, p.row.steps)}. ${_resultText(g, p.row.result)}.',
                                 ),
                               ),
                           ],
@@ -424,9 +424,9 @@ class _PracticeRunPageState extends ConsumerState<PracticeRunPage> {
       const SizedBox(height: 8),
       Text(
         p.isCheck
-            ? 'This check has ${s.cases.length} made-up patients and ${s.steps.length} choices. There are no '
+            ? 'This check has ${s.cases.length} made-up ${g.casesWord} and ${s.steps.length} choices. There are no '
                   'hints during a check: you see how you did at the end.'
-            : 'This run has ${s.cases.length} made-up patients and ${s.steps.length} choices. After each '
+            : 'This run has ${s.cases.length} made-up ${g.casesWord} and ${s.steps.length} choices. After each '
                   'choice you see what it changed, what the rules say, and why.',
       ),
       if (s.notes.isNotEmpty) ...[const SizedBox(height: 8), Text(s.notes)],
@@ -460,7 +460,7 @@ class _PracticeRunPageState extends ConsumerState<PracticeRunPage> {
   }
 
   /// The case's header and the steps of it already chosen.
-  List<Widget> _caseSoFar(SavedPlay p, PracticePlay play, PlayedStep at) {
+  List<Widget> _caseSoFar(PracticeGame g, SavedPlay p, PracticePlay play, PlayedStep at) {
     final s = p.scenario;
     final c = s.cases[at.caseIndex];
     final text = Theme.of(context).textTheme;
@@ -470,7 +470,7 @@ class _PracticeRunPageState extends ConsumerState<PracticeRunPage> {
       LinearProgressIndicator(value: play.chosen / play.steps.length),
       const SizedBox(height: 4),
       Text(
-        'Patient ${at.caseIndex + 1} of ${s.cases.length} · '
+        '${g.caseWord[0].toUpperCase()}${g.caseWord.substring(1)} ${at.caseIndex + 1} of ${s.cases.length} · '
         'choice ${index + 1} of ${play.steps.length}',
       ),
       const SizedBox(height: 12),
@@ -486,7 +486,7 @@ class _PracticeRunPageState extends ConsumerState<PracticeRunPage> {
   }
 
   List<Widget> _stepView(PracticeGame g, SavedPlay p, PracticePlay play, PlayedStep at) => [
-    ..._caseSoFar(p, play, at),
+    ..._caseSoFar(g, p, play, at),
     Card(
       child: Padding(
         padding: const EdgeInsets.all(16),
@@ -498,7 +498,7 @@ class _PracticeRunPageState extends ConsumerState<PracticeRunPage> {
       ),
     ),
     const SizedBox(height: 8),
-    const Text('What do you record?'),
+    Text(g.ask),
     const SizedBox(height: 8),
     for (final c in at.step.choices)
       Padding(
@@ -523,7 +523,7 @@ class _PracticeRunPageState extends ConsumerState<PracticeRunPage> {
     final last = at.isLastIn(p.scenario);
     final c = play.cases[at.caseIndex];
     return [
-      ..._caseSoFar(p, play, at),
+      ..._caseSoFar(g, p, play, at),
       Text(at.step.text),
       const SizedBox(height: 8),
       Card(

@@ -16,6 +16,7 @@ library;
 import 'package:brahma_core/brahma_core.dart';
 
 import 'practice.dart';
+import 'practice_people.dart';
 
 // ---- sources ----
 
@@ -448,49 +449,6 @@ const rttPrompts = [
 
 // ---- the cases ----
 
-/// A made-up patient: name and pronouns.
-class _Person {
-  const _Person(this.name, this.he, this.him, this.his);
-  final String name, he, him, his;
-  String get heCap => '${he[0].toUpperCase()}${he.substring(1)}';
-  String get hisCap => '${his[0].toUpperCase()}${his.substring(1)}';
-}
-
-const _surnames = [
-  'Abbott',
-  'Brennan',
-  'Cole',
-  'Dhillon',
-  'Edwards',
-  'Fraser',
-  'Gordon',
-  'Hussain',
-  'Ibrahim',
-  'Jenkins',
-  'Kowalski',
-  'Lynch',
-  'Mahmood',
-  'Nolan',
-  'Okafor',
-  'Pearce',
-  'Quinn',
-  'Rossi',
-  'Sandhu',
-  'Turner',
-  'Usman',
-  'Vance',
-  'Walsh',
-  'Yates',
-];
-
-_Person _person(SeededRandom r, String surname) {
-  final woman = r.nextBool();
-  final title = woman ? ['Mrs', 'Ms', 'Miss'][r.nextInt(3)] : 'Mr';
-  return woman
-      ? _Person('$title $surname', 'she', 'her', 'her')
-      : _Person('$title $surname', 'he', 'him', 'his');
-}
-
 String _d(String iso) => niceDate(iso);
 
 PracticeChoice _keep() => const PracticeChoice(id: 'keep', label: 'Keep the clock running', op: opKeep);
@@ -548,7 +506,7 @@ PracticeStep _step(
 );
 
 /// The e-RS referral that opens most cases.
-PracticeStep _eRs(SeededRandom r, _Person p, String d0, String service) => _step(
+PracticeStep _eRs(SeededRandom r, PracticePerson p, String d0, String service) => _step(
   r,
   'referral',
   'referral',
@@ -562,7 +520,7 @@ PracticeStep _eRs(SeededRandom r, _Person p, String d0, String service) => _step
 /// An admission for treatment, with the operation [gap] days later.
 PracticeStep _admitted(
   SeededRandom r,
-  _Person p,
+  PracticePerson p,
   String d,
   String what, {
   int gap = 1,
@@ -587,7 +545,7 @@ PracticeStep _admitted(
 }
 
 /// A first appointment where nothing changes the clock.
-PracticeStep _seen(SeededRandom r, _Person p, String d, String what) => _step(
+PracticeStep _seen(SeededRandom r, PracticePerson p, String d, String what) => _step(
   r,
   'seen',
   'attended',
@@ -597,7 +555,13 @@ PracticeStep _seen(SeededRandom r, _Person p, String d, String what) => _step(
   trace: 'sources-1-3.md line 58 (no pause)',
 );
 
-typedef _Template = PracticeCase Function(SeededRandom r, _Person p, String base, int branch, String id);
+typedef _Template = PracticeCase Function(
+  SeededRandom r,
+  PracticePerson p,
+  String base,
+  int branch,
+  String id,
+);
 
 /// Each case template with how many branches it has.
 final List<(String, int, _Template)> _templates = [
@@ -1089,7 +1053,7 @@ class RttClockGame extends PracticeGame {
   @override
   PracticeScenario generate(int seed, {required int cases}) {
     final r = SeededRandom(seed);
-    final names = r.shuffled(_surnames);
+    final names = r.shuffled(practiceSurnames);
     final picks = r.shuffled([for (var i = 0; i < _templates.length; i++) i]).take(cases).toList();
     return _scenario(seed, [
       for (final (k, i) in picks.indexed)
@@ -1100,7 +1064,7 @@ class RttClockGame extends PracticeGame {
   /// Every template in every branch, for the rule check.
   PracticeScenario everyCase(int seed) {
     final r = SeededRandom(seed);
-    final names = r.shuffled(_surnames);
+    final names = r.shuffled(practiceSurnames);
     var k = 0;
     return _scenario(seed, [
       for (var i = 0; i < _templates.length; i++)
@@ -1110,6 +1074,6 @@ class RttClockGame extends PracticeGame {
 
   PracticeCase _make(SeededRandom r, int template, int branch, String surname, String id) {
     final base = addDays('2026-01-05', r.between(0, 300));
-    return _templates[template].$3(r, _person(r, surname), base, branch, id);
+    return _templates[template].$3(r, practicePerson(r, surname), base, branch, id);
   }
 }

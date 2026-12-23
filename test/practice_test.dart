@@ -245,8 +245,9 @@ void main() {
     });
 
     test('the RTT clock is offered on the RTT and NHS administrator programs only', () {
-      expect(gamesFor('NHS referral to treatment (RTT) in depth').single.id, 'rtt-clock');
-      expect(gamesFor('NHS administrator (Band 2 to 4)').single.id, 'rtt-clock');
+      for (final p in ['NHS referral to treatment (RTT) in depth', 'NHS administrator (Band 2 to 4)']) {
+        expect(gamesFor(p).map((g) => g.id), contains('rtt-clock'));
+      }
       expect(gamesFor('Data analyst'), isEmpty);
       expect(practiceGame('rtt-clock'), isNotNull);
       expect(practiceGame('nope'), isNull);
