@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.14.0 (2026-12-23)
 
 - **New Home.** The course you studied last leads the page, with its progress, its next step and one **Continue** button. Beside it, **Today** lists what waits (check-in, reviews due, courses past due). Your other courses are small tiles with an arrow to go straight on. Then comes one list of suggestions. Each says why it is there, and the **X** (Not for me) puts it away for good.
 - **A calmer, more modern look.** Softer cards, one filled button that leads and tinted ones for the rest, a light phone menu, and two soft lights behind each page instead of the brush circle. Progress rings are easier to see in dark mode. A suggestion you put away fades while the rest close the gap. With reduced motion on, nothing moves.

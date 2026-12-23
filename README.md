@@ -40,6 +40,15 @@ progress. Status: **early test releases**. It needs no internet and no account.
   Courses with due dates, topics, study notes, skills and flashcards arrive in one go.
 - ▶️ **Continue learning** – Home opens with the course you studied last and one button to go on, then your other courses. Each course page shows the one thing to study next, with one tap to start
   it (a video picks up where you stopped, "Resume at 12:30").
+- 📚 **All courses** – your courses and the 30 that come with Vidya in one list, with search and
+  filters for category and progress.
+- ✨ **For you** – up to ten courses to take next: 40% like the ones you finished, 20% like the
+  ones you started, 20% to go with the ones you added and 20% new. Each says why it is there. The
+  choice is made on your device, with no AI. New free courses come in once a week, and a switch in
+  Settings turns that off.
+- 🎓 **Accreditations** – certifications, memberships, university and free courses and training
+  providers for the UK and Germany, each checked against its official page, with who awards it and
+  what it costs.
 - 📖 **Topic pages** – each topic holds its videos, articles, books, practice tasks and your own
   notes. Take its quiz: missed questions become flashcards by themselves. A practice task needs
   an evidence link (or a note) to be done, and goes into your portfolio in one tap.
@@ -88,6 +97,11 @@ an offer to rewrite or split it; it is never set aside on its own.
 ## 📸 Screenshots
 
 <table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/all-courses-light.png" alt="All courses" width="220"><br><sub>All courses</sub></td>
+    <td align="center"><img src="docs/screenshots/for-you-light.png" alt="For you" width="220"><br><sub>For you</sub></td>
+    <td align="center"><img src="docs/screenshots/accreditations-light.png" alt="Accreditations" width="220"><br><sub>Accreditations</sub></td>
+  </tr>
   <tr>
     <td align="center"><img src="docs/screenshots/home-light.png" alt="Home" width="220"><br><sub>Home</sub></td>
     <td align="center"><img src="docs/screenshots/review-light.png" alt="Flashcard review" width="220"><br><sub>Review</sub></td>
