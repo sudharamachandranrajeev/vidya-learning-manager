@@ -35,7 +35,7 @@ void main() {
     final app = AppHarness(tester)..desktop();
     await app.open();
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
 
     expect(find.text('My learning'), findsOneWidget);
     expect(find.text('Course library (30)'), findsOneWidget);

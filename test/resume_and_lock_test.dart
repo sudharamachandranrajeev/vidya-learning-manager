@@ -167,7 +167,7 @@ void main() {
     await app.open(seed: seedExam);
     Future<void> openTopic() async {
       await app.run(overrides: [examClockProvider.overrideWithValue(() => now)]);
-      await app.go('Learn');
+      await app.go('All courses');
       await app.tapText('Pottery certificate');
       await app.tap(find.text('Wheel work').last);
       await app.tap(find.text('Mock exam').last);
@@ -197,7 +197,7 @@ void main() {
     await app.open(seed: _seedCapstone);
     Future<void> openCourse() async {
       await app.run();
-      await app.go('Learn');
+      await app.go('All courses');
       await app.tapText('Apiary lead');
       await app.tapText('Hive leadership');
     }
@@ -262,7 +262,7 @@ void main() {
       );
     });
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Library assistant');
     await app.tap(find.text('Front desk').last);
     await app.tap(find.text('Returns').last);

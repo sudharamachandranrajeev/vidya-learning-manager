@@ -61,7 +61,7 @@ void main() {
     final app = AppHarness(tester)..phone();
     await app.open(seed: seedPlan);
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Pottery teacher');
     await app.tap(find.textContaining('Wheel basics for complete').last);
     await app.tap(find.text('Centering the clay on a fast wheel without it wobbling off').last);
@@ -98,7 +98,7 @@ void main() {
     await app.close();
   });
 
-  testWidgets('Home on a phone: the next-up card resumes a video, and the weekly target shows progress', (
+  testWidgets('on a phone: Home continues a part-watched video, and Progress shows the weekly target', (
     tester,
   ) async {
     final app = AppHarness(tester)..phone();
@@ -112,17 +112,18 @@ void main() {
       },
     );
     await app.run();
-    expect(find.text('Next up'), findsOneWidget);
-    expect(find.textContaining('A very long video title about centering'), findsOneWidget);
+    expect(find.text('Continue learning'), findsOneWidget);
+    expect(find.text('Pottery teacher'), findsOneWidget);
+    expect(find.textContaining('Next: A very long video title about centering'), findsOneWidget);
     expect(find.textContaining('Resume at 12:30'), findsOneWidget);
-    expect(find.widgetWithText(FilledButton, 'Resume'), findsOneWidget);
-    expect(find.text('Topic'), findsOneWidget);
+    await app.go('Progress');
     await tester.ensureVisible(find.textContaining('of 120 min this week'));
     expect(find.textContaining('of 120 min this week'), findsOneWidget);
     expect(tester.takeException(), isNull);
 
-    // One tap on Topic opens the topic page.
-    await app.tapText('Topic');
+    // A part-watched video is under way: one tap on Continue opens its topic.
+    await app.go('Home');
+    await app.tapText('Continue');
     expect(find.text('Why it matters'), findsOneWidget);
     expect(tester.takeException(), isNull);
     await app.close();
@@ -132,9 +133,12 @@ void main() {
     final app = AppHarness(tester)..phone();
     await app.open();
     await app.run();
-    expect(find.text('Next up'), findsOneWidget);
-    expect(find.textContaining('Nothing is waiting'), findsOneWidget);
+    expect(find.text('You are not enrolled in a course yet.'), findsOneWidget);
+    expect(find.text('Note what you learned'), findsOneWidget);
+    expect(find.byKey(const Key('today-past-due')), findsNothing);
     expect(tester.takeException(), isNull);
+    await app.tap(find.byKey(const Key('home-browse')));
+    expect(find.byKey(const ValueKey('library.search')), findsOneWidget);
     await app.close();
   });
 
@@ -159,7 +163,7 @@ void main() {
         ),
       ],
     );
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Glazes');
     await app.tapText('Mixing glazes safely');
     await app.tapText('Add questions');

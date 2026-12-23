@@ -76,7 +76,7 @@ void main() {
     final app = AppHarness(tester)..phone();
     await app.open(seed: seedScenario);
     await app.run(overrides: [examClockProvider.overrideWithValue(now)]);
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Library assistant');
     await app.tap(find.text('Front desk').last);
     await app.tap(find.text('Returns').last);
@@ -171,7 +171,7 @@ void main() {
     await app.open(seed: seedScenario);
     Future<void> openRunner() async {
       await app.run(overrides: [examClockProvider.overrideWithValue(() => now)]);
-      await app.go('Learn');
+      await app.go('All courses');
       await app.tapText('Library assistant');
       await app.tap(find.text('Front desk').last);
       await app.tap(find.text('Returns').last);

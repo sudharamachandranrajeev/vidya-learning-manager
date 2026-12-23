@@ -23,13 +23,18 @@ class Ring extends StatelessWidget {
     final c = color ?? Theme.of(context).colorScheme.primary;
     return TweenAnimationBuilder<double>(
       tween: Tween(end: value.clamp(0, 1)),
-      duration: _motion(context, 700),
-      curve: Curves.easeOutCubic,
+      duration: _motion(context, 500),
+      curve: Ease.out,
       builder: (context, v, _) => SizedBox(
         width: size,
         height: size,
         child: CustomPaint(
-          painter: _RingPainter(v, c, softFill(context), stroke),
+          painter: _RingPainter(
+            v,
+            c,
+            Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.13),
+            stroke,
+          ),
           child: Center(child: child),
         ),
       ),
@@ -49,8 +54,13 @@ class _RingPainter extends CustomPainter {
       ..style = PaintingStyle.stroke
       ..strokeWidth = stroke
       ..strokeCap = StrokeCap.round;
-    canvas.drawArc(rect, 0, math.pi * 2, false, p..color = track);
-    if (v > 0) canvas.drawArc(rect, -math.pi / 2, math.pi * 2 * v, false, p..color = color);
+    const top = -math.pi / 2, turn = math.pi * 2;
+    // A small gap parts the done arc from the rest, so the ring reads
+    // without relying on colour. It leaves room for the round line ends.
+    final gap = v <= 0 ? 0.0 : stroke * 1.6 / (rect.width / 2);
+    final left = turn * (1 - v) - 2 * gap;
+    if (left > 0) canvas.drawArc(rect, top + turn * v + gap, left, false, p..color = track);
+    if (v > 0) canvas.drawArc(rect, top, turn * v, false, p..color = color);
   }
 
   @override

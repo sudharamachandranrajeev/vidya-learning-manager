@@ -75,7 +75,7 @@ void main() {
     final app = AppHarness(tester)..phone();
     await app.open(seed: _seed);
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Approach: Example Trainer');
     expect(find.text('Job readiness'), findsOneWidget);
     expect(find.textContaining('1 of 3 essential covered'), findsOneWidget);
@@ -130,10 +130,11 @@ void main() {
     await app.close();
   });
 
-  testWidgets('Home shows the readiness card for the program with the nearest interview', (tester) async {
+  testWidgets('Progress shows the readiness card for the program with the nearest interview', (tester) async {
     final app = AppHarness(tester)..phone();
     await app.open(seed: _seed);
     await app.run();
+    await app.go('Progress');
     expect(find.byType(ReadinessCard), findsOneWidget);
     await tester.ensureVisible(find.byType(ReadinessCard));
     await tester.pump();
@@ -153,12 +154,13 @@ void main() {
     await app.close();
   });
 
-  testWidgets('no card on Home and an empty Readiness page without criteria', (tester) async {
+  testWidgets('no card on Progress and an empty Readiness page without criteria', (tester) async {
     final app = AppHarness(tester)..phone();
     await app.open(seed: (b) async => b.addProgram('Data analyst', '', today: today()));
     await app.run();
+    await app.go('Progress');
     expect(find.textContaining('Ready for'), findsNothing);
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Data analyst');
     expect(find.textContaining('Add the job\'s criteria'), findsOneWidget);
     await app.tapText('Job readiness');

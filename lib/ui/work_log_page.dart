@@ -163,10 +163,7 @@ class SuggestionTile extends ConsumerWidget {
             ),
             TextButton(
               key: Key('worklog-never-${s.id}'),
-              onPressed: () async {
-                await ref.mutate((x) => x.book.neverSuggestion(s.id, today: today()), report: false);
-                if (context.mounted) notify(context, 'Not suggested again.');
-              },
+              onPressed: () => neverWorkSuggestion(context, ref, s),
               child: const Text('Never'),
             ),
           ],
@@ -176,7 +173,13 @@ class SuggestionTile extends ConsumerWidget {
   }
 }
 
-/// Home's card: the first suggestion and a way to the rest. Nothing shows
+/// Puts [s] away for good.
+Future<void> neverWorkSuggestion(BuildContext context, WidgetRef ref, WorkSuggestion s) async {
+  await ref.mutate((x) => x.book.neverSuggestion(s.id, today: today()), report: false);
+  if (context.mounted) notify(context, 'Not suggested again.');
+}
+
+/// For you's card: the first suggestion and a way to the rest. Nothing shows
 /// when there is no log or nothing to suggest.
 class FromYourWorkCard extends ConsumerWidget {
   const FromYourWorkCard({super.key});

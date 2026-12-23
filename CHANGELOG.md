@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased
+
+- **New Home.** The course you studied last leads the page, with its progress, its next step and one **Continue** button. Beside it, **Today** lists what waits (check-in, reviews due, courses past due). Your other courses are small tiles with an arrow to go straight on. Then comes one list of suggestions. Each says why it is there, and the **X** (Not for me) puts it away for good.
+- **A calmer, more modern look.** Softer cards, one filled button that leads and tinted ones for the rest, a light phone menu, and two soft lights behind each page instead of the brush circle. Progress rings are easier to see in dark mode. A suggestion you put away fades while the rest close the gap. With reduced motion on, nothing moves.
+- **Shorter menu:** **Home**, **All courses** (was Learn), **For you** (was the Suggestion inbox) and **More**. Progress, Achievements, Review, Skills, Portfolio, Notes and Settings are under **More**. Nothing was removed.
+- **Progress** now also holds your level, quests, this week, job readiness, ready-by dates, career pathway and newest achievements, which were on Home.
+- **Suggestions look for themselves once a day**, on your device, with no network and no AI. Before, they only appeared after you tapped **Check rules**. Nothing is added until you tap.
+- **Not for me** now holds on all your synced devices, and choosing a career pathway suggests its next course straight away.
+- Changing your career pathway swaps its suggested course for the new pathway's.
+- Fixed: leaving a page straight after **Save** or **Add** no longer risks an unfinished save.
+- Fixed: on phones, a short note at the bottom of the screen no longer covers the menu, so the menu can be tapped straight away.
+
 ## 0.13.1 (2026-12-23)
 
 - **Practice game: Clinic scheduler.** On the **NHS administrator (Band 2 to 4)** and **NHS referral to treatment (RTT) in depth** program pages. Fill the last slot in made-up clinics from three waiting patients, then handle offers, cancellations, missed appointments and letters. Each result shows how long the patients waiting for a slot waited, and whether anyone went over 18 weeks who did not need to. The rules come from NHS England's National elective access policy, and each one names its section. Like RTT clock, it has a starting check, new cases every run, feedback after each choice, and a reflection you can save to your notes. Works offline, with no AI.

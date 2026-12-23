@@ -73,7 +73,7 @@ void main() {
     final app = AppHarness(tester)..desktop();
     await app.open(seed: (b) => b.importCurriculum(jobPlan(), today: today));
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Clinic clerk');
     await app.tapText('Detailed course for this job');
     expect(find.text('Make a plan with AI'), findsOneWidget);

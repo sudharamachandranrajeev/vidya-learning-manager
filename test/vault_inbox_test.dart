@@ -136,11 +136,68 @@ void main() {
     final pending = await book.pendingSuggestions();
     final first = pending.first;
     await book.rejectSuggestion(first.id, now: _now);
-    expect(
-      await book.refreshRuleSuggestions(today: _day, now: _now),
-      0,
-      reason: 'rejected never reappears',
+    await book.refreshRuleSuggestions(today: _day, now: _now);
+    final after = await book.pendingSuggestions();
+    expect(after.map((r) => r.id), isNot(contains(first.id)), reason: 'rejected never reappears');
+    // Only the pathway's next course may take its place.
+    final before = {for (final r in pending) r.id};
+    for (final r in after.where((r) => !before.contains(r.id))) {
+      expect(r.title, 'Add next pathway course: ${r.actionPayload}');
+      expect(pathById('G')!.courses, contains(r.actionPayload));
+    }
+    expect(await book.refreshRuleSuggestions(today: _day, now: _now), 0);
+  });
+
+  test('put away stays away when another device works the same suggestion out again', () async {
+    await book.setChosenPath(pathById('G'));
+    await book.refreshRuleSuggestions(today: _day, now: _now);
+    final first = (await book.pendingSuggestions()).first;
+    await book.rejectSuggestion(first.id, now: _now);
+    // What sync leaves when a device that had not seen the answer writes the
+    // same row later: pending again, and newer.
+    await book.save(
+      book.db.learnSuggestions,
+      first.copyWith(status: 'pending', updated: '2099-01-01'),
+      first.id,
     );
+    expect((await book.pendingSuggestions()).map((r) => r.id), isNot(contains(first.id)));
+    // One put away before answers had their own record gets one now.
+    await book.remove(book.db.prefs, answeredKey(first.id));
+    await book.save(book.db.learnSuggestions, first.copyWith(status: 'rejected'), first.id);
+    await book.refreshRuleSuggestions(today: _day, now: _now);
+    await book.save(
+      book.db.learnSuggestions,
+      first.copyWith(status: 'pending', updated: '2099-01-01'),
+      first.id,
+    );
+    expect((await book.pendingSuggestions()).map((r) => r.id), isNot(contains(first.id)));
+  });
+
+  test('the pathway moves past a course put away, and drops one added elsewhere', () async {
+    final path = pathById('G')!;
+    await book.setChosenPath(path);
+    await book.refreshRuleSuggestions(today: _day, now: _now);
+    final first = (await book.pendingSuggestions()).single;
+    await book.rejectSuggestion(first.id, now: _now);
+    await book.refreshRuleSuggestions(today: _day, now: _now);
+    final second = (await book.pendingSuggestions()).single;
+    expect(path.courses, contains(second.actionPayload));
+    expect(second.actionPayload, isNot(first.actionPayload));
+    await book.addProgram(second.actionPayload, '', today: _day);
+    expect(await book.pendingSuggestions(), isEmpty);
+  });
+
+  test('changing pathway swaps its suggestion, also when both share the course', () async {
+    for (final p in careerPaths) {
+      await book.setChosenPath(p);
+      await book.refreshRuleSuggestions(today: _day, now: _now);
+      final next = (await book.pendingSuggestions()).single;
+      expect(next.detail, 'Next stage on Path ${p.id}: ${p.title}.');
+      expect(p.courses, contains(next.actionPayload));
+      expect(await book.refreshRuleSuggestions(today: _day, now: _now), 0);
+    }
+    await book.setChosenPath(null);
+    expect(await book.pendingSuggestions(), isEmpty);
   });
 
   test('scrubForAi strips personal details and daily AI review never auto-applies', () async {
@@ -212,7 +269,10 @@ void main() {
       },
     );
     await app.run();
-    await app.tap(find.byKey(const Key('open-inbox')));
+    // The daily offline check already ran, so Home shows why each is there.
+    expect(find.text('Suggested for you'), findsOneWidget);
+    expect(find.textContaining('Next stage on Path G'), findsOneWidget);
+    await app.tap(find.byKey(const Key('open-for-you')));
     expect(find.byType(InboxPage), findsOneWidget);
     await app.tap(find.byKey(const Key('inbox-check-rules')));
     final pending = (await tester.runAsync(() => app.book.pendingSuggestions()))!;

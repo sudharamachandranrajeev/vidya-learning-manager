@@ -286,7 +286,7 @@ void main() {
       final app = AppHarness(tester)..desktop();
       await app.open(seed: seed);
       await app.run();
-      await app.go('Learn');
+      await app.go('All courses');
       await app.tapText('Clinic clerk');
       expect(find.text('For the job: Clinic clerk, Band 3'), findsOneWidget);
       await app.tapText('Weekly schedule');

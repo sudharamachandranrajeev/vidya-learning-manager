@@ -5,7 +5,7 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
-import 'package:brahma_core/brahma_core.dart' show today;
+import 'package:brahma_core/brahma_core.dart' show DeviceFacts, deviceFactsProvider, today;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vidya/app/app.dart';
@@ -86,9 +86,19 @@ void main() {
       final mode = dark ? 'dark' : 'light';
       await shot('home-$mode');
       if (!dark) {
-        for (final page in ['Learn', 'Progress', 'Achievements', 'Review', 'Skills', 'Portfolio', 'Notes']) {
+        for (final page in [
+          'All courses',
+          'For you',
+          'More',
+          'Progress',
+          'Achievements',
+          'Review',
+          'Skills',
+          'Portfolio',
+          'Notes',
+        ]) {
           await h.go(page);
-          await shot('${page.toLowerCase()}-$mode');
+          await shot('${page.toLowerCase().replaceAll(' ', '-')}-$mode');
         }
       }
       await h.close();
@@ -101,6 +111,8 @@ void main() {
     await tester.pumpWidget(app(h));
     await h.settle();
     await shot('home-desktop');
+    await h.go('More');
+    await shot('more-desktop');
     await h.go('Progress');
     await shot('progress-desktop');
     await h.close();
@@ -109,6 +121,69 @@ void main() {
 
   // The Clinic scheduler game on a phone, light and dark: the ready screen,
   // a slot, its feedback and the results. Only with VIDYA_SHOTS.
+  // Home with several courses and suggestions, as someone well into it sees it.
+  testWidgets('full home screenshots', skip: out == null, (tester) async {
+    await tester.runAsync(loadFonts);
+    debugDisableShadows = false;
+    final key = GlobalKey();
+    for (final wide in [true, false]) {
+      for (final dark in [false, true]) {
+        tester.platformDispatcher.platformBrightnessTestValue = dark ? Brightness.dark : Brightness.light;
+        final h = AppHarness(tester);
+        tester.view.physicalSize = wide ? const Size(2640, 1720) : const Size(780, 2900);
+        tester.view.devicePixelRatio = 2;
+        await h.open(
+          seed: (b) async {
+            await seedBook(b);
+            await b.setChosenPath(pathById('G'));
+            await seedLog(b);
+            for (final (name, topics, done) in [
+              (
+                'Clinic administration',
+                ['Clinic templates', 'Letters', 'Outcomes', 'Booking without double-booking'],
+                3,
+              ),
+              ('Clear writing at work', ['One idea per paragraph', 'Plain words', 'Subject lines'], 0),
+            ]) {
+              final c = await b.addCourse(name, today: '2026-10-01');
+              for (final t in topics) {
+                await b.addTopic(c, t);
+              }
+              final rows = await b.db.select(b.db.learnTopics).get();
+              for (final t in rows.where((r) => r.courseId == c && topics.take(done).contains(r.title))) {
+                await b.setTopicDone(t, true, today: '2026-10-02');
+              }
+            }
+          },
+        );
+        await tester.pumpWidget(
+          RepaintBoundary(
+            key: key,
+            child: ProviderScope(
+              overrides: vidyaOverrides(h.session),
+              retry: (_, _) => null,
+              child: const VidyaApp(),
+            ),
+          ),
+        );
+        await h.waitFor(find.byTooltip('Not for me'));
+        await h.settle();
+        final boundary = key.currentContext!.findRenderObject()! as RenderRepaintBoundary;
+        final bytes = await tester.runAsync(() async {
+          final image = await boundary.toImage(pixelRatio: 2);
+          return image.toByteData(format: ui.ImageByteFormat.png);
+        });
+        File('$out/full-home-${wide ? 'desktop' : 'phone'}-${dark ? 'dark' : 'light'}.png')
+          ..createSync(recursive: true)
+          ..writeAsBytesSync(bytes!.buffer.asUint8List());
+        await h.close();
+      }
+    }
+    tester.platformDispatcher.clearPlatformBrightnessTestValue();
+    tester.view.reset();
+    debugDisableShadows = true;
+  });
+
   testWidgets('clinic scheduler screenshots', skip: out == null, (tester) async {
     await tester.runAsync(loadFonts);
     debugDisableShadows = false;
@@ -154,7 +229,7 @@ void main() {
         ),
       );
       await h.settle();
-      await h.go('Learn');
+      await h.go('All courses');
       await h.tapText(program);
       await h.tap(find.byKey(const Key('practice-tile-clinic-scheduler')));
       await shot('1-game');
@@ -219,15 +294,15 @@ void main() {
       );
       await h.settle();
       final mode = dark ? 'dark' : 'light';
-      await tester.ensureVisible(find.byKey(const ValueKey('check-in-field')));
-      await h.settle();
-      await shot('home-checkin-$mode');
+      await h.tap(find.byKey(const Key('today-check-in')));
+      await shot('checkin-$mode');
+      await h.go('Progress');
       await tester.ensureVisible(find.text('See the route'));
       await h.settle();
       await h.tapText('See the route');
       await shot('pathway-$mode');
-      await tester.pageBack();
-      await h.settle();
+      await h.go('Home');
+      await h.tap(find.byKey(const Key('today-check-in')));
       await tester.ensureVisible(find.text('Weekly review'));
       await h.settle();
       await h.tapText('Weekly review');
@@ -304,7 +379,11 @@ void main() {
           RepaintBoundary(
             key: key,
             child: ProviderScope(
-              overrides: vidyaOverrides(h.session),
+              overrides: [
+                ...vidyaOverrides(h.session),
+                // Settings checks the device, with a 15-second limit.
+                deviceFactsProvider.overrideWith((ref) async => const DeviceFacts()),
+              ],
               retry: (_, _) => null,
               child: const VidyaApp(),
             ),
@@ -312,9 +391,14 @@ void main() {
         );
         await h.settle();
         final tag = '$form-${dark ? 'dark' : 'light'}';
-        await tester.ensureVisible(find.byKey(const Key('worklog-home')));
+        await tester.ensureVisible(find.byKey(const Key('home-suggested')));
         await h.settle();
         await shot('home-$tag');
+        await h.go('For you');
+        // The work log loads from the disk; a busy computer needs longer.
+        for (var i = 0; i < 20 && find.byKey(const Key('worklog-see-all')).evaluate().isEmpty; i++) {
+          await h.settle();
+        }
         await h.tap(find.byKey(const Key('worklog-see-all')));
         await shot('page-$tag');
         await tester.ensureVisible(find.byKey(const Key('worklog-milestones')));
@@ -326,7 +410,7 @@ void main() {
         await tester.ensureVisible(find.byKey(const Key('worklog-settings')));
         await h.settle();
         await shot('settings-$tag');
-        await h.go('Learn');
+        await h.go('All courses');
         await h.tapText('Band 4 admin');
         await h.tap(find.byKey(const Key('framework-tile')));
         await tester.ensureVisible(find.byKey(const Key('framework-work-communication')));

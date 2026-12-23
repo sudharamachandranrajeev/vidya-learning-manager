@@ -90,8 +90,10 @@ Future<void> templateDialog(BuildContext context, WidgetRef ref) async {
 
 /// Adds every module of a built-in course; they merge into one program.
 Future<void> addBuiltInCourse(BuildContext context, WidgetRef ref, BuiltInCourse b) async {
+  // The page may close while the course loads.
+  final app = ProviderScope.containerOf(context, listen: false);
   final plans = await loadBuiltIn(b, rootBundle.loadString);
-  await ref.mutate((s) async {
+  await app.mutate((s) async {
     // Modules merge by program title into one program.
     for (final p in plans) {
       await s.book.importCurriculum(p, today: today());
@@ -384,7 +386,7 @@ Future<void> weekTargetDialog(BuildContext context, WidgetRef ref, int current) 
     title: 'Weekly time target',
     fields: (setState) => [
       const Text(
-        'How much study a week feels right. Home shows how far you are since Monday; '
+        'How much study a week feels right. Progress shows how far you are since Monday; '
         'a quiet week costs nothing. A plan\'s ready-by check counts these hours '
         '(3.5 h a week when no target is set).',
       ),

@@ -27,7 +27,7 @@ void main() {
     await app.run();
     tester.platformDispatcher.textScaleFactorTestValue = 2;
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Clinic team lead');
     await app.tap(find.byKey(const Key('framework-tile')));
     expect(tester.takeException(), isNull, reason: 'the program page and its tile');

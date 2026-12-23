@@ -17,7 +17,7 @@ import '../domain/review.dart';
 import '../domain/stats.dart';
 import '../domain/time_fit.dart';
 import '../domain/udyoga_link.dart';
-import '../ui/hints.dart';
+import 'modules.dart' show guideTexts;
 import 'session.dart';
 
 /// The open session; main() overrides this before the first frame.
@@ -31,7 +31,7 @@ List<Override> vidyaOverrides(AppSession session, {AppUpdater? updater, TitleRea
   if (linkReader != null) linkReaderProvider.overrideWithValue(linkReader),
   coreSessionProvider.overrideWithValue(session),
   appIdentityProvider.overrideWithValue(vidyaIdentity),
-  hintTextsProvider.overrideWithValue({...coreHints, ...vidyaHints}),
+  hintTextsProvider.overrideWithValue({...coreHints, ...guideTexts}),
   sentinelChecksProvider.overrideWithValue([...coreChecks, lockCheck]),
 ];
 
@@ -123,6 +123,13 @@ final progressReporterProvider = Provider<ProgressReporter>((ref) {
 });
 
 extension Mutate on WidgetRef {
+  /// [MutateIn.mutate] from a widget. The page may close while the write
+  /// runs, so nothing here uses the widget afterwards.
+  Future<T> mutate<T>(Future<T> Function(AppSession s) write, {bool report = true}) =>
+      ProviderScope.containerOf(context, listen: false).mutate(write, report: report);
+}
+
+extension MutateIn on ProviderContainer {
   /// Runs a write, refreshes the screens, queues a sync, and unlocks any
   /// achievement the write earned. Progress for Udyoga follows through the
   /// reporter; a review grade passes [report] false, as the session's end
@@ -133,7 +140,8 @@ extension Mutate on WidgetRef {
     final fresh = await s.book.unlockNew(today());
     if (fresh.isNotEmpty) read(celebrationsProvider.notifier).add(fresh);
     if (report) unawaited(read(progressReporterProvider).request());
-    changed();
+    read(revisionProvider.notifier).bump();
+    read(syncProvider.notifier).soon();
     return result;
   }
 }

@@ -1,11 +1,12 @@
 import 'package:brahma_core/brahma_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:toastification/toastification.dart';
 
 import 'app/app.dart';
+import 'app/modules.dart';
 import 'app/providers.dart';
 import 'app/session.dart';
-import 'ui/hints.dart';
 import 'ui/zen.dart';
 
 /// Vidya as the Brahma suite app hosts it.
@@ -15,11 +16,16 @@ final vidyaSuite = SuiteApp(
   icon: Icons.school_outlined,
   open: AppSession.open,
   overrides: (s) => [sessionProvider.overrideWithValue(s as AppSession)],
-  hints: vidyaHints,
+  hints: guideTexts,
   theme: (_, b) => vidyaTheme(b),
   home: (onHome) => VidyaHome(onHome: onHome),
   builder: (context, child) => Backdrop(
-    child: KitShadBridge(fontFamily: bodyFont, child: child ?? const SizedBox.shrink()),
+    child: MenuShown(
+      child: ToastificationConfigProvider(
+        config: const ToastificationConfig(marginBuilder: toastMargin),
+        child: KitShadBridge(fontFamily: bodyFont, child: child ?? const SizedBox.shrink()),
+      ),
+    ),
   ),
   summary: (_) => const _Summary(),
 );

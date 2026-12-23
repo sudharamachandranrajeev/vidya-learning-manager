@@ -84,7 +84,7 @@ void main() {
     final app = AppHarness(tester)..desktop();
     await app.open(seed: _seed);
     await app.run(overrides: _noAudio());
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Apiary lead');
     await app.tapText('Hive leadership');
     expect(find.text('Capstone'), findsOneWidget);
@@ -159,7 +159,7 @@ void main() {
     final app = AppHarness(tester)..phone();
     await app.open(seed: _seed);
     await app.run(overrides: _noAudio());
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Apiary lead');
     await app.tapText('Hive leadership');
     await app.tapText('Inspections');

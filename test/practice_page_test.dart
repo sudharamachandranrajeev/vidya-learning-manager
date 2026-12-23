@@ -36,7 +36,7 @@ void main() {
     final app = AppHarness(tester)..desktop();
     await app.open(seed: seed);
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Data analyst');
     expect(find.byKey(const Key('practice-tile-rtt-clock')), findsNothing);
     await app.close();
@@ -48,7 +48,7 @@ void main() {
     final app = AppHarness(tester)..phone();
     await app.open(seed: seed);
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText(rtt);
     await app.tap(find.byKey(const Key('practice-tile-rtt-clock')));
     expect(find.text('No finished runs yet.'), findsOneWidget);
@@ -79,7 +79,7 @@ void main() {
     // The app closes and opens again: the run can be continued.
     await tester.pumpWidget(const SizedBox());
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText(rtt);
     await app.tap(find.byKey(const Key('practice-tile-rtt-clock')));
     expect(find.textContaining('1 of ${run.stepCount} choices made'), findsOneWidget);
@@ -126,7 +126,7 @@ void main() {
     final app = AppHarness(tester)..desktop();
     await app.open(seed: seed);
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText(rtt);
     await app.tap(find.byKey(const Key('practice-tile-rtt-clock')));
     await app.tap(find.text('Take the starting check'));

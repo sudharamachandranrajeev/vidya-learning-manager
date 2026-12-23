@@ -12,6 +12,7 @@ import 'package:drift/drift.dart';
 
 import '../db/database.dart';
 import 'book.dart';
+import 'inbox.dart';
 import 'daily.dart';
 import 'study_items.dart' show isPlanNote;
 
@@ -131,9 +132,7 @@ extension LearningVault on LearningBook {
   /// (`id = 'vidya'`), skipping the write when nothing changed.
   Future<void> publishTodaySummary({required String today, required String now}) async {
     final s = await stats(today);
-    final pendingInbox = (await (db.select(
-      db.learnSuggestions,
-    )..where((r) => r.deleted.not() & r.status.equals('pending'))).get()).length;
+    final pendingInbox = (await pendingSuggestions()).length;
     final learnedToday = learnedOn(s.notes, today).length;
     final weak = weakTopics(s);
     final items = <TodayItem>[
@@ -150,7 +149,7 @@ extension LearningVault on LearningBook {
         ),
       if (pendingInbox > 0)
         (
-          label: '$pendingInbox suggestion${pendingInbox == 1 ? '' : 's'} waiting in Inbox',
+          label: '$pendingInbox suggestion${pendingInbox == 1 ? '' : 's'} waiting under For you',
           detail: 'Review and approve or reject',
           urgent: false,
         ),

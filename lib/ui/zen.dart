@@ -4,13 +4,13 @@ import 'package:ui_kit/ui_kit.dart' hide Backdrop;
 
 // The shared motion and components come from the ui_kit package
 // (pariksha-interview-kit), painted in moss and clay through Vidya's
-// KitPalette. Pages import them from here; Vidya keeps its own ensō
-// Backdrop.
+// KitPalette. Pages import them from here; Vidya keeps its own Backdrop.
 export 'package:ui_kit/ui_kit.dart' hide Backdrop, Glow, kitBackdrop;
 
-// Vidya's look: washi paper and stone, with moss and clay for accent. Soft
-// edges, hairline borders, almost no shadow, slow short motion, and a faint
-// ensō drawn behind every page. Reduced motion is respected throughout.
+// Vidya's look, "Still water": warm paper and stone, with moss and clay for
+// accent. Rounded cards with a hairline and soft depth, one filled button that
+// leads and tinted ones for the rest, short fluid motion, and two soft lights
+// behind every page. Reduced motion is respected throughout.
 
 const moss = Color(0xFF4F7C68);
 const clay = Color(0xFFB5835A);
@@ -40,7 +40,7 @@ const vidyaLight = KitPalette(
   hairline: Color(0xFFE2DDD0),
   text: stone,
   heading: stone,
-  muted: Color(0xFF68716B),
+  muted: Color(0xFF626B65),
   primary: moss,
 );
 
@@ -60,20 +60,28 @@ const vidyaDark = KitPalette(
   primary: Color(0xFF8DB9A2),
 );
 
+/// The second voice: a tinted fill and a label that reads on it, for buttons
+/// that repeat down a list and the page the menu is on.
+Color softTint(KitPalette p) => Color.alphaBlend(p.primary.withValues(alpha: 0.13), p.card);
+Color softLabel(KitPalette p) => Color.lerp(p.text, p.primary, 0.7)!;
+
 KitPalette vidyaKit(Brightness b) => b == Brightness.dark ? vidyaDark : vidyaLight;
 
 ThemeData vidyaTheme(Brightness b) {
   final dark = b == Brightness.dark;
   final base = buildTheme(b, seed: moss, accent: clay);
+  final kit = vidyaKit(b);
   final scheme = base.colorScheme.copyWith(
     primary: dark ? const Color(0xFF8DB9A2) : moss,
     onPrimary: dark ? const Color(0xFF10201A) : Colors.white,
+    secondaryContainer: softTint(kit),
+    onSecondaryContainer: softLabel(kit),
     tertiary: clay,
     surface: dark ? const Color(0xFF151C18) : const Color(0xFFFBF9F4),
     surfaceContainerLow: dark ? const Color(0xFF18211C) : const Color(0xFFFBF9F4),
     surfaceContainerHighest: dark ? const Color(0xFF222C26) : const Color(0xFFEDE9DE),
     onSurface: dark ? const Color(0xFFE7EAE4) : stone,
-    onSurfaceVariant: dark ? const Color(0xFFA3ADA6) : const Color(0xFF68716B),
+    onSurfaceVariant: dark ? const Color(0xFFA3ADA6) : const Color(0xFF626B65),
   );
   final text = base.textTheme.apply(
     fontFamily: bodyFont,
@@ -84,8 +92,8 @@ ThemeData vidyaTheme(Brightness b) {
       s?.copyWith(fontFamily: headingFont, fontWeight: w, letterSpacing: spacing);
   final type = text.copyWith(
     displaySmall: heading(text.displaySmall, FontWeight.w500, -0.6),
-    headlineMedium: heading(text.headlineMedium, FontWeight.w500, -0.5),
-    headlineSmall: heading(text.headlineSmall, FontWeight.w500),
+    headlineMedium: heading(text.headlineMedium, FontWeight.w700, -0.8),
+    headlineSmall: heading(text.headlineSmall, FontWeight.w700, -0.5),
     titleLarge: heading(text.titleLarge, FontWeight.w600),
     titleMedium: text.titleMedium?.copyWith(fontWeight: FontWeight.w600),
     bodyLarge: text.bodyLarge?.copyWith(height: 1.55),
@@ -116,7 +124,9 @@ ThemeData vidyaTheme(Brightness b) {
     cardTheme: CardThemeData(
       color: scheme.surfaceContainerLow,
       surfaceTintColor: Colors.transparent,
-      elevation: 0,
+      // Soft depth by day; at night the hairline does the work.
+      elevation: dark ? 0 : 1,
+      shadowColor: stone.withValues(alpha: 0.3),
       margin: EdgeInsets.zero,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(24),
@@ -160,23 +170,23 @@ ThemeData vidyaTheme(Brightness b) {
       focusedBorder: field(scheme.primary, 1.6),
     ),
     navigationBarTheme: NavigationBarThemeData(
-      backgroundColor: dark ? const Color(0xFF212B25) : stone,
+      backgroundColor: dark ? const Color(0xFF212B25) : kit.surface,
       surfaceTintColor: Colors.transparent,
-      indicatorColor: moss,
+      indicatorColor: softTint(kit),
       indicatorShape: stadium,
       elevation: 0,
       height: 64,
       labelBehavior: NavigationDestinationLabelBehavior.alwaysHide,
       iconTheme: WidgetStateProperty.resolveWith(
-        (s) => IconThemeData(color: s.contains(WidgetState.selected) ? Colors.white : Colors.white70),
+        (s) => IconThemeData(color: s.contains(WidgetState.selected) ? softLabel(kit) : kit.muted),
       ),
     ),
     navigationRailTheme: NavigationRailThemeData(
       backgroundColor: Colors.transparent,
-      indicatorColor: scheme.primary.withValues(alpha: 0.18),
+      indicatorColor: softTint(kit),
       indicatorShape: stadium,
       selectedIconTheme: IconThemeData(color: scheme.primary),
-      selectedLabelTextStyle: type.labelLarge?.copyWith(color: scheme.primary),
+      selectedLabelTextStyle: type.labelLarge?.copyWith(color: softLabel(kit)),
       unselectedLabelTextStyle: type.labelLarge?.copyWith(color: scheme.onSurfaceVariant),
     ),
     dialogTheme: DialogThemeData(
@@ -206,71 +216,48 @@ ThemeData vidyaTheme(Brightness b) {
       borderRadius: BorderRadius.circular(8),
     ),
     sliderTheme: base.sliderTheme.copyWith(trackHeight: 4),
-    extensions: [vidyaKit(b)],
+    extensions: [kit],
     // Pushed pages rise into place. Each of Vidya's pages already brings
-    // its own ensō Backdrop, so the transition adds none.
+    // its own Backdrop, so the transition adds none.
     pageTransitionsTheme: PageTransitionsTheme(
       builders: RisePageTransitionsBuilder.everywhere(const RisePageTransitionsBuilder(backdrop: null)),
     ),
   );
 }
 
-/// The canvas: warm paper (or night stone) with an ensō, the open brush
-/// circle, drawn very faintly in the corner.
+/// The canvas: warm paper (or night stone) under two soft lights, moss from
+/// the top corner and clay from the bottom one.
 class Backdrop extends StatelessWidget {
   const Backdrop({super.key, required this.child});
   final Widget child;
 
   @override
   Widget build(BuildContext context) {
-    final dark = isDark(context);
+    final p = KitPalette.of(context);
+    Widget light(Alignment at, Color c) => Positioned.fill(
+      child: IgnorePointer(
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: RadialGradient(center: at, radius: 0.9, colors: [c, c.withValues(alpha: 0)]),
+          ),
+        ),
+      ),
+    );
     return DecoratedBox(
       decoration: BoxDecoration(
         gradient: LinearGradient(
           begin: Alignment.topCenter,
           end: Alignment.bottomCenter,
-          colors: dark ? const [Color(0xFF111713), Color(0xFF0C110E)] : const [paper, Color(0xFFEFEBDF)],
+          colors: [p.top, p.bottom],
         ),
       ),
       child: Stack(
         children: [
-          Positioned(
-            top: -140,
-            right: -140,
-            child: IgnorePointer(
-              child: CustomPaint(
-                size: const Size(460, 460),
-                painter: _Enso(moss.withValues(alpha: dark ? 0.12 : 0.09)),
-              ),
-            ),
-          ),
+          light(Alignment.topRight, p.glow),
+          light(Alignment.bottomLeft, p.glow2),
           Positioned.fill(child: child),
         ],
       ),
     );
   }
-}
-
-class _Enso extends CustomPainter {
-  _Enso(this.color);
-  final Color color;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final r = size.width / 2 - 20;
-    canvas.drawArc(
-      Rect.fromCircle(center: size.center(Offset.zero), radius: r),
-      -1.2,
-      5.4,
-      false,
-      Paint()
-        ..color = color
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 34
-        ..strokeCap = StrokeCap.round,
-    );
-  }
-
-  @override
-  bool shouldRepaint(_Enso old) => old.color != color;
 }

@@ -62,7 +62,7 @@ void main() {
       final app = AppHarness(tester)..phone();
       await app.open(seed: seedExam);
       await app.run(overrides: [examClockProvider.overrideWithValue(() => now)]);
-      await app.go('Learn');
+      await app.go('All courses');
       await app.tapText('Pottery certificate');
       await app.tap(find.text('Wheel work').last);
       await app.tap(find.text('Mock exam').last);
@@ -131,7 +131,7 @@ void main() {
     final app = AppHarness(tester)..phone();
     await app.open(seed: seedExam);
     await app.run(overrides: [examClockProvider.overrideWithValue(() => now)]);
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Pottery certificate');
     await app.tap(find.text('Wheel work').last);
     await app.tap(find.text('Mock exam').last);
@@ -168,7 +168,7 @@ void main() {
     final app = AppHarness(tester)..phone();
     await app.open(seed: seedExam);
     await app.run(overrides: [examClockProvider.overrideWithValue(() => now)]);
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Pottery certificate');
     await app.tap(find.text('Wheel work').last);
     await app.tap(find.text('Mock exam').last);
@@ -194,7 +194,7 @@ void main() {
     await app.open(seed: seedExam);
     Future<void> openExam() async {
       await app.run(overrides: [examClockProvider.overrideWithValue(() => now)]);
-      await app.go('Learn');
+      await app.go('All courses');
       await app.tapText('Pottery certificate');
       await app.tap(find.text('Wheel work').last);
       await app.tap(find.text('Mock exam').last);

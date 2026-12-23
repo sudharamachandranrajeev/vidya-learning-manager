@@ -24,15 +24,23 @@ import 'ready_by_card.dart';
 import 'resource_search.dart';
 import 'zen.dart';
 
+Future<void> openCourses(BuildContext context, {bool library = false}) => Navigator.of(context).push(
+  MaterialPageRoute(
+    builder: (_) => Backdrop(child: LearnPage(library: library)),
+  ),
+);
+
+/// [library] opens it on the Course library tab.
 class LearnPage extends ConsumerStatefulWidget {
-  const LearnPage({super.key});
+  const LearnPage({super.key, this.library = false});
+  final bool library;
 
   @override
   ConsumerState<LearnPage> createState() => _LearnPageState();
 }
 
 class _LearnPageState extends ConsumerState<LearnPage> {
-  var _tab = 0;
+  late var _tab = widget.library ? 1 : 0;
   final _query = TextEditingController();
   String? _category;
   String? _adding;
@@ -55,7 +63,7 @@ class _LearnPageState extends ConsumerState<LearnPage> {
 
   @override
   Widget build(BuildContext context) => PageScaffold(
-    title: 'Learn',
+    title: 'All courses',
     banner: 'page.learn',
     actions: [
       HintIconButton(

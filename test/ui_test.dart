@@ -18,7 +18,9 @@ import 'seed.dart';
 /// Smoke tests: every page builds, with and without data, on phone and
 /// desktop widths, without throwing or overflowing; and the main flows.
 void main() {
-  final pages = [for (final d in allDestinations) d.label];
+  final pages = [
+    for (final d in [...allDestinations, ...moreScreens]) d.label,
+  ];
 
   testWidgets('every page builds on a desktop window, empty and with data', (tester) async {
     for (final seeded in [false, true]) {
@@ -48,7 +50,7 @@ void main() {
     final app = AppHarness(tester)..desktop();
     await app.open();
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Use a template');
     await app.tapText('Software engineer');
     expect(find.text('Software engineer'), findsOneWidget);
@@ -69,6 +71,7 @@ void main() {
       },
     );
     await app.run();
+    await app.go('Progress');
     expect(find.text('Interview readiness'), findsOneWidget);
     await app.tapText('Rehearse 1');
     expect(find.textContaining('Tell your story: Fixture story'), findsOneWidget);
@@ -81,7 +84,7 @@ void main() {
     final app = AppHarness(tester)..desktop();
     await app.open();
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Import a plan');
     expect(find.text('Copy AI prompt'), findsOneWidget);
     await app.enter('AI reply', 'not a plan');
@@ -123,7 +126,7 @@ void main() {
         ),
       ],
     );
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Import a plan');
     await app.tapText('Make it with AI');
     expect(find.text('Written by: ${HelpAi.openai.label}'), findsOneWidget);
@@ -298,16 +301,16 @@ void main() {
     await app.open(seed: seedBook);
     await app.run();
     await app.go('Home');
-    expect(find.text('day streak'), findsNothing);
+    expect(find.textContaining('unbroken for'), findsNothing);
     await app.go('Progress');
+    expect(find.text('day streak'), findsNothing);
     expect(find.text('Streak'), findsNothing);
     // What the Settings switch does.
     final scope = ProviderScope.containerOf(tester.element(find.byType(VidyaApp)));
     await tester.runAsync(() => scope.read(showStreaksProvider.notifier).set(true));
     await app.settle();
-    await app.go('Home');
-    expect(find.text('day streak'), findsOneWidget);
     await app.go('Progress');
+    expect(find.text('day streak'), findsOneWidget);
     expect(find.text('Streak'), findsOneWidget);
     await app.close();
   });

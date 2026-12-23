@@ -3,36 +3,34 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../app/providers.dart';
-import '../db/database.dart';
-import '../domain/achievements.dart';
-import '../domain/next_up.dart';
+import '../domain/built_in.dart';
+import '../domain/continue_learning.dart';
+import '../domain/daily.dart';
 import '../domain/stats.dart';
-import '../domain/udyoga_link.dart';
+import '../domain/next_up.dart';
+import '../domain/time_fit.dart';
 import 'charts.dart';
-import 'common.dart';
 import 'course_page.dart';
 import 'daily_pages.dart';
 import 'dialogs.dart';
 import 'focus_page.dart';
 import 'inbox_page.dart';
-import 'next_up_card.dart';
-import 'notes_page.dart';
-import 'pathway_page.dart';
-import 'readiness_page.dart';
+import 'learn_page.dart';
+import 'offered_plans.dart';
 import 'ready_by_card.dart';
 import 'review_page.dart';
-import 'work_log_page.dart';
+import 'soft.dart';
+import 'suggested.dart';
+import 'topic_page.dart';
 import 'zen.dart';
 
 String _greeting() {
   final h = DateTime.now().hour;
-  return h < 5
-      ? 'Rest well'
-      : h < 12
-      ? 'Good morning'
-      : h < 18
-      ? 'Good afternoon'
-      : 'Good evening';
+  return switch (h) {
+    >= 5 && < 12 => 'Good morning',
+    >= 12 && < 18 => 'Good afternoon',
+    _ => 'Good evening',
+  };
 }
 
 class HomePage extends ConsumerWidget {
@@ -64,6 +62,9 @@ class HomePage extends ConsumerWidget {
   );
 }
 
+/// Between the tiles.
+const _gap = 16.0;
+
 class _Body extends ConsumerWidget {
   const _Body(this.s);
   final Stats s;
@@ -72,22 +73,16 @@ class _Body extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final t = Theme.of(context).textTheme;
     final streaks = ref.watch(showStreaksProvider).value ?? false;
-    final unlocks = [...(ref.watch(unlocksProvider).value ?? const <Unlock>[])]
-      ..sort((a, b) => b.day.compareTo(a.day));
-    final byKey = {for (final a in achievements) a.key: a};
-    final target = ref.watch(weekTargetProvider).value ?? 0;
-    final sinceMonday = minutesThisWeek(s.sessions, s.today);
-    final week = s.lastWeek;
-    const days = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
-    final labels = [
-      for (var i = 6; i >= 0; i--) days[DateTime.parse('${addDays(s.today, -i)}T00:00:00').weekday - 1],
-    ];
+    final read = ref.watch(itemsProvider);
+    // Without the materials, the courses and Today still show.
+    final items = read.value ?? (read.hasError ? const [] : null);
+    final enrolled = items == null ? null : continueLearning(s, items);
     return ListView(
       padding: EdgeInsets.fromLTRB(16, 8, 16, 96 + MediaQuery.paddingOf(context).bottom),
       children: [
         Center(
           child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 1000),
+            constraints: const BoxConstraints(maxWidth: 1040),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
@@ -97,109 +92,24 @@ class _Body extends ConsumerWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text('${_greeting()}.', style: t.headlineMedium),
+                        Text(_greeting(), style: t.headlineMedium),
                         const SizedBox(height: 4),
                         Text(
-                          !streaks || s.streak == 0
-                              ? 'One small step is enough to begin.'
-                              : 'Unhurried, and unbroken for ${s.streak} ${s.streak == 1 ? 'day' : 'days'}.',
+                          streaks && s.streak > 0
+                              ? 'Unhurried, and unbroken for ${s.streak} ${s.streak == 1 ? 'day' : 'days'}.'
+                              : enrolled != null && enrolled.any((e) => e.started)
+                              ? 'Pick up where you left off.'
+                              : 'One small step is enough to begin.',
                           style: t.bodyLarge?.copyWith(color: muted(context)),
                         ),
                       ],
                     ),
                   ),
                 ),
-                const _OfferedPlans(),
-                const BlurFadeIn(index: 1, child: AcrossBrahmaTodayCard()),
-                const BlurFadeIn(index: 1, child: NextUpCard()),
-                const BlurFadeIn(index: 1, child: CheckInCard()),
-                const BlurFadeIn(index: 1, child: InboxHomeCard()),
-                const BlurFadeIn(index: 1, child: FromYourWorkCard()),
-                const BlurFadeIn(index: 2, child: PathwayHomeCard()),
-                const BlurFadeIn(index: 2, child: ReadinessCard()),
-                const BlurFadeIn(index: 2, child: ReadyByHomeCard()),
-                BlurFadeIn(index: 3, child: _LevelCard(s, streaks: streaks)),
-                const SizedBox(height: 16),
-                BlurFadeIn(index: 4, child: _Quests(s)),
-                const SizedBox(height: 16),
-                SectionCard(
-                  title: 'This week',
-                  trailing: Text(
-                    minutesText(week.fold(0, (a, b) => a + b)),
-                    style: t.bodyMedium?.copyWith(color: muted(context)),
-                  ),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      BarChart(values: week, labels: labels, unit: ' min', height: 90),
-                      const SizedBox(height: 12),
-                      if (target > 0) ...[
-                        LinearProgressIndicator(value: (sinceMonday / target).clamp(0, 1).toDouble()),
-                        const SizedBox(height: 6),
-                        Row(
-                          children: [
-                            Expanded(
-                              child: Text(
-                                weekTargetText(sinceMonday, target),
-                                style: t.bodyMedium?.copyWith(color: muted(context)),
-                              ),
-                            ),
-                            IconButton(
-                              tooltip: 'Change weekly target',
-                              icon: const Icon(Icons.tune),
-                              onPressed: () => weekTargetDialog(context, ref, target),
-                            ),
-                          ],
-                        ),
-                      ] else
-                        Align(
-                          alignment: Alignment.centerLeft,
-                          child: TextButton.icon(
-                            icon: const Icon(Icons.flag_outlined),
-                            label: const Text('Set a weekly time target'),
-                            onPressed: () => weekTargetDialog(context, ref, 0),
-                          ),
-                        ),
-                    ],
-                  ),
-                ),
-                if (s.skills.any((k) => k.category == interviewCategory)) _InterviewReadiness(s),
-                if (s.overdue.isNotEmpty)
-                  SectionCard(
-                    title: 'Past due',
-                    child: Column(
-                      children: [
-                        for (final c in s.overdue)
-                          ListTile(
-                            contentPadding: EdgeInsets.zero,
-                            leading: Icon(Icons.schedule, color: StatusColors.warning),
-                            title: Text(c.title),
-                            subtitle: Text(
-                              'Was due ${relativeDay(c.due!, s.today)}. Move the date or let it go.',
-                            ),
-                            onTap: () =>
-                                Navigator.of(context)
-                                    .push(MaterialPageRoute(builder: (_) => CoursePage(c.id))),
-                          ),
-                      ],
-                    ),
-                  ),
-                if (unlocks.isNotEmpty)
-                  SectionCard(
-                    title: 'Recently earned',
-                    child: Column(
-                      children: [
-                        for (final u in unlocks.take(3))
-                          if (byKey[u.id] case final a?)
-                            ListTile(
-                              contentPadding: EdgeInsets.zero,
-                              leading: Icon(a.icon, color: clay),
-                              title: Text(a.title),
-                              subtitle: Text('${a.description} · ${relativeDay(u.day, s.today)}'),
-                            ),
-                      ],
-                    ),
-                  ),
+                const OfferedPlans(),
+                if (enrolled != null) _Tiles(s, enrolled),
+                const BlurFadeIn(index: 4, child: SuggestedCard()),
+                const BlurFadeIn(index: 5, child: AcrossBrahmaTodayCard()),
               ],
             ),
           ),
@@ -209,299 +119,365 @@ class _Body extends ConsumerWidget {
   }
 }
 
-/// Plans another app sent through sync, re-read after every write and
-/// every sync that brings changes.
-final _offeredProvider = FutureProvider<List<OfferedPlan>>((ref) {
-  ref.watch(revisionProvider);
-  return ref.watch(sessionProvider).book.offeredPlans();
-});
+/// How many enrolled courses Home shows: one large, the rest small. All of
+/// them are on All courses.
+const homeCourses = 3;
 
-final _withdrawnProvider = FutureProvider<List<WithdrawnPlan>>((ref) {
-  ref.watch(revisionProvider);
-  return ref.watch(sessionProvider).book.withdrawnPlans();
-});
-
-/// A study plan from Udyoga, waiting to be added.
-class _OfferedPlans extends ConsumerStatefulWidget {
-  const _OfferedPlans();
-
-  @override
-  ConsumerState<_OfferedPlans> createState() => _OfferedPlansState();
-}
-
-class _OfferedPlansState extends ConsumerState<_OfferedPlans> {
-  /// Put off until Vidya opens again.
-  final _later = <String>{};
+/// The course to go on with beside Today, then the other courses. Side by
+/// side when there is room, one under the other on a phone.
+class _Tiles extends StatelessWidget {
+  const _Tiles(this.s, this.all);
+  final Stats s;
+  final List<Enrolled> all;
 
   @override
   Widget build(BuildContext context) {
-    final offers = [
-      for (final o in ref.watch(_offeredProvider).value ?? const <OfferedPlan>[])
-        if (!_later.contains('${o.row.id}|${o.row.updated}')) o,
+    final lead = BlurFadeIn(
+      key: const Key('home-continue'),
+      index: 1,
+      child: all.isEmpty ? _NoCourse(s) : _LeadCourse(all.first),
+    );
+    final today = BlurFadeIn(index: 2, child: _Today(s));
+    final rest = [
+      for (final e in all.skip(1).take(homeCourses - 1)) _CourseTile(e),
+      if (all.isNotEmpty) _AllCourses(more: all.length - homeCourses),
     ];
-    final withdrawn = ref.watch(_withdrawnProvider).value ?? const <WithdrawnPlan>[];
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        for (final w in withdrawn)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 16),
-            child: SectionCard(
-              key: Key('withdrawn-${w.id}'),
-              title: w.id.startsWith(careerFilePlanPrefix)
-                  ? 'A study plan was removed from your career file'
-                  : '${_appName(w.source)} withdrew a study plan',
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Text(
-                    '${_appName(w.source)} removed this study plan'
-                    '${w.updated.length >= 10 ? ' on ${w.updated.substring(0, 10)}' : ''}. '
-                    'Your copy of the program and all progress in Vidya are untouched.',
-                  ),
-                  const SizedBox(height: 8),
-                  Align(
-                    alignment: Alignment.centerLeft,
-                    child: TextButton(
-                      onPressed: () => ref.mutate((s) => s.book.dismissWithdrawnPlan(w.id)),
-                      child: const Text('Dismiss'),
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ),
-        for (final o in offers)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 16),
-            child: SectionCard(
-              title: isCareerFilePlan(o)
-                  ? 'A study plan from your career file'
-                  : 'A study plan from ${_appName(o.row.source)}',
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Text(
-                    '${o.plan.title}: ${o.plan.courses.length} courses, ${o.plan.cards.length} review cards. '
-                    'Adding it again later updates the same program; nothing is added twice.',
-                  ),
-                  const SizedBox(height: 8),
-                  Wrap(
-                    spacing: 8,
+    return LayoutBuilder(
+      builder: (context, box) {
+        final wide = box.maxWidth >= 720;
+        return Padding(
+          padding: const EdgeInsets.only(bottom: _gap),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            spacing: _gap,
+            children: [
+              if (wide)
+                IntrinsicHeight(
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    spacing: _gap,
                     children: [
-                      FilledButton.icon(
-                        icon: const Icon(Icons.add),
-                        label: const Text('Add to Vidya'),
-                        onPressed: () async {
-                          final r = await ref.mutate(
-                            (s) => s.book.addOfferedPlan(
-                              o,
-                              today: today(),
-                              now: DateTime.now().toUtc().toIso8601String(),
-                            ),
-                          );
-                          if (context.mounted) {
-                            notify(
-                              context,
-                              '${o.plan.title}: ${r.courses} courses, ${r.topics} topics, ${r.cards} cards, '
-                              '${r.skills} skills and ${r.notes} notes added.'
-                              '${r.updatedCards > 0 ? ' ${r.updatedCards} changed cards updated, reviews kept.' : ''}'
-                              '${retiredNote(r.retiredCards)}'
-                              '${retiredItemsNote(r.retiredItems)}',
-                            );
-                          }
-                        },
-                      ),
-                      TextButton(
-                        onPressed: () => setState(() => _later.add('${o.row.id}|${o.row.updated}')),
-                        child: const Text('Not now'),
-                      ),
+                      Expanded(flex: 2, child: lead),
+                      Expanded(child: today),
                     ],
                   ),
-                ],
-              ),
-            ),
+                )
+              else ...[
+                lead,
+                today,
+              ],
+              if (rest.isNotEmpty)
+                BlurFadeIn(
+                  index: 3,
+                  // Three across need more room than two, or titles are cut.
+                  child: box.maxWidth >= 900
+                      ? IntrinsicHeight(
+                          child: Row(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            spacing: _gap,
+                            children: [for (final c in rest) Expanded(child: c)],
+                          ),
+                        )
+                      : Column(crossAxisAlignment: CrossAxisAlignment.stretch, spacing: _gap, children: rest),
+                ),
+            ],
           ),
-      ],
+        );
+      },
     );
   }
-
-  static String _appName(String id) =>
-      id.isEmpty ? 'another app' : '${id[0].toUpperCase()}${id.substring(1)}';
 }
 
-class _LevelCard extends StatelessWidget {
-  const _LevelCard(this.s, {required this.streaks});
-  final Stats s;
-  final bool streaks;
+/// What to show and open for one enrolled course.
+extension on Enrolled {
+  String? get nextTitle => next?.item?.title ?? next?.topic.title;
+  String get percent => '${(progress * 100).round()}%';
+
+  /// Straight to the next topic, or the course when none is waiting.
+  void go(BuildContext context) => next == null ? open(context) : openTopic(context, next!.topic.id);
+
+  void open(BuildContext context) => Navigator.of(context).push(
+    MaterialPageRoute(builder: (_) => program != null ? ProgramPage(program!.id) : CoursePage(course!.id)),
+  );
+}
+
+/// The course studied last, large, with the page's one filled button.
+class _LeadCourse extends StatelessWidget {
+  const _LeadCourse(this.e);
+  final Enrolled e;
 
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context).textTheme;
-    // Each number rolls to its new value when it changes (still under
-    // reduced motion).
-    final stats = <(IconData, num, int, String)>[
-      if (streaks) (Icons.local_fire_department_outlined, s.streak, 0, 'day streak'),
-      (Icons.hourglass_bottom, s.hours, s.hours < 10 ? 1 : 0, 'hours'),
-      (Icons.check_circle_outline, s.topicsDone, 0, 'topics'),
-    ];
-    return Card(
-      child: Padding(
-        padding: const EdgeInsets.all(20),
-        child: Wrap(
-          spacing: 28,
-          runSpacing: 20,
-          crossAxisAlignment: WrapCrossAlignment.center,
-          children: [
-            Semantics(
-              label: 'Level ${s.level}, ${(s.levelProgress * 100).round()} percent to the next',
-              child: Ring(
-                value: s.levelProgress,
-                size: 132,
-                stroke: 11,
+    final quiet = t.bodyMedium?.copyWith(color: muted(context));
+    final item = e.next?.item;
+    final facts = [
+      if (e.topics > 0) '${e.topicsDone} of ${e.topics} ${e.topics == 1 ? 'topic' : 'topics'}',
+      if (item != null && resumeText(item).isNotEmpty) resumeText(item),
+    ].join(' · ');
+    return SoftCard(
+      key: Key('enrolled-${e.id}'),
+      lit: true,
+      padding: const EdgeInsets.all(24),
+      onTap: () => e.open(context),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Expanded(
                 child: Column(
-                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text('${s.level}', style: t.displaySmall?.copyWith(fontSize: 38, height: 1)),
-                    Text('level', style: t.labelMedium?.copyWith(color: muted(context))),
+                    Text(e.started ? 'Continue learning' : 'Start learning', style: quiet),
+                    const SizedBox(height: 4),
+                    Text(e.title, style: t.headlineSmall, maxLines: 3, overflow: TextOverflow.ellipsis),
+                    const SizedBox(height: 6),
+                    if (e.nextTitle case final n?)
+                      Text('Next: $n', style: t.bodyMedium, maxLines: 2, overflow: TextOverflow.ellipsis),
+                    if (facts.isNotEmpty) Text(facts, style: quiet),
                   ],
                 ),
               ),
-            ),
-            ConstrainedBox(
-              constraints: const BoxConstraints(minWidth: 220, maxWidth: 420),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(s.rank, style: t.headlineSmall),
-                  const SizedBox(height: 2),
-                  Text(
-                    '${s.xp - s.levelStart} of ${s.levelEnd - s.levelStart} to level ${s.level + 1}',
-                    style: t.bodyMedium?.copyWith(color: muted(context)),
-                  ),
-                  const SizedBox(height: 14),
-                  Row(
-                    children: [
-                      for (final (icon, value, digits, label) in stats)
-                        Expanded(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Icon(icon, size: 18, color: muted(context)),
-                              const SizedBox(height: 4),
-                              RollingNumber(value, fractionDigits: digits, style: t.titleLarge),
-                              Text(label, style: t.bodySmall?.copyWith(color: muted(context))),
-                            ],
-                          ),
-                        ),
-                    ],
-                  ),
-                ],
+              const SizedBox(width: 20),
+              Ring(
+                value: e.progress,
+                size: 96,
+                stroke: 9,
+                child: Text(e.percent, style: t.titleLarge?.merge(tabular)),
               ),
-            ),
-          ],
-        ),
+            ],
+          ),
+          const SizedBox(height: 20),
+          FilledButton(
+            key: Key('continue-${e.id}'),
+            onPressed: () => e.go(context),
+            child: Text(e.started ? 'Continue' : 'Start'),
+          ),
+        ],
       ),
     );
   }
 }
 
-class _Quests extends ConsumerWidget {
-  const _Quests(this.s);
-  final Stats s;
+/// Another enrolled course: the tile opens it, the arrow goes straight on.
+class _CourseTile extends StatelessWidget {
+  const _CourseTile(this.e);
+  final Enrolled e;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) => SectionCard(
-    title: 'Today’s quests',
-    trailing: Text(
-      '${s.quests.where((q) => q.done).length} of ${s.quests.length}',
-      style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: muted(context)),
-    ),
-    child: Column(
-      children: [
-        for (final q in s.quests)
-          ListTile(
-            contentPadding: EdgeInsets.zero,
-            leading: Icon(
-              q.done ? Icons.check_circle : Icons.radio_button_unchecked,
-              color: q.done ? Theme.of(context).colorScheme.primary : muted(context),
-            ),
-            title: Text(
-              q.title,
-              style: q.done ? const TextStyle(decoration: TextDecoration.lineThrough) : null,
-            ),
-            subtitle: q.done || q.detail == null ? null : Text(q.detail!),
-            trailing: Text('+${q.xp} xp', style: TextStyle(color: q.done ? null : clay)),
-            onTap: q.done
-                ? null
-                : switch (q.id) {
-                    'study' => () => openFocus(context),
-                    'review' => () => startReview(context),
-                    'note' => () => noteEditor(context, ref),
-                    'retry' => () => openWeekReview(context),
-                    _ => null,
-                  },
+  Widget build(BuildContext context) {
+    final t = Theme.of(context).textTheme;
+    return SoftCard(
+      key: Key('enrolled-${e.id}'),
+      padding: const EdgeInsets.fromLTRB(20, 18, 8, 18),
+      onTap: () => e.open(context),
+      child: Row(
+        children: [
+          Ring(
+            value: e.progress,
+            size: 52,
+            stroke: 5,
+            child: Text(e.percent, style: t.labelSmall?.merge(tabular)),
           ),
-      ],
-    ),
-  );
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Text(e.title, style: t.titleMedium, maxLines: 2, overflow: TextOverflow.ellipsis),
+                if (e.nextTitle case final n?)
+                  Text(
+                    'Next: $n',
+                    style: t.bodySmall?.copyWith(color: muted(context)),
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                  ),
+              ],
+            ),
+          ),
+          IconButton(
+            key: Key('continue-${e.id}'),
+            tooltip: e.started ? 'Continue' : 'Start',
+            icon: Icon(Icons.arrow_forward, size: 20, color: Theme.of(context).colorScheme.primary),
+            onPressed: () => e.go(context),
+          ),
+        ],
+      ),
+    );
+  }
 }
 
-/// The skill category and deck a plan from Udyoga (the career app) uses.
-const interviewCategory = 'Interview', interviewDeck = 'Interview stories';
+/// The way to every course. [more]: enrolled ones Home has no room for.
+class _AllCourses extends StatelessWidget {
+  const _AllCourses({required this.more});
+  final int more;
 
-/// How ready the learner is to interview: each competency's level against
-/// its target, and their own stories to rehearse on a spaced schedule.
-class _InterviewReadiness extends StatelessWidget {
-  const _InterviewReadiness(this.s);
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context).textTheme;
+    return SoftCard(
+      key: const Key('home-all-enrolled'),
+      onTap: () => openCourses(context, library: more <= 0),
+      child: Row(
+        children: [
+          const SoftIcon(Icons.menu_book_outlined),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Text('All courses', style: t.titleMedium),
+                Text(
+                  more > 0 ? '$more more of yours' : '${builtInCourses.length} to choose from',
+                  style: t.bodySmall?.copyWith(color: muted(context)),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Nothing to go on with yet: one line and the way to the courses.
+class _NoCourse extends StatelessWidget {
+  const _NoCourse(this.s);
   final Stats s;
 
   @override
   Widget build(BuildContext context) {
-    final skills = s.skills.where((k) => k.category == interviewCategory).toList()
-      ..sort((a, b) => (a.level / a.target).compareTo(b.level / b.target));
-    final stories = s.cards.where((c) => c.deck == interviewDeck).length;
-    final due = s.dueCards.where((c) => c.deck == interviewDeck).length;
     final t = Theme.of(context).textTheme;
-    return SectionCard(
-      title: 'Interview readiness',
-      trailing: due == 0
-          ? null
-          : FilledButton.tonalIcon(
-              icon: const Icon(Icons.record_voice_over_outlined),
-              label: Text('Rehearse $due'),
-              onPressed: () => startReview(context, deck: interviewDeck),
-            ),
+    final never = s.programs.isEmpty && s.courses.isEmpty;
+    return SoftCard(
+      padding: const EdgeInsets.all(24),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(never ? 'Start learning' : 'Nothing in progress', style: t.headlineSmall),
+          const SizedBox(height: 6),
+          Text(
+            never
+                ? 'You are not enrolled in a course yet.'
+                : 'Nothing in progress. Pick your next course whenever you like.',
+            style: t.bodyMedium?.copyWith(color: muted(context)),
+          ),
+          const SizedBox(height: 20),
+          FilledButton.icon(
+            key: const Key('home-browse'),
+            icon: const Icon(Icons.menu_book_outlined),
+            label: Text('Browse ${builtInCourses.length} courses'),
+            onPressed: () => openCourses(context, library: true),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// What waits today. The check-in is always there.
+class _Today extends ConsumerWidget {
+  const _Today(this.s);
+  final Stats s;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final due = s.dueCards.length;
+    final late = s.overdue;
+    final noted = learnedOn(s.notes, s.today).isNotEmpty;
+    final dated = ref.watch(readyByProvider).value;
+    final waiting = dated == null ? const <ReadyBy>[] : awaitingOutcome(dated.goals, dated.outcomes, s.today);
+    return SoftCard(
+      key: const Key('home-today'),
+      padding: const EdgeInsets.fromLTRB(8, 20, 8, 12),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(
-            stories == 0
-                ? 'Rate yourself on each competency on the Skills page as your stories get stronger.'
-                : '$stories of your own stories to rehearse; say each one aloud in about two minutes. Rate '
-                      'yourself on the Skills page as they get stronger.',
-            style: t.bodyMedium?.copyWith(color: muted(context)),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(12, 0, 12, 6),
+            child: Text('Today', style: Theme.of(context).textTheme.titleMedium),
           ),
-          const SizedBox(height: 8),
-          for (final k in skills.take(6))
-            Padding(
-              padding: const EdgeInsets.symmetric(vertical: 4),
-              child: Row(
+          if (due > 0)
+            _TodayRow(
+              key: const Key('today-reviews'),
+              icon: Icons.style_outlined,
+              title: due == 1 ? '1 review due' : '$due reviews due',
+              note: 'A quick look keeps it fresh',
+              onTap: () => startReview(context),
+            ),
+          if (late.isNotEmpty)
+            _TodayRow(
+              key: const Key('today-past-due'),
+              icon: Icons.schedule,
+              color: StatusColors.warning,
+              title: late.length == 1 ? '1 course past due' : '${late.length} courses past due',
+              note: 'Carry on, or move the date',
+              onTap: () =>
+                  Navigator.of(context)
+                      .push(MaterialPageRoute(builder: (_) => const Backdrop(child: PastDuePage()))),
+            ),
+          for (final g in waiting)
+            _TodayRow(
+              key: Key('today-outcome-${g.id}'),
+              icon: Icons.flag_outlined,
+              title: 'How did ${g.title} go?',
+              note: 'Tell Vidya the result',
+              onTap: () => outcomeDialog(context, ref, g),
+            ),
+          _TodayRow(
+            key: const Key('today-check-in'),
+            icon: noted ? Icons.check : Icons.lightbulb_outline,
+            title: noted ? 'Noted today' : 'Note what you learned',
+            note: noted ? 'Add more whenever you like' : 'One line is enough',
+            onTap: () => openCheckIn(context),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _TodayRow extends StatelessWidget {
+  const _TodayRow({
+    super.key,
+    required this.icon,
+    required this.title,
+    required this.note,
+    required this.onTap,
+    this.color,
+  });
+  final IconData icon;
+  final String title;
+  final String note;
+  final VoidCallback onTap;
+  final Color? color;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context).textTheme;
+    return InkWell(
+      borderRadius: BorderRadius.circular(16),
+      onTap: onTap,
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+        child: Row(
+          children: [
+            SoftIcon(icon, color: color),
+            const SizedBox(width: 14),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Expanded(flex: 3, child: Text(k.name, maxLines: 1, overflow: TextOverflow.ellipsis)),
-                  const SizedBox(width: 8),
-                  Expanded(
-                    flex: 2,
-                    child: LinearProgressIndicator(
-                      value: k.target == 0 ? 0 : (k.level / k.target).clamp(0, 1),
-                    ),
-                  ),
-                  const SizedBox(width: 8),
-                  Text('${k.level}/${k.target}', style: t.labelMedium),
+                  Text(title, style: t.titleSmall, maxLines: 2, overflow: TextOverflow.ellipsis),
+                  Text(note, style: t.bodySmall?.copyWith(color: muted(context))),
                 ],
               ),
             ),
-        ],
+          ],
+        ),
       ),
     );
   }

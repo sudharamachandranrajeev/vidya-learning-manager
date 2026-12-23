@@ -1,5 +1,5 @@
-/// Unified suggestion inbox UI (Part C) plus compact Home cards for pending
-/// suggestions and other Brahma apps' daily "Today" summaries.
+/// The For you page (the suggestion inbox) and other Brahma apps' daily
+/// "Today" summaries.
 library;
 
 import 'package:brahma_core/brahma_core.dart';
@@ -13,6 +13,8 @@ import '../domain/inbox.dart';
 import '../domain/vault.dart';
 import 'common.dart';
 import 'dialogs.dart';
+import 'topic_page.dart';
+import 'work_log_page.dart';
 import 'zen.dart';
 
 String _now() => DateTime.now().toUtc().toIso8601String();
@@ -92,48 +94,53 @@ class AcrossBrahmaTodayCard extends ConsumerWidget {
   }
 }
 
-/// Compact Home card opening the unified approval inbox.
-class InboxHomeCard extends ConsumerWidget {
-  const InboxHomeCard({super.key});
+Future<void> openForYou(BuildContext context) =>
+    Navigator.of(context).push(MaterialPageRoute(builder: (_) => const Backdrop(child: InboxPage())));
 
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    // Keep Vidya's bridge summary in sync with Home state.
-    ref.watch(publishTodayProvider);
-    final pending = ref.watch(pendingSuggestionsProvider).value ?? const <SuggestionRow>[];
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
-      child: SectionCard(
-        title: 'Suggestion inbox',
-        trailing: Text(
-          pending.isEmpty ? 'Clear' : '${pending.length} waiting',
-          style: Theme.of(context).textTheme.bodySmall?.copyWith(color: muted(context)),
-        ),
-        child: Row(
-          children: [
-            Expanded(
-              child: Text(
-                pending.isEmpty
-                    ? 'Nothing waiting. Run a rules check or optional daily AI review.'
-                    : 'Review suggestions and approve or reject each one. Nothing applies itself.',
-              ),
-            ),
-            const SizedBox(width: 8),
-            FilledButton.tonal(
-              key: const Key('open-inbox'),
-              onPressed: () =>
-                  Navigator.of(context).push(MaterialPageRoute(builder: (_) => const InboxPage())),
-              child: const Text('Open'),
-            ),
-          ],
-        ),
-      ),
-    );
+BuiltInCourse? _builtIn(SuggestionRow s) =>
+    s.kind == 'course' ? builtInCourses.where((b) => b.title == s.actionPayload).firstOrNull : null;
+
+/// What accepting [s] does, as its button's words.
+String suggestionAction(SuggestionRow s) => switch (s.kind) {
+  'course' when _builtIn(s) != null => 'Add',
+  'review' when s.actionPayload.isNotEmpty => 'Revisit',
+  'portfolio' => 'Add to portfolio',
+  'material' || 'news' || 'job' => 'Save to notes',
+  _ => 'Got it',
+};
+
+IconData suggestionIcon(SuggestionRow s) => switch (s.kind) {
+  'course' => Icons.menu_book_outlined,
+  'review' => Icons.replay,
+  'portfolio' => Icons.folder_special_outlined,
+  'job' => Icons.work_outline,
+  _ => Icons.article_outlined,
+};
+
+/// Does what [suggestionAction] says: adds the course, opens the topic to
+/// revisit, or saves the portfolio item or note.
+Future<void> acceptSuggestion(BuildContext context, WidgetRef ref, SuggestionRow s) async {
+  final app = ProviderScope.containerOf(context, listen: false);
+  // The course first: if adding it fails, the suggestion is still there.
+  final course = _builtIn(s);
+  if (course != null) await addBuiltInCourse(context, ref, course);
+  await app.mutate((x) => x.book.approveSuggestion(s.id, today: today(), now: _now()));
+  if (course != null || !context.mounted) return;
+  if (s.kind == 'review' && s.actionPayload.isNotEmpty) {
+    await openTopic(context, s.actionPayload);
+    return;
   }
+  notify(context, 'Done: ${s.title}', status: KitStatus.good);
+}
+
+/// Puts [s] away for good.
+Future<void> declineSuggestion(BuildContext context, WidgetRef ref, SuggestionRow s) async {
+  await ref.mutate((x) => x.book.rejectSuggestion(s.id, now: _now()));
+  if (context.mounted) notify(context, 'Not suggested again.');
 }
 
 /// Unified suggestion inbox page: rules-based (works with AI off) + optional
-/// daily AI review, with Approve / Reject and source link/date on every item.
+/// daily AI review. Each item keeps its source link and date, and waits for a tap.
 class InboxPage extends ConsumerStatefulWidget {
   const InboxPage({super.key});
 
@@ -150,7 +157,8 @@ class _InboxPageState extends ConsumerState<InboxPage> {
     final aiOn = aiSetup != null && aiSetup.via != HelpAi.chat;
     final t = Theme.of(context).textTheme;
     return PageScaffold(
-      title: 'Suggestion inbox',
+      title: 'For you',
+      banner: 'page.foryou',
       body: AsyncView(
         ref.watch(pendingSuggestionsProvider),
         onRetry: () => ref.invalidate(pendingSuggestionsProvider),
@@ -170,7 +178,7 @@ class _InboxPageState extends ConsumerState<InboxPage> {
                         FilledButton.icon(
                           key: const Key('inbox-check-rules'),
                           icon: const Icon(Icons.rule_outlined),
-                          label: const Text('Check rules'),
+                          label: const Text('Check again'),
                           onPressed: _busy ? null : _runRules,
                         ),
                         OutlinedButton.icon(
@@ -185,7 +193,7 @@ class _InboxPageState extends ConsumerState<InboxPage> {
                       Padding(
                         padding: const EdgeInsets.only(top: 6),
                         child: Text(
-                          'AI review is optional and off. Connect a provider in Ask AI to enable it; rules work offline.',
+                          'AI review is optional and off. Connect a provider in Ask AI to enable it; the other suggestions work offline.',
                           style: t.bodySmall?.copyWith(color: muted(context)),
                         ),
                       ),
@@ -193,10 +201,10 @@ class _InboxPageState extends ConsumerState<InboxPage> {
                     if (items.isEmpty)
                       const EmptyState(
                         icon: Icons.inbox_outlined,
-                        title: 'Inbox is clear',
+                        title: 'Nothing waiting',
                         message:
-                            'Run Check rules (works offline) or Daily AI review to gather suggestions. '
-                            'Nothing applies itself until you approve it.',
+                            'Vidya looks once a day, offline, at your pathway, quizzes and notes. '
+                            'Nothing is added until you tap.',
                       )
                     else
                       for (final s in items)
@@ -206,7 +214,7 @@ class _InboxPageState extends ConsumerState<InboxPage> {
                             key: Key('suggestion-${s.id}'),
                             title: s.title,
                             trailing: Chip(
-                              label: Text(s.origin == 'ai' ? 'AI' : 'Rules'),
+                              label: Text(s.origin == 'ai' ? 'AI' : 'Offline'),
                               visualDensity: VisualDensity.compact,
                             ),
                             child: Column(
@@ -249,13 +257,13 @@ class _InboxPageState extends ConsumerState<InboxPage> {
                                     FilledButton.tonalIcon(
                                       key: Key('approve-${s.id}'),
                                       icon: const Icon(Icons.check),
-                                      label: const Text('Approve'),
+                                      label: Text(suggestionAction(s)),
                                       onPressed: _busy ? null : () => _approve(s),
                                     ),
                                     TextButton.icon(
                                       key: Key('reject-${s.id}'),
                                       icon: const Icon(Icons.close),
-                                      label: const Text('Reject'),
+                                      label: const Text('Not for me'),
                                       onPressed: _busy ? null : () => _reject(s),
                                     ),
                                   ],
@@ -264,6 +272,7 @@ class _InboxPageState extends ConsumerState<InboxPage> {
                             ),
                           ),
                         ),
+                    const FromYourWorkCard(),
                   ],
                 ),
               ),
@@ -279,7 +288,7 @@ class _InboxPageState extends ConsumerState<InboxPage> {
     try {
       final n = await ref.mutate((s) => s.book.refreshRuleSuggestions(today: today(), now: _now()));
       if (!mounted) return;
-      notify(context, n == 0 ? 'No new suggestions from rules.' : 'Added $n suggestion(s).');
+      notify(context, n == 0 ? 'Nothing new right now.' : 'Added $n suggestion(s).');
     } finally {
       if (mounted) setState(() => _busy = false);
     }
@@ -307,30 +316,14 @@ class _InboxPageState extends ConsumerState<InboxPage> {
     }
   }
 
-  Future<void> _approve(SuggestionRow s) async {
-    setState(() => _busy = true);
-    try {
-      await ref.mutate((x) => x.book.approveSuggestion(s.id, today: today(), now: _now()));
-      if (!mounted) return;
-      if (s.kind == 'course' && s.actionPayload.isNotEmpty) {
-        final builtIn = builtInCourses.where((b) => b.title == s.actionPayload).firstOrNull;
-        if (builtIn != null) {
-          await addBuiltInCourse(context, ref, builtIn);
-          return;
-        }
-      }
-      notify(context, 'Approved: ${s.title}', status: KitStatus.good);
-    } finally {
-      if (mounted) setState(() => _busy = false);
-    }
-  }
+  Future<void> _approve(SuggestionRow s) => _whileBusy(() => acceptSuggestion(context, ref, s));
 
-  Future<void> _reject(SuggestionRow s) async {
+  Future<void> _reject(SuggestionRow s) => _whileBusy(() => declineSuggestion(context, ref, s));
+
+  Future<void> _whileBusy(Future<void> Function() work) async {
     setState(() => _busy = true);
     try {
-      await ref.mutate((x) => x.book.rejectSuggestion(s.id, now: _now()));
-      if (!mounted) return;
-      notify(context, 'Rejected: ${s.title}');
+      await work();
     } finally {
       if (mounted) setState(() => _busy = false);
     }

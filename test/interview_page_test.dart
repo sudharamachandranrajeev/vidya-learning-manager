@@ -78,7 +78,7 @@ Future<void> _seed(LearningBook b) async {
 }
 
 Future<void> _openTopic(AppHarness app) async {
-  await app.go('Learn');
+  await app.go('All courses');
   await app.tapText('Approach: Example Trainer');
   await app.tapText('Teaching basics');
   await app.tapText('Explaining clearly');
@@ -252,7 +252,7 @@ void main() {
     final app = AppHarness(tester)..phone();
     await app.open(seed: _seed);
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Approach: Example Trainer');
     await app.tap(find.byTooltip('Interview training'));
     expect(find.byType(BeforeInterviewPage), findsOneWidget);
