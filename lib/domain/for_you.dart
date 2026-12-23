@@ -334,9 +334,10 @@ String _same(String text) {
   final u = Uri.tryParse(t);
   if (u == null) return t;
   final path = u.path.replaceFirst(RegExp(r'^/[a-z]{2}-[a-z]{2}(?=/)'), '').replaceFirst(RegExp(r'/+$'), '');
+  // As written: decoding throws on links in an older encoding (`?q=M%FCnchen`).
   final query = [
-    for (final MapEntry(:key, :value) in u.queryParameters.entries)
-      if (!_tracking.hasMatch(key)) '$key=$value',
+    for (final part in u.query.split('&'))
+      if (part.isNotEmpty && !_tracking.hasMatch(part)) part,
   ];
   return '${u.host}$path${query.isEmpty ? '' : '?${query.join('&')}'}';
 }

@@ -169,12 +169,17 @@ bool _fits(Resource r, String query, int year) {
   } else if (r.type != 'course') {
     return false;
   }
-  if (matchesAll(query, r.title, '')) return true;
+  // A short word must be the whole word: "bi" is not "big".
+  final title = ' ${_plain(r.title)} ';
+  bool has(String w) => title.contains(w.length < 4 ? ' $w ' : ' $w');
+  final words = queryWords(query);
+  if (words.every(has)) return true;
   // Its words far apart in the summary are often another subject: "code
   // improvements" and "quality" are not quality improvement.
-  final summary = r.summary.toLowerCase().replaceAll(RegExp('[^a-z0-9]+'), ' ');
-  return queryWords(query).any((w) => matchesAll(w, r.title, '')) && ' $summary '.contains(' $query ');
+  return words.any(has) && ' ${_plain(r.summary)} '.contains(' $query ');
 }
+
+String _plain(String s) => s.toLowerCase().replaceAll(RegExp('[^a-z0-9]+'), ' ').trim();
 
 /// Whether a refresh is due: never done or a week old, and not tried today.
 bool webRefreshDue({required String last, required String tried, required String today}) =>

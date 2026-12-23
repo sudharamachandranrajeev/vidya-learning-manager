@@ -113,6 +113,7 @@ class _VidyaHomeState extends ConsumerState<VidyaHome> {
         (_) => unawaited(ref.read(webRefreshProvider.notifier).runIfDue()),
       );
     }
+    unawaited(ref.read(sessionProvider).book.recordOldAnswers());
     // After the first sync try, so another device's suggestions and answers
     // are here before this one looks. Without sync, or offline, at once.
     ref.listenManual(syncProvider, fireImmediately: true, (_, sync) {
