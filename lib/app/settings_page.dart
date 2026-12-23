@@ -666,7 +666,7 @@ class _WebRefreshCard extends ConsumerWidget {
         children: [
           SwitchListTile(
             key: const Key('web-refresh-on'),
-            title: const Text('Look for new courses each week'),
+            title: const Text('Look for new courses each week on this device'),
             subtitle: const Text(
               'Asks MIT Learn and Open Library for subjects like yours, using set phrases such as "power bi", '
               'and downloads the Microsoft Learn list (about 7 MB). Your name, notes, progress and the titles '

@@ -45,7 +45,7 @@ progress. Status: **early test releases**. It needs no internet and no account.
 - ✨ **For you** – up to ten courses to take next: 40% like the ones you finished, 20% like the
   ones you started, 20% to go with the ones you added and 20% new. Each says why it is there. The
   choice is made on your device, with no AI. New free courses come in once a week, and a switch in
-  Settings turns that off.
+  Settings turns that off for that device.
 - 🎓 **Accreditations** – certifications, memberships, university and free courses and training
   providers for the UK and Germany, each checked against its official page, with who awards it and
   what it costs.
@@ -664,7 +664,7 @@ flowchart LR
   unreadable.
 - **What goes online.** Vidya searches the free catalogues when you tap **Search**, reads a pasted
   link's title when you tap the **T** button, and talks to your sync server only if you sign in. Two
-  things run by themselves, each with a switch in **Settings**: once a week it looks for new courses
+  things run by themselves, each with a switch in **Settings** on each device: once a week it looks for new courses
   in Microsoft Learn, MIT Learn and Open Library, sending only set phrases that come with the app
   (such as "power bi"); once a month it opens your courses' links to see that they still work. The Microsoft Learn catalogue is kept on the device for a
   day, so a second search does not ask again. The next release also asks

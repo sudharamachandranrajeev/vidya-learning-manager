@@ -160,18 +160,27 @@ extension SuggestionInbox on LearningBook {
     if (pref != null) await save(db.prefs, pref.copyWith(deleted: true), key);
   });
 
+  /// Gives answers from before 0.14.0 a record of their own, so another
+  /// device's daily check cannot undo them. Runs at start, before a sync.
+  Future<void> recordOldAnswers() async {
+    final answered = await _answered();
+    final rows = await (db.select(
+      db.learnSuggestions,
+    )..where((r) => r.origin.equals('rules') & r.status.equals('pending').not())).get();
+    for (final r in rows) {
+      if (answered.add(r.id)) {
+        await _setAnswered(r.id, putAway: r.status == 'rejected' ? _plainTitle(r) : null);
+      }
+    }
+  }
+
   /// Generates local rules-based suggestions (works 100% with AI off).
   /// Deterministic IDs ensure rejected or already-pending items never reappear.
   Future<int> refreshRuleSuggestions({required String today, required String now}) async {
     final s = await stats(today);
+    await recordOldAnswers();
     final rows = await db.select(db.learnSuggestions).get();
     final answered = await _answered();
-    // Answers given before they had a record of their own.
-    for (final r in rows) {
-      if (r.origin == 'rules' && r.status != 'pending' && answered.add(r.id)) {
-        await _setAnswered(r.id, putAway: r.status == 'rejected' ? _plainTitle(r) : null);
-      }
-    }
     final existing = {for (final r in rows) r.id, ...answered};
     final addedPrograms = {
       for (final p in s.programs)

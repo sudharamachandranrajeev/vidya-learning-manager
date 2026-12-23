@@ -213,6 +213,21 @@ void main() {
       expect(got.where((x) => x.course.builtIn == null), isEmpty);
     });
 
+    test('a link in an older encoding does not stop the picks', () async {
+      const old = 'https://example.de/suche?q=M%FCnchen';
+      final a = web('Module', url: '$old&utm_source=x');
+      final b = web('Other', url: 'https://example.de/suche?q=K%F6ln');
+      final got = await picks(web: [a, b], known: [old]);
+      expect(got, isNotEmpty);
+      expect(
+        {
+          for (final x in got)
+            if (x.course.builtIn == null) x.course.id,
+        },
+        {b.id},
+      );
+    });
+
     test('a dropped course counts for nothing', () async {
       final id = await book.addCourse('NHS waiting lists', today: _day);
       final c = await (book.db.select(book.db.learnCourses)..where((x) => x.id.equals(id))).getSingle();
@@ -250,6 +265,19 @@ void main() {
       expect((await book.pendingSuggestions()).map((r) => r.id), contains(s.id));
       await book.refreshRuleSuggestions(today: _day, now: _now);
       expect(await book.putAway(), isEmpty);
+    });
+
+    test('an answer from an older version holds when a sync undoes it', () async {
+      await book.saveNote('Note', 'Moving to Germany', 'learned', today: _day);
+      await book.refreshRuleSuggestions(today: _day, now: _now);
+      final s = (await book.pendingSuggestions()).firstWhere((r) => r.actionPayload == 'Working in Germany');
+      Future<void> set(String status) =>
+          book.save(book.db.learnSuggestions, s.copyWith(status: status), s.id);
+      await set('rejected');
+      await book.recordOldAnswers();
+      await set('pending');
+      expect((await book.pendingSuggestions()).map((r) => r.id), isNot(contains(s.id)));
+      expect(await book.putAway(), [(id: s.id, title: 'Working in Germany')]);
     });
 
     test('a course added is not listed as put away', () async {

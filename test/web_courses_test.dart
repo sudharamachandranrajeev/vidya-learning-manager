@@ -133,6 +133,19 @@ void main() {
     );
   });
 
+  test('a short word must be the whole word', () async {
+    await book.addProgram('Data skills at work: Excel, Power BI and SQL', '', today: _day);
+    final web = _Fake(
+      'a',
+      (q) async => [
+        if (q == 'power bi') ...[_course('The Power of Big Ideas'), _course('Get started with Power BI')],
+      ],
+    );
+    await book.refreshWebCourses([web], today: _day);
+    expect(web.asked, contains('power bi'));
+    expect([for (final x in await book.webCourses()) x.title], ['Get started with Power BI']);
+  });
+
   test('a catalogue that fails is asked once and keeps what it had', () async {
     final a = _Fake('a', (q) async => [_course('$q one')]);
     final b = _Fake('b', (q) async => [_course('$q two', from: 'b')]);
