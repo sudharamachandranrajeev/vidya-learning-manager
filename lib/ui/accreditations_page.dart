@@ -113,7 +113,7 @@ class _AccreditationsPageState extends ConsumerState<AccreditationsPage> {
         chip('everywhere', 'Every country', _country == null, () => _country = null),
         for (final MapEntry(:key, :value) in accreditationCountries.entries)
           chip(key, value, _country == key, () => _country = _country == key ? null : key),
-        chip('free', 'Free only', _free, () => _free = !_free),
+        chip('free-only', 'Free only', _free, () => _free = !_free),
       ]),
       Padding(
         padding: const EdgeInsets.fromLTRB(4, 14, 4, 18),

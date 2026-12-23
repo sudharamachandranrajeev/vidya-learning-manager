@@ -20,7 +20,6 @@ import '../ui/video_review_page.dart' show videoTakePrivacy;
 import '../ui/work_log_page.dart';
 import '../domain/work_log.dart';
 import '../domain/udyoga_link.dart';
-import '../domain/web_courses.dart';
 import 'interview_providers.dart';
 import 'providers.dart';
 import 'research_providers.dart';

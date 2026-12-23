@@ -127,7 +127,7 @@ List<Pick> forYou(
   final titles = {
     for (final p in s.programs) _same(p.title),
     for (final c in s.courses)
-      if (c.programId.isEmpty) _same(c.title),
+      if ((c.programId ?? '').isEmpty) _same(c.title),
   };
   final outside = {
     for (final c in s.courses) ...{_same(c.title), if (c.url.isNotEmpty) _same(c.url)},

@@ -278,9 +278,11 @@ void main() {
     await app.waitFor(find.text('New subjects'));
     expect(find.text('Like the ones you finished'), findsNothing);
     final rows = find.byWidgetPredicate(
-      (w) => w.key is ValueKey<String> && '${w.key}'.contains('pick-rule.course.'),
+      (w) => w.key is ValueKey<String> && (w.key! as ValueKey<String>).value.startsWith('pick-'),
     );
     expect(rows, findsNWidgets(10));
+    // Half are Vidya's own, half from outside.
+    expect(tester.widgetList(rows).where((w) => '${w.key}'.contains('pick-rule.course.')), hasLength(5));
     final s = await tester.runAsync(() => app.book.stats(_day));
     final first = forYou(s!, catalogue(s, const <StudyItem>[]), [
       for (final b in builtInCourses) Candidate.vidya(b),

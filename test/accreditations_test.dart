@@ -82,10 +82,10 @@ void main() {
     expect(find.byKey(ValueKey('accreditation-${first.id}'), skipOffstage: false), findsOneWidget);
     expect(find.byKey(ValueKey('open-${first.id}'), skipOffstage: false), findsOneWidget);
 
-    await app.tap(find.byKey(const ValueKey('accreditations.free')));
+    await app.tap(find.byKey(const ValueKey('accreditations.free-only')));
     final free = all.where((a) => a.isFree).length;
     expect(find.text('All $free'), findsOneWidget);
-    await app.tap(find.byKey(const ValueKey('accreditations.free')));
+    await app.tap(find.byKey(const ValueKey('accreditations.free-only')));
 
     await app.tap(find.byKey(const ValueKey('accreditations.Germany')));
     await app.tap(find.byKey(const ValueKey('accreditations.membership')));
