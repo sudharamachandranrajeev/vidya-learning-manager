@@ -39,6 +39,7 @@ Resource _course(
   Access access = Access.free,
   String type = 'course',
   String kind = 'Module',
+  String summary = '',
 }) => Resource(
   catalogue: from,
   title: title,
@@ -47,6 +48,7 @@ Resource _course(
   type: type,
   kind: kind,
   access: access,
+  summary: summary,
 );
 
 void main() {
@@ -106,6 +108,29 @@ void main() {
     expect(c.builtIn, isNull);
     expect(c.source, 'Example, free');
     expect(c.related, {found.first.subject});
+  });
+
+  test('the words of a subject must be together, or all in the title', () async {
+    await book.addProgram('Quality improvement and Lean', '', today: _day);
+    final web = _Fake(
+      'a',
+      (q) async => [
+        if (q == 'quality improvement') ...[
+          _course(
+            'Implement code improvements',
+            summary: 'Raise the quality of code, one improvement at a time.',
+          ),
+          _course('Improvement in hospitals', summary: 'The basics of Quality-improvement, for any team.'),
+          _course('Improvement of quality'),
+        ],
+      ],
+    );
+    await book.refreshWebCourses([web], today: _day);
+    expect(web.asked, contains('quality improvement'));
+    expect(
+      {for (final x in await book.webCourses()) x.title},
+      {'Improvement in hospitals', 'Improvement of quality'},
+    );
   });
 
   test('a catalogue that fails is asked once and keeps what it had', () async {

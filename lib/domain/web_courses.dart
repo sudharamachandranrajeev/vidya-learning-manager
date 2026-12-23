@@ -169,7 +169,11 @@ bool _fits(Resource r, String query, int year) {
   } else if (r.type != 'course') {
     return false;
   }
-  return queryWords(query).any((w) => matchesAll(w, r.title, '')) && matchesAll(query, r.title, r.summary);
+  if (matchesAll(query, r.title, '')) return true;
+  // Its words far apart in the summary are often another subject: "code
+  // improvements" and "quality" are not quality improvement.
+  final summary = r.summary.toLowerCase().replaceAll(RegExp('[^a-z0-9]+'), ' ');
+  return queryWords(query).any((w) => matchesAll(w, r.title, '')) && ' $summary '.contains(' $query ');
 }
 
 /// Whether a refresh is due: never done or a week old, and not tried today.
