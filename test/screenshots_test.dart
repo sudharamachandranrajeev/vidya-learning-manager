@@ -122,7 +122,7 @@ void main() {
   // The Clinic scheduler game on a phone, light and dark: the ready screen,
   // a slot, its feedback and the results. Only with VIDYA_SHOTS.
   // Home with several courses and suggestions, as someone well into it sees it.
-  testWidgets('full home screenshots', skip: out == null, (tester) async {
+  testWidgets('full page screenshots', skip: out == null, (tester) async {
     await tester.runAsync(loadFonts);
     debugDisableShadows = false;
     final key = GlobalKey();
@@ -168,14 +168,17 @@ void main() {
         );
         await h.waitFor(find.byTooltip('Not for me'));
         await h.settle();
-        final boundary = key.currentContext!.findRenderObject()! as RenderRepaintBoundary;
-        final bytes = await tester.runAsync(() async {
-          final image = await boundary.toImage(pixelRatio: 2);
-          return image.toByteData(format: ui.ImageByteFormat.png);
-        });
-        File('$out/full-home-${wide ? 'desktop' : 'phone'}-${dark ? 'dark' : 'light'}.png')
-          ..createSync(recursive: true)
-          ..writeAsBytesSync(bytes!.buffer.asUint8List());
+        for (final page in ['home', 'courses']) {
+          if (page == 'courses') await h.go('All courses');
+          final boundary = key.currentContext!.findRenderObject()! as RenderRepaintBoundary;
+          final bytes = await tester.runAsync(() async {
+            final image = await boundary.toImage(pixelRatio: 2);
+            return image.toByteData(format: ui.ImageByteFormat.png);
+          });
+          File('$out/full-$page-${wide ? 'desktop' : 'phone'}-${dark ? 'dark' : 'light'}.png')
+            ..createSync(recursive: true)
+            ..writeAsBytesSync(bytes!.buffer.asUint8List());
+        }
         await h.close();
       }
     }

@@ -16,7 +16,7 @@ class BuiltInCourse {
 
   final String title;
 
-  /// Category heading shown on the Course library tab.
+  /// Category heading shown on the All courses page.
   final String category;
 
   /// One line: who it is for and how long it takes.
@@ -26,7 +26,7 @@ class BuiltInCourse {
   final List<String> modules;
 }
 
-/// Ordered category headings for the Course library tab.
+/// Ordered category headings for the All courses page.
 const builtInCategories = <String>[
   'NHS & healthcare',
   'Data, AI & digital',
@@ -35,21 +35,6 @@ const builtInCategories = <String>[
   'Working in Germany',
   'Everyday skills',
 ];
-
-/// Filters [builtInCourses] by optional [category] and case-insensitive
-/// substring [query] across title, description, and category.
-List<BuiltInCourse> filterBuiltInCourses({String query = '', String? category}) {
-  final q = query.trim().toLowerCase();
-  return [
-    for (final b in builtInCourses)
-      if ((category == null || category.isEmpty || b.category == category) &&
-          (q.isEmpty ||
-              b.title.toLowerCase().contains(q) ||
-              b.about.toLowerCase().contains(q) ||
-              b.category.toLowerCase().contains(q)))
-        b,
-  ];
-}
 
 const builtInCourses = <BuiltInCourse>[
   BuiltInCourse(

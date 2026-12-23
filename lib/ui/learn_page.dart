@@ -2,10 +2,11 @@ import 'package:brahma_core/brahma_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../app/providers.dart';
+import '../app/providers.dart' hide Pace;
 import '../db/database.dart';
 import '../domain/book.dart';
 import '../domain/built_in.dart';
+import '../domain/catalogue.dart';
 import '../domain/job_course.dart';
 import '../domain/lesson.dart';
 import '../domain/stats.dart';
@@ -22,28 +23,47 @@ import 'practice_page.dart';
 import 'readiness_page.dart';
 import 'ready_by_card.dart';
 import 'resource_search.dart';
+import 'soft.dart';
 import 'zen.dart';
 
-Future<void> openCourses(BuildContext context, {bool library = false}) => Navigator.of(context).push(
-  MaterialPageRoute(
-    builder: (_) => Backdrop(child: LearnPage(library: library)),
-  ),
-);
+Future<void> openCourses(BuildContext context) =>
+    Navigator.of(context).push(MaterialPageRoute(builder: (_) => const Backdrop(child: LearnPage())));
 
-/// [library] opens it on the Course library tab.
+/// Every course in one list: the learner's first, then the rest by category,
+/// with search, category and progress filters.
 class LearnPage extends ConsumerStatefulWidget {
-  const LearnPage({super.key, this.library = false});
-  final bool library;
+  const LearnPage({super.key});
 
   @override
   ConsumerState<LearnPage> createState() => _LearnPageState();
 }
 
 class _LearnPageState extends ConsumerState<LearnPage> {
-  late var _tab = widget.library ? 1 : 0;
   final _query = TextEditingController();
   String? _category;
+  Stage? _stage;
   String? _adding;
+
+  /// Added a moment ago: these keep their place in the list, so nothing jumps
+  /// from under the finger. They join "Your courses" once opened, or when the
+  /// learner leaves the page.
+  final _justAdded = <String>{};
+
+  /// Whether the learner had no courses when they came to the page.
+  bool? _starting;
+
+  // The menu keeps this page alive behind the others: start afresh each time
+  // it comes to the front.
+  bool _front = false;
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final front = Visibility.of(context);
+    if (front == _front) return;
+    _front = front;
+    _justAdded.clear();
+    _starting = null;
+  }
 
   @override
   void dispose() {
@@ -53,13 +73,27 @@ class _LearnPageState extends ConsumerState<LearnPage> {
 
   Future<void> _add(BuiltInCourse b) async {
     if (_adding != null) return;
-    setState(() => _adding = b.title);
+    setState(() {
+      _adding = b.title;
+      _justAdded.add(b.title);
+    });
     try {
       await addBuiltInCourse(context, ref, b);
     } finally {
       if (mounted) setState(() => _adding = null);
     }
   }
+
+  Future<void> _openAdded(CatalogueEntry e) async {
+    await _open(context, e);
+    if (mounted) setState(() => _justAdded.remove(e.title));
+  }
+
+  void _clear() => setState(() {
+    _query.clear();
+    _category = null;
+    _stage = null;
+  });
 
   @override
   Widget build(BuildContext context) => PageScaffold(
@@ -78,377 +112,341 @@ class _LearnPageState extends ConsumerState<LearnPage> {
         onPressed: () => templateDialog(context, ref),
       ),
     ],
-    fab: _tab == 0
-        ? FloatingActionButton.extended(
-            onPressed: () => addProgramDialog(context, ref),
-            icon: const Icon(Icons.add),
-            label: const Text('Program'),
-          )
-        : null,
+    fab: FloatingActionButton.extended(
+      onPressed: () => addProgramDialog(context, ref),
+      icon: const Icon(Icons.add),
+      label: const Text('Program'),
+    ),
     body: AsyncView(
       ref.watch(statsProvider),
       onRetry: () => ref.invalidate(statsProvider),
-      builder: (s) {
-        final loose = s.courses
-            .where((c) => c.programId == null || !s.programs.any((p) => p.id == c.programId))
-            .toList();
-        return ListView(
-          padding: EdgeInsets.fromLTRB(16, 8, 16, 96 + MediaQuery.paddingOf(context).bottom),
-          children: [
-            Center(
-              child: ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 1000),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    Padding(
-                      padding: const EdgeInsets.only(bottom: 16),
-                      child: SegmentedButton<int>(
-                        key: const ValueKey('learn.tabs'),
-                        showSelectedIcon: false,
-                        segments: [
-                          ButtonSegment(
-                            value: 0,
-                            icon: const Icon(Icons.school_outlined),
-                            label: Text(
-                              s.programs.isEmpty ? 'My learning' : 'My learning (${s.programs.length})',
-                            ),
-                          ),
-                          ButtonSegment(
-                            value: 1,
-                            icon: const Icon(Icons.menu_book_outlined),
-                            label: Text('Course library (${builtInCourses.length})'),
-                          ),
-                        ],
-                        selected: {_tab},
-                        onSelectionChanged: (sel) => setState(() => _tab = sel.first),
-                      ),
-                    ),
-                    if (_tab == 0) ...[
-                      if (s.programs.isEmpty && loose.isEmpty)
-                        EmptyState(
-                          icon: Icons.spa_outlined,
-                          title: 'Begin with a program',
-                          message:
-                              'Pick from ${builtInCourses.length} built-in courses in the Course library, start from a template, or write your own.',
-                          actions: [
-                            FilledButton(
-                              key: const ValueKey('learn.browseLibrary'),
-                              onPressed: () => setState(() => _tab = 1),
-                              child: Text('Browse ${builtInCourses.length} courses'),
-                            ),
-                            OutlinedButton(
-                              onPressed: () => templateDialog(context, ref),
-                              child: const Text('Use a template'),
-                            ),
-                            OutlinedButton(
-                              onPressed: () => importPlanDialog(context, ref),
-                              child: const Text('Import a plan'),
-                            ),
-                            OutlinedButton(
-                              onPressed: () => addProgramDialog(context, ref),
-                              child: const Text('New program'),
-                            ),
-                          ],
-                        ),
-                      const LinkCheckProgress(),
-                      for (final (i, p) in s.programs.indexed)
-                        BlurFadeIn(index: i, child: _ProgramCard(s, p)),
-                      if (loose.isNotEmpty)
-                        SectionCard(
-                          title: 'Self-study',
-                          trailing: IconButton(
-                            tooltip: 'New course',
-                            icon: const Icon(Icons.add),
-                            onPressed: () => addCourseDialog(context, ref),
-                          ),
-                          child: Column(children: [for (final c in loose) CourseTile(s, c)]),
-                        )
-                      else if (s.programs.isNotEmpty)
-                        Align(
-                          alignment: Alignment.centerLeft,
-                          child: TextButton.icon(
-                            onPressed: () => addCourseDialog(context, ref),
-                            icon: const Icon(Icons.add),
-                            label: const Text('Course outside a program'),
-                          ),
-                        ),
-                    ] else
-                      _CourseLibrary(
-                        stats: s,
-                        query: _query,
-                        category: _category,
-                        adding: _adding,
-                        onQueryChanged: () => setState(() {}),
-                        onCategoryChanged: (c) => setState(() => _category = c),
-                        onClear: () => setState(() {
-                          _query.clear();
-                          _category = null;
-                        }),
-                        onAdd: _add,
-                      ),
-                  ],
-                ),
+      builder: (s) => ListView(
+        padding: EdgeInsets.fromLTRB(16, 8, 16, 96 + MediaQuery.paddingOf(context).bottom),
+        children: [
+          Center(
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 1000),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: _list(context, s, catalogue(s, ref.watch(itemsProvider).value ?? const [])),
               ),
             ),
-          ],
-        );
-      },
+          ),
+        ],
+      ),
     ),
+  );
+
+  List<Widget> _list(BuildContext context, Stats s, List<CatalogueEntry> all) {
+    final hasOwn = all.any((e) => e.builtIn == null);
+    // The last own course may have gone while its category was picked.
+    final category = _category == ownCategory && !hasOwn ? null : _category;
+    final found = [
+      for (final e in all)
+        if (e.matches(_query.text) && (category == null || e.category == category)) e,
+    ];
+    final shown = [
+      for (final e in found)
+        if (_stage == null || e.stage == _stage) e,
+    ];
+    final yours = [
+      for (final e in shown)
+        if (e.added && !(e.builtIn != null && e.stage == Stage.notStarted && _justAdded.contains(e.title))) e,
+    ];
+    // Under way first, then not started, finished, and dropped.
+    int turn(CatalogueEntry e) => e.course?.status == 'dropped'
+        ? 3
+        : switch (e.stage) {
+            Stage.inProgress => 0,
+            Stage.notStarted => 1,
+            Stage.done => 2,
+          };
+    final rest = shown.where((e) => !yours.contains(e)).toList();
+    final small = Theme.of(context).textTheme.bodySmall?.copyWith(color: muted(context));
+    // Ways to make a course of one's own: first for a beginner, last after.
+    final starting = _starting ??= !all.any((e) => e.added);
+    final makeOwn = Padding(
+      padding: EdgeInsets.only(top: starting ? 0 : 12, bottom: 20),
+      child: Wrap(
+        spacing: 4,
+        runSpacing: 4,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        children: [
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 4),
+            child: Text('Or make your own:', style: small),
+          ),
+          TextButton(onPressed: () => templateDialog(context, ref), child: const Text('Use a template')),
+          TextButton(onPressed: () => importPlanDialog(context, ref), child: const Text('Import a plan')),
+          TextButton(
+            onPressed: () => addCourseDialog(context, ref),
+            child: const Text('Course outside a program'),
+          ),
+        ],
+      ),
+    );
+    return [
+      TextField(
+        key: const ValueKey('library.search'),
+        controller: _query,
+        onChanged: (_) => setState(() {}),
+        textInputAction: TextInputAction.search,
+        decoration: InputDecoration(
+          prefixIcon: const Icon(Icons.search),
+          hintText: 'Search ${all.length} courses',
+          suffixIcon: _query.text.isEmpty
+              ? null
+              : IconButton(
+                  tooltip: 'Clear search',
+                  icon: const Icon(Icons.clear),
+                  onPressed: () => setState(_query.clear),
+                ),
+        ),
+      ),
+      const SizedBox(height: 12),
+      _Chips([
+        _chip('library.stage.all', 'All ${found.length}', _stage == null, () => _stage = null),
+        for (final g in Stage.values)
+          _chip(
+            'library.stage.${g.name}',
+            '${g.label} ${found.where((e) => e.stage == g).length}',
+            _stage == g,
+            () => _stage = _stage == g ? null : g,
+          ),
+      ]),
+      const SizedBox(height: 8),
+      _Chips([
+        _chip('library.cat.all', 'Every category', category == null, () => _category = null),
+        for (final c in [...builtInCategories, if (hasOwn) ownCategory])
+          _chip('library.cat.$c', c, category == c, () => _category = category == c ? null : c),
+      ]),
+      const SizedBox(height: 16),
+      if (starting) makeOwn,
+      const LinkCheckProgress(),
+      if (shown.isEmpty)
+        EmptyState(
+          icon: Icons.search_off_outlined,
+          title: 'No courses match.',
+          message: 'Try a different word, or clear the filters.',
+          actions: [OutlinedButton(onPressed: _clear, child: const Text('Clear filters'))],
+        ),
+      if (yours.isNotEmpty) ...[
+        _Heading('Your courses', yours.length),
+        for (final want in [0, 1, 2, 3])
+          for (final e in yours)
+            if (turn(e) == want)
+              Padding(
+                key: ValueKey('yours-${e.program?.id ?? e.course!.id}'),
+                padding: const EdgeInsets.only(bottom: 12),
+                child: _YourCourse(s, e),
+              ),
+        const SizedBox(height: 8),
+      ],
+      for (final cat in [...builtInCategories, ownCategory])
+        if (rest.where((e) => e.category == cat).toList() case final items when items.isNotEmpty) ...[
+          _Heading(cat, items.length),
+          Padding(
+            key: ValueKey('category-$cat'),
+            padding: const EdgeInsets.only(bottom: 20),
+            child: SoftCard(
+              padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 8),
+              child: Column(
+                children: [
+                  for (final e in items)
+                    _LibraryCourse(
+                      e,
+                      key: ValueKey('row-${e.title}'),
+                      onOpen: () => _openAdded(e),
+                      adding: _adding == e.title,
+                      onAdd: _adding != null || e.builtIn == null ? null : () => _add(e.builtIn!),
+                    ),
+                ],
+              ),
+            ),
+          ),
+        ],
+      if (shown.isNotEmpty) Text('Showing ${shown.length} of ${all.length} courses.', style: small),
+      if (!starting) makeOwn,
+    ];
+  }
+
+  Widget _chip(String key, String label, bool selected, VoidCallback pick) => ChoiceChip(
+    key: ValueKey(key),
+    label: Text(label),
+    selected: selected,
+    onSelected: (_) => setState(pick),
   );
 }
 
-class _CourseLibrary extends StatelessWidget {
-  const _CourseLibrary({
-    required this.stats,
-    required this.query,
-    required this.category,
-    required this.adding,
-    required this.onQueryChanged,
-    required this.onCategoryChanged,
-    required this.onClear,
-    required this.onAdd,
-  });
+/// Filter chips: on a phone one row that scrolls sideways, so the courses
+/// start near the top; with more room they wrap.
+class _Chips extends StatelessWidget {
+  const _Chips(this.chips);
+  final List<Widget> chips;
 
-  final Stats stats;
-  final TextEditingController query;
-  final String? category;
-  final String? adding;
-  final VoidCallback onQueryChanged;
-  final ValueChanged<String?> onCategoryChanged;
-  final VoidCallback onClear;
-  final Future<void> Function(BuiltInCourse) onAdd;
+  @override
+  Widget build(BuildContext context) => MediaQuery.sizeOf(context).width >= 720
+      ? Wrap(spacing: 8, runSpacing: 8, children: chips)
+      : SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          clipBehavior: Clip.none,
+          child: Row(
+            children: [for (final c in chips) Padding(padding: const EdgeInsets.only(right: 8), child: c)],
+          ),
+        );
+}
+
+class _Heading extends StatelessWidget {
+  const _Heading(this.title, this.count);
+  final String title;
+  final int count;
 
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context).textTheme;
-    final filtered = filterBuiltInCourses(query: query.text, category: category);
-    final byTitle = {
-      for (final p in stats.programs)
-        if (!p.deleted) p.title.trim().toLowerCase(): p,
-    };
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        TextField(
-          key: const ValueKey('library.search'),
-          controller: query,
-          onChanged: (_) => onQueryChanged(),
-          decoration: InputDecoration(
-            prefixIcon: const Icon(Icons.search),
-            hintText: 'Search ${builtInCourses.length} built-in courses…',
-            border: const OutlineInputBorder(),
-            suffixIcon: query.text.isEmpty
-                ? null
-                : IconButton(
-                    tooltip: 'Clear search',
-                    icon: const Icon(Icons.clear),
-                    onPressed: () {
-                      query.clear();
-                      onQueryChanged();
-                    },
-                  ),
-          ),
-        ),
-        const SizedBox(height: 12),
-        Wrap(
-          spacing: 8,
-          runSpacing: 8,
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(4, 0, 4, 10),
+      child: Semantics(
+        header: true,
+        child: Row(
           children: [
-            ChoiceChip(
-              key: const ValueKey('library.cat.all'),
-              label: const Text('All'),
-              selected: category == null,
-              onSelected: (_) => onCategoryChanged(null),
-            ),
-            for (final c in builtInCategories)
-              ChoiceChip(
-                key: ValueKey('library.cat.$c'),
-                label: Text(c),
-                selected: category == c,
-                onSelected: (_) => onCategoryChanged(category == c ? null : c),
-              ),
+            Flexible(child: Text(title, style: t.titleMedium)),
+            const SizedBox(width: 8),
+            Text('$count', style: t.bodyMedium?.copyWith(color: muted(context))),
           ],
         ),
-        const SizedBox(height: 16),
-        if (filtered.isEmpty)
-          EmptyState(
-            icon: Icons.search_off_outlined,
-            title: 'No courses match your search.',
-            message: 'Try a different word or clear the category filter.',
-            actions: [OutlinedButton(onPressed: onClear, child: const Text('Clear filters'))],
-          )
-        else
-          for (final cat in builtInCategories)
-            if (filtered.where((b) => b.category == cat).toList() case final items when items.isNotEmpty)
-              SectionCard(
-                title: '$cat (${items.length})',
-                child: Column(
-                  children: [
-                    for (final b in items)
-                      _LibraryCourseTile(
-                        course: b,
-                        added: byTitle[b.title.trim().toLowerCase()],
-                        stats: stats,
-                        adding: adding == b.title,
-                        busy: adding != null,
-                        onAdd: () => onAdd(b),
-                      ),
-                  ],
-                ),
-              ),
-        if (filtered.isNotEmpty)
-          Padding(
-            padding: const EdgeInsets.only(top: 4),
-            child: Text(
-              'Showing ${filtered.length} of ${builtInCourses.length} built-in courses.',
-              style: t.bodySmall?.copyWith(color: muted(context)),
-            ),
-          ),
-      ],
+      ),
     );
   }
 }
 
-class _LibraryCourseTile extends StatelessWidget {
-  const _LibraryCourseTile({
-    required this.course,
-    required this.added,
-    required this.stats,
-    required this.adding,
-    required this.busy,
-    required this.onAdd,
-  });
-
-  final BuiltInCourse course;
-  final Program? added;
-  final Stats stats;
+/// A built-in course not added yet, or added a moment ago.
+class _LibraryCourse extends StatelessWidget {
+  const _LibraryCourse(this.e, {super.key, required this.adding, required this.onAdd, required this.onOpen});
+  final CatalogueEntry e;
+  final VoidCallback onOpen;
   final bool adding;
-  final bool busy;
-  final VoidCallback onAdd;
+  final VoidCallback? onAdd;
 
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context).textTheme;
-    final match = added;
-    final pct = match == null ? null : (stats.programProgress(match) * 100).round();
+    final quiet = t.bodySmall?.copyWith(color: muted(context));
+    final modules = e.builtIn?.modules.length ?? 0;
     return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 6),
+      padding: const EdgeInsets.symmetric(vertical: 10),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Padding(
-            padding: const EdgeInsets.only(top: 2, right: 12),
-            child: Icon(
-              match == null ? Icons.school_outlined : Icons.check_circle,
-              color: match == null ? muted(context) : Theme.of(context).colorScheme.primary,
-            ),
-          ),
+          SoftIcon(e.added ? Icons.check : Icons.school_outlined),
+          const SizedBox(width: 14),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(course.title, style: t.titleSmall),
+                Text(e.title, style: t.titleSmall),
                 const SizedBox(height: 2),
-                Text(
-                  [
-                    '${course.modules.length} ${course.modules.length == 1 ? 'module' : 'modules'}',
-                    if (pct != null) '$pct% done',
-                  ].join(' · '),
-                  style: t.bodySmall?.copyWith(color: muted(context)),
-                ),
+                Text(e.about, style: quiet),
                 const SizedBox(height: 2),
-                Text(course.about, style: t.bodySmall?.copyWith(color: muted(context))),
+                Text('$modules ${modules == 1 ? 'module' : 'modules'}', style: quiet),
               ],
             ),
           ),
           const SizedBox(width: 12),
-          if (match != null)
-            FilledButton.tonal(
-              key: ValueKey('library.open.${course.title}'),
-              onPressed: () =>
-                  Navigator.of(context).push(MaterialPageRoute(builder: (_) => ProgramPage(match.id))),
-              child: const Text('Open'),
-            )
-          else
-            FilledButton(
-              key: ValueKey('library.add.${course.title}'),
-              onPressed: busy ? null : onAdd,
-              child: adding
-                  ? const SizedBox(width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2))
-                  : const Text('Add'),
-            ),
+          AnimatedSwitcher(
+            duration: reducedMotion(context) ? Duration.zero : Pace.slow,
+            child: e.added && !adding
+                ? FilledButton.tonal(
+                    key: ValueKey('library.open.${e.title}'),
+                    onPressed: onOpen,
+                    child: Text('Open', semanticsLabel: 'Open ${e.title}'),
+                  )
+                : FilledButton.tonal(
+                    key: ValueKey('library.add.${e.title}'),
+                    onPressed: onAdd,
+                    child: adding
+                        ? const SizedBox(
+                            width: 16,
+                            height: 16,
+                            child: CircularProgressIndicator(strokeWidth: 2),
+                          )
+                        : Text('Add', semanticsLabel: 'Add ${e.title}'),
+                  ),
+          ),
         ],
       ),
     );
   }
 }
 
-class _ProgramCard extends StatelessWidget {
-  const _ProgramCard(this.s, this.p);
+Future<void> _open(BuildContext context, CatalogueEntry e) => Navigator.of(context).push(
+  MaterialPageRoute(
+    builder: (_) => e.program != null ? ProgramPage(e.program!.id) : CoursePage(e.course!.id),
+  ),
+);
+
+/// A program or course the learner has, with its progress.
+class _YourCourse extends StatelessWidget {
+  const _YourCourse(this.s, this.e);
   final Stats s;
-  final Program p;
+  final CatalogueEntry e;
 
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context).textTheme;
-    final courses = s.courses.where((c) => c.programId == p.id).toList();
-    final progress = s.programProgress(p);
-    // Sinks a touch when pressed; a soft glow follows the mouse.
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
-      child: Tilt(
-        child: SpotlightCard(
-          padding: EdgeInsets.zero,
-          radius: 24,
-          child: Material(
-            type: MaterialType.transparency,
-            child: InkWell(
-              onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => ProgramPage(p.id))),
-              child: Padding(
-                padding: const EdgeInsets.all(18),
-                child: Row(
-                  children: [
-                    Ring(
-                      value: progress,
-                      size: 64,
-                      stroke: 7,
-                      child: Text('${(progress * 100).round()}%', style: t.labelMedium?.merge(tabular)),
-                    ),
-                    const SizedBox(width: 16),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(p.title, style: t.titleMedium),
-                          if (p.goal.isNotEmpty)
-                            Text(
-                              p.goal,
-                              maxLines: 2,
-                              overflow: TextOverflow.ellipsis,
-                              style: t.bodyMedium?.copyWith(color: muted(context)),
-                            ),
-                          const SizedBox(height: 6),
-                          Text(
-                            '${courses.where((c) => c.status == 'done').length} of ${courses.length} courses'
-                            '${p.target == null ? '' : ' · target ${niceDate(p.target!)}'}'
-                            '${p.status == 'done'
-                                ? ' · complete'
-                                : p.status == 'paused'
-                                ? ' · paused'
-                                : ''}',
-                            style: t.bodySmall?.copyWith(color: muted(context)),
-                          ),
-                        ],
-                      ),
-                    ),
-                    const Icon(Icons.chevron_right),
-                  ],
-                ),
-              ),
+    final p = e.program, c = e.course;
+    final courses = [
+      for (final x in s.courses)
+        if (p != null && x.programId == p.id) x,
+    ];
+    final topics = c == null ? const <Topic>[] : s.topicsOf(c.id);
+    final target = p?.target;
+    final facts = [
+      if (p != null) '${courses.where((x) => x.status == 'done').length} of ${courses.length} courses',
+      if (c != null) courseKinds[c.kind] ?? c.kind,
+      if (topics.isNotEmpty) '${topics.where((x) => x.done != null).length} of ${topics.length} topics',
+      if (c != null && c.hours > 0) '${c.hours} h',
+      if (target != null) 'target ${niceDate(target)}',
+      if (c?.due != null && e.stage != Stage.done) 'due ${relativeDay(c!.due!, s.today)}',
+      if (p?.status == 'paused')
+        'paused'
+      else if (c?.status == 'dropped')
+        'dropped'
+      else
+        e.stage.label.toLowerCase(),
+    ];
+    return SoftCard(
+      onTap: () => _open(context, e),
+      padding: const EdgeInsets.all(18),
+      child: Row(
+        children: [
+          Ring(
+            value: e.progress,
+            size: 56,
+            stroke: 6,
+            child: Text('${(e.progress * 100).round()}%', style: t.labelMedium?.merge(tabular)),
+          ),
+          const SizedBox(width: 16),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(e.title, style: t.titleMedium),
+                if (e.about.isNotEmpty)
+                  Text(
+                    e.about,
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                    style: t.bodyMedium?.copyWith(color: muted(context)),
+                  ),
+                const SizedBox(height: 4),
+                Text(facts.join(' · '), style: t.bodySmall?.copyWith(color: muted(context))),
+              ],
             ),
           ),
-        ),
+          const SizedBox(width: 8),
+          Icon(Icons.chevron_right, color: muted(context)),
+        ],
       ),
     );
   }

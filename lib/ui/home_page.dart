@@ -319,7 +319,7 @@ class _AllCourses extends StatelessWidget {
     final t = Theme.of(context).textTheme;
     return SoftCard(
       key: const Key('home-all-enrolled'),
-      onTap: () => openCourses(context, library: more <= 0),
+      onTap: () => openCourses(context),
       child: Row(
         children: [
           const SoftIcon(Icons.menu_book_outlined),
@@ -370,7 +370,7 @@ class _NoCourse extends StatelessWidget {
             key: const Key('home-browse'),
             icon: const Icon(Icons.menu_book_outlined),
             label: Text('Browse ${builtInCourses.length} courses'),
-            onPressed: () => openCourses(context, library: true),
+            onPressed: () => openCourses(context),
           ),
         ],
       ),

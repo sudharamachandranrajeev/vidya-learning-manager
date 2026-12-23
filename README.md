@@ -188,8 +188,8 @@ Newer versions install over the top and keep your data.
 Vidya opens on **Home**, with your courses, what waits today, and suggestions. Every screen works empty.
 **Progress**, **Achievements**, **Review**, **Skills**, **Portfolio**, **Notes** and **Settings** are under **More**.
 
-1. **Make a plan**: open **All courses** and tap **Use a template**, or **New program** to write your
-   own goal. A single course without a goal? Tap **Course outside a program**.
+1. **Make a plan**: open **All courses** and tap **Add** on any course. Or tap **Use a template**, or
+   **Program** to write your own goal. A single course without a goal? Tap **Course outside a program**.
 2. **Study**: tap **Focus** at the top of **Home** and pick a length. The time is logged when it
    ends. Or open a course and tap **Log time**.
 3. **Tick off topics** on the course page. The course and the goal move on by themselves.
