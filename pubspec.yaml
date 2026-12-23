@@ -85,6 +85,7 @@ flutter:
   # in Vidya's own words: titles only.
   assets:
     - assets/data/work_topics.json
+    - assets/data/accreditations.json
   # Detailed courses that ship with Vidya (lib/domain/built_in.dart).
     - assets/plans/nhs-admin/
     - assets/plans/nhs-digital/

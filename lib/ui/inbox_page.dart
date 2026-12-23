@@ -8,11 +8,18 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../app/providers.dart';
 import '../db/database.dart';
+import '../domain/accreditations.dart';
 import '../domain/built_in.dart';
+import '../domain/catalogue.dart';
+import '../domain/for_you.dart';
 import '../domain/inbox.dart';
 import '../domain/vault.dart';
+import 'accreditations_page.dart';
 import 'common.dart';
 import 'dialogs.dart';
+import 'pathway_page.dart';
+import 'soft.dart';
+import 'suggested.dart';
 import 'topic_page.dart';
 import 'work_log_page.dart';
 import 'zen.dart';
@@ -22,6 +29,36 @@ String _now() => DateTime.now().toUtc().toIso8601String();
 final pendingSuggestionsProvider = FutureProvider<List<SuggestionRow>>((ref) {
   ref.watch(revisionProvider);
   return ref.watch(sessionProvider).book.pendingSuggestions();
+});
+
+final putAwayProvider = FutureProvider<List<({String id, String title})>>((ref) {
+  ref.watch(revisionProvider);
+  return ref.watch(sessionProvider).book.putAway();
+});
+
+/// The course picks. A course already waiting as a suggestion is left out.
+final forYouProvider = FutureProvider<List<Pick>>((ref) async {
+  final stats = ref.watch(statsProvider.future), items = ref.watch(itemsProvider.future);
+  final path = ref.watch(chosenPathProvider.future), away = ref.watch(putAwayProvider.future);
+  final waiting = ref.watch(pendingSuggestionsProvider.future);
+  final outside = ref.watch(accreditationsProvider.future), web = ref.watch(webCoursesProvider.future);
+  final s = await stats, mine = await items, gone = await away;
+  return forYou(
+    s,
+    catalogue(s, mine),
+    [
+      for (final b in builtInCourses) Candidate.vidya(b),
+      for (final a in await outside.onError((_, _) => const <Accreditation>[])) ?a.candidate,
+      for (final x in (await web).found) ?x.candidate,
+    ],
+    known: [
+      for (final i in mine)
+        if (i.url.isNotEmpty) i.url,
+      for (final x in gone) x.title,
+    ],
+    hidden: {for (final x in gone) x.id, for (final x in await waiting) x.id},
+    pathway: (await path)?.courses ?? const [],
+  );
 });
 
 final otherAppsTodayProvider = FutureProvider<List<OtherAppToday>>((ref) {
@@ -136,10 +173,21 @@ Future<void> acceptSuggestion(BuildContext context, WidgetRef ref, SuggestionRow
 /// Puts [s] away for good.
 Future<void> declineSuggestion(BuildContext context, WidgetRef ref, SuggestionRow s) async {
   await ref.mutate((x) => x.book.rejectSuggestion(s.id, now: _now()));
-  if (context.mounted) notify(context, 'Not suggested again.');
+  if (context.mounted) notify(context, 'Not suggested again. Undo it under For you.');
 }
 
-/// Unified suggestion inbox page: rules-based (works with AI off) + optional
+/// Adds the course [p] suggests, or opens its page on the web.
+Future<void> acceptPick(BuildContext context, WidgetRef ref, Pick p) async => p.course.builtIn == null
+    ? await openLink(context, p.course.url)
+    : await addBuiltInCourse(context, ref, p.course.builtIn!);
+
+/// Puts the course [p] suggests away for good.
+Future<void> declinePick(BuildContext context, WidgetRef ref, Pick p) async {
+  await ref.mutate((x) => x.book.putAwayPick(p.course.id, p.course.title, now: _now()));
+  if (context.mounted) notify(context, 'Not suggested again. Undo it under For you.');
+}
+
+/// Course picks first, then the suggestion inbox: rules-based (works with AI off) + optional
 /// daily AI review. Each item keeps its source link and date, and waits for a tap.
 class InboxPage extends ConsumerStatefulWidget {
   const InboxPage({super.key});
@@ -150,6 +198,40 @@ class InboxPage extends ConsumerStatefulWidget {
 
 class _InboxPageState extends ConsumerState<InboxPage> {
   var _busy = false;
+
+  /// The picks as they were when the page came to the front. What is added or
+  /// put away leaves; nothing else moves until the next visit.
+  List<Pick>? _held;
+  bool _front = false;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final front = Visibility.of(context);
+    if (front == _front) return;
+    _front = front;
+    _held = null;
+  }
+
+  List<Pick>? _picks() {
+    final found = ref.watch(forYouProvider);
+    final fresh = found.value;
+    final stats = ref.watch(statsProvider).value;
+    final away = ref.watch(putAwayProvider).value;
+    if (fresh == null || stats == null || away == null) return null;
+    final gone = {for (final x in away) x.id, for (final p in stats.programs) courseSuggestionId(p.title)};
+    final left = [
+      for (final p in _held ?? const <Pick>[])
+        if (!gone.contains(p.course.id)) p,
+    ];
+    if (left.isNotEmpty) return _held = left;
+    // Not while they are being worked out again: these may be the old ones.
+    if (!found.isLoading) _held = fresh;
+    return [
+      for (final p in fresh)
+        if (!gone.contains(p.course.id)) p,
+    ];
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -171,11 +253,23 @@ class _InboxPageState extends ConsumerState<InboxPage> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
+                    ..._pickCards(context),
+                    WebRefreshLine(
+                      onRefreshed: () {
+                        if (mounted) setState(() => _held = null);
+                      },
+                    ),
+                    const SizedBox(height: 16),
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(4, 8, 4, 4),
+                      child: Text('From your pathway, quizzes and notes', style: t.titleMedium),
+                    ),
+                    const SizedBox(height: 8),
                     Wrap(
                       spacing: 8,
                       runSpacing: 8,
                       children: [
-                        FilledButton.icon(
+                        FilledButton.tonalIcon(
                           key: const Key('inbox-check-rules'),
                           icon: const Icon(Icons.rule_outlined),
                           label: const Text('Check again'),
@@ -199,12 +293,12 @@ class _InboxPageState extends ConsumerState<InboxPage> {
                       ),
                     const SizedBox(height: 16),
                     if (items.isEmpty)
-                      const EmptyState(
-                        icon: Icons.inbox_outlined,
-                        title: 'Nothing waiting',
-                        message:
-                            'Vidya looks once a day, offline, at your pathway, quizzes and notes. '
-                            'Nothing is added until you tap.',
+                      Padding(
+                        padding: const EdgeInsets.fromLTRB(4, 0, 4, 16),
+                        child: Text(
+                          'Nothing waiting. Vidya looks once a day, offline. Nothing is added until you tap.',
+                          style: t.bodyMedium?.copyWith(color: muted(context)),
+                        ),
                       )
                     else
                       for (final s in items)
@@ -273,6 +367,7 @@ class _InboxPageState extends ConsumerState<InboxPage> {
                           ),
                         ),
                     const FromYourWorkCard(),
+                    _PutAwayCard(onUndone: () => _held = null),
                   ],
                 ),
               ),
@@ -281,6 +376,51 @@ class _InboxPageState extends ConsumerState<InboxPage> {
         ),
       ),
     );
+  }
+
+  List<Widget> _pickCards(BuildContext context) {
+    final t = Theme.of(context).textTheme;
+    final quiet = t.bodySmall?.copyWith(color: muted(context));
+    final picks = _picks();
+    if (picks == null) return const [];
+    return [
+      Padding(
+        padding: const EdgeInsets.fromLTRB(4, 0, 4, 12),
+        child: Text(
+          picks.isEmpty
+              ? 'You have every course Vidya could suggest, or put the rest away.'
+              : 'Up to ten courses, chosen on this device: 40% like the ones you finished, 20% like the ones '
+                    'you started, 20% to go with the ones you added, and 20% new. A group with nothing in it '
+                    'gives its share to the others.',
+          style: quiet,
+        ),
+      ),
+      for (final g in PickGroup.values)
+        if ([
+              for (final p in picks)
+                if (p.group == g) p,
+            ]
+            case final mine when mine.isNotEmpty)
+          Padding(
+            key: ValueKey('picks-${g.name}'),
+            padding: const EdgeInsets.only(bottom: 16),
+            child: SoftCard(
+              padding: const EdgeInsets.fromLTRB(20, 14, 12, 12),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Semantics(header: true, child: Text(g.label, style: t.titleMedium)),
+                  ClosingList(
+                    children: [
+                      for (final p in mine)
+                        PickRow(p, key: ValueKey('pick-${p.course.id}'), busy: _busy, run: _whileBusy),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+          ),
+    ];
   }
 
   Future<void> _runRules() async {
@@ -327,5 +467,47 @@ class _InboxPageState extends ConsumerState<InboxPage> {
     } finally {
       if (mounted) setState(() => _busy = false);
     }
+  }
+}
+
+/// What was put away with "Not for me", each with a way back.
+class _PutAwayCard extends ConsumerWidget {
+  const _PutAwayCard({required this.onUndone});
+
+  /// Lets the course take its place among the picks again.
+  final VoidCallback onUndone;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final away = ref.watch(putAwayProvider).value ?? const [];
+    if (away.isEmpty) return const SizedBox.shrink();
+    return Padding(
+      padding: const EdgeInsets.only(top: 4),
+      child: SoftCard(
+        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+        child: ExpansionTile(
+          key: const Key('put-away'),
+          shape: const Border(),
+          collapsedShape: const Border(),
+          title: Text('Not for me (${away.length})'),
+          subtitle: const Text('Undo to let one be suggested again.'),
+          children: [
+            for (final x in away)
+              ListTile(
+                key: ValueKey('away-${x.id}'),
+                title: Text(x.title),
+                trailing: TextButton(
+                  key: ValueKey('undo-${x.id}'),
+                  onPressed: () {
+                    onUndone();
+                    ref.mutate((s) => s.book.bringBack(x.id, now: _now()));
+                  },
+                  child: Text('Undo', semanticsLabel: 'Undo ${x.title}'),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
   }
 }

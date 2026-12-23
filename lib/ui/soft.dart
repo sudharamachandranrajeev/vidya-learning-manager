@@ -88,6 +88,49 @@ class SoftIcon extends StatelessWidget {
   }
 }
 
+/// Filter chips: on a phone one row that scrolls sideways, so the list
+/// starts near the top; with more room they wrap.
+class FilterRow extends StatelessWidget {
+  const FilterRow(this.chips, {super.key});
+  final List<Widget> chips;
+
+  @override
+  Widget build(BuildContext context) => MediaQuery.sizeOf(context).width >= 720
+      ? Wrap(spacing: 8, runSpacing: 8, children: chips)
+      : SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          clipBehavior: Clip.none,
+          child: Row(
+            children: [for (final c in chips) Padding(padding: const EdgeInsets.only(right: 8), child: c)],
+          ),
+        );
+}
+
+/// A section's name and how many it holds.
+class CountHeading extends StatelessWidget {
+  const CountHeading(this.title, this.count, {super.key});
+  final String title;
+  final int count;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context).textTheme;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(4, 0, 4, 10),
+      child: Semantics(
+        header: true,
+        child: Row(
+          children: [
+            Flexible(child: Text(title, style: t.titleMedium)),
+            const SizedBox(width: 8),
+            Text('$count', style: t.bodyMedium?.copyWith(color: muted(context))),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 /// A list whose rows leave gracefully: a removed one fades and shrinks a
 /// touch while the ones below close the gap, and a new one rises in. Every
 /// child needs a key.

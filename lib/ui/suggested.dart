@@ -3,12 +3,16 @@
 /// Nothing is added until the learner taps.
 library;
 
+import 'package:brahma_core/brahma_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../app/providers.dart';
 import '../db/database.dart';
 import '../domain/continue_learning.dart';
+import '../domain/for_you.dart';
 import '../domain/work_log.dart';
+import 'common.dart';
 import 'inbox_page.dart';
 import 'pathway_page.dart';
 import 'soft.dart';
@@ -29,12 +33,20 @@ class SuggestedCard extends ConsumerWidget {
     final fromWork = ref.watch(workSuggestionsProvider);
     final pending = found.value ?? const <SuggestionRow>[];
     final work = fromWork.value ?? const <WorkSuggestion>[];
-    // "Nothing yet" only once both have been looked at.
-    final looking = (found.isLoading && !found.hasValue) || (fromWork.isLoading && !fromWork.hasValue);
-    final picked = takeInTurn<Object>([pending, work], homeSuggestions);
+    final forYou = ref.watch(forYouProvider);
+    // "Nothing yet" only once all have been looked at.
+    final looking =
+        (found.isLoading && !found.hasValue) ||
+        (fromWork.isLoading && !fromWork.hasValue) ||
+        (forYou.isLoading && !forYou.hasValue);
+    final picked = takeInTurn<Object>([pending, work, forYou.value ?? const <Pick>[]], homeSuggestions);
     // One kind after the other, so putting one away never moves a row up past
     // another.
-    final shown = [...picked.whereType<SuggestionRow>(), ...picked.whereType<WorkSuggestion>()];
+    final shown = [
+      ...picked.whereType<SuggestionRow>(),
+      ...picked.whereType<WorkSuggestion>(),
+      ...picked.whereType<Pick>(),
+    ];
     final hasPath = ref.watch(chosenPathProvider).value != null;
     return SoftCard(
       key: const Key('home-suggested'),
@@ -54,29 +66,17 @@ class SuggestedCard extends ConsumerWidget {
           ),
           if (shown.isEmpty && looking)
             Text('Looking…', style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: muted(context)))
-          else if (shown.isEmpty) ...[
+          else if (shown.isEmpty)
             Text(
-              hasPath
-                  ? 'Nothing new right now. Suggestions come from your courses, quizzes and notes.'
-                  : 'Nothing yet. Choose a career pathway and Vidya suggests the next course on it.',
+              'Nothing new right now. Suggestions come from your courses, quizzes and notes.',
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: muted(context)),
             ),
-            if (!hasPath)
-              Align(
-                alignment: Alignment.centerLeft,
-                child: TextButton.icon(
-                  icon: const Icon(Icons.route_outlined),
-                  label: const Text('Choose a pathway'),
-                  onPressed: () => openPathway(context),
-                ),
-              ),
-          ],
           // Always here, so the last row can leave before the words above.
           ClosingList(
             children: [
               for (final x in shown)
                 switch (x) {
-                  final SuggestionRow s => _Suggested(
+                  final SuggestionRow s => SuggestedRow(
                     key: Key('suggested-${s.id}'),
                     id: s.id,
                     icon: suggestionIcon(s),
@@ -92,7 +92,7 @@ class SuggestedCard extends ConsumerWidget {
                         : openForYou(context),
                     onNo: () => declineSuggestion(context, ref, s),
                   ),
-                  final WorkSuggestion w => _Suggested(
+                  final WorkSuggestion w => SuggestedRow(
                     key: Key('suggested-${w.id}'),
                     id: w.id,
                     icon: w.kind == SuggestionKind.gap ? Icons.travel_explore : Icons.trending_up,
@@ -102,18 +102,53 @@ class SuggestedCard extends ConsumerWidget {
                     onAdd: () => addSuggestionDialog(context, ref, w),
                     onNo: () => neverWorkSuggestion(context, ref, w),
                   ),
+                  final Pick p => PickRow(p, key: Key('suggested-${p.course.id}')),
                   _ => const SizedBox.shrink(key: Key('suggested-none')),
                 },
             ],
           ),
+          if (!hasPath && !looking)
+            Align(
+              alignment: Alignment.centerLeft,
+              child: TextButton.icon(
+                icon: const Icon(Icons.route_outlined),
+                label: const Text('Choose a pathway'),
+                onPressed: () => openPathway(context),
+              ),
+            ),
         ],
       ),
     );
   }
 }
 
-class _Suggested extends StatelessWidget {
-  const _Suggested({
+/// A course pick: why it is there, where it is, and its two answers.
+class PickRow extends ConsumerWidget {
+  const PickRow(this.p, {super.key, this.busy = false, this.run});
+  final Pick p;
+  final bool busy;
+
+  /// Wraps the work, for a page that shows it is busy.
+  final Future<void> Function(Future<void> Function() work)? run;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    Future<void> go(Future<void> Function() work) => run == null ? work() : run!(work);
+    final onWeb = p.course.builtIn == null;
+    return SuggestedRow(
+      id: p.course.id,
+      icon: onWeb ? Icons.public : Icons.menu_book_outlined,
+      title: p.course.title,
+      why: '${p.because}${onWeb ? ' ${p.course.source}.' : ''}',
+      label: onWeb ? 'Open' : 'Add',
+      onAdd: busy ? null : () => go(() => acceptPick(context, ref, p)),
+      onNo: busy ? null : () => go(() => declinePick(context, ref, p)),
+    );
+  }
+}
+
+class SuggestedRow extends StatelessWidget {
+  const SuggestedRow({
     super.key,
     required this.id,
     required this.icon,
@@ -128,8 +163,8 @@ class _Suggested extends StatelessWidget {
   final String title;
   final String why;
   final String label;
-  final VoidCallback onAdd;
-  final VoidCallback onNo;
+  final VoidCallback? onAdd;
+  final VoidCallback? onNo;
 
   @override
   Widget build(BuildContext context) {
@@ -142,7 +177,7 @@ class _Suggested extends StatelessWidget {
         textStyle: t.labelLarge,
       ),
       onPressed: onAdd,
-      child: Text(label),
+      child: Text(label, semanticsLabel: '$label: $title'),
     );
     // Beside the text there is room only for a short label; a longer one, or
     // large text, puts the button under it.
@@ -168,8 +203,68 @@ class _Suggested extends StatelessWidget {
           IconButton(
             key: Key('suggested-no-$id'),
             tooltip: 'Not for me',
-            icon: Icon(Icons.close, size: 20, color: muted(context)),
+            icon: Icon(Icons.close, size: 20, color: muted(context), semanticLabel: title),
             onPressed: onNo,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// When the free catalogues were last looked through, and "Refresh now".
+class WebRefreshLine extends ConsumerWidget {
+  const WebRefreshLine({super.key, this.onRefreshed});
+  final VoidCallback? onRefreshed;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    // Nowhere to look from, as in the suite app: say nothing about it.
+    if (!ref.watch(webRefreshAllowedProvider)) return const SizedBox.shrink();
+    final v = ref.watch(webCoursesProvider).value;
+    final running = ref.watch(webRefreshProvider).running;
+    final on = v?.on ?? true, last = v?.last ?? '';
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
+      child: Wrap(
+        alignment: WrapAlignment.spaceBetween,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        spacing: 12,
+        children: [
+          Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                running
+                    ? 'Looking for new courses…'
+                    : !on
+                    ? 'The weekly look for new courses is off'
+                    : last.isEmpty
+                    ? 'Not looked for new courses yet'
+                    : 'New courses last looked for ${niceDate(last)}',
+              ),
+              Text(
+                on ? 'From Microsoft Learn, MIT Learn and Open Library' : 'Turn it on in Settings',
+                style: Theme.of(context).textTheme.bodySmall?.copyWith(color: muted(context)),
+              ),
+            ],
+          ),
+          TextButton(
+            key: const Key('web-refresh-now'),
+            onPressed: running || !on
+                ? null
+                : () async {
+                    final r = await ref.read(webRefreshProvider.notifier).run();
+                    onRefreshed?.call();
+                    if (r == null || r.stopped || !context.mounted) return;
+                    notify(
+                      context,
+                      r.failed.isEmpty
+                          ? 'Looked in all three. ${r.found} courses and books to choose from.'
+                          : 'No answer from ${r.failed.join(' and ')}. What it found before is kept.',
+                    );
+                  },
+            child: const Text('Refresh now'),
           ),
         ],
       ),

@@ -108,7 +108,7 @@ void main() {
     await app.tap(find.byTooltip('Find free resources'));
     expect(find.byType(ResourceSearchSheet), findsOneWidget);
     expect(
-      find.text('Type a topic or a role, then search. Vidya goes online only when you do.'),
+      find.text('Type a topic or a role, then search. Nothing you type is sent until you search.'),
       findsOneWidget,
     );
     await app.tap(find.byTooltip('Search'));

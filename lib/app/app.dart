@@ -81,6 +81,7 @@ class VidyaHome extends ConsumerStatefulWidget {
 
 class _VidyaHomeState extends ConsumerState<VidyaHome> {
   late final AppLifecycleListener _life;
+  Timer? _refresh;
 
   /// The home that is open; a newer one may take over before this one goes.
   static _VidyaHomeState? _open;
@@ -93,6 +94,7 @@ class _VidyaHomeState extends ConsumerState<VidyaHome> {
       onResume: () {
         unawaited(reporter.request());
         ref.invalidate(workLogProvider);
+        unawaited(ref.read(webRefreshProvider.notifier).runIfDue());
         if (ref.read(syncProvider).phase == SyncPhase.signedOut) unawaited(_dailySuggestions());
       },
     );
@@ -101,7 +103,16 @@ class _VidyaHomeState extends ConsumerState<VidyaHome> {
       unawaited(_offerUpdate());
       // Once a month, when on: checks the courses' reference links.
       unawaited(ref.read(linkCheckProvider.notifier).runIfDue());
+      // Once a week, when on: looks for courses in the free catalogues.
+      unawaited(ref.read(webRefreshProvider.notifier).runIfDue());
     });
+    if (ref.read(webRefreshAllowedProvider)) {
+      // For an app left open for days.
+      _refresh = Timer.periodic(
+        const Duration(hours: 6),
+        (_) => unawaited(ref.read(webRefreshProvider.notifier).runIfDue()),
+      );
+    }
     // After the first sync try, so another device's suggestions and answers
     // are here before this one looks. Without sync, or offline, at once.
     ref.listenManual(syncProvider, fireImmediately: true, (_, sync) {
@@ -151,6 +162,7 @@ class _VidyaHomeState extends ConsumerState<VidyaHome> {
       _open = null;
       _menuShown.value = false;
     });
+    _refresh?.cancel();
     _life.dispose();
     super.dispose();
   }

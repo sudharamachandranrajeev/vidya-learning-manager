@@ -15,6 +15,7 @@ import '../domain/resources.dart';
 import '../domain/review.dart';
 import '../ui/common.dart';
 import '../ui/dialogs.dart';
+import '../ui/suggested.dart' show WebRefreshLine;
 import '../ui/video_review_page.dart' show videoTakePrivacy;
 import '../ui/work_log_page.dart';
 import '../domain/work_log.dart';
@@ -37,6 +38,7 @@ class SettingsPage extends StatelessWidget {
       _SchedulerCard(),
       _RemindersCard(),
       _CareerFileCard(),
+      _WebRefreshCard(),
       _LinkCheckCard(),
       _WorkLogCard(),
       _VideoTakesCard(),
@@ -48,9 +50,9 @@ class SettingsPage extends StatelessWidget {
       SyncCard(),
       SecurityCard(
         network:
-            'Vidya goes online only when you search for free resources, read a pasted link\'s title, check your '
-            'courses\' links once a month (when on) or look an employer up for a job dossier, and talks to your '
-            'sync server only if you sign in.',
+            'Vidya goes online when you search for free resources, read a pasted link\'s title or look an employer '
+            'up for a job dossier. By itself it looks for new courses once a week and checks your courses\' links '
+            'once a month; each has a switch above. It talks to your sync server only if you sign in.',
       ),
       AboutCard(
         description:
@@ -645,6 +647,39 @@ class _HistoryCard extends ConsumerWidget {
       ],
     ),
   );
+}
+
+/// The weekly look for new courses: on or off, when it last ran, and
+/// "Refresh now".
+class _WebRefreshCard extends ConsumerWidget {
+  const _WebRefreshCard();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    if (!ref.watch(webRefreshAllowedProvider)) return const SizedBox.shrink();
+    final v = ref.watch(webCoursesProvider).value;
+    return SectionCard(
+      title: 'New courses for you',
+      padding: const EdgeInsets.only(bottom: 8),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          SwitchListTile(
+            key: const Key('web-refresh-on'),
+            title: const Text('Look for new courses each week'),
+            subtitle: const Text(
+              'Asks MIT Learn and Open Library for subjects like yours, using set phrases such as "power bi", '
+              'and downloads the Microsoft Learn list (about 7 MB). Your name, notes, progress and the titles '
+              'you typed are never sent. Like any website, they see your internet address.',
+            ),
+            value: v?.on ?? true,
+            onChanged: ref.read(webRefreshProvider.notifier).setOn,
+          ),
+          const WebRefreshLine(),
+        ],
+      ),
+    );
+  }
 }
 
 typedef _LinkCheckView = ({bool on, String last, int links, int dead, int changed});

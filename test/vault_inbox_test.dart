@@ -5,6 +5,7 @@ import 'package:brahma_core/brahma_core.dart';
 import 'package:drift/drift.dart' show Value;
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:ui_kit/ui_kit.dart' show dismissAllToasts;
 import 'package:vidya/db/database.dart';
 import 'package:vidya/domain/book.dart';
 import 'package:vidya/domain/daily.dart';
@@ -277,6 +278,9 @@ void main() {
     await app.tap(find.byKey(const Key('inbox-check-rules')));
     final pending = (await tester.runAsync(() => app.book.pendingSuggestions()))!;
     expect(pending, isNotEmpty);
+    // What the check found shows as a toast over the foot of the page.
+    dismissAllToasts();
+    await app.settle();
     await app.tap(find.byKey(Key('reject-${pending.first.id}')));
     expect((await tester.runAsync(() => app.book.pendingSuggestions()))!, isEmpty);
     expect(tester.takeException(), isNull);

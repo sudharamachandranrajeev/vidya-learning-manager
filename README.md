@@ -648,9 +648,11 @@ flowchart LR
   every course and the goal is done.
 - **On each device**, Vidya keeps your data in an encrypted database. Without your key it is
   unreadable.
-- **Vidya goes online only when you ask it to.** It searches the free catalogues when you tap
-  **Search**, reads a pasted link's title when you tap the **T** button, and talks to your sync
-  server only if you sign in. The Microsoft Learn catalogue is kept on the device for a
+- **What goes online.** Vidya searches the free catalogues when you tap **Search**, reads a pasted
+  link's title when you tap the **T** button, and talks to your sync server only if you sign in. Two
+  things run by themselves, each with a switch in **Settings**: once a week it looks for new courses
+  in Microsoft Learn, MIT Learn and Open Library, sending only set phrases that come with the app
+  (such as "power bi"); once a month it opens your courses' links to see that they still work. The Microsoft Learn catalogue is kept on the device for a
   day, so a second search does not ask again. The next release also asks
   GitHub once a day for a newer version (you can switch this off).
 

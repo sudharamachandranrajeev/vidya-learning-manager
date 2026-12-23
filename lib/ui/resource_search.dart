@@ -157,7 +157,7 @@ class _ResourceSearchSheetState extends ConsumerState<ResourceSearchSheet> {
             Expanded(
               child: _searched.isEmpty
                   ? Text(
-                      'Type a topic or a role, then search. Vidya goes online only when you do.',
+                      'Type a topic or a role, then search. Nothing you type is sent until you search.',
                       style: text.bodyMedium,
                     )
                   : _results.isEmpty && _statuses.every((s) => s.state != SourceState.searching)

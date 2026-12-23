@@ -11,12 +11,14 @@ import '../domain/achievements.dart';
 import '../domain/link_check.dart';
 import '../domain/audio_rehearsal.dart' show defaultRehearsalPause, rehearsalPauseMax, rehearsalPauseMin;
 import '../domain/next_up.dart';
+import '../domain/pathways.dart';
 import '../domain/quiz.dart';
 import '../domain/resources.dart';
 import '../domain/review.dart';
 import '../domain/stats.dart';
 import '../domain/time_fit.dart';
 import '../domain/udyoga_link.dart';
+import '../domain/web_courses.dart';
 import 'modules.dart' show guideTexts;
 import 'session.dart';
 
@@ -25,7 +27,13 @@ final sessionProvider = Provider<AppSession>((ref) => throw StateError('No sessi
 
 /// What main() and the tests override: the session, under both its Vidya
 /// and its shared type, and the app's identity and hints.
-List<Override> vidyaOverrides(AppSession session, {AppUpdater? updater, TitleReader? linkReader}) => [
+List<Override> vidyaOverrides(
+  AppSession session, {
+  AppUpdater? updater,
+  TitleReader? linkReader,
+  bool webRefresh = false,
+}) => [
+  if (webRefresh) webRefreshAllowedProvider.overrideWithValue(true),
   sessionProvider.overrideWithValue(session),
   if (updater != null) updaterProvider.overrideWithValue(updater),
   if (linkReader != null) linkReaderProvider.overrideWithValue(linkReader),
@@ -374,6 +382,91 @@ final resourceCataloguesProvider = FutureProvider<List<ResourceCatalogue>>((ref)
     ...ref.watch(freeCataloguesProvider),
     if (key.isNotEmpty) YouTubeCatalogue(ref.watch(httpClientProvider), key),
   ];
+});
+
+// ---- weekly refresh of courses from the web ----
+
+/// Whether the weekly refresh may go online. main() turns it on in a real
+/// run; off in tests, which then never go to the web.
+final webRefreshAllowedProvider = Provider<bool>((ref) => false);
+
+/// The catalogues one refresh asks, over a web client of its own, so that
+/// `close` ends its traffic at once.
+final webRefreshCataloguesProvider =
+    Provider<({List<ResourceCatalogue> catalogues, void Function() close}) Function()>((ref) {
+      final db = ref.watch(sessionProvider).db;
+      return () {
+        final client = http.Client();
+        return (
+          catalogues: [
+            MicrosoftLearnCatalogue(
+              client,
+              KeyValueResourceCache(db.localSetting, db.setLocalSetting),
+              keepOld: false,
+            ),
+            MitLearnCatalogue(client),
+            OpenLibraryCatalogue(client),
+          ],
+          close: client.close,
+        );
+      };
+    });
+
+/// Looks for courses in the free catalogues (see web_courses.dart): once a
+/// week by itself, when turned on, and on "Refresh now".
+class WebRefreshRun extends Notifier<({bool running, WebRefreshResult? last})> {
+  @override
+  ({bool running, WebRefreshResult? last}) build() => (running: false, last: null);
+
+  void Function()? _close;
+
+  /// Turns the refresh on or off. Off also ends one that is running.
+  Future<void> setOn(bool on) async {
+    await ref.read(sessionProvider).book.setWebRefreshOn(on);
+    if (!on) _close?.call();
+    if (ref.mounted) ref.read(revisionProvider.notifier).bump();
+  }
+
+  Future<void> runIfDue() async {
+    final book = ref.read(sessionProvider).book;
+    // The real day: todayProvider stands still while nothing is saved.
+    if (await book.webRefreshOn() && await book.isWebRefreshDue(today())) await run();
+  }
+
+  /// What the refresh found, or null when it could not start.
+  Future<WebRefreshResult?> run() async {
+    if (!ref.read(webRefreshAllowedProvider) || state.running) return null;
+    state = (running: true, last: state.last);
+    final book = ref.read(sessionProvider).book;
+    final web = ref.read(webRefreshCataloguesProvider)();
+    _close = web.close;
+    WebRefreshResult? result;
+    try {
+      return result = await book.refreshWebCourses(
+        web.catalogues,
+        today: today(),
+        pathway: (await book.chosenPath())?.courses ?? const [],
+      );
+    } finally {
+      _close = null;
+      web.close();
+      if (ref.mounted) {
+        state = (running: false, last: result ?? state.last);
+        ref.read(revisionProvider.notifier).bump();
+      }
+    }
+  }
+}
+
+final webRefreshProvider = NotifierProvider<WebRefreshRun, ({bool running, WebRefreshResult? last})>(
+  WebRefreshRun.new,
+);
+
+/// The switch, the day of the last refresh ('' when never), and what it found.
+final webCoursesProvider = FutureProvider<({bool on, String last, List<WebCourse> found})>((ref) async {
+  ref.watch(revisionProvider);
+  final book = ref.watch(sessionProvider).book;
+  return (on: await book.webRefreshOn(), last: await book.lastWebRefresh(), found: await book.webCourses());
 });
 
 // ---- course link check ----
