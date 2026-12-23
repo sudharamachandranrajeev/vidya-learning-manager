@@ -241,6 +241,8 @@ extension WebCourseBook on LearningBook {
         }
       }
     }
+    // Switching off cuts the last request short; that is not an answer.
+    if (!await webRefreshOn()) return (found: 0, failed: const <String>[], stopped: true);
     if (failed.length < catalogues.length) {
       final silent = {for (final c in failed) c.id};
       for (final x in await webCourses()) {

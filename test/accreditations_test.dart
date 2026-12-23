@@ -87,6 +87,16 @@ void main() {
     expect(find.text('All $free'), findsOneWidget);
     await app.tap(find.byKey(const ValueKey('accreditations.free')));
 
+    await app.tap(find.byKey(const ValueKey('accreditations.Germany')));
+    await app.tap(find.byKey(const ValueKey('accreditations.membership')));
+    final some = all.where((a) => a.country == 'Germany' && a.section == AccreditationSection.membership);
+    expect(
+      find.text('Showing ${some.length} of ${all.length} entries.', skipOffstage: false),
+      findsOneWidget,
+    );
+    await app.tap(find.byKey(const ValueKey('accreditations.all')));
+    await app.tap(find.byKey(const ValueKey('accreditations.everywhere')));
+
     await tester.enterText(find.byKey(const ValueKey('accreditations.search')), 'zzzz');
     await app.settle();
     expect(find.text('Nothing matches.'), findsOneWidget);

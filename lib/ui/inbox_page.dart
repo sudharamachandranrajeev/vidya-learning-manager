@@ -8,6 +8,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../app/providers.dart';
 import '../db/database.dart';
+import '../domain/accreditations.dart';
 import '../domain/built_in.dart';
 import '../domain/catalogue.dart';
 import '../domain/for_you.dart';
@@ -41,16 +42,21 @@ final forYouProvider = FutureProvider<List<Pick>>((ref) async {
   final path = ref.watch(chosenPathProvider.future), away = ref.watch(putAwayProvider.future);
   final waiting = ref.watch(pendingSuggestionsProvider.future);
   final outside = ref.watch(accreditationsProvider.future), web = ref.watch(webCoursesProvider.future);
-  final s = await stats;
+  final s = await stats, mine = await items, gone = await away;
   return forYou(
     s,
-    catalogue(s, await items),
+    catalogue(s, mine),
     [
       for (final b in builtInCourses) Candidate.vidya(b),
-      for (final a in await outside) ?a.candidate,
+      for (final a in await outside.onError((_, _) => const <Accreditation>[])) ?a.candidate,
       for (final x in (await web).found) ?x.candidate,
     ],
-    hidden: {for (final x in await away) x.id, for (final x in await waiting) x.id},
+    known: [
+      for (final i in mine)
+        if (i.url.isNotEmpty) i.url,
+      for (final x in gone) x.title,
+    ],
+    hidden: {for (final x in gone) x.id, for (final x in await waiting) x.id},
     pathway: (await path)?.courses ?? const [],
   );
 });

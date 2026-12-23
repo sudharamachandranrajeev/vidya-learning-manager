@@ -29,11 +29,11 @@ const vidyaHints = <String, String>{
       'quests and job readiness are under More, then Progress.',
   'page.foryou':
       'Courses like the ones you finished, started and added, and a few new subjects. Below them, '
-      'suggestions from your pathway, quizzes and notes. All worked out on this device. "Not for me" '
+      'suggestions from your pathway, quizzes and notes. Chosen on this device, unless you ask for the AI review. "Not for me" '
       'puts one away for good; the list at the end undoes it.',
   'page.accreditations':
       'Certificates, professional memberships, university and free courses, and training providers in '
-      'the UK and Germany. Each says who awards it, what it costs and how it was checked. Links open in '
+      'the UK and Germany, and some that count anywhere. Each says who awards it, what it costs and how it was checked. Links open in '
       'your browser; Vidya never signs you up for anything.',
   'page.learn':
       'Your courses come first, then every other course by category. Search, or pick a category or how '

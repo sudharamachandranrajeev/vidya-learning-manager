@@ -338,10 +338,15 @@ class _Recent {
 /// catalogue comes in one answer, so a trimmed copy is kept on the device
 /// for a day and searched here.
 class MicrosoftLearnCatalogue implements ResourceCatalogue {
-  MicrosoftLearnCatalogue(this.client, this.cache, {DateTime Function()? now}) : now = now ?? DateTime.now;
+  MicrosoftLearnCatalogue(this.client, this.cache, {DateTime Function()? now, this.keepOld = true})
+    : now = now ?? DateTime.now;
   final http.Client client;
   final ResourceCache cache;
   final DateTime Function() now;
+
+  /// Whether an old copy answers when a new one cannot be fetched. Off for
+  /// the weekly refresh, which has to know that it failed.
+  final bool keepOld;
 
   static final endpoint = Uri.parse(
     'https://learn.microsoft.com/api/catalog/?locale=en-us&type=modules,learningPaths,courses',
@@ -381,7 +386,7 @@ class MicrosoftLearnCatalogue implements ResourceCatalogue {
       _loadedAt = t;
       return _entries!;
     } on ResourceError {
-      if (saved != null) return _entries = _decodeEntries(saved.body);
+      if (saved != null && keepOld) return _entries = _decodeEntries(saved.body);
       rethrow;
     }
   }
@@ -687,7 +692,8 @@ List<Resource> parseOpenLibrary(String body) {
           author: _strs(d['author_name']).take(3).join(', '),
           access: switch (_str(d['ebook_access'])) {
             'public' => Access.free,
-            'borrowable' || 'printdisabled' => Access.borrow,
+            // 'printdisabled' can be borrowed only by people with a print disability.
+            'borrowable' => Access.borrow,
             _ => Access.paid,
           },
           licence: _str(d['ebook_access']) == 'public'

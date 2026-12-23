@@ -390,15 +390,47 @@ final resourceCataloguesProvider = FutureProvider<List<ResourceCatalogue>>((ref)
 /// run; off in tests, which then never go to the web.
 final webRefreshAllowedProvider = Provider<bool>((ref) => false);
 
+/// The catalogues one refresh asks, over a web client of its own, so that
+/// `close` ends its traffic at once.
+final webRefreshCataloguesProvider =
+    Provider<({List<ResourceCatalogue> catalogues, void Function() close}) Function()>((ref) {
+      final db = ref.watch(sessionProvider).db;
+      return () {
+        final client = http.Client();
+        return (
+          catalogues: [
+            MicrosoftLearnCatalogue(
+              client,
+              KeyValueResourceCache(db.localSetting, db.setLocalSetting),
+              keepOld: false,
+            ),
+            MitLearnCatalogue(client),
+            OpenLibraryCatalogue(client),
+          ],
+          close: client.close,
+        );
+      };
+    });
+
 /// Looks for courses in the free catalogues (see web_courses.dart): once a
 /// week by itself, when turned on, and on "Refresh now".
 class WebRefreshRun extends Notifier<({bool running, WebRefreshResult? last})> {
   @override
   ({bool running, WebRefreshResult? last}) build() => (running: false, last: null);
 
+  void Function()? _close;
+
+  /// Turns the refresh on or off. Off also ends one that is running.
+  Future<void> setOn(bool on) async {
+    await ref.read(sessionProvider).book.setWebRefreshOn(on);
+    if (!on) _close?.call();
+    if (ref.mounted) ref.read(revisionProvider.notifier).bump();
+  }
+
   Future<void> runIfDue() async {
     final book = ref.read(sessionProvider).book;
-    if (await book.webRefreshOn() && await book.isWebRefreshDue(ref.read(todayProvider))) await run();
+    // The real day: todayProvider stands still while nothing is saved.
+    if (await book.webRefreshOn() && await book.isWebRefreshDue(today())) await run();
   }
 
   /// What the refresh found, or null when it could not start.
@@ -406,14 +438,18 @@ class WebRefreshRun extends Notifier<({bool running, WebRefreshResult? last})> {
     if (!ref.read(webRefreshAllowedProvider) || state.running) return null;
     state = (running: true, last: state.last);
     final book = ref.read(sessionProvider).book;
+    final web = ref.read(webRefreshCataloguesProvider)();
+    _close = web.close;
     WebRefreshResult? result;
     try {
       return result = await book.refreshWebCourses(
-        ref.read(freeCataloguesProvider),
-        today: ref.read(todayProvider),
+        web.catalogues,
+        today: today(),
         pathway: (await book.chosenPath())?.courses ?? const [],
       );
     } finally {
+      _close = null;
+      web.close();
       if (ref.mounted) {
         state = (running: false, last: result ?? state.last);
         ref.read(revisionProvider.notifier).bump();

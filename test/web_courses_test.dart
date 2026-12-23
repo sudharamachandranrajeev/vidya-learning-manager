@@ -1,6 +1,10 @@
+import 'dart:async';
+
 import 'package:brahma_core/brahma_core.dart' show Store;
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
 import 'package:vidya/app/providers.dart';
 import 'package:vidya/domain/book.dart';
 import 'package:vidya/domain/built_in.dart';
@@ -47,6 +51,7 @@ Resource _course(
 
 void main() {
   late LearningBook book;
+  var closed = 0;
   setUp(() async => book = LearningBook(await Store.open(memoryDatabase())));
   tearDown(() => book.db.close());
 
@@ -131,6 +136,25 @@ void main() {
     expect(await book.isWebRefreshDue('2026-12-31'), isTrue);
   });
 
+  test('Microsoft being offline counts as a failure, though an old copy is kept', () async {
+    var asked = 0;
+    final cache = MemoryResourceCache();
+    await cache.write('mslearn', '[]', DateTime.utc(2026, 12, 1));
+    final ms = MicrosoftLearnCatalogue(
+      MockClient((_) async {
+        asked++;
+        throw http.ClientException('offline');
+      }),
+      cache,
+      keepOld: false,
+      now: () => DateTime.utc(2026, 12, 23),
+    );
+    final r = await book.refreshWebCourses([ms], today: _day);
+    expect(r.failed, ['Microsoft Learn']);
+    expect(asked, 1);
+    expect(await book.lastWebRefresh(), '');
+  });
+
   test('it is due weekly', () {
     bool due(String last, String today, [String tried = '']) =>
         webRefreshDue(last: last, tried: tried, today: today);
@@ -162,7 +186,7 @@ void main() {
     await app.run(
       overrides: [
         webRefreshAllowedProvider.overrideWithValue(true),
-        freeCataloguesProvider.overrideWithValue([a]),
+        webRefreshCataloguesProvider.overrideWithValue(() => (catalogues: [a], close: () => closed++)),
       ],
     );
     await app.go('For you');
@@ -170,8 +194,46 @@ void main() {
     expect(a.asked, hasLength(webSubjects));
     await app.tap(find.byKey(const Key('web-refresh-now')));
     await app.waitFor(find.textContaining('courses and books to choose from'));
+    expect(closed, 2);
     expect(a.asked, hasLength(webSubjects * 2));
     expect(tester.takeException(), isNull);
+    await app.close();
+  });
+
+  testWidgets('switching off in Settings ends a refresh that is running', (tester) async {
+    final answer = Completer<List<Resource>>();
+    final a = _Fake('a', (_) => answer.future);
+    final app = AppHarness(tester)..phone();
+    await app.open();
+    await app.run(
+      overrides: [
+        webRefreshAllowedProvider.overrideWithValue(true),
+        webRefreshCataloguesProvider.overrideWithValue(
+          () => (
+            catalogues: [a],
+            close: () {
+              if (!answer.isCompleted) answer.completeError(const ResourceError('closed'));
+            },
+          ),
+        ),
+      ],
+    );
+    await app.go('Settings');
+    await app.waitFor(find.text('Looking for new courses…'));
+    await app.tap(find.byKey(const Key('web-refresh-on')));
+    await app.waitFor(find.text('The weekly look for new courses is off'));
+    expect(a.asked, hasLength(1));
+    expect(await tester.runAsync(() => app.book.lastWebRefresh()), '');
+    await app.close();
+  });
+
+  testWidgets('by itself a test never goes online', (tester) async {
+    final app = AppHarness(tester)..phone();
+    await app.open();
+    await app.run();
+    await app.go('For you');
+    expect(find.byKey(const Key('web-refresh-now')), findsNothing);
+    expect(await tester.runAsync(() => app.book.isWebRefreshDue(_day)), isTrue);
     await app.close();
   });
 
@@ -182,7 +244,7 @@ void main() {
     await app.run(
       overrides: [
         webRefreshAllowedProvider.overrideWithValue(true),
-        freeCataloguesProvider.overrideWithValue([a]),
+        webRefreshCataloguesProvider.overrideWithValue(() => (catalogues: [a], close: () => closed++)),
       ],
     );
     await app.go('For you');

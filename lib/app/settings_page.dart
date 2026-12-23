@@ -51,9 +51,9 @@ class SettingsPage extends StatelessWidget {
       SyncCard(),
       SecurityCard(
         network:
-            'Vidya goes online only when you search for free resources, read a pasted link\'s title, check your '
-            'courses\' links once a month (when on) or look an employer up for a job dossier, and talks to your '
-            'sync server only if you sign in.',
+            'Vidya goes online when you search for free resources, read a pasted link\'s title or look an employer '
+            'up for a job dossier. By itself it looks for new courses once a week and checks your courses\' links '
+            'once a month; each has a switch above. It talks to your sync server only if you sign in.',
       ),
       AboutCard(
         description:
@@ -657,6 +657,7 @@ class _WebRefreshCard extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    if (!ref.watch(webRefreshAllowedProvider)) return const SizedBox.shrink();
     final v = ref.watch(webCoursesProvider).value;
     return SectionCard(
       title: 'New courses for you',
@@ -673,7 +674,7 @@ class _WebRefreshCard extends ConsumerWidget {
               'you typed are never sent. Like any website, they see your internet address.',
             ),
             value: v?.on ?? true,
-            onChanged: (on) => ref.mutate((s) => s.book.setWebRefreshOn(on), report: false),
+            onChanged: ref.read(webRefreshProvider.notifier).setOn,
           ),
           const WebRefreshLine(),
         ],

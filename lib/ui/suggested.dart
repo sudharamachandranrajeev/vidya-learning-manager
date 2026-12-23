@@ -177,7 +177,7 @@ class SuggestedRow extends StatelessWidget {
         textStyle: t.labelLarge,
       ),
       onPressed: onAdd,
-      child: Text(label),
+      child: Text(label, semanticsLabel: '$label: $title'),
     );
     // Beside the text there is room only for a short label; a longer one, or
     // large text, puts the button under it.
@@ -203,7 +203,7 @@ class SuggestedRow extends StatelessWidget {
           IconButton(
             key: Key('suggested-no-$id'),
             tooltip: 'Not for me',
-            icon: Icon(Icons.close, size: 20, color: muted(context)),
+            icon: Icon(Icons.close, size: 20, color: muted(context), semanticLabel: title),
             onPressed: onNo,
           ),
         ],
@@ -219,41 +219,54 @@ class WebRefreshLine extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    // Nowhere to look from, as in the suite app: say nothing about it.
+    if (!ref.watch(webRefreshAllowedProvider)) return const SizedBox.shrink();
     final v = ref.watch(webCoursesProvider).value;
     final running = ref.watch(webRefreshProvider).running;
     final on = v?.on ?? true, last = v?.last ?? '';
-    return ListTile(
-      title: Text(
-        running
-            ? 'Looking for new courses…'
-            : !on
-            ? 'The weekly look for new courses is off'
-            : last.isEmpty
-            ? 'Not looked for new courses yet'
-            : 'New courses last looked for ${niceDate(last)}',
-      ),
-      subtitle: running
-          ? const LinearProgressIndicator()
-          : Text(
-              on ? 'From Microsoft Learn, MIT Learn and Open Library' : 'Turn it on in Settings',
-              style: Theme.of(context).textTheme.bodySmall?.copyWith(color: muted(context)),
-            ),
-      trailing: TextButton(
-        key: const Key('web-refresh-now'),
-        onPressed: running || !on || !ref.watch(webRefreshAllowedProvider)
-            ? null
-            : () async {
-                final r = await ref.read(webRefreshProvider.notifier).run();
-                onRefreshed?.call();
-                if (r == null || r.stopped || !context.mounted) return;
-                notify(
-                  context,
-                  r.failed.isEmpty
-                      ? 'Looked in all three. ${r.found} courses and books to choose from.'
-                      : 'No answer from ${r.failed.join(' and ')}. What it found before is kept.',
-                );
-              },
-        child: const Text('Refresh now'),
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
+      child: Wrap(
+        alignment: WrapAlignment.spaceBetween,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        spacing: 12,
+        children: [
+          Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                running
+                    ? 'Looking for new courses…'
+                    : !on
+                    ? 'The weekly look for new courses is off'
+                    : last.isEmpty
+                    ? 'Not looked for new courses yet'
+                    : 'New courses last looked for ${niceDate(last)}',
+              ),
+              Text(
+                on ? 'From Microsoft Learn, MIT Learn and Open Library' : 'Turn it on in Settings',
+                style: Theme.of(context).textTheme.bodySmall?.copyWith(color: muted(context)),
+              ),
+            ],
+          ),
+          TextButton(
+            key: const Key('web-refresh-now'),
+            onPressed: running || !on
+                ? null
+                : () async {
+                    final r = await ref.read(webRefreshProvider.notifier).run();
+                    onRefreshed?.call();
+                    if (r == null || r.stopped || !context.mounted) return;
+                    notify(
+                      context,
+                      r.failed.isEmpty
+                          ? 'Looked in all three. ${r.found} courses and books to choose from.'
+                          : 'No answer from ${r.failed.join(' and ')}. What it found before is kept.',
+                    );
+                  },
+            child: const Text('Refresh now'),
+          ),
+        ],
       ),
     );
   }

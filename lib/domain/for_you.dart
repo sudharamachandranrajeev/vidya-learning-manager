@@ -105,13 +105,17 @@ Map<PickGroup, int> sharePlaces(int n, Map<PickGroup, int> available) {
 
 /// Up to [limit] picks from [candidates], in the order of the groups. [have]
 /// is the learner's catalogue. A course they have, or one in [hidden], is
-/// never picked, and each is picked once. [pathway] holds the titles on the
-/// chosen career pathway, in order: they lead among the new subjects.
+/// never picked, and each is picked once, also when two sources list it.
+/// [known] holds more titles and links to leave out: study items, and what
+/// was put away. [pathway] holds the titles on the chosen career pathway, in
+/// order: they lead among the new subjects. Vidya's own courses and outside
+/// ones take turns in each group, so neither crowds out the other.
 List<Pick> forYou(
   Stats s,
   List<CatalogueEntry> have,
   List<Candidate> candidates, {
   Set<String> hidden = const {},
+  Iterable<String> known = const [],
   List<String> pathway = const [],
   int limit = 10,
 }) {
@@ -119,12 +123,27 @@ List<Pick> forYou(
     for (final e in have)
       if (e.added && e.course?.status != 'dropped') e,
   ];
-  final titles = {for (final e in mine) e.title.trim().toLowerCase()};
-  final seen = <String>{};
-  final open = [
+  // Dropped ones too: the learner has seen those.
+  final titles = {
+    for (final p in s.programs) _same(p.title),
+    for (final c in s.courses)
+      if (c.programId.isEmpty) _same(c.title),
+  };
+  final outside = {
+    for (final c in s.courses) ...{_same(c.title), if (c.url.isNotEmpty) _same(c.url)},
+    for (final x in known) _same(x),
     for (final c in candidates)
-      if (!hidden.contains(c.id) && !titles.contains(c.title.trim().toLowerCase()) && seen.add(c.id)) c,
-  ];
+      if (hidden.contains(c.id)) ...{_same(c.title), if (c.url.isNotEmpty) _same(c.url)},
+  };
+  final seen = <String>{};
+  final open = <Candidate>[];
+  for (final c in candidates) {
+    final keys = {_same(c.title), if (c.url.isNotEmpty) _same(c.url)};
+    if (hidden.contains(c.id) || keys.any(titles.contains) || keys.any(seen.contains)) continue;
+    if (c.builtIn == null && keys.any(outside.contains)) continue;
+    seen.addAll(keys);
+    open.add(c);
+  }
   if (open.isEmpty) return const [];
 
   final weight = _rarity([for (final c in candidates) c.words]);
@@ -157,8 +176,8 @@ List<Pick> forYou(
       for (final x in seeds) {
         if (x.stage != stage) continue;
         final v =
-            (x.category == c.category ? 0.5 : 0) +
-            (c.related.contains(x.title) ? 0.3 : 0) +
+            (x.category == c.category ? 0.5 : 0.0) +
+            (c.related.contains(x.title) ? 0.3 : 0.0) +
             _overlap(x.words, c.words, weight);
         if (v > best) (best, like) = (v, x.title);
       }
@@ -177,6 +196,9 @@ List<Pick> forYou(
       ));
     }
   }
+  for (final g in const [PickGroup.completed, PickGroup.started, PickGroup.enrolled]) {
+    options[g]!.sort((a, b) => b.score.compareTo(a.score));
+  }
   options[PickGroup.fresh] = _spread(options[PickGroup.fresh]!);
 
   final taken = <String>{};
@@ -186,21 +208,20 @@ List<Pick> forYou(
   for (var left = limit; left > 0;) {
     final free = {
       for (final g in PickGroup.values)
-        g: [
+        g: _takeTurns([
           for (final o in options[g]!)
             if (!taken.contains(o.pick.course.id)) o,
-        ],
+        ]),
     };
     final places = sharePlaces(left, {for (final g in PickGroup.values) g: free[g]!.length});
     final all = [for (final g in PickGroup.values) ...free[g]!.indexed.map((o) => (rank: o.$1, option: o.$2))]
-      // New subjects keep their own order; the rest go by how alike they are.
+      // Each group's first, then each group's second, and so on: a course that
+      // suits two groups goes where it stands higher.
       ..sort((a, b) {
-        final ga = a.option.pick.group, gb = b.option.pick.group;
-        if (ga == PickGroup.fresh || gb == PickGroup.fresh) {
-          return ga != gb ? ga.index.compareTo(gb.index) : a.rank.compareTo(b.rank);
-        }
+        final r = a.rank.compareTo(b.rank);
+        if (r != 0) return r;
         final c = b.option.score.compareTo(a.option.score);
-        return c != 0 ? c : ga.index.compareTo(gb.index);
+        return c != 0 ? c : a.option.pick.group.index.compareTo(b.option.pick.group.index);
       });
     var got = 0;
     for (final (rank: _, :option) in all) {
@@ -280,6 +301,42 @@ List<BuiltInCourse> refreshSubjects(
 
 /// Below this, two courses are not called alike.
 const _alike = 0.12;
+
+/// [options] with Vidya's own and outside courses in turn, each in the order
+/// given and Vidya's first.
+List<({Pick pick, double score})> _takeTurns(List<({Pick pick, double score})> options) {
+  final own = [
+    for (final o in options)
+      if (o.pick.course.builtIn != null) o,
+  ];
+  final web = [
+    for (final o in options)
+      if (o.pick.course.builtIn == null) o,
+  ];
+  return [
+    for (var i = 0; i < math.max(own.length, web.length); i++) ...[
+      if (i < own.length) own[i],
+      if (i < web.length) web[i],
+    ],
+  ];
+}
+
+final _tracking = RegExp(r'^(wt\.|utm_)', caseSensitive: false);
+
+/// A title or link in the form two sources of the same course share: lower
+/// case, and a link without its language, tracking marks and last slash.
+String _same(String text) {
+  final t = text.trim().toLowerCase();
+  if (!t.startsWith('https://') && !t.startsWith('http://')) return t;
+  final u = Uri.tryParse(t);
+  if (u == null) return t;
+  final path = u.path.replaceFirst(RegExp(r'^/[a-z]{2}-[a-z]{2}(?=/)'), '').replaceFirst(RegExp(r'/+$'), '');
+  final query = [
+    for (final MapEntry(:key, :value) in u.queryParameters.entries)
+      if (!_tracking.hasMatch(key)) '$key=$value',
+  ];
+  return '${u.host}$path${query.isEmpty ? '' : '?${query.join('&')}'}';
+}
 
 /// One subject after the other, so new subjects are not all of one kind.
 List<({Pick pick, double score})> _spread(List<({Pick pick, double score})> options) {

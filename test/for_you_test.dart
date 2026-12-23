@@ -67,14 +67,17 @@ void main() {
     Future<List<Pick>> picks({
       Set<String> hidden = const {},
       List<String> pathway = const [],
+      List<Candidate> web = const [],
+      List<String> known = const [],
       int limit = 10,
     }) async {
       final s = await book.stats(_day);
       return forYou(
         s,
         catalogue(s, await book.db.select(book.db.learnItems).get()),
-        [for (final b in builtInCourses) Candidate.vidya(b)],
+        [for (final b in builtInCourses) Candidate.vidya(b), ...web],
         hidden: hidden,
+        known: known,
         pathway: pathway,
         limit: limit,
       );
@@ -149,6 +152,47 @@ void main() {
       expect([for (final x in p.take(2)) x.course.title], ['Working in Germany', 'NHS leadership']);
       expect(p.first.because, 'On your career pathway.');
       expect(await picks(hidden: {for (final b in builtInCourses) courseSuggestionId(b.title)}), isEmpty);
+    });
+
+    Candidate web(String title, {String url = '', String like = 'NHS leadership'}) => Candidate(
+      id: 'web.$title.$url',
+      title: title,
+      about: '',
+      category: builtInCourses.firstWhere((b) => b.title == like).category,
+      words: subjectWords(title),
+      related: {like},
+      url: url.isEmpty ? 'https://example.org/${title.replaceAll(' ', '-')}' : url,
+    );
+
+    test("outside courses take turns with Vidya's own", () async {
+      await add('NHS leadership', done: 2);
+      final p = await picks(web: [for (var i = 0; i < 20; i++) web('NHS leadership online $i')]);
+      final like = p.where((x) => x.group == PickGroup.completed).toList();
+      expect(like.length, greaterThan(3));
+      final own = like.where((x) => x.course.builtIn != null).length;
+      expect((own - (like.length - own)).abs(), lessThanOrEqualTo(1));
+    });
+
+    test('the same course from two sources is picked once, and put away once', () async {
+      await add('NHS leadership', done: 2);
+      final a = web('Leading a team', url: 'https://learn.example.org/en-gb/team/');
+      final b = web('Leading a team: path', url: 'https://learn.example.org/en-us/team?WT.mc_id=api');
+      final c = web('Another', url: 'https://learn.example.org/play?id=7');
+      final d = web('One more', url: 'https://learn.example.org/play?id=8');
+      List<String> ids(List<Pick> p) => [
+        for (final x in p)
+          if (x.course.builtIn == null) x.course.id,
+      ];
+      expect(ids(await picks(web: [a, b, c, d])), unorderedEquals([a.id, c.id, d.id]));
+      expect(ids(await picks(web: [a, b, c, d], hidden: {a.id})), unorderedEquals([c.id, d.id]));
+    });
+
+    test('an outside course already among the learner\'s is left out', () async {
+      await add('NHS leadership', done: 2);
+      final a = web('Module', url: 'https://learn.example.org/a');
+      final b = web('Other', url: 'https://learn.example.org/b');
+      final got = await picks(web: [a, b], known: ['https://learn.example.org/b?utm_source=x']);
+      expect(got.where((x) => x.course.builtIn == null), isEmpty);
     });
 
     test('a dropped course counts for nothing', () async {
@@ -242,10 +286,16 @@ void main() {
       for (final b in builtInCourses) Candidate.vidya(b),
     ]).first.course;
 
+    List<String> order() => [for (final w in tester.widgetList(rows)) '${w.key}'];
+    final before = order();
     await app.tap(find.byKey(Key('suggested-no-${first.id}')).last);
     await app.settle();
     // The others stay where they are; nothing takes its place on this visit.
     expect(rows, findsNWidgets(9));
+    expect(order(), [
+      for (final k in before)
+        if (!k.contains(first.id)) k,
+    ]);
     await app.tap(find.text('Not for me (1)'));
     await app.tap(find.byKey(ValueKey('undo-${first.id}')));
     await app.waitFor(find.byKey(ValueKey('pick-${first.id}')));
