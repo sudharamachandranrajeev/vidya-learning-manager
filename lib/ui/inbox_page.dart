@@ -40,12 +40,16 @@ final forYouProvider = FutureProvider<List<Pick>>((ref) async {
   final stats = ref.watch(statsProvider.future), items = ref.watch(itemsProvider.future);
   final path = ref.watch(chosenPathProvider.future), away = ref.watch(putAwayProvider.future);
   final waiting = ref.watch(pendingSuggestionsProvider.future);
-  final outside = ref.watch(accreditationsProvider.future);
+  final outside = ref.watch(accreditationsProvider.future), web = ref.watch(webCoursesProvider.future);
   final s = await stats;
   return forYou(
     s,
     catalogue(s, await items),
-    [for (final b in builtInCourses) Candidate.vidya(b), for (final a in await outside) ?a.candidate],
+    [
+      for (final b in builtInCourses) Candidate.vidya(b),
+      for (final a in await outside) ?a.candidate,
+      for (final x in (await web).found) ?x.candidate,
+    ],
     hidden: {for (final x in await away) x.id, for (final x in await waiting) x.id},
     pathway: (await path)?.courses ?? const [],
   );
@@ -244,6 +248,12 @@ class _InboxPageState extends ConsumerState<InboxPage> {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     ..._pickCards(context),
+                    WebRefreshLine(
+                      onRefreshed: () {
+                        if (mounted) setState(() => _held = null);
+                      },
+                    ),
+                    const SizedBox(height: 16),
                     Padding(
                       padding: const EdgeInsets.fromLTRB(4, 8, 4, 4),
                       child: Text('From your pathway, quizzes and notes', style: t.titleMedium),

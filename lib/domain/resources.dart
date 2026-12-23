@@ -6,8 +6,8 @@
 /// text. OpenLearn and MIT OpenCourseWare are CC BY-NC-SA, so copying
 /// their text into the app is not allowed anyway.
 ///
-/// Nothing here goes online by itself: every request starts from the
-/// learner tapping Search or "Read title".
+/// Requests start from the learner tapping Search or "Read title", or from
+/// the weekly refresh (web_courses.dart), which has its own switch.
 ///
 /// The catalogues, checked against the live services on 2026-11-21:
 ///

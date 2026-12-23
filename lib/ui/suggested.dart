@@ -3,13 +3,16 @@
 /// Nothing is added until the learner taps.
 library;
 
+import 'package:brahma_core/brahma_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../app/providers.dart';
 import '../db/database.dart';
 import '../domain/continue_learning.dart';
 import '../domain/for_you.dart';
 import '../domain/work_log.dart';
+import 'common.dart';
 import 'inbox_page.dart';
 import 'pathway_page.dart';
 import 'soft.dart';
@@ -204,6 +207,53 @@ class SuggestedRow extends StatelessWidget {
             onPressed: onNo,
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// When the free catalogues were last looked through, and "Refresh now".
+class WebRefreshLine extends ConsumerWidget {
+  const WebRefreshLine({super.key, this.onRefreshed});
+  final VoidCallback? onRefreshed;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final v = ref.watch(webCoursesProvider).value;
+    final running = ref.watch(webRefreshProvider).running;
+    final on = v?.on ?? true, last = v?.last ?? '';
+    return ListTile(
+      title: Text(
+        running
+            ? 'Looking for new courses…'
+            : !on
+            ? 'The weekly look for new courses is off'
+            : last.isEmpty
+            ? 'Not looked for new courses yet'
+            : 'New courses last looked for ${niceDate(last)}',
+      ),
+      subtitle: running
+          ? const LinearProgressIndicator()
+          : Text(
+              on ? 'From Microsoft Learn, MIT Learn and Open Library' : 'Turn it on in Settings',
+              style: Theme.of(context).textTheme.bodySmall?.copyWith(color: muted(context)),
+            ),
+      trailing: TextButton(
+        key: const Key('web-refresh-now'),
+        onPressed: running || !on || !ref.watch(webRefreshAllowedProvider)
+            ? null
+            : () async {
+                final r = await ref.read(webRefreshProvider.notifier).run();
+                onRefreshed?.call();
+                if (r == null || r.stopped || !context.mounted) return;
+                notify(
+                  context,
+                  r.failed.isEmpty
+                      ? 'Looked in all three. ${r.found} courses and books to choose from.'
+                      : 'No answer from ${r.failed.join(' and ')}. What it found before is kept.',
+                );
+              },
+        child: const Text('Refresh now'),
       ),
     );
   }

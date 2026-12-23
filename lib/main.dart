@@ -22,7 +22,12 @@ Future<void> _start() async {
     final session = await AppSession.open(KeyVault(const DeviceSecretStore(), vidyaIdentity));
     runApp(
       ProviderScope(
-        overrides: vidyaOverrides(session, updater: await _updater(), linkReader: _readTitle),
+        overrides: vidyaOverrides(
+          session,
+          updater: await _updater(),
+          linkReader: _readTitle,
+          webRefresh: true,
+        ),
         // Failures are shown with a retry button; silent retries would hide them.
         retry: (_, _) => null,
         child: const VidyaApp(),

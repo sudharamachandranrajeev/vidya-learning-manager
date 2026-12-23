@@ -128,23 +128,7 @@ List<Pick> forYou(
   if (open.isEmpty) return const [];
 
   final weight = _rarity([for (final c in candidates) c.words]);
-  final builtIn = [for (final b in builtInCourses) (category: b.category, words: _builtInWords(b))];
-  final seeds = [
-    for (final e in mine)
-      () {
-        final words = _entryWords(s, e);
-        var category = e.builtIn?.category;
-        if (category == null) {
-          // The learner's own course belongs where the most similar one is.
-          var best = _alike;
-          for (final b in builtIn) {
-            final v = _overlap(words, b.words, weight);
-            if (v > best) (best, category) = (v, b.category);
-          }
-        }
-        return (title: e.title, stage: e.stage, category: category, words: words);
-      }(),
-  ];
+  final seeds = _seeds(s, mine, weight);
   final touched = {for (final x in seeds) ?x.category};
 
   final options = {for (final g in PickGroup.values) g: <({Pick pick, double score})>[]};
@@ -230,6 +214,68 @@ List<Pick> forYou(
     left -= got;
   }
   return [for (final g in PickGroup.values) ...picks[g]!];
+}
+
+typedef _Seed = ({String title, Stage stage, String? category, Set<String> words, BuiltInCourse? like});
+
+/// The learner's courses with their subject. One they made up belongs where
+/// the built-in course most like it is.
+List<_Seed> _seeds(Stats s, List<CatalogueEntry> mine, double Function(String) weight) => [
+  for (final e in mine)
+    () {
+      final words = _entryWords(s, e);
+      var like = e.builtIn;
+      if (like == null) {
+        var best = _alike;
+        for (final b in builtInCourses) {
+          final v = _overlap(words, _builtInWords(b), weight);
+          if (v > best) (best, like) = (v, b);
+        }
+      }
+      return (title: e.title, stage: e.stage, category: like?.category, words: words, like: like);
+    }(),
+];
+
+/// The subjects to look up on the web, as built-in courses: shared between
+/// the learner's finished, started and added courses and new subjects like
+/// the picks are. [week] moves each list on, so every subject has its turn.
+List<BuiltInCourse> refreshSubjects(
+  Stats s,
+  List<CatalogueEntry> have, {
+  List<String> pathway = const [],
+  int limit = 6,
+  int week = 0,
+}) {
+  final seeds = _seeds(s, [
+    for (final e in have)
+      if (e.added && e.course?.status != 'dropped') e,
+  ], _rarity([for (final b in builtInCourses) _builtInWords(b)]));
+  final taken = <String>{};
+  List<BuiltInCourse> at(Stage stage) => [
+    for (final x in seeds)
+      if (x.stage == stage)
+        if (x.like case final b? when taken.add(b.title)) b,
+  ];
+  final groups = {
+    PickGroup.completed: at(Stage.done),
+    PickGroup.started: at(Stage.inProgress),
+    PickGroup.enrolled: at(Stage.notStarted),
+  };
+  final touched = {for (final x in seeds) ?x.category};
+  final byCategory = <String, List<BuiltInCourse>>{};
+  for (final b in builtInCourses) {
+    if (!touched.contains(b.category)) byCategory.putIfAbsent(b.category, () => []).add(b);
+  }
+  groups[PickGroup.fresh] = [
+    // One of each new subject: the pathway's if it has one, else this week's.
+    for (final l in byCategory.values)
+      l.where((b) => pathway.contains(b.title)).firstOrNull ?? l[week % l.length],
+  ];
+  final places = sharePlaces(limit, {for (final e in groups.entries) e.key: e.value.length});
+  return [
+    for (final MapEntry(key: g, value: l) in groups.entries)
+      for (var i = 0; i < places[g]!; i++) l[(week * places[g]! + i) % l.length],
+  ];
 }
 
 /// Below this, two courses are not called alike.
