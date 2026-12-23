@@ -99,7 +99,7 @@ void main() {
     expect(find.text('1 courses · 1 topics · 1 cards · 0 skills · 0 notes'), findsOneWidget);
     await app.tapText('Import');
     expect(find.text('Pottery'), findsOneWidget);
-    expect(find.text('0 of 1 courses'), findsOneWidget);
+    expect(find.text('0 of 1 courses · not started'), findsOneWidget);
     // The topic's details became a study-guide note.
     expect(find.textContaining('Achievement earned: First note'), findsOneWidget);
     expect(tester.takeException(), isNull);
@@ -140,7 +140,7 @@ void main() {
     expect(find.text('2 parts · 2 courses · 2 topics · 0 cards · 0 skills · 0 notes'), findsOneWidget);
     await app.tapText('Import');
     expect(find.text('Pottery'), findsOneWidget);
-    expect(find.text('0 of 2 courses'), findsOneWidget);
+    expect(find.text('0 of 2 courses · not started'), findsOneWidget);
     expect(tester.takeException(), isNull);
     await app.close();
   });

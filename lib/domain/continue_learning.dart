@@ -41,6 +41,29 @@ class Enrolled {
   String get title => program?.title ?? course!.title;
 }
 
+/// The days the courses in [ids] were studied, oldest first, and whether any
+/// study was begun (a part-watched video counts, though it has no day).
+({List<String> days, bool started}) studyOf(Stats s, List<StudyItem> items, Set<String> ids) {
+  final topics = [
+    for (final t in s.topics)
+      if (ids.contains(t.courseId)) t,
+  ];
+  final topicIds = {for (final t in topics) t.id};
+  final own = [
+    for (final i in items)
+      if (topicIds.contains(i.topicId)) i,
+  ];
+  final days = [
+    for (final x in s.sessions)
+      if (ids.contains(x.courseId)) x.day,
+    for (final a in s.assessments)
+      if (ids.contains(a.courseId)) a.day,
+    for (final t in topics) ?t.done,
+    for (final i in own) ?i.done,
+  ]..sort();
+  return (days: days, started: days.isNotEmpty || own.any((i) => i.stoppedAt.isNotEmpty));
+}
+
 /// Everything enrolled in and not finished: the most recently studied first,
 /// then those not started, the newest first. Paused, finished and dropped ones are left out.
 List<Enrolled> continueLearning(Stats s, List<StudyItem> items) {
@@ -53,27 +76,15 @@ List<Enrolled> continueLearning(Stats s, List<StudyItem> items) {
       for (final t in s.topics)
         if (ids.contains(t.courseId)) t,
     ];
-    final topicIds = {for (final t in topics) t.id};
-    final own = [
-      for (final i in items)
-        if (topicIds.contains(i.topicId)) i,
-    ];
-    final studied = [
-      for (final x in s.sessions)
-        if (ids.contains(x.courseId)) x.day,
-      for (final a in s.assessments)
-        if (ids.contains(a.courseId)) a.day,
-      for (final t in topics) ?t.done,
-      for (final i in own) ?i.done,
-    ]..sort();
+    final (:days, :started) = studyOf(s, items, ids);
     return Enrolled(
       program: program,
       course: single,
       progress: progress,
       topicsDone: topics.where((t) => t.done != null).length,
       topics: topics.length,
-      lastDay: studied.lastOrNull ?? program?.started ?? single!.added,
-      started: progress > 0 || studied.isNotEmpty || own.any((i) => i.stoppedAt.isNotEmpty),
+      lastDay: days.lastOrNull ?? program?.started ?? single!.added,
+      started: progress > 0 || started,
       next: nextUp(
         programs: [?program],
         courses: courses,

@@ -30,9 +30,9 @@ const vidyaHints = <String, String>{
       'Suggestions from your pathway, quizzes and notes, worked out on this device once a day. Add '
       'what you like; "Not for me" puts one away for good.',
   'page.learn':
-      'A program is a goal; it holds courses; a course holds topics. Finish topics to move a course on, '
-      'and finish every course to complete the program. Start from a template, import a plan made '
-      'with an AI chat, or build your own.',
+      'Your courses come first, then every other course by category. Search, or pick a category or how '
+      'far along you are. Add puts a course in your list. A program is a goal that holds courses: '
+      'start one from a template, import a plan made with an AI chat, or build your own.',
   'page.progress':
       'A few small quests each day keep the habit gentle. Experience comes from topics finished, time '
       'studied, tests taken, skills raised, work shown, notes written and cards reviewed. Everything is measured from what you record. Nothing here is typed in by hand.',
