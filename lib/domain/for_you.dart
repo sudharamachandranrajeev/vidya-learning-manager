@@ -177,7 +177,9 @@ List<Pick> forYou(
         if (x.stage != stage) continue;
         final v =
             (x.category == c.category ? 0.5 : 0.0) +
-            (c.related.contains(x.title) ? 0.3 : 0.0) +
+            // For a made-up course, what goes with the built-in one it is like,
+            // and that one itself.
+            (c.related.contains(x.like?.title) || c.title == x.like?.title ? 0.3 : 0.0) +
             _overlap(x.words, c.words, weight);
         if (v > best) (best, like) = (v, x.title);
       }
@@ -247,10 +249,11 @@ List<_Seed> _seeds(Stats s, List<CatalogueEntry> mine, double Function(String) w
       final words = _entryWords(s, e);
       var like = e.builtIn;
       if (like == null) {
-        var best = _alike;
+        var best = 0.0;
         for (final b in builtInCourses) {
-          final v = _overlap(words, _builtInWords(b), weight);
-          if (v > best) (best, like) = (v, b);
+          final its = _builtInWords(b);
+          final v = _overlap(words, its, weight);
+          if (v > best && (v > _alike || _covers(its, words, weight))) (best, like) = (v, b);
         }
       }
       return (title: e.title, stage: e.stage, category: like?.category, words: words, like: like);
@@ -374,6 +377,15 @@ double _overlap(Set<String> a, Set<String> b, double Function(String) weight) {
   double size(Iterable<String> words) => words.fold(0, (t, w) => t + weight(w) * weight(w));
   final shared = size(a.where(b.contains));
   return shared == 0 ? 0 : shared / math.sqrt(size(a) * size(b));
+}
+
+/// Whether [all] has at least two of [some]'s words, and a quarter of what
+/// they say. A course the learner made up has few words, so next to the many
+/// of a built-in course [_overlap] alone is always small.
+bool _covers(Set<String> all, Set<String> some, double Function(String) weight) {
+  double size(Iterable<String> words) => words.fold(0, (t, w) => t + weight(w) * weight(w));
+  final shared = some.where(all.contains).toList();
+  return shared.length > 1 && size(shared) >= size(some) / 4;
 }
 
 final _vidyaWords = <String, Set<String>>{};

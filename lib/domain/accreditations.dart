@@ -106,7 +106,7 @@ class Accreditation {
       category: fits.first.category,
       words: subjectWords('$title $about'),
       related: {...courses},
-      source: '$awardedBy, $cost',
+      source: '$awardedBy. $cost',
       url: url,
     );
   }

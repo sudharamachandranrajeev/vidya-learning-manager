@@ -154,6 +154,24 @@ void main() {
       expect(await picks(hidden: {for (final b in builtInCourses) courseSuggestionId(b.title)}), isEmpty);
     });
 
+    test('a short course the learner made up still leads to courses like it', () async {
+      Future<void> own(String title, List<String> topics) async {
+        final c = await book.addCourse(title, today: _day);
+        final ids = [for (final t in topics) await book.addTopic(c, t)];
+        final rows = await book.db.select(book.db.learnTopics).get();
+        await book.setTopicDone(rows.firstWhere((t) => t.id == ids.first), true, today: _day);
+      }
+
+      await own('Baking bread', ['Sourdough', 'Kneading', 'Proofing']);
+      expect(counts(await picks())[PickGroup.fresh], 10);
+      await own('Clinic administration', ['Clinic templates', 'Letters', 'Outcomes']);
+      final like = (await picks()).where((x) => x.group == PickGroup.started).toList();
+      expect(like, isNotEmpty);
+      expect(like.first.course.title, 'NHS administrator (Band 2 to 4)');
+      expect(like.first.because, 'Like Clinic administration, which you have started.');
+      expect({for (final x in like) x.course.category}, {'NHS & healthcare'});
+    });
+
     Candidate web(String title, {String url = '', String like = 'NHS leadership'}) => Candidate(
       id: 'web.$title.$url',
       title: title,
