@@ -20,7 +20,7 @@ void main() {
     final app = AppHarness(tester)..phone();
     await app.open(seed: seed);
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText(admin);
     expect(find.byKey(const Key('practice-tile-rtt-clock')), findsOneWidget);
     await app.tap(find.byKey(const Key('practice-tile-clinic-scheduler')));

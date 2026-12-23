@@ -68,7 +68,7 @@ void main() {
     final app = AppHarness(tester)..phone();
     await app.open(seed: _seed);
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Prepare: Example Officer at Example Health Trust');
     expect(find.byKey(const Key('journey-tile')), findsOneWidget);
     expect(find.textContaining('Stage 4 of 13: Apply'), findsOneWidget);
@@ -140,7 +140,7 @@ void main() {
     final app = AppHarness(tester)..phone();
     await app.open(seed: _seed);
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Prepare: Example Officer at Example Health Trust');
     await app.tap(find.byKey(const Key('journey-tile')));
 
@@ -235,7 +235,7 @@ void main() {
       },
     );
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Example analyst');
     await app.tap(find.byKey(const Key('journey-tile')));
     expect(find.text('Start a job journey'), findsOneWidget);

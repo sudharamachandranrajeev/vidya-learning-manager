@@ -19,6 +19,15 @@ import 'pathways.dart';
 /// Local setting key storing the day the daily AI review last ran.
 const dailyAiLastDayKey = 'vidya.inbox.ai.lastDay';
 
+/// Local setting key storing the day the offline rules last ran.
+const dailyRulesLastDayKey = 'vidya.inbox.rules.lastDay';
+
+/// Synced pref marking a suggestion the learner has answered (added or put
+/// away). Kept apart from the suggestion's own row: another device that has
+/// not synced yet can work the same suggestion out again, and its newer row
+/// must not bring back what was already answered.
+String answeredKey(String id) => 'vidya.inbox.answered.$id';
+
 /// Removes emails, UK/German phone numbers, and UK postcodes before sending
 /// text to an external AI provider.
 String scrubForAi(String text) => text
@@ -49,22 +58,63 @@ const _noteCourseKeywords = <(String keyword, String courseTitle)>[
   ('clinical coding', 'Medical terminology and clinical coding'),
 ];
 
+const _pathwayTitle = 'Add next pathway course: ';
+String _pathwayDetail(CareerPath p) => 'Next stage on Path ${p.id}: ${p.title}.';
+
 String _keyPart(String s) =>
     s.toLowerCase().replaceAll(RegExp(r'[^a-z0-9]+'), '-').replaceAll(RegExp(r'^-+|-+$'), '');
 
 extension SuggestionInbox on LearningBook {
-  /// Pending suggestions, newest first.
-  Future<List<SuggestionRow>> pendingSuggestions() =>
-      (db.select(db.learnSuggestions)
-            ..where((r) => r.deleted.not() & r.status.equals('pending'))
-            ..orderBy([(r) => OrderingTerm.desc(r.updated), (r) => OrderingTerm.desc(r.created)]))
-          .get();
+  /// Pending suggestions, newest first. Leaves out any already answered on
+  /// another device, courses the learner has added since, and the next stage
+  /// of a pathway no longer followed.
+  Future<List<SuggestionRow>> pendingSuggestions() async {
+    final rows =
+        await (db.select(db.learnSuggestions)
+              ..where((r) => r.deleted.not() & r.status.equals('pending'))
+              ..orderBy([(r) => OrderingTerm.desc(r.updated), (r) => OrderingTerm.desc(r.created)]))
+            .get();
+    if (rows.isEmpty) return rows;
+    final answered = await _answered();
+    final path = await chosenPath();
+    bool leftPath(SuggestionRow r) =>
+        r.title.startsWith(_pathwayTitle) && (path == null || r.detail != _pathwayDetail(path));
+    final added = {
+      for (final p in await (db.select(db.learnPrograms)..where((p) => p.deleted.not())).get())
+        p.title.trim().toLowerCase(),
+    };
+    return [
+      for (final r in rows)
+        if (!answered.contains(r.id) &&
+            !leftPath(r) &&
+            !(r.kind == 'course' && added.contains(r.actionPayload.trim().toLowerCase())))
+          r,
+    ];
+  }
+
+  Future<Set<String>> _answered() async {
+    final prefix = answeredKey('');
+    final rows = await (db.select(db.prefs)..where((p) => p.deleted.not() & p.id.like('$prefix%'))).get();
+    return {for (final r in rows) r.id.substring(prefix.length)};
+  }
+
+  Future<void> _setAnswered(String id) => save(
+    db.prefs,
+    PrefsCompanion.insert(id: answeredKey(id), value: 'yes', deleted: const Value(false)),
+    answeredKey(id),
+  );
 
   /// Generates local rules-based suggestions (works 100% with AI off).
   /// Deterministic IDs ensure rejected or already-pending items never reappear.
   Future<int> refreshRuleSuggestions({required String today, required String now}) async {
     final s = await stats(today);
-    final existing = {for (final r in await db.select(db.learnSuggestions).get()) r.id};
+    final rows = await db.select(db.learnSuggestions).get();
+    final answered = await _answered();
+    // Answers given before they had a record of their own.
+    for (final r in rows) {
+      if (r.origin == 'rules' && r.status != 'pending' && answered.add(r.id)) await _setAnswered(r.id);
+    }
+    final existing = {for (final r in rows) r.id, ...answered};
     final addedPrograms = {
       for (final p in s.programs)
         if (!p.deleted) p.title.trim().toLowerCase(),
@@ -104,12 +154,27 @@ extension SuggestionInbox on LearningBook {
     final path = await chosenPath();
     if (path != null) {
       for (final title in path.courses) {
-        if (!addedPrograms.contains(title.toLowerCase()) && builtInTitles.contains(title)) {
+        // One put away does not hold back the courses after it.
+        final id = 'rule.course.${_keyPart(title)}';
+        if (!addedPrograms.contains(title.toLowerCase()) &&
+            builtInTitles.contains(title) &&
+            !answered.contains(id)) {
+          final detail = _pathwayDetail(path);
+          // Suggested before, for another pathway or from a note.
+          final waiting = rows.where((r) => r.id == id && !r.deleted && r.status == 'pending').firstOrNull;
+          if (waiting != null && waiting.detail != detail) {
+            await save(
+              db.learnSuggestions,
+              waiting.copyWith(title: '$_pathwayTitle$title', detail: detail, updated: now),
+              id,
+            );
+            added++;
+          }
           await addOnce(
-            id: 'rule.course.${_keyPart(title)}',
+            id: id,
             kind: 'course',
-            title: 'Add next pathway course: $title',
-            detail: 'Next stage on Path ${path.id}: ${path.title}.',
+            title: '$_pathwayTitle$title',
+            detail: detail,
             actionPayload: title,
           );
           break;
@@ -153,6 +218,15 @@ extension SuggestionInbox on LearningBook {
       }
     }
 
+    return added;
+  }
+
+  /// Runs [refreshRuleSuggestions] the first time it is asked each day.
+  /// Returns how many were added.
+  Future<int> refreshRulesDaily({required String today, required String now}) async {
+    if (await db.localSetting(dailyRulesLastDayKey) == today) return 0;
+    final added = await refreshRuleSuggestions(today: today, now: now);
+    await db.setLocalSetting(dailyRulesLastDayKey, today);
     return added;
   }
 
@@ -257,6 +331,7 @@ extension SuggestionInbox on LearningBook {
           await saveNote(row.title, body.toString(), 'inbox, ${row.kind}', today: today);
         }
         await save(db.learnSuggestions, row.copyWith(status: 'approved', updated: now), row.id);
+        await _setAnswered(row.id);
         return row;
       });
 
@@ -264,7 +339,10 @@ extension SuggestionInbox on LearningBook {
   Future<void> rejectSuggestion(String id, {required String now}) async {
     final row = await (db.select(db.learnSuggestions)..where((r) => r.id.equals(id))).getSingleOrNull();
     if (row == null || row.deleted) return;
-    await save(db.learnSuggestions, row.copyWith(status: 'rejected', updated: now), row.id);
+    await db.transaction(() async {
+      await save(db.learnSuggestions, row.copyWith(status: 'rejected', updated: now), row.id);
+      await _setAnswered(row.id);
+    });
   }
 }
 

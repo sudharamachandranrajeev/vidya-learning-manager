@@ -14,7 +14,7 @@ void main() {
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     await app.settle();
     expect(tester.takeException(), isNull, reason: 'home');
-    await app.go('Learn');
+    await app.go('All courses');
     expect(tester.takeException(), isNull, reason: 'learn');
     await app.tapText('Pottery teacher');
     expect(tester.takeException(), isNull, reason: 'program');

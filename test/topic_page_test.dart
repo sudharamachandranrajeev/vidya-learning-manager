@@ -53,7 +53,7 @@ void main() {
       ),
     );
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Pottery teacher');
     await app.tapText('Wheel basics');
     expect(find.text('30 min · 0 of 3 items'), findsOneWidget);

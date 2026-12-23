@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../app/providers.dart';
 import '../domain/built_in.dart';
+import '../domain/inbox.dart';
 import '../domain/pathways.dart';
 import 'dialogs.dart';
 import 'learn_page.dart';
@@ -24,7 +25,7 @@ final pathStagesProvider = FutureProvider<List<Stage>?>((ref) async {
 });
 
 Future<void> openPathway(BuildContext context) =>
-    Navigator.of(context).push(MaterialPageRoute(builder: (_) => const PathwayPage()));
+    Navigator.of(context).push(MaterialPageRoute(builder: (_) => const Backdrop(child: PathwayPage())));
 
 /// Home's pathway card: where the learner is on the chosen route, or an
 /// invitation to pick one.
@@ -109,7 +110,17 @@ class PathwayPage extends ConsumerWidget {
                     for (final p in careerPaths)
                       DropdownMenuItem(value: p.id, child: Text('Path ${p.id}: ${p.title}')),
                   ],
-                  onChanged: (id) => ref.mutate((s) => s.book.setChosenPath(pathById(id))),
+                  onChanged: (id) {
+                    final day = ref.read(todayProvider);
+                    // Its next course is suggested now, not at tomorrow's check.
+                    ref.mutate((s) async {
+                      await s.book.setChosenPath(pathById(id));
+                      await s.book.refreshRuleSuggestions(
+                        today: day,
+                        now: DateTime.now().toUtc().toIso8601String(),
+                      );
+                    });
+                  },
                 ),
                 const SizedBox(height: 4),
                 Text(

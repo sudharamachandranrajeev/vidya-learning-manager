@@ -100,7 +100,7 @@ void main() {
         ),
       ],
     );
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Pottery teacher');
     await app.tapText('Wheel basics');
     await app.tapText('Centering');
@@ -198,7 +198,7 @@ void main() {
         ),
       ],
     );
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Pottery teacher');
     await app.tapText('Wheel basics');
     await app.tapText('Centering');

@@ -24,9 +24,7 @@ Future<void> seedDated(LearningBook b) async {
 }
 
 void main() {
-  testWidgets('ready by on a phone at twice the text size: short, cuts, then the outcome from Home', (
-    tester,
-  ) async {
+  testWidgets('ready by on a phone at twice the text size: short, cuts, then the outcome', (tester) async {
     final semantics = tester.ensureSemantics();
     final app = AppHarness(tester)..phone();
     await app.open(seed: seedDated);
@@ -35,8 +33,12 @@ void main() {
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     await app.settle();
     expect(tester.takeException(), isNull, reason: 'home');
+    // Home asks how the passed exam went.
+    expect(find.text('How did Foghorn signals exam go?'), findsOneWidget);
 
-    // Home: the passed exam asks for its outcome; the plan says it is short.
+    // Progress: the same question; the plan says it is short.
+    await app.go('Progress');
+    expect(tester.takeException(), isNull, reason: 'progress');
     expect(find.textContaining('Foghorn signals exam: how did'), findsOneWidget);
     expect(find.text('Ready by'), findsOneWidget);
     // 720 min needed; 210 a week for 14 days gives 420: 300 min short.

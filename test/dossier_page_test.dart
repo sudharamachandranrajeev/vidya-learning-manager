@@ -110,7 +110,7 @@ void main() {
         ),
       ],
     );
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Prepare: Example Officer at Example Health Trust');
     await app.tap(find.byKey(const Key('journey-tile')));
     expect(find.byType(DossierSection), findsOneWidget);
@@ -266,7 +266,7 @@ void main() {
         ),
       ],
     );
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Prepare: Example Officer at Example Health Trust');
     await app.tap(find.byKey(const Key('journey-tile')));
     await app.tapText('Board papers Oct 2026');

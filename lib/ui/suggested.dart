@@ -1,0 +1,178 @@
+/// Home's one list of suggestions: what the rules or the optional AI review
+/// found, and ideas from the Sachiva work log. Each says why it is there.
+/// Nothing is added until the learner taps.
+library;
+
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../db/database.dart';
+import '../domain/continue_learning.dart';
+import '../domain/work_log.dart';
+import 'inbox_page.dart';
+import 'pathway_page.dart';
+import 'soft.dart';
+import 'work_log_page.dart';
+import 'zen.dart';
+
+/// How many Home shows; the rest are on For you.
+const homeSuggestions = 5;
+
+class SuggestedCard extends ConsumerWidget {
+  const SuggestedCard({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    // Keep Vidya's bridge summary in sync with Home state.
+    ref.watch(publishTodayProvider);
+    final found = ref.watch(pendingSuggestionsProvider);
+    final fromWork = ref.watch(workSuggestionsProvider);
+    final pending = found.value ?? const <SuggestionRow>[];
+    final work = fromWork.value ?? const <WorkSuggestion>[];
+    // "Nothing yet" only once both have been looked at.
+    final looking = (found.isLoading && !found.hasValue) || (fromWork.isLoading && !fromWork.hasValue);
+    final picked = takeInTurn<Object>([pending, work], homeSuggestions);
+    // One kind after the other, so putting one away never moves a row up past
+    // another.
+    final shown = [...picked.whereType<SuggestionRow>(), ...picked.whereType<WorkSuggestion>()];
+    final hasPath = ref.watch(chosenPathProvider).value != null;
+    return SoftCard(
+      key: const Key('home-suggested'),
+      padding: const EdgeInsets.fromLTRB(20, 12, 12, 16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Row(
+            children: [
+              Expanded(child: Text('Suggested for you', style: Theme.of(context).textTheme.titleMedium)),
+              TextButton(
+                key: const Key('open-for-you'),
+                onPressed: () => openForYou(context),
+                child: const Text('See all'),
+              ),
+            ],
+          ),
+          if (shown.isEmpty && looking)
+            Text('Looking…', style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: muted(context)))
+          else if (shown.isEmpty) ...[
+            Text(
+              hasPath
+                  ? 'Nothing new right now. Suggestions come from your courses, quizzes and notes.'
+                  : 'Nothing yet. Choose a career pathway and Vidya suggests the next course on it.',
+              style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: muted(context)),
+            ),
+            if (!hasPath)
+              Align(
+                alignment: Alignment.centerLeft,
+                child: TextButton.icon(
+                  icon: const Icon(Icons.route_outlined),
+                  label: const Text('Choose a pathway'),
+                  onPressed: () => openPathway(context),
+                ),
+              ),
+          ],
+          // Always here, so the last row can leave before the words above.
+          ClosingList(
+            children: [
+              for (final x in shown)
+                switch (x) {
+                  final SuggestionRow s => _Suggested(
+                    key: Key('suggested-${s.id}'),
+                    id: s.id,
+                    icon: suggestionIcon(s),
+                    title: s.title,
+                    why: [
+                      if (s.detail.isNotEmpty) s.detail,
+                      if (s.origin == 'ai') 'Suggested by AI.',
+                    ].join(' '),
+                    // A wording change is judged beside the old text, on For you.
+                    label: s.beforeText.isEmpty && s.afterText.isEmpty ? suggestionAction(s) : 'Review',
+                    onAdd: () => s.beforeText.isEmpty && s.afterText.isEmpty
+                        ? acceptSuggestion(context, ref, s)
+                        : openForYou(context),
+                    onNo: () => declineSuggestion(context, ref, s),
+                  ),
+                  final WorkSuggestion w => _Suggested(
+                    key: Key('suggested-${w.id}'),
+                    id: w.id,
+                    icon: w.kind == SuggestionKind.gap ? Icons.travel_explore : Icons.trending_up,
+                    title: w.title,
+                    why: '${w.why} From your work log.',
+                    label: 'Add',
+                    onAdd: () => addSuggestionDialog(context, ref, w),
+                    onNo: () => neverWorkSuggestion(context, ref, w),
+                  ),
+                  _ => const SizedBox.shrink(key: Key('suggested-none')),
+                },
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _Suggested extends StatelessWidget {
+  const _Suggested({
+    super.key,
+    required this.id,
+    required this.icon,
+    required this.title,
+    required this.why,
+    required this.label,
+    required this.onAdd,
+    required this.onNo,
+  });
+  final String id;
+  final IconData icon;
+  final String title;
+  final String why;
+  final String label;
+  final VoidCallback onAdd;
+  final VoidCallback onNo;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context).textTheme;
+    final add = FilledButton.tonal(
+      key: Key('suggested-add-$id'),
+      style: FilledButton.styleFrom(
+        padding: const EdgeInsets.symmetric(horizontal: 16),
+        minimumSize: const Size(0, 36),
+        textStyle: t.labelLarge,
+      ),
+      onPressed: onAdd,
+      child: Text(label),
+    );
+    // Beside the text there is room only for a short label; a longer one, or
+    // large text, puts the button under it.
+    final under = label.length > 7 || MediaQuery.textScalerOf(context).scale(10) > 13;
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 8),
+      child: Row(
+        crossAxisAlignment: under ? CrossAxisAlignment.start : CrossAxisAlignment.center,
+        children: [
+          SoftIcon(icon),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(title, style: t.titleSmall),
+                if (why.isNotEmpty) Text(why, style: t.bodySmall?.copyWith(color: muted(context))),
+                if (under) add,
+              ],
+            ),
+          ),
+          if (!under) ...[const SizedBox(width: 8), add],
+          IconButton(
+            key: Key('suggested-no-$id'),
+            tooltip: 'Not for me',
+            icon: Icon(Icons.close, size: 20, color: muted(context)),
+            onPressed: onNo,
+          ),
+        ],
+      ),
+    );
+  }
+}

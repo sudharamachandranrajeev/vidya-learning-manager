@@ -10,12 +10,11 @@ import 'quiz_page.dart';
 import 'topic_page.dart';
 import 'zen.dart';
 
-/// "Next up": the one thing to study next, with one tap to start it. On
-/// Home it looks across every program; on a course page ([courseId]) only
-/// at that course. Says so calmly when nothing is waiting.
+/// "Next up" on a course page: the one thing to study next in that course,
+/// with one tap to start it. Says so calmly when nothing is waiting.
 class NextUpCard extends ConsumerWidget {
-  const NextUpCard({super.key, this.courseId});
-  final String? courseId;
+  const NextUpCard({super.key, required this.courseId});
+  final String courseId;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -26,16 +25,11 @@ class NextUpCard extends ConsumerWidget {
     if (n == null) {
       return SectionCard(
         title: 'Next up',
-        child: Text(
-          courseId == null
-              ? 'Nothing is waiting. Start a course on Learn whenever you like.'
-              : 'Nothing left to study here.',
-          style: t.bodyMedium?.copyWith(color: muted(context)),
-        ),
+        child: Text('Nothing left to study here.', style: t.bodyMedium?.copyWith(color: muted(context))),
       );
     }
     final i = n.item;
-    final where = [if (courseId == null) n.course.title, if (i != null) n.topic.title].join(' · ');
+    final where = i == null ? '' : n.topic.title;
     final facts = [
       if (i != null) itemTypes[i.type] ?? i.type,
       if (i != null && i.minutes > 0) minutesText(i.minutes),

@@ -87,7 +87,7 @@ Map<String, Object?> _judge(ie.BrainRequest r) =>
       };
 
 Future<void> _openInterviewer(AppHarness app) async {
-  await app.go('Learn');
+  await app.go('All courses');
   await app.tapText('Approach: Example Trainer');
   await app.tapText('Teaching basics');
   await app.tapText('Explaining clearly');

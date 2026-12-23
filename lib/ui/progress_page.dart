@@ -6,6 +6,10 @@ import '../app/providers.dart';
 import '../domain/stats.dart';
 import 'charts.dart';
 import 'common.dart';
+import 'pathway_page.dart';
+import 'progress_cards.dart';
+import 'readiness_page.dart';
+import 'ready_by_card.dart';
 import 'zen.dart';
 
 class ProgressPage extends ConsumerWidget {
@@ -47,6 +51,15 @@ class _Body extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
+                LevelCard(s, streaks: streaks),
+                const SizedBox(height: 16),
+                QuestsCard(s),
+                ThisWeekCard(s),
+                const ReadyByHomeCard(),
+                const ReadinessCard(),
+                if (s.skills.any((k) => k.category == interviewCategory)) InterviewReadinessCard(s),
+                const PathwayHomeCard(),
+                RecentlyEarnedCard(s),
                 // Number tiles in even rows; each number rolls to its new
                 // value when it changes (still under reduced motion).
                 StatGrid(

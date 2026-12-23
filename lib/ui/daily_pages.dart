@@ -4,11 +4,23 @@ import 'package:flutter/services.dart' show Clipboard, ClipboardData;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../app/providers.dart';
+import '../db/database.dart';
 import '../domain/daily.dart';
 import '../domain/stats.dart' show weakQuizPercent;
 import 'common.dart';
+import 'course_page.dart';
 import 'topic_page.dart';
 import 'zen.dart';
+
+/// What was typed in the check-in and not saved yet, so going back does not
+/// lose it.
+final checkInDraftProvider = NotifierProvider<CheckInDraft, String>(CheckInDraft.new);
+
+class CheckInDraft extends Notifier<String> {
+  @override
+  String build() => '';
+  void set(String text) => state = text;
+}
 
 /// Home's daily check-in: one line per thing learned today, saved as notes
 /// tagged "learned". Shows today's lines and opens the weekly review.
@@ -20,7 +32,7 @@ class CheckInCard extends ConsumerStatefulWidget {
 }
 
 class _CheckInCardState extends ConsumerState<CheckInCard> {
-  final _text = TextEditingController();
+  late final _text = TextEditingController(text: ref.read(checkInDraftProvider));
 
   @override
   void dispose() {
@@ -32,8 +44,10 @@ class _CheckInCardState extends ConsumerState<CheckInCard> {
     final lines = learnedLines(_text.text);
     if (lines.isEmpty) return;
     final day = ref.read(todayProvider);
+    final draft = ref.read(checkInDraftProvider.notifier);
     await ref.mutate((s) => s.book.addLearned(lines, today: day));
-    _text.clear();
+    draft.set('');
+    if (mounted) _text.clear();
   }
 
   @override
@@ -64,6 +78,7 @@ class _CheckInCardState extends ConsumerState<CheckInCard> {
           TextField(
             key: const ValueKey('check-in-field'),
             controller: _text,
+            onChanged: ref.read(checkInDraftProvider.notifier).set,
             minLines: 1,
             maxLines: 5,
             decoration: const InputDecoration(
@@ -94,8 +109,54 @@ class _CheckInCardState extends ConsumerState<CheckInCard> {
   }
 }
 
+Future<void> openCheckIn(BuildContext context) =>
+    Navigator.of(context).push(MaterialPageRoute(builder: (_) => const Backdrop(child: CheckInPage())));
+
+/// The check-in, opened from Home's Today row.
+class CheckInPage extends StatelessWidget {
+  const CheckInPage({super.key});
+
+  @override
+  Widget build(BuildContext context) => const PageScaffold(title: 'Check-in', children: [CheckInCard()]);
+}
+
+/// Courses whose date has passed: open one to move the date or let it go.
+class PastDuePage extends ConsumerWidget {
+  const PastDuePage({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(statsProvider).value;
+    final late = s?.overdue ?? const <Course>[];
+    return PageScaffold(
+      title: 'Past due',
+      children: [
+        SectionCard(
+          title: 'Move the date or let it go',
+          child: late.isEmpty
+              ? const Text('Nothing is past due.')
+              : Column(
+                  children: [
+                    for (final c in late)
+                      ListTile(
+                        contentPadding: EdgeInsets.zero,
+                        leading: Icon(Icons.schedule, color: StatusColors.warning),
+                        title: Text(c.title),
+                        subtitle: Text('Was due ${relativeDay(c.due!, s!.today)}.'),
+                        trailing: const Icon(Icons.chevron_right),
+                        onTap: () =>
+                            Navigator.of(context).push(MaterialPageRoute(builder: (_) => CoursePage(c.id))),
+                      ),
+                  ],
+                ),
+        ),
+      ],
+    );
+  }
+}
+
 Future<void> openWeekReview(BuildContext context) =>
-    Navigator.of(context).push(MaterialPageRoute(builder: (_) => const WeekReviewPage()));
+    Navigator.of(context).push(MaterialPageRoute(builder: (_) => const Backdrop(child: WeekReviewPage())));
 
 /// This week, Monday to today: what was learned, time, topics finished, and
 /// quizzes to revisit. Copies as Markdown to keep anywhere.

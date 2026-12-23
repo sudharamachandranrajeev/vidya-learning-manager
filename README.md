@@ -38,7 +38,7 @@ progress. Status: **early test releases**. It needs no internet and no account.
 - 🤖 **Plans drafted by AI** – describe your goal or exam and let the AI you set up for
   **Ask AI** write the plan, or copy Vidya's prompt into any AI chat and paste the reply back.
   Courses with due dates, topics, study notes, skills and flashcards arrive in one go.
-- ▶️ **Next up** – Home and each course show the one thing to study next, with one tap to start
+- ▶️ **Continue learning** – Home opens with the course you studied last and one button to go on, then your other courses. Each course page shows the one thing to study next, with one tap to start
   it (a video picks up where you stopped, "Resume at 12:30").
 - 📖 **Topic pages** – each topic holds its videos, articles, books, practice tasks and your own
   notes. Take its quiz: missed questions become flashcards by themselves. A practice task needs
@@ -56,7 +56,7 @@ progress. Status: **early test releases**. It needs no internet and no account.
   audit / paid badge and its licence; one tap adds it to a topic. Paste any other link (Coursera,
   YouTube, NHS e-LfH…) and Vidya reads its title for you.
 - ⏱️ **Focus timer and study log** – run a quiet 15 to 60 minute timer, or log time by hand, on a
-  course or a topic. Set a weekly time target if you like: Home shows how far you are since
+  course or a topic. Set a weekly time target if you like: Progress shows how far you are since
   Monday, and a quiet week costs nothing. Record test scores as you go.
 - 🃏 **Flashcards that stick** – cards come back just before you would forget them (spaced
   repetition). See what is due today and this week.
@@ -185,9 +185,10 @@ Newer versions install over the top and keep your data.
 
 ### Step 3 – First launch
 
-Vidya opens on **Home**, with today's quests. Every screen works empty.
+Vidya opens on **Home**, with your courses, what waits today, and suggestions. Every screen works empty.
+**Progress**, **Achievements**, **Review**, **Skills**, **Portfolio**, **Notes** and **Settings** are under **More**.
 
-1. **Make a plan**: open **Learn** and tap **Use a template**, or **New program** to write your
+1. **Make a plan**: open **All courses** and tap **Use a template**, or **New program** to write your
    own goal. A single course without a goal? Tap **Course outside a program**.
 2. **Study**: tap **Focus** at the top of **Home** and pick a length. The time is logged when it
    ends. Or open a course and tap **Log time**.
@@ -200,7 +201,7 @@ Vidya opens on **Home**, with today's quests. Every screen works empty.
 
 #### Import a whole study plan
 
-1. On **Learn**, tap **Import a study plan** (the list icon at the top).
+1. On **All courses**, tap **Import a study plan** (the list icon at the top).
 2. Get the plan one of two ways:
    - **Make it with AI**: type your goal or exam, and optionally the syllabus or notice, your
      weekly hours and the deadline, then tap **Write the plan**. The AI you chose for **Ask AI**
@@ -493,7 +494,7 @@ to that moment. On Android the setup tips may pause while recording if the camer
 
 #### Job readiness
 
-1. **Open it.** On a goal, tap **Job readiness** (under the progress bar). Home also shows a
+1. **Open it.** On a goal, tap **Job readiness** (under the progress bar). **More → Progress** also shows a
    card for the goal with the nearest interview, or else the latest role plan from Udyoga.
 2. **Read the counts.** The top line says, for example, "9 of 12 essential covered, 2 weak,
    1 missing · desirable 3 of 5 · interview in 6 days". Set the interview date here too.
@@ -566,7 +567,7 @@ the plan and your progress.
    **Prepare → Coach**, find **Learn and rehearse in Vidya** and press **Send to Vidya**.
    Vidya's Home then shows **A study plan from Udyoga**. Add it with one tap.
 2. **Without sync**: press **Save plan** in Udyoga instead. In Vidya, go to
-   **Learn → Import a study plan → Open a file** and choose the saved file.
+   **All courses → Import a study plan → Open a file** and choose the saved file.
 3. **Sending it again** updates the same program. Your progress stays. A card the new plan
    no longer has (for example a story you deleted in Udyoga) is set aside, not deleted: its
    reviews are kept, it is never due, and it comes back if the plan sends it again. Review
@@ -574,7 +575,7 @@ the plan and your progress.
 4. **What goes back to Udyoga** (with sync only): topics you finish, the skills you rate, and
    your rehearsal results. They are sent when a review session ends and when Vidya opens, at
    most once every ten minutes.
-5. **Home → Interview readiness** shows each interview competency against its target. Press
+5. **More → Progress → Interview readiness** shows each interview competency against its target. Press
    **Rehearse** to practise only your interview stories that are due.
 
 #### Practise in Udyoga (hand-off format)

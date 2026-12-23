@@ -33,13 +33,15 @@ void main() {
     final app = AppHarness(tester)..phone();
     await app.open(seed: seedLog);
     await app.run();
-    expect(find.byKey(const Key('worklog-home')), findsOneWidget);
     expect(find.text('Accuracy and attention to detail'), findsOneWidget);
-    expect(find.text('Nothing in your work log shows Accuracy and attention to detail yet.'), findsOneWidget);
+    expect(
+      find.text('Nothing in your work log shows Accuracy and attention to detail yet. From your work log.'),
+      findsOneWidget,
+    );
     // Nothing was added by itself.
     expect(await tester.runAsync(() => app.book.db.select(app.book.db.learnCourses).get()), isEmpty);
 
-    await app.tap(find.byKey(const Key('worklog-add-gap:competency:accuracy')));
+    await app.tap(find.byKey(const Key('suggested-add-gap:competency:accuracy')));
     expect(find.text('Add to a course'), findsOneWidget);
     expect(tester.takeException(), isNull, reason: 'the add dialog on a phone');
     await app.tapText('Add');
@@ -48,14 +50,17 @@ void main() {
     final topics = (await tester.runAsync(() => app.book.db.select(app.book.db.learnTopics).get()))!;
     expect(topics.map((t) => t.title), contains('Checking your own work: a simple routine'));
 
-    // The next one takes its place; Never puts it away for good.
-    expect(find.byKey(const Key('worklog-suggestion-deepen:cancellation_slots')), findsOneWidget);
-    expect(find.text('You filled 42 cancellation slots this year.'), findsOneWidget);
-    await app.tap(find.byKey(const Key('worklog-never-deepen:cancellation_slots')));
-    expect(find.byKey(const Key('worklog-suggestion-deepen:cancellation_slots')), findsNothing);
-    expect(find.byKey(const Key('worklog-suggestion-deepen:chasing')), findsOneWidget);
+    // It is gone from Home; "Not for me" puts another away for good.
+    expect(find.byKey(const Key('suggested-gap:competency:accuracy')), findsNothing);
+    expect(find.textContaining('You filled 42 cancellation slots this year.'), findsOneWidget);
+    await app.tap(find.byKey(const Key('suggested-no-deepen:cancellation_slots')));
+    expect(find.byKey(const Key('suggested-deepen:cancellation_slots')), findsNothing);
+    expect(find.byKey(const Key('suggested-deepen:chasing')), findsOneWidget);
 
-    await app.tapText('Open');
+    // For you has the way to the work-log page.
+    await app.go('For you');
+    expect(find.byKey(const Key('worklog-home')), findsOneWidget);
+    await app.tap(find.byKey(const Key('worklog-see-all')));
     expect(find.text('Suggestions'), findsOneWidget);
     expect(find.byKey(const Key('worklog-milestones')), findsOneWidget);
     expect(find.text('50 cancellation slots filled'), findsOneWidget);
@@ -113,7 +118,7 @@ void main() {
       },
     );
     await app.run();
-    await app.go('Learn');
+    await app.go('All courses');
     await app.tapText('Band 4 admin');
     await app.tap(find.byKey(const Key('framework-tile')));
     expect(find.byKey(const Key('framework-work-communication')), findsOneWidget);

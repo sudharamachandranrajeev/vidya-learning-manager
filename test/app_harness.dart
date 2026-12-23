@@ -1,10 +1,12 @@
 import 'package:brahma_core/brahma_core.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart' show Override;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ui_kit/ui_kit.dart' show dismissAllToasts;
 import 'package:vidya/app/app.dart';
+import 'package:vidya/app/modules.dart';
 import 'package:vidya/app/providers.dart';
 import 'package:vidya/app/session.dart';
 import 'package:vidya/domain/book.dart';
@@ -21,6 +23,9 @@ class AppHarness {
 
   /// Opens the database; [seed] runs before the app starts.
   Future<void> open({Future<void> Function(LearningBook book)? seed}) async {
+    // Bundled files are remembered across tests; one still loading when the
+    // last test ended would never arrive in this one.
+    rootBundle.clear();
     await tester.runAsync(() async {
       final store = await Store.open(memoryDatabase());
       session = AppSession(KeyVault(MemorySecretStore(), vidyaIdentity), store, LearningBook(store));
@@ -64,6 +69,15 @@ class AppHarness {
     }
   }
 
+  /// Settles until [f] shows: a busy computer needs longer to read the
+  /// database. Gives up after a while, and the caller's expect says what is
+  /// missing.
+  Future<void> waitFor(Finder f) async {
+    for (var i = 0; i < 20 && f.evaluate().isEmpty; i++) {
+      await settle();
+    }
+  }
+
   Future<void> tap(Finder f) async {
     await tester.ensureVisible(f);
     await tester.pump();
@@ -81,9 +95,19 @@ class AppHarness {
     await tester.pump();
   }
 
-  /// Goes to a top-level page through the rail (desktop) or the bar and its
-  /// More sheet (phone).
+  /// Goes to a page through the menu: the rail (desktop) or the dock (phone),
+  /// and then the More page for the ones listed there.
   Future<void> go(String page) async {
+    // Back to the menu from a page opened over it.
+    while (tester.state<NavigatorState>(find.byType(Navigator).first).canPop()) {
+      tester.state<NavigatorState>(find.byType(Navigator).first).pop();
+      await settle();
+    }
+    final more = moreScreens.where((d) => d.label == page).firstOrNull;
+    if (more != null) {
+      await go('More');
+      return tap(find.byKey(Key('more-${more.id}')));
+    }
     final rail = find.descendant(of: find.byType(NavigationRail), matching: find.text(page));
     if (rail.evaluate().isNotEmpty) return tap(rail);
     // Phones: the dock holds every screen and scrolls to the one asked for.

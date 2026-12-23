@@ -3,7 +3,9 @@ import 'dart:async';
 import 'package:brahma_core/brahma_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:toastification/toastification.dart';
 
+import '../domain/inbox.dart';
 import '../ui/common.dart';
 import '../ui/work_log_page.dart' show workLogProvider;
 import '../ui/zen.dart';
@@ -11,6 +13,24 @@ import 'interview_providers.dart';
 import 'modules.dart';
 import 'providers.dart';
 import 'reminders.dart';
+
+/// Whether the page with the phone menu is in front.
+final _menuShown = ValueNotifier(false);
+
+/// Moves a note that is already showing when the menu comes or goes.
+class MenuShown extends InheritedNotifier<ValueNotifier<bool>> {
+  MenuShown({super.key, required super.child}) : super(notifier: _menuShown);
+}
+
+/// Room under a short note at the bottom of the screen. On a phone it clears
+/// the floating menu (64 high, 12 from the edge), so the menu can still be
+/// tapped while the note shows. Pages and dialogs opened over the menu keep
+/// it low, clear of their own buttons. The safe area is added by the toasts.
+EdgeInsetsGeometry toastMargin(BuildContext context, AlignmentGeometry _) {
+  context.dependOnInheritedWidgetOfExactType<MenuShown>();
+  final menu = MediaQuery.sizeOf(context).width < 840 && _menuShown.value;
+  return EdgeInsets.fromLTRB(16, 12, 16, menu ? 88 : 12);
+}
 
 class VidyaApp extends StatelessWidget {
   const VidyaApp({super.key, this.home = const _Root()});
@@ -24,7 +44,12 @@ class VidyaApp extends StatelessWidget {
     darkTheme: vidyaTheme(Brightness.dark),
     builder: (context, child) => AppLockGate(
       child: Backdrop(
-        child: KitShadBridge(fontFamily: bodyFont, child: child ?? const SizedBox.shrink()),
+        child: MenuShown(
+          child: ToastificationConfigProvider(
+            config: const ToastificationConfig(marginBuilder: toastMargin),
+            child: KitShadBridge(fontFamily: bodyFont, child: child ?? const SizedBox.shrink()),
+          ),
+        ),
       ),
     ),
     home: home,
@@ -57,6 +82,9 @@ class VidyaHome extends ConsumerStatefulWidget {
 class _VidyaHomeState extends ConsumerState<VidyaHome> {
   late final AppLifecycleListener _life;
 
+  /// The home that is open; a newer one may take over before this one goes.
+  static _VidyaHomeState? _open;
+
   @override
   void initState() {
     super.initState();
@@ -65,6 +93,7 @@ class _VidyaHomeState extends ConsumerState<VidyaHome> {
       onResume: () {
         unawaited(reporter.request());
         ref.invalidate(workLogProvider);
+        if (ref.read(syncProvider).phase == SyncPhase.signedOut) unawaited(_dailySuggestions());
       },
     );
     unawaited(reporter.request());
@@ -73,6 +102,26 @@ class _VidyaHomeState extends ConsumerState<VidyaHome> {
       // Once a month, when on: checks the courses' reference links.
       unawaited(ref.read(linkCheckProvider.notifier).runIfDue());
     });
+    // After the first sync try, so another device's suggestions and answers
+    // are here before this one looks. Without sync, or offline, at once.
+    ref.listenManual(syncProvider, fireImmediately: true, (_, sync) {
+      final tried = switch (sync.phase) {
+        SyncPhase.signedOut || SyncPhase.failed => true,
+        SyncPhase.idle => sync.lastSync != null,
+        SyncPhase.running => false,
+      };
+      if (tried) unawaited(_dailySuggestions());
+    });
+  }
+
+  /// Once a day: looks for new suggestions on this device, with no network
+  /// and no AI. They wait on Home and For you; nothing is added by itself.
+  Future<void> _dailySuggestions() async {
+    final added = await ref
+        .read(sessionProvider)
+        .book
+        .refreshRulesDaily(today: today(), now: DateTime.now().toUtc().toIso8601String());
+    if (added > 0 && mounted) ref.changed();
   }
 
   /// Once a run, at start: when a newer Vidya is out, offers to download,
@@ -86,7 +135,22 @@ class _VidyaHomeState extends ConsumerState<VidyaHome> {
   }
 
   @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _open = this;
+    final shown = ModalRoute.of(context)?.isCurrent ?? false;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted && _open == this) _menuShown.value = shown;
+    });
+  }
+
+  @override
   void dispose() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (_open != this) return;
+      _open = null;
+      _menuShown.value = false;
+    });
     _life.dispose();
     super.dispose();
   }
