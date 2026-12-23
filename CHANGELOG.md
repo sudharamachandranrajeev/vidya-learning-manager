@@ -6,6 +6,8 @@
 - **A calmer, more modern look.** Softer cards, one filled button that leads and tinted ones for the rest, a light phone menu, and two soft lights behind each page instead of the brush circle. Progress rings are easier to see in dark mode. A suggestion you put away fades while the rest close the gap. With reduced motion on, nothing moves.
 - **Shorter menu:** **Home**, **All courses** (was Learn), **For you** (was the Suggestion inbox) and **More**. Progress, Achievements, Review, Skills, Portfolio, Notes and Settings are under **More**. Nothing was removed.
 - **All courses is one list.** Your courses come first, with their progress; then all 30 built-in courses by category. One search looks through titles, descriptions and the courses inside. Filter by category, or by **Not started**, **In progress** and **Done**, each with its count. It replaces the two tabs.
+- **For you picks courses by a fixed mix.** Up to ten: 40% like the ones you finished, 20% like the ones you started, 20% to go with the ones you added, and 20% new subjects. A group with nothing in it gives its share to the others. Each says why it is there. It is worked out on your device, with no network and no AI.
+- **Undo for Not for me.** For you lists everything you put away, each with **Undo**.
 - **Progress** now also holds your level, quests, this week, job readiness, ready-by dates, career pathway and newest achievements, which were on Home.
 - **Suggestions look for themselves once a day**, on your device, with no network and no AI. Before, they only appeared after you tapped **Check rules**. Nothing is added until you tap.
 - **Not for me** now holds on all your synced devices, and choosing a career pathway suggests its next course straight away.

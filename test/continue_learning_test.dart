@@ -309,11 +309,10 @@ void main() {
     await app.waitFor(find.byKey(Key('suggested-${s.id}')));
     expect(find.byKey(Key('suggested-${s.id}')), findsOneWidget);
     await app.tap(find.byKey(Key('suggested-no-${s.id}')));
-    await app.waitFor(find.textContaining('Nothing new right now'));
+    await app.waitFor(find.textContaining('Not suggested again.'));
     expect(find.byKey(Key('suggested-${s.id}')), findsNothing);
-    expect(find.textContaining('Nothing new right now'), findsOneWidget);
     // The note about it sits above the menu, not over it.
-    final note = tester.getRect(find.text('Not suggested again.'));
+    final note = tester.getRect(find.textContaining('Not suggested again.'));
     final menu = tester.getRect(find.byTooltip('For you').last);
     expect(note.bottom, lessThan(menu.top));
     await app.close();

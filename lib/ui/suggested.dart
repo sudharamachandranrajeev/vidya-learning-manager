@@ -8,6 +8,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../db/database.dart';
 import '../domain/continue_learning.dart';
+import '../domain/for_you.dart';
 import '../domain/work_log.dart';
 import 'inbox_page.dart';
 import 'pathway_page.dart';
@@ -29,12 +30,20 @@ class SuggestedCard extends ConsumerWidget {
     final fromWork = ref.watch(workSuggestionsProvider);
     final pending = found.value ?? const <SuggestionRow>[];
     final work = fromWork.value ?? const <WorkSuggestion>[];
-    // "Nothing yet" only once both have been looked at.
-    final looking = (found.isLoading && !found.hasValue) || (fromWork.isLoading && !fromWork.hasValue);
-    final picked = takeInTurn<Object>([pending, work], homeSuggestions);
+    final forYou = ref.watch(forYouProvider);
+    // "Nothing yet" only once all have been looked at.
+    final looking =
+        (found.isLoading && !found.hasValue) ||
+        (fromWork.isLoading && !fromWork.hasValue) ||
+        (forYou.isLoading && !forYou.hasValue);
+    final picked = takeInTurn<Object>([pending, work, forYou.value ?? const <Pick>[]], homeSuggestions);
     // One kind after the other, so putting one away never moves a row up past
     // another.
-    final shown = [...picked.whereType<SuggestionRow>(), ...picked.whereType<WorkSuggestion>()];
+    final shown = [
+      ...picked.whereType<SuggestionRow>(),
+      ...picked.whereType<WorkSuggestion>(),
+      ...picked.whereType<Pick>(),
+    ];
     final hasPath = ref.watch(chosenPathProvider).value != null;
     return SoftCard(
       key: const Key('home-suggested'),
@@ -54,29 +63,17 @@ class SuggestedCard extends ConsumerWidget {
           ),
           if (shown.isEmpty && looking)
             Text('Looking…', style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: muted(context)))
-          else if (shown.isEmpty) ...[
+          else if (shown.isEmpty)
             Text(
-              hasPath
-                  ? 'Nothing new right now. Suggestions come from your courses, quizzes and notes.'
-                  : 'Nothing yet. Choose a career pathway and Vidya suggests the next course on it.',
+              'Nothing new right now. Suggestions come from your courses, quizzes and notes.',
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: muted(context)),
             ),
-            if (!hasPath)
-              Align(
-                alignment: Alignment.centerLeft,
-                child: TextButton.icon(
-                  icon: const Icon(Icons.route_outlined),
-                  label: const Text('Choose a pathway'),
-                  onPressed: () => openPathway(context),
-                ),
-              ),
-          ],
           // Always here, so the last row can leave before the words above.
           ClosingList(
             children: [
               for (final x in shown)
                 switch (x) {
-                  final SuggestionRow s => _Suggested(
+                  final SuggestionRow s => SuggestedRow(
                     key: Key('suggested-${s.id}'),
                     id: s.id,
                     icon: suggestionIcon(s),
@@ -92,7 +89,7 @@ class SuggestedCard extends ConsumerWidget {
                         : openForYou(context),
                     onNo: () => declineSuggestion(context, ref, s),
                   ),
-                  final WorkSuggestion w => _Suggested(
+                  final WorkSuggestion w => SuggestedRow(
                     key: Key('suggested-${w.id}'),
                     id: w.id,
                     icon: w.kind == SuggestionKind.gap ? Icons.travel_explore : Icons.trending_up,
@@ -102,18 +99,53 @@ class SuggestedCard extends ConsumerWidget {
                     onAdd: () => addSuggestionDialog(context, ref, w),
                     onNo: () => neverWorkSuggestion(context, ref, w),
                   ),
+                  final Pick p => PickRow(p, key: Key('suggested-${p.course.id}')),
                   _ => const SizedBox.shrink(key: Key('suggested-none')),
                 },
             ],
           ),
+          if (!hasPath && !looking)
+            Align(
+              alignment: Alignment.centerLeft,
+              child: TextButton.icon(
+                icon: const Icon(Icons.route_outlined),
+                label: const Text('Choose a pathway'),
+                onPressed: () => openPathway(context),
+              ),
+            ),
         ],
       ),
     );
   }
 }
 
-class _Suggested extends StatelessWidget {
-  const _Suggested({
+/// A course pick: why it is there, where it is, and its two answers.
+class PickRow extends ConsumerWidget {
+  const PickRow(this.p, {super.key, this.busy = false, this.run});
+  final Pick p;
+  final bool busy;
+
+  /// Wraps the work, for a page that shows it is busy.
+  final Future<void> Function(Future<void> Function() work)? run;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    Future<void> go(Future<void> Function() work) => run == null ? work() : run!(work);
+    final onWeb = p.course.builtIn == null;
+    return SuggestedRow(
+      id: p.course.id,
+      icon: onWeb ? Icons.public : Icons.menu_book_outlined,
+      title: p.course.title,
+      why: '${p.because}${onWeb ? ' ${p.course.source}.' : ''}',
+      label: onWeb ? 'Open' : 'Add',
+      onAdd: busy ? null : () => go(() => acceptPick(context, ref, p)),
+      onNo: busy ? null : () => go(() => declinePick(context, ref, p)),
+    );
+  }
+}
+
+class SuggestedRow extends StatelessWidget {
+  const SuggestedRow({
     super.key,
     required this.id,
     required this.icon,
@@ -128,8 +160,8 @@ class _Suggested extends StatelessWidget {
   final String title;
   final String why;
   final String label;
-  final VoidCallback onAdd;
-  final VoidCallback onNo;
+  final VoidCallback? onAdd;
+  final VoidCallback? onNo;
 
   @override
   Widget build(BuildContext context) {

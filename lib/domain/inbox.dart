@@ -28,6 +28,13 @@ const dailyRulesLastDayKey = 'vidya.inbox.rules.lastDay';
 /// must not bring back what was already answered.
 String answeredKey(String id) => 'vidya.inbox.answered.$id';
 
+/// How an [answeredKey] value starts when the answer was "Not for me"; the
+/// title follows, for the list of what was put away.
+const _putAway = 'no ';
+
+/// The id under which the built-in course [title] is suggested.
+String courseSuggestionId(String title) => 'rule.course.${_keyPart(title)}';
+
 /// Removes emails, UK/German phone numbers, and UK postcodes before sending
 /// text to an external AI provider.
 String scrubForAi(String text) => text
@@ -64,6 +71,10 @@ String _pathwayDetail(CareerPath p) => 'Next stage on Path ${p.id}: ${p.title}.'
 String _keyPart(String s) =>
     s.toLowerCase().replaceAll(RegExp(r'[^a-z0-9]+'), '-').replaceAll(RegExp(r'^-+|-+$'), '');
 
+/// A course by its own name; anything else by the suggestion's title.
+String _plainTitle(SuggestionRow r) =>
+    r.kind == 'course' && r.actionPayload.isNotEmpty ? r.actionPayload : r.title;
+
 extension SuggestionInbox on LearningBook {
   /// Pending suggestions, newest first. Leaves out any already answered on
   /// another device, courses the learner has added since, and the next stage
@@ -98,11 +109,56 @@ extension SuggestionInbox on LearningBook {
     return {for (final r in rows) r.id.substring(prefix.length)};
   }
 
-  Future<void> _setAnswered(String id) => save(
+  Future<void> _setAnswered(String id, {String? putAway}) => save(
     db.prefs,
-    PrefsCompanion.insert(id: answeredKey(id), value: 'yes', deleted: const Value(false)),
+    PrefsCompanion.insert(
+      id: answeredKey(id),
+      value: putAway == null ? 'yes' : '$_putAway$putAway',
+      deleted: const Value(false),
+    ),
     answeredKey(id),
   );
+
+  /// What the learner put away with "Not for me", by title: ids of
+  /// suggestions and of course picks.
+  Future<List<({String id, String title})>> putAway() async {
+    final prefix = answeredKey('');
+    final out = <String, String>{};
+    for (final r in await (db.select(
+      db.learnSuggestions,
+    )..where((r) => r.deleted.not() & r.status.equals('rejected'))).get()) {
+      out[r.id] = _plainTitle(r);
+    }
+    for (final p in await (db.select(
+      db.prefs,
+    )..where((p) => p.deleted.not() & p.id.like('$prefix%'))).get()) {
+      final id = p.id.substring(prefix.length);
+      if (p.value.startsWith(_putAway)) out[id] = p.value.substring(_putAway.length);
+    }
+    return [for (final MapEntry(:key, :value) in out.entries) (id: key, title: value)]
+      ..sort((a, b) => a.title.toLowerCase().compareTo(b.title.toLowerCase()));
+  }
+
+  /// Puts the course pick [id] away for good, and the daily check's
+  /// suggestion of the same course with it.
+  Future<void> putAwayPick(String id, String title, {required String now}) => db.transaction(() async {
+    final row = await (db.select(db.learnSuggestions)..where((r) => r.id.equals(id))).getSingleOrNull();
+    if (row != null && !row.deleted) {
+      await save(db.learnSuggestions, row.copyWith(status: 'rejected', updated: now), id);
+    }
+    await _setAnswered(id, putAway: title);
+  });
+
+  /// Undoes "Not for me": [id] may be suggested again.
+  Future<void> bringBack(String id, {required String now}) => db.transaction(() async {
+    final row = await (db.select(db.learnSuggestions)..where((r) => r.id.equals(id))).getSingleOrNull();
+    if (row != null && !row.deleted && row.status == 'rejected') {
+      await save(db.learnSuggestions, row.copyWith(status: 'pending', updated: now), id);
+    }
+    final key = answeredKey(id);
+    final pref = await (db.select(db.prefs)..where((p) => p.id.equals(key))).getSingleOrNull();
+    if (pref != null) await save(db.prefs, pref.copyWith(deleted: true), key);
+  });
 
   /// Generates local rules-based suggestions (works 100% with AI off).
   /// Deterministic IDs ensure rejected or already-pending items never reappear.
@@ -112,7 +168,9 @@ extension SuggestionInbox on LearningBook {
     final answered = await _answered();
     // Answers given before they had a record of their own.
     for (final r in rows) {
-      if (r.origin == 'rules' && r.status != 'pending' && answered.add(r.id)) await _setAnswered(r.id);
+      if (r.origin == 'rules' && r.status != 'pending' && answered.add(r.id)) {
+        await _setAnswered(r.id, putAway: r.status == 'rejected' ? _plainTitle(r) : null);
+      }
     }
     final existing = {for (final r in rows) r.id, ...answered};
     final addedPrograms = {
@@ -155,7 +213,7 @@ extension SuggestionInbox on LearningBook {
     if (path != null) {
       for (final title in path.courses) {
         // One put away does not hold back the courses after it.
-        final id = 'rule.course.${_keyPart(title)}';
+        final id = courseSuggestionId(title);
         if (!addedPrograms.contains(title.toLowerCase()) &&
             builtInTitles.contains(title) &&
             !answered.contains(id)) {
@@ -209,7 +267,7 @@ extension SuggestionInbox on LearningBook {
           builtInTitles.contains(courseTitle) &&
           !addedPrograms.contains(courseTitle.toLowerCase())) {
         await addOnce(
-          id: 'rule.course.${_keyPart(courseTitle)}',
+          id: courseSuggestionId(courseTitle),
           kind: 'course',
           title: 'Explore: $courseTitle',
           detail: 'Suggested from your recent notes mentioning "$keyword".',
@@ -341,7 +399,7 @@ extension SuggestionInbox on LearningBook {
     if (row == null || row.deleted) return;
     await db.transaction(() async {
       await save(db.learnSuggestions, row.copyWith(status: 'rejected', updated: now), row.id);
-      await _setAnswered(row.id);
+      await _setAnswered(row.id, putAway: _plainTitle(row));
     });
   }
 }

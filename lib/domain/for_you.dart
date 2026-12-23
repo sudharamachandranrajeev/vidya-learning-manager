@@ -1,0 +1,300 @@
+/// The For you page's course picks: courses like the ones finished (40%),
+/// like the ones started (20%), like the ones added (20%), and new subjects
+/// (20%). Worked out on this device from categories and topic words: no
+/// network, no AI.
+library;
+
+import 'dart:math' as math;
+
+import 'built_in.dart';
+import 'catalogue.dart';
+import 'course_words.dart';
+import 'inbox.dart';
+import 'stats.dart';
+
+enum PickGroup {
+  completed(40, 'Like the ones you finished'),
+  started(20, 'Like the ones you started'),
+  enrolled(20, 'Goes with the ones you added'),
+  fresh(20, 'New subjects');
+
+  const PickGroup(this.weight, this.label);
+
+  /// Its share of the list, in percent.
+  final int weight;
+  final String label;
+}
+
+/// A course that could be suggested: one of Vidya's own ([builtIn]), or one
+/// on the web at [url].
+class Candidate {
+  Candidate({
+    required this.id,
+    required this.title,
+    required this.about,
+    required this.category,
+    required this.words,
+    this.source = 'In Vidya',
+    this.url = '',
+    this.builtIn,
+  });
+
+  Candidate.vidya(BuiltInCourse b)
+    : this(
+        id: courseSuggestionId(b.title),
+        title: b.title,
+        about: b.about,
+        category: b.category,
+        words: _builtInWords(b),
+        builtIn: b,
+      );
+
+  /// The same id as the daily check's suggestion of the course, so putting
+  /// one away puts away both.
+  final String id;
+  final String title;
+  final String about;
+  final String category;
+  final Set<String> words;
+
+  /// Where it is, in words the learner sees.
+  final String source;
+  final String url;
+  final BuiltInCourse? builtIn;
+}
+
+typedef Pick = ({Candidate course, PickGroup group, String because});
+
+/// How [n] places are shared by weight between the groups that have anything
+/// [available]. A group that is empty, or runs out, gives its share to the
+/// others in proportion.
+Map<PickGroup, int> sharePlaces(int n, Map<PickGroup, int> available) {
+  final out = {for (final g in PickGroup.values) g: 0};
+  var left = n;
+  while (left > 0) {
+    final open = [
+      for (final g in PickGroup.values)
+        if (out[g]! < (available[g] ?? 0)) g,
+    ];
+    if (open.isEmpty) break;
+    final total = open.fold(0, (a, g) => a + g.weight);
+    final give = {for (final g in open) g: left * g.weight ~/ total};
+    // What rounding down left over goes to the largest remainders.
+    final byRemainder = [...open]
+      ..sort((a, b) {
+        final c = (left * b.weight % total).compareTo(left * a.weight % total);
+        return c != 0 ? c : a.index.compareTo(b.index);
+      });
+    var over = left - give.values.fold(0, (a, b) => a + b);
+    for (final g in byRemainder) {
+      if (over-- <= 0) break;
+      give[g] = give[g]! + 1;
+    }
+    for (final g in open) {
+      final got = math.min(give[g]!, available[g]! - out[g]!);
+      out[g] = out[g]! + got;
+      left -= got;
+    }
+  }
+  return out;
+}
+
+/// Up to [limit] picks from [candidates], in the order of the groups. [have]
+/// is the learner's catalogue. A course they have, or one in [hidden], is
+/// never picked, and each is picked once. [pathway] holds the titles on the
+/// chosen career pathway, in order: they lead among the new subjects.
+List<Pick> forYou(
+  Stats s,
+  List<CatalogueEntry> have,
+  List<Candidate> candidates, {
+  Set<String> hidden = const {},
+  List<String> pathway = const [],
+  int limit = 10,
+}) {
+  final mine = [
+    for (final e in have)
+      if (e.added && e.course?.status != 'dropped') e,
+  ];
+  final titles = {for (final e in mine) e.title.trim().toLowerCase()};
+  final seen = <String>{};
+  final open = [
+    for (final c in candidates)
+      if (!hidden.contains(c.id) && !titles.contains(c.title.trim().toLowerCase()) && seen.add(c.id)) c,
+  ];
+  if (open.isEmpty) return const [];
+
+  final weight = _rarity([for (final c in candidates) c.words]);
+  final builtIn = [for (final b in builtInCourses) (category: b.category, words: _builtInWords(b))];
+  final seeds = [
+    for (final e in mine)
+      () {
+        final words = _entryWords(s, e);
+        var category = e.builtIn?.category;
+        if (category == null) {
+          // The learner's own course belongs where the most similar one is.
+          var best = _alike;
+          for (final b in builtIn) {
+            final v = _overlap(words, b.words, weight);
+            if (v > best) (best, category) = (v, b.category);
+          }
+        }
+        return (title: e.title, stage: e.stage, category: category, words: words);
+      }(),
+  ];
+  final touched = {for (final x in seeds) ?x.category};
+
+  final options = {for (final g in PickGroup.values) g: <({Pick pick, double score})>[]};
+  for (final (i, c) in open.indexed) {
+    if (!touched.contains(c.category)) {
+      final step = pathway.indexOf(c.title);
+      options[PickGroup.fresh]!.add((
+        pick: (
+          course: c,
+          group: PickGroup.fresh,
+          because: step >= 0 ? 'On your career pathway.' : 'A new subject for you: ${c.category}.',
+        ),
+        // The pathway's order first, then the order given.
+        score: step >= 0 ? 2 - step / 1000 : -i / 1000,
+      ));
+      continue;
+    }
+    for (final g in const [PickGroup.completed, PickGroup.started, PickGroup.enrolled]) {
+      final stage = switch (g) {
+        PickGroup.completed => Stage.done,
+        PickGroup.started => Stage.inProgress,
+        _ => Stage.notStarted,
+      };
+      String? like;
+      var best = 0.0;
+      for (final x in seeds) {
+        if (x.stage != stage) continue;
+        final v = (x.category == c.category ? 0.5 : 0) + _overlap(x.words, c.words, weight);
+        if (v > best) (best, like) = (v, x.title);
+      }
+      if (like == null || best < _alike) continue;
+      options[g]!.add((
+        pick: (
+          course: c,
+          group: g,
+          because: switch (g) {
+            PickGroup.completed => 'Because you finished $like.',
+            PickGroup.started => 'Like $like, which you have started.',
+            _ => 'Goes with $like, which you have added.',
+          },
+        ),
+        score: best,
+      ));
+    }
+  }
+  options[PickGroup.fresh] = _spread(options[PickGroup.fresh]!);
+
+  final taken = <String>{};
+  final picks = {for (final g in PickGroup.values) g: <Pick>[]};
+  // A course can suit several groups, so the places left are shared again
+  // until all are filled or nothing is left.
+  for (var left = limit; left > 0;) {
+    final free = {
+      for (final g in PickGroup.values)
+        g: [
+          for (final o in options[g]!)
+            if (!taken.contains(o.pick.course.id)) o,
+        ],
+    };
+    final places = sharePlaces(left, {for (final g in PickGroup.values) g: free[g]!.length});
+    final all = [for (final g in PickGroup.values) ...free[g]!.indexed.map((o) => (rank: o.$1, option: o.$2))]
+      // New subjects keep their own order; the rest go by how alike they are.
+      ..sort((a, b) {
+        final ga = a.option.pick.group, gb = b.option.pick.group;
+        if (ga == PickGroup.fresh || gb == PickGroup.fresh) {
+          return ga != gb ? ga.index.compareTo(gb.index) : a.rank.compareTo(b.rank);
+        }
+        final c = b.option.score.compareTo(a.option.score);
+        return c != 0 ? c : ga.index.compareTo(gb.index);
+      });
+    var got = 0;
+    for (final (rank: _, :option) in all) {
+      final g = option.pick.group;
+      if (places[g]! <= 0 || !taken.add(option.pick.course.id)) continue;
+      places[g] = places[g]! - 1;
+      picks[g]!.add(option.pick);
+      got++;
+    }
+    if (got == 0) break;
+    left -= got;
+  }
+  return [for (final g in PickGroup.values) ...picks[g]!];
+}
+
+/// Below this, two courses are not called alike.
+const _alike = 0.12;
+
+/// One subject after the other, so new subjects are not all of one kind.
+List<({Pick pick, double score})> _spread(List<({Pick pick, double score})> options) {
+  options.sort((a, b) => b.score.compareTo(a.score));
+  final path = [
+    for (final o in options)
+      if (o.score > 1) o,
+  ];
+  final byCategory = <String, List<({Pick pick, double score})>>{};
+  for (final o in options.skip(path.length)) {
+    byCategory.putIfAbsent(o.pick.course.category, () => []).add(o);
+  }
+  return [
+    ...path,
+    for (var i = 0; byCategory.values.any((l) => i < l.length); i++)
+      for (final l in byCategory.values)
+        if (i < l.length) l[i],
+  ];
+}
+
+/// How much a shared word says: a word in few courses says more.
+double Function(String) _rarity(List<Set<String>> all) {
+  final counts = <String, int>{};
+  for (final words in all) {
+    for (final w in words) {
+      counts[w] = (counts[w] ?? 0) + 1;
+    }
+  }
+  return (w) => math.log(1 + all.length / (counts[w] ?? 1));
+}
+
+/// How much two sets of words share, 0 to 1.
+double _overlap(Set<String> a, Set<String> b, double Function(String) weight) {
+  if (a.isEmpty || b.isEmpty) return 0;
+  double size(Iterable<String> words) => words.fold(0, (t, w) => t + weight(w) * weight(w));
+  final shared = size(a.where(b.contains));
+  return shared == 0 ? 0 : shared / math.sqrt(size(a) * size(b));
+}
+
+final _vidyaWords = <String, Set<String>>{};
+Set<String> _builtInWords(BuiltInCourse b) => _vidyaWords[b.title] ??= {
+  ...subjectWords('${b.title} ${b.about}'),
+  ...(courseWords[b.title] ?? '').split(' ').where((w) => w.isNotEmpty),
+};
+
+Set<String> _entryWords(Stats s, CatalogueEntry e) => {
+  if (e.builtIn != null) ..._builtInWords(e.builtIn!),
+  ...subjectWords('${e.title} ${e.about} ${e.words}'),
+  for (final c in s.courses)
+    if (e.course?.id == c.id || (e.program != null && c.programId == e.program!.id && c.status != 'dropped'))
+      for (final t in s.topicsOf(c.id)) ...subjectWords(t.title),
+};
+
+/// The words in [text] that say what it is about: lower case, without the
+/// small words and a plain plural "s".
+Set<String> subjectWords(String text) => {
+  for (final w in text.toLowerCase().split(RegExp(r'[^\p{L}\p{N}]+', unicode: true)))
+    if ((w.length > 2 || _short.contains(w)) && !_small.contains(w) && !RegExp(r'^\d+$').hasMatch(w))
+      w.length > 4 && w.endsWith('s') && !w.endsWith('ss') ? w.substring(0, w.length - 1) : w,
+};
+
+const _short = {'ai', 'bi', 'qi', 'hr', 'pc'};
+final _small =
+    'a about after all also an and any are as at be before best but by can do does each eg first for free from get '
+            'give good has have how in into is it its just know like made make more most need new next not of on one only or '
+            'other our out own part practice real right set she should so some step steps take test than that the their them '
+            'then there these they this through time to two uk under up use used using we well what when where which who why '
+            'will with work working works you your module modules course courses level basics skills learn learning start '
+            'source sources hours week weeks day days'
+        .split(' ')
+        .toSet();

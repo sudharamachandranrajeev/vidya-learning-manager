@@ -27,8 +27,9 @@ const vidyaHints = <String, String>{
       'Continue a course, see what waits today, and pick from suggestions made for you. Your level, '
       'quests and job readiness are under More, then Progress.',
   'page.foryou':
-      'Suggestions from your pathway, quizzes and notes, worked out on this device once a day. Add '
-      'what you like; "Not for me" puts one away for good.',
+      'Courses like the ones you finished, started and added, and a few new subjects. Below them, '
+      'suggestions from your pathway, quizzes and notes. All worked out on this device. "Not for me" '
+      'puts one away for good; the list at the end undoes it.',
   'page.learn':
       'Your courses come first, then every other course by category. Search, or pick a category or how '
       'far along you are. Add puts a course in your list. A program is a goal that holds courses: '
