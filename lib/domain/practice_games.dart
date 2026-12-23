@@ -2,10 +2,11 @@
 /// pages offer them.
 library;
 
+import 'clinic_scheduler.dart';
 import 'practice.dart';
 import 'rtt_clock.dart';
 
-const practiceGames = <PracticeGame>[RttClockGame()];
+const practiceGames = <PracticeGame>[RttClockGame(), ClinicSchedulerGame()];
 
 /// The game with [id], null when there is none.
 PracticeGame? practiceGame(String id) => practiceGames.where((g) => g.id == id).firstOrNull;
