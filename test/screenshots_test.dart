@@ -11,11 +11,14 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:vidya/app/app.dart';
 import 'package:vidya/app/providers.dart';
 import 'package:vidya/domain/book.dart';
+import 'package:vidya/domain/clinic_scheduler.dart';
 import 'package:vidya/domain/curriculum.dart';
 import 'package:vidya/domain/daily.dart';
 import 'package:vidya/domain/pathways.dart';
+import 'package:vidya/domain/practice.dart';
 
 import 'app_harness.dart';
+import 'clinic_scheduler_test.dart' show lawfulClinicChoices;
 import 'seed.dart';
 import 'work_log_page_test.dart' show seedLog;
 
@@ -101,6 +104,75 @@ void main() {
     await h.go('Progress');
     await shot('progress-desktop');
     await h.close();
+    debugDisableShadows = true;
+  });
+
+  // The Clinic scheduler game on a phone, light and dark: the ready screen,
+  // a slot, its feedback and the results. Only with VIDYA_SHOTS.
+  testWidgets('clinic scheduler screenshots', skip: out == null, (tester) async {
+    await tester.runAsync(loadFonts);
+    debugDisableShadows = false;
+    final key = GlobalKey();
+    const program = 'NHS administrator (Band 2 to 4)';
+    for (final dark in [false, true]) {
+      final mode = dark ? 'dark' : 'light';
+      Future<void> shot(String name) async {
+        final boundary = key.currentContext!.findRenderObject()! as RenderRepaintBoundary;
+        final bytes = await tester.runAsync(() async {
+          final image = await boundary.toImage(pixelRatio: tester.view.devicePixelRatio);
+          return image.toByteData(format: ui.ImageByteFormat.png);
+        });
+        File('$out/clinic-$name-$mode.png')
+          ..createSync(recursive: true)
+          ..writeAsBytesSync(bytes!.buffer.asUint8List());
+      }
+
+      tester.platformDispatcher.platformBrightnessTestValue = dark ? Brightness.dark : Brightness.light;
+      tester.view.physicalSize = const Size(1170, 2532);
+      tester.view.devicePixelRatio = 3;
+      final h = AppHarness(tester);
+      late PracticeScenario scenario;
+      await h.open(
+        seed: (b) async {
+          await b.addProgram(program, 'Learn the job', today: today());
+          const game = ClinicSchedulerGame();
+          final check = await b.startPlay(game, mode: checkMode, today: today(), seed: 7);
+          final c = (await b.savedPlay(check))!.scenario;
+          await b.choosePlay(check, lawfulClinicChoices(c), game.model, now: '2026-12-22T10:00:00Z');
+          final run = await b.startPlay(game, mode: practiceMode, today: today(), seed: 8);
+          scenario = (await b.savedPlay(run))!.scenario;
+        },
+      );
+      await tester.pumpWidget(
+        RepaintBoundary(
+          key: key,
+          child: ProviderScope(
+            overrides: vidyaOverrides(h.session),
+            retry: (_, _) => null,
+            child: const VidyaApp(),
+          ),
+        ),
+      );
+      await h.settle();
+      await h.go('Learn');
+      await h.tapText(program);
+      await h.tap(find.byKey(const Key('practice-tile-clinic-scheduler')));
+      await shot('1-game');
+      await h.tap(find.byKey(const Key('practice-continue')));
+      await shot('2-ready');
+      await h.tap(find.byKey(const Key('practice-begin')));
+      await shot('3-slot');
+      final lawful = lawfulClinicChoices(scenario);
+      for (final (i, _) in lawful.indexed) {
+        await h.tap(find.byKey(Key('choice-${i == 0 ? 'give-middle' : lawful[i]}')));
+        if (i == 0) await shot('4-feedback');
+        await h.tap(find.byKey(const Key('practice-next')));
+      }
+      await shot('5-results');
+      await h.close();
+    }
+    tester.platformDispatcher.clearPlatformBrightnessTestValue();
+    tester.view.reset();
     debugDisableShadows = true;
   });
 

@@ -409,6 +409,16 @@ abstract class PracticeGame {
 
   PracticeModel get model;
 
+  /// What one case is called on screen, and several of them.
+  String get caseWord => 'patient';
+  String get casesWord => 'patients';
+
+  /// The question above a step's choices.
+  String get ask => 'What do you record?';
+
+  /// A lost run in the last five results.
+  String get loseText => 'A breach was hidden';
+
   /// Cases in a practice run and in a check.
   int get practiceCases;
   int get checkCases;

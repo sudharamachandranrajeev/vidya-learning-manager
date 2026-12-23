@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Practice game: Clinic scheduler.** On the **NHS administrator (Band 2 to 4)** and **NHS referral to treatment (RTT) in depth** program pages. Fill the last slot in made-up clinics from three waiting patients, then handle offers, cancellations, missed appointments and letters. Each result shows how long the patients waiting for a slot waited, and whether anyone went over 18 weeks who did not need to. The rules come from NHS England's National elective access policy, and each one names its section. Like RTT clock, it has a starting check, new cases every run, feedback after each choice, and a reflection you can save to your notes. Works offline, with no AI.
 - **Course library tab on Learn:** **Learn** now has two tabs — **My learning** and **Course library (30)** — so every built-in course is visible, searchable, grouped into 6 categories, and shows **Add** or **Open** with progress.
 
 ## 0.13.0 (2026-12-19)
