@@ -4,6 +4,7 @@ const vidyaHints = <String, String>{
   'nav.home': 'Your courses, what waits today, and suggestions for you.',
   'nav.learn': 'Every course in Vidya, and your own programs.',
   'nav.foryou': 'Suggestions, each with the reason it is there.',
+  'nav.accreditations': 'Certifications, memberships and courses from outside Vidya, each checked.',
   'nav.more': 'Progress, achievements, review, skills, portfolio, notes and settings.',
   'nav.progress': 'Level, quests, this week, job readiness and every measure of how you are learning.',
   'nav.achievements': 'Milestones you have earned and the ones ahead.',
@@ -30,6 +31,10 @@ const vidyaHints = <String, String>{
       'Courses like the ones you finished, started and added, and a few new subjects. Below them, '
       'suggestions from your pathway, quizzes and notes. All worked out on this device. "Not for me" '
       'puts one away for good; the list at the end undoes it.',
+  'page.accreditations':
+      'Certificates, professional memberships, university and free courses, and training providers in '
+      'the UK and Germany. Each says who awards it, what it costs and how it was checked. Links open in '
+      'your browser; Vidya never signs you up for anything.',
   'page.learn':
       'Your courses come first, then every other course by category. Search, or pick a category or how '
       'far along you are. Add puts a course in your list. A program is a goal that holds courses: '

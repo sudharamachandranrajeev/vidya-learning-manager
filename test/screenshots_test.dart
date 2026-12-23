@@ -89,6 +89,7 @@ void main() {
         for (final page in [
           'All courses',
           'For you',
+          'Accreditations',
           'More',
           'Progress',
           'Achievements',
@@ -168,8 +169,13 @@ void main() {
         );
         await h.waitFor(find.byTooltip('Not for me'));
         await h.settle();
-        for (final page in ['home', 'courses']) {
+        for (final page in ['home', 'courses', 'for-you', 'accreditations']) {
           if (page == 'courses') await h.go('All courses');
+          if (page == 'for-you') await h.go('For you');
+          if (page == 'accreditations') {
+            await h.go('Accreditations');
+            await h.waitFor(find.text('Certifications'));
+          }
           final boundary = key.currentContext!.findRenderObject()! as RenderRepaintBoundary;
           final bytes = await tester.runAsync(() async {
             final image = await boundary.toImage(pixelRatio: 2);

@@ -34,6 +34,7 @@ class Candidate {
     required this.about,
     required this.category,
     required this.words,
+    this.related = const {},
     this.source = 'In Vidya',
     this.url = '',
     this.builtIn,
@@ -56,6 +57,9 @@ class Candidate {
   final String about;
   final String category;
   final Set<String> words;
+
+  /// Titles of Vidya's courses it is known to go with.
+  final Set<String> related;
 
   /// Where it is, in words the learner sees.
   final String source;
@@ -168,7 +172,10 @@ List<Pick> forYou(
       var best = 0.0;
       for (final x in seeds) {
         if (x.stage != stage) continue;
-        final v = (x.category == c.category ? 0.5 : 0) + _overlap(x.words, c.words, weight);
+        final v =
+            (x.category == c.category ? 0.5 : 0) +
+            (c.related.contains(x.title) ? 0.3 : 0) +
+            _overlap(x.words, c.words, weight);
         if (v > best) (best, like) = (v, x.title);
       }
       if (like == null || best < _alike) continue;

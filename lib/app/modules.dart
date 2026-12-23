@@ -1,6 +1,7 @@
 import 'package:brahma_core/brahma_core.dart';
 import 'package:flutter/material.dart';
 
+import '../ui/accreditations_page.dart';
 import '../ui/achievements_page.dart';
 import '../ui/hints.dart';
 import '../ui/home_page.dart';
@@ -42,6 +43,14 @@ final learningModule = AppModule(
       Icons.auto_awesome_outlined,
       Icons.auto_awesome,
       const InboxPage(),
+      primary: true,
+    ),
+    _d(
+      'accreditations',
+      'Accreditations',
+      Icons.workspace_premium_outlined,
+      Icons.workspace_premium,
+      const AccreditationsPage(),
       primary: true,
     ),
   ],

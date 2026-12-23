@@ -13,6 +13,7 @@ import '../domain/catalogue.dart';
 import '../domain/for_you.dart';
 import '../domain/inbox.dart';
 import '../domain/vault.dart';
+import 'accreditations_page.dart';
 import 'common.dart';
 import 'dialogs.dart';
 import 'pathway_page.dart';
@@ -39,11 +40,12 @@ final forYouProvider = FutureProvider<List<Pick>>((ref) async {
   final stats = ref.watch(statsProvider.future), items = ref.watch(itemsProvider.future);
   final path = ref.watch(chosenPathProvider.future), away = ref.watch(putAwayProvider.future);
   final waiting = ref.watch(pendingSuggestionsProvider.future);
+  final outside = ref.watch(accreditationsProvider.future);
   final s = await stats;
   return forYou(
     s,
     catalogue(s, await items),
-    [for (final b in builtInCourses) Candidate.vidya(b)],
+    [for (final b in builtInCourses) Candidate.vidya(b), for (final a in await outside) ?a.candidate],
     hidden: {for (final x in await away) x.id, for (final x in await waiting) x.id},
     pathway: (await path)?.courses ?? const [],
   );

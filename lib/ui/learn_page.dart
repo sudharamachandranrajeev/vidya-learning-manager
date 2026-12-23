@@ -204,7 +204,7 @@ class _LearnPageState extends ConsumerState<LearnPage> {
         ),
       ),
       const SizedBox(height: 12),
-      _Chips([
+      FilterRow([
         _chip('library.stage.all', 'All ${found.length}', _stage == null, () => _stage = null),
         for (final g in Stage.values)
           _chip(
@@ -215,7 +215,7 @@ class _LearnPageState extends ConsumerState<LearnPage> {
           ),
       ]),
       const SizedBox(height: 8),
-      _Chips([
+      FilterRow([
         _chip('library.cat.all', 'Every category', category == null, () => _category = null),
         for (final c in [...builtInCategories, if (hasOwn) ownCategory])
           _chip('library.cat.$c', c, category == c, () => _category = category == c ? null : c),
@@ -231,7 +231,7 @@ class _LearnPageState extends ConsumerState<LearnPage> {
           actions: [OutlinedButton(onPressed: _clear, child: const Text('Clear filters'))],
         ),
       if (yours.isNotEmpty) ...[
-        _Heading('Your courses', yours.length),
+        CountHeading('Your courses', yours.length),
         for (final want in [0, 1, 2, 3])
           for (final e in yours)
             if (turn(e) == want)
@@ -244,7 +244,7 @@ class _LearnPageState extends ConsumerState<LearnPage> {
       ],
       for (final cat in [...builtInCategories, ownCategory])
         if (rest.where((e) => e.category == cat).toList() case final items when items.isNotEmpty) ...[
-          _Heading(cat, items.length),
+          CountHeading(cat, items.length),
           Padding(
             key: ValueKey('category-$cat'),
             padding: const EdgeInsets.only(bottom: 20),
@@ -276,48 +276,6 @@ class _LearnPageState extends ConsumerState<LearnPage> {
     selected: selected,
     onSelected: (_) => setState(pick),
   );
-}
-
-/// Filter chips: on a phone one row that scrolls sideways, so the courses
-/// start near the top; with more room they wrap.
-class _Chips extends StatelessWidget {
-  const _Chips(this.chips);
-  final List<Widget> chips;
-
-  @override
-  Widget build(BuildContext context) => MediaQuery.sizeOf(context).width >= 720
-      ? Wrap(spacing: 8, runSpacing: 8, children: chips)
-      : SingleChildScrollView(
-          scrollDirection: Axis.horizontal,
-          clipBehavior: Clip.none,
-          child: Row(
-            children: [for (final c in chips) Padding(padding: const EdgeInsets.only(right: 8), child: c)],
-          ),
-        );
-}
-
-class _Heading extends StatelessWidget {
-  const _Heading(this.title, this.count);
-  final String title;
-  final int count;
-
-  @override
-  Widget build(BuildContext context) {
-    final t = Theme.of(context).textTheme;
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(4, 0, 4, 10),
-      child: Semantics(
-        header: true,
-        child: Row(
-          children: [
-            Flexible(child: Text(title, style: t.titleMedium)),
-            const SizedBox(width: 8),
-            Text('$count', style: t.bodyMedium?.copyWith(color: muted(context))),
-          ],
-        ),
-      ),
-    );
-  }
 }
 
 /// A built-in course not added yet, or added a moment ago.
