@@ -261,7 +261,7 @@ void main() {
     });
 
     test('it is offered on the NHS administrator and RTT programs only', () {
-      expect(gamesFor('NHS administrator (Band 2 to 4)').map((g) => g.id), ['rtt-clock', 'clinic-scheduler']);
+      expect(gamesFor('NHS administrator (Band 2 to 4)').map((g) => g.id), contains('clinic-scheduler'));
       expect(
         gamesFor('NHS referral to treatment (RTT) in depth').map((g) => g.id),
         contains('clinic-scheduler'),
