@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Practice game: Confidential call.** On the **NHS administrator (Band 2 to 4)**, **Data protection, information governance and cyber awareness** and **Service users' rights and care** program pages. Answer made-up desk calls and requests about patient records, family callers, curious colleagues, deceased patients, verbal SARs, third parties, urgent police and safeguarding calls, misdirected emails, scam callers, planning reports, supplier bids and public enquiries. Every rule cites a verified source from the Eight Caldicott Principles, NHS England's Confidentiality policy, the National Data Guardian, the ICO, UK GDPR, the Data Protection Act 2018 or the Care Act 2014. Like RTT clock and Clinic scheduler, it has a starting check, fresh cases every run, feedback after each choice, and a reflection saved to your notes. Works offline, with no AI.
+
 ## 0.14.0 (2026-12-23)
 
 - **New Home.** The course you studied last leads the page, with its progress, its next step and one **Continue** button. Beside it, **Today** lists what waits (check-in, reviews due, courses past due). Your other courses are small tiles with an arrow to go straight on. Then comes one list of suggestions. Each says why it is there, and the **X** (Not for me) puts it away for good.
