@@ -2,6 +2,7 @@
 /// pages offer them.
 library;
 
+import 'clean_the_list.dart';
 import 'clinic_scheduler.dart';
 import 'confidential_call.dart';
 import 'practice.dart';
@@ -13,6 +14,7 @@ const practiceGames = <PracticeGame>[
   ClinicSchedulerGame(),
   ConfidentialCallGame(),
   WhosNextGame(),
+  CleanTheListGame(),
 ];
 
 /// The game with [id], null when there is none.
