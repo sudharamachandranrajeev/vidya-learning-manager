@@ -6,8 +6,14 @@ import 'clinic_scheduler.dart';
 import 'confidential_call.dart';
 import 'practice.dart';
 import 'rtt_clock.dart';
+import 'whos_next.dart';
 
-const practiceGames = <PracticeGame>[RttClockGame(), ClinicSchedulerGame(), ConfidentialCallGame()];
+const practiceGames = <PracticeGame>[
+  RttClockGame(),
+  ClinicSchedulerGame(),
+  ConfidentialCallGame(),
+  WhosNextGame(),
+];
 
 /// The game with [id], null when there is none.
 PracticeGame? practiceGame(String id) => practiceGames.where((g) => g.id == id).firstOrNull;
