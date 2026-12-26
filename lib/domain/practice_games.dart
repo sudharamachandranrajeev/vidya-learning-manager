@@ -5,6 +5,7 @@ library;
 import 'clean_the_list.dart';
 import 'clinic_scheduler.dart';
 import 'confidential_call.dart';
+import 'data_quality_detective.dart';
 import 'practice.dart';
 import 'rtt_clock.dart';
 import 'service_desk_queue.dart';
@@ -17,6 +18,7 @@ const practiceGames = <PracticeGame>[
   WhosNextGame(),
   CleanTheListGame(),
   ServiceDeskQueueGame(),
+  DataQualityDetectiveGame(),
 ];
 
 /// The game with [id], null when there is none.
