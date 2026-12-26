@@ -18,12 +18,14 @@ import 'package:vidya/domain/curriculum.dart';
 import 'package:vidya/domain/daily.dart';
 import 'package:vidya/domain/pathways.dart';
 import 'package:vidya/domain/practice.dart';
+import 'package:vidya/domain/service_desk_queue.dart';
 import 'package:vidya/domain/whos_next.dart';
 
 import 'app_harness.dart';
 import 'clean_the_list_test.dart' show lawfulCleanListChoices;
 import 'clinic_scheduler_test.dart' show lawfulClinicChoices;
 import 'confidential_call_test.dart' show lawfulConfidentialChoices;
+import 'service_desk_queue_test.dart' show lawfulServiceDeskChoices;
 import 'whos_next_test.dart' show lawfulWhosNextChoices;
 import 'seed.dart';
 import 'work_log_page_test.dart' show seedLog;
@@ -456,6 +458,74 @@ void main() {
       await h.tap(find.byKey(const Key('practice-begin')));
       await shot('3-list');
       final lawful = lawfulCleanListChoices(scenario);
+      for (final (i, x) in scenario.steps.indexed) {
+        final pick = i == 0 ? x.$2.choices.firstWhere((c) => c.id != lawful[i]).id : lawful[i];
+        await h.tap(find.byKey(Key('choice-$pick')));
+        if (i == 0) await shot('4-feedback');
+        await h.tap(find.byKey(const Key('practice-next')));
+      }
+      await shot('5-results');
+      await h.close();
+    }
+    tester.platformDispatcher.clearPlatformBrightnessTestValue();
+    tester.view.reset();
+    debugDisableShadows = true;
+  });
+
+  testWidgets('service desk queue screenshots', skip: out == null, (tester) async {
+    await tester.runAsync(loadFonts);
+    debugDisableShadows = false;
+    final key = GlobalKey();
+    const program = 'IT service management and business analysis';
+    for (final dark in [false, true]) {
+      final mode = dark ? 'dark' : 'light';
+      Future<void> shot(String name) async {
+        final boundary = key.currentContext!.findRenderObject()! as RenderRepaintBoundary;
+        final bytes = await tester.runAsync(() async {
+          final image = await boundary.toImage(pixelRatio: tester.view.devicePixelRatio);
+          return image.toByteData(format: ui.ImageByteFormat.png);
+        });
+        File('$out/service-desk-queue-$name-$mode.png')
+          ..createSync(recursive: true)
+          ..writeAsBytesSync(bytes!.buffer.asUint8List());
+      }
+
+      tester.platformDispatcher.platformBrightnessTestValue = dark ? Brightness.dark : Brightness.light;
+      tester.view.physicalSize = const Size(1170, 2532);
+      tester.view.devicePixelRatio = 3;
+      final h = AppHarness(tester);
+      late PracticeScenario scenario;
+      await h.open(
+        seed: (b) async {
+          await b.addProgram(program, 'Learn service desk skills', today: today());
+          const game = ServiceDeskQueueGame();
+          final check = await b.startPlay(game, mode: checkMode, today: today(), seed: 7);
+          final c = (await b.savedPlay(check))!.scenario;
+          await b.choosePlay(check, lawfulServiceDeskChoices(c), game.model, now: '2026-12-26T10:00:00Z');
+          final run = await b.startPlay(game, mode: practiceMode, today: today(), seed: 8);
+          scenario = (await b.savedPlay(run))!.scenario;
+        },
+      );
+      await tester.pumpWidget(
+        RepaintBoundary(
+          key: key,
+          child: ProviderScope(
+            overrides: vidyaOverrides(h.session),
+            retry: (_, _) => null,
+            child: const VidyaApp(),
+          ),
+        ),
+      );
+      await h.settle();
+      await h.go('All courses');
+      await h.tapText(program);
+      await h.tap(find.byKey(const Key('practice-tile-service-desk-queue')));
+      await shot('1-game');
+      await h.tap(find.byKey(const Key('practice-continue')));
+      await shot('2-ready');
+      await h.tap(find.byKey(const Key('practice-begin')));
+      await shot('3-queue');
+      final lawful = lawfulServiceDeskChoices(scenario);
       for (final (i, x) in scenario.steps.indexed) {
         final pick = i == 0 ? x.$2.choices.firstWhere((c) => c.id != lawful[i]).id : lawful[i];
         await h.tap(find.byKey(Key('choice-$pick')));
