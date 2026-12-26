@@ -7,6 +7,7 @@ import 'app/app.dart';
 import 'app/modules.dart';
 import 'app/providers.dart';
 import 'app/session.dart';
+import 'app/workflow_actions.dart';
 import 'ui/zen.dart';
 
 /// Vidya as the Brahma suite app hosts it.
@@ -28,6 +29,7 @@ final vidyaSuite = SuiteApp(
     ),
   ),
   summary: (_) => const _Summary(),
+  workflowActions: vidyaWorkflowActions,
 );
 
 class _Summary extends ConsumerWidget {

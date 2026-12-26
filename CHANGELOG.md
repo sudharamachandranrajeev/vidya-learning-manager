@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Brahma workflows can make a study card.** Inside Brahma, a workflow can turn text it read into a card with a question, an answer and a deck, due today. A question the deck already has is left alone.
 - **Practice game: Confidential call.** On the **NHS administrator (Band 2 to 4)**, **Data protection, information governance and cyber awareness** and **Service users' rights and care** program pages. Answer made-up desk calls and requests about patient records, family callers, curious colleagues, deceased patients, verbal SARs, third parties, urgent police and safeguarding calls, misdirected emails, scam callers, planning reports, supplier bids and public enquiries. Every rule cites a verified source from the Eight Caldicott Principles, NHS England's Confidentiality policy, the National Data Guardian, the ICO, UK GDPR, the Data Protection Act 2018 or the Care Act 2014. Like RTT clock and Clinic scheduler, it has a starting check, fresh cases every run, feedback after each choice, and a reflection saved to your notes. Works offline, with no AI.
 
 ## 0.14.0 (2026-12-23)
